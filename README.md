@@ -9,7 +9,8 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 - Índice por grupos farmacoterapêuticos (classificação do Despacho n.º 4742/2014).
 - Pesquisa por DCI, nome comercial, grupo ou indicação.
 - Monografias com indicações, posologia, ajuste renal e hepático, pediatria, contraindicações, precauções, efeitos adversos, interações e gravidez/aleitamento.
-- Ligações ao RCM (Infomed) e ao Formulário Nacional de Medicamentos.
+- Árvore de subgrupos (códigos como 3.4.2.1) e, em cada grupo, a lista das DCI da 11.ª edição do Prontuário (dez. 2012) que ainda não têm monografia — um toque abre o formulário já preenchido com a DCI e o subgrupo.
+- O RCM em vigor no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/) é a referência para preencher e confirmar cada monografia; cada ficha pode guardar a ligação direta ao seu RCM. Há também ligação ao Formulário Nacional de Medicamentos.
 - Verificador de interações entre vários fármacos, que cruza as interações por DCI e por classe.
 - Formulário para acrescentar ou editar fármacos, com exportação e importação em JSON.
 
@@ -25,6 +26,7 @@ Para tornar permanentes e partilhados os fármacos acrescentados na página: **D
 
 ```
 id, dci, grupo (1–20), sub, marcas, apres, ind, pos, ir, ih, ped, gr, ci, prec, ea,
+rcm (ligação ao RCM no Infomed), cod (código do subgrupo, opcional),
 int: [["alvo(s)", "efeito", gravidade 1–3], ...], tags, fonte, notas
 ```
 
