@@ -20,7 +20,7 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 
 | Camada | Onde | Quem vê |
 |---|---|---|
-| Edição base | dentro de `index.html` | todos |
+| Edição base | dentro de `index.html` e em `edicao/gNN.json` (um ficheiro por grupo) | todos |
 | Fármacos partilhados | `farmacos.json` neste repositório | todos (após commit) |
 | Fármacos acrescentados na página | navegador de quem os acrescentou (localStorage) | só esse navegador |
 

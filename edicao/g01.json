@@ -1,0 +1,1210 @@
+[
+{
+"id": "benzilpenicilina-benzatinica",
+"dci": "Benzilpenicilina benzatínica",
+"grupo": 1,
+"cod": "1.1.1.1",
+"marcas": "Lentocilin S",
+"apres": "pó e veículo p/ susp. inj. 1,2 MUI e 2,4 MUI",
+"ind": "Sífilis; faringite estreptocócica; profilaxia da febre reumática.",
+"ea": "Dor no local de injeção, reações de hipersensibilidade incluindo anafilaxia; reação de Jarisch-Herxheimer no tratamento da sífilis.",
+"ci": "Hipersensibilidade às penicilinas. Nunca administrar por via IV.",
+"prec": "Injeção IM profunda, lenta. Vigiar 30 min após a administração.",
+"intx": "A probenecida aumenta as concentrações de penicilina.",
+"int": [
+[
+"metotrexato",
+"↓ eliminação do metotrexato",
+2
+]
+],
+"pos": "Sífilis primária, secundária ou latente precoce: 2,4 MUI IM dose única.\nSífilis latente tardia: 2,4 MUI IM semanal, 3 semanas.\nFaringite: 1,2 MUI IM dose única.\nProfilaxia da febre reumática: 1,2 MUI IM cada 3–4 semanas.",
+"ir": "Sem ajuste habitual.",
+"ih": "Sem ajuste.",
+"ped": "<27 kg: 600 000 UI IM; ≥27 kg: 1,2 MUI IM.",
+"gr": "Tratamento de eleição da sífilis na gravidez.",
+"tags": "penicilina, betalactamico"
+},
+{
+"id": "amoxicilina",
+"dci": "Amoxicilina",
+"grupo": 1,
+"cod": "1.1.1.2",
+"marcas": "Clamoxyl e genéricos",
+"apres": "cáps. 500 mg; comp. 1 g; pó p/ susp. oral",
+"ind": "Infeções respiratórias (otite, sinusite, pneumonia da comunidade), erradicação de H. pylori, profilaxia da endocardite, doença de Lyme.",
+"ea": "Diarreia, náuseas, exantema (frequente na mononucleose infecciosa), reações de hipersensibilidade, colite por C. difficile.",
+"ci": "Hipersensibilidade a beta-lactâmicos.",
+"prec": "Evitar na suspeita de mononucleose infecciosa.",
+"intx": "",
+"int": [
+[
+"alopurinol",
+"↑ incidência de exantema",
+1
+],
+[
+"metotrexato",
+"↑ toxicidade do metotrexato",
+2
+],
+[
+"varfarina",
+"possível ↑ INR",
+1
+]
+],
+"pos": "500 mg–1 g 8/8 h.\nPneumonia da comunidade: 1 g 8/8 h.\nH. pylori: 1 g 12/12 h (em associação).\nProfilaxia da endocardite: 2 g dose única 30–60 min antes do procedimento.",
+"ir": "ClCr 10–30: máximo 500 mg 12/12 h; <10: máximo 500 mg 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "40–90 mg/kg/dia em 2–3 tomas (otite média aguda: 80–90 mg/kg/dia).",
+"gr": "Pode ser usada.",
+"tags": "penicilina, betalactamico"
+},
+{
+"id": "ampicilina",
+"dci": "Ampicilina",
+"grupo": 1,
+"cod": "1.1.1.2",
+"marcas": "genéricos (uso hospitalar)",
+"apres": "pó p/ sol. inj. 500 mg e 1 g",
+"ind": "Meningite por Listeria, endocardite por enterococo, infeções por microrganismos sensíveis.",
+"ea": "Diarreia, exantema, hipersensibilidade, nefrite intersticial, colite por C. difficile.",
+"ci": "Hipersensibilidade a beta-lactâmicos.",
+"prec": "",
+"intx": "",
+"int": [
+[
+"alopurinol",
+"↑ incidência de exantema",
+1
+],
+[
+"metotrexato",
+"↑ toxicidade do metotrexato",
+2
+]
+],
+"pos": "1–2 g IV 4/4 a 6/6 h.\nMeningite ou endocardite: 2 g IV 4/4 h.",
+"ir": "ClCr 10–30: intervalo de 8/8 a 12/12 h; <10: 12/12 a 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "100–200 mg/kg/dia em 4 tomas; meningite 300–400 mg/kg/dia.",
+"gr": "Pode ser usada.",
+"tags": "penicilina, betalactamico"
+},
+{
+"id": "flucloxacilina",
+"dci": "Flucloxacilina",
+"grupo": 1,
+"cod": "1.1.1.3",
+"marcas": "Floxapen e genéricos",
+"apres": "cáps. 500 mg; pó p/ sol. inj. 1 g",
+"ind": "Infeções por estafilococos produtores de penicilinase (pele e tecidos moles, osteomielite, endocardite).",
+"ea": "Náuseas, diarreia; hepatite colestática (sobretudo idosos e tratamentos >2 semanas), por vezes tardia.",
+"ci": "Hipersensibilidade a beta-lactâmicos; icterícia ou disfunção hepática prévias associadas à flucloxacilina.",
+"prec": "Oral em jejum. Vigiar função hepática em tratamentos prolongados.",
+"intx": "",
+"int": [
+[
+"paracetamol",
+"acidose metabólica com hiato aniónico elevado (5-oxoprolina), sobretudo em doentes graves",
+2
+],
+[
+"metotrexato",
+"↑ toxicidade do metotrexato",
+2
+]
+],
+"pos": "Oral: 500 mg–1 g 6/6 h.\nIV: 1–2 g 4/4 a 6/6 h; endocardite 2 g 4/4 h.",
+"ir": "ClCr <10: reduzir a dose (máximo 4 g/dia).",
+"ih": "Evitar na doença hepática.",
+"ped": "12,5–25 mg/kg 6/6 h.",
+"gr": "Pode ser usada.",
+"tags": "penicilina, betalactamico"
+},
+{
+"id": "piperacilina-tazobactam",
+"dci": "Piperacilina + tazobactam",
+"grupo": 1,
+"cod": "1.1.5",
+"marcas": "Tazocin e genéricos",
+"apres": "pó p/ sol. perfusão 4 g/0,5 g",
+"ind": "Pneumonia nosocomial, infeções intra-abdominais, urinárias, pele e tecidos moles complicadas; neutropenia febril.",
+"ea": "Diarreia, colite por C. difficile, trombocitopenia, hipocaliemia, nefrite intersticial; ↑ lesão renal aguda associada à vancomicina.",
+"ci": "Hipersensibilidade a beta-lactâmicos.",
+"prec": "Perfusão prolongada (4 h) é uma opção em infeções graves.",
+"intx": "Não misturar com aminoglicosídeos na mesma solução (inativação).",
+"int": [
+[
+"vancomicina",
+"↑ risco de lesão renal aguda",
+2
+],
+[
+"metotrexato",
+"↑ toxicidade do metotrexato",
+2
+]
+],
+"pos": "4,5 g IV 8/8 h; infeções graves ou neutropenia febril: 4,5 g 6/6 h.",
+"ir": "ClCr 20–40: 4,5 g 8/8 h; <20: 4,5 g 12/12 h. Hemodiálise: 4,5 g 12/12 h + 2,25 g após cada sessão.",
+"ih": "Sem ajuste.",
+"ped": "2–12 anos: 100/12,5 mg/kg 8/8 h (máximo 4 g/0,5 g por dose).",
+"gr": "Usar se necessário.",
+"tags": "penicilina, betalactamico"
+},
+{
+"id": "cefadroxil",
+"dci": "Cefadroxil",
+"grupo": 1,
+"cod": "1.1.2.1",
+"marcas": "genéricos",
+"apres": "cáps. 500 mg; comp. 1 g; pó p/ susp. oral",
+"ind": "Faringoamigdalite, infeções da pele e tecidos moles, ITU.",
+"ea": "Diarreia, náuseas, exantema, hipersensibilidade.",
+"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"prec": "",
+"intx": "Sem interações clinicamente relevantes descritas.",
+"int": [],
+"pos": "500 mg–1 g 12/12 h; faringite: 1 g/dia, 10 dias.",
+"ir": "ClCr 25–50: 500 mg 12/12 h; 10–25: 500 mg 24/24 h; <10: 500 mg 36/36 h.",
+"ih": "Sem ajuste.",
+"ped": "30 mg/kg/dia em 2 tomas.",
+"gr": "Pode ser usado.",
+"tags": "betalactamico, cefalosporina"
+},
+{
+"id": "cefuroxima",
+"dci": "Cefuroxima",
+"grupo": 1,
+"cod": "1.1.2.2",
+"marcas": "Zinnat e genéricos",
+"apres": "comp. 250 e 500 mg (axetil); pó p/ sol. inj. 750 mg e 1,5 g",
+"ind": "Infeções respiratórias, ITU, pele e tecidos moles, doença de Lyme; profilaxia cirúrgica (IV).",
+"ea": "Diarreia, náuseas, cefaleias, eosinofilia, colite por C. difficile.",
+"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"prec": "Oral: tomar com refeições (↑ absorção).",
+"intx": "",
+"int": [
+[
+"ibp",
+"↓ absorção da forma oral",
+1
+]
+],
+"pos": "Oral: 250–500 mg 12/12 h; Lyme 500 mg 12/12 h, 14–21 dias.\nIV: 750 mg–1,5 g 8/8 h.",
+"ir": "IV: ClCr 10–20: 750 mg 12/12 h; <10: 750 mg 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "Oral: 10–15 mg/kg 12/12 h; IV: 30–100 mg/kg/dia em 3–4 tomas.",
+"gr": "Pode ser usada.",
+"tags": "betalactamico, cefalosporina"
+},
+{
+"id": "cefixima",
+"dci": "Cefixima",
+"grupo": 1,
+"cod": "1.1.2.3",
+"marcas": "genéricos",
+"apres": "cáps. 400 mg; pó p/ susp. oral",
+"ind": "ITU, otite média, faringite, bronquite; alternativa na gonorreia não complicada.",
+"ea": "Diarreia (frequente), dor abdominal, cefaleias.",
+"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"prec": "",
+"intx": "",
+"int": [
+[
+"varfarina",
+"possível ↑ INR",
+1
+]
+],
+"pos": "400 mg/dia em 1 toma (ou 200 mg 12/12 h).\nGonorreia (alternativa à ceftriaxona): 400–800 mg dose única.",
+"ir": "ClCr <20: 200 mg/dia.",
+"ih": "Sem ajuste.",
+"ped": "≥6 meses: 8 mg/kg/dia em 1–2 tomas.",
+"gr": "Pode ser usada.",
+"tags": "betalactamico, cefalosporina"
+},
+{
+"id": "ceftriaxona",
+"dci": "Ceftriaxona",
+"grupo": 1,
+"cod": "1.1.2.3",
+"marcas": "Rocephin e genéricos",
+"apres": "pó p/ sol. inj. IM/IV 500 mg, 1 g e 2 g",
+"ind": "Pneumonia, meningite, infeções intra-abdominais (com metronidazol), pielonefrite, gonorreia, doença de Lyme disseminada; profilaxia da PBE na HDA do cirrótico.",
+"ea": "Diarreia, colite por C. difficile, pseudolitíase biliar, eosinofilia, ↑ transaminases; anemia hemolítica imune rara.",
+"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas. Recém-nascidos com hiperbilirrubinemia ou a receber cálcio IV.",
+"prec": "Não misturar nem administrar em simultâneo na mesma linha com soluções com cálcio.",
+"intx": "",
+"int": [
+[
+"calcio-iv",
+"precipitação ceftriaxona-cálcio (contraindicado em recém-nascidos)",
+3
+],
+[
+"varfarina",
+"possível ↑ INR",
+1
+]
+],
+"pos": "1–2 g IV ou IM 24/24 h.\nMeningite: 2 g 12/12 h.\nGonorreia: 1 g IM dose única.\nProfilaxia da PBE na HDA: 1 g/dia.",
+"ir": "Sem ajuste; máximo 2 g/dia se insuficiência renal e hepática graves.",
+"ih": "Sem ajuste isolado.",
+"ped": "50–80 mg/kg/dia; meningite 100 mg/kg/dia (máximo 4 g).",
+"gr": "Pode ser usada.",
+"tags": "betalactamico, cefalosporina"
+},
+{
+"id": "ceftazidima",
+"dci": "Ceftazidima",
+"grupo": 1,
+"cod": "1.1.2.3",
+"marcas": "genéricos (uso hospitalar)",
+"apres": "pó p/ sol. inj. 1 g e 2 g",
+"ind": "Infeções por Pseudomonas aeruginosa; neutropenia febril; pneumonia nosocomial.",
+"ea": "Diarreia, flebite, eosinofilia; neurotoxicidade (encefalopatia, convulsões) na insuficiência renal.",
+"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"prec": "",
+"intx": "",
+"int": [
+[
+"aminoglicosideo",
+"↑ nefrotoxicidade",
+1
+]
+],
+"pos": "1–2 g IV 8/8 h.",
+"ir": "ClCr 31–50: 1 g 12/12 h; 16–30: 1 g 24/24 h; 6–15: 500 mg 24/24 h; <6: 500 mg 48/48 h.",
+"ih": "Sem ajuste.",
+"ped": "100–150 mg/kg/dia em 3 tomas (máximo 6 g).",
+"gr": "Pode ser usada.",
+"tags": "betalactamico, cefalosporina"
+},
+{
+"id": "cefepima",
+"dci": "Cefepima",
+"grupo": 1,
+"cod": "1.1.2.4",
+"marcas": "genéricos (uso hospitalar)",
+"apres": "pó p/ sol. inj. 1 g e 2 g",
+"ind": "Pneumonia nosocomial, neutropenia febril, infeções por Gram-negativos incluindo Pseudomonas.",
+"ea": "Diarreia, exantema; neurotoxicidade (encefalopatia, mioclonias, estado de mal não convulsivo), sobretudo na insuficiência renal.",
+"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"prec": "Ajustar sempre à função renal.",
+"intx": "",
+"int": [
+[
+"aminoglicosideo",
+"↑ nefrotoxicidade",
+1
+]
+],
+"pos": "1–2 g IV 12/12 h; neutropenia febril ou Pseudomonas: 2 g 8/8 h.",
+"ir": "ClCr 30–50: 2 g 24/24 h (ou 2 g 12/12 h no esquema de 8/8 h); 11–29: 1–2 g 24/24 h; ≤10: 0,5–1 g 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": ">2 meses: 50 mg/kg 8/8 a 12/12 h.",
+"gr": "Usar se necessário.",
+"tags": "betalactamico, cefalosporina"
+},
+{
+"id": "meropenem",
+"dci": "Meropenem",
+"grupo": 1,
+"cod": "1.1.4",
+"marcas": "Meronem e genéricos",
+"apres": "pó p/ sol. inj. 500 mg e 1 g",
+"ind": "Infeções graves por Gram-negativos multirresistentes (ESBL), pneumonia nosocomial, intra-abdominais, meningite, neutropenia febril.",
+"ea": "Diarreia, cefaleias, ↑ transaminases, trombocitose; convulsões (menos que o imipenem); colite por C. difficile.",
+"ci": "Hipersensibilidade a carbapenemes; anafilaxia a outros beta-lactâmicos.",
+"prec": "Perfusão prolongada (3 h) é uma opção.",
+"intx": "",
+"int": [
+[
+"valproato",
+"↓↓ níveis de ácido valproico (risco de convulsões): evitar",
+3
+]
+],
+"pos": "1 g IV 8/8 h; meningite ou fibrose quística: 2 g 8/8 h.",
+"ir": "ClCr 26–50: 1 g 12/12 h; 10–25: 500 mg 12/12 h; <10: 500 mg 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "10–20 mg/kg 8/8 h; meningite 40 mg/kg 8/8 h.",
+"gr": "Usar se necessário.",
+"tags": "betalactamico, carbapenem"
+},
+{
+"id": "ertapenem",
+"dci": "Ertapenem",
+"grupo": 1,
+"cod": "1.1.4",
+"marcas": "Invanz e genéricos",
+"apres": "pó p/ sol. inj. 1 g",
+"ind": "Infeções intra-abdominais, pneumonia da comunidade, pé diabético, infeções por enterobactérias ESBL. Sem atividade útil contra Pseudomonas, Acinetobacter e enterococos.",
+"ea": "Diarreia, flebite, cefaleias; convulsões.",
+"ci": "Hipersensibilidade a carbapenemes; anafilaxia a outros beta-lactâmicos.",
+"prec": "",
+"intx": "",
+"int": [
+[
+"valproato",
+"↓↓ níveis de ácido valproico: evitar",
+3
+]
+],
+"pos": "1 g IV ou IM 24/24 h.",
+"ir": "ClCr ≤30: 500 mg 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "3 meses–12 anos: 15 mg/kg 12/12 h (máximo 1 g/dia).",
+"gr": "Usar se necessário.",
+"tags": "betalactamico, carbapenem"
+},
+{
+"id": "imipenem-cilastatina",
+"dci": "Imipenem + cilastatina",
+"grupo": 1,
+"cod": "1.1.4",
+"marcas": "Tienam e genéricos",
+"apres": "pó p/ sol. perfusão 500/500 mg",
+"ind": "Infeções graves polimicrobianas e por Gram-negativos multirresistentes.",
+"ea": "Náuseas (perfusão rápida), diarreia, convulsões (sobretudo com doses altas, insuficiência renal ou doença do SNC).",
+"ci": "Hipersensibilidade a carbapenemes; anafilaxia a outros beta-lactâmicos.",
+"prec": "Preferir meropenem se doença do SNC.",
+"intx": "",
+"int": [
+[
+"valproato",
+"↓↓ níveis de ácido valproico: evitar",
+3
+]
+],
+"pos": "500 mg IV 6/6 h ou 1 g 6/6–8/8 h (máximo 4 g/dia).",
+"ir": "Esquema de 2 g/dia: ClCr 60–89: 400 mg 6/6 h; 30–59: 300 mg 6/6 h; 15–29: 200 mg 6/6 h; <15: não usar sem hemodiálise.",
+"ih": "Sem ajuste.",
+"ped": "≥1 ano: 15–25 mg/kg 6/6 h.",
+"gr": "Usar se necessário.",
+"tags": "betalactamico, carbapenem"
+},
+{
+"id": "gentamicina",
+"dci": "Gentamicina",
+"grupo": 1,
+"cod": "1.1.7",
+"marcas": "genéricos",
+"apres": "sol. inj. 40 mg/mL e 80 mg/2 mL",
+"ind": "Infeções graves por Gram-negativos (sépsis urinária, pielonefrite), endocardite (sinergia), neutropenia febril.",
+"ea": "Nefrotoxicidade, ototoxicidade (vestibular e coclear, irreversível), bloqueio neuromuscular.",
+"ci": "Miastenia gravis.",
+"prec": "Dose única diária. Doseamento sérico (vale indetetável/<1 mg/L). Usar peso ajustado no obeso. Evitar tratamentos >5–7 dias.",
+"intx": "",
+"int": [
+[
+"diuretico-ansa, vancomicina, ciclosporina, nefrotoxico",
+"↑ nefro e ototoxicidade",
+2
+],
+[
+"bloqueador-neuromuscular",
+"↑ bloqueio neuromuscular",
+2
+]
+],
+"pos": "5–7 mg/kg IV 24/24 h (dose única diária).\nEndocardite (sinergia): 3 mg/kg/dia.",
+"ir": "ClCr ≥60: 24/24 h; 40–59: 36/36 h; 20–39: 48/48 h (nomograma de dose única diária, com doseamentos).",
+"ih": "Sem ajuste.",
+"ped": "7 mg/kg/dia em dose única (>1 mês).",
+"gr": "Evitar (ototoxicidade fetal).",
+"tags": "aminoglicosideo, nefrotoxico"
+},
+{
+"id": "amicacina",
+"dci": "Amicacina",
+"grupo": 1,
+"cod": "1.1.7",
+"marcas": "genéricos (uso hospitalar)",
+"apres": "sol. inj. 500 mg/2 mL",
+"ind": "Infeções graves por Gram-negativos resistentes à gentamicina; micobactérias.",
+"ea": "Nefrotoxicidade, ototoxicidade, bloqueio neuromuscular.",
+"ci": "Miastenia gravis.",
+"prec": "Dose única diária com doseamentos séricos; peso ajustado no obeso.",
+"intx": "",
+"int": [
+[
+"diuretico-ansa, vancomicina, ciclosporina, nefrotoxico",
+"↑ nefro e ototoxicidade",
+2
+],
+[
+"bloqueador-neuromuscular",
+"↑ bloqueio neuromuscular",
+2
+]
+],
+"pos": "15–20 mg/kg IV 24/24 h.",
+"ir": "ClCr ≥60: 24/24 h; 40–59: 36/36 h; 20–39: 48/48 h (com doseamentos).",
+"ih": "Sem ajuste.",
+"ped": "15–20 mg/kg/dia em dose única.",
+"gr": "Evitar.",
+"tags": "aminoglicosideo, nefrotoxico"
+},
+{
+"id": "cotrimoxazol",
+"dci": "Sulfametoxazol + trimetoprim",
+"grupo": 1,
+"cod": "1.1.9",
+"marcas": "Bactrim e genéricos",
+"apres": "comp. 400/80 mg e 800/160 mg (forte); susp. oral; sol. perfusão",
+"ind": "ITU, pneumocistose (tratamento e profilaxia), toxoplasmose (profilaxia), infeções por S. aureus (pele), Stenotrophomonas, Nocardia.",
+"ea": "Exantema, SSJ/NET, náuseas, hipercaliemia, hiponatremia, mielossupressão, hepatite; ↑ creatinina sem ↓ da filtração.",
+"ci": "Hipersensibilidade a sulfonamidas; insuficiência hepática grave; discrasias sanguíneas; idade <6 semanas.",
+"prec": "Hidratação. Ionograma e hemograma em tratamentos prolongados ou doses altas. Precaução no défice de G6PD.",
+"intx": "",
+"int": [
+[
+"varfarina",
+"↑↑ INR",
+3
+],
+[
+"metotrexato",
+"pancitopenia",
+3
+],
+[
+"ieca, ara, k-poupador",
+"hipercaliemia",
+2
+],
+[
+"sulfonilureia",
+"hipoglicemia",
+2
+],
+[
+"fenitoina",
+"↑ níveis de fenitoína",
+2
+]
+],
+"pos": "800/160 mg 12/12 h (cistite na mulher: 3 dias).\nPneumocistose: 15–20 mg/kg/dia de trimetoprim em 3–4 tomas, 21 dias.\nProfilaxia da pneumocistose: 800/160 mg/dia ou 3 vezes/semana.",
+"ir": "ClCr 15–30: metade da dose; <15: não recomendado.",
+"ih": "Contraindicado na doença grave.",
+"ped": "≥6 semanas: 6/30 mg/kg (trimetoprim/sulfametoxazol) 12/12 h.",
+"gr": "Evitar no 1.º trimestre (antifolato) e no termo (kernicterus).",
+"tags": "trimetoprim, sulfonamida"
+},
+{
+"id": "levofloxacina",
+"dci": "Levofloxacina",
+"grupo": 1,
+"cod": "1.1.10",
+"marcas": "Tavanic e genéricos",
+"apres": "comp. 250 e 500 mg; sol. perfusão 500 mg/100 mL",
+"ind": "Pneumonia da comunidade (quando não há alternativa), pielonefrite, prostatite, tuberculose multirresistente. Reservar para quando não há alternativa adequada.",
+"ea": "Náuseas, diarreia; tendinite e rotura de tendão, neuropatia, efeitos neuropsiquiátricos, aneurisma e disseção da aorta, QT longo, disglicemia, fotossensibilidade.",
+"ci": "Epilepsia; antecedentes de tendinopatia por quinolonas; gravidez e aleitamento; idade <18 anos.",
+"prec": "Alertas de segurança das quinolonas: não usar em infeções ligeiras ou autolimitadas.",
+"intx": "",
+"int": [
+[
+"catioes",
+"↓ absorção: separar 2 h",
+2
+],
+[
+"qt",
+"prolongamento do QT aditivo",
+2
+],
+[
+"corticoide",
+"↑ risco de rotura de tendão",
+2
+],
+[
+"varfarina",
+"↑ INR",
+2
+],
+[
+"antidiabetico-hipo",
+"disglicemia",
+2
+]
+],
+"pos": "500 mg 24/24 h (pneumonia grave: 500 mg 12/12 h).\nPielonefrite: 500 mg/dia, 7–10 dias.",
+"ir": "Esquema de 500 mg/dia: 1.ª dose de 500 mg; depois ClCr 20–50: 250 mg 24/24 h; 10–19: 125 mg 24/24 h; <10: 125 mg 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "Não usar.",
+"gr": "Contraindicada.",
+"tags": "quinolona, qt"
+},
+{
+"id": "moxifloxacina",
+"dci": "Moxifloxacina",
+"grupo": 1,
+"cod": "1.1.10",
+"marcas": "Avelox e genéricos",
+"apres": "comp. 400 mg; sol. perfusão 400 mg/250 mL",
+"ind": "Pneumonia da comunidade e exacerbações quando outros antibióticos não são adequados; tuberculose (2.ª linha).",
+"ea": "Náuseas, diarreia, tonturas; QT longo; hepatotoxicidade; efeitos de classe das quinolonas.",
+"ci": "QT longo, bradicardia, IC com FE reduzida, hipocaliemia; insuficiência hepática grave (Child-Pugh C) ou transaminases >5× LSN; gravidez; idade <18 anos.",
+"prec": "ECG se fatores de risco. Alertas de segurança das quinolonas.",
+"intx": "",
+"int": [
+[
+"qt",
+"prolongamento do QT / torsade de pointes",
+3
+],
+[
+"catioes",
+"↓ absorção: separar",
+2
+],
+[
+"corticoide",
+"↑ risco de rotura de tendão",
+2
+]
+],
+"pos": "400 mg 24/24 h.",
+"ir": "Sem ajuste.",
+"ih": "Contraindicada na doença grave.",
+"ped": "Não usar.",
+"gr": "Contraindicada.",
+"tags": "quinolona, qt"
+},
+{
+"id": "clindamicina",
+"dci": "Clindamicina",
+"grupo": 1,
+"cod": "1.1.11",
+"marcas": "Dalacin C e genéricos",
+"apres": "cáps. 150 e 300 mg; sol. inj. 150 mg/mL",
+"ind": "Infeções da pele e tecidos moles, osteoarticulares, abcessos e aspiração, infeções ginecológicas; toxoplasmose (com pirimetamina); adjuvante no choque tóxico (↓ produção de toxinas).",
+"ea": "Diarreia e colite por C. difficile (risco elevado), exantema, ↑ transaminases.",
+"ci": "Hipersensibilidade à clindamicina ou lincomicina.",
+"prec": "Suspender perante diarreia significativa.",
+"intx": "",
+"int": [
+[
+"bloqueador-neuromuscular",
+"↑ bloqueio neuromuscular",
+2
+]
+],
+"pos": "Oral: 150–450 mg 6/6 h (frequentemente 300 mg 8/8 h).\nIV: 600–900 mg 8/8 h.",
+"ir": "Sem ajuste.",
+"ih": "Precaução na doença grave.",
+"ped": "8–25 mg/kg/dia em 3–4 tomas (IV 20–40 mg/kg/dia).",
+"gr": "Pode ser usada se necessária.",
+"tags": ""
+},
+{
+"id": "linezolida",
+"dci": "Linezolida",
+"grupo": 1,
+"cod": "1.1.11",
+"marcas": "Zyvoxid e genéricos",
+"apres": "comp. 600 mg; sol. perfusão 2 mg/mL",
+"ind": "Pneumonia e infeções da pele por Gram-positivos resistentes (MRSA, VRE); tuberculose multirresistente.",
+"ea": "Mielossupressão (sobretudo >14 dias), neuropatia periférica e ótica (>28 dias), acidose láctica, hipoglicemia, diarreia.",
+"ci": "Uso de IMAO nas 2 semanas anteriores.",
+"prec": "Hemograma semanal. Evitar alimentos ricos em tiramina. Vigiar a acuidade visual em tratamentos longos.",
+"intx": "",
+"int": [
+[
+"serotoninergico",
+"síndrome serotoninérgica (efeito IMAO)",
+3
+],
+[
+"simpaticomimetico",
+"crise hipertensiva",
+2
+]
+],
+"pos": "600 mg 12/12 h oral ou IV.",
+"ir": "Sem ajuste (metabolitos acumulam; vigiar).",
+"ih": "Precaução na doença grave.",
+"ped": "<12 anos: 10 mg/kg 8/8 h.",
+"gr": "Evitar.",
+"tags": "imao"
+},
+{
+"id": "vancomicina",
+"dci": "Vancomicina",
+"grupo": 1,
+"cod": "1.1.11",
+"marcas": "genéricos",
+"apres": "pó p/ sol. perfusão 500 mg e 1 g; cáps. 125 e 250 mg",
+"ind": "Infeções graves por Gram-positivos (MRSA, endocardite, meningite, bacteriemia); oral na colite por C. difficile.",
+"ea": "Nefrotoxicidade, ototoxicidade, reação à perfusão (rubor, prurido, hipotensão), neutropenia, flebite.",
+"ci": "Hipersensibilidade à vancomicina.",
+"prec": "Perfusão ≥60 min (≤10 mg/min). Doseamentos: AUC 400–600 mg·h/L (ou vale 10–20 mg/L). Oral não é absorvida.",
+"intx": "",
+"int": [
+[
+"piperacilina-tazobactam",
+"↑ risco de lesão renal aguda",
+2
+],
+[
+"aminoglicosideo, diuretico-ansa, nefrotoxico",
+"↑ nefro e ototoxicidade",
+2
+]
+],
+"pos": "IV: 15–20 mg/kg 8/8 a 12/12 h; doentes graves: dose de carga 25–30 mg/kg. Ajustar por doseamentos.\nOral (C. difficile): 125 mg 6/6 h, 10 dias.",
+"ir": "Ajustar o intervalo e a dose por doseamentos (ex.: ClCr 20–49: 24/24 h). Oral: sem ajuste.",
+"ih": "Sem ajuste.",
+"ped": "15 mg/kg 6/6 h; ajustar por doseamentos.",
+"gr": "Usar se necessária, com doseamentos.",
+"tags": "nefrotoxico"
+},
+{
+"id": "teicoplanina",
+"dci": "Teicoplanina",
+"grupo": 1,
+"cod": "1.1.11",
+"marcas": "Targocid e genéricos",
+"apres": "pó p/ sol. inj. 200 e 400 mg",
+"ind": "Infeções por Gram-positivos (pele, osso, endocardite, bacteriemia); oral na colite por C. difficile.",
+"ea": "Exantema, febre, ↑ transaminases e creatinina, trombocitopenia, ototoxicidade.",
+"ci": "Hipersensibilidade à teicoplanina.",
+"prec": "Doseamento do vale (≥15–20 mg/L; ≥30 mg/L na endocardite e osteomielite).",
+"intx": "",
+"int": [
+[
+"aminoglicosideo, diuretico-ansa, nefrotoxico",
+"↑ nefro e ototoxicidade",
+1
+]
+],
+"pos": "Carga: 6–12 mg/kg IV 12/12 h, 3–5 doses; manutenção: 6–12 mg/kg 24/24 h.",
+"ir": "A partir do 5.º dia: ClCr 30–80: metade da dose diária; <30: um terço da dose.",
+"ih": "Sem ajuste.",
+"ped": "Carga 10 mg/kg 12/12 h × 3; depois 6–10 mg/kg/dia.",
+"gr": "Usar se necessária.",
+"tags": "nefrotoxico"
+},
+{
+"id": "daptomicina",
+"dci": "Daptomicina",
+"grupo": 1,
+"cod": "1.1.11",
+"marcas": "Cubicin e genéricos",
+"apres": "pó p/ sol. inj. 350 e 500 mg",
+"ind": "Infeções complicadas da pele, bacteriemia e endocardite direita por S. aureus. Não usar na pneumonia (inativada pelo surfactante).",
+"ea": "↑ CK, miopatia, rabdomiólise; pneumonia eosinofílica; neuropatia.",
+"ci": "Hipersensibilidade à daptomicina.",
+"prec": "CK semanal; suspender estatinas durante o tratamento.",
+"intx": "",
+"int": [
+[
+"estatina",
+"↑ risco de miopatia",
+2
+]
+],
+"pos": "Pele: 4 mg/kg IV 24/24 h.\nBacteriemia/endocardite: 6 mg/kg 24/24 h (frequentemente 8–12 mg/kg).",
+"ir": "ClCr <30: mesma dose de 48/48 h.",
+"ih": "Sem ajuste na doença ligeira a moderada.",
+"ped": "1–17 anos: 5–12 mg/kg/dia conforme idade.",
+"gr": "Usar se necessária.",
+"tags": ""
+},
+{
+"id": "metronidazol",
+"dci": "Metronidazol",
+"grupo": 1,
+"cod": "1.4.3",
+"marcas": "Flagyl e genéricos",
+"apres": "comp. 250 e 500 mg; susp. oral; sol. perfusão 500 mg/100 mL; gel vaginal",
+"ind": "Infeções por anaeróbios (intra-abdominais, abcessos), vaginose bacteriana, tricomoníase, amebíase, giardíase, C. difficile (2.ª linha), erradicação de H. pylori.",
+"ea": "Sabor metálico, náuseas; neuropatia periférica e encefalopatia em tratamentos prolongados; urina escura.",
+"ci": "Hipersensibilidade a nitroimidazóis.",
+"prec": "Evitar álcool durante e até 48 h após (efeito tipo dissulfiram).",
+"intx": "",
+"int": [
+[
+"varfarina",
+"↑↑ INR",
+3
+],
+[
+"alcool",
+"reação tipo dissulfiram",
+2
+],
+[
+"litio",
+"↑ litemia",
+2
+]
+],
+"pos": "500 mg 8/8 h oral ou IV.\nVaginose: 500 mg 12/12 h, 7 dias.\nTricomoníase: 2 g dose única.\nAmebíase: 750 mg 8/8 h, 5–10 dias.\nGiardíase: 500 mg 8/8 h, 5–7 dias.",
+"ir": "Sem ajuste.",
+"ih": "Doença grave: reduzir a dose para metade.",
+"ped": "7,5 mg/kg 8/8 h.",
+"gr": "Pode ser usado; evitar doses únicas altas no 1.º trimestre.",
+"tags": ""
+},
+{
+"id": "tinidazol",
+"dci": "Tinidazol",
+"grupo": 1,
+"cod": "1.4.3",
+"marcas": "Fasigyn",
+"apres": "comp. 500 mg",
+"ind": "Giardíase, tricomoníase, amebíase, vaginose bacteriana.",
+"ea": "Sabor metálico, náuseas, cefaleias.",
+"ci": "1.º trimestre da gravidez; discrasias sanguíneas; doença neurológica orgânica.",
+"prec": "Evitar álcool até 72 h após.",
+"intx": "",
+"int": [
+[
+"alcool",
+"reação tipo dissulfiram",
+2
+],
+[
+"varfarina",
+"↑ INR",
+2
+]
+],
+"pos": "Giardíase e tricomoníase: 2 g dose única.\nAmebíase intestinal: 2 g/dia, 3 dias.",
+"ir": "Sem ajuste.",
+"ih": "Precaução.",
+"ped": "50 mg/kg dose única (máximo 2 g).",
+"gr": "Contraindicado no 1.º trimestre.",
+"tags": ""
+},
+{
+"id": "nitrofurantoina",
+"dci": "Nitrofurantoína",
+"grupo": 7,
+"cod": "7.3",
+"marcas": "Furadantina",
+"apres": "cáps. 50 e 100 mg (macrocristais)",
+"ind": "Cistite aguda não complicada; profilaxia de ITU recorrente.",
+"ea": "Náuseas, cefaleias; reações pulmonares agudas e crónicas (fibrose), hepatotoxicidade, neuropatia periférica (sobretudo em uso prolongado ou insuficiência renal).",
+"ci": "Défice de G6PD; gravidez no termo (38–42 semanas); idade <3 meses; insuficiência renal significativa.",
+"prec": "Em profilaxia prolongada vigiar função pulmonar e hepática.",
+"intx": "",
+"int": [
+[
+"antiacido",
+"↓ absorção (trissilicato de magnésio)",
+1
+]
+],
+"pos": "Cistite: 100 mg 12/12 h (libertação modificada) ou 50–100 mg 6/6 h, 5 dias.\nProfilaxia: 50–100 mg ao deitar.",
+"ir": "TFG 30–44: apenas curso curto se não houver alternativa; <30: contraindicada.",
+"ih": "Precaução.",
+"ped": "≥3 meses: 3 mg/kg/dia em 4 tomas; profilaxia 1 mg/kg ao deitar.",
+"gr": "Evitar no termo.",
+"tags": ""
+},
+{
+"id": "isoniazida",
+"dci": "Isoniazida",
+"grupo": 1,
+"cod": "1.1.12",
+"marcas": "genéricos",
+"apres": "comp. 100 e 300 mg",
+"ind": "Tuberculose (em associação); tratamento da infeção latente.",
+"ea": "Hepatotoxicidade, neuropatia periférica (prevenível com piridoxina), exantema, síndrome lúpico.",
+"ci": "Doença hepática aguda; hepatite prévia por isoniazida.",
+"prec": "Associar piridoxina 25–50 mg/dia. Transaminases basais e em doentes de risco.",
+"intx": "",
+"int": [
+[
+"fenitoina, carbamazepina",
+"↑ níveis dos antiepiléticos",
+2
+],
+[
+"paracetamol",
+"↑ hepatotoxicidade",
+1
+]
+],
+"pos": "5 mg/kg/dia (máximo 300 mg) em jejum.\nInfeção latente: 300 mg/dia, 6–9 meses.",
+"ir": "Sem ajuste.",
+"ih": "Evitar na doença ativa; vigiar.",
+"ped": "10 mg/kg/dia (máximo 300 mg).",
+"gr": "Pode ser usada, com piridoxina.",
+"tags": ""
+},
+{
+"id": "rifampicina",
+"dci": "Rifampicina",
+"grupo": 1,
+"cod": "1.1.13",
+"marcas": "Rifadin",
+"apres": "cáps. 150 e 300 mg; susp. oral",
+"ind": "Tuberculose (em associação), lepra, infeções estafilocócicas de próteses (em associação), profilaxia da meningite meningocócica.",
+"ea": "Coloração laranja da urina, lágrimas e lentes de contacto; hepatotoxicidade; síndrome gripal; trombocitopenia.",
+"ci": "Icterícia; associação com saquinavir/ritonavir.",
+"prec": "Indutor potente do CYP3A4, CYP2C9 e P-gp: rever toda a medicação. Transaminases.",
+"intx": "",
+"int": [
+[
+"anticoagulante",
+"↓↓ efeito: evitar DOAC; varfarina exige aumento de dose e INR frequente",
+3
+],
+[
+"contracetivo",
+"falha contracetiva",
+3
+],
+[
+"corticoide, estatina, amlodipina, levotiroxina",
+"↓ eficácia",
+2
+],
+[
+"antiretroviral",
+"↓ níveis: rever esquema",
+3
+]
+],
+"pos": "10 mg/kg/dia (máximo 600 mg) em jejum.\nProfilaxia meningocócica: 600 mg 12/12 h, 2 dias.",
+"ir": "Sem ajuste.",
+"ih": "Precaução; evitar se icterícia.",
+"ped": "10–20 mg/kg/dia (máximo 600 mg).",
+"gr": "Pode ser usada; vitamina K ao recém-nascido.",
+"tags": "indutor-forte"
+},
+{
+"id": "pirazinamida",
+"dci": "Pirazinamida",
+"grupo": 1,
+"cod": "1.1.12",
+"marcas": "genéricos",
+"apres": "comp. 500 mg",
+"ind": "Tuberculose (fase intensiva, 2 meses).",
+"ea": "Hepatotoxicidade, hiperuricemia e gota, artralgias, náuseas.",
+"ci": "Insuficiência hepática grave; gota aguda.",
+"prec": "Transaminases e ácido úrico.",
+"intx": "",
+"int": [
+[
+"alopurinol",
+"↑ hiperuricemia",
+1
+]
+],
+"pos": "25 mg/kg/dia (≈1,5 g se <50 kg; 2 g se ≥50 kg).",
+"ir": "ClCr <30: 25–35 mg/kg 3 vezes/semana.",
+"ih": "Contraindicada na doença grave.",
+"ped": "30–40 mg/kg/dia.",
+"gr": "Pode ser usada.",
+"tags": ""
+},
+{
+"id": "etambutol",
+"dci": "Etambutol",
+"grupo": 1,
+"cod": "1.1.12",
+"marcas": "genéricos",
+"apres": "comp. 400 mg",
+"ind": "Tuberculose (em associação).",
+"ea": "Neurite ótica (↓ acuidade visual e da visão das cores), dependente da dose.",
+"ci": "Neurite ótica prévia; incapacidade de reportar alterações visuais.",
+"prec": "Acuidade visual e visão das cores basais e mensais.",
+"intx": "",
+"int": [
+[
+"antiacido",
+"↓ absorção",
+1
+]
+],
+"pos": "15–20 mg/kg/dia.",
+"ir": "ClCr <30: 15–25 mg/kg 3 vezes/semana.",
+"ih": "Sem ajuste.",
+"ped": "15–25 mg/kg/dia.",
+"gr": "Pode ser usado.",
+"tags": ""
+},
+{
+"id": "itraconazol",
+"dci": "Itraconazol",
+"grupo": 1,
+"cod": "1.2",
+"marcas": "Sporanox e genéricos",
+"apres": "cáps. 100 mg; sol. oral 10 mg/mL",
+"ind": "Dermatofitias e onicomicoses, candidíase, pitiríase versicolor, aspergilose e micoses endémicas.",
+"ea": "Náuseas, cefaleias, hepatotoxicidade, insuficiência cardíaca, hipocaliemia, neuropatia.",
+"ci": "Insuficiência cardíaca; substratos do CYP3A4 com risco grave (sinvastatina, lovastatina, ticagrelor, colchicina na IR/IH, etc.); gravidez.",
+"prec": "Cápsulas com refeição; solução oral em jejum. Transaminases em tratamentos longos.",
+"intx": "",
+"int": [
+[
+"qt",
+"prolongamento do QT",
+2
+],
+[
+"ibp, antiacido",
+"↓ absorção das cápsulas",
+1
+]
+],
+"pos": "100–200 mg 1–2 vezes/dia.\nOnicomicose: 200 mg 12/12 h, 1 semana por mês (2 pulsos mãos, 3 pés).",
+"ir": "Sem ajuste (oral).",
+"ih": "Precaução.",
+"ped": "Uso limitado.",
+"gr": "Contraindicado.",
+"tags": "cyp3a4-forte, qt"
+},
+{
+"id": "nistatina",
+"dci": "Nistatina",
+"grupo": 1,
+"cod": "1.2",
+"marcas": "Micostatin",
+"apres": "susp. oral 100 000 UI/mL",
+"ind": "Candidíase oral e esofágica superficial; profilaxia em imunodeprimidos.",
+"ea": "Náuseas, diarreia com doses altas.",
+"ci": "Hipersensibilidade.",
+"prec": "Bochechar e engolir; manter 48 h após resolução.",
+"intx": "Sem interações clinicamente relevantes (absorção sistémica desprezável).",
+"int": [],
+"pos": "4–6 mL 4 vezes/dia, 7–14 dias.",
+"ir": "Sem ajuste.",
+"ih": "Sem ajuste.",
+"ped": "Lactentes: 1–2 mL 4 vezes/dia.",
+"gr": "Pode ser usada.",
+"tags": ""
+},
+{
+"id": "terbinafina",
+"dci": "Terbinafina",
+"grupo": 1,
+"cod": "1.2",
+"marcas": "Lamisil e genéricos",
+"apres": "comp. 250 mg; creme",
+"ind": "Onicomicoses por dermatófitos; tinea corporis, cruris e pedis extensas.",
+"ea": "Cefaleias, disgeusia, distúrbios GI, exantema; hepatotoxicidade; SSJ.",
+"ci": "Doença hepática crónica ou ativa.",
+"prec": "Transaminases basais. Suspender perante sintomas hepáticos.",
+"intx": "",
+"int": [
+[
+"isrs, betabloqueante",
+"↑ níveis (inibição do CYP2D6)",
+1
+],
+[
+"tamoxifeno",
+"↓ eficácia do tamoxifeno",
+2
+]
+],
+"pos": "250 mg/dia.\nOnicomicose: 6 semanas (mãos) a 12 semanas (pés).\nTinea: 2–4 semanas.",
+"ir": "ClCr <50: não recomendada.",
+"ih": "Contraindicada.",
+"ped": ">20 kg: 125–250 mg/dia por peso.",
+"gr": "Evitar.",
+"tags": ""
+},
+{
+"id": "aciclovir",
+"dci": "Aciclovir",
+"grupo": 1,
+"cod": "1.3.2",
+"marcas": "Zovirax e genéricos",
+"apres": "comp. 200, 400 e 800 mg; pó p/ sol. perfusão 250 mg; creme",
+"ind": "Herpes simplex (mucocutâneo, genital, encefalite), varicela e herpes zoster; profilaxia em imunodeprimidos.",
+"ea": "Náuseas, cefaleias; IV: nefrotoxicidade (cristalúria), flebite, neurotoxicidade (confusão, alucinações) na insuficiência renal.",
+"ci": "Hipersensibilidade a aciclovir ou valaciclovir.",
+"prec": "IV: hidratação adequada; usar peso ideal no obeso.",
+"intx": "",
+"int": [
+[
+"nefrotoxico",
+"↑ nefrotoxicidade",
+2
+]
+],
+"pos": "Herpes simplex: 400 mg 8/8 h (ou 200 mg 5 vezes/dia), 5–10 dias.\nZoster: 800 mg 5 vezes/dia, 7 dias.\nIV: 5–10 mg/kg 8/8 h; encefalite 10 mg/kg 8/8 h, 14–21 dias.",
+"ir": "IV: ClCr 25–50: 12/12 h; 10–25: 24/24 h; <10: metade da dose 24/24 h.",
+"ih": "Sem ajuste.",
+"ped": "Encefalite: 10–20 mg/kg IV 8/8 h conforme idade.",
+"gr": "Pode ser usado.",
+"tags": ""
+},
+{
+"id": "oseltamivir",
+"dci": "Oseltamivir",
+"grupo": 1,
+"cod": "1.3.2",
+"marcas": "Tamiflu e genéricos",
+"apres": "cáps. 30, 45 e 75 mg; pó p/ susp. oral",
+"ind": "Tratamento e profilaxia da gripe A e B.",
+"ea": "Náuseas, vómitos, cefaleias; alterações neuropsiquiátricas (sobretudo crianças).",
+"ci": "Hipersensibilidade.",
+"prec": "Iniciar até 48 h dos sintomas; em doentes graves ou hospitalizados, iniciar em qualquer momento.",
+"intx": "Sem interações clinicamente relevantes descritas. Evitar a vacina viva atenuada intranasal nas 2 semanas seguintes.",
+"int": [],
+"pos": "Tratamento: 75 mg 12/12 h, 5 dias.\nProfilaxia: 75 mg/dia, 10 dias.",
+"ir": "Tratamento: ClCr 31–60: 30 mg 12/12 h; 11–30: 30 mg/dia; ≤10: não recomendado.",
+"ih": "Sem ajuste.",
+"ped": "Tratamento por peso: ≤15 kg 30 mg; 15–23 kg 45 mg; 23–40 kg 60 mg; >40 kg 75 mg, 12/12 h.",
+"gr": "Pode ser usado.",
+"tags": ""
+},
+{
+"id": "albendazol",
+"dci": "Albendazol",
+"grupo": 1,
+"cod": "1.4.1",
+"marcas": "Zentel",
+"apres": "comp. 400 mg; susp. oral",
+"ind": "Ascaridíase, enterobíase, ancilostomíase, tricuríase, estrongiloidíase (alternativa); neurocisticercose; hidatidose.",
+"ea": "Dor abdominal, cefaleias; em tratamentos prolongados: ↑ transaminases, neutropenia, alopécia.",
+"ci": "Gravidez.",
+"prec": "Tratamentos prolongados: hemograma e transaminases. Com refeição gorda nas parasitoses tecidulares.",
+"intx": "",
+"int": [
+[
+"dexametasona",
+"↑ níveis de albendazol",
+1
+]
+],
+"pos": "Parasitoses intestinais: 400 mg dose única (enterobíase: repetir após 2 semanas).\nNeurocisticercose: 15 mg/kg/dia (máximo 800 mg) em 2 tomas, 8–30 dias.\nHidatidose: 400 mg 12/12 h, ciclos de 28 dias.",
+"ir": "Sem ajuste.",
+"ih": "Precaução.",
+"ped": "≥2 anos: 400 mg; 1–2 anos: 200 mg.",
+"gr": "Contraindicado.",
+"tags": ""
+},
+{
+"id": "mebendazol",
+"dci": "Mebendazol",
+"grupo": 1,
+"cod": "1.4.1",
+"marcas": "Pantelmin",
+"apres": "comp. 100 mg; susp. oral",
+"ind": "Enterobíase, ascaridíase, tricuríase, ancilostomíase.",
+"ea": "Dor abdominal, diarreia; raramente neutropenia e hepatite com doses altas.",
+"ci": "Hipersensibilidade.",
+"prec": "",
+"intx": "",
+"int": [
+[
+"metronidazol",
+"SSJ/NET descrita com a associação",
+2
+]
+],
+"pos": "Enterobíase: 100 mg dose única, repetir após 2–3 semanas.\nOutras: 100 mg 12/12 h, 3 dias.",
+"ir": "Sem ajuste.",
+"ih": "Precaução.",
+"ped": "≥2 anos: dose de adulto.",
+"gr": "Evitar no 1.º trimestre.",
+"tags": ""
+},
+{
+"id": "ivermectina",
+"dci": "Ivermectina",
+"grupo": 1,
+"cod": "1.4.1",
+"marcas": "comercialização a confirmar no Infomed",
+"apres": "comp. 3 mg",
+"ind": "Estrongiloidíase, sarna (incluindo crostosa, com tratamento tópico), oncocercose, larva migrans cutânea.",
+"ea": "Prurido e exantema (reação de Mazzotti na oncocercose), tonturas, náuseas; encefalopatia grave em doentes com microfilaremia elevada de Loa loa.",
+"ci": "Idade <15 kg; doentes de zonas endémicas de Loa loa sem pesquisa de microfilaremia.",
+"prec": "Tomar em jejum, com água.",
+"intx": "",
+"int": [
+[
+"varfarina",
+"possível ↑ INR",
+1
+]
+],
+"pos": "200 µg/kg dose única (estrongiloidíase: 1–2 dias; sarna: repetir após 7–14 dias).",
+"ir": "Sem ajuste.",
+"ih": "Precaução.",
+"ped": "≥15 kg: 200 µg/kg.",
+"gr": "Evitar.",
+"tags": ""
+},
+{
+"id": "hidroxicloroquina",
+"dci": "Hidroxicloroquina",
+"grupo": 1,
+"cod": "1.4.2",
+"marcas": "Plaquinol",
+"apres": "comp. 200 e 400 mg",
+"ind": "Lúpus eritematoso, artrite reumatoide, outras doenças autoimunes.",
+"ea": "Retinopatia (dependente da dose cumulativa), QT longo e cardiomiopatia, hipoglicemia, distúrbios GI, exantema, alterações neuropsiquiátricas.",
+"ci": "Maculopatia preexistente.",
+"prec": "Dose ≤5 mg/kg/dia (peso real). Exame oftalmológico basal e anual após 5 anos (antes, se fatores de risco).",
+"intx": "",
+"int": [
+[
+"qt",
+"prolongamento do QT",
+2
+],
+[
+"antidiabetico-hipo",
+"hipoglicemia",
+1
+],
+[
+"digoxina",
+"↑ digoxinemia",
+1
+]
+],
+"pos": "200–400 mg/dia (máximo 5 mg/kg/dia).",
+"ir": "Reduzir a dose; vigiar retinopatia.",
+"ih": "Precaução.",
+"ped": "≤5 mg/kg/dia.",
+"gr": "Pode ser mantida (lúpus).",
+"tags": "qt"
+},
+{
+"id": "artemeter-lumefantrina",
+"dci": "Artemeter + lumefantrina",
+"grupo": 1,
+"cod": "1.4.2",
+"marcas": "Riamet (disponibilidade a confirmar; pode exigir AUE)",
+"apres": "comp. 20/120 mg",
+"ind": "Malária não complicada por P. falciparum (incluindo importada).",
+"ea": "Cefaleias, tonturas, distúrbios GI, artralgias, QT longo.",
+"ci": "Malária grave; QT longo; associação com indutores fortes do CYP3A4.",
+"prec": "Tomar com refeição gorda ou leite. Repetir a dose se vomitar até 1 h.",
+"intx": "",
+"int": [
+[
+"qt",
+"prolongamento do QT",
+2
+],
+[
+"indutor-forte",
+"↓ eficácia: evitar",
+3
+]
+],
+"pos": "≥35 kg: 4 comp. às 0, 8, 24, 36, 48 e 60 h (6 doses).",
+"ir": "Sem ajuste.",
+"ih": "Precaução na doença grave.",
+"ped": "5–14 kg: 1 comp.; 15–24 kg: 2; 25–34 kg: 3 por dose, mesmo esquema.",
+"gr": "Evitar no 1.º trimestre se houver alternativa.",
+"tags": "qt"
+}
+]
