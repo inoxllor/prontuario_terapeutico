@@ -1,0 +1,66 @@
+[
+ {
+  "id": "oxigenio",
+  "dci": "Oxigénio medicinal",
+  "grupo": 20,
+  "cod": "20.4",
+  "marcas": "Vários fornecedores (gás medicinal comprimido e líquido; concentradores)",
+  "apres": "gás em garrafa; oxigénio líquido; concentradores",
+  "ind": "Hipoxemia aguda; intoxicação por monóxido de carbono; pneumotórax (absorção); cefaleia em salvas; oxigenoterapia de longa duração na insuficiência respiratória crónica (PaO₂ ≤55 mmHg ou ≤59 com cor pulmonale/policitemia); doença de descompressão.",
+  "ea": "Hipercapnia e acidose respiratória em doentes com retenção crónica de CO₂ (DPOC); toxicidade pulmonar (FiO₂ alta prolongada); secura das mucosas; risco de incêndio.",
+  "ci": "Fumar ou chamas próximas. Intoxicação por paraquat e bleomicina (relativo; agrava lesão pulmonar).",
+  "prec": "Titular para SpO₂ alvo 94–98% (88–92% em risco de hipercapnia). Evitar hiperóxia no EAM e AVC não hipoxémicos.",
+  "intx": "Bleomicina e amiodarona (↑ toxicidade pulmonar); paraquat.",
+  "int": [
+   [
+    "amiodarona",
+    "↑ toxicidade pulmonar (FiO₂ alta)",
+    1
+   ]
+  ],
+  "pos": "Titular débito/dispositivo ao alvo de SpO₂. Monóxido de carbono: FiO₂ 100% (máscara com reservatório 15 L/min) ou câmara hiperbárica conforme critérios. Cefaleia em salvas: 100% a 12–15 L/min durante 15–20 min.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Titular ao alvo de SpO₂.",
+  "gr": "Utilizável.",
+  "tags": "gas-medicinal",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "oxigenio-protoxido-azoto",
+  "dci": "Protóxido de azoto + oxigénio (50/50)",
+  "grupo": 20,
+  "cod": "20.4",
+  "marcas": "Entonox; Kalinox",
+  "apres": "gás medicinal em garrafa (mistura equimolar)",
+  "ind": "Analgesia de curta duração para procedimentos dolorosos (punções, pensos, reduções, sutura), trabalho de parto, transporte de doentes com dor.",
+  "ea": "Tonturas, náuseas, euforia, parestesias; com uso prolongado ou repetido: défice de vitamina B12 (neuropatia, mielopatia, anemia megaloblástica).",
+  "ci": "Pneumotórax, embolia gasosa, oclusão intestinal, cirurgia ocular recente com gás intraocular, traumatismo craniano com alteração da consciência, hipertensão intracraniana; défice de B12 não tratado.",
+  "prec": "Autoadministração com válvula a pedido. Ventilação da sala. Limitar exposição repetida (avaliar B12).",
+  "intx": "Sedativos e opioides (potenciação); metotrexato (↑ toxicidade, inativação da B12).",
+  "int": [
+   [
+    "opioide",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade (inativa vitamina B12)",
+    2
+   ]
+  ],
+  "pos": "Inalação autoadministrada iniciada 3 min antes do procedimento e mantida durante; duração máx. habitual 60 min contínuos.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Utilizável em crianças cooperantes (habitualmente ≥1 mês, conforme RCM).",
+  "gr": "Usado no trabalho de parto.",
+  "tags": "gas-medicinal, analgesico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]
