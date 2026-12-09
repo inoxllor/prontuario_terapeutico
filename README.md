@@ -28,7 +28,8 @@ Para tornar permanentes e partilhados os fármacos acrescentados na página: **D
 
 ```
 id, dci, grupo (1–20), sub, marcas, apres, ind, pos, ir, ih, ped, gr, ci, prec, ea,
-rcm (ligação ao RCM no Infomed), cod (código do subgrupo, opcional),
+rcm (ligação ao RCM no Infomed ou, nos medicamentos de AIM centralizada, ao RCM em português na EMA),
+cod (código do subgrupo; recomendado, todas as fichas base o têm),
 int: [["alvo(s)", "efeito", gravidade 1–3], ...], tags, fonte, notas
 ```
 
