@@ -1,0 +1,489 @@
+[
+ {
+  "id": "clotrimazol-vaginal",
+  "dci": "Clotrimazol (vaginal)",
+  "grupo": 7,
+  "cod": "7.1.2",
+  "marcas": "Gyno-Canesten; genéricos",
+  "apres": "comp. vaginal 100, 500 mg; creme vaginal 1%, 2%",
+  "ind": "Candidíase vulvovaginal.",
+  "ea": "Ardor, prurido, irritação local.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Pode danificar preservativos e diafragmas de látex. Recorrências (≥4/ano): investigar e considerar terapêutica de manutenção.",
+  "intx": "Tacrolímus (absorção vaginal mínima, interação teórica).",
+  "int": [],
+  "pos": "Comprimido 500 mg dose única ao deitar, ou 100 mg/dia durante 6–7 dias; creme 1×/dia 3–7 dias.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não aplicável.",
+  "gr": "Preferido na gravidez (7 dias; aplicar sem aplicador no final da gravidez).",
+  "tags": "antifungico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "metronidazol-vaginal",
+  "dci": "Metronidazol (vaginal)",
+  "grupo": 7,
+  "cod": "7.1.2",
+  "marcas": "Flagyl óvulos; genéricos",
+  "apres": "óvulos 500 mg; gel vaginal 0,75%",
+  "ind": "Vaginose bacteriana; tricomoníase (associada a terapêutica oral).",
+  "ea": "Irritação local, candidíase vaginal secundária, sabor metálico.",
+  "ci": "Hipersensibilidade aos nitroimidazóis.",
+  "prec": "Evitar álcool (efeito antabuse possível, embora menor que oral). Na tricomoníase é necessária terapêutica oral e do parceiro.",
+  "intx": "Varfarina (↑ INR, menor que oral); álcool.",
+  "int": [
+   [
+    "varfarina",
+    "↑ INR",
+    1
+   ]
+  ],
+  "pos": "Óvulo 500 mg ao deitar durante 7–10 dias; gel 5 g ao deitar durante 5 dias.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não aplicável.",
+  "gr": "Utilizável no 2.º e 3.º trimestres.",
+  "tags": "nitroimidazol",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "estriol-vaginal",
+  "dci": "Estriol (vaginal)",
+  "grupo": 7,
+  "cod": "7.1.1",
+  "marcas": "Ovestin; Blissel",
+  "apres": "creme vaginal 1 mg/g; gel vaginal 50 µg/g; óvulos 0,5 mg",
+  "ind": "Atrofia vulvovaginal da pós-menopausa (síndrome geniturinário); prevenção de infeções urinárias recorrentes em mulheres pós-menopáusicas (off-label).",
+  "ea": "Irritação e prurido local, mastalgia, corrimento; hemorragia vaginal.",
+  "ci": "Hemorragia vaginal não diagnosticada; neoplasias dependentes de estrogénios (relativo; discutir com oncologia); TEV ativo; hiperplasia endometrial não tratada.",
+  "prec": "Absorção sistémica mínima com as doses baixas. Investigar qualquer hemorragia pós-menopáusica.",
+  "intx": "Sem interações relevantes nas doses vaginais.",
+  "int": [],
+  "pos": "1 aplicação diária durante 2–3 semanas, depois 2×/semana (manutenção).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "estrogenio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "metilergometrina",
+  "dci": "Metilergometrina",
+  "grupo": 7,
+  "cod": "7.2.1",
+  "marcas": "Methergin",
+  "apres": "sol. inj. 0,2 mg/mL; comp. 0,125 mg",
+  "ind": "Hemorragia pós-parto por atonia uterina; subinvolução uterina.",
+  "ea": "Hipertensão, cefaleia, náuseas, vómitos; vasospasmo coronário e periférico; convulsões.",
+  "ci": "Hipertensão, pré-eclâmpsia/eclâmpsia; doença vascular oclusiva; sépsis; IH ou IR graves; indução do trabalho de parto ou antes da expulsão placentária.",
+  "prec": "Vigiar PA. Não usar IV em bólus rápido.",
+  "intx": "Inibidores potentes do CYP3A4 (macrólidos, inibidores da protease, azóis): ergotismo; triptanos; vasoconstritores.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "ergotismo, isquemia grave",
+    3
+   ],
+   [
+    "triptano",
+    "vasospasmo",
+    3
+   ],
+   [
+    "macrolido",
+    "ergotismo",
+    3
+   ]
+  ],
+  "pos": "0,2 mg IM (ou IV lento em ≥60 s); repetir cada 2–4 h se necessário (máx. 5 doses). Oral: 0,125–0,25 mg 3×/dia até 7 dias.",
+  "ir": "Contraindicado em IR grave.",
+  "ih": "Contraindicado em IH grave.",
+  "ped": "Não aplicável.",
+  "gr": "Indicação pós-parto; contraindicado na gravidez.",
+  "tags": "ocitocico, ergotamina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tansulosina",
+  "dci": "Tansulosina",
+  "grupo": 7,
+  "cod": "7.4.2.1",
+  "marcas": "Omnic; genéricos; Combodart (com dutasterida)",
+  "apres": "cáps. LP 0,4 mg; comp. LP 0,4 mg",
+  "ind": "Sintomas do trato urinário inferior por hiperplasia benigna da próstata; off-label: expulsão de cálculos ureterais distais (5–10 mm).",
+  "ea": "Tonturas, ejaculação retrógrada ou anejaculação, hipotensão ortostática, rinite; síndrome da íris flácida intraoperatória.",
+  "ci": "Hipotensão ortostática prévia; IH grave.",
+  "prec": "Informar oftalmologista antes de cirurgia de cataratas. Iniciar com precaução em doentes sob anti-hipertensores.",
+  "intx": "Inibidores potentes do CYP3A4 (↑ níveis); inibidores da PDE5 e anti-hipertensores (hipotensão).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis de tansulosina",
+    2
+   ],
+   [
+    "inibidor-pde5",
+    "hipotensão",
+    2
+   ],
+   [
+    "bloqueador-alfa",
+    "hipotensão (não associar)",
+    2
+   ]
+  ],
+  "pos": "0,4 mg 1×/dia após a mesma refeição.",
+  "ir": "ClCr <10: precaução.",
+  "ih": "Contraindicada em IH grave.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "bloqueador-alfa",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "silodosina",
+  "dci": "Silodosina",
+  "grupo": 7,
+  "cod": "7.4.2.1",
+  "marcas": "Urorec; Silodyx",
+  "apres": "cáps. 4, 8 mg",
+  "ind": "Sintomas do trato urinário inferior por hiperplasia benigna da próstata.",
+  "ea": "Anejaculação/ejaculação retrógrada (muito frequente), tonturas, hipotensão ortostática, congestão nasal; síndrome da íris flácida.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Como tansulosina. IR e IH graves: não recomendada.",
+  "intx": "Inibidores potentes do CYP3A4 (não recomendado); PDE5; anti-hipertensores.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis (não recomendado)",
+    3
+   ],
+   [
+    "inibidor-pde5",
+    "hipotensão",
+    2
+   ],
+   [
+    "bloqueador-alfa",
+    "hipotensão",
+    2
+   ]
+  ],
+  "pos": "8 mg 1×/dia com uma refeição.",
+  "ir": "ClCr 30–50: iniciar 4 mg/dia; <30: não recomendada.",
+  "ih": "Grave: não recomendada.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "bloqueador-alfa",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "alfuzosina",
+  "dci": "Alfuzosina",
+  "grupo": 7,
+  "cod": "7.4.2.1",
+  "marcas": "Benestan; Benestan OD; genéricos",
+  "apres": "comp. LP 10 mg",
+  "ind": "Sintomas da hiperplasia benigna da próstata; retenção urinária aguda (adjuvante para remoção de algália).",
+  "ea": "Tonturas, hipotensão ortostática, cefaleia, astenia; síndrome da íris flácida.",
+  "ci": "Hipotensão ortostática; IH; associação com outros bloqueadores alfa ou inibidores potentes do CYP3A4.",
+  "prec": "Prolongamento do QT (precaução).",
+  "intx": "Inibidores potentes do CYP3A4 (contraindicados); anti-hipertensores; PDE5.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis (contraindicado)",
+    3
+   ],
+   [
+    "inibidor-pde5",
+    "hipotensão",
+    2
+   ],
+   [
+    "bloqueador-alfa",
+    "hipotensão",
+    2
+   ]
+  ],
+  "pos": "10 mg 1×/dia após a refeição da noite.",
+  "ir": "ClCr <30: não recomendada (LP).",
+  "ih": "Contraindicada.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "bloqueador-alfa",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "finasterida",
+  "dci": "Finasterida",
+  "grupo": 7,
+  "cod": "7.4.2.1",
+  "marcas": "Proscar; Propecia (1 mg, alopecia); genéricos",
+  "apres": "comp. 5 mg; comp. 1 mg",
+  "ind": "Hiperplasia benigna da próstata com próstata aumentada (5 mg); alopecia androgenética masculina (1 mg).",
+  "ea": "Diminuição da libido, disfunção erétil, perturbação da ejaculação, ginecomastia; alterações do humor e depressão (incluindo ideação suicida); efeitos sexuais persistentes após suspensão (raros).",
+  "ci": "Mulheres e crianças.",
+  "prec": "Reduz o PSA cerca de 50% (duplicar o valor para interpretação). Mulheres grávidas não devem manipular comprimidos partidos.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "HBP: 5 mg 1×/dia (benefício em 6–12 meses). Alopecia: 1 mg/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "Contraindicada.",
+  "gr": "Contraindicada (feminização de feto masculino).",
+  "tags": "inibidor-5-alfa-redutase",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "dutasterida",
+  "dci": "Dutasterida",
+  "grupo": 7,
+  "cod": "7.4.2.1",
+  "marcas": "Avodart; Combodart/Duodart (com tansulosina); genéricos",
+  "apres": "cáps. 0,5 mg",
+  "ind": "Hiperplasia benigna da próstata moderada a grave (redução do risco de retenção e cirurgia).",
+  "ea": "Disfunção erétil, diminuição da libido, perturbações da ejaculação, ginecomastia; depressão.",
+  "ci": "Mulheres, crianças; IH grave.",
+  "prec": "Reduz PSA ~50% após 6 meses. Não doar sangue até 6 meses após última dose. Mulheres não devem manipular cápsulas danificadas.",
+  "intx": "Inibidores potentes do CYP3A4 (↑ níveis).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis",
+    1
+   ]
+  ],
+  "pos": "0,5 mg 1×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução; contraindicada em IH grave.",
+  "ped": "Contraindicada.",
+  "gr": "Contraindicada.",
+  "tags": "inibidor-5-alfa-redutase",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "solifenacina",
+  "dci": "Solifenacina",
+  "grupo": 7,
+  "cod": "7.4.2.2",
+  "marcas": "Vesicare; genéricos",
+  "apres": "comp. 5, 10 mg",
+  "ind": "Bexiga hiperativa (urgência, frequência, incontinência de urgência).",
+  "ea": "Boca seca (muito frequente), obstipação, visão turva, dispepsia; retenção urinária; confusão em idosos; prolongamento do QT.",
+  "ci": "Retenção urinária; doença GI grave (incluindo megacólon tóxico); miastenia gravis; glaucoma de ângulo fechado; hemodiálise; IH grave; IR grave ou IH moderada com inibidores potentes do CYP3A4.",
+  "prec": "Carga anticolinérgica em idosos (risco cognitivo). Excluir infeção urinária e resíduo pós-miccional elevado.",
+  "intx": "Inibidores potentes do CYP3A4 (máx. 5 mg); outros anticolinérgicos.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis (máx. 5 mg)",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "5 mg 1×/dia; aumentar a 10 mg se necessário.",
+  "ir": "ClCr <30: máx. 5 mg/dia.",
+  "ih": "Moderada: máx. 5 mg/dia; grave: contraindicada.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar.",
+  "tags": "anticolinergico, antimuscarinico-urinario",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "oxibutinina",
+  "dci": "Oxibutinina",
+  "grupo": 7,
+  "cod": "7.4.2.2",
+  "marcas": "Ditropan; Kentera (transdérmico)",
+  "apres": "comp. 5 mg; sistema transdérmico 3,9 mg/24 h",
+  "ind": "Bexiga hiperativa; enurese noturna e bexiga neurogénica em crianças ≥5 anos; hiperidrose (off-label).",
+  "ea": "Efeitos anticolinérgicos marcados (boca seca, obstipação, visão turva, retenção urinária); confusão e declínio cognitivo em idosos (evitar); prurido local (transdérmico).",
+  "ci": "Glaucoma de ângulo fechado; obstrução GI ou urinária; miastenia gravis; colite ulcerosa grave; megacólon.",
+  "prec": "Evitar em idosos (critérios de Beers). Transdérmico com menos efeitos sistémicos.",
+  "intx": "Outros anticolinérgicos; inibidores do CYP3A4; anticolinesterásicos (antagonismo).",
+  "int": [
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ],
+   [
+    "anticolinesterasico",
+    "antagonismo",
+    2
+   ]
+  ],
+  "pos": "2,5–5 mg 2–3×/dia (máx. 5 mg 4×/dia); idosos 2,5 mg 2×/dia. Transdérmico: 1 sistema 2×/semana.",
+  "ir": "Precaução.",
+  "ih": "Precaução.",
+  "ped": "≥5 anos: 2,5–5 mg 2–3×/dia.",
+  "gr": "Evitar.",
+  "tags": "anticolinergico, antimuscarinico-urinario",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "mirabegrom",
+  "dci": "Mirabegrom",
+  "grupo": 7,
+  "cod": "7.4.2.2",
+  "marcas": "Betmiga",
+  "apres": "comp. LP 25, 50 mg",
+  "ind": "Bexiga hiperativa (urgência, frequência, incontinência de urgência).",
+  "ea": "Taquicardia, infeção urinária, cefaleia, hipertensão; retenção urinária (rara).",
+  "ci": "Hipertensão grave não controlada (≥180/110 mmHg).",
+  "prec": "Vigiar PA. Sem carga anticolinérgica (alternativa em idosos). Inibidor moderado do CYP2D6.",
+  "intx": "Aumenta níveis de digoxina, metoprolol, desipramina (CYP2D6); flecainida, propafenona.",
+  "int": [
+   [
+    "digoxina",
+    "↑ níveis de digoxina",
+    2
+   ],
+   [
+    "metoprolol",
+    "↑ níveis de metoprolol",
+    1
+   ],
+   [
+    "flecainida",
+    "↑ níveis",
+    2
+   ]
+  ],
+  "pos": "50 mg 1×/dia (25 mg se IR ou IH moderadas).",
+  "ir": "ClCr 30–89: 50 mg; 15–29: 25 mg; <15 ou diálise: não recomendado.",
+  "ih": "Ligeira: 50 mg; moderada: 25 mg; grave: não recomendado.",
+  "ped": "Bexiga neurogénica (≥3 anos): formulação pediátrica.",
+  "gr": "Não recomendado.",
+  "tags": "agonista-beta3",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "sildenafil",
+  "dci": "Sildenafil",
+  "grupo": 7,
+  "cod": "7.4.3",
+  "marcas": "Viagra; Revatio (HAP); genéricos",
+  "apres": "comp. 25, 50, 100 mg; comp. 20 mg (hipertensão arterial pulmonar)",
+  "ind": "Disfunção erétil; hipertensão arterial pulmonar (20 mg); off-label: prevenção do edema pulmonar de altitude.",
+  "ea": "Cefaleia, rubor, dispepsia, congestão nasal, alterações visuais (cianopsia), tonturas; hipotensão; priapismo; neuropatia ótica isquémica (rara); perda súbita de audição.",
+  "ci": "Nitratos ou dadores de NO (qualquer forma) e riociguat; EAM ou AVC recentes (<6 meses); hipotensão (<90/50); IH grave; neuropatia ótica isquémica anterior não arterítica prévia.",
+  "prec": "Avaliar risco cardiovascular da atividade sexual. Bloqueadores alfa: iniciar com dose baixa.",
+  "intx": "Nitratos (contraindicado); inibidores potentes do CYP3A4 (ritonavir: não associar; outros: 25 mg); bloqueadores alfa (hipotensão).",
+  "int": [
+   [
+    "nitrato",
+    "hipotensão grave (contraindicado)",
+    3
+   ],
+   [
+    "riociguat",
+    "hipotensão (contraindicado)",
+    3
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis (dose 25 mg)",
+    2
+   ],
+   [
+    "bloqueador-alfa",
+    "hipotensão ortostática",
+    2
+   ]
+  ],
+  "pos": "Disfunção erétil: 50 mg 1 h antes (25–100 mg), máx. 1×/dia.\nHAP: 20 mg 3×/dia.\nEdema pulmonar de altitude (off-label): 50 mg cada 8 h.",
+  "ir": "ClCr <30: iniciar 25 mg.",
+  "ih": "Iniciar 25 mg; contraindicado em IH grave.",
+  "ped": "HAP ≥1 ano: 10–20 mg 3×/dia (por peso).",
+  "gr": "Não aplicável (DE); HAP: uso especializado.",
+  "tags": "inibidor-pde5, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tadalafil",
+  "dci": "Tadalafil",
+  "grupo": 7,
+  "cod": "7.4.3",
+  "marcas": "Cialis; Adcirca (HAP); genéricos",
+  "apres": "comp. 2,5, 5, 10, 20 mg; comp. 20 mg (HAP)",
+  "ind": "Disfunção erétil; sintomas de hiperplasia benigna da próstata (5 mg diário); hipertensão arterial pulmonar (40 mg/dia).",
+  "ea": "Cefaleia, dispepsia, mialgias e lombalgia, rubor, congestão nasal; hipotensão; priapismo.",
+  "ci": "Nitratos e riociguat; EAM <90 dias; angina instável; IC classe ≥II nos 6 meses anteriores; hipotensão; AVC <6 meses; neuropatia ótica isquémica prévia.",
+  "prec": "Semivida longa (~17,5 h): nitratos só 48 h após última dose.",
+  "intx": "Nitratos (contraindicado); inibidores potentes do CYP3A4 (máx. 10 mg/72 h); bloqueadores alfa.",
+  "int": [
+   [
+    "nitrato",
+    "hipotensão grave (contraindicado; 48 h)",
+    3
+   ],
+   [
+    "riociguat",
+    "hipotensão (contraindicado)",
+    3
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis (máx. 10 mg)",
+    2
+   ],
+   [
+    "bloqueador-alfa",
+    "hipotensão",
+    2
+   ]
+  ],
+  "pos": "Disfunção erétil: 10–20 mg pelo menos 30 min antes (máx. 1×/dia), ou 2,5–5 mg diário.\nHBP: 5 mg/dia.\nHAP: 40 mg/dia.",
+  "ir": "ClCr 30–50: máx. 10 mg (DE a pedido), iniciar 5 mg; <30: máx. 5 mg; uso diário não recomendado.",
+  "ih": "Máx. 10 mg; grave: não recomendado.",
+  "ped": "HAP ≥6 meses: uso especializado.",
+  "gr": "Não aplicável (DE).",
+  "tags": "inibidor-pde5",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "citrato-de-potassio",
+  "dci": "Citrato de potássio",
+  "grupo": 7,
+  "cod": "7.4.1",
+  "marcas": "Acalka; Uralyt-U (confirmar)",
+  "apres": "comp. LP 1080 mg (10 mEq)",
+  "ind": "Prevenção da litíase renal (hipocitratúria, cálculos de ácido úrico e cistina, acidose tubular renal distal).",
+  "ea": "Dor abdominal, náuseas, diarreia; hipercaliemia.",
+  "ci": "Hipercaliemia; IR grave; ulceração GI ativa; atraso do esvaziamento gástrico; infeções urinárias com cálculos de estruvite.",
+  "prec": "Vigiar potássio, sobretudo com IECA, ARA ou poupadores de K⁺. Alvo de pH urinário 6–7.",
+  "intx": "IECA, ARA, poupadores de K⁺, AINE, trimetoprim: hipercaliemia.",
+  "int": [
+   [
+    "ieca",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "ara",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "k-poupador",
+    "hipercaliemia",
+    3
+   ]
+  ],
+  "pos": "30–60 mEq/dia em 2–3 tomas às refeições, ajustar pelo citrato urinário e pH.",
+  "ir": "Contraindicado em IR grave; precaução em moderada.",
+  "ih": "Sem ajuste.",
+  "ped": "Uso especializado.",
+  "gr": "Usar só se necessário.",
+  "tags": "potassio, alcalinizante-urinario",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]
