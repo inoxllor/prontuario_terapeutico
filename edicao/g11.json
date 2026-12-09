@@ -1,0 +1,180 @@
+[
+ {
+  "id": "cloreto-de-potassio-oral",
+  "dci": "Cloreto de potássio (oral)",
+  "grupo": 11,
+  "cod": "11.3.2.3",
+  "marcas": "Kalium Durules (confirmar); Kaleorid (confirmar); genéricos",
+  "apres": "comp. LP 600 mg (8 mEq), 750 mg (10 mEq), 1 g (13,4 mEq)",
+  "ind": "Prevenção e tratamento da hipocaliemia (diuréticos, perdas GI, corticoides).",
+  "ea": "Náuseas, vómitos, dor abdominal, diarreia; úlcera ou estenose esofágica e intestinal (formas sólidas); hipercaliemia.",
+  "ci": "Hipercaliemia; IR grave; doença de Addison não tratada; obstrução GI ou atraso do trânsito esofágico.",
+  "prec": "Engolir inteiro com bastante água, de pé, durante a refeição. Vigiar potássio, sobretudo com IECA/ARA, poupadores de K⁺ ou IR. Corrigir hipomagnesiemia.",
+  "intx": "IECA, ARA, poupadores de K⁺, trimetoprim, AINE, heparina: hipercaliemia. Anticolinérgicos: lesão esofágica (atraso do trânsito).",
+  "int": [
+   [
+    "k-poupador",
+    "hipercaliemia",
+    3
+   ],
+   [
+    "ieca",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "ara",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "trimetoprim",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "anticolinergico",
+    "lesão GI por atraso do trânsito",
+    1
+   ]
+  ],
+  "pos": "Prevenção: 20–40 mEq/dia. Tratamento: 40–100 mEq/dia em 2–4 tomas (≤20–25 mEq por toma), ajustando ao potássio sérico.",
+  "ir": "Evitar ou usar com vigilância apertada; contraindicado em IR grave.",
+  "ih": "Sem ajuste.",
+  "ped": "1–3 mEq/kg/dia em tomas divididas.",
+  "gr": "Utilizável.",
+  "tags": "potassio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "carbonato-de-calcio",
+  "dci": "Carbonato de cálcio",
+  "grupo": 11,
+  "cod": "11.3.2.1.1",
+  "marcas": "Calcitab; associações com colecalciferol (Calcitab D, Ideos, Osteocare); genéricos",
+  "apres": "comp. 500 mg, 1000 mg, 1250 mg (500 mg de cálcio elementar); comp. mastigáveis/efervescentes com vitamina D",
+  "ind": "Suplemento de cálcio (dieta insuficiente, osteoporose, gravidez); quelante de fósforo na DRC; antiácido.",
+  "ea": "Obstipação, flatulência; hipercalcemia e síndrome leite-álcali (doses altas com IR); litíase.",
+  "ci": "Hipercalcemia; hipercalciúria grave; litíase cálcica; imobilização prolongada com hipercalciúria.",
+  "prec": "Absorção melhor com as refeições (carbonato precisa de ácido). Preferir cálcio da dieta; suplemento só para completar 1000–1200 mg/dia.",
+  "intx": "Reduz absorção de levotiroxina, quinolonas, tetraciclinas, bifosfonatos, ferro, dolutegravir (separar 2–4 h). Tiazidas (hipercalcemia). Digoxina.",
+  "int": [
+   [
+    "levotiroxina",
+    "↓ absorção de levotiroxina (separar 4 h)",
+    2
+   ],
+   [
+    "quinolona",
+    "↓ absorção da quinolona",
+    2
+   ],
+   [
+    "tetraciclina",
+    "↓ absorção",
+    2
+   ],
+   [
+    "bifosfonato",
+    "↓ absorção do bifosfonato",
+    2
+   ],
+   [
+    "diuretico-tiazida",
+    "hipercalcemia",
+    1
+   ]
+  ],
+  "pos": "Suplemento: 500–1000 mg/dia de cálcio elementar em 1–2 tomas às refeições.\nQuelante de fósforo: 1–2 comprimidos com cada refeição (máx. 1500 mg/dia de cálcio elementar).",
+  "ir": "Vigiar cálcio e fósforo; risco de hipercalcemia.",
+  "ih": "Sem ajuste.",
+  "ped": "Conforme necessidades diárias.",
+  "gr": "Utilizável (prevenção de pré-eclâmpsia em dietas pobres em cálcio).",
+  "tags": "calcio, catioes",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "magnesio-oral",
+  "dci": "Magnésio (oral; pidolato, aspartato, cloreto)",
+  "grupo": 11,
+  "cod": "11.3.2.1.2",
+  "marcas": "Mag 2; Magnesona (confirmar); genéricos",
+  "apres": "sol. oral pidolato de magnésio 1,5 g (≈130 mg Mg); comp. e saquetas várias",
+  "ind": "Hipomagnesiemia ligeira ou défice crónico (IBP, diuréticos, má absorção, alcoolismo); cãibras (eficácia limitada).",
+  "ea": "Diarreia (dose-dependente), dor abdominal; hipermagnesiemia na IR.",
+  "ci": "IR grave (ClCr <30).",
+  "prec": "Hipomagnesiemia grave ou sintomática: via IV. Corrigir Mg antes de repor K⁺ e Ca²⁺ refratários.",
+  "intx": "Reduz absorção de quinolonas, tetraciclinas, bifosfonatos, levotiroxina (separar 2–4 h).",
+  "int": [
+   [
+    "quinolona",
+    "↓ absorção da quinolona",
+    2
+   ],
+   [
+    "tetraciclina",
+    "↓ absorção",
+    2
+   ],
+   [
+    "bifosfonato",
+    "↓ absorção",
+    2
+   ],
+   [
+    "levotiroxina",
+    "↓ absorção",
+    1
+   ]
+  ],
+  "pos": "300–600 mg/dia de magnésio elementar em 2–3 tomas (conforme sal).",
+  "ir": "ClCr <30: contraindicado.",
+  "ih": "Sem ajuste.",
+  "ped": "5–10 mg/kg/dia de Mg elementar.",
+  "gr": "Utilizável.",
+  "tags": "magnesio, catioes",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tiamina",
+  "dci": "Tiamina",
+  "grupo": 11,
+  "cod": "11.3.1.2",
+  "marcas": "Benerva; vitamina B1 (vários)",
+  "apres": "comp. 100, 300 mg; sol. inj. 100 mg/mL (disponibilidade variável)",
+  "ind": "Prevenção e tratamento da encefalopatia de Wernicke (alcoolismo, desnutrição, hiperemese, pós-cirurgia bariátrica); beribéri; prevenção da síndrome de realimentação.",
+  "ea": "Raros; reações anafilactoides com via IV (muito raras).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Em doentes de risco administrar tiamina antes ou com a glicose (a glicose pode precipitar Wernicke).",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "Wernicke suspeito/confirmado: 500 mg IV 3×/dia durante 2–3 dias, depois 250 mg/dia IV 3–5 dias, depois oral.\nPrevenção em alcoólicos de risco: 100–300 mg/dia IV/IM, depois 100–300 mg/dia oral.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Défice: 10–25 mg/dia IV/IM (uso especializado).",
+  "gr": "Utilizável (hiperemese gravídica).",
+  "tags": "vitamina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "sais-de-rehidratacao-oral",
+  "dci": "Sais de reidratação oral",
+  "grupo": 11,
+  "cod": "11.3.2.4",
+  "marcas": "Dioralyte; Miltina Electrolit (confirmar); SRO OMS",
+  "apres": "saquetas para reconstituir (osmolaridade reduzida, ~245 mOsm/L)",
+  "ind": "Prevenção e tratamento da desidratação por diarreia aguda e vómitos (crianças e adultos, incluindo diarreia do viajante).",
+  "ea": "Vómitos se ingestão rápida; hipernatremia se mal preparado.",
+  "ci": "Obstrução intestinal, íleo; desidratação grave com choque (via IV); vómitos incoercíveis.",
+  "prec": "Reconstituir com o volume exato de água (fervida/potável). Não adicionar açúcar.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "Adultos: 200–400 mL após cada dejeção líquida; desidratação ligeira a moderada: 50–100 mL/kg em 4 h.",
+  "ir": "Precaução em IR grave (potássio).",
+  "ih": "Sem ajuste.",
+  "ped": "Desidratação ligeira a moderada: 50–100 mL/kg em 3–4 h; após cada dejeção: 10 mL/kg.",
+  "gr": "Utilizável.",
+  "tags": "medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]
