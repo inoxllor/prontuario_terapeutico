@@ -40,6 +40,7 @@ a{color:var(--acc)}
 .srch{flex:1 1 340px;max-width:560px;position:relative}
 .srch input{background:#fff;color:#141b2b;border:0;font-size:17px;padding:14px 16px 14px 44px}
 .srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none}
+.thm{background:transparent;color:#fff;border-color:#3a4458;font-size:14px;min-height:40px;order:3}
 .tabs{display:flex;gap:4px;max-width:1240px;margin:18px auto 0;overflow-x:auto}
 .tabs a{flex:none;color:#cfd6e3;text-decoration:none;padding:12px 16px;border-radius:8px 8px 0 0;font-weight:500;min-height:44px}
 .tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
@@ -51,6 +52,7 @@ a{color:var(--acc)}
       <h1>Prontuário <span>Clínico</span></h1>
       <p>Formulário de medicamentos do mercado português — consulta, interações e edição</p>
     </div>
+    <button id="thm" class="thm" type="button" aria-label="Mudar tema">◐ Automático</button>
     <label class="srch" aria-label="Pesquisar">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6476" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg>
       <input id="q" type="search" placeholder="DCI, nome comercial, grupo ou indicação…" autocomplete="off">
@@ -110,6 +112,10 @@ a{color:var(--acc)}
 .sev{font-size:12px;font-weight:600;border-radius:99px;padding:2px 10px;white-space:nowrap;align-self:start}
 .s3{background:var(--g2);color:var(--acc)}.s2{background:var(--g1)}.s1{background:var(--soft);color:var(--mut)}
 .pp{color:var(--mut);font-style:italic}.psub{margin:8px 0 0;white-space:pre-line}
+.calc{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:4px 16px 12px}.calc summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center;color:var(--acc)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 14px;margin:6px 0 12px}.cg label{font-size:13px;font-weight:600}.cg small{font-weight:400;color:var(--mut)}.cg .ck{grid-column:1/-1;display:flex;gap:8px;align-items:center;font-weight:400}.cg .ck input{width:20px;height:20px}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.big div{background:var(--soft);border-radius:10px;padding:12px 14px}.big span{display:block;font-size:13px;color:var(--mut)}.big b{display:block;font:700 clamp(30px,5vw,40px)/1.1 "IBM Plex Sans Condensed",sans-serif}.big small{font-size:13px;color:var(--mut)}
+.hl{background:var(--g1);border-radius:4px;padding:1px 4px;font-weight:600}
 .meta{font-size:13px;color:var(--mut);margin-top:18px}
 @media(max-width:600px){.sec{grid-template-columns:1fr;gap:4px}}
 </style>
@@ -282,7 +288,7 @@ function renderList(){
 function cmpc(a,b){const x=(a||"99").split(".").map(Number),y=(b||"99").split(".").map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]??-1)-(y[i]??-1);if(d)return d}return 0}
 function core(t,v){return `<div class="sec"><h3>${t}</h3><div>${v?esc(v):`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`}</div></div>`}
 function sec(t,v){return v?`<div class="sec"><h3>${t}</h3><div>${esc(v)}</div></div>`:""}
-function renderMono(id){const d=M[id];if(!d){renderList();return}const ints=(d.int||[]).map(i=>`<div class="it"><span class="sev s${i[2]}">${SEV[i[2]]||""}</span><span><b>${esc(lab(i[0]))}</b> — ${esc(i[1])}</span></div>`).join("");const fnm="https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/"+encodeURIComponent(d.dci.split(/[ (+]/)[0]);$("#main").innerHTML=`<article class="mono"><button class="back" id="back">← Voltar à lista</button><div class="grp"><span class="num" style="color:var(--acc)">${d.grupo}</span> ${esc(G[d.grupo]||"")}${(()=>{const c=codeOf(d);return c?` › <span class="num" style="color:var(--acc)">${c}</span> ${esc(PT.subs[c])}`:(d.sub?" › "+esc(d.sub):"")})()}</div><h2>${esc(d.dci)}</h2><p class="brand">${esc(d.marcas||"")}${d.apres?"<br>"+esc(d.apres):""}</p><div class="acts">${/^https:\/\//.test(d.rcm||"")?`<a href="${esc(d.rcm)}">RCM deste medicamento ↗</a>`:""}<a href="https://extranet.infarmed.pt/INFOMED-fo/">Pesquisar no Infomed ↗</a><button id="cpd">Copiar DCI</button><a href="${fnm}">Formulário Nacional ↗</a><button id="toix">Juntar às interações</button><button id="ed">Editar</button>${d._user?`<button id="del">${d._base?"Repor versão base":"Remover"}</button>`:""}</div>${core("Indicações",d.ind)}${core("Reações adversas",d.ea)}${core("Contraindicações e precauções",[d.ci,d.prec&&("Precauções: "+d.prec)].filter(Boolean).join("\n\n"))}<div class="sec"><h3>Interações</h3><div style="white-space:normal">${d.intx?`<p style="margin:0 0 10px;white-space:pre-line">${esc(d.intx)}</p>`:""}${ints}${!ints&&!d.intx?`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`:""}</div></div><div class="sec"><h3>Posologia</h3><div>${d.pos?`<div class="pos">${esc(d.pos)}</div>`:`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`}${[["Insuficiência renal",d.ir],["Insuficiência hepática",d.ih],["Crianças",d.ped]].filter(x=>x[1]).map(x=>`<p class="psub"><b>${x[0]}:</b> ${esc(x[1])}</p>`).join("")}</div></div>${sec("Gravidez e aleitamento",d.gr)}${sec("Notas",d.notas)}<p class="meta">${d._user?"Versão do utilizador"+(d.fonte?" · Fonte: "+esc(d.fonte):"")+(d.atualizado?" · atualizado em "+esc(d.atualizado):""):"Edição base (sem fonte oficial) — confirmar no RCM em vigor antes de prescrever."}</p></article>`;window.scrollTo({top:0})}
+function renderMono(id){const d=M[id];if(!d){renderList();return}const ints=(d.int||[]).map(i=>`<div class="it"><span class="sev s${i[2]}">${SEV[i[2]]||""}</span><span><b>${esc(lab(i[0]))}</b> — ${esc(i[1])}</span></div>`).join("");const fnm="https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/"+encodeURIComponent(d.dci.split(/[ (+]/)[0]);$("#main").innerHTML=`<article class="mono"><button class="back" id="back">← Voltar à lista</button><div class="grp"><span class="num" style="color:var(--acc)">${d.grupo}</span> ${esc(G[d.grupo]||"")}${(()=>{const c=codeOf(d);return c?` › <span class="num" style="color:var(--acc)">${c}</span> ${esc(PT.subs[c])}`:(d.sub?" › "+esc(d.sub):"")})()}</div><h2>${esc(d.dci)}</h2><p class="brand">${esc(d.marcas||"")}${d.apres?"<br>"+esc(d.apres):""}</p><div class="acts">${/^https:\/\//.test(d.rcm||"")?`<a href="${esc(d.rcm)}">RCM deste medicamento ↗</a>`:""}<a href="https://extranet.infarmed.pt/INFOMED-fo/">Pesquisar no Infomed ↗</a><button id="cpd">Copiar DCI</button><a href="${fnm}">Formulário Nacional ↗</a><button id="toix">Juntar às interações</button><button id="ed">Editar</button>${d._user?`<button id="del">${d._base?"Repor versão base":"Remover"}</button>`:""}</div>${core("Indicações",d.ind)}${core("Reações adversas",d.ea)}${core("Contraindicações e precauções",[d.ci,d.prec&&("Precauções: "+d.prec)].filter(Boolean).join("\n\n"))}<div class="sec"><h3>Interações</h3><div style="white-space:normal">${d.intx?`<p style="margin:0 0 10px;white-space:pre-line">${esc(d.intx)}</p>`:""}${ints}${!ints&&!d.intx?`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`:""}</div></div><div class="sec"><h3>Posologia</h3><div>${d.pos?`<div class="pos">${esc(d.pos)}</div>`:`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`}${d.ir?`<p class="psub" id="irbox"><b>Insuficiência renal:</b> ${esc(d.ir)}</p><p class="psub" id="irnote"></p>`:""}${[["Insuficiência hepática",d.ih],["Crianças",d.ped]].filter(x=>x[1]).map(x=>`<p class="psub"><b>${x[0]}:</b> ${esc(x[1])}</p>`).join("")}${calcHTML(d)}</div></div>${sec("Gravidez e aleitamento",d.gr)}${sec("Notas",d.notas)}<p class="meta">${d._user?"Versão do utilizador"+(d.fonte?" · Fonte: "+esc(d.fonte):"")+(d.atualizado?" · atualizado em "+esc(d.atualizado):""):"Edição base (sem fonte oficial) — confirmar no RCM em vigor antes de prescrever."}</p></article>`;renderRenal();window.scrollTo({top:0})}
 function setView(v){for(const s of document.querySelectorAll(".view"))s.classList.toggle("on",s.id==="v-"+v);for(const a of document.querySelectorAll("#tabs a"))a.getAttribute("href")==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")}
 function route(){const h=location.hash.slice(1)||"consultar";const v=["consultar","interacoes","novo","dados"].includes(h)?h:"consultar";setView(v);if(v==="consultar"){openId?renderMono(openId):renderList()}if(v==="interacoes")renderIx();if(v==="novo"&&!editId&&!prefill)fillForm(null);prefill=false}
 $("#idx").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;grp=+b.dataset.g;sg="";openId=null;$("#q").value="";renderIdx();location.hash="#consultar";renderList()});
@@ -309,6 +315,45 @@ async function del(id){const d=M[id];try{if(d._base){if(db){await db.collection(
 function alertBox(t){$("#stat").textContent=t}
 $("#exp").addEventListener("click",async()=>{const L=Object.values(M).filter(d=>d._user).map(({_base,_user,...r})=>r);const s=JSON.stringify(L,null,1);try{await navigator.clipboard.writeText(s);$("#expmsg").textContent=L.length+" fármaco(s) copiado(s)."}catch(e){$("#imp").value=s;$("#expmsg").textContent="Cópia automática recusada — o JSON está na caixa abaixo."}});
 $("#impb").addEventListener("click",async()=>{try{const L=JSON.parse($("#imp").value);if(!Array.isArray(L))throw new Error("esperava uma lista");let n=0;for(const d of L){if(!d||!d.dci)continue;const o={};for(const k of F)o[k]=typeof d[k]==="string"?d[k]:(d[k]??"");o.grupo=+d.grupo||1;o.int=Array.isArray(d.int)?d.int.filter(i=>Array.isArray(i)).map(i=>[String(i[0]),String(i[1]),+i[2]||2]):[];o.atualizado=d.atualizado||today();await save(d.id?slug(d.id):slug(d.dci),o);n++}$("#impmsg").textContent=n+" fármaco(s) importado(s).";refresh()}catch(e){$("#impmsg").textContent="JSON inválido: "+e.message}});
+const RK="prontuario-renal";let RV={};try{RV=JSON.parse(localStorage.getItem(RK)||"{}")||{}}catch(e){RV={}}
+function calcHTML(d){const v=k=>esc(RV[k]??"");return `<details class="calc" ${d.ir?"open":""}><summary>Calculadora da função renal</summary>
+<div class="cg">
+<label>Idade (anos)<input data-r="age" inputmode="decimal" value="${v("age")}"></label>
+<label>Sexo<select data-r="sex"><option value="M" ${RV.sex!=="F"?"selected":""}>Masculino</option><option value="F" ${RV.sex==="F"?"selected":""}>Feminino</option></select></label>
+<label>Peso (kg)<input data-r="wt" inputmode="decimal" value="${v("wt")}"></label>
+<label>Altura (cm) <small>opcional</small><input data-r="ht" inputmode="decimal" value="${v("ht")}"></label>
+<label>Creatinina sérica<input data-r="scr" inputmode="decimal" value="${v("scr")}"></label>
+<label>Unidade<select data-r="u"><option value="mg" ${RV.u!=="umol"?"selected":""}>mg/dL</option><option value="umol" ${RV.u==="umol"?"selected":""}>µmol/L</option></select></label>
+<label>Peso no Cockcroft-Gault<select data-r="wm"><option value="auto" ${(RV.wm||"auto")==="auto"?"selected":""}>Automático</option><option value="tbw" ${RV.wm==="tbw"?"selected":""}>Peso real</option><option value="ibw" ${RV.wm==="ibw"?"selected":""}>Peso ideal</option><option value="adj" ${RV.wm==="adj"?"selected":""}>Peso ajustado</option></select></label>
+<label class="ck"><input type="checkbox" data-r="r1" ${RV.r1?"checked":""}> Arredondar creatinina &lt;1,0 para 1,0 mg/dL <small>(idosos, opcional)</small></label>
+</div><div class="cout" id="cout"></div><p class="msg">Os valores ficam guardados neste navegador e passam de ficha para ficha. Não usar em lesão renal aguda ou creatinina instável.</p></details>`}
+const num=s=>{const n=parseFloat(String(s??"").replace(",","."));return isFinite(n)?n:NaN};
+const f0=x=>isFinite(x)?Math.round(x).toLocaleString("pt-PT"):"—",f1=x=>isFinite(x)?x.toLocaleString("pt-PT",{maximumFractionDigits:1}):"—";
+function renal(){const a=num(RV.age),w=num(RV.wt),h=num(RV.ht),F=RV.sex==="F";let s=num(RV.scr);if(RV.u==="umol")s=s/88.4;const sr=s;if(RV.r1&&s<1)s=1;
+ const r={};if(!(a>0&&w>0&&sr>0))return null;
+ if(h>0){r.ibw=(F?45.5:50)+0.91*(h-152.4);r.adj=r.ibw+0.4*(w-r.ibw);r.bsa=Math.sqrt(h*w/3600);r.pct=w/r.ibw*100}
+ let wm=RV.wm||"auto",used=w,why="peso real";
+ if(wm==="auto"){if(r.ibw){if(w<r.ibw){used=w;why="peso real (inferior ao ideal)"}else if(w>1.2*r.ibw){used=r.adj;why="peso ajustado (peso real >120% do ideal)"}else{used=r.ibw;why="peso ideal"}}else why="peso real (sem altura)"}
+ else if(wm==="ibw"&&r.ibw){used=r.ibw;why="peso ideal"}else if(wm==="adj"&&r.adj){used=r.adj;why="peso ajustado"}
+ r.cg=(140-a)*used/(72*s)*(F?0.85:1);r.why=why;r.used=used;
+ r.cgT=(140-a)*w/(72*s)*(F?0.85:1);if(r.ibw){r.cgI=(140-a)*r.ibw/(72*s)*(F?0.85:1);r.cgA=(140-a)*r.adj/(72*s)*(F?0.85:1)}
+ const k=F?0.7:0.9,al=F?-0.241:-0.302;r.egfr=142*Math.pow(Math.min(sr/k,1),al)*Math.pow(Math.max(sr/k,1),-1.2)*Math.pow(0.9938,a)*(F?1.012:1);
+ if(r.bsa)r.egfrAbs=r.egfr*r.bsa/1.73;
+ const e=r.egfr;r.st=e>=90?"G1":e>=60?"G2":e>=45?"G3a":e>=30?"G3b":e>=15?"G4":"G5";return r}
+function bands(ir){const segs=String(ir||"").split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map(s=>s.trim()).filter(Boolean);const mTFG=/\b(TFG|eGFR)\b/i.test(ir);
+ return segs.map(t=>{let m,lo=null,hi=null;if(m=t.match(/(\d+)\s*[–-]\s*(\d+)/)){lo=+m[1];hi=+m[2]+0.999}else if(m=t.match(/≤\s*(\d+)/)){lo=0;hi=+m[1]+0.999}else if(m=t.match(/<\s*(\d+)/)){lo=0;hi=+m[1]-0.001}else if(m=t.match(/[≥]\s*(\d+)/)){lo=+m[1];hi=1e9}else if(m=t.match(/>\s*(\d+)/)){lo=+m[1]+0.001;hi=1e9}return {t,lo,hi,tfg:/\b(TFG|eGFR)\b/i.test(t)||mTFG}})}
+function renderRenal(){const o=$("#cout");if(!o)return;const r=renal();const d=M[openId];
+ if(!r){o.innerHTML=`<p class="msg">Preencha idade, peso e creatinina.</p>`;markIR(null);return}
+ o.innerHTML=`<div class="big"><div><span>ClCr (Cockcroft-Gault)</span><b>${f0(r.cg)}</b><small>mL/min · ${esc(r.why)}, ${f1(r.used)} kg</small></div><div><span>TFGe (CKD-EPI 2021)</span><b>${f0(r.egfr)}</b><small>mL/min/1,73 m² · estádio ${r.st}</small></div>${r.egfrAbs?`<div><span>TFGe absoluta</span><b>${f0(r.egfrAbs)}</b><small>mL/min · SC ${f1(r.bsa)} m²</small></div>`:""}</div>
+ ${r.ibw?`<p class="msg">Peso ideal ${f1(r.ibw)} kg · peso ajustado ${f1(r.adj)} kg · peso real ${f0(r.pct)}% do ideal. ClCr com peso real ${f0(r.cgT)}, ideal ${f0(r.cgI)}, ajustado ${f0(r.cgA)} mL/min.</p>`:`<p class="msg">Indique a altura para calcular peso ideal, peso ajustado e TFGe absoluta.</p>`}`;
+ markIR(r)}
+function markIR(r){const box=$("#irbox");if(!box)return;const d=M[openId];const B=bands(d&&d.ir);let hit=null;
+ box.innerHTML=`<b>Insuficiência renal:</b> `+B.map(b=>{const v=r?(b.tfg?r.egfr:r.cg):NaN;const on=r&&b.lo!==null&&v>=b.lo&&v<=b.hi;if(on&&!hit)hit={b,v};return `<span class="${on?"hl":""}">${esc(b.t)}</span>`}).join("; ");
+ const n=$("#irnote");if(n)n.innerHTML=r?(hit?`<span class="hl">Para ${hit.b.tfg?"TFGe":"ClCr"} ${f0(hit.v)}: ${esc(hit.b.t)}</span>`:(B.some(b=>b.lo!==null)?`Para ${f0(r.cg)} mL/min (ClCr) / ${f0(r.egfr)} (TFGe) não há ajuste indicado nesta ficha.`:"")):""}
+$("#main").addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.r;if(!k)return;RV[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;try{localStorage.setItem(RK,JSON.stringify(RV))}catch(_){}renderRenal()});
+const TH="prontuario-tema";function setTheme(t){const r=document.documentElement;if(t==="light"||t==="dark")r.dataset.theme=t;else delete r.dataset.theme;const b=$("#thm");if(b)b.textContent=t==="light"?"☀ Claro":t==="dark"?"☾ Escuro":"◐ Automático";try{localStorage.setItem(TH,t)}catch(_){}}
+let theme="auto";try{theme=localStorage.getItem(TH)||"auto"}catch(_){}setTheme(theme);
+$("#thm").addEventListener("click",()=>{theme=theme==="auto"?"light":theme==="light"?"dark":"auto";setTheme(theme)});
 refresh();
 fetch("farmacos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(L=>{if(Array.isArray(L)&&L.length){extra=L.map(d=>({...d,id:d.id||slug(d.dci),grupo:+d.grupo||1,int:Array.isArray(d.int)?d.int:[]}));refresh()}}).catch(()=>{});
 if(window.claude&&claude.use){claude.use("db").then(d=>{if(!d)return;db=d;const t=setTimeout(()=>{stat()},10000);db.collection("farmacos").onSnapshot(s=>{clearTimeout(t);const r={};for(const x of s.docs)r[x.id]=x.data();remote=r;refresh()},()=>{clearTimeout(t);stat()});stat()}).catch(()=>{})}
