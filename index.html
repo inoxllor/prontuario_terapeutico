@@ -355,7 +355,7 @@ const TH="prontuario-tema";function setTheme(t){const r=document.documentElement
 let theme="auto";try{theme=localStorage.getItem(TH)||"auto"}catch(_){}setTheme(theme);
 $("#thm").addEventListener("click",()=>{theme=theme==="auto"?"light":theme==="light"?"dark":"auto";setTheme(theme)});
 refresh();
-const PACKS=["edicao/g01.json","edicao/g02.json","edicao/g03.json","edicao/g04.json","edicao/g05.json","edicao/g06.json","edicao/g07.json","farmacos.json"];
+const PACKS=["edicao/g01.json","edicao/g02.json","edicao/g03.json","edicao/g04.json","edicao/g05.json","edicao/g06.json","edicao/g07.json","edicao/g08.json","edicao/g09.json","farmacos.json"];
 Promise.all(PACKS.map(u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(LL=>{const L=LL.flat().filter(d=>d&&d.dci);if(L.length){extra=L.map(d=>({...d,id:d.id||slug(d.dci),grupo:+d.grupo||1,int:Array.isArray(d.int)?d.int:[]}));refresh()}});
 if(window.claude&&claude.use){claude.use("db").then(d=>{if(!d)return;db=d;const t=setTimeout(()=>{stat()},10000);db.collection("farmacos").onSnapshot(s=>{clearTimeout(t);const r={};for(const x of s.docs)r[x.id]=x.data();remote=r;refresh()},()=>{clearTimeout(t);stat()});stat()}).catch(()=>{})}
 }
