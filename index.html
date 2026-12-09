@@ -13,8 +13,18 @@
    PICTURE: a própria ferramenta: pesquisa grande, índice de capítulos e a monografia aberta.
    COLOUR/TYPE: branco, tinta azul-noite, vermelho de caixa de medicamento como acento; IBM Plex Sans + Condensed nos números.
    LAYOUT: barra superior com pesquisa e separadores; índice à esquerda, conteúdo à direita; empilha abaixo de 760px. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f141c);--ink:light-dark(#141b2b,#e7ebf2);--mut:light-dark(#5b6476,#98a2b5);--line:light-dark(#e2e5eb,#263040);--soft:light-dark(#f4f5f8,#161d29);--acc:light-dark(#c8102e,#ff5a6e);--nav:light-dark(#141b2b,#0a0e14);--g1:light-dark(#fff4d6,#3a2f10);--g2:light-dark(#fde3e3,#3d1a1f);--g3:light-dark(#e8eefc,#1b2540)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f141c);--ink:light-dark(#141b2b,#e7ebf2);--mut:light-dark(#5b6476,#98a2b5);--line:light-dark(#e2e5eb,#263040);--soft:light-dark(#f4f5f8,#161d29);--acc:light-dark(#c8102e,#ff5a6e);--nav:light-dark(#141b2b,#0a0e14);--g1:light-dark(#fff4d6,#3a2f10);--g2:light-dark(#fde3e3,#3d1a1f);--g3:light-dark(#e8eefc,#1b2540);--onacc:light-dark(#fff,#0f141c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Temas extra: cada um redefine as mesmas variáveis; contraste do texto ≥4,5:1 (WCAG AA) */
+:root[data-theme=papel]{color-scheme:light;--bg:#fbf7ef;--ink:#2b2418;--mut:#675c4a;--line:#e3d8c5;--soft:#f2eadb;--acc:#9e2a1c;--nav:#3a2e22;--g1:#f5e4b8;--g2:#f4d6cd;--g3:#e6dfcd;--onacc:#ffffff}
+:root[data-theme=menta]{color-scheme:light;--bg:#f6fbf8;--ink:#10261f;--mut:#4a625b;--line:#d3e4dc;--soft:#e8f3ee;--acc:#0b6e52;--nav:#0f2e25;--g1:#faefcc;--g2:#fadfda;--g3:#d6ede3;--onacc:#ffffff}
+:root[data-theme=ceu]{color-scheme:light;--bg:#f6f9fd;--ink:#0f2240;--mut:#4c5d77;--line:#d5dfee;--soft:#e9f0fa;--acc:#1a56b0;--nav:#0f2a52;--g1:#fcf0cc;--g2:#fce0e0;--g3:#d9e6f8;--onacc:#ffffff}
+:root[data-theme=contraste-claro]{color-scheme:light;--bg:#ffffff;--ink:#000000;--mut:#2b2b2b;--line:#5c5c5c;--soft:#eeeeee;--acc:#9b001a;--nav:#000000;--g1:#ffe680;--g2:#ffcccc;--g3:#cfdfff;--onacc:#ffffff}
+:root[data-theme=grafite]{color-scheme:dark;--bg:#18191b;--ink:#e6e6e6;--mut:#a6a6a6;--line:#323438;--soft:#222326;--acc:#ff7b7b;--nav:#0e0f10;--g1:#3a3220;--g2:#45232a;--g3:#272d3a;--onacc:#18191b}
+:root[data-theme=meia-noite]{color-scheme:dark;--bg:#000000;--ink:#e8e8e8;--mut:#9c9c9c;--line:#2a2a2a;--soft:#111111;--acc:#ff6b7d;--nav:#0d0d0d;--g1:#2e2610;--g2:#35151b;--g3:#141c33;--onacc:#000000}
+:root[data-theme=oceano]{color-scheme:dark;--bg:#0b1d26;--ink:#dcecf2;--mut:#8fb0bd;--line:#1f3a47;--soft:#102833;--acc:#4fd1c5;--nav:#06141b;--g1:#35311a;--g2:#3e2027;--g3:#143a4a;--onacc:#0b1d26}
+:root[data-theme=ambar]{color-scheme:dark;--bg:#1c1712;--ink:#efe3cf;--mut:#b4a68f;--line:#3a3026;--soft:#251e17;--acc:#ffa24c;--nav:#120e0a;--g1:#3d3015;--g2:#46231c;--g3:#2e2b22;--onacc:#1c1712}
+:root[data-theme=contraste-escuro]{color-scheme:dark;--bg:#000000;--ink:#ffffff;--mut:#d6d6d6;--line:#8c8c8c;--soft:#161616;--acc:#ff8f8f;--nav:#000000;--g1:#4a3c00;--g2:#5c0f1d;--g3:#0f2a5c;--onacc:#000000}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
@@ -22,7 +32,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 input,select,textarea{font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
 input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--soft);padding:0 16px;font-weight:500}
-button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
 a{color:var(--acc)}
 .num{font-family:"IBM Plex Sans Condensed",sans-serif;font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -40,7 +50,8 @@ a{color:var(--acc)}
 .srch{flex:1 1 340px;max-width:560px;position:relative}
 .srch input{background:#fff;color:#141b2b;border:0;font-size:17px;padding:14px 16px 14px 44px}
 .srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none}
-.thm{background:transparent;color:#fff;border-color:#3a4458;font-size:14px;min-height:40px;order:3}
+.thm{background:transparent;color:#fff;border:1px solid #4a5468;font-size:14px;min-height:40px;order:3;width:auto;padding:0 12px;color-scheme:dark;cursor:pointer}
+.thm option,.thm optgroup{background:#141b2b;color:#fff}
 .tabs{display:flex;gap:4px;max-width:1240px;margin:18px auto 0;overflow-x:auto}
 .tabs a{flex:none;color:#cfd6e3;text-decoration:none;padding:12px 16px;border-radius:8px 8px 0 0;font-weight:500;min-height:44px}
 .tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
@@ -52,7 +63,24 @@ a{color:var(--acc)}
       <h1>Prontuário <span>Clínico</span></h1>
       <p>Formulário de medicamentos do mercado português — consulta, interações e edição</p>
     </div>
-    <button id="thm" class="thm" type="button" aria-label="Mudar tema">◐ Automático</button>
+    <select id="thm" class="thm" aria-label="Tema de cores">
+      <option value="auto">◐ Automático</option>
+      <optgroup label="Claros">
+        <option value="light">☀ Claro</option>
+        <option value="papel">☀ Papel</option>
+        <option value="menta">☀ Menta</option>
+        <option value="ceu">☀ Céu</option>
+        <option value="contraste-claro">☀ Alto contraste claro</option>
+      </optgroup>
+      <optgroup label="Escuros">
+        <option value="dark">☾ Escuro</option>
+        <option value="grafite">☾ Grafite</option>
+        <option value="meia-noite">☾ Meia-noite (preto)</option>
+        <option value="oceano">☾ Oceano</option>
+        <option value="ambar">☾ Âmbar (noturno)</option>
+        <option value="contraste-escuro">☾ Alto contraste escuro</option>
+      </optgroup>
+    </select>
     <label class="srch" aria-label="Pesquisar">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6476" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg>
       <input id="q" type="search" placeholder="DCI, nome comercial, grupo ou indicação…" autocomplete="off">
@@ -351,9 +379,9 @@ function markIR(r){const box=$("#irbox");if(!box)return;const d=M[openId];const 
  box.innerHTML=`<b>Insuficiência renal:</b> `+B.map(b=>{const v=r?(b.tfg?r.egfr:r.cg):NaN;const on=r&&b.lo!==null&&v>=b.lo&&v<=b.hi;if(on&&!hit)hit={b,v};return `<span class="${on?"hl":""}">${esc(b.t)}</span>`}).join("; ");
  const n=$("#irnote");if(n)n.innerHTML=r?(hit?`<span class="hl">Para ${hit.b.tfg?"TFGe":"ClCr"} ${f0(hit.v)}: ${esc(hit.b.t)}</span>`:(B.some(b=>b.lo!==null)?`Para ${f0(r.cg)} mL/min (ClCr) / ${f0(r.egfr)} (TFGe) não há ajuste indicado nesta ficha.`:"")):""}
 $("#main").addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.r;if(!k)return;RV[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;try{localStorage.setItem(RK,JSON.stringify(RV))}catch(_){}renderRenal()});
-const TH="prontuario-tema";function setTheme(t){const r=document.documentElement;if(t==="light"||t==="dark")r.dataset.theme=t;else delete r.dataset.theme;const b=$("#thm");if(b)b.textContent=t==="light"?"☀ Claro":t==="dark"?"☾ Escuro":"◐ Automático";try{localStorage.setItem(TH,t)}catch(_){}}
-let theme="auto";try{theme=localStorage.getItem(TH)||"auto"}catch(_){}setTheme(theme);
-$("#thm").addEventListener("click",()=>{theme=theme==="auto"?"light":theme==="light"?"dark":"auto";setTheme(theme)});
+const TH="prontuario-tema";function setTheme(t){const r=document.documentElement,b=$("#thm");if(!b||![...b.options].some(o=>o.value===t))t="auto";if(t!=="auto")r.dataset.theme=t;else delete r.dataset.theme;if(b)b.value=t;try{localStorage.setItem(TH,t)}catch(_){}return t}
+let theme="auto";try{theme=localStorage.getItem(TH)||"auto"}catch(_){}theme=setTheme(theme);
+$("#thm").addEventListener("change",e=>{theme=setTheme(e.target.value)});
 refresh();
 const PACKS=["edicao/g01.json","farmacos.json"];
 Promise.all(PACKS.map(u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(LL=>{const L=LL.flat().filter(d=>d&&d.dci);if(L.length){extra=L.map(d=>({...d,id:d.id||slug(d.dci),grupo:+d.grupo||1,int:Array.isArray(d.int)?d.int:[]}));refresh()}});
