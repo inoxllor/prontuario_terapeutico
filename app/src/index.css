@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-tema="escuro"], [data-tema="escuro"] *));
+
+/* Cores iguais às da v1 (tema claro e escuro); os 12 temas da v1 chegam na tarefa 1.6. Contraste ≥ 4,5:1. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --ink: #141b2b; --mut: #5b6476; --line: #e2e5eb; --soft: #f4f5f8;
+  --acc: #c8102e; --nav: #141b2b; --onacc: #ffffff; --aviso: #fff4d6; --aviso-ink: #4a3500;
+}
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --bg: #0f141c; --ink: #e7ebf2; --mut: #98a2b5; --line: #263040; --soft: #161d29;
+  --acc: #ff5a6e; --nav: #0a0e14; --onacc: #0f141c; --aviso: #3a2f10; --aviso-ink: #ffe7a8;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-mut: var(--mut);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-acc: var(--acc);
+  --color-nav: var(--nav);
+  --color-onacc: var(--onacc);
+  --color-aviso: var(--aviso);
+  --color-aviso-ink: var(--aviso-ink);
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+}
+
+body { @apply bg-bg text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

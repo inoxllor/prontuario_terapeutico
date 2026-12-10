@@ -8,7 +8,7 @@
  *  - Tipos de letra do Google: cópia local, atualizada em segundo plano.
  * Não guarda nem envia dados do utilizador (fichas próprias e calculadora ficam no localStorage da página).
  */
-const VERSAO = "2026-12-10.1";
+const VERSAO = "2026-12-10.2";
 const NUCLEO = "prontuario-nucleo-" + VERSAO;
 const DADOS = "prontuario-dados";
 const FONTES = "prontuario-fontes";
@@ -97,7 +97,8 @@ self.addEventListener("fetch", (ev) => {
   if (u.origin !== escopo.origin || !u.pathname.startsWith(escopo.pathname)) return;
 
   const rel = u.pathname.slice(escopo.pathname.length);
-  if (req.mode === "navigate" || rel === "" || rel === "index.html") {
+  // Só a página da v1 (raiz). Outras páginas no mesmo âmbito (ex.: /v2/) seguem para a rede sem intervenção.
+  if (rel === "" || rel === "index.html") {
     ev.respondWith(redePrimeiro(req, DADOS, url("./")));
   } else if (PACOTES.includes(rel)) {
     ev.respondWith(redePrimeiro(req, DADOS, url(rel)));

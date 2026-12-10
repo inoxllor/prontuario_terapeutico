@@ -39,8 +39,10 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
 | 1.1 | PWA na versão atual: manifest, ícones, service worker, offline, data dos dados | ✅ | Instalável; abre e pesquisa sem rede depois da 1.ª visita; mostra a data dos dados e avisa quando são de cópia local; novos dados substituem a cópia quando há rede; testes Playwright offline |
-| 1.2 | Esqueleto v2 (Vite + React + TS strict + Tailwind) em `/v2/`, com build e testes no CI | ⛔ aprovação | Build sem erros; CI verde; v1 intacta |
-| 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | ⏳ | Mesmos resultados que a v1 nos casos de referência |
+| 1.2 | Esqueleto v2 (Vite + React + TS strict + Tailwind) em `/v2/`, com build e testes no CI | ✅ (aprovado pelo RG em 2026-12-10; publicação depende da 1.2b) |
+| 1.2b | Publicar `/v2/` no GitHub Pages: workflow de deploy + mudar a origem do Pages para "GitHub Actions" | ⛔ publicação e alteração de definições pelo RG | v1 continua na raiz; `/v2/` acessível | Build sem erros; CI verde; v1 intacta |
+| 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | 🔄 renal, escalões, interações e vias ✅; categorias dos Índices ⏳ | Mesmos resultados que a v1 nos casos de referência |
+| 1.3b | Vias de administração na posologia (v1 e v2), deduzidas do texto e marcadas como não validadas | ✅ | Paridade v1/v2 em todas as fichas |
 | 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ⏳ | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
 | 1.5 | Monografia com separadores; favoritos e histórico em IndexedDB | ⏳ | Persistem após recarregar; navegação por teclado |
 | 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ⏳ | Contraste ≥ 4,5:1; axe sem violações graves |
@@ -52,7 +54,8 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
 | 2.1 | Esquema v2 (ver DATA_MODEL.md) e conversão v1 → v2 | ⏳ | Ida e volta sem perda; tudo "não validada" |
-| 2.2 | "Informação não disponível ou não validada." em campos vazios | ⏳ | Nenhum campo vazio aparece em branco |
+| 2.2 | "Informação não disponível ou não validada." em campos vazios | ✅ v2 · ⏳ v1 | Nenhum campo vazio aparece em branco |
+| 2.2b | Preencher o campo `vias` das 459 fichas a partir do relatório de vias deduzidas, revisto pelo RG | ⛔ revisão clínica | Aviso "sem vias" = 0 |
 | 2.3 | Códigos ATC a partir de fonte oficial, com fonte e data | ⛔ escolha da fonte | Cada código com proveniência |
 | 2.4 | Fluxo de validação: estado por ficha, revisor, data | ⛔ validação clínica | Só o RG (ou revisor) marca "validada" |
 | 2.5 | Importador da base de dados do Infarmed (ficheiro cedido) com revisão antes de alterar texto clínico | ⏳ depende do ficheiro | Diferenças mostradas antes de aplicar |

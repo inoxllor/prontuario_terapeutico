@@ -9,7 +9,7 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 - Índice por grupos farmacoterapêuticos (classificação do Despacho n.º 4742/2014).
 - Pesquisa por DCI, nome comercial, grupo ou indicação.
 - Índices com filtro: por grupo e subgrupo, e por segurança na gravidez, no aleitamento e em pediatria. As categorias destes três índices são deduzidas automaticamente do texto de cada ficha (campos `gr`, `al` e `ped`) e mostradas ao lado do texto; confirmar sempre no RCM.
-- Monografias com indicações, posologia, ajuste renal e hepático, pediatria, contraindicações, precauções, efeitos adversos, interações e gravidez/aleitamento.
+- Monografias com indicações, posologia (com vias de administração), ajuste renal e hepático, pediatria, contraindicações, precauções, efeitos adversos, interações e gravidez/aleitamento.
 - Árvore de subgrupos (códigos como 3.4.2.1) e, em cada grupo, a lista das DCI da 11.ª edição do Prontuário (dez. 2012) que ainda não têm monografia — um toque abre o formulário já preenchido com a DCI e o subgrupo.
 - O RCM em vigor no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/) é a referência para preencher e confirmar cada monografia; cada ficha pode guardar a ligação direta ao seu RCM. Há também ligação ao Formulário Nacional de Medicamentos.
 - Calculadora da função renal na posologia de cada ficha: ClCr por Cockcroft-Gault (peso real, ideal ou ajustado, escolha automática), TFGe CKD-EPI 2021 e TFGe absoluta; destaca o ajuste renal da ficha que corresponde ao doente.
@@ -40,6 +40,10 @@ Os `tags` são as classes do fármaco (ex.: `aine, qt, serotoninergico`). Os alv
 ## Aviso
 
 A edição base foi redigida a partir de informação clínica geral e deve ser confirmada no RCM em vigor antes de prescrever. Preços e comparticipação não estão incluídos.
+
+## Versão 2.0 (pré-visualização)
+
+Em `app/` (React + TypeScript + Vite + Tailwind). `npm run dev` abre-a em http://localhost:5173/; `npm run build` compila-a para `v2/`. Ainda não está publicada no site (ver ROADMAP, tarefa 1.2b).
 
 ## Desenvolvimento
 

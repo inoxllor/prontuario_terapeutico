@@ -16,7 +16,12 @@ farmacos.json         fichas partilhadas acrescentadas por commit (hoje vazio)
 manifest.webmanifest  PWA (instalação); ícones em icons/
 sw.js                 service worker: rede primeiro para página e fichas, cópia local sem rede (cabeçalhos x-origem/x-obtido)
 localStorage          fichas do utilizador, tema, valores da calculadora (só no navegador)
-scripts/              validação dos dados e servidor local de testes (Node, só desenvolvimento)
+scripts/              validação, preparação dos dados da v2, relatórios e servidor local (Node, só desenvolvimento)
+app/                  v2 (React + TypeScript + Vite + Tailwind), compilada para v2/ (gerado, fora do git)
+  src/domain/         lógica clínica pura: renal.ts, interacoes.ts, vias.ts, texto.ts
+  src/services/       dados.ts (carga e origem dos dados), pesquisa.ts
+  src/components/     Monografia (separadores), CalculadoraRenal, VerificadorInteracoes, ListaFichas, EstadoDados
+  src/hooks/ types/   rotas por hash, tema; tipos da ficha v1
 tests/                Vitest (unitários) e Playwright (interface, desktop e telemóvel)
 .github/workflows/    CI: validação, testes e auditoria de dependências em cada PR
 ```
@@ -58,6 +63,9 @@ docs/              decisões, problemas conhecidos
 Diferenças face à proposta: os dados ficam em `data/` na raiz e não em `src/data/`, para serem servidos como ficheiros e atualizados sem recompilar a aplicação (permite indicar a data da última sincronização e atualizar offline). A lógica clínica vive em `src/domain/`, separada dos serviços, para ser testada isoladamente. Acrescenta-se `pages/Indices` (já existe na v1).
 
 ## Transição
+
+Estado (v1.3): a v2 compila para `v2/` e é testada no CI, mas ainda não está publicada: o GitHub Pages publica a raiz do `main` sem compilar. Para a publicar em `/v2/` é preciso um workflow de deploy e mudar a origem do Pages para "GitHub Actions" (tarefa 1.2b). Os dados da v2 são preparados a partir da v1 (`scripts/extrair-base.mjs`), que continua a ser a fonte até à troca.
+
 
 A v2 é publicada em paralelo (`/v2/`) até haver paridade funcional verificada pelos testes Playwright; depois passa para a raiz e a v1 fica em `/v1/`. Os dados do `localStorage` (fichas, tema, calculadora) são migrados para IndexedDB no primeiro arranque. Publicar a v2 exige mudar o GitHub Pages para "GitHub Actions" como origem.
 

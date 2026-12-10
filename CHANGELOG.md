@@ -4,6 +4,21 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+## [1.3.0] — 2026-12-10 — Fase 1, tarefas 1.2 e 1.3: v2 em pré-visualização e vias de administração
+
+### Acrescentado
+- **Vias de administração na posologia** (pedido do RG), na v1 e na v2. Campo novo opcional `vias` (vocabulário: PO, SL, IV, IM, SC, inalatória, nasal, tópica, oftálmica, auricular, retal, vaginal, transdérmica), validado pelo `npm run validar` e editável no formulário. Sem o campo, as vias são deduzidas só do texto da própria ficha (apresentações e posologia) e mostradas como "deduzidas… não validadas"; sem nada deduzível aparece "Informação não disponível ou não validada.". Relatório para revisão: `docs/revisoes/2026-12-10-vias-deduzidas.md` (443 fichas com vias deduzidas, 16 sem nenhuma).
+- **v2 (pré-visualização)** em `app/` (React 19, TypeScript strict, Vite 8, Tailwind 4), compilada para `/v2/`: lista e pesquisa, monografia com separadores acessíveis (teclado), aviso de estado de validação em cada ficha, "Informação não disponível ou não validada." em campos vazios, calculadora renal (partilha os valores com a v1), verificador de interações, tema claro/escuro, indicação da origem e data dos dados.
+- Lógica clínica em TypeScript (`app/src/domain/`): função renal, escalões de ajuste, interações, vias. Testes de paridade com a v1 (mesmos casos de referência; vias comparadas ficha a ficha).
+- `scripts/extrair-base.mjs`: prepara os dados da v2 a partir da v1 sem a alterar.
+- Testes: Vitest 32, Playwright 54 (v1 + PWA + v2, desktop e telemóvel).
+
+### Corrigido
+- Service worker: deixou de tratar como página da v1 qualquer navegação no mesmo âmbito (evita guardar a v2 no lugar da v1).
+
+### Dados
+- Nenhuma ficha alterada.
+
 ## [1.2.0] — 2026-12-10 — Fase 1, tarefa 1.1: PWA
 
 ### Acrescentado

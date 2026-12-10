@@ -10,7 +10,9 @@ import vm from "node:vm";
 /** Campos de texto que todas as fichas da edição base devem ter (podem estar vazios). */
 export const CAMPOS_TEXTO = ["dci", "marcas", "apres", "ind", "ea", "ci", "prec", "pos", "ir", "ih", "ped", "gr", "tags"];
 /** Campos de texto opcionais. */
-export const CAMPOS_OPCIONAIS = ["cod", "sub", "intx", "al", "fonte", "rcm", "notas", "atualizado"];
+export const CAMPOS_OPCIONAIS = ["cod", "sub", "intx", "vias", "al", "fonte", "rcm", "notas", "atualizado"];
+/** Vocabulário das vias de administração (igual a app/src/domain/vias.ts). */
+export const VIAS = ["PO", "SL", "IV", "IM", "SC", "inalatória", "nasal", "tópica", "oftálmica", "auricular", "retal", "vaginal", "transdérmica"];
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 /** Extrai do index.html a tabela PT (subgrupos e DCI da 11.ª edição). */
@@ -53,11 +55,14 @@ export function validarFicha(f, PT) {
     if (!Array.isArray(x) || x.length !== 3 || typeof x[0] !== "string" || !x[0].trim() || typeof x[1] !== "string" || ![1, 2, 3].includes(x[2]))
       erros.push(`int[${n}] deve ser ["alvo","efeito",1|2|3]: ${JSON.stringify(x)}`);
   });
+  if (f.vias) for (const v of String(f.vias).split(",").map((s) => s.trim()).filter(Boolean))
+    if (!VIAS.includes(v)) erros.push(`via desconhecida: ${v} (usar: ${VIAS.join(", ")})`);
   if (f.rcm && !/^https:\/\//.test(f.rcm)) erros.push("rcm deve começar por https://");
   if (f.ir && /\d/.test(f.ir) && !/(ClCr|TFG|eGFR)/i.test(f.ir)) avisos.push("ir com números mas sem ClCr/TFG (a calculadora não destaca o escalão)");
   if (JSON.stringify(f).includes("(confirmar)")) avisos.push("contém \"(confirmar)\"");
   if (!f.rcm) avisos.push("sem ligação ao RCM");
   if (!f.al) avisos.push("sem aleitamento (al)");
+  if (!f.vias) avisos.push("sem vias (deduzidas do texto)");
   return { erros, avisos };
 }
 

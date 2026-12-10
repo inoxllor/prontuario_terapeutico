@@ -12,6 +12,7 @@ Cada ficha é um objeto plano. Fonte de verdade: `scripts/lib/dados.mjs` (valida
 | `cod` | texto | recomendado | subgrupo PT (ex.: `3.4.2.1`); tem de existir em `PT.subs` e pertencer ao `grupo`. Grupo 17 não tem subgrupos. |
 | `sub` | texto | não | nome livre do subgrupo (usado quando não há `cod`) |
 | `marcas`, `apres` | texto | sim | nomes comerciais; apresentações |
+| `vias` | texto | não | vias de administração separadas por vírgula, do vocabulário: PO, SL, IV, IM, SC, inalatória, nasal, tópica, oftálmica, auricular, retal, vaginal, transdérmica. Sem o campo, a interface deduz as vias do texto de `apres` e `pos` e marca-as como não validadas. |
 | `ind`, `ea`, `ci`, `prec` | texto | sim | indicações; reações adversas; contraindicações; precauções |
 | `intx` | texto | não | interações em texto livre |
 | `int` | lista | sim | `[["alvo DCI/id ou classe(s) separadas por vírgula", "efeito", gravidade]]`, gravidade 3 = evitar, 2 = ajustar/vigiar, 1 = menor |
@@ -22,7 +23,7 @@ Cada ficha é um objeto plano. Fonte de verdade: `scripts/lib/dados.mjs` (valida
 
 Ordem de prioridade na fusão: `B` → `edicao/*.json` → `farmacos.json`... → `localStorage` (fichas do utilizador; `removido: true` oculta).
 
-Lacunas face ao briefing: sem código ATC, vias de administração, monitorização, data de revisão por ficha, estado de validação, versão do registo, nem proveniência por campo.
+Lacunas face ao briefing: sem código ATC, campo `vias` ainda por preencher (só deduzido), monitorização, data de revisão por ficha, estado de validação, versão do registo, nem proveniência por campo.
 
 ## v2 (proposta, Fase 2)
 

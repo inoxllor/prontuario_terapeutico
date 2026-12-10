@@ -145,3 +145,10 @@ test("calculadora renal: sem escalão correspondente não afirma que não há aj
   await abrirFicha(page, "metformina");
   await expect(page.locator("#irnote")).toContainText("Isto não significa que o ajuste seja desnecessário");
 });
+
+test("posologia indica as vias de administração (deduzidas e marcadas como não validadas)", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#vias")).toContainText("PO");
+  await expect(page.locator("#vias")).toContainText("não validadas");
+});
