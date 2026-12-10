@@ -2,6 +2,7 @@ import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type FichaApp, type FichaV1 } from "../types/medicamento";
 import { CalculadoraRenal } from "./CalculadoraRenal";
 import { viasDe } from "../domain/vias";
+import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 
 const GRAV = { 3: "Evitar", 2: "Ajustar / vigiar", 1: "Menor" } as const;
 
@@ -72,6 +73,7 @@ export function Monografia({ ficha: d, classificacao: c, codigo, favorito, alter
         <Bloco titulo="Fonte documental" v={d.fonte} />
         <div className="mb-4"><h4 className="font-semibold mb-1">RCM</h4>{d.rcm ? <a href={d.rcm} target="_blank" rel="noopener noreferrer" className="text-acc underline">RCM deste medicamento ↗</a> : <Texto />}</div>
         {d.notas && <Bloco titulo="Notas" v={d.notas} />}
+        <HistoricoAlteracoes id={d.id} />
         <p className="flex flex-wrap gap-3 text-sm">
           <a className="text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Pesquisar no Infomed ↗</a>
           <a className="text-acc underline" href={`https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/${encodeURIComponent(d.dci.split(/[ (+]/)[0] ?? d.dci)}`} target="_blank" rel="noopener noreferrer">Formulário Nacional ↗</a>

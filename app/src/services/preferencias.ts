@@ -1,22 +1,23 @@
-/** Favoritos e histórico de fichas abertas, guardados neste navegador (migração para IndexedDB na tarefa 1.7). */
-const FAV = "prontuario-favoritos", HIST = "prontuario-historico", MAX_HIST = 30;
+/** Favoritos e histórico de fichas abertas, guardados em IndexedDB neste navegador. */
+import { gravarPreferencia, lerPreferencia } from "./armazenamento";
 
-function ler(chave: string): string[] {
-  try { const v: unknown = JSON.parse(localStorage.getItem(chave) || "[]"); return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []; } catch { return []; }
-}
-function gravar(chave: string, v: string[]): void { try { localStorage.setItem(chave, JSON.stringify(v)); } catch { /* indisponível */ } }
+const MAX_HIST = 30;
+const lista = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []);
 
-export const lerFavoritos = (): string[] => ler(FAV);
-export function alternarFavorito(id: string): string[] {
-  const f = ler(FAV);
-  const novo = f.includes(id) ? f.filter((x) => x !== id) : [id, ...f];
-  gravar(FAV, novo);
+export const lerFavoritos = () => lerPreferencia("favoritos", "prontuario-favoritos", lista);
+export const lerHistorico = () => lerPreferencia("historico", "prontuario-historico", lista);
+
+export function alternarFavorito(atuais: string[], id: string): string[] {
+  const novo = atuais.includes(id) ? atuais.filter((x) => x !== id) : [id, ...atuais];
+  void gravarPreferencia("favoritos", "prontuario-favoritos", novo);
   return novo;
 }
-export const lerHistorico = (): string[] => ler(HIST);
-export function registarHistorico(id: string): string[] {
-  const novo = [id, ...ler(HIST).filter((x) => x !== id)].slice(0, MAX_HIST);
-  gravar(HIST, novo);
+export function registarHistorico(atuais: string[], id: string): string[] {
+  const novo = [id, ...atuais.filter((x) => x !== id)].slice(0, MAX_HIST);
+  void gravarPreferencia("historico", "prontuario-historico", novo);
   return novo;
 }
-export function limparHistorico(): string[] { gravar(HIST, []); return []; }
+export function limparHistorico(): string[] {
+  void gravarPreferencia("historico", "prontuario-historico", []);
+  return [];
+}

@@ -1,6 +1,6 @@
 {
   "name": "prontuario-terapeutico",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "description": "Prontuário Terapêutico Digital Português — consulta farmacoterapêutica (pt-PT).",
   "type": "module",
@@ -15,6 +15,7 @@
     "serve": "node scripts/servir.mjs"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "1.63.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
@@ -31,6 +32,7 @@
   },
   "dependencies": {
     "fuse.js": "^7.5.0",
+    "idb": "^8.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }

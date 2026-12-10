@@ -165,6 +165,10 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.fill('textarea[name="ind"]', "Indicação de teste.");
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
   await expect(page.getByRole("tabpanel")).toContainText("Indicação de teste.");
+  await page.getByRole("tab", { name: "Fonte" }).click();
+  await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
+  await expect(page.getByTestId("historico-alteracoes")).toContainText("indicações");
+  await expect(page.getByTestId("historico-alteracoes")).toContainText("Criada");
   await page.goto("./");
   await page.fill("#q", "Fármaco de teste v2");
   await expect(page.locator('button.card[data-id="farmaco-de-teste-v2"]')).toBeVisible();
@@ -199,4 +203,15 @@ test("v2: funciona sem rede e avisa que mostra a cópia local", async ({ page, c
   await page.goto("v2/#/ficha/metformina");
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await context.setOffline(false);
+});
+
+test("v2: favoritos antigos do localStorage passam para IndexedDB", async ({ page }) => {
+  await page.addInitScript(() => { if (!sessionStorage.getItem("x")) { localStorage.setItem("prontuario-favoritos", JSON.stringify(["sinvastatina"])); sessionStorage.setItem("x", "1"); } });
+  await abrir(page, { rota: "#/favoritos" });
+  await expect(page.getByTestId("favoritos")).toContainText("Sinvastatina");
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("prontuario-favoritos"))).toBeNull();
+  const emIdb = await page.evaluate(() => new Promise((ok) => { const r = indexedDB.open("prontuario"); r.onsuccess = () => { const g = r.result.transaction("preferencias").objectStore("preferencias").get("favoritos"); g.onsuccess = () => ok(g.result); }; }));
+  expect(emIdb).toEqual(["sinvastatina"]);
+  await page.reload();
+  await expect(page.getByTestId("favoritos")).toContainText("Sinvastatina");
 });

@@ -13,7 +13,7 @@ Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a
 | PWA funciona offline | Teste Playwright offline | ✅ v1 e v2 (testado em Chromium; falta confirmar em iPhone/Safari) |
 | Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
-| Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ⏳ Fase 2 |
+| Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | 🔄 alterações locais registadas (v2); edição base pelo git/CHANGELOG; autor e versão por ficha na Fase 2 |
 | Verificador de interações validado | Casos de referência aprovados pelo RG passam | ⏳ Fase 3 |
 | Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal · ⏳ restantes (Fase 4) |
 | Módulos institucionais respeitam permissões | Testes de autorização no backend | ⏳ Fases 5–6 |
@@ -45,9 +45,9 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 1.3b | Vias de administração na posologia (v1 e v2), deduzidas do texto e marcadas como não validadas | ✅ | Paridade v1/v2 em todas as fichas |
 | 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ✅ (ATC quando existir o campo, Fase 2) | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
 | 1.5 | Monografia com separadores; favoritos e histórico | ✅ (localStorage; IndexedDB na 1.7) | Persistem após recarregar; navegação por teclado |
-| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | 🔄 temas ✅; auditoria de acessibilidade ⏳ | Contraste ≥ 4,5:1; axe sem violações graves |
+| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ✅ automático (axe, 0 violações); ⏳ teste manual com leitor de ecrã | Contraste ≥ 4,5:1; axe sem violações graves |
 | 1.6b | Paridade funcional da v2: grupos/subgrupos, DCI sem ficha, Índices, formulário, exportar/importar, PWA própria | ✅ | Testes de paridade em todas as fichas |
-| 1.7 | Migração automática do localStorage da v1 para IndexedDB | ⏳ | Fichas, tema e calculadora preservados |
+| 1.7 | Migração automática do localStorage da v1 para IndexedDB | ✅ favoritos, histórico, registo de alterações e cópia das fichas; as fichas do utilizador passam a ter o IndexedDB como fonte na troca (1.8) | Fichas, tema e calculadora preservados |
 | 1.8 | Troca: v2 na raiz, v1 em `/v1/` | ⛔ publicação | Paridade funcional em Playwright |
 
 ## Fase 2 — Normalização da base farmacológica

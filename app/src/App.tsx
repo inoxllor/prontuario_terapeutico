@@ -26,8 +26,9 @@ export function App() {
   const [versaoLocais, setVersaoLocais] = useState(0);
   const [consulta, setConsulta] = useState("");
   const [via, setVia] = useState("");
-  const [favoritos, setFavoritos] = useState(lerFavoritos);
-  const [historico, setHistorico] = useState(lerHistorico);
+  const [favoritos, setFavoritos] = useState<string[]>([]);
+  const [historico, setHistorico] = useState<string[]>([]);
+  const [prefsProntas, setPrefsProntas] = useState(false);
   const [mistura, setMisturaEstado] = useState(lerMistura);
   const [tema, setTema] = useTema();
   const rota = useRota();
@@ -37,6 +38,7 @@ export function App() {
   useEffect(() => {
     const ler = () => carregarDados().then(setCarga, (e: unknown) => setErro(e instanceof Error ? e.message : String(e)));
     ler();
+    void Promise.all([lerFavoritos(), lerHistorico()]).then(([f, h]) => { setFavoritos(f); setHistorico(h); setPrefsProntas(true); });
     addEventListener("online", ler);
     // Fichas editadas noutro separador (v1 ou v2) aparecem aqui sem recarregar.
     const outroSeparador = (e: StorageEvent) => { if (e.key === "prontuario-local") setVersaoLocais((n) => n + 1); };
@@ -53,7 +55,7 @@ export function App() {
   const resultado = useMemo(() => pesquisa?.procurar(consulta) ?? { fichas: [], aproximada: false }, [pesquisa, consulta]);
 
   const ficha = rota.pagina === "ficha" ? porId.get(rota.id) : undefined;
-  useEffect(() => { if (ficha) setHistorico(registarHistorico(ficha.id)); }, [ficha]);
+  useEffect(() => { if (ficha && prefsProntas) setHistorico((h) => registarHistorico(h, ficha.id)); }, [ficha, prefsProntas]);
 
   const separador = (ativo: boolean) => `min-h-11 shrink-0 flex items-center px-3 sm:px-4 rounded-t-lg font-medium no-underline text-sm sm:text-base ${ativo ? "bg-bg text-ink" : "text-white/80 hover:text-white"}`;
   const p = rota.pagina;
@@ -90,9 +92,9 @@ export function App() {
         {carga && p === "consultar" && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
         {carga && p === "ficha" && (ficha
           ? <Monografia key={ficha.id} ficha={ficha} classificacao={carga.classificacao} codigo={codigo(ficha)} favorito={favoritos.includes(ficha.id)}
-              alternarFavorito={() => setFavoritos(alternarFavorito(ficha.id))}
+              alternarFavorito={() => setFavoritos((f) => alternarFavorito(f, ficha.id))}
               juntarInteracoes={() => { if (!mistura.includes(ficha.id)) setMistura([...mistura, ficha.id]); location.hash = "#/interacoes"; }}
-              remover={() => { removerFicha(ficha.id); recarregarLocais(); if (ficha.origem === "novo") location.hash = "#/"; }} />
+              remover={() => { removerFicha(ficha.id, ficha.origem === "editado"); recarregarLocais(); if (ficha.origem === "novo") location.hash = "#/"; }} />
           : <p>Ficha não encontrada. <a href="#/" className="text-acc underline">Voltar à lista</a></p>)}
         {carga && p === "indices" && <Indices tipo={rota.tipo} fichas={fichas} classificacao={carga.classificacao} codigo={codigo} />}
         {carga && p === "interacoes" && <VerificadorInteracoes fichas={fichas} ids={mistura} setIds={setMistura} />}

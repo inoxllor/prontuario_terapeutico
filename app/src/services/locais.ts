@@ -6,6 +6,7 @@
 import type { FichaApp, FichaV1, InteracaoV1 } from "../types/medicamento";
 import { normalizarFicha } from "./dados";
 import { slug } from "../domain/texto";
+import { copiarFichas, registarAlteracao } from "./armazenamento";
 
 const CHAVE = "prontuario-local";
 export type Locais = Record<string, Record<string, unknown>>;
@@ -18,6 +19,7 @@ export function lerLocais(): Locais {
 }
 export function gravarLocais(l: Locais): void {
   localStorage.setItem(CHAVE, JSON.stringify(l));
+  void copiarFichas(l);
 }
 
 /** Funde a edição base com as fichas do utilizador (a versão do utilizador prevalece), como `all()` da v1. */
@@ -56,16 +58,20 @@ export function guardarFicha(valores: Valores, intTexto: string, idEdicao: strin
   const id = idEdicao || slug(String(o.dci)) || "f" + Date.now();
   if (!idEdicao && existentes.has(id)) return { erro: `Já existe uma ficha com o identificador «${id}». Abra-a e use Editar.` };
   const l = lerLocais();
+  const antes = l[id] ?? null;
   l[id] = o;
   gravarLocais(l);
+  void registarAlteracao({ id, acao: idEdicao ? "editada" : "criada", antes, depois: o });
   return { id };
 }
 
 /** Remove a versão do utilizador (repõe a base) ou a ficha nova. */
-export function removerFicha(id: string): void {
+export function removerFicha(id: string, eraBase: boolean): void {
   const l = lerLocais();
+  const antes = l[id] ?? null;
   delete l[id];
   gravarLocais(l);
+  void registarAlteracao({ id, acao: eraBase ? "reposta" : "removida", antes, depois: null });
 }
 
 /** Fichas do utilizador, prontas para exportar (sem campos internos). */
@@ -84,7 +90,9 @@ export function importar(texto: string): number {
     if (!f) continue;
     const id = slug(f.id) || slug(f.dci);
     const { id: _id, ...resto } = f;
+    const antes = l[id] ?? null;
     l[id] = { ...resto, atualizado: f.atualizado || hoje() };
+    void registarAlteracao({ id, acao: "importada", antes, depois: l[id]! });
     n++;
   }
   gravarLocais(l);
