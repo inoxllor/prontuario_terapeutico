@@ -22,5 +22,8 @@ const pacotes = readdirSync(join(raiz, "edicao")).filter((n) => /^g\d\d\.json$/.
 mkdirSync(join(saida, "edicao"), { recursive: true });
 for (const p of pacotes) copyFileSync(join(raiz, "edicao", p), join(saida, "edicao", p));
 copyFileSync(join(raiz, "farmacos.json"), join(saida, "farmacos.json"));
+// Ícones da aplicação (os mesmos da v1), servidos pela v2 em icons/.
+mkdirSync(join(raiz, "app", "public", "icons"), { recursive: true });
+for (const f of readdirSync(join(raiz, "icons"))) copyFileSync(join(raiz, "icons", f), join(raiz, "app", "public", "icons", f));
 writeFileSync(join(saida, "pacotes.json"), JSON.stringify(["base.json", ...pacotes.map((p) => "edicao/" + p), "farmacos.json"]));
 console.log(`Dados da v2 preparados em app/public/data/ (${pacotes.length + 2} ficheiros de fichas).`);

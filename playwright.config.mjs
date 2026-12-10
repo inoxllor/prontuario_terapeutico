@@ -6,7 +6,8 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["list"], ["html", { open: "never" }]] : "list",
   use: { baseURL: "http://localhost:4173/", trace: "off" },
-  webServer: { command: "node scripts/servir.mjs 4173", url: "http://localhost:4173/", reuseExistingServer: !process.env.CI },
+  // Testa o site montado tal como é publicado (_site/: v2 na raiz, v1 em /v1/). Correr antes: npm run build && node scripts/montar-site.mjs
+  webServer: { command: "node scripts/servir.mjs 4173 _site", url: "http://localhost:4173/", reuseExistingServer: !process.env.CI },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     { name: "telemovel", use: { ...devices["Pixel 7"] } },

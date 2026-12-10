@@ -5,7 +5,6 @@
 | P1 | Alta (clínica) | Nenhuma ficha validada contra o RCM em vigor | Revisão humana; Fase 2.4 |
 | P2 | Média | 453/459 fichas sem ligação ao RCM; 28 com marcas "(confirmar)" | Preencher a partir do Infomed |
 | P3 | Média | Sem código ATC, vias, monitorização, estado de validação | Fase 2 |
-| P4 | Média | v1: pesquisa só por substring exata (resolvido na v2) | Troca para a v2 (1.8) |
 | P5 | Média | `tags` escassas em várias fichas base limitam o verificador por classes | Rever com o RG |
 | P6 | Baixa | Categorias dos Índices (gravidez, aleitamento, pediatria) deduzidas por palavras-chave | Campos estruturados na Fase 2 |
 | P7 | Baixa | 459/459 fichas sem campo `al` (aleitamento em `gr` em 20) | Preencher a partir do RCM 4.6 |
