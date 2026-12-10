@@ -71,3 +71,12 @@ describe("validarConjunto", () => {
     expect(r.total).toBe(459);
   });
 });
+
+describe("service worker", () => {
+  it("guarda para uso offline exatamente os mesmos ficheiros de fichas que a página carrega", () => {
+    const sw = readFileSync(new URL("../../sw.js", import.meta.url), "utf8");
+    const doSw = JSON.parse(sw.match(/const PACOTES = (\[[\s\S]*?\]);/)[1].replace(/,\s*\]/, "]"));
+    const daPagina = JSON.parse(html.match(/const PACKS=(\[.*?\]);/)[1]);
+    expect(doSw).toEqual(daPagina);
+  });
+});

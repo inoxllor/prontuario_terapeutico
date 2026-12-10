@@ -4,6 +4,18 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+## [1.2.0] — 2026-12-10 — Fase 1, tarefa 1.1: PWA
+
+### Acrescentado
+- Aplicação instalável (PWA): `manifest.webmanifest`, ícones em `icons/` (gerados por `scripts/gerar-icones.mjs`), botão "Instalar no dispositivo" quando o navegador o permite.
+- Funcionamento offline: service worker (`sw.js`) guarda a página, os 21 ficheiros de fichas e os tipos de letra; página e fichas são pedidas primeiro à rede (limite de 6 s) e só sem rede se usa a cópia local.
+- Indicação da origem e data dos dados por baixo da barra de estado: "Fichas atualizadas a partir do servidor em …", ou aviso "Sem ligação: a mostrar a cópia local das fichas obtida em …", ou aviso de lista incompleta quando algum ficheiro de fichas não carregou (antes falhava em silêncio).
+- Atualização automática das fichas quando a ligação volta.
+- Testes: `tests/e2e/pwa.spec.mjs` (manifest, com rede, sem rede, ficheiro em falta) e teste unitário que garante que o service worker guarda os mesmos ficheiros que a página carrega.
+
+### Dados
+- Nenhuma ficha alterada.
+
 ## [1.1.0] — 2026-12-10 — Fase 0
 
 ### Acrescentado

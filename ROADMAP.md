@@ -10,7 +10,7 @@ Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a
 |---|---|---|
 | A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ⏳ parcial (v1 sem tolerância a erros) |
 | Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel; revisão `ui-ux-tester` | ⏳ parcial (testes corridos em Pixel 7) |
-| PWA funciona offline | Teste Playwright offline | ⏳ tarefa 1.1 |
+| PWA funciona offline | Teste Playwright offline | ✅ v1 (testado em Chromium; falta confirmar em iPhone/Safari) |
 | Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ⏳ Fase 2 |
@@ -38,7 +38,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
-| 1.1 | PWA na versão atual: manifest, ícones, service worker, offline, data dos dados | 🔄 | Instalável; abre e pesquisa sem rede depois da 1.ª visita; mostra a data dos dados e avisa quando são de cópia local; novos dados substituem a cópia quando há rede; testes Playwright offline |
+| 1.1 | PWA na versão atual: manifest, ícones, service worker, offline, data dos dados | ✅ | Instalável; abre e pesquisa sem rede depois da 1.ª visita; mostra a data dos dados e avisa quando são de cópia local; novos dados substituem a cópia quando há rede; testes Playwright offline |
 | 1.2 | Esqueleto v2 (Vite + React + TS strict + Tailwind) em `/v2/`, com build e testes no CI | ⛔ aprovação | Build sem erros; CI verde; v1 intacta |
 | 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | ⏳ | Mesmos resultados que a v1 nos casos de referência |
 | 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ⏳ | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |

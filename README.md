@@ -14,6 +14,7 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 - O RCM em vigor no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/) é a referência para preencher e confirmar cada monografia; cada ficha pode guardar a ligação direta ao seu RCM. Há também ligação ao Formulário Nacional de Medicamentos.
 - Calculadora da função renal na posologia de cada ficha: ClCr por Cockcroft-Gault (peso real, ideal ou ajustado, escolha automática), TFGe CKD-EPI 2021 e TFGe absoluta; destaca o ajuste renal da ficha que corresponde ao doente.
 - Tema claro, escuro ou automático.
+- Instalável no telemóvel ou computador e utilizável sem ligação; indica sempre a data das fichas e avisa quando mostra a cópia local.
 - Verificador de interações entre vários fármacos, que cruza as interações por DCI e por classe.
 - Formulário para acrescentar ou editar fármacos, com exportação e importação em JSON.
 

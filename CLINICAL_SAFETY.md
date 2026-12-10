@@ -14,7 +14,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 2. Não alterar texto clínico sem pedido explícito; alterações clínicas vão em PR próprio, com a fonte.
 3. Sem informação verificada, mostrar "Informação não disponível ou não validada." (a partir da Fase 2).
 4. Nunca inferir segurança da ausência de dados: o verificador de interações e a calculadora renal dizem-no explicitamente (testado em `tests/e2e/app.spec.mjs`).
-5. Nunca apresentar dados antigos como atuais: a data dos dados e a origem (rede ou cópia local) devem estar visíveis (Fase 1.1).
+5. Nunca apresentar dados antigos como atuais: a data dos dados e a origem (rede ou cópia local) estão visíveis desde a versão 1.2.
 6. Não recolher dados de doentes. Os valores da calculadora ficam só no navegador e não são enviados a lado nenhum.
 7. Funcionalidades de decisão clínica individualizada (calculadoras de risco, alertas novos) só são ativadas depois de aprovadas pelo RG; avaliar enquadramento regulamentar (Regulamento (UE) 2017/745) antes de as disponibilizar como apoio à decisão.
 
@@ -26,6 +26,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 | HTML/JS injetado por importação de JSON | Escape de todo o texto; RCM só `https://` | Teste Playwright de XSS |
 | Erro de cálculo de ClCr/TFGe | Fórmulas publicadas; casos de referência | Testes Playwright da calculadora |
 | Falsa segurança no verificador | Aviso "Ausência de alerta não garante ausência de interação" | Teste Playwright |
+| Dados antigos apresentados como atuais (offline) | Aviso com a data da cópia local; aviso de lista incompleta | `tests/e2e/pwa.spec.mjs` |
 | Falsa segurança no ajuste renal | Aviso quando nenhum escalão corresponde | Teste Playwright |
 
 ## Pendentes de validação pelo RG

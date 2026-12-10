@@ -1,0 +1,20 @@
+{
+  "name": "Prontuário Clínico",
+  "short_name": "Prontuário",
+  "description": "Formulário de medicamentos do mercado português: consulta, interações e ajuste renal. Confirmar sempre no RCM em vigor.",
+  "lang": "pt-PT",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./#consultar",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141b2b",
+  "theme_color": "#141b2b",
+  "categories": ["medical", "health", "reference"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

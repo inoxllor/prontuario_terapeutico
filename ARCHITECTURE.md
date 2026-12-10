@@ -13,6 +13,8 @@ index.html            interface, estilos e lógica (≈480 linhas, 139 KB)
   └─ lógica           pesquisa, índices, verificador, calculadora renal, formulário
 edicao/g01–g20.json   414 fichas, um ficheiro por grupo, carregadas por fetch
 farmacos.json         fichas partilhadas acrescentadas por commit (hoje vazio)
+manifest.webmanifest  PWA (instalação); ícones em icons/
+sw.js                 service worker: rede primeiro para página e fichas, cópia local sem rede (cabeçalhos x-origem/x-obtido)
 localStorage          fichas do utilizador, tema, valores da calculadora (só no navegador)
 scripts/              validação dos dados e servidor local de testes (Node, só desenvolvimento)
 tests/                Vitest (unitários) e Playwright (interface, desktop e telemóvel)

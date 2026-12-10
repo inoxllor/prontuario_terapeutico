@@ -17,7 +17,8 @@ O CI (`.github/workflows/testes.yml`) corre validação, unitários, interface e
 
 | Ficheiro | Cobre |
 |---|---|
-| `tests/unit/dados.test.mjs` | Extração de `PT` e `B` do index.html; regras do validador; dados reais sem erros (459 fichas) |
+| `tests/unit/dados.test.mjs` | Extração de `PT` e `B` do index.html; regras do validador; dados reais sem erros (459 fichas); service worker e página com a mesma lista de ficheiros |
+| `tests/e2e/pwa.spec.mjs` | Manifest e ícones; com rede indica origem e data; sem rede abre, pesquisa e avisa que é cópia local; ficheiro de fichas em falta avisa lista incompleta |
 | `tests/e2e/app.spec.mjs` | Carregamento sem erros de JS; pesquisa (DCI, marca, sem acentos); ordem das secções da monografia; calculadora renal (Cockcroft-Gault e CKD-EPI 2021, mg/dL e µmol/L, destaque do escalão, introdução manual, aviso sem escalão); verificador (interação registada e aviso de ausência); XSS na importação; persistência do tema; separador Índices |
 
 ## Valores de referência da calculadora

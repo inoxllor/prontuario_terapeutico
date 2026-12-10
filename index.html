@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prontuário Clínico</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#141b2b">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="claude:search" content="Formulário de medicamentos para prática clínica, organizado por grupos farmacoterapêuticos, com monografias de cada fármaco: indicações, posologia, ajuste renal e hepático, contraindicações, efeitos adversos e interações. Inclui pesquisa, verificador de interações entre vários fármacos e formulário para acrescentar ou editar fármacos. Semelhante a um prontuário terapêutico ou vademécum.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;700&display=swap" rel="stylesheet">
@@ -56,6 +60,7 @@ a{color:var(--acc)}
 .tabs a{flex:none;color:#cfd6e3;text-decoration:none;padding:12px 16px;border-radius:8px 8px 0 0;font-weight:500;min-height:44px}
 .tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
 .stat{max-width:1240px;margin:auto;font-size:13px;color:var(--mut);padding:8px max(4vw,16px) 0}
+.sync{padding-top:2px}.sync.av{color:var(--ink);font-weight:500}.sync.av::before{content:"⚠ ";color:var(--acc)}.sync button{min-height:32px;padding:0 10px;font-size:13px;margin-left:6px}
 </style>
 <header class="top">
   <div class="row">
@@ -95,6 +100,7 @@ a{color:var(--acc)}
   </nav>
 </header>
 <div class="stat" id="stat">A carregar…</div>
+<div class="stat sync" id="sync" role="status" aria-live="polite"><span id="synct">A carregar as fichas…</span> <button type="button" id="instalar" hidden>Instalar no dispositivo</button></div>
 
 <style>
 .wrap{max-width:1240px;margin:auto;padding:16px max(4vw,16px) 64px}
@@ -484,7 +490,29 @@ $("#ixout").addEventListener("click",e=>{const b=e.target.closest("[data-open]")
 
 refresh();
 const PACKS=["edicao/g01.json","edicao/g02.json","edicao/g03.json","edicao/g04.json","edicao/g05.json","edicao/g06.json","edicao/g07.json","edicao/g08.json","edicao/g09.json","edicao/g10.json","edicao/g11.json","edicao/g12.json","edicao/g13.json","edicao/g14.json","edicao/g15.json","edicao/g16.json","edicao/g17.json","edicao/g18.json","edicao/g19.json","edicao/g20.json","farmacos.json"];
-Promise.all(PACKS.map(u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(LL=>{const L=LL.flat().filter(d=>d&&d.dci);if(L.length){extra=L.map(d=>({...d,id:d.id||slug(d.dci),grupo:+d.grupo||1,int:Array.isArray(d.int)?d.int:[]}));refresh()}});
+/* Carregamento das fichas com indicação da origem (rede ou cópia local do service worker) e da data dos dados.
+   Nunca apresentar dados antigos como atuais: se alguma ficha vier da cópia local, ou faltar, a página diz. */
+const SYNC="prontuario-sync";
+const dataPT=iso=>{const d=new Date(iso);return isNaN(d)?"data desconhecida":d.toLocaleString("pt-PT",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"})};
+function lerPacote(u){return fetch(u,{cache:"no-store"}).then(async r=>{if(!r.ok)return{u,falha:true,L:[]};const L=await r.json();return{u,L:Array.isArray(L)?L:[],origem:r.headers.get("x-origem")||"rede",obtido:r.headers.get("x-obtido")}}).catch(()=>({u,falha:true,L:[]}))}
+function mostrarSync(R){const el=$("#sync"),t=$("#synct");const falhas=R.filter(r=>r.falha),cache=R.filter(r=>r.origem==="cache");let ult=null;try{ult=localStorage.getItem(SYNC)}catch(_){}
+ let msg,av=true;
+ if(falhas.length)msg=`${falhas.length} de ${R.length} ficheiros de fichas não foram carregados (sem ligação e sem cópia local): a lista de fármacos está incompleta.`;
+ else if(cache.length){const mais=cache.map(r=>r.obtido).filter(Boolean).sort()[0];msg=`Sem ligação: a mostrar a cópia local das fichas obtida em ${mais?dataPT(mais):"data desconhecida"}. Pode não incluir as atualizações mais recentes.`}
+ else{av=false;msg=`Fichas atualizadas a partir do servidor em ${dataPT(ult)}.`}
+ if(!navigator.onLine&&!falhas.length&&!cache.length)msg+=" (sem ligação neste momento)";
+ t.textContent=msg;el.classList.toggle("av",av);el.dataset.estado=falhas.length?"incompleto":cache.length?"cache":"rede"}
+function carregar(){return Promise.all(PACKS.map(lerPacote)).then(R=>{if(R.every(r=>!r.falha&&r.origem!=="cache")){try{localStorage.setItem(SYNC,new Date().toISOString())}catch(_){}}
+ const L=R.flatMap(r=>r.L).filter(d=>d&&d.dci);if(L.length){extra=L.map(d=>({...d,id:d.id||slug(d.dci),grupo:+d.grupo||1,int:Array.isArray(d.int)?d.int:[]}));refresh()}mostrarSync(R)})}
+carregar();
+window.addEventListener("online",()=>carregar());
+window.addEventListener("offline",()=>{const t=$("#synct");if(t&&!/Sem ligação/.test(t.textContent))t.textContent+=" (sem ligação neste momento)"});
+/* PWA: service worker (funcionamento offline) e instalação no dispositivo. */
+if("serviceWorker" in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+let pedidoInstalar=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();pedidoInstalar=e;$("#instalar").hidden=false});
+$("#instalar").addEventListener("click",async()=>{if(!pedidoInstalar)return;pedidoInstalar.prompt();await pedidoInstalar.userChoice.catch(()=>{});pedidoInstalar=null;$("#instalar").hidden=true});
+window.addEventListener("appinstalled",()=>{$("#instalar").hidden=true});
 if(window.claude&&claude.use){claude.use("db").then(d=>{if(!d)return;db=d;const t=setTimeout(()=>{stat()},10000);db.collection("farmacos").onSnapshot(s=>{clearTimeout(t);const r={};for(const x of s.docs)r[x.id]=x.data();remote=r;refresh()},()=>{clearTimeout(t);stat()});stat()}).catch(()=>{})}
 }
 </script>
