@@ -2,6 +2,26 @@
 
 Fases do briefing v2.0. Cada fase termina numa versão funcional e testada; não se avança com falhas críticas abertas. Estado: ✅ concluído · 🔄 em curso · ⏳ por fazer · ⛔ precisa de aprovação/validação do RG.
 
+## Critérios para considerar a versão 3.0 pronta
+
+Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a verificação passa.
+
+| Critério | Verificação | Estado |
+|---|---|---|
+| A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ⏳ parcial (v1 sem tolerância a erros) |
+| Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel; revisão `ui-ux-tester` | ⏳ parcial (testes corridos em Pixel 7) |
+| PWA funciona offline | Teste Playwright offline | ⏳ tarefa 1.1 |
+| Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
+| Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
+| Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ⏳ Fase 2 |
+| Verificador de interações validado | Casos de referência aprovados pelo RG passam | ⏳ Fase 3 |
+| Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal · ⏳ restantes (Fase 4) |
+| Módulos institucionais respeitam permissões | Testes de autorização no backend | ⏳ Fases 5–6 |
+| Testes automatizados essenciais passam | CI verde no `main` | ✅ |
+| Sem vulnerabilidades críticas conhecidas | `npm audit --audit-level=high` no CI; revisão `code-reviewer` | ✅ |
+
+Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): ver [.claude/agents/README.md](.claude/agents/README.md).
+
 ## Fase 0 — Auditoria e preparação ✅
 
 | # | Tarefa | Estado | Critérios de aceitação |
