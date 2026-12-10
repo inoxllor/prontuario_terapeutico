@@ -88,6 +88,7 @@ a{color:var(--acc)}
   </div>
   <nav class="tabs" id="tabs">
     <a href="#consultar">Consultar</a>
+    <a href="#indices">Índices</a>
     <a href="#interacoes">Verificar interações</a>
     <a href="#novo">Adicionar fármaco</a>
     <a href="#dados">Dados e exportação</a>
@@ -148,6 +149,40 @@ a{color:var(--acc)}
 @media(max-width:600px){.sec{grid-template-columns:1fr;gap:4px}}
 </style>
 
+<style>
+.ixh{font-size:28px;margin:6px 0 6px}
+.ixt{margin:12px 0 14px}
+.ixbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.ixbar input{flex:1 1 260px}.ixbar select{flex:0 1 320px;width:auto}
+.ixcat{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.ixcat button{min-height:36px;font-size:13px;padding:4px 12px;border-radius:99px;display:inline-flex;align-items:center;gap:6px}.ixcat button[aria-pressed=true]{outline:2px solid var(--acc);outline-offset:1px}
+.ixcat button small{color:var(--mut)}
+.ixnote{font-size:14px;color:var(--mut);max-width:860px;margin:0 0 12px}
+.ixg{border-top:1px solid var(--line);padding:6px 0}.ixg>summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center;gap:10px}.ixg>summary small{color:var(--mut);font-weight:400}
+.ixs{margin:4px 0 10px 34px}.ixs h4{font-size:14px;margin:8px 0 4px;font-weight:600}.ixs h4 .num{color:var(--acc);margin-right:6px}
+.lk{display:inline;min-height:0;padding:2px 0;border:0;background:none;color:var(--acc);font-weight:500;text-align:left;border-radius:4px}.lk:hover{text-decoration:underline}
+.ixs .lk:not(:last-child)::after{content:" ·";color:var(--mut)}
+.ixr{display:grid;grid-template-columns:minmax(160px,240px) auto minmax(0,1fr);gap:4px 14px;align-items:start;border-bottom:1px solid var(--line);padding:10px 0}
+.ixr .lk{font-size:16px}.ixr .num{color:var(--mut);font-size:13px;display:block;font-family:inherit;font-weight:400}
+.ixr .tx{white-space:pre-line}.ixr .tx .src{display:block;font-size:12px;color:var(--mut)}
+.ixsec{font-size:18px;margin:22px 0 4px}
+.sev.ok{background:var(--g3)}
+@media(max-width:600px){.ixr{grid-template-columns:1fr auto}.ixr .tx{grid-column:1/-1}.ixs{margin-left:8px}}
+</style>
+<section class="view" id="v-indices">
+  <h2 class="ixh">Índices</h2>
+  <nav class="subs ixt" id="ixt" aria-label="Tipo de índice">
+    <button data-ix="grupo">Por grupo e subgrupo</button>
+    <button data-ix="gravidez">Gravidez</button>
+    <button data-ix="aleitamento">Aleitamento</button>
+    <button data-ix="pediatria">Pediatria</button>
+  </nav>
+  <div class="ixbar">
+    <input id="ixq" type="search" placeholder="Filtrar por DCI, nome comercial, subgrupo ou texto…" autocomplete="off" aria-label="Filtrar índice">
+    <select id="ixg" aria-label="Grupo farmacoterapêutico"></select>
+  </div>
+  <div id="ixcat" class="ixcat"></div>
+  <div id="ixout"></div>
+</section>
+
 <section class="view" id="v-interacoes">
   <div style="max-width:860px">
     <h2 style="font-size:28px;margin:6px 0 6px">Verificar interações</h2>
@@ -194,7 +229,8 @@ a{color:var(--acc)}
     <label>5. Posologia na insuficiência renal<textarea name="ir"></textarea></label>
     <label>5. Posologia na insuficiência hepática<textarea name="ih"></textarea></label>
     <label>5. Posologia em crianças<textarea name="ped"></textarea></label>
-    <label>Gravidez e aleitamento<textarea name="gr"></textarea></label>
+    <label>Gravidez<textarea name="gr"></textarea></label>
+    <label>Aleitamento <small>(RCM, secção 4.6)</small><textarea name="al"></textarea></label>
     <label>Classes deste fármaco <small>(para cruzar interações, separadas por vírgula)</small><input name="tags" placeholder="ex.: aine, qt, serotoninergico"></label>
     <label>Fonte e data de revisão<input name="fonte" placeholder="ex.: RCM Infomed, rev. 03/2026"></label>
     <label class="w">Ligação ao RCM no Infomed <small>— abra o <a href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener">Infomed</a>, pesquise a DCI, abra o RCM e cole aqui o endereço (https://…)</small><input name="rcm" type="url" placeholder="https://extranet.infarmed.pt/…"></label>
@@ -292,7 +328,7 @@ const PTL=[];for(const c in PT.dci)for(const n of PT.dci[c])PTL.push({c,n,k:nd(n
 function codeOf(d){if(d.cod&&PT.subs[d.cod])return d.cod;const m=String(d.sub||"").match(/^(\d+(?:\.\d+)+)/);if(m&&PT.subs[m[1]])return m[1];const k=nd(d.dci),g=String(d.grupo)+".";const same=PTL.filter(p=>p.c.startsWith(g));return (same.find(p=>p.k===k)||same.find(p=>near(p.k,k))||{}).c||""}
 function near(a,b){if(a===b)return true;const[l,s]=a.length>b.length?[a,b]:[b,a];return l.startsWith(s+" ")&&!l.slice(s.length).includes("+")}
 function covered(p,L){const g=p.c.split(".")[0];return L.some(d=>String(d.grupo)===g&&near(p.k,nd(d.dci)))}
-let sg="",prefill=false;
+let sg="",prefill=false,ret=null,ixk="grupo",ixc="";
 let M=all();
 function refresh(){M=all();renderIdx();route();fillDl();stat()}
 function stat(){const n=Object.keys(M).length,u=Object.values(M).filter(d=>d._user).length;$("#stat").textContent=n+" fármacos · "+u+" acrescentados ou editados · "+(db?"gravação partilhada ativa":"gravação apenas neste navegador")+" · edição base revista em "+BASE_REV;$("#dstat").textContent=$("#stat").textContent}
@@ -317,11 +353,11 @@ function renderList(){
 function cmpc(a,b){const x=(a||"99").split(".").map(Number),y=(b||"99").split(".").map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]??-1)-(y[i]??-1);if(d)return d}return 0}
 function core(t,v){return `<div class="sec"><h3>${t}</h3><div>${v?esc(v):`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`}</div></div>`}
 function sec(t,v){return v?`<div class="sec"><h3>${t}</h3><div>${esc(v)}</div></div>`:""}
-function renderMono(id){const d=M[id];if(!d){renderList();return}const ints=(d.int||[]).map(i=>`<div class="it"><span class="sev s${i[2]}">${SEV[i[2]]||""}</span><span><b>${esc(lab(i[0]))}</b> — ${esc(i[1])}</span></div>`).join("");const fnm="https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/"+encodeURIComponent(d.dci.split(/[ (+]/)[0]);$("#main").innerHTML=`<article class="mono"><button class="back" id="back">← Voltar à lista</button><div class="grp"><span class="num" style="color:var(--acc)">${d.grupo}</span> ${esc(G[d.grupo]||"")}${(()=>{const c=codeOf(d);return c?` › <span class="num" style="color:var(--acc)">${c}</span> ${esc(PT.subs[c])}`:(d.sub?" › "+esc(d.sub):"")})()}</div><h2>${esc(d.dci)}</h2><p class="brand">${esc(d.marcas||"")}${d.apres?"<br>"+esc(d.apres):""}</p><div class="acts">${/^https:\/\//.test(d.rcm||"")?`<a href="${esc(d.rcm)}">RCM deste medicamento ↗</a>`:""}<a href="https://extranet.infarmed.pt/INFOMED-fo/">Pesquisar no Infomed ↗</a><button id="cpd">Copiar DCI</button><a href="${fnm}">Formulário Nacional ↗</a><button id="toix">Juntar às interações</button><button id="ed">Editar</button>${d._user?`<button id="del">${d._base?"Repor versão base":"Remover"}</button>`:""}</div>${core("Indicações",d.ind)}${core("Reações adversas",d.ea)}${core("Contraindicações e precauções",[d.ci,d.prec&&("Precauções: "+d.prec)].filter(Boolean).join("\n\n"))}<div class="sec"><h3>Interações</h3><div style="white-space:normal">${d.intx?`<p style="margin:0 0 10px;white-space:pre-line">${esc(d.intx)}</p>`:""}${ints}${!ints&&!d.intx?`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`:""}</div></div><div class="sec"><h3>Posologia</h3><div>${d.pos?`<div class="pos">${esc(d.pos)}</div>`:`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`}${d.ir?`<p class="psub" id="irbox"><b>Insuficiência renal:</b> ${esc(d.ir)}</p><p class="psub" id="irnote"></p>`:""}${[["Insuficiência hepática",d.ih],["Crianças",d.ped]].filter(x=>x[1]).map(x=>`<p class="psub"><b>${x[0]}:</b> ${esc(x[1])}</p>`).join("")}${calcHTML(d)}</div></div>${sec("Gravidez e aleitamento",d.gr)}${sec("Notas",d.notas)}<p class="meta">${d._user?"Versão do utilizador"+(d.fonte?" · Fonte: "+esc(d.fonte):"")+(d.atualizado?" · atualizado em "+esc(d.atualizado):""):"Edição base (sem fonte oficial) — confirmar no RCM em vigor antes de prescrever."}</p></article>`;renderRenal();window.scrollTo({top:0})}
+function renderMono(id){const d=M[id];if(!d){renderList();return}const ints=(d.int||[]).map(i=>`<div class="it"><span class="sev s${i[2]}">${SEV[i[2]]||""}</span><span><b>${esc(lab(i[0]))}</b> — ${esc(i[1])}</span></div>`).join("");const fnm="https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/"+encodeURIComponent(d.dci.split(/[ (+]/)[0]);$("#main").innerHTML=`<article class="mono"><button class="back" id="back">← Voltar ${ret?"ao índice":"à lista"}</button><div class="grp"><span class="num" style="color:var(--acc)">${d.grupo}</span> ${esc(G[d.grupo]||"")}${(()=>{const c=codeOf(d);return c?` › <span class="num" style="color:var(--acc)">${c}</span> ${esc(PT.subs[c])}`:(d.sub?" › "+esc(d.sub):"")})()}</div><h2>${esc(d.dci)}</h2><p class="brand">${esc(d.marcas||"")}${d.apres?"<br>"+esc(d.apres):""}</p><div class="acts">${/^https:\/\//.test(d.rcm||"")?`<a href="${esc(d.rcm)}">RCM deste medicamento ↗</a>`:""}<a href="https://extranet.infarmed.pt/INFOMED-fo/">Pesquisar no Infomed ↗</a><button id="cpd">Copiar DCI</button><a href="${fnm}">Formulário Nacional ↗</a><button id="toix">Juntar às interações</button><button id="ed">Editar</button>${d._user?`<button id="del">${d._base?"Repor versão base":"Remover"}</button>`:""}</div>${core("Indicações",d.ind)}${core("Reações adversas",d.ea)}${core("Contraindicações e precauções",[d.ci,d.prec&&("Precauções: "+d.prec)].filter(Boolean).join("\n\n"))}<div class="sec"><h3>Interações</h3><div style="white-space:normal">${d.intx?`<p style="margin:0 0 10px;white-space:pre-line">${esc(d.intx)}</p>`:""}${ints}${!ints&&!d.intx?`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`:""}</div></div><div class="sec"><h3>Posologia</h3><div>${d.pos?`<div class="pos">${esc(d.pos)}</div>`:`<span class="pp">Por preencher — consultar o RCM no Infomed.</span>`}${d.ir?`<p class="psub" id="irbox"><b>Insuficiência renal:</b> ${esc(d.ir)}</p><p class="psub" id="irnote"></p>`:""}${[["Insuficiência hepática",d.ih],["Crianças",d.ped]].filter(x=>x[1]).map(x=>`<p class="psub"><b>${x[0]}:</b> ${esc(x[1])}</p>`).join("")}${calcHTML(d)}</div></div>${d.al?sec("Gravidez",d.gr)+sec("Aleitamento",d.al):ALR.test(norm(d.gr))?sec("Gravidez e aleitamento",d.gr):sec("Gravidez",d.gr)+core("Aleitamento","")}${sec("Notas",d.notas)}<p class="meta">${d._user?"Versão do utilizador"+(d.fonte?" · Fonte: "+esc(d.fonte):"")+(d.atualizado?" · atualizado em "+esc(d.atualizado):""):"Edição base (sem fonte oficial) — confirmar no RCM em vigor antes de prescrever."}</p></article>`;renderRenal();window.scrollTo({top:0})}
 function setView(v){for(const s of document.querySelectorAll(".view"))s.classList.toggle("on",s.id==="v-"+v);for(const a of document.querySelectorAll("#tabs a"))a.getAttribute("href")==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")}
-function route(){const h=location.hash.slice(1)||"consultar";const v=["consultar","interacoes","novo","dados"].includes(h)?h:"consultar";setView(v);if(v==="consultar"){openId?renderMono(openId):renderList()}if(v==="interacoes")renderIx();if(v==="novo"&&!editId&&!prefill)fillForm(null);prefill=false}
+function route(){const h=location.hash.slice(1)||"consultar";if(h.startsWith("indices")){const k=h.split("/")[1];ixk=IXK.includes(k)?k:ixk}const v=h.startsWith("indices")?"indices":["consultar","interacoes","novo","dados"].includes(h)?h:"consultar";setView(v);if(v==="consultar"){openId?renderMono(openId):renderList()}if(v==="interacoes")renderIx();if(v==="indices")renderIndex();if(v==="novo"&&!editId&&!prefill)fillForm(null);prefill=false}
 $("#idx").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;grp=+b.dataset.g;sg="";openId=null;$("#q").value="";renderIdx();location.hash="#consultar";renderList()});
-$("#main").addEventListener("click",e=>{const s=e.target.closest("[data-sg]");if(s){sg=s.dataset.sg;renderList();return}const nw=e.target.closest("[data-new]");if(nw){editId=null;fillForm(null);const f=$("#frm");f.elements.dci.value=nw.dataset.new;f.elements.grupo.value=nw.dataset.c.split(".")[0];f.elements.sub.value=nw.dataset.c+" "+(PT.subs[nw.dataset.c]||"");f.elements.fonte.value="RCM (Infomed), consultado em "+today();prefill=true;location.hash="#novo";return}const c=e.target.closest(".card");if(c){openId=c.dataset.id;renderMono(openId);return}const t=e.target.id;if(t==="back"){openId=null;renderList()}if(t==="ed"){editId=openId;fillForm(M[openId]);location.hash="#novo"}if(t==="toix"){if(!mix.includes(openId))mix.push(openId);location.hash="#interacoes"}if(t==="del")del(openId);if(t==="cpd"){navigator.clipboard.writeText(M[openId].dci.replace(/\s*\(.*?\)/g,"")).then(()=>{e.target.textContent="DCI copiada"},()=>{e.target.textContent="Cópia recusada"})}});
+$("#main").addEventListener("click",e=>{const s=e.target.closest("[data-sg]");if(s){sg=s.dataset.sg;renderList();return}const nw=e.target.closest("[data-new]");if(nw){editId=null;fillForm(null);const f=$("#frm");f.elements.dci.value=nw.dataset.new;f.elements.grupo.value=nw.dataset.c.split(".")[0];f.elements.sub.value=nw.dataset.c+" "+(PT.subs[nw.dataset.c]||"");f.elements.fonte.value="RCM (Infomed), consultado em "+today();prefill=true;location.hash="#novo";return}const c=e.target.closest(".card");if(c){openId=c.dataset.id;ret=null;renderMono(openId);return}const t=e.target.id;if(t==="back"){openId=null;if(ret){const r=ret;ret=null;location.hash=r;return}renderList()}if(t==="ed"){editId=openId;fillForm(M[openId]);location.hash="#novo"}if(t==="toix"){if(!mix.includes(openId))mix.push(openId);location.hash="#interacoes"}if(t==="del")del(openId);if(t==="cpd"){navigator.clipboard.writeText(M[openId].dci.replace(/\s*\(.*?\)/g,"")).then(()=>{e.target.textContent="DCI copiada"},()=>{e.target.textContent="Cópia recusada"})}});
 $("#q").addEventListener("input",()=>{openId=null;if(location.hash!=="#consultar"&&location.hash!=="")location.hash="#consultar";else renderList()});
 window.addEventListener("hashchange",route);
 function fillDl(){$("#dl").innerHTML=Object.values(M).sort((a,b)=>a.dci.localeCompare(b.dci,"pt")).map(d=>`<option value="${esc(d.dci)}">`).join("")}
@@ -333,7 +369,7 @@ function hits(a,b){const keys=[norm(b.id),norm(b.dci),...tagsOf(b)];const out=[]
 function renderIx(){mix=mix.filter(id=>M[id]);$("#chips").innerHTML=mix.map(id=>`<button data-id="${esc(id)}" style="border-radius:99px">${esc(M[id].dci)} ✕</button>`).join("");if(mix.length<2){$("#ixres").innerHTML=`<div class="empty">Junte pelo menos dois fármacos.</div>`;return}const R=[],seen=new Set;for(const x of mix)for(const y of mix){if(x===y)continue;for(const i of hits(M[x],M[y])){const k=[x,y].sort().join("|")+i[1];if(seen.has(k))continue;seen.add(k);R.push({a:M[x],b:M[y],i})}}R.sort((p,q)=>q.i[2]-p.i[2]);$("#ixres").innerHTML=R.length?`<p style="color:var(--mut);font-size:14px">${R.length} interação(ões) registada(s):</p>`+R.map(r=>`<div class="it" style="padding:12px 0;border-top:1px solid var(--line)"><span class="sev s${r.i[2]}">${SEV[r.i[2]]}</span><span><b>${esc(r.a.dci)} + ${esc(r.b.dci)}</b><br>${esc(r.i[1])}</span></div>`).join("")+`<p class="msg">Só são detetadas as interações registadas nas monografias. Ausência de alerta não garante ausência de interação.</p>`:`<div class="empty">Sem interações registadas entre estes fármacos. Ausência de alerta não garante ausência de interação.</div>`}
 $("#fgrupo").innerHTML=Object.entries(G).map(([g,n])=>`<option value="${g}">${g}. ${esc(n)}</option>`).join("");
 $("#taglist").textContent=[...new Set(B.flatMap(tagsOf))].sort().join(", ")+"; e também ‘catioes’, ‘litio’, ‘imao’, ‘contraste’, ou qualquer DCI.";
-const F=["dci","grupo","sub","marcas","apres","ind","pos","ir","ih","ped","gr","ci","prec","ea","tags","fonte","rcm","notas","intx"];
+const F=["dci","grupo","sub","marcas","apres","ind","pos","ir","ih","ped","gr","al","ci","prec","ea","tags","fonte","rcm","notas","intx"];
 $("#sgl").innerHTML=Object.entries(PT.subs).map(([c,n])=>`<option value="${c} ${esc(n)}">`).join("");
 function fillForm(d){const f=$("#frm");for(const k of F)f.elements[k].value=d?(d[k]??""):(k==="grupo"?(grp||1):"");f.elements.int.value=d?(d.int||[]).map(i=>i.join(" | ")).join("\n"):"";$("#ftitle").textContent=d?"Editar: "+d.dci:"Adicionar fármaco";$("#fmsg").textContent=""}
 $("#fcancel").addEventListener("click",()=>{editId=null;location.hash="#consultar"});
@@ -383,6 +419,69 @@ $("#main").addEventListener("input",e=>{const k=e.target.dataset&&e.target.datas
 const TH="prontuario-tema";function setTheme(t){const r=document.documentElement,b=$("#thm");if(!b||![...b.options].some(o=>o.value===t))t="auto";if(t!=="auto")r.dataset.theme=t;else delete r.dataset.theme;if(b)b.value=t;try{localStorage.setItem(TH,t)}catch(_){}return t}
 let theme="auto";try{theme=localStorage.getItem(TH)||"auto"}catch(_){}theme=setTheme(theme);
 $("#thm").addEventListener("change",e=>{theme=setTheme(e.target.value)});
+/* Índices: por grupo/subgrupo e por segurança na gravidez, aleitamento e pediatria.
+   As categorias são deduzidas do texto de cada ficha (não são dados novos): o texto aparece sempre ao lado. */
+const ALR=/aleita|amament|leite|lacta/;
+const IXK=["grupo","gravidez","aleitamento","pediatria"];
+const CATS={
+ gravidez:[["ci","Contraindicado (total ou num trimestre)","s3"],["ev","Evitar / não recomendado","s2"],["nec","Só se necessário","s1"],["ok","Utilizável","ok"],["out","Ler o texto","s1"],["na","Não aplicável","s1"],["nd","Sem informação","s1"]],
+ aleitamento:[["ev","Evitar / suspender amamentação","s3"],["prec","Precaução","s2"],["ok","Compatível","ok"],["out","Ler o texto","s1"],["na","Não aplicável","s1"],["nd","Sem informação na ficha","s1"]],
+ pediatria:[["no","Não recomendado / não estabelecido","s3"],["esp","Uso especializado ou restrito","s2"],["dose","Com posologia ou idade indicada","ok"],["adu","Igual ao adulto","ok"],["out","Ler o texto","s1"],["na","Não aplicável","s1"],["nd","Sem informação","s1"]]};
+const NOTE={
+ gravidez:"Categorias deduzidas automaticamente do campo «Gravidez» de cada ficha, para orientar a pesquisa. Leia sempre o texto e confirme no RCM em vigor (secção 4.6).",
+ aleitamento:"O aleitamento vem do campo «Aleitamento» ou, se este estiver vazio, das frases do campo «Gravidez» que o mencionam. Nas fichas «Sem informação na ficha» o dado está em falta: abra a ficha e preencha-o a partir do RCM (secção 4.6). Categorias deduzidas automaticamente do texto; confirmar sempre no RCM.",
+ pediatria:"Categorias deduzidas automaticamente do campo «Crianças» da posologia. Leia sempre o texto e confirme no RCM em vigor (secções 4.2 e 4.3)."};
+// separa o campo gr em frases de gravidez e de aleitamento
+function grSplit(gr){const cl=String(gr||"").split(/;\s*|\.\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ])/).map(x=>x.trim().replace(/\.$/,"")).filter(Boolean);const g=[],a=[];
+ for(const c of cl){const n=norm(c);if(!ALR.test(n)){g.push(c);continue}a.push(c);const i=n.search(ALR),pre=c.slice(0,i).replace(/\b(e|no|na|ao|à|durante|com)\s*$/i,"").replace(/\b(e|no|na|ao|à|durante|com)\s*$/i,"").trim();if(pre.split(/\s+/).length>1&&/gravidez|trimestre|evitar|compat|contraind|usar/i.test(pre))g.push(pre)}
+ return {g:g.join("; "),a:a.join("; ")}}
+function alOf(d){return d.al?{t:d.al,src:""}:{t:grSplit(d.gr).a,src:"do campo Gravidez"}}
+function catGr(t){const n=norm(t);if(!n.trim())return"nd";if(/nao aplicavel/.test(n))return"na";if(/contraindicad/.test(n))return"ci";const f=catGr1(n.split(/;|\.\s/)[0]);return f==="out"?catGr1(n):f}
+function catGr1(n){if(/evitar|nao recomendad|nao usar|teratogenic/.test(n))return"ev";
+ if(/so se|se necessari|se indicad|se indicac|se o beneficio|se beneficio|risco vital|apenas se|salvo|dados limitados|sem dados|nao houver alternativa|ponderar|se risco|se defice|ocasionalmente/.test(n))return"nec";
+ if(/utilizavel|pode ser (usad|mantid)|compativel|escolha|mais segur|recomendad|indicad|eleicao|preferencia|1\.(a|º|ª) linha|primeira linha|preferid|favorav|sem sinal|usad[oa] (na|no|em|como)|opcao possivel/.test(n))return"ok";return"out"}
+function catAl(t){const n=norm(t);if(!n.trim())return"nd";if(/nao aplicavel/.test(n))return"na";if(/nao amamentar|suspender|evitar|contraindicad|nao recomendad/.test(n))return"ev";
+ if(/passa para o leite|inibe a lactacao|reduz|precauc|vigiar|dados limitados|so se|se necessari/.test(n))return"prec";if(/compativel|utilizavel|pode ser usad|segur/.test(n))return"ok";return"out"}
+function catPed(t){const n=norm(t).trim();if(!n)return"nd";if(/^nao aplicavel/.test(n))return"na";
+ const dose=/\d\s*(mg|µg|ug|g|ui|ml|mmol|%|gotas?)\b|mg\/kg|inalac|comp\b/.test(n);
+ if(/^(nao recomendad|contraindicad|nao usar|evitar|nao estabelecid|sem dados|nao autorizad)/.test(n)&&!dose)return"no";
+ if(/uso especializad|individualizad|apenas em indicac|indicacoes restritas|uso hospitalar/.test(n))return"esp";
+ if(/igual ao adulto|como no adulto|mesma dose/.test(n)&&!/\d/.test(n))return"adu";if(/\d/.test(n))return"dose";return"out"}
+function ixRows(k){return Object.values(M).map(d=>{let t="",src="";if(k==="gravidez")t=grSplit(d.gr).g||(d.al?d.gr:"");else if(k==="aleitamento"){const a=alOf(d);t=a.t;src=t?a.src:""}else t=d.ped||"";
+ const c=k==="gravidez"?catGr(t):k==="aleitamento"?catAl(t):catPed(t);return {d,t,src,c}})}
+function ixMatch(d,q,extra){if(!q)return true;const h=norm([d.dci,d.marcas,d.sub,d.tags,codeOf(d),PT.subs[codeOf(d)],G[d.grupo],extra].join(" "));return q.split(/\s+/).every(x=>h.includes(x))}
+function renderIndex(){
+ for(const b of document.querySelectorAll("#ixt button"))b.setAttribute("aria-pressed",b.dataset.ix===ixk);
+ const gs=$("#ixg");if(!gs.options.length)gs.innerHTML=`<option value="0">Todos os grupos</option>`+Object.entries(G).map(([g,n])=>`<option value="${g}">${g}. ${esc(n)}</option>`).join("");
+ const q=norm($("#ixq").value).trim(),g=+gs.value;
+ if(ixk==="grupo"){$("#ixcat").innerHTML="";renderGrpIndex(q,g);return}
+ const cats=CATS[ixk];if(!cats.some(c=>c[0]===ixc))ixc="";
+ let R=ixRows(ixk).filter(r=>(!g||r.d.grupo==g)&&ixMatch(r.d,q,r.t));
+ const cnt={};for(const r of R)cnt[r.c]=(cnt[r.c]||0)+1;
+ $("#ixcat").innerHTML=`<button data-c="" aria-pressed="${!ixc}">Todas<small>${R.length}</small></button>`+cats.filter(c=>cnt[c[0]]||ixc===c[0]).map(c=>`<button data-c="${c[0]}" aria-pressed="${ixc===c[0]}"><span class="sev ${c[2]}">${esc(c[1])}</span><small>${cnt[c[0]]||0}</small></button>`).join("");
+ if(ixc)R=R.filter(r=>r.c===ixc);
+ let h=`<p class="ixnote">${NOTE[ixk]}</p>`;
+ if(ixk==="aleitamento"){const all=ixRows("aleitamento"),miss=all.filter(r=>r.c==="nd").length;h+=`<p class="ixnote"><b>${all.length-miss} de ${all.length} fichas</b> têm informação sobre aleitamento; faltam ${miss}.</p>`}
+ if(!R.length)h+=`<div class="empty">Sem fármacos com estes filtros.</div>`;
+ for(const [ck,cl,cc] of cats){const S=R.filter(r=>r.c===ck).sort((a,b)=>a.d.dci.localeCompare(b.d.dci,"pt"));if(!S.length)continue;
+  h+=`<h3 class="ixsec"><span class="sev ${cc}">${esc(cl)}</span> <small class="msg">${S.length}</small></h3>`;
+  h+=S.map(r=>{const c=codeOf(r.d);return `<div class="ixr"><div><button class="lk" data-open="${esc(r.d.id)}">${esc(r.d.dci)}</button><span class="num">${c||r.d.grupo} ${esc(c&&PT.subs[c]?PT.subs[c]:(G[r.d.grupo]||""))}</span></div><span class="sev ${cc}">${esc(cl)}</span><div class="tx">${r.t?esc(r.t):`<span class="pp">Por preencher — consultar o RCM.</span>`}${r.src?`<span class="src">${esc(r.src)}</span>`:""}</div></div>`}).join("")}
+ $("#ixout").innerHTML=h}
+function renderGrpIndex(q,g){const L=Object.values(M).filter(d=>(!g||d.grupo==g)&&ixMatch(d,q,""));const by={};
+ for(const d of L){const c=codeOf(d);((by[d.grupo]??={})[c]??=[]).push(d)}
+ let h=`<p class="ixnote">${L.length} fármacos${q?` para “${esc($("#ixq").value.trim())}”`:""}. Toque num grupo para abrir os subgrupos e num fármaco para abrir a ficha.</p>`;if(!L.length)h+=`<div class="empty">Sem fármacos com estes filtros.</div>`;
+ const open=!!(q||g);
+ for(const gk of Object.keys(G)){const S=by[gk];if(!S)continue;const n=Object.values(S).reduce((a,x)=>a+x.length,0);
+  h+=`<details class="ixg" ${open?"open":""}><summary><span class="num" style="color:var(--acc);width:24px;text-align:right">${gk}</span>${esc(G[gk])} <small>${n}</small></summary>`;
+  for(const c of Object.keys(S).sort(cmpc)){const D=S[c].sort((a,b)=>a.dci.localeCompare(b.dci,"pt"));const sub=c?PT.subs[c]:"";const nm=sub||[...new Set(D.map(d=>d.sub).filter(Boolean))].join(" / ")||"Sem subgrupo";
+   h+=`<div class="ixs"><h4>${c?`<span class="num">${c}</span>`:""}${esc(nm)}</h4>${D.map(d=>`<button class="lk" data-open="${esc(d.id)}">${esc(d.dci)}</button>`).join(" ")}</div>`}
+  h+=`</details>`}
+ $("#ixout").innerHTML=h}
+$("#ixt").addEventListener("click",e=>{const b=e.target.closest("[data-ix]");if(b){ixc="";location.hash="#indices/"+b.dataset.ix}});
+$("#ixq").addEventListener("input",renderIndex);$("#ixg").addEventListener("change",renderIndex);
+$("#ixcat").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){ixc=b.dataset.c;renderIndex()}});
+$("#ixout").addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(!b)return;openId=b.dataset.open;ret="#indices/"+ixk;location.hash="#consultar"});
+
 refresh();
 const PACKS=["edicao/g01.json","edicao/g02.json","edicao/g03.json","edicao/g04.json","edicao/g05.json","edicao/g06.json","edicao/g07.json","edicao/g08.json","edicao/g09.json","edicao/g10.json","edicao/g11.json","edicao/g12.json","edicao/g13.json","edicao/g14.json","edicao/g15.json","edicao/g16.json","edicao/g17.json","edicao/g18.json","edicao/g19.json","edicao/g20.json","farmacos.json"];
 Promise.all(PACKS.map(u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(LL=>{const L=LL.flat().filter(d=>d&&d.dci);if(L.length){extra=L.map(d=>({...d,id:d.id||slug(d.dci),grupo:+d.grupo||1,int:Array.isArray(d.int)?d.int:[]}));refresh()}});

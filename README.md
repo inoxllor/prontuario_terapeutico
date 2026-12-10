@@ -8,6 +8,7 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 
 - Índice por grupos farmacoterapêuticos (classificação do Despacho n.º 4742/2014).
 - Pesquisa por DCI, nome comercial, grupo ou indicação.
+- Índices com filtro: por grupo e subgrupo, e por segurança na gravidez, no aleitamento e em pediatria. As categorias destes três índices são deduzidas automaticamente do texto de cada ficha (campos `gr`, `al` e `ped`) e mostradas ao lado do texto; confirmar sempre no RCM.
 - Monografias com indicações, posologia, ajuste renal e hepático, pediatria, contraindicações, precauções, efeitos adversos, interações e gravidez/aleitamento.
 - Árvore de subgrupos (códigos como 3.4.2.1) e, em cada grupo, a lista das DCI da 11.ª edição do Prontuário (dez. 2012) que ainda não têm monografia — um toque abre o formulário já preenchido com a DCI e o subgrupo.
 - O RCM em vigor no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/) é a referência para preencher e confirmar cada monografia; cada ficha pode guardar a ligação direta ao seu RCM. Há também ligação ao Formulário Nacional de Medicamentos.
@@ -27,7 +28,7 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 Para tornar permanentes e partilhados os fármacos acrescentados na página: **Dados e exportação → Copiar JSON**, colar o conteúdo em `farmacos.json` e fazer commit. O ficheiro é uma lista de objetos com os campos:
 
 ```
-id, dci, grupo (1–20), sub, marcas, apres, ind, pos, ir, ih, ped, gr, ci, prec, ea,
+id, dci, grupo (1–20), sub, marcas, apres, ind, pos, ir, ih, ped, gr (gravidez), al (aleitamento), ci, prec, ea,
 rcm (ligação ao RCM no Infomed ou, nos medicamentos de AIM centralizada, ao RCM em português na EMA),
 cod (código do subgrupo; recomendado, todas as fichas base o têm),
 int: [["alvo(s)", "efeito", gravidade 1–3], ...], tags, fonte, notas
