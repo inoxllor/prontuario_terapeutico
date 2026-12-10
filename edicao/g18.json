@@ -1,0 +1,432 @@
+[
+ {
+  "id": "vacina-td",
+  "dci": "Vacina contra o tétano e a difteria (Td)",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Td-pur (confirmar); Diftavax (confirmar); Tdpa: Boostrix, Triaxis",
+  "apres": "susp. inj. IM 0,5 mL",
+  "ind": "Vacinação e reforço contra tétano e difteria em adultos (PNV); profilaxia do tétano em feridas; Tdpa: grávidas (proteção do recém-nascido contra tosse convulsa) e reforço em adultos.",
+  "ea": "Dor, eritema e edema no local; febre ligeira, mal-estar; reação de Arthus com reforços muito frequentes.",
+  "ci": "Reação anafilática a dose anterior; encefalopatia nos 7 dias após vacina com componente pertussis (Tdpa).",
+  "prec": "Adiar em doença febril aguda grave. Síndrome de Guillain-Barré nas 6 semanas após dose prévia: avaliar.",
+  "intx": "Imunossupressores reduzem resposta.",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "Adulto vacinado: reforço aos 25, 45, 65 anos e depois cada 10 anos (PNV). Não vacinado: 3 doses (0, 1 e 6–12 meses).\nFerida tetanigénica: reforço se última dose >5 anos (ferida de risco) ou >10 anos (ferida limpa); imunoglobulina antitetânica se esquema incompleto ou desconhecido em ferida de risco.\nGrávidas: 1 dose de Tdpa entre as 20 e 36 semanas (idealmente até às 32) em cada gravidez.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Conforme PNV (vacinas combinadas pediátricas).",
+  "gr": "Tdpa recomendada em cada gravidez.",
+  "tags": "vacina, vacina-inativada",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-gripe",
+  "dci": "Vacina contra a gripe",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Vaxigrip Tetra/Vaxigrip; Influvac Tetra; Efluelda (dose elevada); Fluad (adjuvada); Fluenz (viva atenuada nasal)",
+  "apres": "susp. inj. IM 0,5 mL (formulação sazonal); spray nasal (viva atenuada, pediátrica)",
+  "ind": "Prevenção da gripe sazonal: ≥60/65 anos (conforme norma DGS anual), doenças crónicas, grávidas, profissionais de saúde, residentes em lares, crianças elegíveis.",
+  "ea": "Dor no local, mialgias, febre ligeira, mal-estar (1–2 dias); Guillain-Barré (muito raro).",
+  "ci": "Anafilaxia a dose anterior; vacina viva nasal: imunodepressão, gravidez, asma grave, crianças sob salicilatos.",
+  "prec": "Alergia ao ovo não contraindica (mesmo grave, com precauções). Doses elevadas ou adjuvadas preferidas em idosos conforme norma.",
+  "intx": "Imunossupressores (↓ resposta); varfarina (↑ ligeiro do INR, pouco relevante). Vacina viva nasal: antivíricos anti-influenza nas 48 h anteriores.",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "1 dose IM anual no outono (crianças 6 meses–8 anos sem vacinação prévia: 2 doses com 4 semanas de intervalo).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥6 meses (inativada); viva nasal 2–17 anos.",
+  "gr": "Recomendada em qualquer trimestre (inativada).",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-pneumococica",
+  "dci": "Vacina pneumocócica conjugada",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Prevenar 20; Vaxneuvance (15-valente); Capvaxive (21-valente, conforme disponibilidade); Pneumovax 23 (polissacárida)",
+  "apres": "susp. inj. IM 0,5 mL",
+  "ind": "Prevenção da doença pneumocócica invasiva e pneumonia: ≥65 anos e adultos com fatores de risco (asplenia, imunodepressão, DRC, doença cardíaca, pulmonar ou hepática crónica, diabetes, implante coclear, fístula de LCR, tabagismo, alcoolismo), conforme norma DGS; crianças (PNV).",
+  "ea": "Dor, edema e eritema no local, mialgias, cefaleia, fadiga, febre.",
+  "ci": "Anafilaxia a dose anterior ou ao toxoide diftérico.",
+  "prec": "Seguir norma DGS em vigor (esquemas diferem conforme vacinação prévia).",
+  "intx": "Imunossupressores (↓ resposta).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "Adulto não vacinado: 1 dose de VPC20 (ou VPC15 seguida de VPP23 ≥8 semanas a 1 ano depois, conforme norma). Vacinados previamente: conforme norma.",
+  "ir": "Sem ajuste (DRC é indicação).",
+  "ih": "Sem ajuste.",
+  "ped": "Conforme PNV.",
+  "gr": "Usar se indicação forte.",
+  "tags": "vacina, vacina-inativada",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-hepatite-a",
+  "dci": "Vacina contra a hepatite A",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Havrix 1440/720; Vaqta; Twinrix (com hepatite B); Vivaxim (com febre tifoide)",
+  "apres": "susp. inj. IM (adulto 1440 U ELISA; pediátrica 720 U)",
+  "ind": "Viajantes para países de endemicidade intermédia/alta; homens que têm sexo com homens; doença hepática crónica; utilizadores de drogas; profilaxia pós-exposição (até 2 semanas).",
+  "ea": "Dor no local, cefaleia, mal-estar, febre ligeira.",
+  "ci": "Anafilaxia a dose anterior.",
+  "prec": "Proteção começa ~2 semanas após 1.ª dose (vacinar mesmo em partida próxima).",
+  "intx": "Imunoglobulina (administrar em locais diferentes).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "2 doses IM: 0 e 6–12 meses (Twinrix: 0, 1, 6 meses; esquema acelerado 0, 7, 21 dias + 12 meses).",
+  "ir": "Sem ajuste (resposta menor em diálise).",
+  "ih": "Indicação em hepatopatia crónica.",
+  "ped": "≥1 ano: formulação pediátrica, 2 doses.",
+  "gr": "Utilizável se indicação.",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-hepatite-b",
+  "dci": "Vacina contra a hepatite B",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Engerix-B; HBVaxPro; Fendrix (diálise); Heplisav B; Twinrix",
+  "apres": "susp. inj. IM 20 µg (adulto), 10 µg (pediátrica); 40 µg (diálise)",
+  "ind": "PNV (recém-nascidos); adultos de risco: profissionais de saúde, DRC/diálise, doença hepática, VIH, contactos de portadores, comportamentos sexuais de risco, utilizadores de drogas, viajantes de longa duração; profilaxia pós-exposição (com imunoglobulina quando indicado).",
+  "ea": "Dor no local, fadiga, febre ligeira.",
+  "ci": "Anafilaxia a dose anterior ou à levedura.",
+  "prec": "Doseamento de anti-HBs 1–2 meses após esquema em profissionais de saúde, imunodeprimidos e dialisados (≥10 mUI/mL = protegido).",
+  "intx": "Imunossupressores (↓ resposta).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "3 doses: 0, 1 e 6 meses (acelerado: 0, 1, 2 + 12 meses; ou 0, 7, 21 dias + 12 meses). Heplisav B: 2 doses (0 e 1 mês). Diálise: doses de 40 µg (esquemas próprios).",
+  "ir": "Doses e esquemas reforçados em diálise.",
+  "ih": "Indicação em hepatopatia crónica.",
+  "ped": "PNV: ao nascer, 2 e 6 meses.",
+  "gr": "Utilizável se indicação.",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-febre-tifoide",
+  "dci": "Vacina contra a febre tifoide",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Typhim Vi (polissacárida inj.); Vivotif (oral viva, disponibilidade variável)",
+  "apres": "sol. inj. IM 25 µg; cáps. gastrorresistentes (oral)",
+  "ind": "Viajantes para áreas endémicas (subcontinente indiano, sudeste asiático, África, América Latina), sobretudo estadias longas ou condições de higiene precárias.",
+  "ea": "Dor local, febre, cefaleia; oral: sintomas GI.",
+  "ci": "Anafilaxia prévia; oral (viva): imunodepressão, gravidez, doença GI aguda, antibióticos concomitantes.",
+  "prec": "Eficácia 50–70% (manter precauções alimentares). Administrar ≥2 semanas antes da viagem.",
+  "intx": "Oral: antibióticos e antimaláricos (mefloquina, proguanil) inativam (separar ≥3 dias / conforme RCM).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "Injetável: 1 dose IM; reforço cada 3 anos se exposição mantida. Oral: 1 cápsula em dias alternados (3–4 doses).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Injetável ≥2 anos.",
+  "gr": "Injetável se risco elevado; oral contraindicada.",
+  "tags": "vacina, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-febre-amarela",
+  "dci": "Vacina contra a febre amarela",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Stamaril",
+  "apres": "pó e solvente p/ susp. inj. (vírus vivo atenuado)",
+  "ind": "Viajantes para zonas de transmissão em África subsariana e América do Sul tropical; requisito de entrada em alguns países (Certificado Internacional de Vacinação, válido 10 dias após).",
+  "ea": "Cefaleia, mialgias, febre ligeira (5–10 dias); doença viscerotrópica e neurotrópica associadas à vacina (raras; maior risco ≥60 anos e primeira dose).",
+  "ci": "Imunodepressão (incluindo corticoides em dose imunossupressora, biológicos, VIH com CD4 <200); doença ou cirurgia do timo; alergia grave ao ovo; <6 meses; aleitamento de <6 meses (relativo).",
+  "prec": "≥60 anos: avaliar risco-benefício. Administrar ≥10 dias antes da viagem. Só em centros de vacinação internacional. Outras vacinas vivas: no mesmo dia ou com intervalo de 4 semanas.",
+  "intx": "Imunossupressores (contraindicado); outras vacinas vivas (intervalo 28 dias se não simultâneas).",
+  "int": [
+   [
+    "imunossupressor",
+    "doença vacinal grave (contraindicado)",
+    3
+   ],
+   [
+    "vacina-viva",
+    "interferência (mesmo dia ou 4 semanas)",
+    2
+   ]
+  ],
+  "pos": "1 dose SC/IM (dose única confere proteção vitalícia na maioria; reforço em situações específicas conforme norma).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥9 meses (6–9 meses só se risco elevado inevitável).",
+  "gr": "Evitar; se viagem inadiável para zona de alto risco, avaliar.",
+  "tags": "vacina, vacina-viva, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-raiva",
+  "dci": "Vacina contra a raiva",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Verorab; Rabipur",
+  "apres": "pó e solvente p/ susp. inj. IM",
+  "ind": "Profilaxia pré-exposição (viajantes para zonas endémicas com risco de contacto com animais ou acesso limitado a cuidados, profissionais expostos); profilaxia pós-exposição (com imunoglobulina antirrábica em exposições de categoria III em não vacinados).",
+  "ea": "Dor local, cefaleia, mialgias, febre.",
+  "ci": "Pré-exposição: anafilaxia prévia. Pós-exposição: nenhuma.",
+  "prec": "Pós-exposição: lavar a ferida 15 min com água e sabão. Contactar o centro de referência.",
+  "intx": "Cloroquina e hidroxicloroquina podem reduzir resposta (via intradérmica); imunossupressores; imunoglobulina antirrábica (não exceder dose).",
+  "int": [
+   [
+    "hidroxicloroquina",
+    "↓ resposta vacinal",
+    1
+   ],
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    2
+   ]
+  ],
+  "pos": "Pré-exposição: 2 doses IM nos dias 0 e 7 (OMS).\nPós-exposição em não vacinado: dias 0, 3, 7 e 14 (+ imunoglobulina na categoria III, imunodeprimidos com 5.ª dose ao dia 28).\nPós-exposição em previamente vacinado: dias 0 e 3, sem imunoglobulina.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Mesmo esquema.",
+  "gr": "Pós-exposição sem restrições; pré-exposição se risco.",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-colera",
+  "dci": "Vacina contra a cólera (oral)",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Dukoral; Vaxchora (viva, disponibilidade variável)",
+  "apres": "susp. oral com granulado efervescente (inativada, com subunidade B da toxina)",
+  "ind": "Viajantes para zonas com surtos de cólera (trabalho humanitário, campos de refugiados); uso limitado na diarreia do viajante por ETEC (fora da indicação em alguns países).",
+  "ea": "Desconforto abdominal, diarreia ligeira.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Não comer nem beber 1 h antes e depois. Não substitui medidas de higiene.",
+  "intx": "Sem interações relevantes (Vaxchora: antibióticos e cloroquina).",
+  "int": [],
+  "pos": "Adultos e ≥6 anos: 2 doses com intervalo de 1–6 semanas, completar ≥1 semana antes da viagem; reforço após 2 anos.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "2–6 anos: 3 doses.",
+  "gr": "Usar se risco elevado.",
+  "tags": "vacina, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-encefalite-japonesa",
+  "dci": "Vacina contra a encefalite japonesa",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Ixiaro",
+  "apres": "susp. inj. IM 0,5 mL (inativada)",
+  "ind": "Viajantes para áreas endémicas da Ásia (estadias ≥1 mês, ou mais curtas com exposição rural, arrozais, estação das chuvas).",
+  "ea": "Dor local, cefaleia, mialgias, fadiga.",
+  "ci": "Anafilaxia prévia (incluindo ao sulfato de protamina).",
+  "prec": "Completar esquema ≥1 semana antes da exposição.",
+  "intx": "Imunossupressores (↓ resposta).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "2 doses IM: dias 0 e 28 (18–65 anos: esquema rápido 0 e 7); reforço 12–24 meses depois se exposição continuada.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥2 meses: 0,25 mL (<3 anos).",
+  "gr": "Evitar salvo risco elevado.",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-encefalite-carraca",
+  "dci": "Vacina contra a encefalite da carraça",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "FSME-Immun; Encepur",
+  "apres": "susp. inj. IM (inativada); formulações pediátricas",
+  "ind": "Viajantes e residentes em áreas endémicas da Europa Central, de Leste e Escandinávia (atividades em florestas e campos na primavera/verão).",
+  "ea": "Dor local, cefaleia, febre (sobretudo crianças), mialgias.",
+  "ci": "Anafilaxia prévia; alergia grave ao ovo (relativa).",
+  "prec": "Proteção após 2.ª dose (esquema rápido disponível).",
+  "intx": "Imunossupressores.",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "FSME-Immun: 0, 1–3 meses e 5–12 meses após a 2.ª (rápido: 0 e 14 dias); 1.º reforço após 3 anos, depois cada 5 anos (cada 3 anos se ≥60 anos).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥1 ano: formulação pediátrica.",
+  "gr": "Usar se risco elevado.",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-herpes-zoster",
+  "dci": "Vacina contra o herpes zóster (recombinante)",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Shingrix",
+  "apres": "pó e susp. p/ susp. inj. IM (recombinante adjuvada)",
+  "ind": "Prevenção do herpes zóster e nevralgia pós-herpética em ≥50 anos e em adultos ≥18 anos com risco aumentado (imunodepressão).",
+  "ea": "Dor local intensa, mialgias, fadiga, cefaleia, arrepios, febre (1–3 dias).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Não é viva: utilizável em imunodeprimidos. Pode administrar-se após episódio de zóster (após resolução).",
+  "intx": "Imunossupressores (↓ resposta, mas indicada).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "2 doses IM com intervalo de 2–6 meses (1–2 meses em imunodeprimidos).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não aplicável.",
+  "gr": "Evitar (sem dados).",
+  "tags": "vacina, vacina-inativada",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-vsr",
+  "dci": "Vacina contra o vírus sincicial respiratório",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Arexvy; Abrysvo; mResvia",
+  "apres": "susp. inj. IM 0,5 mL",
+  "ind": "Prevenção de doença respiratória do trato inferior por VSR em ≥60 anos (e 50–59 com risco, conforme RCM); Abrysvo: grávidas entre as 24 e 36 semanas (proteção do recém-nascido).",
+  "ea": "Dor local, fadiga, cefaleia, mialgias; Guillain-Barré (sinal raro em ≥60 anos).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Seguir normas da DGS sobre elegibilidade e financiamento. Dose única (sem reforço anual estabelecido).",
+  "intx": "Coadministração com gripe possível (ligeira redução de títulos).",
+  "int": [],
+  "pos": "1 dose IM.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Lactentes: proteção com anticorpo monoclonal (nirsevimab), não com estas vacinas.",
+  "gr": "Abrysvo indicada às 24–36 semanas.",
+  "tags": "vacina, vacina-inativada",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "vacina-meningococica-acwy",
+  "dci": "Vacina meningocócica conjugada ACWY",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Nimenrix; Menveo; MenQuadfi",
+  "apres": "pó/sol. p/ inj. IM 0,5 mL",
+  "ind": "Viajantes para a \"cintura da meningite\" africana e peregrinação a Meca (obrigatória); asplenia, défices do complemento, eculizumab; profissionais de laboratório; adolescentes (conforme PNV).",
+  "ea": "Dor local, cefaleia, fadiga, febre.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Asplenia e défice de complemento: 2 doses e reforços a cada 5 anos. Associar MenB nos grupos de risco.",
+  "intx": "Imunossupressores (↓ resposta; eculizumab mantém risco apesar da vacina).",
+  "int": [
+   [
+    "imunossupressor",
+    "↓ resposta vacinal",
+    1
+   ]
+  ],
+  "pos": "1 dose IM (≥10 dias antes da viagem); grupos de risco: 2 doses com 8 semanas e reforço cada 5 anos.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥6 semanas (conforme marca).",
+  "gr": "Usar se indicação.",
+  "tags": "vacina, vacina-inativada, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "imunoglobulina-antitetanica",
+  "dci": "Imunoglobulina humana antitetânica",
+  "grupo": 18,
+  "cod": "18.3",
+  "marcas": "Tetagam P (confirmar); Igantet (confirmar)",
+  "apres": "sol. inj. IM 250 UI",
+  "ind": "Profilaxia do tétano em ferida de risco em doentes não vacinados, com esquema incompleto ou desconhecido, ou imunodeprimidos; tratamento do tétano.",
+  "ea": "Dor local, febre; reações alérgicas raras.",
+  "ci": "Hipersensibilidade a imunoglobulinas humanas (relativa).",
+  "prec": "Administrar em local diferente da vacina, com seringa diferente. Não por via IV.",
+  "intx": "Vacinas vivas (ex.: sarampo): adiar 3 meses após imunoglobulina.",
+  "int": [
+   [
+    "vacina-viva",
+    "↓ resposta à vacina viva (adiar 3 meses)",
+    2
+   ]
+  ],
+  "pos": "Profilaxia: 250 UI IM (500 UI se ferida muito contaminada ou >24 h). Tratamento: 3000–6000 UI IM.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Mesma dose.",
+  "gr": "Utilizável.",
+  "tags": "imunoglobulina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "imunoglobulina-anti-d",
+  "dci": "Imunoglobulina humana anti-D",
+  "grupo": 18,
+  "cod": "18.3",
+  "marcas": "Rhophylac; WinRho (confirmar)",
+  "apres": "sol. inj. 300 µg (1500 UI)",
+  "ind": "Prevenção da aloimunização Rh(D) em mulheres Rh negativas: profilaxia pré-natal (28 semanas), pós-parto de recém-nascido Rh positivo, aborto, gravidez ectópica, procedimentos invasivos, traumatismo abdominal, hemorragia; transfusão incompatível.",
+  "ea": "Dor local, febre, cefaleia; hemólise (em indivíduos Rh positivos, uso na PTI).",
+  "ci": "Hipersensibilidade; Rh positivos (para indicação obstétrica).",
+  "prec": "Pós-parto: administrar até 72 h. Teste de Kleihauer para hemorragias feto-maternas extensas.",
+  "intx": "Vacinas vivas (adiar 3 meses).",
+  "int": [
+   [
+    "vacina-viva",
+    "↓ resposta à vacina viva",
+    2
+   ]
+  ],
+  "pos": "Pré-natal: 300 µg IM/IV às 28 semanas. Pós-parto: 300 µg até 72 h (ajustar à hemorragia feto-materna). Eventos sensibilizantes: 300 µg (ou 50–120 µg no 1.º trimestre, conforme RCM).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não aplicável.",
+  "gr": "Indicação.",
+  "tags": "imunoglobulina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

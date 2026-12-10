@@ -1,0 +1,406 @@
+[
+ {
+  "id": "cloreto-de-potassio-iv",
+  "dci": "Cloreto de potássio (injetável)",
+  "grupo": 12,
+  "cod": "12.2.4",
+  "marcas": "Cloreto de potássio 7,45% e 14,9% (vários); soluções pré-diluídas",
+  "apres": "concentrado p/ sol. p/ perf. 7,45% (1 mEq/mL), 14,9% (2 mEq/mL); sacos pré-misturados",
+  "ind": "Hipocaliemia moderada a grave ou quando a via oral não é possível; prevenção em fluidoterapia.",
+  "ea": "Dor e flebite no local; hipercaliemia; arritmias e paragem cardíaca com administração rápida ou concentrada.",
+  "ci": "Hipercaliemia; IR grave com oligúria; administração em bólus ou não diluída.",
+  "prec": "Medicamento de alerta máximo: NUNCA em bólus nem IM. Diluir sempre. Via periférica: concentração ≤40 mEq/L (até 60–80 com protocolo); velocidade habitual ≤10 mEq/h (até 20 mEq/h com monitorização ECG, via central para concentrações maiores). Corrigir magnésio.",
+  "intx": "IECA, ARA, poupadores de K⁺, trimetoprim, heparina: hipercaliemia.",
+  "int": [
+   [
+    "k-poupador",
+    "hipercaliemia",
+    3
+   ],
+   [
+    "ieca",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "ara",
+    "hipercaliemia",
+    2
+   ]
+  ],
+  "pos": "K⁺ 3,0–3,4: geralmente oral; IV 10–20 mEq em 1–2 h. K⁺ <3,0 ou sintomática: 10–20 mEq/h com monitorização (dose total conforme déficit e potássio de controlo cada 2–4 h).",
+  "ir": "Reduzir dose e vigiar de perto; contraindicado em oligúria.",
+  "ih": "Sem ajuste.",
+  "ped": "0,5–1 mEq/kg em 1–2 h (máx. 20 mEq), com monitorização.",
+  "gr": "Utilizável.",
+  "tags": "potassio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "cloreto-de-sodio",
+  "dci": "Cloreto de sódio",
+  "grupo": 12,
+  "cod": "12.2.5",
+  "marcas": "Soro fisiológico 0,9% (vários); NaCl 3%, 7,5%, 20% (hipertónicos)",
+  "apres": "sol. p/ perf. 0,9%; 3%; ampolas 10% e 20% (concentrado)",
+  "ind": "0,9%: reposição de volume e de sódio, veículo de fármacos. Hipertónico: hiponatremia grave sintomática; hipertensão intracraniana.",
+  "ea": "0,9% em grande volume: acidose hiperclorémica, sobrecarga hídrica, edemas. Hipertónico: sobrecorreção da natremia e desmielinização osmótica; flebite.",
+  "ci": "Hipernatremia; sobrecarga de volume (relativo).",
+  "prec": "Hiponatremia crónica: não exceder correção de 8–10 mmol/L em 24 h (6–8 em alto risco: alcoolismo, desnutrição, hipocaliemia, cirrose). Natremia cada 2–4 h durante correção com hipertónico. Concentrados a 20% devem ser diluídos.",
+  "intx": "Lítio (excreção aumenta com sobrecarga de sódio).",
+  "int": [
+   [
+    "litio",
+    "↓ níveis de lítio",
+    1
+   ]
+  ],
+  "pos": "Hiponatremia grave sintomática: NaCl 3% 150 mL (ou 2 mL/kg) IV em 20 min; repetir até 2–3 vezes até melhoria clínica ou subida de 5 mmol/L.\nHipertensão intracraniana: NaCl 3% 250 mL ou 7,5% conforme protocolo.\nVolume: 0,9% conforme necessidade.",
+  "ir": "Precaução (sobrecarga).",
+  "ih": "Precaução em ascite.",
+  "ped": "Hiponatremia grave: NaCl 3% 2 mL/kg (máx. 100 mL) em 10–20 min.",
+  "gr": "Utilizável.",
+  "tags": "soro",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "lactato-de-ringer",
+  "dci": "Solução de Ringer lactato",
+  "grupo": 12,
+  "cod": "12.2.8",
+  "marcas": "Lactato de Ringer (vários); soluções equilibradas (Plasma-Lyte, Sterofundin)",
+  "apres": "sol. p/ perf. 500, 1000 mL",
+  "ind": "Reposição de volume e eletrólitos (cristaloide equilibrado): sépsis, trauma, perioperatório, cetoacidose, pancreatite, queimados.",
+  "ea": "Sobrecarga hídrica; hiperlactatemia ligeira; hipercaliemia (raramente relevante).",
+  "ci": "Hipervolemia; hipercalcemia (Ringer contém cálcio).",
+  "prec": "Não administrar na mesma linha que sangue (cálcio, coagulação) nem com ceftriaxona (precipitação em recém-nascidos). Precaução em edema cerebral (ligeiramente hipotónico).",
+  "intx": "Ceftriaxona (precipitação com cálcio na mesma linha).",
+  "int": [
+   [
+    "ceftriaxona",
+    "precipitação cálcio-ceftriaxona na mesma linha",
+    2
+   ]
+  ],
+  "pos": "Conforme necessidade: bólus 500 mL (ou 30 mL/kg na sépsis com hipoperfusão), reavaliar resposta.",
+  "ir": "Sem ajuste habitual (potássio 4 mmol/L).",
+  "ih": "Precaução em IH grave (metabolização do lactato).",
+  "ped": "Bólus 10–20 mL/kg.",
+  "gr": "Utilizável.",
+  "tags": "soro",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "glucose",
+  "dci": "Glucose",
+  "grupo": 12,
+  "cod": "12.2.7",
+  "marcas": "Glucose 5%, 10%, 30%, 50% (vários)",
+  "apres": "sol. p/ perf. 5%, 10%; ampolas 30% e 50%",
+  "ind": "Hipoglicemia (hipertónica); aporte calórico e água livre (5%); associada à insulina na hipercaliemia e cetoacidose; veículo de fármacos.",
+  "ea": "Hiperglicemia; hiponatremia (5% em excesso); flebite e necrose por extravasão (hipertónicas); síndrome de realimentação; encefalopatia de Wernicke em doentes de risco.",
+  "ci": "Hiperglicemia; anúria (relativo); hemorragia intracraniana (hipertónica, relativo).",
+  "prec": "Em alcoólicos/desnutridos dar tiamina antes. Glucose 5% não é solução de reposição de volume. Hipertónica por veia de grande calibre.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "Hipoglicemia: 15–25 g IV (30–50 mL de glucose 50% ou 75–100 mL de glucose 30%/20%), depois perfusão de glucose 10% e alimentação oral.\nHipercaliemia: 25 g com 10 U de insulina.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Hipoglicemia: 2–5 mL/kg de glucose 10% (0,2–0,5 g/kg).",
+  "gr": "Utilizável.",
+  "tags": "soro",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "bicarbonato-de-sodio",
+  "dci": "Bicarbonato de sódio",
+  "grupo": 12,
+  "cod": "12.1.2",
+  "marcas": "Bicarbonato de sódio 8,4% (1 mEq/mL) e 1,4% (vários); comp. 500 mg (oral)",
+  "apres": "sol. inj. 8,4%; sol. p/ perf. 1,4%; comp. orais",
+  "ind": "Acidose metabólica grave (pH <7,1–7,2) em situações selecionadas; hipercaliemia com acidose; intoxicação por antidepressivos tricíclicos e outros bloqueadores dos canais de sódio (QRS largo); alcalinização urinária (salicilatos, metotrexato, rabdomiólise); acidose metabólica crónica da DRC (oral).",
+  "ea": "Hipernatremia, sobrecarga de volume, alcalose metabólica, hipocaliemia, hipocalcemia ionizada; necrose por extravasão (8,4%).",
+  "ci": "Alcalose metabólica ou respiratória; hipocalcemia; hipoventilação não corrigida (agrava acidose intracelular).",
+  "prec": "Na acidose láctica e cetoacidose o benefício é limitado. Vigiar potássio, sódio e cálcio. Não misturar com cálcio ou catecolaminas na mesma linha.",
+  "intx": "Altera excreção renal de fármacos (↑ excreção de salicilatos, lítio, fenobarbital; ↓ de anfetaminas e quinidina).",
+  "int": [
+   [
+    "litio",
+    "↓ níveis de lítio",
+    1
+   ],
+   [
+    "acido-acetilsalicilico",
+    "↑ excreção de salicilatos",
+    1
+   ]
+  ],
+  "pos": "Intoxicação por tricíclicos com QRS >100 ms: 1–2 mEq/kg IV em bólus, repetir até QRS estreitar e pH 7,45–7,55.\nAcidose grave: 50–100 mEq IV lento, guiado por gasometria.\nDRC (oral): 500–1000 mg 2–3×/dia.",
+  "ir": "Precaução (sobrecarga de sódio).",
+  "ih": "Precaução.",
+  "ped": "1–2 mEq/kg IV lento (diluído a 4,2% em lactentes).",
+  "gr": "Usar só se necessário.",
+  "tags": "alcalinizante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "gluconato-de-calcio",
+  "dci": "Gluconato de cálcio",
+  "grupo": 12,
+  "cod": "12.2.1",
+  "marcas": "Gluconato de cálcio 10% (vários)",
+  "apres": "sol. inj. 10% (≈0,22 mmol/mL de Ca²⁺; 10 mL = 2,2 mmol)",
+  "ind": "Hipocalcemia aguda sintomática; estabilização da membrana na hipercaliemia com alterações ECG; intoxicação por antagonistas do cálcio ou hipermagnesiemia; queimaduras por ácido fluorídrico (tópico/infiltração).",
+  "ea": "Bradicardia, arritmias e hipotensão com administração rápida; necrose tecidular por extravasão (menor que cloreto de cálcio); sensação de calor.",
+  "ci": "Hipercalcemia; intoxicação digitálica (relativo; usar com extrema precaução).",
+  "prec": "IV lenta (≥3–10 min) com monitorização ECG. Não misturar com bicarbonato ou fosfatos. O cloreto de cálcio 10% tem cerca de 3× mais cálcio (via central).",
+  "intx": "Digoxina (arritmias); ceftriaxona (precipitação); bicarbonato e fosfatos (precipitação).",
+  "int": [
+   [
+    "digoxina",
+    "arritmias graves",
+    3
+   ],
+   [
+    "ceftriaxona",
+    "precipitação (não na mesma linha)",
+    2
+   ]
+  ],
+  "pos": "Hipercaliemia com alterações ECG: 30 mL de gluconato 10% IV em 5–10 min; repetir se persistirem.\nHipocalcemia sintomática: 10–20 mL em 10 min, depois perfusão 0,5–1,5 mg/kg/h de cálcio elementar.",
+  "ir": "Vigiar cálcio.",
+  "ih": "Sem ajuste.",
+  "ped": "0,5 mL/kg de gluconato 10% (máx. 20 mL) IV lento.",
+  "gr": "Utilizável.",
+  "tags": "calcio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "sulfato-de-magnesio",
+  "dci": "Sulfato de magnésio",
+  "grupo": 12,
+  "cod": "12.2.3",
+  "marcas": "Sulfato de magnésio 20% e 50% (vários)",
+  "apres": "sol. inj. 20% (2 g/10 mL), 50% (5 g/10 mL)",
+  "ind": "Hipomagnesiemia grave ou sintomática; torsade de pointes; prevenção e tratamento da eclâmpsia; asma aguda grave; neuroproteção fetal no parto pré-termo; arritmias com hipomagnesiemia.",
+  "ea": "Rubor, calor, hipotensão; com níveis elevados: perda dos reflexos osteotendinosos (>7 mEq/L), depressão respiratória, bloqueio cardíaco e paragem.",
+  "ci": "Bloqueio AV; miastenia gravis (relativo); IR grave (doses de manutenção).",
+  "prec": "Vigiar reflexos rotulianos, frequência respiratória e diurese na eclâmpsia. Antídoto: gluconato de cálcio 10%.",
+  "intx": "Bloqueadores neuromusculares (potenciação); antagonistas do cálcio (hipotensão, nifedipina); aminoglicosídeos.",
+  "int": [
+   [
+    "bloqueador-neuromuscular",
+    "potenciação do bloqueio",
+    2
+   ],
+   [
+    "nifedipina",
+    "hipotensão, bloqueio neuromuscular",
+    2
+   ],
+   [
+    "aminoglicosideo",
+    "potenciação do bloqueio neuromuscular",
+    1
+   ]
+  ],
+  "pos": "Torsade de pointes: 2 g IV em 1–2 min (ou 10–15 min se pulso).\nEclâmpsia: carga 4–6 g IV em 15–20 min, depois 1–2 g/h durante 24 h.\nAsma grave: 2 g IV em 20 min.\nHipomagnesiemia: 1–2 g em 15–60 min, depois perfusão conforme níveis.",
+  "ir": "Reduzir manutenção e vigiar níveis (eliminação renal).",
+  "ih": "Sem ajuste.",
+  "ped": "Asma grave: 40–50 mg/kg (máx. 2 g) IV em 20 min.",
+  "gr": "Indicação (eclâmpsia, neuroproteção fetal).",
+  "tags": "magnesio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fosfato-de-potassio",
+  "dci": "Fosfato de potássio (injetável)",
+  "grupo": 12,
+  "cod": "12.2.2",
+  "marcas": "Fosfato monopotássico/dipotássico (vários; preparações hospitalares); Glycophos (glicerofosfato de sódio)",
+  "apres": "concentrado p/ sol. p/ perf. (conforme preparação: mmol de fosfato e mEq de potássio por mL)",
+  "ind": "Hipofosfatemia moderada a grave (síndrome de realimentação, cetoacidose, alcoolismo, carboximaltose férrica); nutrição parentérica.",
+  "ea": "Hipocalcemia, hipercaliemia, hiperfosfatemia, calcificações metastáticas; flebite.",
+  "ci": "Hiperfosfatemia; hipercaliemia; hipocalcemia (relativo); IR grave.",
+  "prec": "Diluir sempre e administrar lentamente (ex.: 0,08–0,16 mmol/kg em 4–6 h). Vigiar fósforo, cálcio e potássio. Usar fosfato de sódio se hipercaliemia.",
+  "intx": "Soluções com cálcio (precipitação).",
+  "int": [
+   [
+    "calcio",
+    "precipitação na mesma solução; hipocalcemia",
+    2
+   ]
+  ],
+  "pos": "Hipofosfatemia moderada (1–2 mg/dL): 0,08–0,24 mmol/kg em 4–6 h; grave (<1 mg/dL): 0,25–0,5 mmol/kg em 8–12 h (máx. 50 mmol).",
+  "ir": "Reduzir dose (50%) e vigiar.",
+  "ih": "Sem ajuste.",
+  "ped": "0,15–0,3 mmol/kg em 6 h.",
+  "gr": "Utilizável.",
+  "tags": "potassio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "albumina-humana",
+  "dci": "Albumina humana",
+  "grupo": 12,
+  "cod": "12.6",
+  "marcas": "Albunorm; Albutein; Human Albumin (vários)",
+  "apres": "sol. p/ perf. 5% e 20%",
+  "ind": "Paracentese de grande volume (>5 L) na cirrose; peritonite bacteriana espontânea (prevenção da síndrome hepatorrenal); síndrome hepatorrenal (com terlipressina); restabelecimento de volume em situações selecionadas (queimados, plasmaferese).",
+  "ea": "Sobrecarga de volume e edema pulmonar; reações alérgicas; febre.",
+  "ci": "Insuficiência cardíaca grave; anemia grave (relativo).",
+  "prec": "Vigiar sinais de sobrecarga. Não é indicada para corrigir hipoalbuminemia isolada.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "Paracentese: 6–8 g por litro removido (se >5 L).\nPBE: 1,5 g/kg no dia 1 e 1 g/kg no dia 3.\nSíndrome hepatorrenal: 1 g/kg no dia 1 (máx. 100 g), depois 20–40 g/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Indicação.",
+  "ped": "Uso especializado.",
+  "gr": "Utilizável.",
+  "tags": "expansor-plasmatico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "sevelamero",
+  "dci": "Sevelâmero",
+  "grupo": 12,
+  "cod": "12.7.1",
+  "marcas": "Renvela; Renagel; genéricos",
+  "apres": "comp. 800 mg (carbonato); pó p/ susp. oral 2,4 g",
+  "ind": "Hiperfosfatemia na doença renal crónica (diálise e pré-diálise, conforme formulação).",
+  "ea": "Náuseas, vómitos, dispepsia, obstipação, flatulência; obstrução intestinal (rara).",
+  "ci": "Hipofosfatemia; obstrução intestinal.",
+  "prec": "Tomar com as refeições. Pode reduzir absorção de vitaminas lipossolúveis e folatos.",
+  "intx": "Reduz absorção de ciprofloxacina, micofenolato, levotiroxina, ciclosporina, tacrolímus (separar 1 h antes ou 3 h depois).",
+  "int": [
+   [
+    "quinolona",
+    "↓ absorção da quinolona",
+    2
+   ],
+   [
+    "levotiroxina",
+    "↓ absorção",
+    2
+   ],
+   [
+    "ciclosporina",
+    "↓ níveis",
+    2
+   ],
+   [
+    "tacrolimus",
+    "↓ níveis",
+    2
+   ]
+  ],
+  "pos": "800–1600 mg 3×/dia com as refeições, ajustar pelo fósforo (2,4–12 g/dia).",
+  "ir": "Indicação na DRC.",
+  "ih": "Sem ajuste.",
+  "ped": "≥6 anos: dose por superfície corporal.",
+  "gr": "Usar só se necessário.",
+  "tags": "quelante-fosforo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ciclossilicato-de-zirconio",
+  "dci": "Ciclossilicato de zircónio sódico",
+  "grupo": 12,
+  "cod": "12.7.2",
+  "marcas": "Lokelma",
+  "apres": "pó p/ susp. oral 5 g, 10 g",
+  "ind": "Hipercaliemia (aguda e crónica), permitindo manter IECA/ARA/ARM.",
+  "ea": "Edema (conteúdo de sódio), hipocaliemia.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Conteúdo de sódio (~400 mg por 5 g): vigiar edema em IC. Não é tratamento de emergência isolado em arritmias (início de efeito ~1 h).",
+  "intx": "Altera absorção de fármacos dependentes do pH gástrico (separar 2 h): azóis, tacrolímus, dabigatrano, antirretrovirais.",
+  "int": [
+   [
+    "tacrolimus",
+    "alteração da absorção (separar 2 h)",
+    2
+   ],
+   [
+    "itraconazol",
+    "↓ absorção",
+    1
+   ]
+  ],
+  "pos": "Correção: 10 g 3×/dia até 72 h. Manutenção: 5 g 1×/dia (até 10 g/dia ou 5 g em dias alternados). Hemodiálise: 5 g nos dias sem diálise.",
+  "ir": "Indicação.",
+  "ih": "Sem ajuste.",
+  "ped": "Não estabelecida.",
+  "gr": "Evitar.",
+  "tags": "quelante-potassio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "patiromero",
+  "dci": "Patirómero",
+  "grupo": 12,
+  "cod": "12.7.2",
+  "marcas": "Veltassa",
+  "apres": "pó p/ susp. oral 8,4, 16,8, 25,2 g",
+  "ind": "Hipercaliemia crónica (permitindo manter IECA/ARA/ARM).",
+  "ea": "Obstipação, hipomagnesiemia, diarreia, flatulência.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Início de ação lento (~7 h): não usar em emergência. Vigiar magnésio. Conservar refrigerado.",
+  "intx": "Liga-se a outros fármacos orais: separar ≥3 h (levotiroxina, ciprofloxacina, metformina).",
+  "int": [
+   [
+    "levotiroxina",
+    "↓ absorção (separar 3 h)",
+    2
+   ],
+   [
+    "quinolona",
+    "↓ absorção",
+    2
+   ]
+  ],
+  "pos": "8,4 g 1×/dia; ajustar semanalmente em 8,4 g até 25,2 g/dia.",
+  "ir": "Indicação.",
+  "ih": "Sem ajuste.",
+  "ped": "≥12 anos: conforme RCM.",
+  "gr": "Usar só se necessário.",
+  "tags": "quelante-potassio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "poliestireno-sulfonato-de-calcio",
+  "dci": "Polistireno sulfonato de cálcio",
+  "grupo": 12,
+  "cod": "12.7.2",
+  "marcas": "Resincalcio; Sorbisterit",
+  "apres": "pó oral/retal 15 g",
+  "ind": "Hipercaliemia (sobretudo em IR), quando outros quelantes não disponíveis.",
+  "ea": "Obstipação, impactação fecal, náuseas; necrose intestinal (rara, sobretudo com sorbitol); hipercalcemia, hipomagnesiemia.",
+  "ci": "K⁺ <5 mmol/L; hiperparatiroidismo, mieloma, sarcoidose (hipercalcemia); doença obstrutiva intestinal; recém-nascidos (oral).",
+  "prec": "Evitar associação com sorbitol. Início de efeito lento (horas a dias).",
+  "intx": "Antiácidos com alumínio/magnésio (alcalose); digoxina (toxicidade se hipocaliemia); levotiroxina e lítio (↓ absorção).",
+  "int": [
+   [
+    "digoxina",
+    "hipocaliemia ↑ toxicidade",
+    2
+   ],
+   [
+    "levotiroxina",
+    "↓ absorção",
+    1
+   ],
+   [
+    "litio",
+    "↓ absorção",
+    1
+   ]
+  ],
+  "pos": "Oral: 15 g 3–4×/dia. Retal: 30 g em retenção 9 h.",
+  "ir": "Indicação.",
+  "ih": "Sem ajuste.",
+  "ped": "0,5–1 g/kg/dia.",
+  "gr": "Usar só se necessário.",
+  "tags": "quelante-potassio",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

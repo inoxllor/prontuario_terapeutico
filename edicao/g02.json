@@ -1,0 +1,2732 @@
+[
+ {
+  "id": "propofol",
+  "dci": "Propofol",
+  "grupo": 2,
+  "cod": "2.1",
+  "marcas": "Diprivan; genéricos",
+  "apres": "emulsão inj. 10 mg/mL e 20 mg/mL",
+  "ind": "Indução e manutenção de anestesia geral; sedação em cuidados intensivos e para procedimentos.",
+  "ea": "Hipotensão, apneia e depressão respiratória; dor à injeção; bradicardia; hipertrigliceridemia; síndrome de perfusão do propofol (acidose, rabdomiólise, arritmias) com doses altas e prolongadas.",
+  "ci": "Alergia ao ovo ou soja (conforme RCM, relativa); sedação prolongada em <16 anos em UCI.",
+  "prec": "Apenas com capacidade de gestão da via aérea e monitorização. Reduzir dose em idosos, hipovolémicos e ASA III–IV. Técnica assética (emulsão lipídica). Vigiar triglicéridos em perfusão prolongada.",
+  "intx": "Opioides, benzodiazepinas e outros sedativos potenciam depressão respiratória e hipotensão.",
+  "int": [
+   [
+    "opioide",
+    "depressão respiratória e hipotensão aditivas",
+    2
+   ],
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    2
+   ]
+  ],
+  "pos": "Indução: 1,5–2,5 mg/kg IV titulado (idosos 1–1,5 mg/kg).\nManutenção: 4–12 mg/kg/h.\nSedação em UCI: 0,3–4 mg/kg/h (máx. 4 mg/kg/h).\nSedação para procedimento: 0,5–1 mg/kg e bólus de 10–20 mg.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste; titular.",
+  "ped": "Indução >1 mês: 2,5–3,5 mg/kg; não usar para sedação prolongada em UCI <16 anos.",
+  "gr": "Atravessa a placenta; usado em cesariana com precaução.",
+  "tags": "anestesico-geral, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "cetamina",
+  "dci": "Cetamina",
+  "grupo": 2,
+  "cod": "2.1",
+  "marcas": "Ketalar; genéricos",
+  "apres": "sol. inj. 10 mg/mL, 50 mg/mL",
+  "ind": "Indução e manutenção de anestesia, sobretudo em doente hemodinamicamente instável; sedação e analgesia para procedimentos; analgesia em dose subanestésica (off-label); estado de mal asmático (off-label).",
+  "ea": "Reações de emergência (alucinações, agitação, sonhos vívidos); hipertensão, taquicardia; hipersalivação; laringospasmo (raro); nistagmo; aumento da pressão intraocular; cistite com uso crónico.",
+  "ci": "Hipertensão não controlada ou situações em que a subida tensional é perigosa (dissecção da aorta, AVC hemorrágico recente); eclâmpsia/pré-eclâmpsia; psicose.",
+  "prec": "Preserva reflexos da via aérea e drive respiratório, mas pode haver apneia com bólus rápido. Midazolam reduz reações de emergência. Doença coronária.",
+  "intx": "Benzodiazepinas e opioides prolongam o efeito. Teofilina: convulsões. Simpaticomiméticos: hipertensão.",
+  "int": [
+   [
+    "teofilina",
+    "↓ limiar convulsivo",
+    2
+   ],
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    2
+   ],
+   [
+    "simpaticomimetico",
+    "hipertensão, taquicardia",
+    2
+   ]
+  ],
+  "pos": "Indução IV: 1–2 mg/kg em 60 s; IM: 4–10 mg/kg.\nSedação para procedimento: 1 mg/kg IV, depois 0,5 mg/kg.\nAnalgesia: 0,1–0,3 mg/kg IV ou perfusão 0,1–0,3 mg/kg/h.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução; reduzir dose em cirrose.",
+  "ped": "IV 1–2 mg/kg; IM 4–5 mg/kg (sedação para procedimentos).",
+  "gr": "Atravessa a placenta; usar se necessário.",
+  "tags": "anestesico-geral, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "etomidato",
+  "dci": "Etomidato",
+  "grupo": 2,
+  "cod": "2.1",
+  "marcas": "Hypnomidate; Etomidato-Lipuro",
+  "apres": "sol. inj. 2 mg/mL",
+  "ind": "Indução de anestesia, incluindo sequência rápida de intubação em doentes com instabilidade hemodinâmica.",
+  "ea": "Mioclonias, dor à injeção, náuseas e vómitos; supressão suprarrenal transitória (inibição da 11-β-hidroxilase) mesmo após dose única.",
+  "ci": "Sépsis (relativa, pela supressão suprarrenal); perfusão contínua; <6 meses (exceto em contexto hospitalar especializado).",
+  "prec": "Não usar para manutenção. Estabilidade hemodinâmica superior à do propofol.",
+  "intx": "Outros sedativos e opioides potenciam.",
+  "int": [
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    2
+   ],
+   [
+    "opioide",
+    "depressão respiratória",
+    2
+   ]
+  ],
+  "pos": "Indução: 0,2–0,3 mg/kg IV em 30–60 s.",
+  "ir": "Sem ajuste.",
+  "ih": "Reduzir dose em cirrose.",
+  "ped": ">10 anos: 0,15–0,3 mg/kg.",
+  "gr": "Usar se necessário.",
+  "tags": "anestesico-geral, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "lidocaina",
+  "dci": "Lidocaína",
+  "grupo": 2,
+  "cod": "2.2",
+  "marcas": "Xylocaína; genéricos",
+  "apres": "sol. inj. 1% e 2% (com ou sem adrenalina); gel 2%; spray 10%; pomada 5%; penso cutâneo 5%",
+  "ind": "Anestesia local por infiltração, bloqueio de nervos periféricos, anestesia tópica de mucosas; arritmias ventriculares (IV, uso especializado); dor neuropática localizada (penso).",
+  "ea": "Toxicidade sistémica: parestesias periorais, zumbidos, sabor metálico, confusão, convulsões, depressão respiratória, bradicardia, arritmias e colapso cardiovascular; metemoglobinemia (rara); hipersensibilidade (rara).",
+  "ci": "Hipersensibilidade a anestésicos do tipo amida; bloqueio AV completo (uso IV). Preparações com adrenalina: evitar em extremidades terminais de circulação comprometida (conforme RCM).",
+  "prec": "Aspirar antes de injetar. Respeitar dose máxima. Em toxicidade sistémica: suporte e emulsão lipídica a 20%. Precaução em IH e IC.",
+  "intx": "Amiodarona, bloqueadores beta e cimetidina aumentam níveis. Antiarrítmicos classe I: toxicidade aditiva.",
+  "int": [
+   [
+    "amiodarona",
+    "↑ níveis de lidocaína",
+    2
+   ],
+   [
+    "betabloqueante",
+    "↑ níveis de lidocaína",
+    1
+   ],
+   [
+    "antiarritmico",
+    "cardiotoxicidade aditiva",
+    2
+   ]
+  ],
+  "pos": "Infiltração: dose máxima 3 mg/kg sem adrenalina (máx. 200 mg) ou 7 mg/kg com adrenalina (máx. 500 mg).\nArritmia ventricular IV: 1–1,5 mg/kg em bólus; perfusão 1–4 mg/min.\nPenso 5%: até 3 pensos durante 12 h, seguidos de 12 h sem penso.",
+  "ir": "Sem ajuste em dose única; precaução em perfusão.",
+  "ih": "Reduzir a perfusão IV (metabolismo hepático).",
+  "ped": "Infiltração: máx. 3 mg/kg (7 mg/kg com adrenalina).",
+  "gr": "Compatível com gravidez e aleitamento em anestesia local.",
+  "tags": "anestesico-local, antiarritmico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "baclofeno",
+  "dci": "Baclofeno",
+  "grupo": 2,
+  "cod": "2.3.1",
+  "marcas": "Lioresal; genéricos",
+  "apres": "comp. 10, 25 mg; sol. intratecal",
+  "ind": "Espasticidade de origem medular ou cerebral (esclerose múltipla, lesão medular, paralisia cerebral); off-label: dependência alcoólica.",
+  "ea": "Sonolência, tonturas, fraqueza muscular, náuseas, confusão; hipotonia; diminuição do limiar convulsivo.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Suspensão abrupta: síndrome de abstinência grave (alucinações, convulsões, hipertermia), sobretudo intratecal. Epilepsia, psicose. Excreção renal: risco de encefalopatia tóxica na IR.",
+  "intx": "Depressores do SNC e álcool (sedação aditiva). Anti-hipertensores (hipotensão).",
+  "int": [
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    2
+   ],
+   [
+    "opioide",
+    "depressão do SNC e respiratória",
+    2
+   ]
+  ],
+  "pos": "5 mg 3×/dia; aumentar 5 mg/toma cada 3 dias até 30–75 mg/dia em 3 tomas (máx. 100 mg/dia).",
+  "ir": "ClCr 50–80: reduzir dose cerca de 1/3; 30–49: reduzir 1/2; <30: reduzir 2/3 ou evitar; diálise: evitar ou 5 mg/dia com vigilância.",
+  "ih": "Sem ajuste habitual.",
+  "ped": "0,3 mg/kg/dia em tomas divididas, titular (uso especializado).",
+  "gr": "Usar só se necessário; risco de abstinência neonatal.",
+  "tags": "relaxante-muscular, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ciclobenzaprina",
+  "dci": "Ciclobenzaprina",
+  "grupo": 2,
+  "cod": "2.3.1",
+  "marcas": "Flexiban; genéricos",
+  "apres": "cáps./comp. 10 mg",
+  "ind": "Espasmo muscular doloroso agudo de origem musculoesquelética (tratamento de curta duração).",
+  "ea": "Sonolência, boca seca, tonturas, obstipação, visão turva; efeitos anticolinérgicos; arritmias e prolongamento do QT (estrutura tricíclica).",
+  "ci": "Fase de recuperação de EAM, arritmias, bloqueio, IC; hipertiroidismo; IMAO nos 14 dias anteriores; glaucoma, retenção urinária.",
+  "prec": "Uso ≤2–3 semanas. Idosos: risco de quedas e confusão.",
+  "intx": "IMAO (contraindicado); serotoninérgicos (síndrome serotoninérgica); depressores do SNC; anticolinérgicos.",
+  "int": [
+   [
+    "imao",
+    "crise hipertensiva, síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "5–10 mg 3×/dia (máx. 30 mg/dia), até 2–3 semanas.",
+  "ir": "Sem ajuste definido; precaução.",
+  "ih": "Ligeira: 5 mg com precaução; moderada/grave: evitar.",
+  "ped": "<15 anos: não recomendado.",
+  "gr": "Usar só se necessária.",
+  "tags": "relaxante-muscular, anticolinergico, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tiocolquicosido",
+  "dci": "Tiocolquicosido",
+  "grupo": 2,
+  "cod": "2.3.1",
+  "marcas": "Coltramyl; genéricos",
+  "apres": "comp. 4, 8 mg; sol. inj. 4 mg/2 mL",
+  "ind": "Contraturas musculares dolorosas agudas da coluna vertebral (adjuvante), em adultos e adolescentes ≥16 anos.",
+  "ea": "Diarreia, dor abdominal, sonolência; convulsões (raras); aneuploidia (metabolito) em estudos pré-clínicos.",
+  "ci": "Gravidez, aleitamento e mulheres em idade fértil sem contraceção eficaz; paralisia flácida, hipotonia muscular.",
+  "prec": "Limitação europeia: máx. 16 mg/dia oral durante 7 dias e 8 mg/dia IM durante 5 dias. Epilepsia.",
+  "intx": "Sem interações relevantes descritas.",
+  "int": [],
+  "pos": "Oral: 8 mg 2×/dia, máx. 7 dias.\nIM: 4 mg 2×/dia, máx. 5 dias.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "<16 anos: contraindicado.",
+  "gr": "Contraindicado (potencial aneugénico).",
+  "tags": "relaxante-muscular",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tizanidina",
+  "dci": "Tizanidina",
+  "grupo": 2,
+  "cod": "2.3.1",
+  "marcas": "Sirdalud",
+  "apres": "comp. 2, 4 mg",
+  "ind": "Espasticidade de origem neurológica; espasmos musculares dolorosos.",
+  "ea": "Sonolência, boca seca, hipotensão, bradicardia, astenia; elevação das transaminases.",
+  "ci": "IH grave; associação com fluvoxamina ou ciprofloxacina (inibidores potentes do CYP1A2).",
+  "prec": "Vigiar transaminases nos primeiros 4 meses. Não suspender abruptamente (rebound hipertensivo e taquicardia).",
+  "intx": "Inibidores do CYP1A2 (fluvoxamina, ciprofloxacina; também contracetivos orais, amiodarona): ↑ níveis e hipotensão grave. Anti-hipertensores.",
+  "int": [
+   [
+    "fluvoxamina",
+    "↑ marcado dos níveis, hipotensão (contraindicado)",
+    3
+   ],
+   [
+    "ciprofloxacina",
+    "↑ marcado dos níveis, hipotensão (contraindicado)",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "anti-hipertensor",
+    "hipotensão, bradicardia",
+    2
+   ]
+  ],
+  "pos": "2 mg 3×/dia; aumentar 2–4 mg cada 3–7 dias até 12–24 mg/dia (máx. 36 mg/dia).",
+  "ir": "ClCr <25: iniciar 2 mg 1×/dia, aumentar lentamente.",
+  "ih": "Contraindicada em IH grave.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar.",
+  "tags": "relaxante-muscular, agonista-alfa2, sedativo, tizanidina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "rocuronio",
+  "dci": "Rocurónio",
+  "grupo": 2,
+  "cod": "2.3.2",
+  "marcas": "Esmeron; genéricos",
+  "apres": "sol. inj. 10 mg/mL",
+  "ind": "Bloqueio neuromuscular para intubação traqueal (incluindo sequência rápida) e ventilação mecânica.",
+  "ea": "Paralisia prolongada; anafilaxia (rara); taquicardia ligeira; dor à injeção.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Apenas com sedação adequada e controlo da via aérea. Reversível com sugamadex. Efeito prolongado em IH, idosos, hipotermia, hipocaliemia, hipermagnesiemia.",
+  "intx": "Aminoglicosídeos, magnésio, anestésicos inalatórios potenciam o bloqueio.",
+  "int": [
+   [
+    "aminoglicosideo",
+    "potenciação do bloqueio neuromuscular",
+    2
+   ],
+   [
+    "magnesio",
+    "potenciação do bloqueio",
+    2
+   ]
+  ],
+  "pos": "Intubação: 0,6 mg/kg IV; sequência rápida: 1–1,2 mg/kg.\nManutenção: 0,15 mg/kg ou perfusão 0,3–0,6 mg/kg/h.",
+  "ir": "Sem ajuste; duração possivelmente prolongada.",
+  "ih": "Duração prolongada; titular.",
+  "ped": "0,6 mg/kg.",
+  "gr": "Usado em cesariana.",
+  "tags": "bloqueador-neuromuscular",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "suxametonio",
+  "dci": "Suxametónio",
+  "grupo": 2,
+  "cod": "2.3.2",
+  "marcas": "Lysthenon; Mioflex",
+  "apres": "sol. inj. 50 mg/mL; 100 mg/2 mL",
+  "ind": "Bloqueio neuromuscular de curta duração para intubação traqueal em sequência rápida e procedimentos breves.",
+  "ea": "Fasciculações, mialgias, hipercaliemia (subida ~0,5 mmol/L; grave em doentes suscetíveis), bradicardia (sobretudo crianças e 2.ª dose), aumento da pressão intraocular e intragástrica; hipertermia maligna; paralisia prolongada em défice de pseudocolinesterase.",
+  "ci": "Antecedentes pessoais ou familiares de hipertermia maligna; hipercaliemia; miopatias; queimaduras extensas, lesão medular, AVC ou imobilização prolongada (após 48–72 h); traumatismo ocular penetrante.",
+  "prec": "Ter dantroleno disponível. Défice de butirilcolinesterase prolonga o efeito.",
+  "intx": "Anticolinesterásicos prolongam o bloqueio; digoxina (arritmias).",
+  "int": [
+   [
+    "digoxina",
+    "arritmias",
+    2
+   ],
+   [
+    "anticolinesterasico",
+    "prolongamento do bloqueio",
+    2
+   ]
+  ],
+  "pos": "1–1,5 mg/kg IV (IM 3–4 mg/kg se sem acesso IV).",
+  "ir": "Precaução por hipercaliemia.",
+  "ih": "Possível prolongamento (↓ pseudocolinesterase).",
+  "ped": "<1 ano: 2 mg/kg IV; crianças: 1–2 mg/kg (considerar atropina prévia).",
+  "gr": "Usado em cesariana.",
+  "tags": "bloqueador-neuromuscular",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "piridostigmina",
+  "dci": "Brometo de piridostigmina",
+  "grupo": 2,
+  "cod": "2.4",
+  "marcas": "Mestinon",
+  "apres": "comp. 10, 60 mg",
+  "ind": "Miastenia gravis (tratamento sintomático); off-label: hipotensão ortostática neurogénica.",
+  "ea": "Efeitos muscarínicos: cólicas, diarreia, hipersalivação, sudorese, bradicardia, broncorreia; fasciculações; crise colinérgica com sobredosagem.",
+  "ci": "Obstrução mecânica intestinal ou urinária; hipersensibilidade aos brometos.",
+  "prec": "Asma, bradicardia, arritmias, úlcera péptica. Distinguir crise colinérgica de crise miasténica.",
+  "intx": "Aminoglicosídeos, magnésio, quinolonas, macrólidos e bloqueadores beta podem agravar a miastenia. Prolonga o efeito do suxametónio.",
+  "int": [
+   [
+    "suxametonio",
+    "prolongamento do bloqueio",
+    2
+   ],
+   [
+    "aminoglicosideo",
+    "antagoniza efeito (agrava miastenia)",
+    2
+   ],
+   [
+    "betabloqueante",
+    "bradicardia",
+    2
+   ]
+  ],
+  "pos": "30–60 mg 3–4×/dia, titular pela resposta (habitual 60–360 mg/dia; raramente até 720 mg).",
+  "ir": "Reduzir dose (excreção renal).",
+  "ih": "Sem ajuste.",
+  "ped": "1 mg/kg/dose cada 4–6 h (uso especializado).",
+  "gr": "Pode ser usada; risco de miastenia neonatal transitória.",
+  "tags": "anticolinesterasico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "biperideno",
+  "dci": "Biperideno",
+  "grupo": 2,
+  "cod": "2.5.1",
+  "marcas": "Akineton",
+  "apres": "comp. 2 mg; comp. LP 4 mg; sol. inj. 5 mg/mL",
+  "ind": "Sintomas extrapiramidais induzidos por fármacos (distonia aguda, parkinsonismo); doença de Parkinson (uso limitado).",
+  "ea": "Boca seca, visão turva, obstipação, retenção urinária, taquicardia; confusão, alucinações e deterioração cognitiva (idosos).",
+  "ci": "Glaucoma de ângulo fechado; obstrução GI; megacólon; discinesia tardia (agrava).",
+  "prec": "Evitar em idosos e demência. Potencial de abuso.",
+  "intx": "Outros anticolinérgicos (aditivo); levodopa.",
+  "int": [
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "Distonia aguda: 2,5–5 mg IM ou IV lento, repetir após 30 min se necessário (máx. 10–20 mg/dia).\nOral: 1–2 mg 2–3×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Distonia aguda: 0,04 mg/kg IM/IV lento.",
+  "gr": "Evitar.",
+  "tags": "anticolinergico, antiparkinsonico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "levodopa-carbidopa",
+  "dci": "Levodopa + carbidopa",
+  "grupo": 2,
+  "cod": "2.5.2",
+  "marcas": "Sinemet; Sinemet CR; Duodopa (gel intestinal); genéricos",
+  "apres": "comp. 100/25, 250/25 mg; comp. LP 200/50 mg",
+  "ind": "Doença de Parkinson; parkinsonismo (exceto o induzido por fármacos).",
+  "ea": "Náuseas, hipotensão ortostática, discinesias e flutuações motoras (uso prolongado), alucinações, confusão, sonolência e episódios de sono súbito, perturbação do controlo dos impulsos.",
+  "ci": "Glaucoma de ângulo fechado; IMAO não seletivos; melanoma (suspeito ou antecedente, conforme RCM).",
+  "prec": "Não suspender abruptamente (síndrome tipo maligno neuroléptico). Proteínas da dieta reduzem absorção. Vigiar perturbação de impulsos.",
+  "intx": "Antipsicóticos e metoclopramida antagonizam. IMAO não seletivos (crise hipertensiva). Ferro reduz absorção.",
+  "int": [
+   [
+    "antipsicotico",
+    "antagonismo (agrava parkinsonismo)",
+    2
+   ],
+   [
+    "metoclopramida",
+    "antagonismo",
+    2
+   ],
+   [
+    "imao",
+    "crise hipertensiva (contraindicado com IMAO não seletivos)",
+    3
+   ],
+   [
+    "ferro",
+    "↓ absorção",
+    1
+   ]
+  ],
+  "pos": "Iniciar 100/25 mg 3×/dia (ou 50/12,5 mg) e titular; habitualmente 300–800 mg/dia de levodopa em 3–5 tomas.",
+  "ir": "Precaução; sem ajuste definido.",
+  "ih": "Precaução.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar; inibe a lactação.",
+  "tags": "antiparkinsonico, dopaminergico, levodopa",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "levodopa-benserazida",
+  "dci": "Levodopa + benserazida",
+  "grupo": 2,
+  "cod": "2.5.2",
+  "marcas": "Madopar; Madopar HBS; Madopar dispersível",
+  "apres": "cáps. 50/12,5, 100/25, 200/50 mg; comp. dispersível 100/25 mg; cáps. LP 100/25 mg",
+  "ind": "Doença de Parkinson; síndrome de pernas inquietas (dose baixa).",
+  "ea": "Como levodopa + carbidopa: náuseas, hipotensão ortostática, discinesias, alucinações, sono súbito, perturbação do controlo dos impulsos.",
+  "ci": "<25 anos; glaucoma de ângulo fechado; IMAO não seletivos; doença endócrina, renal, hepática ou cardíaca descompensada; psicose.",
+  "prec": "Não suspender abruptamente. Forma dispersível útil para efeito rápido matinal ou disfagia.",
+  "intx": "Antipsicóticos, metoclopramida, IMAO não seletivos, ferro.",
+  "int": [
+   [
+    "antipsicotico",
+    "antagonismo",
+    2
+   ],
+   [
+    "metoclopramida",
+    "antagonismo",
+    2
+   ],
+   [
+    "imao",
+    "crise hipertensiva",
+    3
+   ],
+   [
+    "ferro",
+    "↓ absorção",
+    1
+   ]
+  ],
+  "pos": "Iniciar 50/12,5 mg 3–4×/dia; titular até 300–800 mg/dia de levodopa.",
+  "ir": "Precaução.",
+  "ih": "Precaução.",
+  "ped": "Contraindicado <25 anos.",
+  "gr": "Contraindicado.",
+  "tags": "antiparkinsonico, dopaminergico, levodopa",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "pramipexol",
+  "dci": "Pramipexol",
+  "grupo": 2,
+  "cod": "2.5.2",
+  "marcas": "Mirapexin; Sifrol; genéricos",
+  "apres": "comp. 0,088, 0,18, 0,35, 0,7 mg (base); comp. LP 0,26–3,15 mg",
+  "ind": "Doença de Parkinson (monoterapia ou com levodopa); síndrome de pernas inquietas idiopática.",
+  "ea": "Náuseas, sonolência e episódios de sono súbito, alucinações, hipotensão ortostática, edema periférico; perturbação do controlo dos impulsos (jogo, compras, hipersexualidade); augmentation na SPI.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Avisar sobre condução e perturbação dos impulsos. Suspender gradualmente.",
+  "intx": "Antipsicóticos e metoclopramida antagonizam; sedativos potenciam sonolência. Cimetidina reduz excreção.",
+  "int": [
+   [
+    "antipsicotico",
+    "antagonismo",
+    2
+   ],
+   [
+    "metoclopramida",
+    "antagonismo",
+    2
+   ],
+   [
+    "sedativo",
+    "sonolência aditiva",
+    2
+   ]
+  ],
+  "pos": "Parkinson: 0,088 mg 3×/dia (base); duplicar semanalmente até 0,35 mg 3×/dia; máx. 1,1 mg 3×/dia. LP: 1×/dia com dose diária equivalente.\nSPI: 0,088 mg 2–3 h antes de deitar; máx. 0,54 mg.",
+  "ir": "ClCr 20–50: dose diária em 2 tomas (iniciar 0,088 mg 2×/dia); <20: 1 toma diária (iniciar 0,088 mg).",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar; inibe a lactação.",
+  "tags": "antiparkinsonico, dopaminergico, agonista-dopaminergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ropinirol",
+  "dci": "Ropinirol",
+  "grupo": 2,
+  "cod": "2.5.2",
+  "marcas": "Requip; Adartrel; genéricos",
+  "apres": "comp. 0,25, 0,5, 1, 2, 5 mg; comp. LP 2, 4, 8 mg",
+  "ind": "Doença de Parkinson; síndrome de pernas inquietas.",
+  "ea": "Náuseas, sonolência e sono súbito, tonturas, hipotensão ortostática, alucinações, edema; perturbação do controlo dos impulsos.",
+  "ci": "IR grave sem hemodiálise; IH.",
+  "prec": "Metabolizado pelo CYP1A2 (ciprofloxacina, fluvoxamina aumentam; tabaco reduz). Suspender gradualmente.",
+  "intx": "Inibidores do CYP1A2; antipsicóticos; metoclopramida; estrogénios.",
+  "int": [
+   [
+    "ciprofloxacina",
+    "↑ níveis de ropinirol",
+    2
+   ],
+   [
+    "fluvoxamina",
+    "↑ níveis de ropinirol",
+    2
+   ],
+   [
+    "antipsicotico",
+    "antagonismo",
+    2
+   ],
+   [
+    "metoclopramida",
+    "antagonismo",
+    2
+   ]
+  ],
+  "pos": "Parkinson: 0,25 mg 3×/dia, aumentar semanalmente até 3–9 mg/dia (máx. 24 mg/dia); LP 2–24 mg 1×/dia.\nSPI: 0,25 mg 1–3 h antes de deitar; até 2 mg (máx. 4 mg).",
+  "ir": "ClCr ≥30: sem ajuste; hemodiálise: iniciar 0,25 mg 3×/dia (máx. 18 mg/dia).",
+  "ih": "Contraindicado.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar.",
+  "tags": "antiparkinsonico, dopaminergico, agonista-dopaminergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "rasagilina",
+  "dci": "Rasagilina",
+  "grupo": 2,
+  "cod": "2.5.2",
+  "marcas": "Azilect; genéricos",
+  "apres": "comp. 1 mg",
+  "ind": "Doença de Parkinson (monoterapia ou adjuvante da levodopa).",
+  "ea": "Cefaleia, artralgias, dispepsia, depressão, hipotensão ortostática; discinesias com levodopa; alucinações.",
+  "ci": "Outros IMAO ou petidina (intervalo de 14 dias); IH moderada/grave.",
+  "prec": "Evitar fluoxetina e fluvoxamina; precaução com outros ISRS/IRSN e tricíclicos (síndrome serotoninérgica). Dose de 1 mg é seletiva da MAO-B (sem restrição dietética relevante).",
+  "intx": "Petidina, tramadol, dextrometorfano, outros IMAO; antidepressivos; ciprofloxacina (↑ níveis, CYP1A2); simpaticomiméticos.",
+  "int": [
+   [
+    "imao",
+    "crise hipertensiva (contraindicado)",
+    3
+   ],
+   [
+    "petidina",
+    "síndrome serotoninérgica grave (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "ciprofloxacina",
+    "↑ níveis de rasagilina",
+    2
+   ],
+   [
+    "simpaticomimetico",
+    "crise hipertensiva",
+    2
+   ]
+  ],
+  "pos": "1 mg 1×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Ligeira: precaução; moderada/grave: contraindicada.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar.",
+  "tags": "antiparkinsonico, imao-b, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "amantadina",
+  "dci": "Amantadina",
+  "grupo": 2,
+  "cod": "2.5.2",
+  "marcas": "PK-Merz",
+  "apres": "comp. 100 mg",
+  "ind": "Doença de Parkinson (sobretudo discinesias induzidas pela levodopa); parkinsonismo induzido por fármacos.",
+  "ea": "Livedo reticularis, edema maleolar, insónia, alucinações, confusão (idosos), boca seca, hipotensão ortostática.",
+  "ci": "IC grave, bloqueio AV, QT longo, bradicardia; antecedentes de convulsões; IR grave (conforme RCM); associação com fármacos que prolongam o QT.",
+  "prec": "Eliminação renal: acumulação e neurotoxicidade na IR. ECG antes e periodicamente. Não suspender abruptamente.",
+  "intx": "Anticolinérgicos (aditivo); fármacos que prolongam o QT.",
+  "int": [
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos e confusão",
+    2
+   ]
+  ],
+  "pos": "100 mg 1×/dia; após 1 semana 100 mg 2×/dia (até 300–400 mg/dia).",
+  "ir": "ClCr 35–60: 100 mg/dia; 15–35: 100 mg cada 2–3 dias; <15: contraindicada.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar.",
+  "tags": "antiparkinsonico, qt, anticolinergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acido-valproico",
+  "dci": "Ácido valpróico",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Depakine; Depakine Chrono; Diplexil; genéricos",
+  "apres": "comp. LP 300, 500 mg; comp. gastrorresistentes 200, 500 mg; sol. oral; pó p/ sol. inj. 400 mg",
+  "ind": "Epilepsia generalizada e focal (largo espetro); estado de mal epilético (IV); mania bipolar; profilaxia da enxaqueca (off-label em PT conforme RCM).",
+  "ea": "Náuseas, tremor, aumento de peso, alopecia; trombocitopenia; hepatotoxicidade grave (sobretudo <3 anos e doenças mitocondriais); pancreatite; hiperamoniemia e encefalopatia; teratogenicidade elevada (malformações e perturbações do neurodesenvolvimento).",
+  "ci": "Doença hepática ativa ou antecedentes familiares de hepatite grave; porfíria; doenças mitocondriais (POLG); défices do ciclo da ureia. Gravidez e mulheres em idade fértil: contraindicado salvo programa de prevenção da gravidez e ausência de alternativa.",
+  "prec": "Programa de prevenção da gravidez obrigatório em mulheres. Medidas de precaução também em homens (potencial risco no neurodesenvolvimento dos filhos, conforme RCM). Provas hepáticas e plaquetas antes e periodicamente. Níveis séricos 50–100 mg/L.",
+  "intx": "Carbapenemes reduzem drasticamente os níveis (evitar). Aumenta lamotrigina (reduzir 50%), fenobarbital. Indutores (carbamazepina, fenitoína) reduzem. Topiramato: hiperamoniemia. AAS desloca e aumenta fração livre.",
+  "int": [
+   [
+    "carbapenem",
+    "↓ drástica dos níveis de valproato, convulsões (evitar)",
+    3
+   ],
+   [
+    "lamotrigina",
+    "↑ níveis de lamotrigina, risco de SJS (reduzir dose)",
+    3
+   ],
+   [
+    "topiramato",
+    "hiperamoniemia, encefalopatia",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis de valproato",
+    2
+   ],
+   [
+    "aas",
+    "↑ fração livre de valproato",
+    1
+   ]
+  ],
+  "pos": "Epilepsia: 10–15 mg/kg/dia, aumentar até 20–30 mg/kg/dia (máx. 60 mg/kg/dia) em 1–2 tomas (LP).\nEstado de mal: 20–40 mg/kg IV em 5–10 min (máx. 3 g).\nMania: 750 mg/dia ou 20 mg/kg/dia, titular (1–2 g/dia).",
+  "ir": "Sem ajuste habitual; nível total pouco fiável (↑ fração livre), interpretar pela clínica.",
+  "ih": "Contraindicado em IH ativa ou grave.",
+  "ped": "15 mg/kg/dia, aumentar até 20–30 mg/kg/dia. <3 anos: risco hepático acrescido; evitar politerapia.",
+  "gr": "Contraindicado salvo ausência de alternativa (teratogénico major). Compatível com aleitamento.",
+  "tags": "antiepileptico, inibidor-enzimatico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "carbamazepina",
+  "dci": "Carbamazepina",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Tegretol; Tegretol Retard; genéricos",
+  "apres": "comp. 200, 400 mg; comp. LP 200, 400 mg; susp. oral 20 mg/mL",
+  "ind": "Epilepsia focal e tónico-clónica generalizada; nevralgia do trigémio; mania bipolar (2.ª linha).",
+  "ea": "Tonturas, ataxia, diplopia, sonolência, náuseas; hiponatremia (SIADH); exantema, SJS/NET (associado ao HLA-B*1502 em asiáticos); leucopenia, agranulocitose, anemia aplástica (raras); hepatotoxicidade; teratogenicidade.",
+  "ci": "Bloqueio AV; antecedentes de depressão medular; porfíria; associação com IMAO; associação com voriconazol.",
+  "prec": "Genotipagem HLA-B*1502 em doentes de origem asiática. Hemograma, sódio e provas hepáticas. Pode agravar ausências e mioclonias. Autoindução (ajustar após 2–4 semanas). Níveis 4–12 mg/L.",
+  "intx": "Indutor potente do CYP3A4 e outros: reduz contracetivos hormonais, DOAC, varfarina, estatinas, imunossupressores, antirretrovirais, outros antiepiléticos. Inibidores do CYP3A4 (macrólidos, fluconazol, diltiazem, verapamilo) aumentam níveis.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva",
+    3
+   ],
+   [
+    "doac",
+    "↓ níveis (evitar)",
+    3
+   ],
+   [
+    "varfarina",
+    "↓ INR",
+    2
+   ],
+   [
+    "macrolido",
+    "↑ níveis de carbamazepina",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis de carbamazepina",
+    3
+   ],
+   [
+    "imao",
+    "contraindicado",
+    3
+   ]
+  ],
+  "pos": "Epilepsia: 100–200 mg 1–2×/dia; aumentar 200 mg/semana até 800–1200 mg/dia (máx. 1600–2000 mg) em 2 tomas (LP).\nTrigémio: 100–200 mg 2×/dia, até 600–800 mg/dia.",
+  "ir": "Sem ajuste habitual.",
+  "ih": "Precaução; evitar em IH grave.",
+  "ped": "10–20 mg/kg/dia em 2–3 tomas.",
+  "gr": "Teratogénico (defeitos do tubo neural); suplementar ácido fólico; usar só se necessário. Compatível com aleitamento.",
+  "tags": "antiepileptico, indutor-forte",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fenitoina",
+  "dci": "Fenitoína",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Hidantina; Epanutin (IV); genéricos",
+  "apres": "comp. 100 mg; sol. inj. 50 mg/mL",
+  "ind": "Epilepsia focal e tónico-clónica; estado de mal epilético (2.ª linha após benzodiazepina).",
+  "ea": "Nistagmo, ataxia, disartria, confusão (dose-dependentes); hiperplasia gengival, hirsutismo, acne; exantema, SJS/NET; osteomalacia; anemia megaloblástica. IV: hipotensão, bradiarritmias, síndrome da luva roxa.",
+  "ci": "IV: bradicardia sinusal, bloqueio sinoauricular, bloqueio AV de 2.º/3.º grau, Stokes-Adams. Associação com delavirdina.",
+  "prec": "Cinética não linear (pequenos aumentos de dose → grandes subidas de nível). Níveis 10–20 mg/L (corrigir para albumina). IV: máx. 50 mg/min (idosos 25 mg/min) com monitorização ECG e PA; não diluir em glicose.",
+  "intx": "Indutor potente: reduz contracetivos, DOAC, varfarina (efeito variável), corticoides, imunossupressores. Amiodarona, fluconazol, isoniazida, valproato aumentam níveis.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva",
+    3
+   ],
+   [
+    "doac",
+    "↓ níveis (evitar)",
+    3
+   ],
+   [
+    "amiodarona",
+    "↑ níveis de fenitoína",
+    2
+   ],
+   [
+    "fluconazol",
+    "↑ níveis de fenitoína",
+    2
+   ],
+   [
+    "varfarina",
+    "efeito variável no INR",
+    2
+   ],
+   [
+    "acido-valproico",
+    "alteração de níveis (↑ fração livre)",
+    2
+   ]
+  ],
+  "pos": "Estado de mal: 20 mg/kg IV (máx. 50 mg/min).\nManutenção: 300–400 mg/dia (4–7 mg/kg/dia) em 1–2 tomas, ajustar pelos níveis.",
+  "ir": "Ajustar pela fenitoína livre (hipoalbuminemia).",
+  "ih": "Reduzir dose; vigiar níveis livres.",
+  "ped": "Carga 20 mg/kg IV (máx. 1 mg/kg/min); manutenção 5–8 mg/kg/dia.",
+  "gr": "Teratogénico (síndrome hidantoínica fetal); usar só se necessária.",
+  "tags": "antiepileptico, indutor-forte, antiarritmico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "lacosamida",
+  "dci": "Lacosamida",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Vimpat; genéricos",
+  "apres": "comp. 50, 100, 150, 200 mg; xarope 10 mg/mL; sol. p/ perf. 10 mg/mL",
+  "ind": "Epilepsia focal (monoterapia ou adjuvante) e crises tónico-clónicas generalizadas primárias (adjuvante); estado de mal (off-label, IV).",
+  "ea": "Tonturas, diplopia, cefaleia, náuseas, ataxia; prolongamento do intervalo PR, bloqueio AV, fibrilhação/flutter auricular.",
+  "ci": "Bloqueio AV de 2.º/3.º grau.",
+  "prec": "ECG antes e após titulação em doentes com doença cardíaca ou fármacos que prolongam o PR.",
+  "intx": "Fármacos que prolongam o PR (bloqueadores beta, verapamilo, carbamazepina, lamotrigina): risco de bloqueio.",
+  "int": [
+   [
+    "betabloqueante",
+    "prolongamento do PR, bloqueio AV",
+    2
+   ],
+   [
+    "verapamilo",
+    "bloqueio AV",
+    2
+   ]
+  ],
+  "pos": "50 mg 2×/dia; aumentar 50 mg 2×/dia por semana até 100–200 mg 2×/dia. Carga (opcional): 200 mg, seguida de 100 mg 2×/dia 12 h depois.\nIV: mesma dose, em 15–60 min.",
+  "ir": "ClCr ≤30: máx. 250 mg/dia; diálise: suplemento de até 50% após hemodiálise.",
+  "ih": "Ligeira/moderada: máx. 300 mg/dia; grave: não recomendada.",
+  "ped": "≥2 anos: dose por peso (2–12 mg/kg/dia).",
+  "gr": "Usar só se necessária.",
+  "tags": "antiepileptico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "lamotrigina",
+  "dci": "Lamotrigina",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Lamictal; genéricos",
+  "apres": "comp. 25, 50, 100, 200 mg; comp. dispersíveis 5, 25, 100 mg",
+  "ind": "Epilepsia focal e generalizada (incluindo ausências); prevenção de episódios depressivos na doença bipolar tipo I.",
+  "ea": "Exantema (até 10%), SJS/NET (sobretudo nas primeiras 8 semanas, titulação rápida ou com valproato); tonturas, diplopia, cefaleia, náuseas, insónia; linfo-histiocitose hemofagocítica (rara); asséptica meningite.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Titulação lenta obrigatória; suspender ao primeiro sinal de exantema não claramente benigno. Se interrupção >5 semividas, retitular. Pode agravar epilepsia mioclónica.",
+  "intx": "Valproato aumenta níveis (titulação mais lenta e doses mais baixas). Indutores e contracetivos com estrogénio reduzem níveis.",
+  "int": [
+   [
+    "acido-valproico",
+    "↑ níveis de lamotrigina, risco de SJS",
+    3
+   ],
+   [
+    "contracetivo-hormonal",
+    "↓ níveis de lamotrigina",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis de lamotrigina",
+    2
+   ]
+  ],
+  "pos": "Monoterapia: 25 mg/dia 2 semanas, 50 mg/dia 2 semanas, depois aumentar 50–100 mg cada 1–2 semanas até 100–200 mg/dia (máx. 500 mg).\nCom valproato: 25 mg em dias alternados 2 semanas, 25 mg/dia 2 semanas, até 100–200 mg/dia.\nCom indutores (sem valproato): 50 mg/dia 2 semanas, 100 mg/dia 2 semanas, até 200–400 mg/dia.",
+  "ir": "Reduzir dose de manutenção em IR significativa.",
+  "ih": "Moderada: reduzir 50%; grave: reduzir 75%.",
+  "ped": "Dose por peso, consoante associação (uso especializado).",
+  "gr": "Uma das opções mais seguras na gravidez; níveis caem na gravidez (vigiar). Compatível com aleitamento.",
+  "tags": "antiepileptico, estabilizador-humor",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "oxcarbazepina",
+  "dci": "Oxcarbazepina",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Trileptal; genéricos",
+  "apres": "comp. 150, 300, 600 mg; susp. oral 60 mg/mL",
+  "ind": "Epilepsia focal com ou sem generalização secundária.",
+  "ea": "Hiponatremia (mais que carbamazepina), tonturas, sonolência, diplopia, náuseas; exantema (reatividade cruzada com carbamazepina ~25–30%).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Vigiar sódio, sobretudo em idosos e com diuréticos ou ISRS. HLA-B*1502.",
+  "intx": "Reduz contracetivos hormonais. Indutores fracos/moderados do CYP3A4.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva",
+    2
+   ],
+   [
+    "diuretico",
+    "hiponatremia",
+    2
+   ]
+  ],
+  "pos": "300 mg 2×/dia; aumentar 600 mg/dia por semana até 600–2400 mg/dia em 2 tomas.",
+  "ir": "ClCr <30: iniciar 300 mg/dia (metade da dose) e titular lentamente.",
+  "ih": "Sem ajuste em ligeira/moderada.",
+  "ped": "8–10 mg/kg/dia em 2 tomas, até 30–46 mg/kg/dia.",
+  "gr": "Usar só se necessária; risco menor que carbamazepina.",
+  "tags": "antiepileptico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "eslicarbazepina",
+  "dci": "Acetato de eslicarbazepina",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Zebinix",
+  "apres": "comp. 200, 800 mg; susp. oral 50 mg/mL",
+  "ind": "Epilepsia focal com ou sem generalização secundária (monoterapia em adultos; adjuvante ≥6 anos).",
+  "ea": "Tonturas, sonolência, cefaleia, náuseas, diplopia; hiponatremia; exantema; prolongamento do PR.",
+  "ci": "Hipersensibilidade a carboxamidas (carbamazepina, oxcarbazepina); bloqueio AV de 2.º/3.º grau.",
+  "prec": "Vigiar sódio. Não associar a oxcarbazepina.",
+  "intx": "Reduz contracetivos hormonais e sinvastatina. Indutores reduzem níveis.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva",
+    2
+   ],
+   [
+    "sinvastatina",
+    "↓ níveis de sinvastatina",
+    1
+   ],
+   [
+    "carbamazepina",
+    "↑ efeitos adversos",
+    2
+   ]
+  ],
+  "pos": "400 mg 1×/dia; após 1–2 semanas 800 mg 1×/dia (até 1200 mg; monoterapia até 1600 mg).",
+  "ir": "ClCr 30–60: iniciar 200 mg/dia (ou 400 mg em dias alternados), máx. 600 mg; <30: não recomendado.",
+  "ih": "Sem ajuste em ligeira/moderada; grave: não estudado.",
+  "ped": "≥6 anos: 10 mg/kg/dia, até 20–30 mg/kg/dia (máx. 1200 mg).",
+  "gr": "Usar só se necessária.",
+  "tags": "antiepileptico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "pregabalina",
+  "dci": "Pregabalina",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Lyrica; genéricos",
+  "apres": "cáps. 25, 50, 75, 100, 150, 200, 300 mg",
+  "ind": "Dor neuropática periférica e central; epilepsia focal (adjuvante); perturbação de ansiedade generalizada.",
+  "ea": "Tonturas, sonolência, ataxia, visão turva, aumento de peso, edema periférico; euforia; potencial de abuso e dependência.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Associação com opioides aumenta risco de depressão respiratória e morte. Suspender gradualmente (≥1 semana). História de abuso de substâncias.",
+  "intx": "Opioides, benzodiazepinas, álcool: depressão do SNC e respiratória.",
+  "int": [
+   [
+    "opioide",
+    "depressão respiratória, sedação",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Dor neuropática: 75 mg 2×/dia; aumentar a 150 mg 2×/dia após 3–7 dias; máx. 300 mg 2×/dia.\nAnsiedade: 150–600 mg/dia em 2–3 tomas.",
+  "ir": "ClCr 30–59: 75–300 mg/dia; 15–29: 25–150 mg/dia; <15: 25–75 mg/dia; suplemento após hemodiálise.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar.",
+  "tags": "antiepileptico, gabapentinoide, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "gabapentina",
+  "dci": "Gabapentina",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Neurontin; genéricos",
+  "apres": "cáps. 100, 300, 400 mg; comp. 600, 800 mg",
+  "ind": "Dor neuropática periférica (ex.: neuropatia diabética, nevralgia pós-herpética); epilepsia focal.",
+  "ea": "Sonolência, tonturas, ataxia, fadiga, edema periférico, aumento de peso; potencial de abuso.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Como pregabalina: risco de depressão respiratória com opioides. Suspender gradualmente.",
+  "intx": "Opioides e depressores do SNC. Antiácidos com alumínio/magnésio reduzem absorção (separar 2 h).",
+  "int": [
+   [
+    "opioide",
+    "depressão respiratória, sedação",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "catioes",
+    "↓ absorção (antiácidos)",
+    1
+   ]
+  ],
+  "pos": "Dia 1: 300 mg; dia 2: 300 mg 2×/dia; dia 3: 300 mg 3×/dia; titular até 900–3600 mg/dia em 3 tomas.",
+  "ir": "ClCr 50–79: 600–1800 mg/dia; 30–49: 300–900 mg/dia; 15–29: 150–600 mg/dia; <15: 150–300 mg/dia; suplemento pós-hemodiálise.",
+  "ih": "Sem ajuste.",
+  "ped": "Epilepsia ≥3 anos: 25–35 mg/kg/dia em 3 tomas.",
+  "gr": "Usar só se necessária.",
+  "tags": "antiepileptico, gabapentinoide, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "topiramato",
+  "dci": "Topiramato",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Topamax; genéricos",
+  "apres": "comp. 25, 50, 100, 200 mg; cáps. 15, 25, 50 mg",
+  "ind": "Epilepsia focal e generalizada; profilaxia da enxaqueca.",
+  "ea": "Parestesias, perda de peso, anorexia, lentificação cognitiva e alterações de linguagem, sonolência; litíase renal; acidose metabólica; glaucoma agudo de ângulo fechado; oligoidrose (crianças); teratogenicidade.",
+  "ci": "Enxaqueca: gravidez e mulheres em idade fértil sem contraceção eficaz.",
+  "prec": "Programa de prevenção da gravidez (risco de malformações e perturbações do neurodesenvolvimento). Hidratação adequada. Vigiar bicarbonato.",
+  "intx": "Reduz contracetivos com estrogénio (doses >200 mg/dia). Valproato: hiperamoniemia. Outros inibidores da anidrase carbónica: litíase e acidose.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva (doses altas)",
+    2
+   ],
+   [
+    "acido-valproico",
+    "hiperamoniemia, encefalopatia",
+    2
+   ],
+   [
+    "inibidor-anidrase-carbonica",
+    "litíase, acidose",
+    2
+   ]
+  ],
+  "pos": "Epilepsia: 25–50 mg/dia; aumentar 25–50 mg/semana até 100–200 mg/dia em 2 tomas (máx. 400 mg).\nEnxaqueca: 25 mg ao deitar, aumentar semanalmente até 50 mg 2×/dia.",
+  "ir": "ClCr <70: metade da dose habitual; suplemento após hemodiálise.",
+  "ih": "Precaução.",
+  "ped": "Epilepsia ≥2 anos: 1–3 mg/kg/dia, até 5–9 mg/kg/dia.",
+  "gr": "Evitar (fenda labiopalatina, baixo peso); contraindicado na enxaqueca.",
+  "tags": "antiepileptico, inibidor-anidrase-carbonica",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "clonazepam",
+  "dci": "Clonazepam",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Rivotril",
+  "apres": "comp. 0,5, 2 mg; gotas orais 2,5 mg/mL; sol. inj. 1 mg/mL",
+  "ind": "Epilepsia (ausências, mioclónica, adjuvante); estado de mal (IV); perturbação de pânico (off-label em PT conforme RCM); off-label: perturbação do sono REM, síndrome de pernas inquietas.",
+  "ea": "Sonolência, ataxia, fadiga, hipotonia, alterações comportamentais, hipersecreção brônquica (crianças); tolerância e dependência.",
+  "ci": "Insuficiência respiratória grave, síndrome de apneia do sono, miastenia gravis, IH grave; dependência de álcool ou drogas (relativa).",
+  "prec": "Suspensão gradual. Idosos: quedas e confusão.",
+  "intx": "Opioides (depressão respiratória fatal), álcool e outros depressores do SNC.",
+  "int": [
+   [
+    "opioide",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Epilepsia: 1 mg/dia (0,5 mg em idosos) ao deitar, aumentar até 4–8 mg/dia em 3–4 tomas.\nPânico: 0,25 mg 2×/dia, até 1–2 mg/dia.\nEstado de mal: 1 mg IV lento, repetir se necessário.",
+  "ir": "Precaução.",
+  "ih": "Contraindicado em IH grave.",
+  "ped": "0,01–0,03 mg/kg/dia, aumentar até 0,1–0,2 mg/kg/dia.",
+  "gr": "Evitar; risco de síndrome do bebé hipotónico e abstinência neonatal.",
+  "tags": "benzodiazepina, sedativo, antiepileptico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fenobarbital",
+  "dci": "Fenobarbital",
+  "grupo": 2,
+  "cod": "2.6",
+  "marcas": "Luminal; Bialminal",
+  "apres": "comp. 15, 100 mg; sol. inj. 100 mg/mL (hospitalar)",
+  "ind": "Epilepsia (focal e generalizada, exceto ausências); estado de mal refratário; convulsões neonatais; off-label: abstinência alcoólica grave refratária.",
+  "ea": "Sedação, ataxia, alterações cognitivas e de humor, hiperatividade paradoxal em crianças e idosos; dependência; osteomalacia; SJS; depressão respiratória (IV).",
+  "ci": "Porfíria; insuficiência respiratória grave; IH grave.",
+  "prec": "Indutor enzimático potente. Suspender gradualmente. Níveis 15–40 mg/L.",
+  "intx": "Reduz contracetivos, DOAC, varfarina, corticoides, antirretrovirais, outros antiepiléticos. Valproato aumenta níveis. Depressores do SNC.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva",
+    3
+   ],
+   [
+    "doac",
+    "↓ níveis (evitar)",
+    3
+   ],
+   [
+    "varfarina",
+    "↓ INR",
+    2
+   ],
+   [
+    "acido-valproico",
+    "↑ níveis de fenobarbital",
+    2
+   ],
+   [
+    "opioide",
+    "depressão respiratória",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Epilepsia: 60–180 mg/dia ao deitar (1–3 mg/kg).\nEstado de mal: 10–20 mg/kg IV (máx. 100 mg/min).",
+  "ir": "ClCr <10: reduzir dose e vigiar níveis.",
+  "ih": "Reduzir dose; evitar em IH grave.",
+  "ped": "Estado de mal: 15–20 mg/kg IV; manutenção 3–5 mg/kg/dia.",
+  "gr": "Teratogénico; usar só se necessário.",
+  "tags": "antiepileptico, indutor-forte, sedativo, barbiturico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ondansetrom",
+  "dci": "Ondansetrom",
+  "grupo": 2,
+  "cod": "2.7",
+  "marcas": "Zofran; genéricos",
+  "apres": "comp. 4, 8 mg; comp. orodispersíveis 4, 8 mg; sol. inj. 2 mg/mL",
+  "ind": "Náuseas e vómitos induzidos por quimioterapia e radioterapia; náuseas e vómitos pós-operatórios; off-label: gastroenterite aguda em crianças, náuseas em urgência.",
+  "ea": "Cefaleia, obstipação, rubor; prolongamento do QT (dose-dependente, sobretudo IV); elevação transitória de transaminases.",
+  "ci": "Associação com apomorfina (hipotensão grave); QT longo congénito.",
+  "prec": "Corrigir hipocaliemia e hipomagnesiemia. Dose IV única máx. 16 mg. Pode mascarar íleo.",
+  "intx": "Fármacos que prolongam o QT; serotoninérgicos (síndrome serotoninérgica); apomorfina (contraindicado); tramadol (↓ analgesia).",
+  "int": [
+   [
+    "qt",
+    "prolongamento aditivo do QT",
+    2
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "apomorfina",
+    "hipotensão grave (contraindicado)",
+    3
+   ],
+   [
+    "tramadol",
+    "↓ efeito analgésico",
+    1
+   ]
+  ],
+  "pos": "Pós-operatório: 4 mg IV/IM.\nQuimioterapia: 8 mg oral 1–2 h antes e 8 mg cada 12 h até 5 dias; ou 8 mg IV lento (máx. 16 mg por dose).\nNáuseas em geral (off-label): 4–8 mg até 2–3×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "IH moderada/grave: máx. 8 mg/dia.",
+  "ped": "≥6 meses: 0,15 mg/kg (máx. 4 mg) IV; gastroenterite (off-label) 0,15 mg/kg oral.",
+  "gr": "Dados conflituosos sobre fenda oral no 1.º trimestre; evitar nesse período se possível.",
+  "tags": "antiemetico, setron, qt, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "betaistina",
+  "dci": "Beta-histina",
+  "grupo": 2,
+  "cod": "2.7",
+  "marcas": "Betaserc; genéricos",
+  "apres": "comp. 8, 16, 24 mg",
+  "ind": "Síndrome de Ménière (vertigem, zumbidos, hipoacusia).",
+  "ea": "Dispepsia, náuseas, cefaleia; prurido, exantema.",
+  "ci": "Feocromocitoma.",
+  "prec": "Asma brônquica e antecedentes de úlcera péptica: precaução. Eficácia modesta.",
+  "intx": "Anti-histamínicos H1 podem antagonizar.",
+  "int": [
+   [
+    "anti-histaminico",
+    "↓ efeito da beta-histina",
+    1
+   ]
+  ],
+  "pos": "24–48 mg/dia em 2–3 tomas com alimentos.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar.",
+  "tags": "antivertiginoso",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "cinarizina",
+  "dci": "Cinarizina",
+  "grupo": 2,
+  "cod": "2.7",
+  "marcas": "Stugeron",
+  "apres": "comp. 25, 75 mg",
+  "ind": "Vertigem e doenças vestibulares; cinetose; perturbações circulatórias periféricas (uso limitado).",
+  "ea": "Sonolência, aumento de peso, sintomas GI; sintomas extrapiramidais e parkinsonismo (idosos, uso prolongado); depressão.",
+  "ci": "Doença de Parkinson (relativa).",
+  "prec": "Evitar uso prolongado em idosos. Pode alterar condução.",
+  "intx": "Depressores do SNC e álcool (sedação).",
+  "int": [
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Vertigem: 25 mg 3×/dia ou 75 mg 1×/dia.\nCinetose: 25 mg 2 h antes da viagem e 12,5 mg cada 8 h.",
+  "ir": "Precaução.",
+  "ih": "Precaução.",
+  "ped": "Cinetose 5–12 anos: metade da dose do adulto.",
+  "gr": "Evitar.",
+  "tags": "antivertiginoso, anti-histaminico, sedativo, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "dimenidrinato",
+  "dci": "Dimenidrinato",
+  "grupo": 2,
+  "cod": "2.7",
+  "marcas": "Viabom; Dramamine (confirmar)",
+  "apres": "comp. 50 mg",
+  "ind": "Prevenção e tratamento da cinetose; náuseas, vómitos e vertigens.",
+  "ea": "Sonolência, boca seca, visão turva, retenção urinária, obstipação; excitação paradoxal em crianças.",
+  "ci": "Glaucoma de ângulo fechado; retenção urinária; porfíria.",
+  "prec": "Evitar em idosos (efeito anticolinérgico). Condução.",
+  "intx": "Depressores do SNC, álcool, anticolinérgicos.",
+  "int": [
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "50–100 mg 30 min antes da viagem; repetir cada 4–6 h (máx. 400 mg/dia).",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "6–12 anos: 25–50 mg até 3×/dia (máx. 150 mg/dia); <2 anos: não recomendado.",
+  "gr": "Usado ocasionalmente; preferir alternativas no final da gravidez.",
+  "tags": "antiemetico, anti-histaminico, anticolinergico, sedativo, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "metilfenidato",
+  "dci": "Metilfenidato",
+  "grupo": 2,
+  "cod": "2.8",
+  "marcas": "Ritalina; Rubifen; Concerta; Ritalina LA; genéricos",
+  "apres": "comp. 10 mg; cáps. LP 10–60 mg; comp. LP 18, 27, 36, 54 mg",
+  "ind": "Perturbação de hiperatividade e défice de atenção (PHDA) em crianças ≥6 anos e adultos (conforme formulação); narcolepsia.",
+  "ea": "Insónia, anorexia, perda de peso, cefaleia, dor abdominal, nervosismo; taquicardia, hipertensão; atraso do crescimento; tiques; psicose (rara); potencial de abuso.",
+  "ci": "Glaucoma; feocromocitoma; hipertiroidismo; doença cardiovascular grave; doença cerebrovascular; perturbações psiquiátricas graves (psicose, depressão grave, ideação suicida, anorexia); IMAO nos 14 dias anteriores.",
+  "prec": "Avaliar antecedentes cardiovasculares; vigiar PA, frequência, peso e altura. Medicamento sujeito a receita especial.",
+  "intx": "IMAO (crise hipertensiva). Pode reduzir efeito de anti-hipertensores. Inibe metabolismo da varfarina e antiepiléticos.",
+  "int": [
+   [
+    "imao",
+    "crise hipertensiva (contraindicado)",
+    3
+   ],
+   [
+    "anti-hipertensor",
+    "↓ efeito anti-hipertensor",
+    1
+   ],
+   [
+    "varfarina",
+    "↑ INR",
+    1
+   ]
+  ],
+  "pos": "Libertação imediata: 5 mg 1–2×/dia; aumentar 5–10 mg/semana (máx. 60 mg/dia; adultos até 80–100 mg conforme formulação).\nLP (Concerta): 18 mg/dia de manhã, até 54 mg (crianças) ou 72 mg (adultos).",
+  "ir": "Sem dados; precaução.",
+  "ih": "Sem dados; precaução.",
+  "ped": "≥6 anos (ver posologia).",
+  "gr": "Usar só se necessário.",
+  "tags": "estimulante-snc, simpaticomimetico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "alprazolam",
+  "dci": "Alprazolam",
+  "grupo": 2,
+  "cod": "2.9.1",
+  "marcas": "Xanax; Xanax XR; genéricos",
+  "apres": "comp. 0,25, 0,5, 1, 2 mg; comp. LP 0,5–3 mg",
+  "ind": "Ansiedade (curta duração); perturbação de pânico.",
+  "ea": "Sonolência, sedação, ataxia, alterações da memória; dependência, abstinência e rebound marcados (semivida curta); desinibição paradoxal.",
+  "ci": "Miastenia gravis; insuficiência respiratória grave; apneia do sono; IH grave; associação com cetoconazol e itraconazol.",
+  "prec": "Duração limitada (2–4 semanas na ansiedade); suspensão gradual. Idosos: quedas.",
+  "intx": "Inibidores potentes do CYP3A4 aumentam níveis; opioides (depressão respiratória); álcool.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis de alprazolam (contraindicado com azóis)",
+    3
+   ],
+   [
+    "opioide",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Ansiedade: 0,25–0,5 mg 3×/dia (máx. 4 mg/dia).\nPânico: 0,5–1 mg ao deitar, titular até 5–6 mg/dia.\nIdosos: 0,25 mg 2–3×/dia.",
+  "ir": "Precaução.",
+  "ih": "Reduzir dose; contraindicado em IH grave.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar; risco de abstinência e hipotonia neonatais.",
+  "tags": "benzodiazepina, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "diazepam",
+  "dci": "Diazepam",
+  "grupo": 2,
+  "cod": "2.9.1",
+  "marcas": "Valium; Stesolid (retal); genéricos",
+  "apres": "comp. 2, 5, 10 mg; sol. inj. 10 mg/2 mL; sol. retal 5, 10 mg",
+  "ind": "Ansiedade; síndrome de abstinência alcoólica; crises convulsivas e estado de mal (IV/retal); espasmo muscular; pré-medicação.",
+  "ea": "Sonolência, ataxia, fraqueza, amnésia anterógrada; depressão respiratória (IV); flebite; dependência.",
+  "ci": "Insuficiência respiratória grave; apneia do sono; miastenia gravis; IH grave.",
+  "prec": "Semivida longa com metabolito ativo (acumulação em idosos e IH). IV lento (máx. 5 mg/min) com meios de suporte ventilatório.",
+  "intx": "Opioides, álcool e depressores do SNC. Inibidores do CYP3A4/2C19 (omeprazol, fluvoxamina) aumentam níveis.",
+  "int": [
+   [
+    "opioide",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "fluvoxamina",
+    "↑ níveis de diazepam",
+    2
+   ]
+  ],
+  "pos": "Ansiedade: 2–10 mg 2–3×/dia.\nAbstinência alcoólica: 10–20 mg, repetir conforme escala (ex.: CIWA-Ar).\nEstado de mal: 10 mg IV (0,15–0,2 mg/kg) ou 10–20 mg retal; repetir uma vez.",
+  "ir": "Precaução.",
+  "ih": "Reduzir dose; preferir lorazepam ou oxazepam.",
+  "ped": "Convulsões: 0,3 mg/kg IV ou 0,5 mg/kg retal (máx. 10–20 mg).",
+  "gr": "Evitar no 3.º trimestre e em doses altas.",
+  "tags": "benzodiazepina, sedativo, antiepileptico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "midazolam",
+  "dci": "Midazolam",
+  "grupo": 2,
+  "cod": "2.9.1",
+  "marcas": "Dormicum; Buccolam (bucal); genéricos",
+  "apres": "sol. inj. 1 mg/mL, 5 mg/mL; sol. bucal 2,5–10 mg; comp. 7,5, 15 mg",
+  "ind": "Sedação consciente para procedimentos; pré-medicação e indução anestésica; sedação em UCI; crises convulsivas prolongadas e estado de mal (IM, bucal, intranasal, IV).",
+  "ea": "Depressão respiratória, apneia, hipotensão; amnésia; reações paradoxais (agitação); soluços.",
+  "ci": "Insuficiência respiratória grave ou depressão respiratória aguda (exceto em ventilação); miastenia gravis.",
+  "prec": "Titular lentamente em idosos e doentes graves; antagonista flumazenilo disponível. Metabolizado pelo CYP3A4.",
+  "intx": "Inibidores do CYP3A4 (claritromicina, azóis, diltiazem, inibidores da protease) aumentam muito níveis; opioides.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ marcado dos níveis, sedação prolongada",
+    3
+   ],
+   [
+    "opioide",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Sedação para procedimento: 1–2,5 mg IV em 2 min; bólus de 1 mg (idosos 0,5–1 mg); total habitual 3,5–7,5 mg.\nEstado de mal: 10 mg IM (>40 kg) ou 0,1–0,2 mg/kg IV.\nUCI: 0,03–0,2 mg/kg/h.",
+  "ir": "Acumulação de metabolito ativo; reduzir dose em perfusão.",
+  "ih": "Reduzir dose.",
+  "ped": "Convulsões (bucal): 3 meses–1 ano 2,5 mg; 1–5 anos 5 mg; 5–10 anos 7,5 mg; 10–18 anos 10 mg.",
+  "gr": "Usar só se necessário.",
+  "tags": "benzodiazepina, sedativo, antiepileptico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "zolpidem",
+  "dci": "Zolpidem",
+  "grupo": 2,
+  "cod": "2.9.1",
+  "marcas": "Stilnox; genéricos",
+  "apres": "comp. 10 mg",
+  "ind": "Insónia de curta duração.",
+  "ea": "Sonolência residual, tonturas, cefaleia, amnésia; comportamentos complexos durante o sono (sonambulismo, condução); quedas; dependência.",
+  "ci": "Insuficiência respiratória grave; apneia do sono; IH grave; miastenia gravis; antecedentes de comportamentos complexos do sono com zolpidem.",
+  "prec": "Tomar imediatamente antes de deitar e com ≥7–8 h de sono. Duração máxima 4 semanas. Mulheres e idosos: 5 mg.",
+  "intx": "Opioides, álcool, depressores do SNC; inibidores do CYP3A4.",
+  "int": [
+   [
+    "opioide",
+    "depressão respiratória",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis",
+    2
+   ]
+  ],
+  "pos": "10 mg ao deitar (5 mg em idosos, debilitados e IH).",
+  "ir": "Sem ajuste.",
+  "ih": "5 mg; contraindicado em IH grave.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar.",
+  "tags": "hipnotico, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "melatonina",
+  "dci": "Melatonina",
+  "grupo": 2,
+  "cod": "2.9.1",
+  "marcas": "Circadin; Slenyto (pediátrico)",
+  "apres": "comp. LP 2 mg; comp. LP pediátrico 1, 5 mg",
+  "ind": "Insónia primária em ≥55 anos (curta duração); insónia em crianças com perturbação do espetro do autismo ou síndrome de Smith-Magenis (Slenyto); off-label: jet lag.",
+  "ea": "Cefaleia, sonolência, tonturas; pesadelos (raros).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Doença autoimune (dados limitados). Evitar álcool.",
+  "intx": "Fluvoxamina aumenta muito os níveis (CYP1A2). Sedativos (aditivo).",
+  "int": [
+   [
+    "fluvoxamina",
+    "↑ marcado dos níveis de melatonina",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    1
+   ]
+  ],
+  "pos": "2 mg LP 1–2 h antes de deitar, até 13 semanas.\nJet lag (off-label): 0,5–5 mg ao deitar no destino durante 2–5 dias.",
+  "ir": "Precaução.",
+  "ih": "Não recomendada.",
+  "ped": "Slenyto: 2 mg, até 10 mg/dia.",
+  "gr": "Não recomendada.",
+  "tags": "hipnotico, medicina-viajante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "quetiapina",
+  "dci": "Quetiapina",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Seroquel; Seroquel SR; genéricos",
+  "apres": "comp. 25, 100, 200, 300 mg; comp. LP 50, 150, 200, 300, 400 mg",
+  "ind": "Esquizofrenia; doença bipolar (mania, depressão, manutenção); adjuvante na depressão major (LP). Uso off-label frequente em delirium e insónia (não recomendado como hipnótico).",
+  "ea": "Sonolência, hipotensão ortostática, tonturas, aumento de peso, dislipidemia, hiperglicemia; boca seca; prolongamento do QT; sintomas extrapiramidais pouco frequentes.",
+  "ci": "Associação com inibidores potentes do CYP3A4 (azóis, macrólidos, inibidores da protease).",
+  "prec": "Idosos com demência: ↑ mortalidade e AVC. Vigilância metabólica. Ideação suicida em jovens. Titular para reduzir hipotensão.",
+  "intx": "Inibidores do CYP3A4 (contraindicados os potentes); indutores (carbamazepina, fenitoína) reduzem muito; fármacos que prolongam o QT; depressores do SNC.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ marcado dos níveis (contraindicado)",
+    3
+   ],
+   [
+    "indutor-forte",
+    "↓ eficácia",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Esquizofrenia: dia 1 50 mg, dia 2 100 mg, dia 3 200 mg, dia 4 300 mg; manutenção 300–750 mg/dia em 2 tomas (LP 1×/dia).\nMania: até 800 mg/dia.\nDepressão bipolar: 50 mg ao deitar, até 300 mg.\nIdosos: iniciar 25 mg/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Iniciar 25 mg/dia e aumentar 25–50 mg/dia.",
+  "ped": "≥10–13 anos: uso especializado.",
+  "gr": "Usar só se necessária; vigiar o recém-nascido (extrapiramidais, abstinência).",
+  "tags": "antipsicotico, qt, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "olanzapina",
+  "dci": "Olanzapina",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Zyprexa; Zyprexa Velotab; genéricos",
+  "apres": "comp. 2,5, 5, 7,5, 10, 15, 20 mg; comp. orodispersíveis 5, 10, 15, 20 mg; pó p/ sol. inj. IM 10 mg",
+  "ind": "Esquizofrenia; mania bipolar e prevenção de recorrências; agitação aguda (IM); off-label: náuseas e vómitos por quimioterapia, delirium.",
+  "ea": "Aumento de peso marcado, sonolência, aumento do apetite, hiperglicemia e diabetes, dislipidemia; hipotensão ortostática; sintomas anticolinérgicos; hiperprolactinemia ligeira.",
+  "ci": "Glaucoma de ângulo fechado (risco).",
+  "prec": "Idosos com demência: ↑ mortalidade e AVC. Vigilância metabólica. IM: não associar a benzodiazepina parentérica (intervalo ≥1 h).",
+  "intx": "Fluvoxamina e ciprofloxacina aumentam níveis (CYP1A2); tabaco reduz. Benzodiazepinas parentéricas (hipotensão, depressão cardiorrespiratória). Levodopa.",
+  "int": [
+   [
+    "fluvoxamina",
+    "↑ níveis de olanzapina",
+    2
+   ],
+   [
+    "benzodiazepina",
+    "hipotensão, depressão cardiorrespiratória (IM/IV)",
+    3
+   ],
+   [
+    "levodopa",
+    "antagonismo",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Esquizofrenia: 10 mg/dia (5–20 mg).\nMania: 10–15 mg/dia.\nAgitação IM: 10 mg (5–10 mg), repetir após 2 h; máx. 20 mg/dia. Idosos: 2,5–5 mg.",
+  "ir": "Iniciar 5 mg.",
+  "ih": "Iniciar 5 mg; titular com precaução.",
+  "ped": "Não recomendada <13 anos.",
+  "gr": "Usar só se necessária.",
+  "tags": "antipsicotico, sedativo, anticolinergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "risperidona",
+  "dci": "Risperidona",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Risperdal; Risperdal Consta (inj. LP); genéricos",
+  "apres": "comp. 0,5, 1, 2, 3, 4 mg; sol. oral 1 mg/mL; comp. orodispersíveis; pó e veículo p/ susp. inj. LP",
+  "ind": "Esquizofrenia; mania bipolar; agressividade persistente na demência de Alzheimer (curta duração, até 6 semanas); perturbações do comportamento em crianças com défice intelectual.",
+  "ea": "Sintomas extrapiramidais (dose-dependentes), hiperprolactinemia (galactorreia, amenorreia, disfunção sexual), aumento de peso, sonolência, hipotensão ortostática; prolongamento do QT.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Demência: ↑ mortalidade e AVC (usar apenas na indicação aprovada e por tempo limitado). Parkinson e demência com corpos de Lewy: sensibilidade aumentada.",
+  "intx": "Fluoxetina e paroxetina (↑ níveis, CYP2D6); carbamazepina (↓ níveis); fármacos que prolongam o QT; levodopa.",
+  "int": [
+   [
+    "inibidor-cyp2d6",
+    "↑ níveis de risperidona",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ],
+   [
+    "levodopa",
+    "antagonismo",
+    2
+   ]
+  ],
+  "pos": "Esquizofrenia: 2 mg/dia, aumentar até 4–6 mg/dia (máx. 16 mg).\nMania: 2–3 mg/dia, até 6 mg.\nAgressividade na demência: 0,25 mg 2×/dia, até 0,5–1 mg 2×/dia.",
+  "ir": "Reduzir dose inicial e titulação para metade (iniciar 0,5 mg 2×/dia).",
+  "ih": "Reduzir dose inicial para metade.",
+  "ped": "Perturbação do comportamento (≥5 anos): 0,25–0,5 mg/dia conforme peso.",
+  "gr": "Usar só se necessária.",
+  "tags": "antipsicotico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "aripiprazol",
+  "dci": "Aripiprazol",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Abilify; Abilify Maintena (inj. LP); genéricos",
+  "apres": "comp. 5, 10, 15, 30 mg; comp. orodispersíveis; sol. oral 1 mg/mL; sol. inj. 7,5 mg/mL; pó p/ susp. inj. LP 400 mg",
+  "ind": "Esquizofrenia; mania bipolar e prevenção de episódios maníacos; agitação aguda (IM).",
+  "ea": "Acatisia, insónia, inquietação, náuseas, cefaleia; menor efeito metabólico e na prolactina; perturbação do controlo dos impulsos (jogo patológico).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Demência: ↑ mortalidade. Vigiar comportamento impulsivo.",
+  "intx": "Inibidores potentes do CYP2D6 ou CYP3A4: reduzir dose para metade; indutores: duplicar dose.",
+  "int": [
+   [
+    "inibidor-cyp2d6",
+    "↑ níveis (reduzir dose para metade)",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis (reduzir dose para metade)",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis (duplicar dose)",
+    2
+   ]
+  ],
+  "pos": "Esquizofrenia: 10–15 mg/dia (máx. 30 mg).\nMania: 15 mg/dia.\nAgitação IM: 9,75 mg (5,25–15 mg), máx. 30 mg/dia.\nLP: 400 mg IM mensal (manter oral 14 dias no início).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste; precaução em IH grave.",
+  "ped": "Esquizofrenia ≥15 anos e mania ≥13 anos: 10 mg/dia.",
+  "gr": "Usar só se necessário.",
+  "tags": "antipsicotico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "clozapina",
+  "dci": "Clozapina",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Leponex; genéricos",
+  "apres": "comp. 25, 100 mg",
+  "ind": "Esquizofrenia resistente ao tratamento; psicose na doença de Parkinson.",
+  "ea": "Agranulocitose/neutropenia (1%); miocardite e miocardiopatia (sobretudo nas primeiras semanas); hipomotilidade GI grave e íleo; convulsões (dose-dependentes); sialorreia, sonolência, taquicardia, hipotensão; aumento de peso e alterações metabólicas.",
+  "ci": "Antecedentes de agranulocitose; doença medular; epilepsia não controlada; IH ativa; IR ou IC graves; íleo paralítico; associação com fármacos com potencial de agranulocitose.",
+  "prec": "Hemograma (neutrófilos) semanal nas primeiras 18 semanas e depois mensal (protocolo próprio). Vigiar troponina/PCR nas primeiras 4 semanas. Laxante profilático. Reiniciar titulação se interrupção >48 h.",
+  "intx": "Fluvoxamina, ciprofloxacina (↑ marcado, CYP1A2); tabaco reduz (ao deixar de fumar, níveis sobem); carbamazepina (contraindicada: mielossupressão); benzodiazepinas (colapso respiratório).",
+  "int": [
+   [
+    "fluvoxamina",
+    "↑ marcado dos níveis",
+    3
+   ],
+   [
+    "ciprofloxacina",
+    "↑ níveis de clozapina",
+    2
+   ],
+   [
+    "carbamazepina",
+    "mielossupressão aditiva (evitar)",
+    3
+   ],
+   [
+    "benzodiazepina",
+    "colapso cardiorrespiratório",
+    2
+   ],
+   [
+    "anticolinergico",
+    "hipomotilidade GI grave",
+    2
+   ]
+  ],
+  "pos": "12,5 mg 1–2×/dia no dia 1; aumentar 25–50 mg/dia até 300–450 mg/dia em 2–3 semanas (máx. 900 mg/dia).\nPsicose no Parkinson: 12,5 mg ao deitar, até 25–50 mg/dia.",
+  "ir": "Contraindicada em IR grave; precaução em ligeira/moderada.",
+  "ih": "Contraindicada em IH ativa.",
+  "ped": "Não recomendada <16 anos.",
+  "gr": "Usar só se necessária; não amamentar.",
+  "tags": "antipsicotico, anticolinergico, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tiaprida",
+  "dci": "Tiaprida",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Tiapridal",
+  "apres": "comp. 100 mg; sol. inj. 100 mg/2 mL; gotas orais",
+  "ind": "Agitação e agressividade em idosos e em doentes com etilismo; coreia e tiques; abstinência alcoólica (adjuvante).",
+  "ea": "Sonolência, sintomas extrapiramidais, hiperprolactinemia, hipotensão; prolongamento do QT; síndrome maligno dos neurolépticos (raro).",
+  "ci": "Feocromocitoma; tumores dependentes da prolactina; associação com levodopa ou agonistas dopaminérgicos (exceto doentes parkinsónicos, com precaução).",
+  "prec": "Demência: ↑ mortalidade e AVC. Excreção renal.",
+  "intx": "Fármacos que prolongam o QT; levodopa; depressores do SNC.",
+  "int": [
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ],
+   [
+    "levodopa",
+    "antagonismo",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "Agitação: 200–300 mg/dia em 2–3 tomas (idosos 50–100 mg/dia); IM/IV 100–200 mg/dia.\nAbstinência alcoólica: 300–400 mg/dia.",
+  "ir": "ClCr 30–60: 75% da dose; 10–30: 50%; <10: 25%.",
+  "ih": "Sem ajuste.",
+  "ped": "Coreia/tiques: 3–6 mg/kg/dia (uso especializado).",
+  "gr": "Usar só se necessária.",
+  "tags": "antipsicotico, qt, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "amitriptilina",
+  "dci": "Amitriptilina",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Tryptizol; genéricos",
+  "apres": "comp. 10, 25, 75 mg",
+  "ind": "Depressão major (pouco usada como 1.ª linha); dor neuropática; profilaxia de cefaleia de tensão crónica e enxaqueca.",
+  "ea": "Efeitos anticolinérgicos (boca seca, obstipação, retenção urinária, visão turva), sonolência, aumento de peso, hipotensão ortostática; prolongamento do QT e arritmias; toxicidade grave em sobredosagem.",
+  "ci": "EAM recente; arritmias, bloqueio; IMAO nos 14 dias anteriores; IH grave; mania.",
+  "prec": "Idosos (quedas, confusão; critérios de Beers). Ideação suicida (prescrever quantidades limitadas). Glaucoma, prostatismo.",
+  "intx": "IMAO (contraindicado); outros serotoninérgicos; inibidores do CYP2D6 (fluoxetina, paroxetina ↑ níveis); fármacos que prolongam o QT; anticolinérgicos; tramadol (convulsões).",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica, crise hipertensiva (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "inibidor-cyp2d6",
+    "↑ níveis de amitriptilina",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ],
+   [
+    "tramadol",
+    "↓ limiar convulsivo, serotoninérgico",
+    2
+   ]
+  ],
+  "pos": "Dor neuropática e profilaxia de cefaleia: 10 mg ao deitar, aumentar até 25–75 mg.\nDepressão: 25–75 mg/dia, até 150 mg (máx. 200 mg) em 1–2 tomas.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução; evitar em IH grave.",
+  "ped": "Não recomendada na depressão.",
+  "gr": "Usar só se necessária.",
+  "tags": "antidepressivo-triciclico, serotoninergico, anticolinergico, qt, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "mirtazapina",
+  "dci": "Mirtazapina",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Remeron; Remeron SolTab; genéricos",
+  "apres": "comp. 15, 30, 45 mg; comp. orodispersíveis 15, 30, 45 mg",
+  "ind": "Depressão major (útil com insónia e anorexia).",
+  "ea": "Sonolência, aumento do apetite e do peso, boca seca, tonturas, edema; agranulocitose (rara); hiponatremia.",
+  "ci": "IMAO nos 14 dias anteriores.",
+  "prec": "Suspender se febre, faringite ou sinais de infeção (hemograma). Ideação suicida em jovens.",
+  "intx": "IMAO e serotoninérgicos (síndrome serotoninérgica); depressores do SNC; inibidores do CYP3A4; varfarina (↑ ligeiro INR).",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ]
+  ],
+  "pos": "15 mg ao deitar; aumentar até 30–45 mg.",
+  "ir": "ClCr <40: precaução (↓ depuração ~30–50%).",
+  "ih": "Precaução.",
+  "ped": "Não recomendada.",
+  "gr": "Usar só se necessária.",
+  "tags": "antidepressivo, serotoninergico, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "trazodona",
+  "dci": "Trazodona",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Triticum; Triticum AC; genéricos",
+  "apres": "comp. 100 mg; comp. LP 150, 300 mg",
+  "ind": "Depressão major com ou sem ansiedade; off-label: insónia, agitação na demência.",
+  "ea": "Sonolência, tonturas, hipotensão ortostática, boca seca, náuseas; priapismo (raro); prolongamento do QT.",
+  "ci": "Fase de recuperação de EAM; intoxicação alcoólica ou por hipnóticos.",
+  "prec": "Quedas em idosos. Doença cardíaca.",
+  "intx": "Inibidores do CYP3A4 (↑ níveis); fármacos que prolongam o QT; serotoninérgicos; IMAO.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis de trazodona",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "imao",
+    "síndrome serotoninérgica",
+    3
+   ]
+  ],
+  "pos": "Depressão: 150 mg/dia ao deitar, aumentar até 300 mg (máx. 600 mg hospitalar).\nInsónia (off-label): 25–100 mg ao deitar.",
+  "ir": "Precaução.",
+  "ih": "Precaução; reduzir dose.",
+  "ped": "Não recomendada.",
+  "gr": "Usar só se necessária.",
+  "tags": "antidepressivo, serotoninergico, sedativo, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "escitalopram",
+  "dci": "Escitalopram",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Cipralex; genéricos",
+  "apres": "comp. 5, 10, 15, 20 mg; gotas orais 20 mg/mL",
+  "ind": "Depressão major; perturbação de pânico; ansiedade social; ansiedade generalizada; perturbação obsessivo-compulsiva.",
+  "ea": "Náuseas, cefaleia, insónia ou sonolência, sudorese, disfunção sexual; hiponatremia (idosos); hemorragia; prolongamento do QT (dose-dependente); agravamento inicial da ansiedade; ideação suicida em jovens.",
+  "ci": "IMAO (incluindo linezolida); QT longo congénito ou adquirido; associação com fármacos que prolongam o QT.",
+  "prec": "Suspensão gradual. Idosos: máx. 10 mg. Vigiar sódio em idosos e com diuréticos.",
+  "intx": "IMAO e serotoninérgicos; fármacos que prolongam o QT (contraindicados); AINE, antiagregantes e anticoagulantes (hemorragia); omeprazol (↑ níveis).",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "qt",
+    "prolongamento do QT (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "aine",
+    "↑ hemorragia digestiva",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "10 mg/dia; até 20 mg. Pânico: iniciar 5 mg/dia. Idosos ≥65 anos: 5 mg, máx. 10 mg.",
+  "ir": "ClCr <30: precaução.",
+  "ih": "Iniciar 5 mg nas primeiras 2 semanas, máx. 10 mg.",
+  "ped": "Não recomendado <18 anos.",
+  "gr": "Usar só se necessário; risco de hipertensão pulmonar persistente do recém-nascido e sintomas de adaptação.",
+  "tags": "isrs, serotoninergico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "citalopram",
+  "dci": "Citalopram",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Cipramil; genéricos",
+  "apres": "comp. 10, 20, 40 mg",
+  "ind": "Depressão major; perturbação de pânico.",
+  "ea": "Náuseas, sudorese, insónia ou sonolência, disfunção sexual; prolongamento do QT (dose-dependente); hiponatremia; hemorragia.",
+  "ci": "IMAO; QT longo; associação com fármacos que prolongam o QT.",
+  "prec": "Dose máxima 40 mg (20 mg em >65 anos e IH). Suspensão gradual.",
+  "intx": "Como escitalopram.",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "qt",
+    "prolongamento do QT (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "aine",
+    "↑ hemorragia digestiva",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "20 mg/dia; máx. 40 mg. Idosos: 10 mg, máx. 20 mg.",
+  "ir": "ClCr <30: precaução.",
+  "ih": "Máx. 20 mg/dia.",
+  "ped": "Não recomendado.",
+  "gr": "Usar só se necessário.",
+  "tags": "isrs, serotoninergico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fluoxetina",
+  "dci": "Fluoxetina",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Prozac; genéricos",
+  "apres": "cáps. 20 mg; comp. dispersíveis 20 mg; sol. oral 20 mg/5 mL",
+  "ind": "Depressão major (incluindo crianças ≥8 anos); perturbação obsessivo-compulsiva; bulimia nervosa.",
+  "ea": "Náuseas, insónia, ansiedade, cefaleia, disfunção sexual; hiponatremia; hemorragia; ideação suicida em jovens.",
+  "ci": "IMAO (suspender fluoxetina ≥5 semanas antes de IMAO); metoprolol na IC.",
+  "prec": "Semivida muito longa (norfluoxetina): interações persistem semanas após suspensão. Inibidor potente do CYP2D6.",
+  "intx": "IMAO; serotoninérgicos; substratos do CYP2D6 (tamoxifeno ↓ eficácia, metoprolol, flecainida, tricíclicos, risperidona); anticoagulantes e AINE (hemorragia).",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "tamoxifeno",
+    "↓ eficácia do tamoxifeno (evitar)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "aine",
+    "↑ hemorragia digestiva",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "flecainida",
+    "↑ níveis de flecainida",
+    2
+   ]
+  ],
+  "pos": "Depressão: 20 mg/dia; até 60 mg.\nPOC: 20–60 mg.\nBulimia: 60 mg/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Reduzir dose ou frequência (ex.: dias alternados).",
+  "ped": "≥8 anos: 10 mg/dia, até 20 mg.",
+  "gr": "Usar só se necessária.",
+  "tags": "isrs, serotoninergico, inibidor-cyp2d6",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "paroxetina",
+  "dci": "Paroxetina",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Seroxat; genéricos",
+  "apres": "comp. 20 mg",
+  "ind": "Depressão major; perturbação de pânico, ansiedade social, ansiedade generalizada, PSPT, POC.",
+  "ea": "Náuseas, sonolência, sudorese, disfunção sexual, aumento de peso; síndrome de descontinuação marcada; efeitos anticolinérgicos ligeiros.",
+  "ci": "IMAO; tioridazina; pimozida.",
+  "prec": "Suspensão muito gradual. Evitar na gravidez (malformações cardíacas). Inibidor potente do CYP2D6.",
+  "intx": "IMAO; serotoninérgicos; substratos do CYP2D6 (tamoxifeno, metoprolol, tricíclicos, risperidona); anticoagulantes e AINE.",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "tamoxifeno",
+    "↓ eficácia do tamoxifeno (evitar)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "aine",
+    "↑ hemorragia digestiva",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "20 mg/dia de manhã; aumentar 10 mg/semana até 40–50 mg (pânico e POC até 60 mg).",
+  "ir": "ClCr <30: precaução, limitar à dose mais baixa.",
+  "ih": "Limitar à dose mais baixa.",
+  "ped": "Não recomendada.",
+  "gr": "Evitar (malformações cardíacas no 1.º trimestre).",
+  "tags": "isrs, serotoninergico, inibidor-cyp2d6, anticolinergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "venlafaxina",
+  "dci": "Venlafaxina",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Efexor XR; genéricos",
+  "apres": "cáps. LP 37,5, 75, 150 mg; comp. 37,5, 75 mg",
+  "ind": "Depressão major; ansiedade generalizada; ansiedade social; perturbação de pânico; off-label: afrontamentos, dor neuropática.",
+  "ea": "Náuseas, cefaleia, sudorese, insónia, disfunção sexual; hipertensão (dose-dependente); hiponatremia; síndrome de descontinuação marcada.",
+  "ci": "IMAO.",
+  "prec": "Vigiar PA. Suspensão gradual. Toxicidade cardíaca em sobredosagem.",
+  "intx": "IMAO; serotoninérgicos; anticoagulantes, AINE.",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "aine",
+    "↑ hemorragia",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "75 mg/dia (LP 1×/dia); aumentar até 150–225 mg (máx. 375 mg).",
+  "ir": "ClCr 30–89: reduzir 25–50%; <30 ou diálise: reduzir 50%.",
+  "ih": "Ligeira/moderada: reduzir 50%; grave: reduzir mais e titular.",
+  "ped": "Não recomendada.",
+  "gr": "Usar só se necessária.",
+  "tags": "irsn, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "duloxetina",
+  "dci": "Duloxetina",
+  "grupo": 2,
+  "cod": "2.9.3",
+  "marcas": "Cymbalta; genéricos",
+  "apres": "cáps. gastrorresistentes 30, 60 mg",
+  "ind": "Depressão major; ansiedade generalizada; dor neuropática diabética periférica; incontinência urinária de esforço (formulação própria).",
+  "ea": "Náuseas, boca seca, sonolência, cefaleia, obstipação, sudorese, disfunção sexual; elevação de transaminases; hipertensão; hiponatremia.",
+  "ci": "IMAO; doença hepática; ClCr <30; fluvoxamina, ciprofloxacina, enoxacina (CYP1A2); hipertensão não controlada.",
+  "prec": "Evitar em consumo excessivo de álcool (hepatotoxicidade). Suspensão gradual.",
+  "intx": "IMAO; inibidores do CYP1A2 (contraindicados); serotoninérgicos; anticoagulantes; substratos do CYP2D6.",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "fluvoxamina",
+    "↑ marcado dos níveis (contraindicado)",
+    3
+   ],
+   [
+    "ciprofloxacina",
+    "↑ níveis (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "60 mg 1×/dia (ansiedade: iniciar 30 mg; até 120 mg/dia).",
+  "ir": "ClCr ≥30: sem ajuste; <30: contraindicada.",
+  "ih": "Contraindicada.",
+  "ped": "Não recomendada.",
+  "gr": "Usar só se necessária.",
+  "tags": "irsn, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "litio",
+  "dci": "Lítio",
+  "grupo": 2,
+  "cod": "2.9.4",
+  "marcas": "Priadel",
+  "apres": "comp. LP 400 mg (carbonato de lítio)",
+  "ind": "Doença bipolar (tratamento da mania e profilaxia); depressão resistente (potenciação).",
+  "ea": "Tremor fino, poliúria/polidipsia (diabetes insípida nefrogénica), aumento de peso, náuseas; hipotiroidismo, hiperparatiroidismo; doença renal crónica; toxicidade (ataxia, disartria, confusão, convulsões, arritmias) com níveis >1,5 mmol/L.",
+  "ci": "IR significativa; doença cardiovascular grave; doença de Addison; hipotiroidismo não tratado; desidratação ou hiponatremia; síndrome de Brugada.",
+  "prec": "Níveis 12 h após a toma: 0,6–0,8 mmol/L (manutenção), até 1,0 na mania; semanais até estabilizar e depois cada 3 meses. Creatinina, TSH e cálcio cada 6 meses. Risco em desidratação, febre, vómitos ou diarreia.",
+  "intx": "Diuréticos (sobretudo tiazidas), IECA, ARA e AINE aumentam níveis. Teofilina e acetazolamida reduzem. Antipsicóticos (neurotoxicidade).",
+  "int": [
+   [
+    "diuretico",
+    "↑ níveis de lítio (toxicidade)",
+    3
+   ],
+   [
+    "ieca",
+    "↑ níveis de lítio",
+    3
+   ],
+   [
+    "ara",
+    "↑ níveis de lítio",
+    3
+   ],
+   [
+    "aine",
+    "↑ níveis de lítio",
+    3
+   ],
+   [
+    "antipsicotico",
+    "neurotoxicidade",
+    2
+   ],
+   [
+    "teofilina",
+    "↓ níveis de lítio",
+    2
+   ]
+  ],
+  "pos": "400 mg/dia à noite (200 mg em idosos); ajustar a cada 5–7 dias pelos níveis (habitual 400–1200 mg/dia).",
+  "ir": "ClCr 30–89: reduzir dose e vigiar níveis com maior frequência; <30: evitar.",
+  "ih": "Sem ajuste.",
+  "ped": "Uso especializado (≥12 anos).",
+  "gr": "Anomalia de Ebstein (risco baixo mas aumentado); vigiar níveis (variam na gravidez e no parto). Evitar aleitamento.",
+  "tags": "litio, estabilizador-humor",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "sumatriptano",
+  "dci": "Sumatriptano",
+  "grupo": 2,
+  "cod": "2.11",
+  "marcas": "Imigran; genéricos",
+  "apres": "comp. 50, 100 mg; sol. inj. 6 mg/0,5 mL; spray nasal 10, 20 mg",
+  "ind": "Crise aguda de enxaqueca com ou sem aura; cefaleia em salvas (SC).",
+  "ea": "Sensação de pressão ou aperto torácico e no pescoço, parestesias, rubor, tonturas, sonolência; vasospasmo coronário (raro).",
+  "ci": "Doença coronária, EAM prévio, angina de Prinzmetal; AVC ou AIT; doença arterial periférica; HTA não controlada; IH grave; associação com ergotamínicos ou IMAO.",
+  "prec": "Tomar no início da cefaleia (não durante a aura). Avaliar risco cardiovascular antes da 1.ª toma. Cefaleia por abuso medicamentoso (>10 dias/mês).",
+  "intx": "IMAO e ergotamínicos (contraindicados); ISRS/IRSN (síndrome serotoninérgica, raro).",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "ergotamina",
+    "vasospasmo (intervalo 24 h)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ]
+  ],
+  "pos": "Oral: 50–100 mg; repetir após ≥2 h se recorrência (máx. 300 mg/24 h).\nSC: 6 mg; repetir após ≥1 h (máx. 12 mg/24 h).\nNasal: 10–20 mg (máx. 40 mg/24 h).",
+  "ir": "Precaução.",
+  "ih": "Ligeira/moderada: 50 mg; grave: contraindicado.",
+  "ped": "Nasal ≥12 anos: 10 mg.",
+  "gr": "Dados extensos sem sinal de malformações; usar se necessário.",
+  "tags": "triptano, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "rizatriptano",
+  "dci": "Rizatriptano",
+  "grupo": 2,
+  "cod": "2.11",
+  "marcas": "Maxalt; Maxalt RPD; genéricos",
+  "apres": "comp. 10 mg; liofilizado oral 10 mg",
+  "ind": "Crise aguda de enxaqueca.",
+  "ea": "Tonturas, sonolência, astenia, aperto torácico, boca seca, náuseas.",
+  "ci": "Como sumatriptano (doença coronária, AVC, HTA não controlada, IMAO, ergotamínicos).",
+  "prec": "Com propranolol usar 5 mg (propranolol aumenta níveis).",
+  "intx": "Propranolol; IMAO; ergotamínicos; serotoninérgicos.",
+  "int": [
+   [
+    "propranolol",
+    "↑ níveis (usar 5 mg)",
+    2
+   ],
+   [
+    "imao",
+    "contraindicado",
+    3
+   ],
+   [
+    "ergotamina",
+    "vasospasmo",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ]
+  ],
+  "pos": "10 mg; repetir após ≥2 h se recorrência (máx. 20 mg/24 h).",
+  "ir": "Precaução; contraindicado em hemodiálise (conforme RCM).",
+  "ih": "Precaução; contraindicado em IH grave.",
+  "ped": "Não recomendado <18 anos.",
+  "gr": "Usar só se necessário.",
+  "tags": "triptano, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "morfina",
+  "dci": "Morfina",
+  "grupo": 2,
+  "cod": "2.12",
+  "marcas": "MST Continus; Sevredol; Oramorph; genéricos",
+  "apres": "comp. 10, 20 mg (libertação imediata); comp. LP 10, 30, 60, 100 mg; sol. oral 2 mg/mL e 20 mg/mL; sol. inj. 10 mg/mL",
+  "ind": "Dor aguda e crónica moderada a grave; dispneia em cuidados paliativos; edema pulmonar agudo (uso atualmente restrito).",
+  "ea": "Obstipação (prevenir sempre), náuseas, vómitos, sonolência, confusão, prurido, retenção urinária; depressão respiratória; hipotensão; dependência; neurotoxicidade (mioclonias, delirium) por acumulação de metabolitos na IR.",
+  "ci": "Depressão respiratória aguda; asma aguda grave; íleo paralítico; abdómen agudo não diagnosticado; associação com IMAO.",
+  "prec": "Iniciar com doses baixas em idosos e sem exposição prévia. Prescrever laxante. Naloxona disponível. Evitar associação com benzodiazepinas e gabapentinoides.",
+  "intx": "Benzodiazepinas, gabapentinoides, álcool e outros depressores do SNC (depressão respiratória fatal); IMAO.",
+  "int": [
+   [
+    "benzodiazepina",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "gabapentinoide",
+    "depressão respiratória",
+    3
+   ],
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    3
+   ],
+   [
+    "imao",
+    "toxicidade grave (contraindicado)",
+    3
+   ]
+  ],
+  "pos": "Oral (sem exposição prévia): 5–10 mg cada 4 h (libertação imediata); LP 10–30 mg cada 12 h; resgate = 1/6 da dose diária.\nIV: 2–5 mg (0,05–0,1 mg/kg) titulado cada 5–10 min.\nSC: 2,5–10 mg cada 4 h.\nDispneia paliativa: 2,5–5 mg oral cada 4 h.",
+  "ir": "TFG 30–50: reduzir dose 25% e alargar intervalo; 10–29: reduzir 50%, preferir alternativas; <10: evitar (preferir fentanilo, buprenorfina ou hidromorfona com precaução).",
+  "ih": "Reduzir dose e alargar intervalo.",
+  "ped": "0,05–0,1 mg/kg IV; oral 0,2–0,5 mg/kg cada 4–6 h.",
+  "gr": "Usar se necessária; depressão respiratória e abstinência neonatais com uso próximo do parto.",
+  "tags": "opioide, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fentanilo",
+  "dci": "Fentanilo",
+  "grupo": 2,
+  "cod": "2.12",
+  "marcas": "Durogesic (transdérmico); Abstral, Effentora, Instanyl, PecFent (transmucosos); genéricos",
+  "apres": "sistemas transdérmicos 12, 25, 50, 75, 100 µg/h; comp. sublinguais/bucais 100–800 µg; spray nasal; sol. inj. 50 µg/mL",
+  "ind": "Dor crónica estável grave em doentes tolerantes a opioides (transdérmico); dor irruptiva oncológica (transmucoso); analgesia e anestesia (IV).",
+  "ea": "Como outros opioides; rigidez torácica com bólus IV rápido; reações no local de aplicação; menos obstipação que morfina.",
+  "ci": "Transdérmico e transmucoso: doentes sem tolerância a opioides, dor aguda ou pós-operatória. Depressão respiratória grave.",
+  "prec": "Transdérmico demora 12–24 h a atingir efeito e persiste 17 h após remoção. Febre ou calor externo aumentam absorção. Metabolizado pelo CYP3A4.",
+  "intx": "Inibidores do CYP3A4 (claritromicina, azóis, ritonavir): ↑ níveis e depressão respiratória; serotoninérgicos; depressores do SNC.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis, depressão respiratória",
+    3
+   ],
+   [
+    "benzodiazepina",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    3
+   ]
+  ],
+  "pos": "IV (analgesia): 25–100 µg (0,5–1 µg/kg) titulado.\nTransdérmico: conforme dose diária de opioide (25 µg/h ≈ 60–90 mg/dia de morfina oral), trocar cada 72 h.\nTransmucoso: titular a partir da dose mais baixa.",
+  "ir": "Opção preferível na IR; reduzir dose em IR grave.",
+  "ih": "Precaução; reduzir dose.",
+  "ped": "IV 1–2 µg/kg; intranasal 1,5 µg/kg (off-label em urgência).",
+  "gr": "Usar só se necessário.",
+  "tags": "opioide, sedativo, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "oxicodona",
+  "dci": "Oxicodona",
+  "grupo": 2,
+  "cod": "2.12",
+  "marcas": "OxyContin; OxyNorm; Targin (com naloxona); genéricos",
+  "apres": "comp. LP 5, 10, 20, 40, 80 mg; cáps. 5, 10, 20 mg; comp. LP oxicodona + naloxona",
+  "ind": "Dor moderada a grave que necessita de opioide.",
+  "ea": "Obstipação (menor com naloxona associada), náuseas, sonolência, prurido, tonturas; depressão respiratória; dependência.",
+  "ci": "Depressão respiratória; DPOC grave; asma aguda; íleo paralítico; IH moderada/grave (formulação com naloxona).",
+  "prec": "Equivalência: oxicodona oral ≈ 1,5–2× morfina oral. Metabolizada pelo CYP3A4 e CYP2D6.",
+  "intx": "Inibidores do CYP3A4; benzodiazepinas e depressores do SNC.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis, depressão respiratória",
+    3
+   ],
+   [
+    "benzodiazepina",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    3
+   ]
+  ],
+  "pos": "Sem exposição prévia: LP 10 mg cada 12 h (5 mg em idosos); libertação imediata 5 mg cada 4–6 h. Titular.",
+  "ir": "ClCr <60: iniciar com 50% da dose e titular.",
+  "ih": "Iniciar com 30–50% da dose.",
+  "ped": "Não recomendada <12 anos.",
+  "gr": "Usar só se necessária.",
+  "tags": "opioide, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tapentadol",
+  "dci": "Tapentadol",
+  "grupo": 2,
+  "cod": "2.12",
+  "marcas": "Palexia; Palexia Retard",
+  "apres": "comp. 50 mg; comp. LP 25, 50, 100, 150, 200, 250 mg",
+  "ind": "Dor aguda moderada a grave (libertação imediata); dor crónica grave, incluindo com componente neuropático (LP).",
+  "ea": "Náuseas, tonturas, sonolência, obstipação (menos que oxicodona), cefaleia; depressão respiratória; convulsões; síndrome serotoninérgica.",
+  "ci": "Depressão respiratória; asma aguda; íleo paralítico; IMAO nos 14 dias anteriores.",
+  "prec": "Epilepsia. Dependência.",
+  "intx": "IMAO; serotoninérgicos; depressores do SNC.",
+  "int": [
+   [
+    "imao",
+    "crise hipertensiva (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "benzodiazepina",
+    "depressão respiratória",
+    3
+   ],
+   [
+    "sedativo",
+    "depressão do SNC aditiva",
+    2
+   ]
+  ],
+  "pos": "LP: 50 mg 2×/dia, aumentar 50 mg 2×/dia cada 3 dias (máx. 500 mg/dia).\nLibertação imediata: 50–100 mg cada 4–6 h (máx. 600 mg/dia no 1.º dia, depois 600 mg/dia).",
+  "ir": "Sem ajuste em ligeira/moderada; grave: não recomendado.",
+  "ih": "Moderada: iniciar 50 mg 1×/dia (LP) ou cada 8 h; grave: não recomendado.",
+  "ped": "Não recomendado.",
+  "gr": "Usar só se necessário.",
+  "tags": "opioide, serotoninergico, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "buprenorfina",
+  "dci": "Buprenorfina",
+  "grupo": 2,
+  "cod": "2.12",
+  "marcas": "Transtec, Butrans (transdérmico); Subutex; Suboxone (com naloxona); genéricos",
+  "apres": "sistemas transdérmicos 5–70 µg/h; comp. sublinguais 0,2, 0,4, 2, 8 mg",
+  "ind": "Dor crónica moderada a grave (transdérmico, sublingual em doses baixas); tratamento de substituição na dependência de opioides (sublingual em doses altas).",
+  "ea": "Náuseas, tonturas, sonolência, obstipação, cefaleia; reações cutâneas no local; depressão respiratória (efeito teto); hepatotoxicidade.",
+  "ci": "Insuficiência respiratória grave; IH grave; intoxicação alcoólica aguda.",
+  "prec": "Agonista parcial: pode precipitar abstinência se iniciada em doente dependente de agonista total (iniciar com sinais de abstinência). Naloxona reverte só parcialmente (doses elevadas).",
+  "intx": "Benzodiazepinas (depressão respiratória fatal); inibidores do CYP3A4; outros opioides (antagonismo).",
+  "int": [
+   [
+    "benzodiazepina",
+    "depressão respiratória grave",
+    3
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis",
+    2
+   ],
+   [
+    "opioide",
+    "antagonismo/abstinência",
+    2
+   ]
+  ],
+  "pos": "Transdérmico: 5–10 µg/h (Butrans, 7 dias) ou 35 µg/h (Transtec, 3–4 dias) conforme necessidades.\nDependência: 2–8 mg SL dia 1, até 12–24 mg/dia (máx. 32 mg).",
+  "ir": "Sem ajuste (opção útil na IR).",
+  "ih": "Reduzir dose; contraindicada em IH grave.",
+  "ped": "Não recomendada.",
+  "gr": "Usada no tratamento de substituição na gravidez.",
+  "tags": "opioide, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "metadona",
+  "dci": "Metadona",
+  "grupo": 2,
+  "cod": "2.13.3",
+  "marcas": "Metadona (preparações hospitalares/CRI); Metasedin (confirmar)",
+  "apres": "sol. oral 1 mg/mL; comp. 5, 10, 20 mg",
+  "ind": "Tratamento de substituição na dependência de opioides; dor crónica grave (uso especializado).",
+  "ea": "Como outros opioides; prolongamento do QT e torsade de pointes (dose-dependente); acumulação (semivida longa e variável) com depressão respiratória tardia.",
+  "ci": "Depressão respiratória; asma aguda; íleo; associação com IMAO.",
+  "prec": "ECG basal e após titulação (QTc). Titulação lenta (risco de morte nos primeiros dias). Muitas interações CYP3A4/2B6.",
+  "intx": "Indutores (rifampicina, carbamazepina, efavirenz) reduzem níveis (abstinência); inibidores aumentam; fármacos que prolongam o QT; benzodiazepinas.",
+  "int": [
+   [
+    "qt",
+    "prolongamento do QT, torsade de pointes",
+    3
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis, abstinência",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis, depressão respiratória",
+    3
+   ],
+   [
+    "benzodiazepina",
+    "depressão respiratória grave",
+    3
+   ]
+  ],
+  "pos": "Dependência: 10–30 mg/dia inicial (máx. 40 mg no 1.º dia); aumentar 5–10 mg cada 3–5 dias; manutenção habitual 60–120 mg/dia.",
+  "ir": "ClCr <10: 50–75% da dose.",
+  "ih": "Precaução.",
+  "ped": "Não recomendada.",
+  "gr": "Usada no tratamento de substituição na gravidez.",
+  "tags": "opioide, qt, sedativo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "donepezilo",
+  "dci": "Donepezilo",
+  "grupo": 2,
+  "cod": "2.13.1",
+  "marcas": "Aricept; genéricos",
+  "apres": "comp. 5, 10 mg; comp. orodispersíveis",
+  "ind": "Demência de Alzheimer ligeira a moderada (sintomático).",
+  "ea": "Náuseas, diarreia, vómitos, anorexia, cãibras, insónia, sonhos vívidos; bradicardia, síncope, bloqueio; perda de peso.",
+  "ci": "Hipersensibilidade a derivados da piperidina.",
+  "prec": "Doença do nó sinusal, bloqueio, bradicardia; úlcera péptica; asma/DPOC; convulsões.",
+  "intx": "Bloqueadores beta e outros bradicardizantes; anticolinérgicos (antagonismo); suxametónio (prolonga bloqueio).",
+  "int": [
+   [
+    "betabloqueante",
+    "bradicardia, síncope",
+    2
+   ],
+   [
+    "anticolinergico",
+    "antagonismo",
+    2
+   ],
+   [
+    "suxametonio",
+    "prolongamento do bloqueio",
+    2
+   ]
+  ],
+  "pos": "5 mg ao deitar; após 4–6 semanas, 10 mg.",
+  "ir": "Sem ajuste.",
+  "ih": "Ligeira/moderada: titular com precaução.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "anticolinesterasico, bradicardizante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "rivastigmina",
+  "dci": "Rivastigmina",
+  "grupo": 2,
+  "cod": "2.13.1",
+  "marcas": "Exelon; Prometax; genéricos",
+  "apres": "cáps. 1,5, 3, 4,5, 6 mg; sistemas transdérmicos 4,6, 9,5, 13,3 mg/24 h",
+  "ind": "Demência de Alzheimer ligeira a moderada; demência associada à doença de Parkinson.",
+  "ea": "Náuseas, vómitos, diarreia, anorexia, perda de peso (menor com o sistema transdérmico); bradicardia; agravamento do tremor; dermatite no local de aplicação.",
+  "ci": "Antecedentes de reação cutânea grave ao sistema transdérmico.",
+  "prec": "Se interrupção >3 dias, retomar com a dose mais baixa. Bradicardia, úlcera, asma.",
+  "intx": "Bloqueadores beta; anticolinérgicos; suxametónio.",
+  "int": [
+   [
+    "betabloqueante",
+    "bradicardia",
+    2
+   ],
+   [
+    "anticolinergico",
+    "antagonismo",
+    2
+   ],
+   [
+    "suxametonio",
+    "prolongamento do bloqueio",
+    2
+   ]
+  ],
+  "pos": "Oral: 1,5 mg 2×/dia; aumentar 1,5 mg 2×/dia cada ≥2 semanas até 3–6 mg 2×/dia.\nTransdérmico: 4,6 mg/24 h; após ≥4 semanas 9,5 mg/24 h (até 13,3).",
+  "ir": "Titular conforme tolerância.",
+  "ih": "Titular conforme tolerância; grave: não estudada.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "anticolinesterasico, bradicardizante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "memantina",
+  "dci": "Memantina",
+  "grupo": 2,
+  "cod": "2.13.1",
+  "marcas": "Ebixa; Axura; genéricos",
+  "apres": "comp. 10, 20 mg; sol. oral",
+  "ind": "Demência de Alzheimer moderada a grave.",
+  "ea": "Tonturas, cefaleia, obstipação, sonolência, hipertensão; confusão, alucinações (raras).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Epilepsia. Alcalinização urinária reduz eliminação.",
+  "intx": "Amantadina, cetamina, dextrometorfano (antagonistas NMDA): psicose.",
+  "int": [
+   [
+    "amantadina",
+    "toxicidade do SNC (evitar)",
+    2
+   ],
+   [
+    "cetamina",
+    "toxicidade do SNC",
+    2
+   ]
+  ],
+  "pos": "5 mg/dia; aumentar 5 mg/semana até 20 mg 1×/dia.",
+  "ir": "ClCr 30–49: 10 mg/dia (20 mg se bem tolerado); 5–29: 10 mg/dia.",
+  "ih": "Grave: não recomendada.",
+  "ped": "Não aplicável.",
+  "gr": "Não aplicável.",
+  "tags": "antidemencia",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "naltrexona",
+  "dci": "Naltrexona",
+  "grupo": 2,
+  "cod": "2.13.3",
+  "marcas": "Antaxone; Nalorex; genéricos",
+  "apres": "comp. 50 mg",
+  "ind": "Adjuvante na manutenção da abstinência alcoólica; manutenção da abstinência de opioides após desintoxicação.",
+  "ea": "Náuseas, cefaleia, tonturas, ansiedade, insónia, dor abdominal; hepatotoxicidade com doses altas.",
+  "ci": "Dependência atual de opioides ou uso de opioides (precipita abstinência); hepatite aguda ou IH grave; IR grave.",
+  "prec": "Confirmar ausência de opioides (7–10 dias). Avisar que bloqueia analgesia opioide e que a tentativa de ultrapassar o bloqueio é perigosa. Provas hepáticas.",
+  "intx": "Opioides (antagonismo, abstinência).",
+  "int": [
+   [
+    "opioide",
+    "antagonismo, abstinência precipitada",
+    3
+   ]
+  ],
+  "pos": "50 mg/dia (pode iniciar com 25 mg).",
+  "ir": "Precaução; contraindicada em IR grave.",
+  "ih": "Contraindicada em IH grave ou hepatite aguda.",
+  "ped": "Não recomendada.",
+  "gr": "Usar só se necessária.",
+  "tags": "antagonista-opioide",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acamprosato",
+  "dci": "Acamprosato",
+  "grupo": 2,
+  "cod": "2.13.3",
+  "marcas": "Campral",
+  "apres": "comp. gastrorresistentes 333 mg",
+  "ind": "Manutenção da abstinência alcoólica (após desintoxicação), associado a acompanhamento psicossocial.",
+  "ea": "Diarreia, náuseas, dor abdominal, prurido; alterações da libido; depressão.",
+  "ci": "ClCr <30 (creatinina >120 µmol/L); aleitamento.",
+  "prec": "Iniciar logo após a desintoxicação; manter mesmo em recaída. Duração recomendada 1 ano.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "≥60 kg: 666 mg 3×/dia; <60 kg: 666 mg de manhã, 333 mg ao almoço e 333 mg à noite.",
+  "ir": "ClCr 30–50: 333 mg 3×/dia; <30: contraindicado.",
+  "ih": "Contraindicado em IH grave (Child-Pugh C).",
+  "ped": "Não recomendado.",
+  "gr": "Usar só se necessário.",
+  "tags": "dependencia-alcool",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "bupropiom",
+  "dci": "Bupropiom",
+  "grupo": 2,
+  "cod": "2.13.3",
+  "marcas": "Wellbutrin XR; Zyban; Elontril; genéricos",
+  "apres": "comp. LP 150, 300 mg",
+  "ind": "Depressão major (Wellbutrin/Elontril); cessação tabágica (Zyban).",
+  "ea": "Insónia, boca seca, cefaleia, náuseas, agitação, tremor; convulsões (dose-dependentes); hipertensão; reações de hipersensibilidade.",
+  "ci": "Epilepsia ou antecedentes de convulsões; tumor do SNC; bulimia ou anorexia nervosa; abstinência abrupta de álcool ou benzodiazepinas; cirrose grave; IMAO; doença bipolar (antecedentes).",
+  "prec": "Não exceder dose máxima. Inibidor potente do CYP2D6.",
+  "intx": "Fármacos que baixam limiar convulsivo (antipsicóticos, antidepressivos, tramadol, teofilina, corticoides sistémicos); substratos do CYP2D6 (metoprolol, tricíclicos, tamoxifeno); IMAO.",
+  "int": [
+   [
+    "imao",
+    "crise hipertensiva (contraindicado)",
+    3
+   ],
+   [
+    "tramadol",
+    "↓ limiar convulsivo",
+    2
+   ],
+   [
+    "tamoxifeno",
+    "↓ eficácia do tamoxifeno",
+    2
+   ],
+   [
+    "antipsicotico",
+    "↓ limiar convulsivo",
+    2
+   ]
+  ],
+  "pos": "Depressão: 150 mg/dia de manhã, até 300 mg.\nCessação tabágica: 150 mg/dia 6 dias, depois 150 mg 2×/dia (intervalo ≥8 h), durante 7–9 semanas; definir data de cessação na 2.ª semana.",
+  "ir": "Máx. 150 mg/dia.",
+  "ih": "Ligeira/moderada: 150 mg/dia; cirrose grave: contraindicado.",
+  "ped": "Não recomendado.",
+  "gr": "Usar só se necessário.",
+  "tags": "antidepressivo, inibidor-cyp2d6, cessacao-tabagica",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "nicotina",
+  "dci": "Nicotina",
+  "grupo": 2,
+  "cod": "2.13.3",
+  "marcas": "Nicorette; Nicotinell; Niquitin",
+  "apres": "sistemas transdérmicos 7, 14, 21 mg/24 h e 10, 15, 25 mg/16 h; gomas 2, 4 mg; pastilhas 1–4 mg; spray bucal 1 mg/dose; inalador",
+  "ind": "Cessação tabágica (terapêutica de substituição de nicotina).",
+  "ea": "Irritação cutânea (sistema), soluços, dispepsia, irritação da boca/garganta (orais), cefaleia, palpitações, alterações do sono (sistema 24 h: retirar à noite se pesadelos).",
+  "ci": "Não fumadores.",
+  "prec": "Doença cardiovascular instável (EAM ou AVC recente, arritmia grave): usar sob supervisão, mas o risco é muito inferior ao de continuar a fumar. Combinação sistema + forma oral é mais eficaz.",
+  "intx": "Deixar de fumar (não a nicotina) aumenta níveis de clozapina, olanzapina, teofilina, ropinirol e cafeína (indução do CYP1A2 pelo fumo).",
+  "int": [
+   [
+    "clozapina",
+    "ao deixar de fumar ↑ níveis de clozapina",
+    2
+   ],
+   [
+    "teofilina",
+    "ao deixar de fumar ↑ níveis de teofilina",
+    2
+   ]
+  ],
+  "pos": ">10 cigarros/dia: sistema 21 mg/24 h (ou 25 mg/16 h) 4–6 semanas, depois reduzir; mais forma oral para impulsos (goma 2–4 mg, máx. 15–24/dia). Duração total 8–12 semanas.",
+  "ir": "Precaução na IR grave.",
+  "ih": "Precaução.",
+  "ped": "≥12 anos (conforme formulação) se dependência.",
+  "gr": "Preferível ao tabaco se não conseguir parar sem fármaco; formas intermitentes de preferência.",
+  "tags": "cessacao-tabagica",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

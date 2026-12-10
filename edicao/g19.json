@@ -1,0 +1,82 @@
+[
+ {
+  "id": "ioexol",
+  "dci": "Ioexol",
+  "grupo": 19,
+  "cod": "19.1.1",
+  "marcas": "Omnipaque",
+  "apres": "sol. inj. 240, 300, 350 mg I/mL",
+  "ind": "Meio de contraste iodado não iónico para TC, angiografia, urografia e outros exames radiológicos.",
+  "ea": "Náuseas, calor, reações alérgicas/anafilactoides (imediatas ou tardias); lesão renal associada ao contraste (risco baixo, maior com TFG <30); tirotoxicose induzida por iodo; extravasão.",
+  "ci": "Hipertiroidismo manifesto não tratado; reação grave prévia a contraste iodado (relativo).",
+  "prec": "Avaliar TFG (risco se <30 mL/min/1,73 m² ou lesão renal aguda): hidratação IV. Metformina: suspender no dia do exame se TFG <30 ou contraste intra-arterial, retomar após 48 h com função renal estável. Antecedentes de reação moderada/grave: considerar pré-medicação ou alternativa.",
+  "intx": "Metformina (acidose láctica se lesão renal); interleucina-2 (reações tardias); interfere com estudos tiroideus e iodo radioativo durante semanas.",
+  "int": [
+   [
+    "metformina",
+    "acidose láctica se lesão renal (suspender conforme TFG)",
+    2
+   ],
+   [
+    "nefrotoxico",
+    "↑ risco de lesão renal",
+    2
+   ]
+  ],
+  "pos": "Conforme exame e protocolo de radiologia (ex.: TC 1–1,5 mL/kg de 300–350 mg I/mL).",
+  "ir": "TFG <30: hidratação e menor volume possível; não contraindicado se indicação clara.",
+  "ih": "Sem ajuste.",
+  "ped": "Conforme protocolo por peso.",
+  "gr": "Usar se indicado; avaliar função tiroideia do recém-nascido.",
+  "tags": "contraste",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "gadobutrol",
+  "dci": "Gadobutrol",
+  "grupo": 19,
+  "cod": "19.2",
+  "marcas": "Gadovist",
+  "apres": "sol. inj. 1 mmol/mL",
+  "ind": "Meio de contraste para ressonância magnética (SNC, corpo, angio-RM).",
+  "ea": "Cefaleia, náuseas, reações alérgicas (raras); fibrose sistémica nefrogénica (risco muito baixo com agentes macrocíclicos); deposição cerebral de gadolínio (significado incerto).",
+  "ci": "Hipersensibilidade.",
+  "prec": "TFG <30 ou diálise: usar só se necessário e com a dose mínima; programar diálise após exame em doentes dialisados.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "0,1 mL/kg (0,1 mmol/kg) IV.",
+  "ir": "TFG <30: dose mínima, evitar repetição em 7 dias.",
+  "ih": "Sem ajuste.",
+  "ped": "≥0 anos (termo): 0,1 mL/kg.",
+  "gr": "Evitar salvo necessidade.",
+  "tags": "contraste",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ureia-13c",
+  "dci": "Ureia (13C)",
+  "grupo": 19,
+  "cod": "19.4",
+  "marcas": "Helikit; TAU-KIT; UBT (vários)",
+  "apres": "comp./pó p/ sol. oral 75 mg, 100 mg (kit de teste respiratório)",
+  "ind": "Diagnóstico de infeção por Helicobacter pylori e confirmação da erradicação (teste respiratório da ureia).",
+  "ea": "Raros.",
+  "ci": "Infeção gástrica atual conhecida ou suspeita de gastrite atrófica (falsos resultados).",
+  "prec": "Suspender IBP 2 semanas e antibióticos e bismuto 4 semanas antes (falsos negativos). Jejum de 6 h. Confirmação de erradicação ≥4 semanas após o tratamento.",
+  "intx": "IBP, antibióticos e bismuto (falsos negativos).",
+  "int": [
+   [
+    "ibp",
+    "falso negativo (suspender 2 semanas antes)",
+    2
+   ]
+  ],
+  "pos": "1 dose oral conforme kit, com recolha de ar expirado antes e 30 min depois.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥3 anos (conforme kit).",
+  "gr": "Utilizável.",
+  "tags": "diagnostico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

@@ -1,0 +1,532 @@
+[
+ {
+  "id": "tamoxifeno",
+  "dci": "Tamoxifeno",
+  "grupo": 16,
+  "cod": "16.2.2.1",
+  "marcas": "Nolvadex (confirmar); genéricos",
+  "apres": "comp. 10, 20 mg",
+  "ind": "Cancro da mama com recetores hormonais positivos (adjuvante e metastático; pré e pós-menopausa); redução do risco em mulheres de alto risco.",
+  "ea": "Afrontamentos, corrimento vaginal, irregularidades menstruais; tromboembolismo venoso; cancro do endométrio e hiperplasia; cataratas; elevação de transaminases.",
+  "ci": "Gravidez; associação com anastrozol; antecedentes de TEV (relativo, na prevenção).",
+  "prec": "Investigar hemorragia vaginal anómala. Suspender antes de cirurgia major com imobilização. Contraceção não hormonal.",
+  "intx": "Inibidores potentes do CYP2D6 (paroxetina, fluoxetina, bupropiom) reduzem a conversão em endoxifeno: evitar; varfarina (↑ INR).",
+  "int": [
+   [
+    "inibidor-cyp2d6",
+    "↓ eficácia do tamoxifeno (evitar)",
+    3
+   ],
+   [
+    "varfarina",
+    "↑ INR",
+    3
+   ]
+  ],
+  "pos": "20 mg 1×/dia (adjuvante durante 5–10 anos).",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "Não aplicável.",
+  "gr": "Contraindicado.",
+  "tags": "antiestrogenio, antineoplasico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "letrozol",
+  "dci": "Letrozol",
+  "grupo": 16,
+  "cod": "16.2.2.3",
+  "marcas": "Femara; genéricos",
+  "apres": "comp. 2,5 mg",
+  "ind": "Cancro da mama com recetores hormonais positivos em pós-menopausa (adjuvante, adjuvante prolongado, metastático); off-label: indução da ovulação.",
+  "ea": "Artralgias e mialgias, afrontamentos, fadiga; perda de massa óssea e fraturas; hipercolesterolemia.",
+  "ci": "Pré-menopausa (como antineoplásico sem supressão ovárica); gravidez.",
+  "prec": "Densitometria óssea basal e periódica; cálcio, vitamina D e bifosfonato se necessário.",
+  "intx": "Tamoxifeno (↓ níveis de letrozol); estrogénios (antagonismo).",
+  "int": [
+   [
+    "tamoxifeno",
+    "↓ eficácia",
+    2
+   ],
+   [
+    "estrogenio",
+    "antagonismo",
+    2
+   ]
+  ],
+  "pos": "2,5 mg 1×/dia.",
+  "ir": "Sem ajuste se ClCr ≥10.",
+  "ih": "Precaução em IH grave.",
+  "ped": "Não aplicável.",
+  "gr": "Contraindicado.",
+  "tags": "inibidor-aromatase, antineoplasico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "anastrozol",
+  "dci": "Anastrozol",
+  "grupo": 16,
+  "cod": "16.2.2.3",
+  "marcas": "Arimidex; genéricos",
+  "apres": "comp. 1 mg",
+  "ind": "Cancro da mama com recetores hormonais positivos em pós-menopausa; prevenção em mulheres pós-menopáusicas de alto risco.",
+  "ea": "Artralgias, afrontamentos, astenia; perda óssea; hipercolesterolemia; síndrome do canal cárpico.",
+  "ci": "Pré-menopausa; gravidez; associação com tamoxifeno.",
+  "prec": "Como letrozol (saúde óssea).",
+  "intx": "Tamoxifeno (contraindicado); estrogénios.",
+  "int": [
+   [
+    "tamoxifeno",
+    "↓ eficácia (contraindicado)",
+    3
+   ],
+   [
+    "estrogenio",
+    "antagonismo",
+    2
+   ]
+  ],
+  "pos": "1 mg 1×/dia.",
+  "ir": "Sem ajuste (precaução em IR grave).",
+  "ih": "Precaução em IH moderada/grave.",
+  "ped": "Não aplicável.",
+  "gr": "Contraindicado.",
+  "tags": "inibidor-aromatase, antineoplasico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "bicalutamida",
+  "dci": "Bicalutamida",
+  "grupo": 16,
+  "cod": "16.2.2.2",
+  "marcas": "Casodex; genéricos",
+  "apres": "comp. 50, 150 mg",
+  "ind": "Cancro da próstata avançado (associado a análogo LHRH, 50 mg) ou localmente avançado (150 mg); prevenção do flare inicial dos agonistas LHRH.",
+  "ea": "Ginecomastia e mastalgia, afrontamentos, astenia; elevação das transaminases e hepatotoxicidade; prolongamento do QT.",
+  "ci": "Mulheres; associação com terfenadina, astemizol ou cisaprida.",
+  "prec": "Provas hepáticas periódicas. Fármacos que prolongam o QT.",
+  "intx": "Varfarina (↑ INR); fármacos que prolongam o QT.",
+  "int": [
+   [
+    "varfarina",
+    "↑ INR",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ]
+  ],
+  "pos": "50 mg 1×/dia com análogo LHRH (iniciar 3–7 dias antes ou em simultâneo); 150 mg 1×/dia em monoterapia.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução em IH moderada/grave.",
+  "ped": "Não aplicável.",
+  "gr": "Contraindicado.",
+  "tags": "antiandrogenio, antineoplasico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "leuprorrelina",
+  "dci": "Leuprorrelina",
+  "grupo": 16,
+  "cod": "16.2.1.3",
+  "marcas": "Eligard; Lutrate; Lucrin (confirmar)",
+  "apres": "pó e solvente p/ susp. inj. LP 7,5 mg (1 mês), 22,5 mg (3 meses), 45 mg (6 meses)",
+  "ind": "Cancro da próstata hormonossensível; cancro da mama (pré-menopausa, com supressão ovárica); endometriose; miomas; puberdade precoce central.",
+  "ea": "Afrontamentos, disfunção sexual, perda de massa óssea, aumento de peso, alterações metabólicas; agravamento transitório inicial (flare) na próstata; reações no local; prolongamento do QT.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Bloqueio do flare com antiandrogénio nas primeiras semanas em doença metastática sintomática. Vigiar glicemia, lípidos e osso.",
+  "intx": "Fármacos que prolongam o QT.",
+  "int": [
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ]
+  ],
+  "pos": "Próstata: 7,5 mg SC/IM mensal, 22,5 mg trimestral ou 45 mg semestral.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Puberdade precoce: uso especializado.",
+  "gr": "Contraindicado.",
+  "tags": "agonista-gnrh, antineoplasico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "goserrelina",
+  "dci": "Goserrelina",
+  "grupo": 16,
+  "cod": "16.2.1.3",
+  "marcas": "Zoladex",
+  "apres": "implante SC 3,6 mg (1 mês), 10,8 mg (3 meses)",
+  "ind": "Cancro da próstata hormonossensível; cancro da mama (pré e perimenopausa); endometriose; miomas.",
+  "ea": "Afrontamentos, disfunção sexual, perda óssea; flare inicial; hematoma ou lesão vascular no local do implante.",
+  "ci": "Gravidez.",
+  "prec": "Doentes com baixo IMC ou anticoagulados: risco de lesão vascular abdominal na inserção. Flare (associar antiandrogénio).",
+  "intx": "Fármacos que prolongam o QT.",
+  "int": [
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ]
+  ],
+  "pos": "3,6 mg SC cada 28 dias ou 10,8 mg cada 12 semanas.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não aplicável.",
+  "gr": "Contraindicado.",
+  "tags": "agonista-gnrh, antineoplasico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "azatioprina",
+  "dci": "Azatioprina",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Imuran; genéricos",
+  "apres": "comp. 25, 50 mg",
+  "ind": "Prevenção da rejeição de transplante; doença inflamatória intestinal; hepatite autoimune; lúpus, vasculites, miastenia e outras doenças autoimunes (poupador de corticoides).",
+  "ea": "Mielossupressão (sobretudo com défice de TPMT/NUDT15); náuseas; hepatotoxicidade; pancreatite; infeções; linfoma e cancro cutâneo não melanoma (uso prolongado).",
+  "ci": "Hipersensibilidade (incluindo à mercaptopurina); gravidez em doentes não transplantadas (relativo); vacinas vivas.",
+  "prec": "Doseamento da atividade da TPMT (e NUDT15) antes de iniciar. Hemograma semanal no 1.º mês e depois mensal a trimestral. Proteção solar.",
+  "intx": "Alopurinol e febuxostate (inibem a xantina oxidase: toxicidade grave; reduzir azatioprina a 25% ou evitar); aminossalicilatos; cotrimoxazol (mielotoxicidade); varfarina (↓ INR).",
+  "int": [
+   [
+    "alopurinol",
+    "mielotoxicidade grave (reduzir dose a 25% ou evitar)",
+    3
+   ],
+   [
+    "febuxostate",
+    "mielotoxicidade grave (contraindicado)",
+    3
+   ],
+   [
+    "aminossalicilato",
+    "↑ mielotoxicidade",
+    2
+   ],
+   [
+    "cotrimoxazol",
+    "mielotoxicidade",
+    2
+   ],
+   [
+    "varfarina",
+    "↓ INR",
+    2
+   ]
+  ],
+  "pos": "1–3 mg/kg/dia (DII 2–2,5 mg/kg/dia), ajustada ao hemograma e TPMT.",
+  "ir": "Reduzir dose em IR moderada/grave.",
+  "ih": "Reduzir dose; vigiar.",
+  "ped": "1–3 mg/kg/dia (uso especializado).",
+  "gr": "Pode ser mantida na DII e transplante (benefício supera risco).",
+  "tags": "imunossupressor, azatioprina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ciclosporina",
+  "dci": "Ciclosporina",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Sandimmun Neoral; Ikervis (oftálmico)",
+  "apres": "cáps. 25, 50, 100 mg; sol. oral 100 mg/mL; concentrado p/ perf. 50 mg/mL",
+  "ind": "Prevenção e tratamento da rejeição de transplante; psoríase grave; dermatite atópica grave; artrite reumatoide; síndrome nefrótico; colite ulcerosa grave refratária a corticoides (IV).",
+  "ea": "Nefrotoxicidade, hipertensão, hipercaliemia, hipomagnesiemia; hirsutismo, hiperplasia gengival, tremor, cefaleia; hepatotoxicidade; síndrome de encefalopatia posterior reversível; infeções e neoplasias.",
+  "ci": "IR (indicações não transplante); HTA não controlada; infeções não controladas; neoplasias (indicações dermatológicas e reumatológicas).",
+  "prec": "Níveis séricos (C0 ou C2). Creatinina e PA regulares. Margem terapêutica estreita; formulações não intermutáveis.",
+  "intx": "Inibidores do CYP3A4/gp-P (macrólidos, azóis, diltiazem, verapamilo, toranja) aumentam níveis; indutores (rifampicina, carbamazepina, fenitoína, hipericão) reduzem. Estatinas (miopatia); poupadores de K⁺; outros nefrotóxicos; aumenta dabigatrano e edoxabano.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis, nefrotoxicidade",
+    3
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis, rejeição",
+    3
+   ],
+   [
+    "sinvastatina",
+    "rabdomiólise (contraindicado)",
+    3
+   ],
+   [
+    "k-poupador",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "nefrotoxico",
+    "↑ nefrotoxicidade",
+    2
+   ],
+   [
+    "dabigatrano",
+    "↑ níveis (contraindicado)",
+    3
+   ]
+  ],
+  "pos": "Transplante: conforme protocolo (ex.: 10–15 mg/kg/dia inicial em 2 tomas, ajustada por níveis).\nPsoríase/dermatite atópica: 2,5–5 mg/kg/dia em 2 tomas.",
+  "ir": "Contraindicada em IR nas indicações não transplante; ajustar por níveis e creatinina.",
+  "ih": "Reduzir dose em IH grave; vigiar níveis.",
+  "ped": "Uso especializado.",
+  "gr": "Pode ser mantida em transplantadas.",
+  "tags": "imunossupressor, calcineurina, nefrotoxico, ciclosporina, inibidor-pgp",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tacrolimus",
+  "dci": "Tacrolímus",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Prograf; Advagraf (LP); Envarsus (LP)",
+  "apres": "cáps. 0,5, 1, 5 mg; cáps. LP 0,5, 1, 3, 5 mg; concentrado p/ perf.",
+  "ind": "Prevenção e tratamento da rejeição de transplante; nefrite lúpica e outras (off-label).",
+  "ea": "Nefrotoxicidade, tremor, cefaleia, hipertensão, hiperglicemia e diabetes pós-transplante, hipercaliemia, hipomagnesiemia; neurotoxicidade; prolongamento do QT; infeções e neoplasias.",
+  "ci": "Hipersensibilidade aos macrólidos.",
+  "prec": "Formulações não intermutáveis (erros de dispensa graves). Níveis séricos (vale). Evitar toranja.",
+  "intx": "Inibidores do CYP3A4 (claritromicina, azóis, diltiazem, ritonavir) aumentam muito níveis; indutores reduzem; nefrotoxicos; poupadores de K⁺; fármacos que prolongam o QT.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ marcado dos níveis",
+    3
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis, rejeição",
+    3
+   ],
+   [
+    "nefrotoxico",
+    "↑ nefrotoxicidade",
+    2
+   ],
+   [
+    "k-poupador",
+    "hipercaliemia",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    2
+   ]
+  ],
+  "pos": "Transplante renal: 0,2–0,3 mg/kg/dia em 2 tomas (Prograf) ou 1 toma (LP), ajustada a níveis-alvo do protocolo.",
+  "ir": "Sem ajuste farmacocinético; ajustar por nefrotoxicidade.",
+  "ih": "Reduzir dose em IH grave.",
+  "ped": "Uso especializado.",
+  "gr": "Pode ser mantido em transplantadas.",
+  "tags": "imunossupressor, calcineurina, nefrotoxico, qt",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "micofenolato-de-mofetil",
+  "dci": "Micofenolato de mofetil",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "CellCept; Myfortic (micofenolato sódico); genéricos",
+  "apres": "cáps. 250 mg; comp. 500 mg; comp. gastrorresistentes 180, 360 mg (sódico)",
+  "ind": "Prevenção da rejeição de transplante; nefrite lúpica; doença pulmonar intersticial associada a doença autoimune e outras doenças autoimunes (off-label).",
+  "ea": "Diarreia, náuseas, vómitos; leucopenia, anemia; infeções (CMV, BK); leucoencefalopatia multifocal progressiva; teratogenicidade.",
+  "ci": "Gravidez; mulheres em idade fértil sem contraceção eficaz; aleitamento.",
+  "prec": "Teste de gravidez e duas formas de contraceção. Homens: preservativo até 90 dias após. Hemograma regular. 1000 mg de mofetil ≈ 720 mg de sódico.",
+  "intx": "Antiácidos com magnésio/alumínio, IBP, colestiramina e sevelâmero (↓ absorção); aciclovir e ganciclovir (↑ níveis de ambos na IR); azatioprina (não associar).",
+  "int": [
+   [
+    "colestiramina",
+    "↓ absorção",
+    2
+   ],
+   [
+    "catioes",
+    "↓ absorção",
+    1
+   ],
+   [
+    "azatioprina",
+    "mielossupressão (não associar)",
+    3
+   ]
+  ],
+  "pos": "Transplante renal: 1 g 2×/dia.\nNefrite lúpica: indução 2–3 g/dia, manutenção 1–2 g/dia.",
+  "ir": "TFG <25 (fora do pós-transplante imediato): máx. 1 g 2×/dia.",
+  "ih": "Sem ajuste habitual.",
+  "ped": "600 mg/m² 2×/dia.",
+  "gr": "Contraindicado (teratogénico).",
+  "tags": "imunossupressor",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "adalimumab",
+  "dci": "Adalimumab",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Humira; Amgevita; Hyrimoz; Imraldi; Hulio; Yuflyma (biossimilares)",
+  "apres": "caneta/seringa pré-cheia 40 mg, 80 mg",
+  "ind": "Artrite reumatoide, artrite psoriática, espondiloartrite axial; psoríase; doença de Crohn e colite ulcerosa; hidradenite supurativa; uveíte; artrite idiopática juvenil.",
+  "ea": "Reações no local, infeções (incluindo tuberculose e oportunistas, reativação de hepatite B), cefaleia; doença desmielinizante; insuficiência cardíaca agravada; linfoma (raro); síndrome lúpus-like; psoríase paradoxal.",
+  "ci": "Tuberculose ativa e outras infeções graves; IC moderada a grave (NYHA III/IV).",
+  "prec": "Rastreio de tuberculose latente (IGRA, radiografia), hepatite B e C e VIH antes de iniciar. Vacinas inativadas antes (evitar vacinas vivas). Suspender em infeção grave.",
+  "intx": "Vacinas vivas (contraindicadas); outros biológicos (não associar); metotrexato reduz imunogenicidade.",
+  "int": [
+   [
+    "vacina-viva",
+    "infeção pela vacina (contraindicado)",
+    3
+   ],
+   [
+    "imunossupressor",
+    "↑ risco de infeção",
+    2
+   ]
+  ],
+  "pos": "AR/espondiloartrite/psoríase artrítica: 40 mg SC cada 2 semanas.\nCrohn/colite: 160 mg semana 0, 80 mg semana 2, depois 40 mg cada 2 semanas.\nPsoríase: 80 mg, depois 40 mg cada 2 semanas a partir da semana 1.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem dados.",
+  "ped": "Por peso, conforme indicação (≥2 anos para AIJ).",
+  "gr": "Utilizável se necessário (evitar vacinas vivas no lactente até 12 meses se exposto no 3.º trimestre).",
+  "tags": "anti-tnf, imunossupressor, biologico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "infliximab",
+  "dci": "Infliximab",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Remicade; Inflectra; Remsima; Flixabi; Zessly (biossimilares)",
+  "apres": "pó p/ concentrado p/ perf. 100 mg; Remsima SC 120 mg",
+  "ind": "Doença de Crohn (incluindo fistulizante); colite ulcerosa (incluindo grave aguda); artrite reumatoide (com metotrexato); espondilite anquilosante; artrite psoriática; psoríase.",
+  "ea": "Reações à perfusão; infeções (tuberculose, oportunistas); hepatotoxicidade; doença desmielinizante; IC; linfoma hepatoesplénico de células T (jovens com tiopurinas); síndrome lúpus-like.",
+  "ci": "Tuberculose ativa e infeções graves; IC moderada a grave; hipersensibilidade a proteínas murinas.",
+  "prec": "Rastreio como adalimumab. Pré-medicação em reações prévias. Imunogenicidade (associar imunomodulador).",
+  "intx": "Vacinas vivas (contraindicadas); outros biológicos.",
+  "int": [
+   [
+    "vacina-viva",
+    "infeção pela vacina (contraindicado)",
+    3
+   ],
+   [
+    "imunossupressor",
+    "↑ risco de infeção",
+    2
+   ]
+  ],
+  "pos": "DII: 5 mg/kg IV nas semanas 0, 2 e 6, depois cada 8 semanas (colite grave aguda: esquemas intensificados).\nAR: 3 mg/kg nas semanas 0, 2, 6, depois cada 8 semanas.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem dados.",
+  "ped": "DII ≥6 anos: 5 mg/kg.",
+  "gr": "Utilizável se necessário (vacinas vivas no lactente adiadas).",
+  "tags": "anti-tnf, imunossupressor, biologico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "etanercept",
+  "dci": "Etanercept",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Enbrel; Benepali; Erelzi; Nepexto (biossimilares)",
+  "apres": "caneta/seringa pré-cheia 25, 50 mg",
+  "ind": "Artrite reumatoide; artrite idiopática juvenil; artrite psoriática; espondiloartrite axial; psoríase em placas.",
+  "ea": "Reações no local, infeções (incluindo tuberculose), doença desmielinizante, discrasias sanguíneas; ineficaz em DII (pode desencadear).",
+  "ci": "Sépsis ou risco de sépsis; infeções ativas.",
+  "prec": "Rastreio como outros anti-TNF.",
+  "intx": "Vacinas vivas; anacinra e abatacept (não associar).",
+  "int": [
+   [
+    "vacina-viva",
+    "infeção pela vacina (contraindicado)",
+    3
+   ],
+   [
+    "imunossupressor",
+    "↑ risco de infeção",
+    2
+   ]
+  ],
+  "pos": "50 mg SC 1×/semana (ou 25 mg 2×/semana); psoríase: até 50 mg 2×/semana nas primeiras 12 semanas.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥2 anos: 0,8 mg/kg/semana (máx. 50 mg).",
+  "gr": "Usar só se necessário.",
+  "tags": "anti-tnf, imunossupressor, biologico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "hidroxiureia",
+  "dci": "Hidroxicarbamida",
+  "grupo": 16,
+  "cod": "16.1.9",
+  "marcas": "Hydrea; Siklos (drepanocitose)",
+  "apres": "cáps. 500 mg; comp. 100, 1000 mg (Siklos)",
+  "ind": "Doenças mieloproliferativas (policitemia vera, trombocitemia essencial, leucemia mieloide crónica); drepanocitose (prevenção de crises vaso-oclusivas).",
+  "ea": "Mielossupressão, macrocitose; úlceras cutâneas (pernas), hiperpigmentação, alterações ungueais; náuseas; cancro cutâneo; teratogenicidade.",
+  "ci": "Mielossupressão grave; gravidez e aleitamento.",
+  "prec": "Hemograma regular (semanal no início). Contraceção eficaz (homens e mulheres). Proteção solar.",
+  "intx": "Outros mielossupressores; antirretrovirais (didanosina, estavudina: pancreatite e neuropatia); vacinas vivas.",
+  "int": [
+   [
+    "vacina-viva",
+    "infeção pela vacina",
+    3
+   ],
+   [
+    "imunossupressor",
+    "mielossupressão aditiva",
+    2
+   ]
+  ],
+  "pos": "Policitemia/trombocitemia: 15–20 mg/kg/dia (habitual 500–1500 mg/dia), ajustada ao hemograma.\nDrepanocitose: 15 mg/kg/dia, aumentar 5 mg/kg cada 8 semanas até dose máxima tolerada (máx. 35 mg/kg/dia).",
+  "ir": "ClCr <60: reduzir dose 50%.",
+  "ih": "Precaução; vigiar hemograma.",
+  "ped": "Drepanocitose ≥2 anos: 15–35 mg/kg/dia.",
+  "gr": "Contraindicada.",
+  "tags": "citotoxico, antineoplasico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "capecitabina",
+  "dci": "Capecitabina",
+  "grupo": 16,
+  "cod": "16.1.3",
+  "marcas": "Xeloda; genéricos",
+  "apres": "comp. 150, 300, 500 mg",
+  "ind": "Cancro colorretal (adjuvante e metastático); cancro da mama metastático; cancro gástrico; cancro do pâncreas (adjuvante, em associação).",
+  "ea": "Síndrome mão-pé, diarreia, náuseas, estomatite, fadiga; mielossupressão; hiperbilirrubinemia; cardiotoxicidade (vasospasmo coronário).",
+  "ci": "Défice completo de DPD; associação com brivudina (até 4 semanas após); ClCr <30; leucopenia, neutropenia ou trombocitopenia graves; gravidez.",
+  "prec": "Genotipagem/fenotipagem do défice de DPD antes de iniciar (recomendação europeia). Suspender e reduzir dose em toxicidade grau ≥2.",
+  "intx": "Brivudina (toxicidade fatal, contraindicada); varfarina (↑ INR marcado); fenitoína (↑ níveis).",
+  "int": [
+   [
+    "brivudina",
+    "toxicidade grave/fatal (contraindicado)",
+    3
+   ],
+   [
+    "varfarina",
+    "↑ marcado do INR",
+    3
+   ],
+   [
+    "fenitoina",
+    "↑ níveis de fenitoína",
+    2
+   ]
+  ],
+  "pos": "Monoterapia: 1250 mg/m² 2×/dia durante 14 dias, cada 21 dias (doses inferiores em associações), após as refeições.",
+  "ir": "ClCr 30–50: 75% da dose; <30: contraindicada.",
+  "ih": "Precaução; vigiar.",
+  "ped": "Não aplicável.",
+  "gr": "Contraindicada.",
+  "tags": "citotoxico, antineoplasico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

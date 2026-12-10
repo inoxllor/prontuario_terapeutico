@@ -1,0 +1,77 @@
+[
+ {
+  "id": "oximetazolina",
+  "dci": "Oximetazolina",
+  "grupo": 14,
+  "cod": "14.1.1",
+  "marcas": "Nasex; Vibrocil (confirmar); Bisolspray (confirmar)",
+  "apres": "sol. nasal 0,05%; 0,025% (pediátrica)",
+  "ind": "Congestão nasal aguda (rinite, sinusite); preparação para procedimentos nasais; epistaxe (adjuvante vasoconstritor).",
+  "ea": "Ardor, espirros, secura; rinite medicamentosa (rebound) com uso >5–7 dias; hipertensão, taquicardia (absorção sistémica).",
+  "ci": "Rinite seca; após cirurgia transesfenoidal; glaucoma de ângulo fechado; IMAO.",
+  "prec": "Máx. 5–7 dias. Precaução em HTA, doença coronária, hipertiroidismo.",
+  "intx": "IMAO (crise hipertensiva); tricíclicos.",
+  "int": [
+   [
+    "imao",
+    "crise hipertensiva",
+    3
+   ]
+  ],
+  "pos": "1–2 pulverizações por narina até 2–3×/dia, máx. 5–7 dias.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "1–6 anos: 0,025%; <1 ano: evitar.",
+  "gr": "Evitar.",
+  "tags": "simpaticomimetico, descongestionante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "azelastina-nasal",
+  "dci": "Azelastina (nasal)",
+  "grupo": 14,
+  "cod": "14.1.3",
+  "marcas": "Allergodil; Dymista (com fluticasona)",
+  "apres": "sol. nasal 0,1% (0,14 mg/dose); associação com fluticasona 137/50 µg",
+  "ind": "Rinite alérgica sazonal e perene; rinite vasomotora.",
+  "ea": "Disgeusia (sabor amargo), irritação nasal, epistaxe, sonolência ligeira.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Inclinar a cabeça para a frente para reduzir sabor amargo.",
+  "intx": "Depressores do SNC e álcool.",
+  "int": [
+   [
+    "sedativo",
+    "sedação aditiva",
+    1
+   ]
+  ],
+  "pos": "1 pulverização por narina 2×/dia. Dymista: 1 pulverização por narina 2×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥6 anos.",
+  "gr": "Evitar no 1.º trimestre.",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "mupirocina",
+  "dci": "Mupirocina",
+  "grupo": 14,
+  "cod": "14.1.5",
+  "marcas": "Bactroban; Bactroban Nasal",
+  "apres": "pomada 2%; pomada nasal 2%",
+  "ind": "Erradicação do Staphylococcus aureus (incluindo MRSA) nasal; impétigo e infeções cutâneas superficiais.",
+  "ea": "Ardor, prurido local.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Limitar a 10 dias (resistência). A pomada cutânea contém polietilenoglicol: evitar em queimaduras extensas com IR.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "Descolonização nasal: aplicar em cada narina 2–3×/dia durante 5 dias.\nPele: 3×/dia até 10 dias.",
+  "ir": "Sem ajuste (precaução com pomada cutânea em áreas extensas).",
+  "ih": "Sem ajuste.",
+  "ped": "Igual ao adulto.",
+  "gr": "Utilizável.",
+  "tags": "antibacteriano-topico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

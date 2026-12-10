@@ -1,0 +1,632 @@
+[
+ {
+  "id": "brometo-de-ipratropio",
+  "dci": "Brometo de ipratrópio",
+  "grupo": 5,
+  "cod": "5.1.2",
+  "marcas": "Atrovent; Atrovent Unidose; genéricos",
+  "apres": "inalador 20 µg/dose; sol. p/ inalação por nebulização 0,25 mg/2 mL e 0,5 mg/2 mL; associação com salbutamol (Combivent)",
+  "ind": "Broncospasmo na DPOC; exacerbação de asma grave (associado a agonista β2 de curta ação); rinorreia (formulação nasal).",
+  "ea": "Boca seca, cefaleia, tosse; retenção urinária; glaucoma agudo de ângulo fechado se nebulizado para os olhos (usar bocal).",
+  "ci": "Hipersensibilidade à atropina e derivados.",
+  "prec": "Glaucoma de ângulo fechado, hiperplasia prostática.",
+  "intx": "Outros anticolinérgicos inalados (tiotrópio, umeclidínio): não associar.",
+  "int": [
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    1
+   ]
+  ],
+  "pos": "Inalador: 2–4 inalações 3–4×/dia.\nNebulização em exacerbação: 0,5 mg cada 20 min na 1.ª hora (com salbutamol), depois cada 4–6 h.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Exacerbação de asma: 0,25 mg (<12 anos) ou 0,5 mg nebulizado cada 20 min até 3 doses.",
+  "gr": "Usar se necessário.",
+  "tags": "anticolinergico, broncodilatador",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "brometo-de-tiotropio",
+  "dci": "Brometo de tiotrópio",
+  "grupo": 5,
+  "cod": "5.1.2",
+  "marcas": "Spiriva HandiHaler; Spiriva Respimat",
+  "apres": "cáps. p/ inalação 18 µg; sol. p/ inalação Respimat 2,5 µg/dose",
+  "ind": "DPOC (manutenção); asma (Respimat, adjuvante em doentes com exacerbações sob CI + LABA).",
+  "ea": "Boca seca, obstipação, tosse, retenção urinária, taquicardia.",
+  "ci": "Hipersensibilidade à atropina e derivados.",
+  "prec": "Glaucoma de ângulo fechado, retenção urinária. Não usar como terapêutica de alívio.",
+  "intx": "Outros anticolinérgicos inalados (não associar).",
+  "int": [
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    1
+   ]
+  ],
+  "pos": "HandiHaler: 18 µg 1×/dia. Respimat: 2 inalações (5 µg) 1×/dia.",
+  "ir": "ClCr ≤50: vigiar (eliminação renal).",
+  "ih": "Sem ajuste.",
+  "ped": "Asma ≥6 anos (Respimat): 5 µg/dia.",
+  "gr": "Usar só se necessário.",
+  "tags": "anticolinergico, broncodilatador, lama",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "umeclidinio-vilanterol",
+  "dci": "Umeclidínio + vilanterol",
+  "grupo": 5,
+  "cod": "5.1.2",
+  "marcas": "Anoro Ellipta; Laventair Ellipta",
+  "apres": "pó p/ inalação 55/22 µg",
+  "ind": "DPOC (manutenção broncodilatadora) em adultos.",
+  "ea": "Infeções respiratórias altas, cefaleia, tosse, faringite, obstipação, boca seca; taquicardia; retenção urinária.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Doença cardiovascular grave, glaucoma, retenção urinária. Não usar na asma sem corticoide.",
+  "intx": "Inibidores potentes do CYP3A4 (↑ vilanterol); bloqueadores beta (antagonismo); outros LAMA/LABA.",
+  "int": [
+   [
+    "betabloqueante",
+    "antagonismo do broncodilatador",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis de vilanterol",
+    1
+   ]
+  ],
+  "pos": "1 inalação 1×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Grave: precaução.",
+  "ped": "Não aplicável.",
+  "gr": "Usar só se necessário.",
+  "tags": "anticolinergico, broncodilatador, lama, laba, beta2",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "formoterol",
+  "dci": "Formoterol",
+  "grupo": 5,
+  "cod": "5.1.1",
+  "marcas": "Foradil; Atimos; Oxis",
+  "apres": "cáps. p/ inalação 12 µg; inalador 12 µg/dose; Turbohaler 4,5, 9 µg",
+  "ind": "Asma (sempre associado a corticoide inalado); DPOC (manutenção).",
+  "ea": "Tremor, palpitações, cefaleia, cãibras; taquicardia; hipocaliemia (doses altas); prolongamento do QT.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Na asma nunca em monoterapia (aumento de mortalidade). Doença cardiovascular, hipertiroidismo, diabetes.",
+  "intx": "Bloqueadores beta (antagonismo); diuréticos e corticoides (hipocaliemia); fármacos que prolongam o QT.",
+  "int": [
+   [
+    "betabloqueante",
+    "antagonismo, broncospasmo",
+    2
+   ],
+   [
+    "diuretico",
+    "hipocaliemia aditiva",
+    1
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    1
+   ]
+  ],
+  "pos": "12 µg 2×/dia (máx. 48 µg/dia na asma; 24 µg na DPOC).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥6 anos: 12 µg 2×/dia (com corticoide).",
+  "gr": "Usar se necessário (com corticoide inalado na asma).",
+  "tags": "beta2, laba, broncodilatador",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "salmeterol",
+  "dci": "Salmeterol",
+  "grupo": 5,
+  "cod": "5.1.1",
+  "marcas": "Serevent",
+  "apres": "inalador 25 µg/dose; Diskus 50 µg",
+  "ind": "Asma (com corticoide inalado); DPOC.",
+  "ea": "Tremor, cefaleia, palpitações, cãibras; hipocaliemia.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Na asma nunca em monoterapia. Início de ação lento (não para alívio). Inibidores potentes do CYP3A4 aumentam níveis.",
+  "intx": "Bloqueadores beta; inibidores do CYP3A4 (ritonavir, cetoconazol, claritromicina); diuréticos.",
+  "int": [
+   [
+    "betabloqueante",
+    "antagonismo, broncospasmo",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ níveis, efeitos cardiovasculares",
+    2
+   ]
+  ],
+  "pos": "50 µg 2×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥4 anos: 50 µg 2×/dia (com corticoide).",
+  "gr": "Usar se necessário.",
+  "tags": "beta2, laba, broncodilatador",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "budesonida-inalada",
+  "dci": "Budesonida (inalada)",
+  "grupo": 5,
+  "cod": "5.1.3.1",
+  "marcas": "Pulmicort; Miflonide; genéricos",
+  "apres": "Turbohaler 100, 200, 400 µg; susp. p/ nebulização 0,25, 0,5 mg/mL",
+  "ind": "Asma (manutenção); laringotraqueobronquite (crupe) em crianças (nebulização); DPOC com exacerbações frequentes (em associação).",
+  "ea": "Candidíase orofaríngea, disfonia, tosse; com doses altas e prolongadas: supressão suprarrenal, osteoporose, cataratas, atraso do crescimento; pneumonia (DPOC).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Bochechar após uso. Usar a dose mínima eficaz. Inibidores potentes do CYP3A4 aumentam exposição sistémica.",
+  "intx": "Inibidores potentes do CYP3A4 (itraconazol, ritonavir): síndrome de Cushing.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ exposição sistémica (Cushing)",
+    2
+   ]
+  ],
+  "pos": "Asma: 200–800 µg/dia em 1–2 tomas (até 1600 µg).\nCrupe: 2 mg nebulizado dose única (ou 1 mg 2×).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Asma: 100–400 µg/dia. Crupe: 2 mg nebulizado.",
+  "gr": "Corticoide inalado de preferência na gravidez.",
+  "tags": "corticoide-inalado",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "beclometasona-inalada",
+  "dci": "Beclometasona (inalada)",
+  "grupo": 5,
+  "cod": "5.1.3.1",
+  "marcas": "Qvar; Becotide; genéricos",
+  "apres": "inalador 50, 100, 250 µg/dose (partículas finas no Qvar); susp. p/ nebulização",
+  "ind": "Asma (manutenção).",
+  "ea": "Candidíase orofaríngea, disfonia, tosse; efeitos sistémicos em doses altas.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Formulações de partícula extrafina têm dose equivalente menor (Qvar ≈ metade). Bochechar após uso.",
+  "intx": "Inibidores potentes do CYP3A4 (efeito menor que com fluticasona).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ exposição sistémica",
+    1
+   ]
+  ],
+  "pos": "100–400 µg 2×/dia (conforme formulação; extrafina 50–200 µg 2×/dia).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "100–200 µg 2×/dia (conforme formulação).",
+  "gr": "Utilizável.",
+  "tags": "corticoide-inalado",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fluticasona-salmeterol",
+  "dci": "Fluticasona + salmeterol",
+  "grupo": 5,
+  "cod": "5.1.3.1",
+  "marcas": "Seretide; Veraspir; genéricos",
+  "apres": "Diskus 100/50, 250/50, 500/50 µg; inalador 50/25, 125/25, 250/25 µg/dose",
+  "ind": "Asma (quando indicada associação CI + LABA); DPOC com exacerbações (500/50).",
+  "ea": "Candidíase oral, disfonia, cefaleia, tremor, palpitações; pneumonia (DPOC).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Bochechar após uso. Não para alívio de sintomas agudos.",
+  "intx": "Inibidores potentes do CYP3A4 (ritonavir, cobicistat, itraconazol): Cushing e supressão suprarrenal; bloqueadores beta.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ fluticasona sistémica (Cushing)",
+    3
+   ],
+   [
+    "betabloqueante",
+    "antagonismo do broncodilatador",
+    2
+   ]
+  ],
+  "pos": "1 inalação 2×/dia na dosagem adequada à gravidade.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥4 anos: 100/50 µg 2×/dia.",
+  "gr": "Usar se necessário.",
+  "tags": "corticoide-inalado, beta2, laba",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "budesonida-formoterol",
+  "dci": "Budesonida + formoterol",
+  "grupo": 5,
+  "cod": "5.1.3.1",
+  "marcas": "Symbicort Turbohaler; DuoResp Spiromax; genéricos",
+  "apres": "pó p/ inalação 80/4,5, 160/4,5, 320/9 µg",
+  "ind": "Asma (manutenção e/ou alívio — estratégia MART, ou alívio anti-inflamatório isolado na asma ligeira); DPOC.",
+  "ea": "Candidíase oral, disfonia, cefaleia, tremor, palpitações.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Na asma ligeira, usar 160/4,5 em SOS como alívio anti-inflamatório (GINA). Bochechar após uso.",
+  "intx": "Inibidores potentes do CYP3A4; bloqueadores beta.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ budesonida sistémica",
+    2
+   ],
+   [
+    "betabloqueante",
+    "antagonismo do broncodilatador",
+    2
+   ]
+  ],
+  "pos": "Manutenção: 160/4,5 µg 1–2 inalações 2×/dia.\nMART: manutenção + 1 inalação em SOS (máx. 8–12/dia).\nAsma ligeira: 1 inalação 160/4,5 em SOS.\nDPOC: 320/9 µg 2×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "≥6 anos: 80/4,5 µg (conforme RCM).",
+  "gr": "Utilizável.",
+  "tags": "corticoide-inalado, beta2, laba",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "beclometasona-formoterol",
+  "dci": "Beclometasona + formoterol",
+  "grupo": 5,
+  "cod": "5.1.3.1",
+  "marcas": "Foster; Fostair",
+  "apres": "inalador 100/6, 200/6 µg/dose; Nexthaler 100/6, 200/6 µg; associação tripla com glicopirrónio (Trimbow)",
+  "ind": "Asma (manutenção e alívio com 100/6); DPOC (100/6 ou tripla).",
+  "ea": "Candidíase oral, disfonia, cefaleia, tremor.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Partícula extrafina: dose de beclometasona menor que nas formulações convencionais.",
+  "intx": "Bloqueadores beta; inibidores do CYP3A4 (efeito ligeiro).",
+  "int": [
+   [
+    "betabloqueante",
+    "antagonismo do broncodilatador",
+    2
+   ]
+  ],
+  "pos": "Asma: 1–2 inalações 2×/dia (100/6 pode ser usado em MART, máx. 8/dia).\nDPOC: 2 inalações 100/6 2×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendado <18 anos.",
+  "gr": "Usar se necessário.",
+  "tags": "corticoide-inalado, beta2, laba",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "montelucaste",
+  "dci": "Montelucaste",
+  "grupo": 5,
+  "cod": "5.1.3.2",
+  "marcas": "Singulair; genéricos",
+  "apres": "comp. 10 mg; comp. mastigáveis 4, 5 mg; granulado 4 mg",
+  "ind": "Asma ligeira a moderada (adjuvante); asma induzida pelo exercício; rinite alérgica sazonal em doentes asmáticos.",
+  "ea": "Cefaleia, dor abdominal; reações neuropsiquiátricas (pesadelos, agitação, depressão, ideação suicida); síndrome de Churg-Strauss (raro).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Informar doentes e cuidadores sobre efeitos neuropsiquiátricos e suspender se surgirem.",
+  "intx": "Indutores (fenobarbital, rifampicina) reduzem níveis.",
+  "int": [
+   [
+    "indutor-forte",
+    "↓ níveis",
+    1
+   ]
+  ],
+  "pos": "10 mg 1×/dia à noite.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste em ligeira/moderada.",
+  "ped": "6 meses–5 anos: 4 mg; 6–14 anos: 5 mg à noite.",
+  "gr": "Utilizável se necessário.",
+  "tags": "antileucotrieno",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "teofilina",
+  "dci": "Teofilina",
+  "grupo": 5,
+  "cod": "5.1.4",
+  "marcas": "Teofilina Retard; Theo-Dur (confirmar); genéricos",
+  "apres": "comp./cáps. LP 100, 200, 300, 350 mg",
+  "ind": "Asma e DPOC (terapêutica adicional, uso atualmente limitado).",
+  "ea": "Náuseas, vómitos, cefaleia, insónia, taquicardia; com níveis tóxicos: arritmias, convulsões. Margem terapêutica estreita (10–20 mg/L; alvo atual 5–15).",
+  "ci": "Porfíria; associação com outras xantinas.",
+  "prec": "Vigiar níveis. Tabaco aumenta depuração (ao parar, níveis sobem). IC, IH, febre e idade reduzem depuração.",
+  "intx": "Inibidores do CYP1A2 (ciprofloxacina, fluvoxamina, eritromicina, claritromicina, cimetidina, alopurinol em doses altas) aumentam níveis; indutores (rifampicina, carbamazepina, fenitoína, tabaco) reduzem. Lítio (↓ níveis).",
+  "int": [
+   [
+    "ciprofloxacina",
+    "↑ níveis, toxicidade",
+    3
+   ],
+   [
+    "fluvoxamina",
+    "↑ níveis, toxicidade",
+    3
+   ],
+   [
+    "macrolido",
+    "↑ níveis de teofilina",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis",
+    2
+   ],
+   [
+    "litio",
+    "↓ níveis de lítio",
+    2
+   ]
+  ],
+  "pos": "200–300 mg 2×/dia (LP), ajustar por níveis; idosos e IH: dose mais baixa.",
+  "ir": "Sem ajuste.",
+  "ih": "Reduzir dose (até 50%) e vigiar níveis.",
+  "ped": "10–16 mg/kg/dia em 2 tomas (uso especializado).",
+  "gr": "Usar se necessário; vigiar níveis.",
+  "tags": "xantina, broncodilatador",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "aminofilina",
+  "dci": "Aminofilina",
+  "grupo": 5,
+  "cod": "5.1.4",
+  "marcas": "Aminofilina (genéricos hospitalares)",
+  "apres": "sol. inj. 24 mg/mL (240 mg/10 mL)",
+  "ind": "Broncospasmo agudo grave refratário (asma, DPOC), em situações selecionadas.",
+  "ea": "Como teofilina: náuseas, taquicardia, arritmias, convulsões.",
+  "ci": "Porfíria; hipersensibilidade à etilenodiamina.",
+  "prec": "Não administrar dose de carga a doentes sob teofilina oral sem doseamento. Perfusão lenta com monitorização.",
+  "intx": "Como teofilina.",
+  "int": [
+   [
+    "ciprofloxacina",
+    "↑ níveis, toxicidade",
+    3
+   ],
+   [
+    "macrolido",
+    "↑ níveis",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis",
+    2
+   ]
+  ],
+  "pos": "Carga: 5 mg/kg IV em ≥20 min (omitir se sob teofilina).\nManutenção: 0,5 mg/kg/h (ajustar por níveis; reduzir em idosos, IC, IH).",
+  "ir": "Sem ajuste.",
+  "ih": "Reduzir manutenção.",
+  "ped": "Carga 5 mg/kg; manutenção 1 mg/kg/h (1–9 anos) ou 0,7 mg/kg/h (≥10 anos).",
+  "gr": "Usar se necessário.",
+  "tags": "xantina, broncodilatador",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "roflumilaste",
+  "dci": "Roflumilaste",
+  "grupo": 5,
+  "cod": "5.1.3",
+  "marcas": "Daxas",
+  "apres": "comp. 250, 500 µg",
+  "ind": "DPOC grave (VEMS <50%) com bronquite crónica e exacerbações frequentes, como adjuvante dos broncodilatadores.",
+  "ea": "Diarreia, perda de peso, náuseas, cefaleia, insónia; alterações psiquiátricas (depressão, ideação suicida).",
+  "ci": "IH moderada/grave.",
+  "prec": "Pesar regularmente. Evitar em antecedentes de depressão com ideação suicida. Iniciar com 250 µg durante 4 semanas para melhorar tolerância.",
+  "intx": "Indutores (rifampicina) reduzem; fluvoxamina, enoxacina e contracetivos com gestodeno aumentam.",
+  "int": [
+   [
+    "indutor-forte",
+    "↓ eficácia",
+    2
+   ],
+   [
+    "fluvoxamina",
+    "↑ níveis",
+    2
+   ]
+  ],
+  "pos": "250 µg 1×/dia durante 28 dias, depois 500 µg 1×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Ligeira: precaução; moderada/grave: contraindicado.",
+  "ped": "Não aplicável.",
+  "gr": "Não recomendado.",
+  "tags": "inibidor-pde4",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acetilcisteina",
+  "dci": "Acetilcisteína",
+  "grupo": 5,
+  "cod": "5.2.2",
+  "marcas": "Fluimucil; genéricos",
+  "apres": "comp. efervescentes 200, 600 mg; saquetas; sol. inj. 100 mg/mL (Parvolex/Fluimucil antídoto)",
+  "ind": "Mucolítico em doenças broncopulmonares com hipersecreção; intoxicação por paracetamol (IV/oral, antídoto).",
+  "ea": "Oral: náuseas, vómitos, dispepsia. IV: reações anafilactoides (rash, broncospasmo, hipotensão), relacionadas com a velocidade e concentração.",
+  "ci": "Hipersensibilidade (como antídoto, o benefício geralmente supera o risco).",
+  "prec": "Asma (broncospasmo). Reação anafilactoide IV: parar perfusão, anti-histamínico, retomar mais lentamente.",
+  "intx": "Antitússicos (acumulação de secreções); nitroglicerina (hipotensão, cefaleia); carvão ativado reduz absorção oral.",
+  "int": [
+   [
+    "antitussico",
+    "acumulação de secreções",
+    1
+   ],
+   [
+    "nitroglicerina",
+    "↑ hipotensão e cefaleia",
+    1
+   ]
+  ],
+  "pos": "Mucolítico: 600 mg/dia (ou 200 mg 3×/dia).\nIntoxicação por paracetamol IV (esquema de 2 sacos/SNAP ou clássico): 150 mg/kg em 1 h, 50 mg/kg em 4 h, 100 mg/kg em 16 h (total 300 mg/kg em 21 h), ou conforme protocolo do CIAV.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Mucolítico 2–7 anos: 200 mg 2×/dia. Intoxicação: mesma dose por kg com volumes ajustados.",
+  "gr": "Utilizável; indicada na intoxicação por paracetamol.",
+  "tags": "mucolitico, antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "carbocisteina",
+  "dci": "Carbocisteína",
+  "grupo": 5,
+  "cod": "5.2.2",
+  "marcas": "Mucodyne; Pectox; genéricos",
+  "apres": "xarope 50 mg/mL; cáps. 375 mg; saquetas 750 mg",
+  "ind": "Afeções respiratórias com hipersecreção brônquica (DPOC, bronquite).",
+  "ea": "Náuseas, diarreia, epigastralgia; hemorragia GI (rara).",
+  "ci": "Úlcera péptica ativa.",
+  "prec": "Antecedentes de úlcera. Crianças <2 anos: contraindicada (conforme RCM europeu de mucolíticos).",
+  "intx": "Antitússicos.",
+  "int": [
+   [
+    "antitussico",
+    "acumulação de secreções",
+    1
+   ]
+  ],
+  "pos": "750 mg 3×/dia, reduzir para 1,5 g/dia após melhoria.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "<2 anos: contraindicada. 2–5 anos: 62,5–125 mg 4×/dia; 6–12 anos: 250 mg 3×/dia.",
+  "gr": "Evitar no 1.º trimestre.",
+  "tags": "mucolitico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ambroxol",
+  "dci": "Ambroxol",
+  "grupo": 5,
+  "cod": "5.2.2",
+  "marcas": "Mucosolvan; Bisolvon Linctus (confirmar)",
+  "apres": "xarope 15 mg/5 mL, 30 mg/5 mL; comp. 30 mg; pastilhas 20 mg",
+  "ind": "Mucolítico em afeções broncopulmonares; dor de garganta aguda (pastilhas).",
+  "ea": "Náuseas, disgeusia, hipoestesia oral; reações cutâneas graves (raras) e anafilaxia.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Suspender se exantema progressivo. <2 anos: evitar.",
+  "intx": "Antitússicos.",
+  "int": [
+   [
+    "antitussico",
+    "acumulação de secreções",
+    1
+   ]
+  ],
+  "pos": "30 mg 3×/dia durante 2–3 dias, depois 30 mg 2×/dia.",
+  "ir": "Precaução em IR grave.",
+  "ih": "Precaução.",
+  "ped": "2–5 anos: 7,5 mg 3×/dia; 6–12 anos: 15 mg 2–3×/dia.",
+  "gr": "Evitar no 1.º trimestre.",
+  "tags": "mucolitico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "dextrometorfano",
+  "dci": "Dextrometorfano",
+  "grupo": 5,
+  "cod": "5.2.1",
+  "marcas": "Bisoltussin; Tussilene (confirmar); genéricos",
+  "apres": "xarope 15 mg/5 mL; pastilhas",
+  "ind": "Tosse seca, não produtiva.",
+  "ea": "Tonturas, sonolência, náuseas; com doses altas: efeitos dissociativos; síndrome serotoninérgica em associação.",
+  "ci": "IMAO nos 14 dias anteriores; insuficiência respiratória; asma aguda; <6 anos (conforme RCM).",
+  "prec": "Metabolizado pelo CYP2D6 (fluoxetina, paroxetina aumentam). Potencial de abuso.",
+  "intx": "IMAO (contraindicado); ISRS e outros serotoninérgicos; inibidores do CYP2D6.",
+  "int": [
+   [
+    "imao",
+    "síndrome serotoninérgica (contraindicado)",
+    3
+   ],
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    2
+   ],
+   [
+    "inibidor-cyp2d6",
+    "↑ níveis",
+    2
+   ]
+  ],
+  "pos": "15–30 mg cada 6–8 h (máx. 120 mg/dia).",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "6–12 anos: 7,5–15 mg cada 6–8 h (máx. 60 mg/dia).",
+  "gr": "Usar só se necessário.",
+  "tags": "antitussico, serotoninergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "levodropropizina",
+  "dci": "Levodropropizina",
+  "grupo": 5,
+  "cod": "5.2.1",
+  "marcas": "Levotuss; genéricos",
+  "apres": "xarope 30 mg/5 mL; gotas 60 mg/mL",
+  "ind": "Tosse seca irritativa.",
+  "ea": "Náuseas, pirose, diarreia, sonolência, fadiga, cefaleia.",
+  "ci": "Hipersecreção brônquica; função mucociliar reduzida (Kartagener, discinesia ciliar); IH grave; <2 anos; gravidez e aleitamento.",
+  "prec": "Idosos: precaução (sedação).",
+  "intx": "Sedativos (precaução).",
+  "int": [
+   [
+    "sedativo",
+    "sedação aditiva",
+    1
+   ]
+  ],
+  "pos": "60 mg até 3×/dia (intervalo ≥6 h), máx. 7 dias.",
+  "ir": "Precaução em IR grave.",
+  "ih": "Contraindicada em IH grave.",
+  "ped": ">2 anos: 1 mg/kg/dose até 3×/dia.",
+  "gr": "Contraindicada.",
+  "tags": "antitussico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "codeina",
+  "dci": "Codeína",
+  "grupo": 5,
+  "cod": "5.2.1",
+  "marcas": "Codipront (confirmar); associações com paracetamol",
+  "apres": "xarope; comp. (em associação)",
+  "ind": "Tosse seca persistente (curta duração); dor ligeira a moderada (em associação com paracetamol).",
+  "ea": "Obstipação, náuseas, sonolência, tonturas; depressão respiratória (sobretudo em metabolizadores ultrarrápidos do CYP2D6).",
+  "ci": "<12 anos; 12–18 anos após amigdalectomia/adenoidectomia por apneia do sono; metabolizadores ultrarrápidos do CYP2D6; aleitamento; insuficiência respiratória; asma aguda.",
+  "prec": "Efeito dependente da conversão em morfina pelo CYP2D6 (variável). Dependência.",
+  "intx": "Benzodiazepinas e depressores do SNC; inibidores do CYP2D6 (↓ analgesia).",
+  "int": [
+   [
+    "benzodiazepina",
+    "depressão respiratória",
+    3
+   ],
+   [
+    "sedativo",
+    "depressão do SNC",
+    2
+   ],
+   [
+    "inibidor-cyp2d6",
+    "↓ eficácia analgésica",
+    1
+   ]
+  ],
+  "pos": "Tosse: 15–30 mg cada 6–8 h (máx. 120 mg/dia). Dor: 30–60 mg cada 6 h (máx. 240 mg/dia).",
+  "ir": "Reduzir dose ou alargar intervalo; evitar em IR grave.",
+  "ih": "Evitar em IH grave.",
+  "ped": "Contraindicada <12 anos.",
+  "gr": "Evitar no 3.º trimestre e no aleitamento (contraindicado).",
+  "tags": "opioide, antitussico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

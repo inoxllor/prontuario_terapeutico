@@ -1,0 +1,295 @@
+[
+ {
+  "id": "flumazenilo",
+  "dci": "Flumazenilo",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Anexate; genéricos",
+  "apres": "sol. inj. 0,1 mg/mL",
+  "ind": "Reversão da sedação por benzodiazepinas (procedimentos, anestesia); intoxicação por benzodiazepinas isolada em casos selecionados.",
+  "ea": "Náuseas, vómitos, agitação, ansiedade; convulsões (sobretudo em dependentes de benzodiazepinas ou coingestão de pró-convulsivantes, como tricíclicos); arritmias; ressedação.",
+  "ci": "Intoxicação mista com antidepressivos tricíclicos ou outros pró-convulsivantes; doentes a receber benzodiazepinas para controlo de situações graves (estado de mal, hipertensão intracraniana).",
+  "prec": "Não usar por rotina em intoxicações de causa desconhecida ou em dependentes crónicos de benzodiazepinas. Semivida curta: vigiar ressedação.",
+  "intx": "Antagoniza benzodiazepinas e fármacos Z (zolpidem).",
+  "int": [
+   [
+    "benzodiazepina",
+    "reversão; convulsões em dependentes",
+    2
+   ],
+   [
+    "antidepressivo-triciclico",
+    "convulsões e arritmias",
+    3
+   ]
+  ],
+  "pos": "0,2 mg IV em 15 s; depois 0,1 mg cada 60 s até resposta (máx. habitual 1 mg; 2 mg em intoxicação). Perfusão 0,1–0,4 mg/h se ressedação.",
+  "ir": "Sem ajuste.",
+  "ih": "Titular com precaução (semivida prolongada).",
+  "ped": "0,01 mg/kg (máx. 0,2 mg), repetir até 0,05 mg/kg ou 1 mg.",
+  "gr": "Usar só se necessário.",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "carvao-ativado",
+  "dci": "Carvão ativado",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Carbomix; Ultracarbon (confirmar)",
+  "apres": "pó/granulado p/ susp. oral 50 g",
+  "ind": "Descontaminação GI em intoxicações por via oral, idealmente na 1.ª hora, por substâncias adsorvíveis; doses múltiplas para alguns fármacos (carbamazepina, fenobarbital, quinina, teofilina, dapsona).",
+  "ea": "Vómitos, obstipação, fezes negras; aspiração pulmonar (pneumonite grave); obstrução intestinal.",
+  "ci": "Via aérea não protegida com diminuição da consciência; ingestão de corrosivos ou hidrocarbonetos; obstrução ou perfuração GI. Ineficaz para álcoois, metais (ferro, lítio), ácidos e álcalis.",
+  "prec": "Contactar o Centro de Informação Antivenenos (CIAV, 800 250 250) para decisão.",
+  "intx": "Reduz absorção de fármacos orais (incluindo antídotos orais como a acetilcisteína oral).",
+  "int": [],
+  "pos": "Dose única: 50 g (1 g/kg) oral ou por sonda. Doses múltiplas: 25–50 g cada 4–6 h.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "1 g/kg (máx. 50 g).",
+  "gr": "Utilizável.",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "atropina",
+  "dci": "Atropina",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Atropina (vários)",
+  "apres": "sol. inj. 0,5 mg/mL, 1 mg/mL",
+  "ind": "Bradicardia sintomática; intoxicação por organofosforados e carbamatos (e agentes nervosos); pré-medicação anestésica (antissialagogo); reversão de efeitos muscarínicos da neostigmina.",
+  "ea": "Taquicardia, boca seca, midríase, visão turva, retenção urinária, obstipação, hipertermia; confusão e delirium (doses altas).",
+  "ci": "Glaucoma de ângulo fechado (relativo; não se aplica em emergência vital).",
+  "prec": "Doses <0,5 mg podem causar bradicardia paradoxal. Na intoxicação por organofosforados o objetivo é secar secreções brônquicas (não a midríase).",
+  "intx": "Outros anticolinérgicos (aditivo).",
+  "int": [
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "Bradicardia: 0,5–1 mg IV, repetir cada 3–5 min (máx. 3 mg).\nOrganofosforados: 1–3 mg IV, duplicar a dose cada 5 min até atropinização (secreções secas, FC >80, PAS >80), depois perfusão de 10–20% da dose de carga por hora.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "0,02 mg/kg (mín. 0,1 mg; máx. 0,5 mg por dose); organofosforados 0,05 mg/kg.",
+  "gr": "Utilizável em emergência.",
+  "tags": "anticolinergico, antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "hidroxocobalamina",
+  "dci": "Hidroxocobalamina",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Cyanokit",
+  "apres": "pó p/ sol. p/ perf. 5 g",
+  "ind": "Intoxicação por cianeto (confirmada ou suspeita), incluindo inalação de fumos de incêndio com acidose láctica, alteração da consciência ou instabilidade.",
+  "ea": "Coloração vermelha da pele, mucosas e urina (dias a semanas); hipertensão transitória; interferência com análises colorimétricas e com a deteção de fugas na hemodiálise.",
+  "ci": "Nenhuma em situação de risco vital.",
+  "prec": "Colher amostras antes da administração (interferência laboratorial). Via separada de outros fármacos.",
+  "intx": "Incompatível na mesma linha com diazepam, dobutamina, dopamina, tiossulfato de sódio e outros.",
+  "int": [],
+  "pos": "5 g IV em 15 min; 2.ª dose de 5 g em 15 min a 2 h conforme gravidade (máx. 10 g).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "70 mg/kg (máx. 5 g).",
+  "gr": "Utilizável (risco vital).",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "emulsao-lipidica",
+  "dci": "Emulsão lipídica 20%",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Intralipid 20%; SMOFlipid (uso off-label como antídoto)",
+  "apres": "emulsão p/ perf. 20%",
+  "ind": "Toxicidade sistémica por anestésicos locais (convulsões, arritmias, paragem); off-label: intoxicações graves por fármacos lipossolúveis refratárias (bupivacaína, verapamilo, tricíclicos), após consulta especializada.",
+  "ea": "Pancreatite, interferência laboratorial (lipemia), síndrome de dificuldade respiratória aguda, sobrecarga de volume.",
+  "ci": "Hipersensibilidade a soja ou ovo (relativa em emergência).",
+  "prec": "Continuar suporte avançado de vida; paragem por anestésico local pode exigir reanimação prolongada.",
+  "intx": "Pode reduzir efeito de fármacos lipossolúveis administrados em simultâneo.",
+  "int": [],
+  "pos": "Bólus 1,5 mL/kg IV em 1 min, depois perfusão 0,25 mL/kg/min; repetir bólus até 2 vezes cada 5 min se instabilidade; dobrar perfusão para 0,5 mL/kg/min; máx. cumulativo 12 mL/kg.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Mesma dose por kg.",
+  "gr": "Utilizável (risco vital).",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "sugamadex",
+  "dci": "Sugamadex",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Bridion; genéricos",
+  "apres": "sol. inj. 100 mg/mL",
+  "ind": "Reversão do bloqueio neuromuscular induzido por rocurónio ou vecurónio (incluindo reversão imediata em \"não intubo, não oxigeno\").",
+  "ea": "Bradicardia, hipotensão, náuseas, tosse; anafilaxia (rara); recurarização.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Reduz eficácia dos contracetivos hormonais (equivale a esquecer uma toma: usar método adicional durante 7 dias). Prolonga ligeiramente aPTT/INR.",
+  "intx": "Contracetivos hormonais (↓ eficácia); toremifeno e ácido fusídico (deslocação do rocurónio).",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↓ eficácia contracetiva (7 dias de proteção adicional)",
+    2
+   ],
+   [
+    "rocuronio",
+    "reversão do bloqueio",
+    2
+   ]
+  ],
+  "pos": "Bloqueio moderado: 2 mg/kg IV. Profundo: 4 mg/kg. Reversão imediata após 1,2 mg/kg de rocurónio: 16 mg/kg.",
+  "ir": "ClCr <30: não recomendado.",
+  "ih": "Precaução.",
+  "ped": "2–17 anos: 2 mg/kg (rotina).",
+  "gr": "Utilizável.",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "protamina",
+  "dci": "Sulfato de protamina",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Protamina (vários)",
+  "apres": "sol. inj. 10 mg/mL",
+  "ind": "Reversão da heparina não fracionada (sobredosagem, hemorragia, pós-circulação extracorporal); reversão parcial das heparinas de baixo peso molecular.",
+  "ea": "Hipotensão, bradicardia, anafilaxia, hipertensão pulmonar (administração rápida); efeito anticoagulante em excesso.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Administrar lentamente (≤5 mg/min). Risco aumentado de reação em diabéticos com insulina NPH, alérgicos ao peixe, vasectomizados.",
+  "intx": "Heparinas (neutralização).",
+  "int": [
+   [
+    "heparina",
+    "neutralização",
+    2
+   ]
+  ],
+  "pos": "Heparina não fracionada: 1 mg por 100 UI de heparina administradas nas últimas 2–3 h (máx. 50 mg).\nEnoxaparina (<8 h): 1 mg por 1 mg de enoxaparina; repetir 0,5 mg/mg se persistir hemorragia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Igual ao adulto por dose de heparina.",
+  "gr": "Utilizável.",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "desferroxamina",
+  "dci": "Desferroxamina",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Desferal",
+  "apres": "pó p/ sol. inj. 500 mg",
+  "ind": "Intoxicação aguda grave por ferro; sobrecarga crónica de ferro (transfusões); sobrecarga de alumínio na DRC.",
+  "ea": "Hipotensão (perfusão rápida), urina cor de vinho; lesão renal; síndrome de dificuldade respiratória (perfusões prolongadas >24 h); infeções por Yersinia e mucormicose; toxicidade ocular e auditiva (uso crónico).",
+  "ci": "Hipersensibilidade (relativa em intoxicação grave).",
+  "prec": "Na intoxicação aguda, não exceder 24 h de perfusão sem reavaliação. Contactar CIAV.",
+  "intx": "Vitamina C (cardiotoxicidade em sobrecarga de ferro); proclorperazina (perda de consciência).",
+  "int": [],
+  "pos": "Intoxicação aguda: 15 mg/kg/h IV (máx. 80 mg/kg/24 h), reduzir após 4–6 h.\nSobrecarga crónica: 20–60 mg/kg/dia SC em 8–12 h, 5–7 dias/semana.",
+  "ir": "Precaução (o complexo ferrioxamina é eliminado pelo rim; dialisável).",
+  "ih": "Sem ajuste.",
+  "ped": "Igual ao adulto por kg.",
+  "gr": "Utilizável em intoxicação grave.",
+  "tags": "antidoto, quelante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "anticorpos-antidigoxina",
+  "dci": "Fragmentos Fab antidigoxina",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "DigiFab (importação/hospitalar)",
+  "apres": "pó p/ sol. inj. 40 mg (liga ~0,5 mg de digoxina)",
+  "ind": "Intoxicação digitálica com risco de vida: arritmias ventriculares, bradicardia ou bloqueio sintomáticos refratários, hipercaliemia >5–6 mmol/L, ingestão aguda maciça.",
+  "ea": "Hipocaliemia, agravamento de IC, aumento da resposta ventricular na FA (perda do efeito digitálico); reações alérgicas.",
+  "ci": "Hipersensibilidade a proteínas ovinas (relativa).",
+  "prec": "Após administração, os doseamentos de digoxina total deixam de ser interpretáveis. Vigiar potássio.",
+  "intx": "Neutraliza digoxina e metildigoxina.",
+  "int": [
+   [
+    "digoxina",
+    "neutralização",
+    2
+   ],
+   [
+    "metildigoxina",
+    "neutralização",
+    2
+   ]
+  ],
+  "pos": "Dose por quantidade ingerida (n.º de frascos = mg de digoxina absorvida × 2) ou por nível (frascos = [digoxina ng/mL × peso kg] / 100). Empírico: agudo 10 frascos; crónico 1–2 frascos (até 3–6).",
+  "ir": "Eliminação prolongada; vigiar rebound.",
+  "ih": "Sem ajuste.",
+  "ped": "Dose por cálculo.",
+  "gr": "Utilizável em risco vital.",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "azul-de-metileno",
+  "dci": "Azul de metileno",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Proveblue",
+  "apres": "sol. inj. 5 mg/mL",
+  "ind": "Metemoglobinemia adquirida sintomática ou com MetHb >20–30%; off-label: choque vasoplégico refratário.",
+  "ea": "Coloração azul da urina e pele, náuseas, dor torácica, cefaleia; hemólise (défice de G6PD); síndrome serotoninérgica (inibidor da MAO).",
+  "ci": "Défice de G6PD (risco de hemólise e ineficácia); metemoglobinemia por nitrito na intoxicação por cianeto; tratamento com serotoninérgicos (relativo).",
+  "prec": "Pode interferir com oximetria de pulso.",
+  "intx": "ISRS, IRSN, clomipramina e outros serotoninérgicos: síndrome serotoninérgica grave.",
+  "int": [
+   [
+    "serotoninergico",
+    "síndrome serotoninérgica",
+    3
+   ]
+  ],
+  "pos": "1–2 mg/kg IV em 5 min; repetir 1 mg/kg após 30–60 min se necessário (máx. 7 mg/kg).",
+  "ir": "Precaução.",
+  "ih": "Sem ajuste.",
+  "ped": ">3 meses: 1–2 mg/kg; ≤3 meses: 0,3–0,5 mg/kg.",
+  "gr": "Evitar (teratogénico intra-amniótico); usar se risco vital.",
+  "tags": "antidoto, imao",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "dantroleno",
+  "dci": "Dantroleno",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Dantrium IV; Agilus",
+  "apres": "pó p/ sol. inj. 20 mg (Dantrium); 120 mg (Agilus)",
+  "ind": "Hipertermia maligna; off-label: síndrome maligno dos neurolépticos, hipertermia grave por fármacos simpaticomiméticos.",
+  "ea": "Fraqueza muscular, flebite, hepatotoxicidade (uso oral prolongado), sonolência.",
+  "ci": "Nenhuma na hipertermia maligna.",
+  "prec": "Reconstituição demorada (Dantrium: 60 mL de água por frasco). Ter stock disponível onde se usam halogenados ou suxametónio.",
+  "intx": "Antagonistas do cálcio IV (verapamilo, diltiazem): hipercaliemia e colapso cardiovascular.",
+  "int": [
+   [
+    "verapamilo",
+    "hipercaliemia, colapso cardiovascular",
+    3
+   ],
+   [
+    "diltiazem",
+    "hipercaliemia, colapso cardiovascular",
+    3
+   ]
+  ],
+  "pos": "Hipertermia maligna: 2,5 mg/kg IV em bólus rápido; repetir 1 mg/kg até controlo (até 10 mg/kg ou mais).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste em agudo.",
+  "ped": "Igual ao adulto por kg.",
+  "gr": "Utilizável em risco vital.",
+  "tags": "antidoto, relaxante-muscular",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

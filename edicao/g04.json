@@ -1,0 +1,759 @@
+[
+ {
+  "id": "sulfato-ferroso",
+  "dci": "Sulfato ferroso",
+  "grupo": 4,
+  "cod": "4.1.1",
+  "marcas": "Ferro-Gradumet; Tardyferon; genéricos",
+  "apres": "comp. LP 325 mg (105 mg de ferro elementar); comp. 80 mg ferro elementar (conforme produto)",
+  "ind": "Anemia ferropénica; prevenção da carência de ferro (gravidez, perdas crónicas).",
+  "ea": "Náuseas, epigastralgia, obstipação ou diarreia, fezes escuras; manchas nos dentes (formas líquidas).",
+  "ci": "Hemocromatose e outras sobrecargas de ferro; anemias não ferropénicas (hemolíticas, sideroblásticas); transfusões repetidas.",
+  "prec": "Doses diárias únicas ou em dias alternados melhoram absorção e tolerância (hepcidina). Vitamina C aumenta absorção. Continuar 3 meses após normalizar hemoglobina para repor reservas.",
+  "intx": "Reduz absorção de levotiroxina, quinolonas, tetraciclinas, bifosfonatos, levodopa, metildopa (separar ≥2 h). IBP, antiácidos e cálcio reduzem a absorção do ferro.",
+  "int": [
+   [
+    "levotiroxina",
+    "↓ absorção de levotiroxina (separar 4 h)",
+    2
+   ],
+   [
+    "quinolona",
+    "↓ absorção da quinolona",
+    2
+   ],
+   [
+    "tetraciclina",
+    "↓ absorção de ambos",
+    2
+   ],
+   [
+    "ibp",
+    "↓ absorção do ferro",
+    1
+   ],
+   [
+    "levodopa",
+    "↓ absorção de levodopa",
+    1
+   ]
+  ],
+  "pos": "60–120 mg de ferro elementar 1×/dia (ou em dias alternados), em jejum ou entre refeições se tolerado.",
+  "ir": "Sem ajuste; na DRC com défice preferir via IV se ineficaz.",
+  "ih": "Sem ajuste.",
+  "ped": "3–6 mg/kg/dia de ferro elementar.",
+  "gr": "Indicado na anemia ferropénica da gravidez.",
+  "tags": "ferro, catioes",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "carboximaltose-ferrica",
+  "dci": "Carboximaltose férrica",
+  "grupo": 4,
+  "cod": "4.1.1",
+  "marcas": "Ferinject",
+  "apres": "sol. inj./perf. 50 mg/mL de ferro",
+  "ind": "Carência de ferro quando o ferro oral é ineficaz, não tolerado ou é necessária reposição rápida; carência de ferro na insuficiência cardíaca com FE reduzida.",
+  "ea": "Hipofosfatemia (frequente, por vezes grave e prolongada, com osteomalacia), cefaleia, náuseas, rubor, reações no local (pigmentação acastanhada por extravasão); reações de hipersensibilidade incluindo anafilaxia.",
+  "ci": "Anemia não ferropénica; sobrecarga de ferro; hipersensibilidade a outros ferros parentéricos; 1.º trimestre da gravidez.",
+  "prec": "Administrar com meios de reanimação e vigiar ≥30 min. Calcular défice de ferro (Ganzoni ou tabela). Vigiar fósforo em tratamentos repetidos.",
+  "intx": "Reduz absorção do ferro oral (não associar).",
+  "int": [
+   [
+    "ferro",
+    "↓ absorção do ferro oral (não associar)",
+    1
+   ]
+  ],
+  "pos": "Dose por défice: habitualmente 1000 mg (ou 15–20 mg/kg) em perfusão ≥15 min; dose única máx. 1000 mg (20 mg/kg); repetir após 7 dias se necessário. Bólus IV até 1000 mg conforme RCM.",
+  "ir": "Sem ajuste; dados limitados >200 mg em bólus na DRC em diálise.",
+  "ih": "Precaução (risco de sobrecarga).",
+  "ped": "≥1 ano: 15 mg/kg (máx. 750 mg) por dose.",
+  "gr": "Contraindicado no 1.º trimestre; 2.º e 3.º trimestres se benefício justificar.",
+  "tags": "ferro",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ferro-sacarose",
+  "dci": "Complexo de hidróxido férrico-sacarose",
+  "grupo": 4,
+  "cod": "4.1.1",
+  "marcas": "Venofer; genéricos",
+  "apres": "sol. inj./perf. 20 mg/mL de ferro",
+  "ind": "Carência de ferro quando o ferro oral é ineficaz, não tolerado ou contraindicado (incluindo DRC em diálise com eritropoietina).",
+  "ea": "Disgeusia, hipotensão, náuseas, cefaleia, reações no local; hipersensibilidade (rara).",
+  "ci": "Anemia não ferropénica; sobrecarga de ferro; 1.º trimestre da gravidez.",
+  "prec": "Vigiar ≥30 min após cada administração. Dose máxima por administração limitada (200 mg em injeção; 500 mg em perfusão, conforme RCM).",
+  "intx": "Ferro oral (não associar).",
+  "int": [
+   [
+    "ferro",
+    "↓ absorção do ferro oral",
+    1
+   ]
+  ],
+  "pos": "100–200 mg IV, 1–3×/semana, até completar o défice calculado (máx. 7 mg/kg ou 500 mg por perfusão).",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "3 mg/kg/administração (máx. 200 mg).",
+  "gr": "Evitar no 1.º trimestre.",
+  "tags": "ferro",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acido-folico",
+  "dci": "Ácido fólico",
+  "grupo": 4,
+  "cod": "4.1.2",
+  "marcas": "Folicil; Acfol; genéricos",
+  "apres": "comp. 0,4, 5 mg",
+  "ind": "Anemia megaloblástica por défice de folato; prevenção de defeitos do tubo neural (pré-conceção e 1.º trimestre); anemias hemolíticas crónicas; doentes sob metotrexato (redução de toxicidade).",
+  "ea": "Raros: sintomas GI, reações de hipersensibilidade.",
+  "ci": "Anemia megaloblástica não diagnosticada (pode corrigir a anemia e mascarar défice de B12, permitindo progressão neurológica).",
+  "prec": "Excluir défice de vitamina B12 antes de tratar anemia megaloblástica.",
+  "intx": "Pode reduzir níveis de fenitoína e fenobarbital. Metotrexato, trimetoprim e antiepiléticos causam défice de folato.",
+  "int": [
+   [
+    "fenitoina",
+    "↓ níveis de fenitoína",
+    1
+   ]
+  ],
+  "pos": "Prevenção de DTN: 0,4 mg/dia desde ≥1 mês antes da conceção até às 12 semanas (5 mg/dia se alto risco: DTN prévio, antiepiléticos, diabetes, obesidade).\nAnemia megaloblástica: 5 mg/dia durante 4 meses.\nCom metotrexato: 5 mg 1×/semana (24–48 h após o metotrexato).",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Anemia: 1–5 mg/dia conforme idade.",
+  "gr": "Recomendado (ver posologia).",
+  "tags": "vitamina, antianemico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "cianocobalamina",
+  "dci": "Cianocobalamina",
+  "grupo": 4,
+  "cod": "4.1.2",
+  "marcas": "Vitamina B12 (vários); Docemine (confirmar)",
+  "apres": "sol. inj. 1 mg/mL; comp. 1 mg",
+  "ind": "Défice de vitamina B12 (anemia perniciosa, pós-gastrectomia, má absorção, dieta vegana, metformina prolongada); neuropatia por défice de B12.",
+  "ea": "Raros: dor no local, reações de hipersensibilidade, hipocaliemia no início do tratamento da anemia megaloblástica grave.",
+  "ci": "Hipersensibilidade (incluindo ao cobalto).",
+  "prec": "Vigiar potássio nos primeiros dias de tratamento de anemia grave. Na anemia perniciosa o tratamento é vitalício; a via oral em dose alta (1–2 mg/dia) é alternativa eficaz.",
+  "intx": "Metformina, IBP e colquicina reduzem a absorção (défice a longo prazo).",
+  "int": [
+   [
+    "metformina",
+    "↓ absorção de B12 a longo prazo",
+    1
+   ]
+  ],
+  "pos": "IM (défice com sintomas neurológicos): 1 mg em dias alternados até melhoria, depois 1 mg cada 2 meses. Sem sintomas neurológicos: 1 mg 3×/semana durante 2 semanas, depois cada 1–3 meses.\nOral: 1–2 mg/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Dose ajustada (uso especializado).",
+  "gr": "Usar se défice.",
+  "tags": "vitamina, antianemico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "epoetina-alfa",
+  "dci": "Epoetina alfa",
+  "grupo": 4,
+  "cod": "4.2",
+  "marcas": "Eprex; Binocrit; Retacrit",
+  "apres": "sol. inj. seringas pré-cheias 1000–40 000 UI",
+  "ind": "Anemia da doença renal crónica; anemia por quimioterapia em tumores não mieloides; programas de pré-doação autóloga; anemia em síndromes mielodisplásicos de baixo risco.",
+  "ea": "Hipertensão, cefaleia, sintomas gripais, trombose (incluindo do acesso vascular), AVC; aplasia eritrocitária pura (anticorpos, rara); possível progressão tumoral.",
+  "ci": "Aplasia eritrocitária pura após eritropoietina; hipertensão não controlada; impossibilidade de tromboprofilaxia em cirurgia eletiva.",
+  "prec": "Alvo de Hb 10–12 g/dL (não exceder 12; subidas >2 g/dL em 4 semanas). Repor ferro (ferritina >100–200 ng/mL). Vigiar PA.",
+  "intx": "Ciclosporina (níveis podem alterar-se com o hematócrito).",
+  "int": [
+   [
+    "ciclosporina",
+    "variação dos níveis de ciclosporina",
+    1
+   ]
+  ],
+  "pos": "DRC: 50 UI/kg 3×/semana IV ou SC (ou 75–150 UI/kg/semana), ajustar pela Hb.\nQuimioterapia: 150 UI/kg SC 3×/semana ou 450 UI/kg 1×/semana.",
+  "ir": "Indicação principal; sem ajuste específico.",
+  "ih": "Precaução.",
+  "ped": "DRC: dose por peso (uso especializado).",
+  "gr": "Usar só se necessário.",
+  "tags": "eritropoietico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "darbepoetina-alfa",
+  "dci": "Darbepoetina alfa",
+  "grupo": 4,
+  "cod": "4.2",
+  "marcas": "Aranesp",
+  "apres": "sol. inj. seringas/canetas 10–500 µg",
+  "ind": "Anemia da doença renal crónica; anemia por quimioterapia em tumores não mieloides.",
+  "ea": "Hipertensão, trombose, AVC, reações no local, aplasia eritrocitária pura (rara).",
+  "ci": "Hipertensão não controlada.",
+  "prec": "Como epoetina: Hb alvo 10–12 g/dL; ferro adequado; vigiar PA.",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "DRC: 0,45 µg/kg 1×/semana ou 0,75 µg/kg cada 2 semanas SC/IV; manutenção cada 2–4 semanas.\nQuimioterapia: 500 µg SC cada 3 semanas (ou 2,25 µg/kg/semana).",
+  "ir": "Indicação principal.",
+  "ih": "Precaução.",
+  "ped": "≥1 ano: dose por peso.",
+  "gr": "Usar só se necessário.",
+  "tags": "eritropoietico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "filgrastim",
+  "dci": "Filgrastim",
+  "grupo": 4,
+  "cod": "4.2",
+  "marcas": "Neupogen; Zarzio; Nivestim; Accofil",
+  "apres": "sol. inj. 30 MU (300 µg), 48 MU (480 µg)",
+  "ind": "Neutropenia induzida por quimioterapia (profilaxia e redução da duração); mobilização de células progenitoras; neutropenia congénita grave; neutropenia na infeção VIH avançada.",
+  "ea": "Dor óssea e muscular (frequente), cefaleia, febre; esplenomegalia e rutura esplénica (rara); síndrome de extravasamento capilar; síndrome de dificuldade respiratória aguda.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Não administrar nas 24 h antes ou após quimioterapia. Investigar dor no hipocôndrio esquerdo ou ombro.",
+  "intx": "Sem interações relevantes (evitar na janela da quimioterapia).",
+  "int": [],
+  "pos": "5 µg/kg/dia SC, iniciando ≥24 h após a quimioterapia, até recuperação dos neutrófilos.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "5 µg/kg/dia.",
+  "gr": "Usar só se necessário.",
+  "tags": "fator-crescimento-hematopoietico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "heparina-sodica",
+  "dci": "Heparina sódica",
+  "grupo": 4,
+  "cod": "4.3.1.1",
+  "marcas": "Heparina Braun; genéricos",
+  "apres": "sol. inj. 5000 UI/mL; 25 000 UI/5 mL",
+  "ind": "Tratamento e profilaxia de tromboembolismo venoso; síndrome coronária aguda; anticoagulação em circulação extracorporal e hemodiálise; situações com necessidade de anticoagulação rapidamente reversível (alto risco hemorrágico, IR grave).",
+  "ea": "Hemorragia; trombocitopenia induzida pela heparina (TIH, tipo II, 5–14 dias após início); hipercaliemia (hipoaldosteronismo); osteoporose (uso prolongado); elevação de transaminases.",
+  "ci": "Hemorragia ativa grave; antecedentes de TIH; endocardite bacteriana; hemorragia intracraniana recente; anestesia neuroaxial com dose terapêutica.",
+  "prec": "Vigiar aPTT (alvo 1,5–2,5× controlo) ou anti-Xa, e plaquetas (dia 0 e depois a cada 2–3 dias entre os dias 4 e 14). Reversível com protamina (1 mg por 100 UI administradas nas últimas 2–3 h).",
+  "intx": "Outros anticoagulantes, antiagregantes, AINE: hemorragia. IECA, ARA, poupadores de K⁺: hipercaliemia.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "k-poupador",
+    "hipercaliemia",
+    1
+   ]
+  ],
+  "pos": "TEV tratamento IV: bólus 80 UI/kg, perfusão 18 UI/kg/h, ajustar por aPTT/anti-Xa.\nSCA: bólus 60 UI/kg (máx. 4000–5000 UI), perfusão 12 UI/kg/h (máx. 1000 UI/h).\nProfilaxia SC: 5000 UI cada 8–12 h.",
+  "ir": "Sem ajuste (opção preferível na IR grave); ajustar pelo aPTT.",
+  "ih": "Precaução.",
+  "ped": "Bólus 75 UI/kg, perfusão 20–28 UI/kg/h conforme idade.",
+  "gr": "Não atravessa a placenta; utilizável.",
+  "tags": "anticoagulante, heparina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tinzaparina",
+  "dci": "Tinzaparina sódica",
+  "grupo": 4,
+  "cod": "4.3.1.1",
+  "marcas": "Innohep",
+  "apres": "sol. inj. seringas pré-cheias 2500–18 000 UI anti-Xa",
+  "ind": "Profilaxia e tratamento de TEV, incluindo TEV associado a cancro; anticoagulação em hemodiálise.",
+  "ea": "Hemorragia, hematoma no local, trombocitopenia (TIH rara), elevação de transaminases, hipercaliemia.",
+  "ci": "Hemorragia ativa; antecedentes de TIH; endocardite séptica; anestesia neuroaxial em dose terapêutica nas 24 h anteriores.",
+  "prec": "Menor acumulação na IR do que outras HBPM (até ClCr 20 sem ajuste habitual). Anestesia neuroaxial: respeitar intervalos.",
+  "intx": "Anticoagulantes, antiagregantes, AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "Tratamento: 175 UI/kg SC 1×/dia.\nProfilaxia: 3500 UI (risco moderado) ou 4500 UI (alto risco) SC 1×/dia.",
+  "ir": "ClCr ≥20: sem ajuste; <20: precaução, considerar anti-Xa.",
+  "ih": "Precaução.",
+  "ped": "Uso especializado.",
+  "gr": "Utilizável na gravidez.",
+  "tags": "anticoagulante, heparina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fondaparinux",
+  "dci": "Fondaparinux sódico",
+  "grupo": 4,
+  "cod": "4.3.1.1",
+  "marcas": "Arixtra",
+  "apres": "sol. inj. seringas pré-cheias 2,5, 5, 7,5, 10 mg",
+  "ind": "Profilaxia de TEV (cirurgia ortopédica e abdominal, doentes médicos); tratamento de TVP e TEP; trombose venosa superficial; síndrome coronária aguda sem supradesnivelamento ST.",
+  "ea": "Hemorragia, anemia, trombocitopenia (sem TIH relevante), elevação de transaminases.",
+  "ci": "Hemorragia ativa; endocardite bacteriana aguda; ClCr <20 (profilaxia) ou <30 (tratamento).",
+  "prec": "Eliminação renal exclusiva. Sem antídoto específico. Útil em antecedentes de TIH (off-label).",
+  "intx": "Anticoagulantes, antiagregantes, AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "Profilaxia: 2,5 mg SC 1×/dia (iniciar 6 h após cirurgia).\nTrombose venosa superficial: 2,5 mg/dia 30–45 dias.\nTratamento TEV: <50 kg 5 mg; 50–100 kg 7,5 mg; >100 kg 10 mg SC 1×/dia.",
+  "ir": "Profilaxia: ClCr 20–50: 1,5 mg/dia; <20: contraindicado. Tratamento: ClCr 30–50: precaução (>100 kg: 7,5 mg após dose inicial); <30: contraindicado.",
+  "ih": "Precaução.",
+  "ped": "Não recomendado.",
+  "gr": "Usar só se necessário.",
+  "tags": "anticoagulante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acenocumarol",
+  "dci": "Acenocumarol",
+  "grupo": 4,
+  "cod": "4.3.1.2",
+  "marcas": "Sintrom",
+  "apres": "comp. 1, 4 mg",
+  "ind": "Prevenção e tratamento de tromboembolismo (FA, próteses valvulares mecânicas, TEV).",
+  "ea": "Hemorragia; necrose cutânea (rara, défice de proteína C); alopecia; reações de hipersensibilidade.",
+  "ci": "Hemorragia ativa ou diátese hemorrágica; gravidez (1.º trimestre e final); HTA grave não controlada; endocardite; cirurgia recente do SNC ou ocular.",
+  "prec": "Semivida curta (mais instável que varfarina). INR alvo 2–3 (2,5–3,5 em algumas próteses mecânicas). Vigiar INR com qualquer novo fármaco.",
+  "intx": "Muito numerosas (como varfarina): antibióticos (macrólidos, quinolonas, cotrimoxazol, metronidazol), azóis, amiodarona aumentam INR; rifampicina, carbamazepina reduzem. AINE e antiagregantes aumentam hemorragia.",
+  "int": [
+   [
+    "macrolido",
+    "↑ INR",
+    2
+   ],
+   [
+    "quinolona",
+    "↑ INR",
+    2
+   ],
+   [
+    "amiodarona",
+    "↑ INR (reduzir dose)",
+    3
+   ],
+   [
+    "fluconazol",
+    "↑ INR",
+    3
+   ],
+   [
+    "indutor-forte",
+    "↓ INR",
+    3
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "Iniciar 2–4 mg/dia (1–2 mg em idosos), ajustar pelo INR; manutenção habitual 1–8 mg/dia.",
+  "ir": "Precaução (maior sensibilidade); contraindicado em IR grave (conforme RCM).",
+  "ih": "Contraindicado em IH grave.",
+  "ped": "Uso especializado.",
+  "gr": "Teratogénico (embriopatia cumarínica); substituir por HBPM.",
+  "tags": "anticoagulante, avk, varfarina",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "dabigatrano",
+  "dci": "Dabigatrano etexilato",
+  "grupo": 4,
+  "cod": "4.3.1.2",
+  "marcas": "Pradaxa; genéricos",
+  "apres": "cáps. 75, 110, 150 mg",
+  "ind": "Prevenção de AVC e embolia sistémica na FA não valvular; tratamento e prevenção de recorrência de TVP/TEP; profilaxia de TEV após artroplastia da anca ou joelho.",
+  "ea": "Hemorragia (GI mais frequente que com varfarina), dispepsia, dor abdominal.",
+  "ci": "ClCr <30; hemorragia ativa; próteses valvulares mecânicas; IH grave; inibidores potentes da gp-P (cetoconazol sistémico, ciclosporina, itraconazol, dronedarona).",
+  "prec": "Cápsulas não devem ser abertas. Antídoto: idarucizumab. Avaliar função renal antes e pelo menos anualmente (mais se ClCr <60 ou >75 anos).",
+  "intx": "Inibidores da gp-P (verapamilo, amiodarona, claritromicina, ticagrelor) aumentam níveis; indutores (rifampicina, carbamazepina, hipericão) reduzem. Antiagregantes, AINE e ISRS aumentam hemorragia.",
+  "int": [
+   [
+    "verapamilo",
+    "↑ níveis (dose 110 mg 2×/dia)",
+    2
+   ],
+   [
+    "amiodarona",
+    "↑ níveis",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis (evitar)",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "isrs",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "FA: 150 mg 2×/dia (110 mg 2×/dia se ≥80 anos ou com verapamilo; considerar se 75–80 anos, ClCr 30–50, gastrite/esofagite ou risco hemorrágico).\nTEV: 150 mg 2×/dia após ≥5 dias de anticoagulante parentérico.",
+  "ir": "ClCr 30–50: 150 mg 2×/dia ou 110 mg 2×/dia se alto risco hemorrágico; <30: contraindicado.",
+  "ih": "Contraindicado se IH com impacto na sobrevida ou transaminases >2× LSN.",
+  "ped": "Formulações pediátricas para TEV (uso especializado).",
+  "gr": "Contraindicado.",
+  "tags": "anticoagulante, doac",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "edoxabano",
+  "dci": "Edoxabano",
+  "grupo": 4,
+  "cod": "4.3.1.2",
+  "marcas": "Lixiana; Roteas",
+  "apres": "comp. 15, 30, 60 mg",
+  "ind": "Prevenção de AVC e embolia sistémica na FA não valvular; tratamento e prevenção de recorrência de TVP/TEP.",
+  "ea": "Hemorragia (epistaxe, GI, urogenital), anemia, exantema, elevação de transaminases.",
+  "ci": "Hemorragia ativa; doença hepática com coagulopatia; HTA grave não controlada; próteses valvulares mecânicas; gravidez e aleitamento.",
+  "prec": "Na FA, eficácia reduzida com ClCr >95 mL/min (usar só após avaliação). Antídoto específico: andexanet alfa (aprovado para inibidores do Xa, conforme RCM) ou concentrado de complexo protrombínico.",
+  "intx": "Ciclosporina, dronedarona, eritromicina, cetoconazol (reduzir para 30 mg); indutores (evitar); antiagregantes, AINE, ISRS.",
+  "int": [
+   [
+    "ciclosporina",
+    "↑ níveis (30 mg/dia)",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ níveis (evitar)",
+    2
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "isrs",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "60 mg 1×/dia. 30 mg 1×/dia se ClCr 15–50, peso ≤60 kg ou inibidores da gp-P (ciclosporina, dronedarona, eritromicina, cetoconazol).\nTEV: após ≥5 dias de anticoagulante parentérico.",
+  "ir": "ClCr 15–50: 30 mg/dia; <15: não recomendado.",
+  "ih": "Ligeira/moderada: sem ajuste; grave: não recomendado.",
+  "ped": "Não estabelecido.",
+  "gr": "Contraindicado.",
+  "tags": "anticoagulante, doac",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ticagrelor",
+  "dci": "Ticagrelor",
+  "grupo": 4,
+  "cod": "4.3.1.4",
+  "marcas": "Brilique",
+  "apres": "comp. 60, 90 mg",
+  "ind": "Síndrome coronária aguda (com AAS); doentes com antecedentes de EAM ≥1 ano e alto risco aterotrombótico (60 mg).",
+  "ea": "Dispneia (frequente, geralmente ligeira e transitória), hemorragia, hiperuricemia, bradiarritmias (pausas ventriculares), tonturas.",
+  "ci": "Hemorragia patológica ativa; antecedentes de hemorragia intracraniana; IH grave; inibidores potentes do CYP3A4.",
+  "prec": "AAS associado não deve exceder 100 mg/dia (reduz eficácia). Suspender 5 dias antes de cirurgia. Precaução em asma/DPOC e bradicardia.",
+  "intx": "Inibidores potentes do CYP3A4 (contraindicados); indutores (evitar); sinvastatina/lovastatina >40 mg; digoxina (↑ níveis); anticoagulantes, AINE.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis (contraindicado)",
+    3
+   ],
+   [
+    "indutor-forte",
+    "↓ eficácia",
+    2
+   ],
+   [
+    "sinvastatina",
+    "↑ níveis (máx. 40 mg)",
+    2
+   ],
+   [
+    "digoxina",
+    "↑ níveis de digoxina",
+    1
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "SCA: carga 180 mg, depois 90 mg 2×/dia durante 12 meses (com AAS 75–100 mg).\nPós-EAM >1 ano: 60 mg 2×/dia.",
+  "ir": "Sem ajuste; não recomendado em diálise.",
+  "ih": "Moderada: precaução; grave: contraindicado.",
+  "ped": "Não estabelecido.",
+  "gr": "Não recomendado.",
+  "tags": "antiagregante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "prasugrel",
+  "dci": "Prasugrel",
+  "grupo": 4,
+  "cod": "4.3.1.4",
+  "marcas": "Efient; genéricos",
+  "apres": "comp. 5, 10 mg",
+  "ind": "Síndrome coronária aguda submetida a intervenção coronária percutânea (com AAS).",
+  "ea": "Hemorragia, anemia, hematomas, epistaxe, exantema.",
+  "ci": "Hemorragia patológica ativa; antecedentes de AVC ou AIT; IH grave.",
+  "prec": "≥75 anos: geralmente não recomendado (se usado, 5 mg). <60 kg: 5 mg. Suspender ≥7 dias antes de cirurgia.",
+  "intx": "Anticoagulantes, AINE (hemorragia).",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "aine",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "Carga 60 mg, depois 10 mg 1×/dia (5 mg se <60 kg ou ≥75 anos) durante até 12 meses.",
+  "ir": "Sem ajuste; experiência limitada em IR terminal.",
+  "ih": "Contraindicado em IH grave.",
+  "ped": "Não recomendado.",
+  "gr": "Usar só se necessário.",
+  "tags": "antiagregante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "alteplase",
+  "dci": "Alteplase",
+  "grupo": 4,
+  "cod": "4.3.2",
+  "marcas": "Actilyse",
+  "apres": "pó e solvente p/ sol. inj. 10, 20, 50 mg",
+  "ind": "AVC isquémico agudo (até 4,5 h, ou mais tempo em casos selecionados com imagem); tromboembolismo pulmonar maciço com instabilidade hemodinâmica; EAM com supradesnivelamento ST (quando a angioplastia não é atempada); desobstrução de cateteres (formulação 2 mg).",
+  "ea": "Hemorragia (incluindo intracraniana), angioedema orolingual (sobretudo com IECA), reações de reperfusão, embolia de colesterol.",
+  "ci": "AVC: hemorragia intracraniana, PA >185/110 mmHg não controlada, cirurgia major ou traumatismo craniano recentes, coagulopatia (INR >1,7, plaquetas <100 000), glicemia <50 ou >400 mg/dL, entre outras (ver RCM e protocolo institucional).",
+  "prec": "Seguir protocolo da Via Verde. Vigiar PA (<180/105 nas 24 h seguintes) e estado neurológico. Evitar antitrombóticos nas 24 h seguintes (AVC).",
+  "intx": "Anticoagulantes e antiagregantes (hemorragia); IECA (angioedema).",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca",
+    "angioedema",
+    2
+   ]
+  ],
+  "pos": "AVC: 0,9 mg/kg (máx. 90 mg): 10% em bólus em 1 min e o restante em 60 min.\nTEP: 10 mg bólus + 90 mg em 2 h (ou 0,6 mg/kg em 15 min, máx. 50 mg, em paragem).\nEAM: 15 mg bólus + 0,75 mg/kg em 30 min (máx. 50) + 0,5 mg/kg em 60 min (máx. 35).",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução (coagulopatia).",
+  "ped": "Uso especializado.",
+  "gr": "Usar apenas se benefício vital.",
+  "tags": "fibrinolitico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "tenecteplase",
+  "dci": "Tenecteplase",
+  "grupo": 4,
+  "cod": "4.3.2",
+  "marcas": "Metalyse",
+  "apres": "pó p/ sol. inj. 25 mg (5000 U), 50 mg (10 000 U)",
+  "ind": "EAM com supradesnivelamento ST quando a ICP primária não é possível em tempo útil; AVC isquémico agudo (0,25 mg/kg, conforme RCM e protocolo).",
+  "ea": "Hemorragia (intracraniana, GI, local de punção), arritmias de reperfusão, hipotensão.",
+  "ci": "Hemorragia ativa; AVC hemorrágico prévio; AVC isquémico <6 meses (no contexto de EAM); neoplasia intracraniana; traumatismo ou cirurgia major recentes; HTA grave não controlada; anticoagulação oral.",
+  "prec": "Administrar com AAS e anticoagulante (enoxaparina ou heparina) no EAM. Em ≥75 anos considerar metade da dose (estudos recentes).",
+  "intx": "Anticoagulantes e antiagregantes.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "antiagregante",
+    "↑ risco hemorrágico",
+    3
+   ]
+  ],
+  "pos": "EAM: bólus IV único em 5–10 s por peso: <60 kg 30 mg; 60–69 kg 35 mg; 70–79 kg 40 mg; 80–89 kg 45 mg; ≥90 kg 50 mg.\nAVC: 0,25 mg/kg (máx. 25 mg) bólus.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "Não recomendado.",
+  "gr": "Usar apenas se benefício vital.",
+  "tags": "fibrinolitico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acido-tranexamico",
+  "dci": "Ácido tranexâmico",
+  "grupo": 4,
+  "cod": "4.4.1",
+  "marcas": "Amchafibrin; genéricos",
+  "apres": "comp. 500 mg; sol. inj. 100 mg/mL",
+  "ind": "Hemorragias por hiperfibrinólise; traumatismo com hemorragia (até 3 h); hemorragia pós-parto; menorragia; cirurgia (redução de perdas); epistaxe e hemorragia em doentes anticoagulados ou com coagulopatias (adjuvante); angioedema hereditário (profilaxia).",
+  "ea": "Náuseas, diarreia; perturbações visuais (cromatopsia); convulsões (doses elevadas, sobretudo em cirurgia cardíaca); trombose (rara).",
+  "ci": "Trombose venosa ou arterial ativa; antecedentes de convulsões; coagulação intravascular disseminada (fase fibrinolítica é exceção); IR grave; hemorragia subaracnoideia; administração intratecal.",
+  "prec": "Hematúria do trato superior: risco de obstrução por coágulos. Não usar mais de 3 h após traumatismo (perda de benefício).",
+  "intx": "Contracetivos hormonais e concentrados de complexo protrombínico ou fator VIIa: ↑ risco trombótico.",
+  "int": [
+   [
+    "contracetivo-hormonal",
+    "↑ risco trombótico",
+    2
+   ]
+  ],
+  "pos": "Trauma: 1 g IV em 10 min nas primeiras 3 h, seguido de 1 g em 8 h.\nHemorragia pós-parto: 1 g IV, repetir 1 g após 30 min se persistir.\nMenorragia: 1 g 3×/dia oral durante até 4 dias.\nEpistaxe: tópico (500 mg em compressa) ou 1 g oral/IV.",
+  "ir": "Creatinina 120–250 µmol/L: 10 mg/kg IV 2×/dia; 250–500: 10 mg/kg/dia; >500: 5 mg/kg/dia (ou 10 mg/kg cada 48 h).",
+  "ih": "Sem ajuste.",
+  "ped": "10–15 mg/kg IV (trauma: 15 mg/kg, máx. 1 g).",
+  "gr": "Usado na hemorragia pós-parto.",
+  "tags": "antifibrinolitico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fitomenadiona",
+  "dci": "Fitomenadiona",
+  "grupo": 4,
+  "cod": "4.4.2",
+  "marcas": "Kanakion MM; Konakion pediátrico",
+  "apres": "sol. inj./oral 10 mg/mL; 2 mg/0,2 mL (pediátrico)",
+  "ind": "Hemorragia ou risco hemorrágico por antagonistas da vitamina K (varfarina, acenocumarol); profilaxia e tratamento da doença hemorrágica do recém-nascido; hipoprotrombinemia por défice de vitamina K.",
+  "ea": "Reações anafilactoides com administração IV rápida (raras); dor no local.",
+  "ci": "Hipersensibilidade.",
+  "prec": "IV lenta (≥30 s; diluir para perfusão em 15–30 min). Efeito em 6–12 h (IV) e 24 h (oral). Nas hemorragias graves associar concentrado de complexo protrombínico. Doses altas atrasam reanticoagulação.",
+  "intx": "Antagoniza os antagonistas da vitamina K.",
+  "int": [
+   [
+    "varfarina, acenocumarol",
+    "reversão do efeito anticoagulante",
+    2
+   ]
+  ],
+  "pos": "INR >9 sem hemorragia: 2–5 mg oral.\nINR elevado com hemorragia minor: 1–3 mg IV.\nHemorragia major: 5–10 mg IV lento + CCP.",
+  "ir": "Sem ajuste.",
+  "ih": "Resposta reduzida em IH grave.",
+  "ped": "Recém-nascido: 1 mg IM ao nascer (ou esquema oral). Crianças: 0,3 mg/kg (hemorragia).",
+  "gr": "Usar se necessária.",
+  "tags": "vitamina, antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "complexo-protrombinico",
+  "dci": "Complexo protrombínico humano",
+  "grupo": 4,
+  "cod": "4.4.2",
+  "marcas": "Octaplex; Beriplex",
+  "apres": "pó e solvente p/ sol. inj. 500 UI, 1000 UI (fator IX)",
+  "ind": "Reversão urgente do efeito dos antagonistas da vitamina K em hemorragia grave ou cirurgia urgente; défice congénito de fatores II, VII, IX ou X; off-label: hemorragia grave sob inibidores do fator Xa sem antídoto disponível.",
+  "ea": "Trombose (TEV, EAM, AVC), coagulação intravascular disseminada; reações alérgicas; risco teórico de transmissão de agentes infeciosos.",
+  "ci": "CID; antecedentes de TIH (algumas formulações contêm heparina).",
+  "prec": "Associar sempre vitamina K na reversão de AVK. Medir INR 30 min após.",
+  "intx": "Sem interações relevantes; antagoniza AVK.",
+  "int": [
+   [
+    "varfarina, acenocumarol",
+    "reversão do efeito anticoagulante",
+    2
+   ]
+  ],
+  "pos": "Reversão de AVK conforme INR: INR 2–4: 25 UI/kg; 4–6: 35 UI/kg; >6: 50 UI/kg (máx. 5000 UI). Doses fixas (ex.: 1000–1500 UI) usadas em protocolos.\nInibidores do Xa (off-label): 50 UI/kg.",
+  "ir": "Sem ajuste.",
+  "ih": "Precaução.",
+  "ped": "Uso especializado.",
+  "gr": "Usar só se necessário.",
+  "tags": "hemostatico, antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "idarucizumab",
+  "dci": "Idarucizumab",
+  "grupo": 4,
+  "cod": "4.4.2",
+  "marcas": "Praxbind",
+  "apres": "sol. inj./perf. 2,5 g/50 mL",
+  "ind": "Reversão rápida do dabigatrano em cirurgia ou procedimento urgente, ou hemorragia potencialmente fatal ou não controlada.",
+  "ea": "Raros; hipocaliemia, delírio, obstipação, febre; trombose (pela doença de base ao reverter anticoagulação).",
+  "ci": "Hipersensibilidade.",
+  "prec": "Específico para dabigatrano. Reiniciar anticoagulação quando clinicamente seguro (dabigatrano pode reiniciar-se 24 h depois).",
+  "intx": "Sem interações com outros anticoagulantes.",
+  "int": [
+   [
+    "dabigatrano",
+    "reversão completa e imediata",
+    2
+   ]
+  ],
+  "pos": "5 g IV (2 frascos de 2,5 g consecutivos, cada em perfusão de 5–10 min ou bólus). Segunda dose de 5 g se recorrência de hemorragia com tempos de coagulação prolongados.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não estabelecido.",
+  "gr": "Usar se necessário.",
+  "tags": "antidoto",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

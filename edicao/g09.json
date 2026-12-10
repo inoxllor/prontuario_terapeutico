@@ -1,0 +1,746 @@
+[
+ {
+  "id": "diclofenac",
+  "dci": "Diclofenac",
+  "grupo": 9,
+  "cod": "9.1.2",
+  "marcas": "Voltaren; genéricos; Voltaren Emulgel (tópico)",
+  "apres": "comp. gastrorresistentes 50 mg; comp. LP 75, 100 mg; sol. inj. 75 mg/3 mL; supositórios 100 mg; gel 1%, 2%",
+  "ind": "Dor e inflamação musculoesquelética; artrite reumatoide, artrose, espondilite; cólica renal; dismenorreia; gota aguda; dor pós-operatória.",
+  "ea": "Dispepsia, úlcera e hemorragia GI; elevação das transaminases (mais frequente que com outros AINE); retenção hídrica, hipertensão, lesão renal aguda; risco trombótico cardiovascular semelhante aos coxibes.",
+  "ci": "Insuficiência cardíaca NYHA II–IV, doença coronária, doença arterial periférica e cerebrovascular estabelecidas; úlcera péptica ativa ou hemorragia GI; IH, IR graves; 3.º trimestre da gravidez; asma induzida por AINE.",
+  "prec": "Menor dose eficaz durante o menor tempo. Gastroproteção com IBP em doentes de risco. Vigiar função renal com IECA/ARA/diuréticos.",
+  "intx": "IECA, ARA e diuréticos (\"triple whammy\": lesão renal); anticoagulantes, antiagregantes, ISRS e corticoides (hemorragia GI); lítio e metotrexato (↑ níveis).",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda, ↓ efeito anti-hipertensor",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade do metotrexato",
+    2
+   ],
+   [
+    "isrs",
+    "↑ hemorragia GI",
+    2
+   ],
+   [
+    "corticoide",
+    "↑ úlcera GI",
+    2
+   ]
+  ],
+  "pos": "Oral: 50 mg 2–3×/dia ou LP 75–100 mg 1–2×/dia (máx. 150 mg/dia).\nIM (cólica renal): 75 mg, pode repetir após 12 h; máx. 2 dias.\nTópico: 3–4×/dia.",
+  "ir": "Evitar em IR moderada/grave; contraindicado em IR grave.",
+  "ih": "Contraindicado em IH grave; vigiar transaminases.",
+  "ped": ">1 ano (formulações próprias): 1–3 mg/kg/dia.",
+  "gr": "Evitar; contraindicado a partir das 20 semanas (oligoâmnios) e no 3.º trimestre (encerramento do canal arterial).",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "naproxeno",
+  "dci": "Naproxeno",
+  "grupo": 9,
+  "cod": "9.1.3",
+  "marcas": "Naprosyn; Momendol; genéricos",
+  "apres": "comp. 250, 500 mg; comp. 220 mg (sódico)",
+  "ind": "Dor e inflamação musculoesquelética; artrite, artrose; dismenorreia; gota aguda; enxaqueca (crise).",
+  "ea": "Dispepsia, úlcera e hemorragia GI; retenção hídrica, hipertensão, lesão renal; menor risco cardiovascular entre os AINE não seletivos.",
+  "ci": "Úlcera ativa; IC grave; IR ou IH graves; 3.º trimestre da gravidez; asma induzida por AINE.",
+  "prec": "Como outros AINE. Gastroproteção em doentes de risco.",
+  "intx": "Como outros AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade",
+    2
+   ],
+   [
+    "isrs",
+    "↑ hemorragia GI",
+    2
+   ]
+  ],
+  "pos": "250–500 mg 2×/dia (máx. 1250 mg/dia). Gota: 750 mg, depois 250 mg cada 8 h.",
+  "ir": "Evitar se ClCr <30.",
+  "ih": "Reduzir dose; evitar em IH grave.",
+  "ped": ">5 anos (artrite juvenil): 10 mg/kg/dia em 2 tomas.",
+  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "cetoprofeno",
+  "dci": "Cetoprofeno",
+  "grupo": 9,
+  "cod": "9.1.3",
+  "marcas": "Profenid; Fastum (gel); genéricos",
+  "apres": "cáps. 50, 100 mg; comp. LP 150, 200 mg; sol. inj. 100 mg/2 mL; gel 2,5%",
+  "ind": "Dor e inflamação musculoesquelética; artrite; dor pós-operatória; cólica renal.",
+  "ea": "Como outros AINE; gel: fotossensibilidade e dermatite de contacto fotoalérgica (evitar exposição solar até 2 semanas após).",
+  "ci": "Como outros AINE; gel: antecedentes de fotossensibilidade, exposição solar.",
+  "prec": "Como outros AINE.",
+  "intx": "Como outros AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "50 mg 3×/dia ou LP 150–200 mg 1×/dia (máx. 200 mg/dia). IV/IM: 100 mg 1–2×/dia.",
+  "ir": "Reduzir dose; evitar em IR grave.",
+  "ih": "Reduzir dose; evitar em IH grave.",
+  "ped": "Não recomendado <15 anos.",
+  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "dexcetoprofeno",
+  "dci": "Dexcetoprofeno",
+  "grupo": 9,
+  "cod": "9.1.3",
+  "marcas": "Enantyum; Ketesse",
+  "apres": "comp. 12,5, 25 mg; saquetas 25 mg; sol. inj. 50 mg/2 mL",
+  "ind": "Dor aguda ligeira a moderada (musculoesquelética, dismenorreia, dentária); dor pós-operatória e cólica renal (IV/IM).",
+  "ea": "Como outros AINE.",
+  "ci": "Como outros AINE.",
+  "prec": "Tratamento de curta duração (injetável até 2 dias).",
+  "intx": "Como outros AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "Oral: 25 mg cada 8 h (máx. 75 mg/dia).\nIV/IM: 50 mg cada 8–12 h (máx. 150 mg/dia), até 2 dias.",
+  "ir": "ClCr 60–89: máx. 50 mg/dia oral; <60: contraindicado (injetável) ou evitar.",
+  "ih": "Ligeira/moderada: máx. 50 mg/dia; grave: contraindicado.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "aceclofenac",
+  "dci": "Aceclofenac",
+  "grupo": 9,
+  "cod": "9.1.2",
+  "marcas": "Airtal; genéricos",
+  "apres": "comp. 100 mg; saquetas 100 mg",
+  "ind": "Dor e inflamação na artrose, artrite reumatoide e espondilite anquilosante.",
+  "ea": "Como diclofenac (dispepsia, transaminases, risco cardiovascular).",
+  "ci": "Como diclofenac (incluindo doença cardiovascular estabelecida).",
+  "prec": "Como outros AINE.",
+  "intx": "Como outros AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "100 mg 2×/dia.",
+  "ir": "Evitar em IR moderada/grave.",
+  "ih": "100 mg/dia em IH ligeira; evitar em moderada/grave.",
+  "ped": "Não recomendado.",
+  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "etoricoxib",
+  "dci": "Etoricoxib",
+  "grupo": 9,
+  "cod": "9.1.8",
+  "marcas": "Arcoxia; genéricos",
+  "apres": "comp. 30, 60, 90, 120 mg",
+  "ind": "Artrose; artrite reumatoide; espondilite anquilosante; gota aguda; dor pós-operatória dentária (curto prazo).",
+  "ea": "Menor toxicidade GI; hipertensão (mais que outros), edema, risco trombótico cardiovascular; lesão renal.",
+  "ci": "Hipertensão não controlada (>140/90); IC NYHA II–IV; doença coronária, arterial periférica ou cerebrovascular; ClCr <30; IH grave; úlcera ativa.",
+  "prec": "Vigiar PA (2 semanas após início).",
+  "intx": "Como outros AINE (menor risco hemorrágico com anticoagulantes, mas presente); rifampicina (↓); etinilestradiol (↑).",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ INR e risco hemorrágico",
+    2
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ]
+  ],
+  "pos": "Artrose: 30–60 mg/dia. Artrite reumatoide/espondilite: 60–90 mg/dia. Gota aguda: 120 mg/dia, máx. 8 dias.",
+  "ir": "ClCr ≥30: sem ajuste; <30: contraindicado.",
+  "ih": "Ligeira: máx. 60 mg/dia; moderada: 30 mg/dia; grave: contraindicado.",
+  "ped": "Não recomendado <16 anos.",
+  "gr": "Contraindicado.",
+  "tags": "aine, coxibe",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "celecoxib",
+  "dci": "Celecoxib",
+  "grupo": 9,
+  "cod": "9.1.8",
+  "marcas": "Celebrex; genéricos",
+  "apres": "cáps. 100, 200 mg",
+  "ind": "Artrose; artrite reumatoide; espondilite anquilosante.",
+  "ea": "Menor toxicidade GI; edema, hipertensão, risco trombótico cardiovascular; exantema (sulfonamida).",
+  "ci": "Hipersensibilidade a sulfonamidas; doença cardiovascular estabelecida; IC NYHA II–IV; úlcera ativa; ClCr <30; IH grave.",
+  "prec": "Metabolizado pelo CYP2C9 (fluconazol duplica níveis).",
+  "intx": "Fluconazol (↑ níveis: metade da dose); anticoagulantes; IECA/ARA/diuréticos; lítio.",
+  "int": [
+   [
+    "fluconazol",
+    "↑ níveis de celecoxib (metade da dose)",
+    2
+   ],
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    2
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ]
+  ],
+  "pos": "200 mg/dia em 1–2 tomas (até 400 mg/dia na artrite reumatoide).",
+  "ir": "Contraindicado se ClCr <30.",
+  "ih": "Moderada: metade da dose; grave: contraindicado.",
+  "ped": "Não recomendado.",
+  "gr": "Contraindicado no 3.º trimestre; evitar.",
+  "tags": "aine, coxibe, sulfonamida",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "meloxicam",
+  "dci": "Meloxicam",
+  "grupo": 9,
+  "cod": "9.1.6",
+  "marcas": "Movalis; genéricos",
+  "apres": "comp. 7,5, 15 mg",
+  "ind": "Artrose (agudizações); artrite reumatoide; espondilite anquilosante.",
+  "ea": "Como outros AINE.",
+  "ci": "Como outros AINE; IR grave não dialisada.",
+  "prec": "Como outros AINE.",
+  "intx": "Como outros AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "7,5–15 mg 1×/dia.",
+  "ir": "Hemodiálise: máx. 7,5 mg; IR grave não dialisada: contraindicado.",
+  "ih": "Contraindicado em IH grave.",
+  "ped": "≥16 anos.",
+  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "indometacina",
+  "dci": "Indometacina",
+  "grupo": 9,
+  "cod": "9.1.5",
+  "marcas": "Indocid (confirmar); genéricos",
+  "apres": "cáps. 25 mg; supositórios 100 mg",
+  "ind": "Gota aguda; artrites inflamatórias; cefaleias responsivas à indometacina (hemicrânia paroxística, hemicrânia contínua); pericardite (alternativa).",
+  "ea": "Cefaleia, tonturas, confusão (mais frequentes que com outros AINE); toxicidade GI; lesão renal; hipertensão.",
+  "ci": "Como outros AINE; supositórios: proctite ou hemorragia retal recente.",
+  "prec": "Evitar em idosos (efeitos no SNC).",
+  "intx": "Como outros AINE.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "litio",
+    "↑ níveis de lítio",
+    2
+   ],
+   [
+    "metotrexato",
+    "↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "25–50 mg 2–3×/dia (máx. 150–200 mg/dia). Gota: 50 mg 3×/dia até alívio.",
+  "ir": "Evitar em IR moderada/grave.",
+  "ih": "Precaução.",
+  "ped": "Uso especializado.",
+  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "nimesulida",
+  "dci": "Nimesulida",
+  "grupo": 9,
+  "cod": "9.1.7",
+  "marcas": "Nimed; genéricos",
+  "apres": "comp. 100 mg; saquetas 100 mg",
+  "ind": "Dor aguda; dismenorreia primária (2.ª linha, por hepatotoxicidade).",
+  "ea": "Hepatotoxicidade (incluindo insuficiência hepática fulminante); toxicidade GI; lesão renal.",
+  "ci": "Hepatotoxicidade prévia; doença hepática; consumo de álcool; associação com outros hepatotóxicos; febre e sintomas gripais; como outros AINE.",
+  "prec": "Duração máxima 15 dias. Suspender se sintomas de lesão hepática.",
+  "intx": "Como outros AINE; hepatotóxicos.",
+  "int": [
+   [
+    "anticoagulante",
+    "↑ risco hemorrágico",
+    3
+   ],
+   [
+    "ieca, ara, diuretico",
+    "lesão renal aguda",
+    2
+   ],
+   [
+    "paracetamol",
+    "↑ hepatotoxicidade",
+    2
+   ]
+  ],
+  "pos": "100 mg 2×/dia após as refeições, máx. 15 dias.",
+  "ir": "ClCr <30: contraindicada.",
+  "ih": "Contraindicada.",
+  "ped": "Contraindicada <12 anos.",
+  "gr": "Contraindicada no 3.º trimestre; evitar.",
+  "tags": "aine",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "metotrexato",
+  "dci": "Metotrexato",
+  "grupo": 9,
+  "cod": "9.2",
+  "marcas": "Metoject; Ebetrex; genéricos",
+  "apres": "comp. 2,5, 10 mg; sol. inj. SC seringas/canetas 7,5–25 mg; sol. inj. altas doses (oncologia)",
+  "ind": "Artrite reumatoide; artrite psoriática; psoríase; doença de Crohn; outras doenças inflamatórias (off-label); neoplasias (doses altas, uso especializado).",
+  "ea": "Náuseas, estomatite, fadiga; elevação das transaminases e fibrose hepática; mielossupressão; pneumonite; teratogenicidade; toxicidade grave por erro de dose diária em vez de semanal.",
+  "ci": "IR grave (ClCr <30); IH grave; abuso de álcool; discrasias sanguíneas; imunodeficiência; infeções graves; gravidez e aleitamento; úlceras orais ou GI ativas.",
+  "prec": "Dose SEMANAL (sublinhar ao doente o dia da semana). Ácido fólico 5 mg/semana (noutro dia). Hemograma, creatinina e transaminases cada 2–4 semanas no início e depois cada 2–3 meses. Contraceção eficaz (homens e mulheres; até 3–6 meses após).",
+  "intx": "Trimetoprim/cotrimoxazol (mielossupressão grave: evitar); AINE e IBP (↑ níveis com doses altas); penicilinas; leflunomida (hepatotoxicidade).",
+  "int": [
+   [
+    "trimetoprim",
+    "mielossupressão grave (evitar)",
+    3
+   ],
+   [
+    "cotrimoxazol",
+    "mielossupressão grave (evitar)",
+    3
+   ],
+   [
+    "aine",
+    "↑ toxicidade do metotrexato",
+    2
+   ],
+   [
+    "penicilina",
+    "↓ excreção do metotrexato",
+    2
+   ],
+   [
+    "leflunomida",
+    "↑ hepatotoxicidade",
+    2
+   ]
+  ],
+  "pos": "Artrite reumatoide: 7,5–15 mg 1×/semana, aumentar até 20–25 mg/semana (SC se intolerância ou resposta insuficiente).\nPsoríase: 7,5–25 mg/semana.",
+  "ir": "ClCr 60–79: reduzir 25%; 30–59: reduzir 50%; <30: contraindicado.",
+  "ih": "Contraindicado em IH significativa.",
+  "ped": "Artrite idiopática juvenil: 10–15 mg/m²/semana.",
+  "gr": "Contraindicado (teratogénico e abortivo).",
+  "tags": "metotrexato, imunossupressor",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "leflunomida",
+  "dci": "Leflunomida",
+  "grupo": 9,
+  "cod": "9.2",
+  "marcas": "Arava; genéricos",
+  "apres": "comp. 10, 20 mg",
+  "ind": "Artrite reumatoide; artrite psoriática.",
+  "ea": "Diarreia, náuseas, alopecia, hipertensão, perda de peso; hepatotoxicidade; mielossupressão; neuropatia periférica; pneumonite intersticial.",
+  "ci": "IH; imunodeficiência grave; mielossupressão; infeções graves; IR moderada/grave; gravidez (e mulheres sem contraceção eficaz).",
+  "prec": "Semivida muito longa (metabolito ativo): para engravidar ou em toxicidade, procedimento de eliminação com colestiramina. Hemograma, transaminases e PA regulares.",
+  "intx": "Metotrexato e outros hepatotóxicos; varfarina (↑ INR); colestiramina e carvão ativado (↓ níveis).",
+  "int": [
+   [
+    "metotrexato",
+    "↑ hepatotoxicidade",
+    2
+   ],
+   [
+    "varfarina",
+    "↑ INR",
+    2
+   ],
+   [
+    "colestiramina",
+    "↓ níveis (usado para eliminação)",
+    1
+   ]
+  ],
+  "pos": "10–20 mg 1×/dia (dose de carga não habitual atualmente).",
+  "ir": "Não recomendada em IR moderada/grave.",
+  "ih": "Contraindicada.",
+  "ped": "Não recomendada.",
+  "gr": "Contraindicada.",
+  "tags": "imunossupressor",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "febuxostate",
+  "dci": "Febuxostate",
+  "grupo": 9,
+  "cod": "9.3",
+  "marcas": "Adenuric; genéricos",
+  "apres": "comp. 80, 120 mg",
+  "ind": "Hiperuricemia crónica com deposição de uratos (gota); prevenção da hiperuricemia na síndrome de lise tumoral (120 mg).",
+  "ea": "Crises de gota no início, elevação de transaminases, diarreia, náuseas, cefaleia, exantema; hipersensibilidade grave (rara); aumento de mortalidade cardiovascular em doentes com doença CV estabelecida (estudo CARES).",
+  "ci": "Associação com azatioprina ou mercaptopurina.",
+  "prec": "Evitar em doença cardiovascular grave (preferir alopurinol). Profilaxia de crises (colchicina ou AINE) nos primeiros 6 meses.",
+  "intx": "Azatioprina e mercaptopurina (toxicidade grave; contraindicado); teofilina.",
+  "int": [
+   [
+    "azatioprina, mercaptopurina",
+    "mielotoxicidade grave (contraindicado)",
+    3
+   ],
+   [
+    "teofilina",
+    "↑ níveis de teofilina",
+    1
+   ]
+  ],
+  "pos": "80 mg 1×/dia; aumentar a 120 mg se ácido úrico >6 mg/dL após 2–4 semanas.",
+  "ir": "ClCr ≥30: sem ajuste; <30: dados limitados (precaução).",
+  "ih": "Ligeira: máx. 80 mg; moderada/grave: não estudado.",
+  "ped": "Não recomendado.",
+  "gr": "Não recomendado.",
+  "tags": "hipouricemiante",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acido-alendronico",
+  "dci": "Ácido alendrónico",
+  "grupo": 9,
+  "cod": "9.6.2",
+  "marcas": "Fosamax; Fosavance (com colecalciferol); genéricos",
+  "apres": "comp. 70 mg (semanal); comp. 10 mg",
+  "ind": "Osteoporose pós-menopáusica e masculina; osteoporose induzida por corticoides.",
+  "ea": "Dispepsia, esofagite, úlcera esofágica; dor musculoesquelética; osteonecrose da mandíbula (rara); fraturas atípicas do fémur (uso prolongado); hipocalcemia.",
+  "ci": "Anomalias do esófago que atrasam o esvaziamento (estenose, acalasia); incapacidade de permanecer de pé ou sentado 30 min; hipocalcemia; ClCr <35.",
+  "prec": "Tomar em jejum com copo cheio de água, 30 min antes de outros alimentos ou fármacos, mantendo-se de pé. Corrigir vitamina D e cálcio. Avaliação dentária antes. Reavaliar após 5 anos (pausa terapêutica).",
+  "intx": "Cálcio, antiácidos, ferro e alimentos reduzem absorção; AINE (irritação GI).",
+  "int": [
+   [
+    "catioes",
+    "↓ absorção (separar ≥30 min)",
+    2
+   ],
+   [
+    "aine",
+    "↑ irritação GI",
+    1
+   ]
+  ],
+  "pos": "70 mg 1×/semana (ou 10 mg/dia).",
+  "ir": "ClCr <35: não recomendado.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendado.",
+  "gr": "Contraindicado.",
+  "tags": "bifosfonato",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "risedronato",
+  "dci": "Risedronato de sódio",
+  "grupo": 9,
+  "cod": "9.6.2",
+  "marcas": "Actonel; genéricos",
+  "apres": "comp. 5 mg; 35 mg (semanal); 75 mg (2 dias/mês)",
+  "ind": "Osteoporose pós-menopáusica e masculina; osteoporose induzida por corticoides; doença de Paget.",
+  "ea": "Como alendronato (GI, musculoesquelético, osteonecrose da mandíbula, fraturas atípicas).",
+  "ci": "Hipocalcemia; ClCr <30; gravidez.",
+  "prec": "Como alendronato.",
+  "intx": "Cálcio, ferro, antiácidos.",
+  "int": [
+   [
+    "catioes",
+    "↓ absorção",
+    2
+   ]
+  ],
+  "pos": "35 mg 1×/semana em jejum (ou 5 mg/dia).",
+  "ir": "ClCr <30: contraindicado.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendado.",
+  "gr": "Contraindicado.",
+  "tags": "bifosfonato",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "acido-zoledronico",
+  "dci": "Ácido zoledrónico",
+  "grupo": 9,
+  "cod": "9.6.2",
+  "marcas": "Aclasta (osteoporose); Zometa (oncologia); genéricos",
+  "apres": "sol. p/ perf. 5 mg/100 mL; 4 mg/5 mL",
+  "ind": "Osteoporose (5 mg anual); doença de Paget; prevenção de eventos ósseos em metástases ósseas e mieloma; hipercalcemia maligna (4 mg).",
+  "ea": "Reação de fase aguda (febre, mialgias, sintomas gripais) nos primeiros 3 dias; hipocalcemia; lesão renal; osteonecrose da mandíbula; fibrilhação auricular; uveíte.",
+  "ci": "Hipocalcemia; ClCr <35 (Aclasta); gravidez.",
+  "prec": "Hidratação antes. Corrigir vitamina D e cálcio. Paracetamol reduz reação de fase aguda. Perfusão ≥15 min.",
+  "intx": "Aminoglicosídeos e diuréticos da ansa (hipocalcemia, nefrotoxicidade); outros nefrotóxicos.",
+  "int": [
+   [
+    "aminoglicosideo",
+    "hipocalcemia e nefrotoxicidade",
+    2
+   ],
+   [
+    "nefrotoxico",
+    "↑ nefrotoxicidade",
+    2
+   ]
+  ],
+  "pos": "Osteoporose: 5 mg IV 1×/ano (≥15 min).\nHipercalcemia maligna: 4 mg IV em 15 min.\nMetástases ósseas: 4 mg cada 3–4 semanas (ajuste renal).",
+  "ir": "Osteoporose: ClCr <35 contraindicado. Oncologia: ClCr 50–60 3,5 mg; 40–49 3,3 mg; 30–39 3 mg; <30 não recomendado.",
+  "ih": "Sem ajuste.",
+  "ped": "Uso especializado.",
+  "gr": "Contraindicado.",
+  "tags": "bifosfonato",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "denosumab",
+  "dci": "Denosumab",
+  "grupo": 9,
+  "cod": "9.6.4",
+  "marcas": "Prolia (60 mg); Xgeva (120 mg); biossimilares",
+  "apres": "sol. inj. seringa pré-cheia 60 mg; 120 mg/1,7 mL",
+  "ind": "Osteoporose pós-menopáusica e masculina, incluindo induzida por corticoides (60 mg); prevenção de eventos ósseos em metástases e tumor de células gigantes (120 mg).",
+  "ea": "Hipocalcemia (sobretudo IR grave), infeções cutâneas (celulite), dor musculoesquelética; osteonecrose da mandíbula; fraturas atípicas; fraturas vertebrais múltiplas por efeito rebound após suspensão.",
+  "ci": "Hipocalcemia.",
+  "prec": "Não interromper sem iniciar bifosfonato (rebound). Corrigir vitamina D e cálcio; vigiar cálcio na DRC avançada. Avaliação dentária.",
+  "intx": "Sem interações farmacocinéticas relevantes.",
+  "int": [],
+  "pos": "Osteoporose: 60 mg SC cada 6 meses (sem atrasos >4 semanas).\nOncologia: 120 mg SC cada 4 semanas.",
+  "ir": "Sem ajuste; risco de hipocalcemia grave se ClCr <30 ou diálise.",
+  "ih": "Sem dados.",
+  "ped": "Não recomendado (exceto tumor de células gigantes em adolescentes).",
+  "gr": "Contraindicado.",
+  "tags": "antirreabsortivo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "colecalciferol",
+  "dci": "Colecalciferol",
+  "grupo": 9,
+  "cod": "9.6.3",
+  "marcas": "Videxin (confirmar); Dedrogyl (calcifediol); associações com cálcio (Calcitab D, Ideos, Osteocare); genéricos",
+  "apres": "sol. oral; cáps. 1000–25 000 UI; ampolas bebíveis; associações cálcio + vitamina D3",
+  "ind": "Prevenção e tratamento da deficiência de vitamina D; adjuvante no tratamento da osteoporose.",
+  "ea": "Raros nas doses habituais; hipercalcemia e hipercalciúria em sobredosagem (náuseas, poliúria, litíase, confusão).",
+  "ci": "Hipercalcemia; hipercalciúria grave; litíase cálcica; hipervitaminose D.",
+  "prec": "Sarcoidose e outras doenças granulomatosas (hipercalcemia). Doses únicas muito altas (≥300 000 UI) associadas a mais quedas e fraturas: preferir doses diárias, semanais ou mensais.",
+  "intx": "Tiazidas (hipercalcemia); digoxina (arritmias com hipercalcemia); indutores (↑ necessidades).",
+  "int": [
+   [
+    "diuretico-tiazida",
+    "hipercalcemia",
+    1
+   ],
+   [
+    "digoxina",
+    "hipercalcemia ↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "Prevenção: 800–2000 UI/dia.\nDeficiência (<20 ng/mL): 50 000 UI/semana durante 6–8 semanas (ou 6000 UI/dia), depois manutenção 1000–2000 UI/dia.",
+  "ir": "Na DRC avançada a ativação renal está comprometida (considerar calcitriol/alfacalcidol conforme PTH e fósforo).",
+  "ih": "Sem ajuste (calcifediol em doença hepática grave).",
+  "ped": "Lactentes: 400 UI/dia no 1.º ano.",
+  "gr": "400–2000 UI/dia; utilizável.",
+  "tags": "vitamina-d",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "calcitriol",
+  "dci": "Calcitriol",
+  "grupo": 9,
+  "cod": "9.6.3",
+  "marcas": "Rocaltrol; genéricos",
+  "apres": "cáps. 0,25, 0,5 µg",
+  "ind": "Hiperparatiroidismo secundário na DRC; hipoparatiroidismo; raquitismo dependente da vitamina D.",
+  "ea": "Hipercalcemia, hipercalciúria, hiperfosfatemia; calcificações vasculares.",
+  "ci": "Hipercalcemia; intoxicação por vitamina D.",
+  "prec": "Cálcio e fósforo séricos semanais no início, depois mensais. Ajustar quelantes de fósforo.",
+  "intx": "Tiazidas (hipercalcemia); digoxina; quelantes com magnésio (hipermagnesiemia na IR).",
+  "int": [
+   [
+    "diuretico-tiazida",
+    "hipercalcemia",
+    2
+   ],
+   [
+    "digoxina",
+    "hipercalcemia ↑ toxicidade",
+    2
+   ]
+  ],
+  "pos": "0,25 µg/dia ou em dias alternados; ajustar a cada 2–4 semanas (0,5–1 µg/dia).",
+  "ir": "Indicação principal; titular por cálcio, fósforo e PTH.",
+  "ih": "Sem ajuste.",
+  "ped": "Uso especializado.",
+  "gr": "Usar só se necessário.",
+  "tags": "vitamina-d",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "teriparatida",
+  "dci": "Teriparatida",
+  "grupo": 9,
+  "cod": "9.6.4",
+  "marcas": "Forsteo; Terrosa; Movymia",
+  "apres": "caneta SC 20 µg/dose",
+  "ind": "Osteoporose grave com alto risco de fratura (pós-menopáusica, masculina, induzida por corticoides).",
+  "ea": "Náuseas, cãibras, tonturas, hipotensão ortostática transitória, hipercalcemia transitória, artralgias.",
+  "ci": "Hipercalcemia; doença de Paget; elevação inexplicada da fosfatase alcalina; radioterapia esquelética prévia; metástases ósseas ou neoplasia óssea; IR grave; gravidez.",
+  "prec": "Duração máxima de 24 meses (uma vez na vida). Seguir com antirreabsortivo.",
+  "intx": "Digoxina (hipercalcemia transitória).",
+  "int": [
+   [
+    "digoxina",
+    "hipercalcemia ↑ toxicidade",
+    1
+   ]
+  ],
+  "pos": "20 µg SC 1×/dia, até 24 meses.",
+  "ir": "Contraindicada em IR grave; precaução em moderada.",
+  "ih": "Precaução.",
+  "ped": "Contraindicada (epífises abertas).",
+  "gr": "Contraindicada.",
+  "tags": "anabolico-osseo",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]

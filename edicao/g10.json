@@ -1,0 +1,274 @@
+[
+ {
+  "id": "hidroxizina",
+  "dci": "Hidroxizina",
+  "grupo": 10,
+  "cod": "10.1.1",
+  "marcas": "Atarax",
+  "apres": "comp. 25 mg; xarope 10 mg/5 mL",
+  "ind": "Prurido (urticária, dermatite atópica); ansiedade (curta duração); pré-medicação.",
+  "ea": "Sonolência, boca seca, cefaleia, fadiga; prolongamento do QT e arritmias; retenção urinária; confusão em idosos.",
+  "ci": "QT longo congénito ou adquirido; fatores de risco de arritmia (bradicardia, hipocaliemia, doença cardiovascular); porfíria; gravidez e aleitamento.",
+  "prec": "Dose máxima 100 mg/dia em adultos e 50 mg/dia em idosos (evitar em idosos). Condução.",
+  "intx": "Fármacos que prolongam o QT; depressores do SNC e álcool; anticolinérgicos.",
+  "int": [
+   [
+    "qt",
+    "prolongamento do QT",
+    3
+   ],
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "25 mg 1–3×/dia (máx. 100 mg/dia; idosos máx. 50 mg/dia).",
+  "ir": "Reduzir dose para metade em IR moderada/grave.",
+  "ih": "Reduzir dose (1/3 da dose).",
+  "ped": "≥12 meses: 1–2 mg/kg/dia (≤40 kg), em tomas divididas.",
+  "gr": "Contraindicada.",
+  "tags": "anti-histaminico, sedativo, qt, anticolinergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "clemastina",
+  "dci": "Clemastina",
+  "grupo": 10,
+  "cod": "10.1.1",
+  "marcas": "Tavegyl",
+  "apres": "comp. 1 mg; sol. inj. 2 mg/2 mL",
+  "ind": "Reações alérgicas agudas, incluindo adjuvante na anafilaxia (após adrenalina); urticária; prurido.",
+  "ea": "Sonolência, tonturas, boca seca; hipotensão com IV rápida; excitação paradoxal em crianças.",
+  "ci": "Porfíria; recém-nascidos.",
+  "prec": "IV lenta (2–3 min). Não substitui adrenalina na anafilaxia.",
+  "intx": "Depressores do SNC, álcool, anticolinérgicos, IMAO.",
+  "int": [
+   [
+    "sedativo",
+    "sedação aditiva",
+    2
+   ],
+   [
+    "anticolinergico",
+    "efeitos anticolinérgicos aditivos",
+    2
+   ]
+  ],
+  "pos": "Oral: 1 mg 2×/dia (até 6 mg/dia).\nIV/IM: 2 mg, repetir até 2×/dia.",
+  "ir": "Precaução.",
+  "ih": "Precaução.",
+  "ped": "IM 0,025 mg/kg/dia em 2 tomas (uso especializado).",
+  "gr": "Usar só se necessária.",
+  "tags": "anti-histaminico, sedativo, anticolinergico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "desloratadina",
+  "dci": "Desloratadina",
+  "grupo": 10,
+  "cod": "10.1.2",
+  "marcas": "Aerius; genéricos",
+  "apres": "comp. 5 mg; sol. oral 0,5 mg/mL; comp. orodispersíveis",
+  "ind": "Rinite alérgica; urticária crónica.",
+  "ea": "Cefaleia, fadiga, boca seca; sonolência pouco frequente.",
+  "ci": "Hipersensibilidade (incluindo à loratadina).",
+  "prec": "Epilepsia (raras convulsões).",
+  "intx": "Sem interações relevantes.",
+  "int": [],
+  "pos": "5 mg 1×/dia. Urticária crónica: pode aumentar até 4× a dose (off-label, consenso).",
+  "ir": "Precaução em IR grave.",
+  "ih": "Sem ajuste.",
+  "ped": "1–5 anos: 1,25 mg; 6–11 anos: 2,5 mg.",
+  "gr": "Preferir loratadina ou cetirizina.",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "bilastina",
+  "dci": "Bilastina",
+  "grupo": 10,
+  "cod": "10.1.2",
+  "marcas": "Bilaxten; Olisir",
+  "apres": "comp. 20 mg; comp. orodispersíveis 10 mg",
+  "ind": "Rinite alérgica; urticária.",
+  "ea": "Cefaleia, sonolência (rara), tonturas.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Tomar 1 h antes ou 2 h após alimentos ou sumo de fruta (↓ absorção).",
+  "intx": "Sumo de toranja e alimentos reduzem absorção; inibidores da gp-P na IR.",
+  "int": [],
+  "pos": "20 mg 1×/dia em jejum.",
+  "ir": "Sem ajuste (evitar com inibidores da gp-P em IR moderada/grave).",
+  "ih": "Sem ajuste.",
+  "ped": "6–11 anos (≥20 kg): 10 mg.",
+  "gr": "Evitar.",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "levocetirizina",
+  "dci": "Levocetirizina",
+  "grupo": 10,
+  "cod": "10.1.2",
+  "marcas": "Xyzal; genéricos",
+  "apres": "comp. 5 mg; sol. oral 0,5 mg/mL",
+  "ind": "Rinite alérgica; urticária.",
+  "ea": "Sonolência, cefaleia, boca seca, fadiga.",
+  "ci": "ClCr <10; hipersensibilidade a derivados da piperazina.",
+  "prec": "Retenção urinária, epilepsia.",
+  "intx": "Álcool e depressores do SNC.",
+  "int": [
+   [
+    "sedativo",
+    "sedação aditiva",
+    1
+   ]
+  ],
+  "pos": "5 mg 1×/dia.",
+  "ir": "ClCr 50–79: 5 mg/dia; 30–49: 5 mg cada 2 dias; 10–29: 5 mg cada 3 dias; <10: contraindicada.",
+  "ih": "Sem ajuste (ajustar se IR associada).",
+  "ped": "2–6 anos: 1,25 mg 2×/dia; ≥6 anos: 5 mg/dia.",
+  "gr": "Dados razoáveis; utilizável se necessário.",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "rupatadina",
+  "dci": "Rupatadina",
+  "grupo": 10,
+  "cod": "10.1.2",
+  "marcas": "Rupafin; Tamalis",
+  "apres": "comp. 10 mg; sol. oral 1 mg/mL",
+  "ind": "Rinite alérgica; urticária crónica.",
+  "ea": "Sonolência, cefaleia, fadiga, boca seca.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Prolongamento do QT descrito (precaução).",
+  "intx": "Inibidores potentes do CYP3A4 e toranja (↑ níveis); estatinas (↑ CK).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis (evitar)",
+    2
+   ],
+   [
+    "qt",
+    "prolongamento do QT",
+    1
+   ]
+  ],
+  "pos": "10 mg 1×/dia.",
+  "ir": "Não recomendada (sem dados).",
+  "ih": "Não recomendada (sem dados).",
+  "ped": "2–11 anos: 2,5 mg (10–25 kg) ou 5 mg (≥25 kg).",
+  "gr": "Evitar.",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "ebastina",
+  "dci": "Ebastina",
+  "grupo": 10,
+  "cod": "10.1.2",
+  "marcas": "Kestine",
+  "apres": "comp. 10, 20 mg; comp. orodispersíveis",
+  "ind": "Rinite alérgica; urticária.",
+  "ea": "Cefaleia, boca seca, sonolência.",
+  "ci": "IH grave.",
+  "prec": "QT longo, hipocaliemia (precaução).",
+  "intx": "Cetoconazol, eritromicina (↑ níveis, QT).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ níveis, prolongamento do QT",
+    2
+   ]
+  ],
+  "pos": "10–20 mg 1×/dia.",
+  "ir": "Sem ajuste até 5 dias.",
+  "ih": "Ligeira/moderada: máx. 10 mg; grave: contraindicada.",
+  "ped": "≥12 anos.",
+  "gr": "Evitar.",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "loratadina",
+  "dci": "Loratadina",
+  "grupo": 10,
+  "cod": "10.1.2",
+  "marcas": "Claritine; genéricos",
+  "apres": "comp. 10 mg; xarope 1 mg/mL",
+  "ind": "Rinite alérgica; urticária crónica.",
+  "ea": "Cefaleia, sonolência rara, boca seca.",
+  "ci": "Hipersensibilidade.",
+  "prec": "IH grave: dose em dias alternados.",
+  "intx": "Inibidores do CYP3A4/2D6 (↑ níveis, pouco relevante).",
+  "int": [],
+  "pos": "10 mg 1×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "IH grave: 10 mg em dias alternados.",
+  "ped": "2–12 anos: 5 mg (≤30 kg) ou 10 mg (>30 kg).",
+  "gr": "Anti-histamínico preferido na gravidez (com cetirizina).",
+  "tags": "anti-histaminico",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "mometasona-nasal",
+  "dci": "Mometasona (nasal)",
+  "grupo": 10,
+  "cod": "10.2",
+  "marcas": "Nasomet; genéricos",
+  "apres": "suspensão para pulverização nasal 50 µg/dose",
+  "ind": "Rinite alérgica sazonal e perene; polipose nasal; rinossinusite aguda (adjuvante).",
+  "ea": "Epistaxe, irritação nasal, cefaleia, faringite; perfuração septal (rara).",
+  "ci": "Infeção nasal localizada não tratada; cirurgia ou traumatismo nasal recente.",
+  "prec": "Técnica: apontar para a parede lateral. Início de efeito em 12 h a vários dias.",
+  "intx": "Inibidores potentes do CYP3A4 (ritonavir): efeitos sistémicos (menores que fluticasona).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ exposição sistémica",
+    1
+   ]
+  ],
+  "pos": "2 pulverizações em cada narina 1×/dia (200 µg); manutenção 1 pulverização por narina. Polipose: 2 pulverizações 2×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "3–11 anos: 1 pulverização por narina 1×/dia.",
+  "gr": "Utilizável (preferir budesonida se iniciar na gravidez).",
+  "tags": "corticoide-nasal",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ },
+ {
+  "id": "fluticasona-nasal",
+  "dci": "Fluticasona (nasal)",
+  "grupo": 10,
+  "cod": "10.2",
+  "marcas": "Flixonase; Avamys (furoato); genéricos",
+  "apres": "suspensão para pulverização nasal 50 µg/dose (propionato); 27,5 µg/dose (furoato)",
+  "ind": "Rinite alérgica sazonal e perene.",
+  "ea": "Epistaxe, irritação nasal, cefaleia, alteração do olfato.",
+  "ci": "Hipersensibilidade.",
+  "prec": "Com ritonavir/cobicistat: síndrome de Cushing (evitar).",
+  "intx": "Inibidores potentes do CYP3A4 (síndrome de Cushing).",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "Cushing e supressão suprarrenal",
+    3
+   ]
+  ],
+  "pos": "Propionato: 2 pulverizações por narina 1×/dia (máx. 2×/dia). Furoato: 2 pulverizações por narina 1×/dia.",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Furoato ≥6 anos: 1 pulverização por narina.",
+  "gr": "Utilizável.",
+  "tags": "corticoide-nasal",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+ }
+]
