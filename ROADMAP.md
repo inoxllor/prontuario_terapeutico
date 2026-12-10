@@ -57,7 +57,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 2.1 | Esquema v2 (ver DATA_MODEL.md) e conversão v1 → v2 | ✅ conversão e teste (app/src/domain/esquema.ts); a app ainda lê o formato v1 | Ida e volta sem perda; tudo "não validada" |
 | 2.2 | "Informação não disponível ou não validada." em campos vazios | ✅ v2 · ✅ v1 | Nenhum campo vazio aparece em branco |
 | 2.2b | Preencher o campo `vias` das 459 fichas a partir do relatório de vias deduzidas, revisto pelo RG | ⛔ revisão clínica | Aviso "sem vias" = 0 |
-| 2.3 | Códigos ATC a partir de fonte oficial, com fonte e data | ⛔ fonte escolhida: base de dados do Infarmed (aguarda o ficheiro) | Cada código com proveniência |
+| 2.3 | Códigos ATC a partir de fonte oficial, com fonte e data | ⏳ fonte: índice ATC da OMS, cruzado com a EMA (escolha do RG); precisa de acesso a atcddd.fhi.no e ema.europa.eu | Cada código com proveniência |
 | 2.4 | Fluxo de validação: estado por ficha, revisor, data | ⛔ validação clínica | Só o RG (ou revisor) marca "validada" |
 | 2.5 | Importador da base de dados do Infarmed (ficheiro cedido) com revisão antes de alterar texto clínico | ⏳ depende do ficheiro | Diferenças mostradas antes de aplicar |
 

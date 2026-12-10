@@ -17,4 +17,4 @@
 | D14 | 2026-12-10 | Troca de versões só na publicação (montar-site): o repositório mantém a v1 na raiz | Nenhum ficheiro de dados muda de sítio; reverter é mudar uma linha do script | Mover a v1 para `v1/` no repositório |
 | D7 | 2026-12-10 | PWA primeiro na v1 (tarefa 1.1) | Benefício offline imediato; manifest, ícones e lógica de sincronização reutilizáveis na v2 | Esperar pela v2 |
 | D15 | 2026-12-10 | Gravidade das interações no esquema v2: 3 → grave, 2 → moderada, 1 → ligeira (validado pelo RG) | Vocabulário legível mantendo a escala original em `escalaV1` | Deixar "não determinada" até nova revisão |
-| D16 | 2026-12-10 | Fonte dos códigos ATC: base de dados do Infarmed (escolha do RG); ATC fica vazio até haver o ficheiro | Fonte nacional, coerente com o mercado PT | Índice ATC/DDD da OMS |
+| D16 | 2026-12-10 | Fonte dos códigos ATC (escolha do RG): índice ATC/DDD da OMS (WHOCC), depois cruzado com a informação de produto da EMA; base do Infarmed se vier a ser obtida. Cada código guarda fonte e data e fica "não validada" | Fonte de referência internacional, conferida com o RCM europeu | Esperar pela base do Infarmed |

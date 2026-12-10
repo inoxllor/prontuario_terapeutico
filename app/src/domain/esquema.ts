@@ -7,7 +7,7 @@
  * - Todas as fichas convertidas ficam com estado "nao-validada"; só um revisor humano muda isso (tarefa 2.4).
  * - Gravidade das interações: 3 → grave, 2 → moderada, 1 → ligeira (mapeamento validado pelo RG em 2026-12-10).
  *   A escala original (1–3) também é guardada em escalaV1.
- * - ATC e monitorização ficam null até haver fonte oficial (tarefa 2.3: base de dados do Infarmed, escolhida pelo RG).
+ * - ATC e monitorização ficam null até haver fonte oficial (tarefa 2.3: índice ATC da OMS cruzado com a EMA, escolha do RG).
  * - paraV1(paraV2(f)) devolve a ficha original (teste de ida e volta em todas as fichas).
  */
 import type { FichaV1, Gravidade, InteracaoV1 } from "../types/medicamento";
