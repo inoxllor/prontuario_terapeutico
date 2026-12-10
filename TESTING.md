@@ -1,0 +1,38 @@
+# Testes
+
+## Como correr
+
+```
+npm ci                       # uma vez
+npm run validar              # estrutura das fichas
+npm test                     # unitários (Vitest)
+npx playwright install chromium   # uma vez, fora do ambiente com Chromium pré-instalado
+npm run test:e2e             # interface (Playwright, desktop e telemóvel)
+npm run test:all             # tudo
+```
+
+O CI (`.github/workflows/testes.yml`) corre validação, unitários, interface e `npm audit --audit-level=high` em cada pull request e em cada push para `main`.
+
+## O que está coberto
+
+| Ficheiro | Cobre |
+|---|---|
+| `tests/unit/dados.test.mjs` | Extração de `PT` e `B` do index.html; regras do validador; dados reais sem erros (459 fichas) |
+| `tests/e2e/app.spec.mjs` | Carregamento sem erros de JS; pesquisa (DCI, marca, sem acentos); ordem das secções da monografia; calculadora renal (Cockcroft-Gault e CKD-EPI 2021, mg/dL e µmol/L, destaque do escalão, introdução manual, aviso sem escalão); verificador (interação registada e aviso de ausência); XSS na importação; persistência do tema; separador Índices |
+
+## Valores de referência da calculadora
+
+Calculados a partir das fórmulas publicadas, não de dados de doentes:
+
+| Caso | Cockcroft-Gault (mL/min) | CKD-EPI 2021 (mL/min/1,73 m²) |
+|---|---|---|
+| H, 60 a, 70 kg, Cr 1,0 mg/dL | 78 | 86 |
+| M, 50 a, 60 kg, Cr 53,04 µmol/L (0,6 mg/dL) | 106 | 109 |
+| H, 80 a, 60 kg, Cr 2,0 mg/dL | — | 33 |
+
+Referências: Cockcroft DW, Gault MH. Nephron 1976;16:31-41. Inker LA et al. NEJM 2021;385:1737-49.
+
+## Limites
+
+- Os testes verificam o comportamento da aplicação, não a correção clínica das fichas.
+- Os casos de interação usados (sinvastatina + gemfibrozil) testam o mecanismo de deteção sobre os dados existentes; não são casos de referência clínica validados (pendente, Fase 3).

@@ -39,3 +39,17 @@ Os `tags` são as classes do fármaco (ex.: `aine, qt, serotoninergico`). Os alv
 ## Aviso
 
 A edição base foi redigida a partir de informação clínica geral e deve ser confirmada no RCM em vigor antes de prescrever. Preços e comparticipação não estão incluídos.
+
+## Desenvolvimento
+
+A página continua a não precisar de compilação. O Node serve apenas para validar os dados e correr os testes:
+
+```
+npm ci
+npm run validar     # estrutura das fichas (corre também no CI)
+npm test            # testes unitários
+npm run test:e2e    # testes de interface (desktop e telemóvel)
+npm run serve       # servidor local em http://localhost:4173/
+```
+
+Documentação: [Arquitetura](ARCHITECTURE.md) · [Roadmap e backlog](ROADMAP.md) · [Modelo de dados](DATA_MODEL.md) · [Segurança clínica](CLINICAL_SAFETY.md) · [Testes](TESTING.md) · [Alterações](CHANGELOG.md) · [Decisões técnicas](docs/DECISOES.md) · [Problemas conhecidos](docs/PROBLEMAS_CONHECIDOS.md)

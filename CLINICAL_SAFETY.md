@@ -1,0 +1,35 @@
+# Segurança clínica
+
+O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do Infarmed, não é um dispositivo médico certificado e não toma decisões terapêuticas. A validação científica e clínica depende de revisão humana qualificada.
+
+## Estado atual do conteúdo
+
+- **Nenhuma das 459 fichas está validada contra o RCM em vigor.** Todas foram redigidas a partir de informação clínica geral e indicam "confirmar no RCM em vigor antes de prescrever".
+- 453 fichas não têm ligação direta ao RCM; 28 têm nomes comerciais marcados "(confirmar)"; nenhuma tem código ATC.
+- O Infomed e o site da EMA não são acessíveis a partir do ambiente de desenvolvimento automático; a confirmação contra o RCM tem de ser feita por uma pessoa ou a partir de um ficheiro oficial.
+
+## Regras para quem desenvolve (pessoas ou IA)
+
+1. Não inventar informação farmacológica, interações, fontes, validações ou resultados de testes.
+2. Não alterar texto clínico sem pedido explícito; alterações clínicas vão em PR próprio, com a fonte.
+3. Sem informação verificada, mostrar "Informação não disponível ou não validada." (a partir da Fase 2).
+4. Nunca inferir segurança da ausência de dados: o verificador de interações e a calculadora renal dizem-no explicitamente (testado em `tests/e2e/app.spec.mjs`).
+5. Nunca apresentar dados antigos como atuais: a data dos dados e a origem (rede ou cópia local) devem estar visíveis (Fase 1.1).
+6. Não recolher dados de doentes. Os valores da calculadora ficam só no navegador e não são enviados a lado nenhum.
+7. Funcionalidades de decisão clínica individualizada (calculadoras de risco, alertas novos) só são ativadas depois de aprovadas pelo RG; avaliar enquadramento regulamentar (Regulamento (UE) 2017/745) antes de as disponibilizar como apoio à decisão.
+
+## Salvaguardas existentes
+
+| Risco | Salvaguarda | Verificação |
+|---|---|---|
+| Ficha mal formada mostra informação errada ou parte a página | `npm run validar` no CI | `tests/unit/dados.test.mjs` |
+| HTML/JS injetado por importação de JSON | Escape de todo o texto; RCM só `https://` | Teste Playwright de XSS |
+| Erro de cálculo de ClCr/TFGe | Fórmulas publicadas; casos de referência | Testes Playwright da calculadora |
+| Falsa segurança no verificador | Aviso "Ausência de alerta não garante ausência de interação" | Teste Playwright |
+| Falsa segurança no ajuste renal | Aviso quando nenhum escalão corresponde | Teste Playwright |
+
+## Pendentes de validação pelo RG
+
+- Casos de referência clínicos para o verificador de interações (Fase 3).
+- Mapeamento da gravidade atual (3 "Evitar", 2 "Ajustar/vigiar", 1 "Menor") para grave/moderada/ligeira.
+- Fonte para códigos ATC.

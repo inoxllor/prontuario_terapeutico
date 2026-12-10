@@ -1,0 +1,60 @@
+# Roadmap e backlog
+
+Fases do briefing v2.0. Cada fase termina numa versão funcional e testada; não se avança com falhas críticas abertas. Estado: ✅ concluído · 🔄 em curso · ⏳ por fazer · ⛔ precisa de aprovação/validação do RG.
+
+## Fase 0 — Auditoria e preparação ✅
+
+| # | Tarefa | Estado | Critérios de aceitação |
+|---|---|---|---|
+| 0.1 | Diagnóstico técnico do repositório | ✅ | Documento com os 10 pontos do briefing |
+| 0.2 | Arquitetura recomendada | ✅ | [ARCHITECTURE.md](ARCHITECTURE.md) |
+| 0.3 | Validação estrutural das fichas (`npm run validar`) | ✅ | 459 fichas sem erros; falha com código 1 em erro |
+| 0.4 | Testes unitários (Vitest) e de interface (Playwright, desktop + telemóvel) | ✅ | Calculadora renal com valores de referência; verificador; pesquisa; XSS na importação |
+| 0.5 | CI no GitHub Actions | ✅ | Validação + testes + `npm audit` em cada PR |
+| 0.6 | Documentação base (este ficheiro, CHANGELOG, DATA_MODEL, CLINICAL_SAFETY, TESTING, decisões, problemas) | ✅ | Ficheiros criados e ligados no README |
+| 0.7 | Texto da calculadora renal não inferir ausência de ajuste | ✅ | Teste Playwright |
+
+## Fase 1 — Pesquisa, interface e PWA
+
+| # | Tarefa | Estado | Critérios de aceitação |
+|---|---|---|---|
+| 1.1 | PWA na versão atual: manifest, ícones, service worker, offline, data dos dados | 🔄 | Instalável; abre e pesquisa sem rede depois da 1.ª visita; mostra a data dos dados e avisa quando são de cópia local; novos dados substituem a cópia quando há rede; testes Playwright offline |
+| 1.2 | Esqueleto v2 (Vite + React + TS strict + Tailwind) em `/v2/`, com build e testes no CI | ⛔ aprovação | Build sem erros; CI verde; v1 intacta |
+| 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | ⏳ | Mesmos resultados que a v1 nos casos de referência |
+| 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ⏳ | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
+| 1.5 | Monografia com separadores; favoritos e histórico em IndexedDB | ⏳ | Persistem após recarregar; navegação por teclado |
+| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ⏳ | Contraste ≥ 4,5:1; axe sem violações graves |
+| 1.7 | Migração automática do localStorage da v1 para IndexedDB | ⏳ | Fichas, tema e calculadora preservados |
+| 1.8 | Troca: v2 na raiz, v1 em `/v1/` | ⛔ publicação | Paridade funcional em Playwright |
+
+## Fase 2 — Normalização da base farmacológica
+
+| # | Tarefa | Estado | Critérios de aceitação |
+|---|---|---|---|
+| 2.1 | Esquema v2 (ver DATA_MODEL.md) e conversão v1 → v2 | ⏳ | Ida e volta sem perda; tudo "não validada" |
+| 2.2 | "Informação não disponível ou não validada." em campos vazios | ⏳ | Nenhum campo vazio aparece em branco |
+| 2.3 | Códigos ATC a partir de fonte oficial, com fonte e data | ⛔ escolha da fonte | Cada código com proveniência |
+| 2.4 | Fluxo de validação: estado por ficha, revisor, data | ⛔ validação clínica | Só o RG (ou revisor) marca "validada" |
+| 2.5 | Importador da base de dados do Infarmed (ficheiro cedido) com revisão antes de alterar texto clínico | ⏳ depende do ficheiro | Diferenças mostradas antes de aplicar |
+
+## Fase 3 — Verificador de interações
+
+| # | Tarefa | Estado | Critérios de aceitação |
+|---|---|---|---|
+| 3.1 | Modelo de interação com mecanismo, consequência, recomendação, fonte e data | ⏳ | Campos em falta mostram "não disponível ou não validada" |
+| 3.2 | Duplicações terapêuticas (mesmo subgrupo/classe) | ⏳ | Regra determinística testada |
+| 3.3 | Associações contraindicadas e situações a monitorizar | ⛔ validação clínica | Só a partir de dados documentados |
+| 3.4 | Classificação grave/moderada/ligeira/não determinada | ⛔ validação do mapeamento | — |
+| 3.5 | Casos de referência validados por profissionais de saúde | ⛔ RG | Lista revista pelo RG |
+
+## Fase 4 — Calculadoras e comparador
+
+Cockcroft-Gault e CKD-EPI 2021 (já existem), CHA2DS2-VASc, HAS-BLED, IMC, CURB-65, NEWS2, cada uma com fórmula e versão, validação de unidades, interpretação, limitações, referências e testes com valores publicados. Comparador de 2–3 medicamentos. ⛔ ativação após revisão clínica.
+
+## Fase 5 — Módulo institucional
+
+Formulário institucional, preferenciais, protocolos, gestão editorial, histórico, exportação, aprovação; perfis visitante/editor/revisor/administrador. Exige autenticação real → depende da Fase 6. ⛔
+
+## Fase 6 — Backend e preparação para IA
+
+FastAPI + PostgreSQL; assistente com RAG, citações verificáveis, sem decisões autónomas, sem chaves no código público. ⛔

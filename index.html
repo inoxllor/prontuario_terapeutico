@@ -414,7 +414,7 @@ function renderRenal(){const o=$("#cout");if(!o)return;const r=renal();const d=M
  markIR(r)}
 function markIR(r){const box=$("#irbox");if(!box)return;const d=M[openId];const B=bands(d&&d.ir);let hit=null;
  box.innerHTML=`<b>Insuficiência renal:</b> `+B.map(b=>{const v=r?(b.tfg?r.egfr:r.cg):NaN;const on=r&&b.lo!==null&&v>=b.lo&&v<=b.hi;if(on&&!hit)hit={b,v};return `<span class="${on?"hl":""}">${esc(b.t)}</span>`}).join("; ");
- const n=$("#irnote");if(n)n.innerHTML=r?(hit?`<span class="hl">Para ${hit.b.tfg?"TFGe":"ClCr"} ${f0(hit.v)}: ${esc(hit.b.t)}</span>`:(B.some(b=>b.lo!==null)?`Para ${f0(r.cg)} mL/min (ClCr) / ${f0(r.egfr)} (TFGe) não há ajuste indicado nesta ficha.`:"")):""}
+ const n=$("#irnote");if(n)n.innerHTML=r?(hit?`<span class="hl">Para ${hit.b.tfg?"TFGe":"ClCr"} ${f0(hit.v)}: ${esc(hit.b.t)}</span>`:(B.some(b=>b.lo!==null)?`Para ${f0(r.cg)} mL/min (ClCr) / ${f0(r.egfr)} (TFGe) nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.`:"")):""}
 $("#main").addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.r;if(!k)return;RV[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;try{localStorage.setItem(RK,JSON.stringify(RV))}catch(_){}renderRenal()});
 const TH="prontuario-tema";function setTheme(t){const r=document.documentElement,b=$("#thm");if(!b||![...b.options].some(o=>o.value===t))t="auto";if(t!=="auto")r.dataset.theme=t;else delete r.dataset.theme;if(b)b.value=t;try{localStorage.setItem(TH,t)}catch(_){}return t}
 let theme="auto";try{theme=localStorage.getItem(TH)||"auto"}catch(_){}theme=setTheme(theme);
