@@ -32,5 +32,21 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 ## Pendentes de validação pelo RG
 
 - Casos de referência clínicos para o verificador de interações (Fase 3).
-- Mapeamento da gravidade atual (3 "Evitar", 2 "Ajustar/vigiar", 1 "Menor") para grave/moderada/ligeira.
-- Fonte para códigos ATC.
+- Casos de referência clínicos para as calculadoras (Fase 4).
+
+## Decisões de validação tomadas pelo RG
+
+- 2026-12-10: gravidade 3 "Evitar" → grave, 2 "Ajustar/vigiar" → moderada, 1 "Menor" → ligeira (D15).
+- 2026-12-10: códigos ATC a partir do índice ATC/DDD da OMS, cruzados com a informação de produto da EMA (D16).
+
+## Fontes de referência
+
+| Fonte | Uso | Endereço |
+|---|---|---|
+| Infomed (Infarmed) | RCM em vigor dos medicamentos com AIM em Portugal | https://extranet.infarmed.pt/INFOMED-fo/ |
+| Infarmed: lista de medicamentos com autorização de utilização excecional (AUE) e com código hospitalar (CHNM) | Confirmar se um medicamento sem AIM está disponível em Portugal ao abrigo de AUE, e o seu código hospitalar | https://app10.infarmed.pt/pt/medicamentos/uso_humano/chnm/lista_med_aex_aue.php |
+| Formulário Nacional de Medicamentos | Uso hospitalar | https://extranet.infarmed.pt/fnm-fo/ |
+| Índice ATC/DDD da OMS (WHOCC) | Códigos ATC (referir a fonte; sem uso comercial) | https://atcddd.fhi.no/atc_ddd_index/ |
+| EMA: informação de produto | RCM em português dos medicamentos de AIM centralizada; cruzamento dos ATC | https://www.ema.europa.eu/pt/medicines |
+
+Nenhuma destas fontes é lida automaticamente a partir do ambiente de desenvolvimento enquanto o acesso de rede não for autorizado; o que for importado guarda sempre a fonte e a data.
