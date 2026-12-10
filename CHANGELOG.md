@@ -13,6 +13,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 - `scripts/extrair-base.mjs`: prepara os dados da v2 a partir da v1 sem a alterar.
 - Testes: Vitest 32, Playwright 54 (v1 + PWA + v2, desktop e telemóvel).
 
+### Acrescentado (publicação)
+- Workflow `.github/workflows/publicar.yml`: em cada push para `main` valida, testa, compila e publica no GitHub Pages a v1 (raiz) e a v2 (`/v2/`). Requer a origem do Pages em "GitHub Actions".
+
 ### Corrigido
 - Service worker: deixou de tratar como página da v1 qualquer navegação no mesmo âmbito (evita guardar a v2 no lugar da v1).
 

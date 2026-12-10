@@ -40,7 +40,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 |---|---|---|---|
 | 1.1 | PWA na versão atual: manifest, ícones, service worker, offline, data dos dados | ✅ | Instalável; abre e pesquisa sem rede depois da 1.ª visita; mostra a data dos dados e avisa quando são de cópia local; novos dados substituem a cópia quando há rede; testes Playwright offline |
 | 1.2 | Esqueleto v2 (Vite + React + TS strict + Tailwind) em `/v2/`, com build e testes no CI | ✅ (aprovado pelo RG em 2026-12-10; publicação depende da 1.2b) |
-| 1.2b | Publicar `/v2/` no GitHub Pages: workflow de deploy + mudar a origem do Pages para "GitHub Actions" | ⛔ publicação e alteração de definições pelo RG | v1 continua na raiz; `/v2/` acessível | Build sem erros; CI verde; v1 intacta |
+| 1.2b | Publicar `/v2/` no GitHub Pages: workflow de deploy + mudar a origem do Pages para "GitHub Actions" | 🔄 workflow `publicar.yml` feito; falta o RG mudar a origem do Pages e juntar o PR | v1 continua na raiz; `/v2/` acessível | Build sem erros; CI verde; v1 intacta |
 | 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | 🔄 renal, escalões, interações e vias ✅; categorias dos Índices ⏳ | Mesmos resultados que a v1 nos casos de referência |
 | 1.3b | Vias de administração na posologia (v1 e v2), deduzidas do texto e marcadas como não validadas | ✅ | Paridade v1/v2 em todas as fichas |
 | 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ⏳ | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
