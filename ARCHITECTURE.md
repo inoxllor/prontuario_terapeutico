@@ -64,7 +64,7 @@ Diferenças face à proposta: os dados ficam em `data/` na raiz e não em `src/d
 
 ## Transição
 
-Estado (v1.4): a v2 está publicada em `/v2/` pelo workflow `publicar.yml` (GitHub Actions), com paridade funcional com a v1. Partilha com a v1 o armazenamento local (fichas, tema, calculadora); tem service worker próprio com âmbito `/v2/`. Os dados da v2 são preparados a partir da v1 (`scripts/extrair-base.mjs`), que continua a ser a fonte até à troca.
+Estado (v2.0, tarefa 1.8 concluída): o workflow `publicar.yml` monta o site com `scripts/montar-site.mjs`: a v2 na raiz, a v1 em `/v1/` e `/v2/` a redirecionar para a raiz. As duas versões partilham o armazenamento local (mesma origem). O service worker da v2 (`sw.js` na raiz) substitui o da v1 nos navegadores que já o tinham; a v1 tem o seu em `/v1/sw.js`. As caches usam prefixos distintos (`prontuario-v2-*` e `prontuario-*`). Os dados da v2 são preparados a partir da v1 (`scripts/extrair-base.mjs`), que continua a ser a fonte até à troca.
 
 
 A v2 é publicada em paralelo (`/v2/`) até haver paridade funcional verificada pelos testes Playwright; depois passa para a raiz e a v1 fica em `/v1/`. Os dados do `localStorage` (fichas, tema, calculadora) são migrados para IndexedDB no primeiro arranque. Publicar a v2 exige mudar o GitHub Pages para "GitHub Actions" como origem.

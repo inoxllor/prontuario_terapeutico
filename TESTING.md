@@ -7,7 +7,7 @@ npm ci                       # uma vez
 npm run validar              # estrutura das fichas
 npm test                     # unitários (Vitest)
 npx playwright install chromium   # uma vez, fora do ambiente com Chromium pré-instalado
-npm run test:e2e             # compila a v2 e corre a interface (Playwright, desktop e telemóvel)
+npm run test:e2e             # compila a v2, monta o site como é publicado (_site/) e corre a interface (Playwright, desktop e telemóvel)
 npm run typecheck            # TypeScript strict
 npm run test:all             # tudo
 ```

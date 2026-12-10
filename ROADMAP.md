@@ -34,7 +34,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 0.6 | Documentação base (este ficheiro, CHANGELOG, DATA_MODEL, CLINICAL_SAFETY, TESTING, decisões, problemas) | ✅ | Ficheiros criados e ligados no README |
 | 0.7 | Texto da calculadora renal não inferir ausência de ajuste | ✅ | Teste Playwright |
 
-## Fase 1 — Pesquisa, interface e PWA
+## Fase 1 — Pesquisa, interface e PWA ✅ (falta só teste manual com leitor de ecrã e em iPhone)
 
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ✅ automático (axe, 0 violações); ⏳ teste manual com leitor de ecrã | Contraste ≥ 4,5:1; axe sem violações graves |
 | 1.6b | Paridade funcional da v2: grupos/subgrupos, DCI sem ficha, Índices, formulário, exportar/importar, PWA própria | ✅ | Testes de paridade em todas as fichas |
 | 1.7 | Migração automática do localStorage da v1 para IndexedDB | ✅ favoritos, histórico, registo de alterações e cópia das fichas; as fichas do utilizador passam a ter o IndexedDB como fonte na troca (1.8) | Fichas, tema e calculadora preservados |
-| 1.8 | Troca: v2 na raiz, v1 em `/v1/` | ⛔ publicação | Paridade funcional em Playwright |
+| 1.8 | Troca: v2 na raiz, v1 em `/v1/` | ✅ aprovada pelo RG e publicada em 2026-12-10 | Paridade funcional em Playwright |
 
 ## Fase 2 — Normalização da base farmacológica
 

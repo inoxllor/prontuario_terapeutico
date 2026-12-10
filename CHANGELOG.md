@@ -4,6 +4,17 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+## [2.0.0] — 2026-12-10 — Tarefa 1.8: a versão 2.0 passa a ser a principal
+
+### Alterado
+- O endereço principal (https://inoxllor.github.io/prontuario_terapeutico/) passa a abrir a v2. A versão anterior continua disponível em `/v1/`. Os endereços `/v2/…` redirecionam para a raiz, mantendo a ficha aberta (`#/ficha/…`).
+- As fichas acrescentadas, o tema, a calculadora, os favoritos e o histórico mantêm-se (mesmo armazenamento no navegador).
+- Quem tinha a aplicação instalada passa a abrir a v2: o service worker da raiz é substituído pelo da v2 na primeira visita com ligação; continua a funcionar sem ligação.
+- Os testes de interface passam a correr sobre o site montado tal como é publicado (`_site/`).
+
+### Dados
+- Nenhuma ficha alterada. `index.html` e as fichas continuam na raiz do repositório; a publicação coloca a v1 em `/v1/`.
+
 ## [1.5.0] — 2026-12-10 — Tarefas 1.6 (acessibilidade) e 1.7 (IndexedDB)
 
 ### Acrescentado

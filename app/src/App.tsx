@@ -66,7 +66,7 @@ export function App() {
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-bg focus:p-2">Saltar para o conteúdo</a>
       <header className="bg-nav text-white">
         <div className="max-w-6xl mx-auto px-4 pt-4 flex flex-wrap items-center gap-3">
-          <h1 className="text-2xl font-semibold mr-auto"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0 pré-visualização</small></h1>
+          <h1 className="text-2xl font-semibold mr-auto"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
           <label className="text-sm flex items-center gap-2"><span className="sr-only sm:not-sr-only">Tema</span>
             <select value={tema} onChange={(e) => setTema(e.target.value)} aria-label="Tema de cores" className="rounded-lg bg-nav border border-white/30 px-2 py-1 text-white">
               <option value="auto">◐ Automático</option>
@@ -106,7 +106,7 @@ export function App() {
         {carga && p === "dados" && <Dados fichas={fichas} aoImportar={recarregarLocais} />}
       </main>
       <footer className="max-w-6xl mx-auto px-4 pb-10 text-xs text-mut">
-        Não é uma publicação oficial do Infarmed. Nenhuma ficha está validada contra o RCM em vigor: confirmar sempre no RCM antes de prescrever. <a href="../" className="underline">Versão atual</a>
+        Não é uma publicação oficial do Infarmed. Nenhuma ficha está validada contra o RCM em vigor: confirmar sempre no RCM antes de prescrever. <a href="v1/" className="underline">Versão anterior (v1)</a>
       </footer>
     </>
   );

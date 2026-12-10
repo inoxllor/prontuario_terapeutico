@@ -1,4 +1,4 @@
-// Testes de interface da v2 (pré-visualização em /v2/). Mesmos cenários de referência da v1.
+// Testes de interface da v2 (na raiz do site desde a tarefa 1.8). Mesmos cenários de referência da v1.
 import { test, expect } from "@playwright/test";
 
 const TOTAL_FICHAS = 459;
@@ -8,12 +8,12 @@ async function abrir(page, { renal, rota = "" } = {}) {
   page.on("pageerror", (e) => erros.push(e.message));
   page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
   if (renal) await page.addInitScript((v) => localStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
-  await page.goto("v2/" + rota);
+  await page.goto("./" + rota);
   await expect(page.getByRole("status")).toContainText(`${TOTAL_FICHAS} fármacos`);
   return erros;
 }
 const abrirPosologia = async (page, id) => {
-  await page.goto(`v2/#/ficha/${id}`);
+  await page.goto(`./#/ficha/${id}`);
   await page.getByRole("tab", { name: "Posologia" }).click();
 };
 
@@ -82,13 +82,13 @@ test("v2: os 12 temas e a escolha partilhada com a v1", async ({ page }) => {
   await expect(page.getByLabel("Tema de cores").locator("option")).toHaveCount(12);
   await page.getByLabel("Tema de cores").selectOption("oceano");
   await expect(page.locator("html")).toHaveAttribute("data-tema", "oceano");
-  await page.goto("./");
+  await page.goto("v1/");
   await expect(page.locator("#thm")).toHaveValue("oceano");
 });
 
 test("v2: ficheiro de fichas em falta avisa lista incompleta", async ({ page }) => {
-  await page.route("**/v2/data/edicao/g05.json", (r) => r.abort());
-  await page.goto("v2/");
+  await page.route("**/data/edicao/g05.json", (r) => r.abort());
+  await page.goto("./");
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "incompleto");
   await expect(page.getByRole("status")).toContainText("lista de fármacos está incompleta");
 });
@@ -103,7 +103,7 @@ test("v2: navegação por grupo e subgrupo, com DCI do Prontuário ainda sem fic
   const cod = await sg.getAttribute("data-sg");
   await sg.click();
   await expect(page).toHaveURL(new RegExp(`#/grupo/3/${cod.replace(/\./g, "\\.")}$`));
-  await page.goto("v2/#/grupo/1");
+  await page.goto("./#/grupo/1");
   const pend = page.getByTestId("pendentes");
   await expect(pend).toBeVisible();
   const primeira = pend.locator("a").first();
@@ -118,7 +118,7 @@ test("v2: índices por gravidez com categorias e filtro", async ({ page }) => {
   await expect(ix).toContainText("Categorias deduzidas automaticamente");
   await ix.getByRole("button", { name: /Contraindicado/ }).click();
   await expect(ix.locator("section").first()).toContainText("Contraindicado");
-  await page.goto("v2/#/indices/grupo");
+  await page.goto("./#/indices/grupo");
   await expect(page.getByTestId("indice-grupos")).toContainText("459 fármacos");
 });
 
@@ -146,8 +146,8 @@ test("v2: favoritos e histórico", async ({ page }) => {
   await abrir(page, { rota: "#/ficha/metformina" });
   await page.getByTestId("favorito").click();
   await expect(page.getByTestId("favorito")).toHaveAttribute("aria-pressed", "true");
-  await page.goto("v2/#/ficha/sinvastatina");
-  await page.goto("v2/#/favoritos");
+  await page.goto("./#/ficha/sinvastatina");
+  await page.goto("./#/favoritos");
   await expect(page.getByTestId("favoritos")).toContainText("Metformina");
   await expect(page.getByTestId("historico")).toContainText("Sinvastatina");
   await page.reload();
@@ -169,10 +169,10 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("indicações");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Criada");
-  await page.goto("./");
+  await page.goto("v1/");
   await page.fill("#q", "Fármaco de teste v2");
   await expect(page.locator('button.card[data-id="farmaco-de-teste-v2"]')).toBeVisible();
-  await page.goto("v2/#/ficha/farmaco-de-teste-v2");
+  await page.goto("./#/ficha/farmaco-de-teste-v2");
   await page.getByRole("button", { name: "Remover" }).click();
   await expect(page.locator('main a[data-id="farmaco-de-teste-v2"]')).toHaveCount(0);
 });
@@ -184,7 +184,7 @@ test("v2: importação valida os dados e não executa HTML", async ({ page }) =>
   await page.fill("#imp", JSON.stringify([{ id: "teste-xss", dci: "<img src=x onerror=alert(1)>Teste XSS", grupo: 1, rcm: "javascript:alert(3)", int: [["a", "b", 9]] }]));
   await page.getByRole("button", { name: "Importar" }).click();
   await expect(page.getByTestId("msg-dados")).toContainText("1 fármaco(s) importado(s)");
-  await page.goto("v2/#/ficha/teste-xss");
+  await page.goto("./#/ficha/teste-xss");
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("<img src=x onerror=alert(1)>Teste XSS");
   await expect(page.locator("main img")).toHaveCount(0);
   await expect(page.locator('a[href^="javascript:"]')).toHaveCount(0);
@@ -192,15 +192,15 @@ test("v2: importação valida os dados e não executa HTML", async ({ page }) =>
 });
 
 test("v2: funciona sem rede e avisa que mostra a cópia local", async ({ page, context }) => {
-  await page.goto("v2/");
+  await page.goto("./");
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.reload();
-  await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL ?? "")).toContain("/v2/sw.js");
+  await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL ?? "")).toMatch(/:\d+\/sw\.js$/);
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "cache");
   await expect(page.getByRole("status")).toContainText("Sem ligação: a mostrar a cópia local");
-  await page.goto("v2/#/ficha/metformina");
+  await page.goto("./#/ficha/metformina");
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await context.setOffline(false);
 });
@@ -214,4 +214,12 @@ test("v2: favoritos antigos do localStorage passam para IndexedDB", async ({ pag
   expect(emIdb).toEqual(["sinvastatina"]);
   await page.reload();
   await expect(page.getByTestId("favoritos")).toContainText("Sinvastatina");
+});
+
+test("troca de versões: /v2/ redireciona para a raiz mantendo o endereço da ficha; v1 em /v1/", async ({ page }) => {
+  await page.goto("v2/#/ficha/metformina");
+  await expect(page).toHaveURL(/:\d+\/#\/ficha\/metformina$/);
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
+  await page.getByRole("link", { name: "Versão anterior (v1)" }).click();
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
 });

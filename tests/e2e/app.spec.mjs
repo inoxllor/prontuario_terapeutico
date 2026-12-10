@@ -10,13 +10,13 @@ async function abrir(page, { renal } = {}) {
   page.on("pageerror", (e) => erros.push(e.message));
   page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
   if (renal) await page.addInitScript((v) => localStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
-  await page.goto("./");
+  await page.goto("v1/");
   await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
   return erros;
 }
 
 async function abrirFicha(page, id) {
-  await page.goto("./#consultar");
+  await page.goto("v1/#consultar");
   await page.locator(`button.card[data-id="${id}"]`).click();
   await expect(page.locator("article.mono")).toBeVisible();
 }
@@ -88,7 +88,7 @@ test("calculadora renal: introdução manual dos dados", async ({ page }) => {
 
 test("verificador de interações deteta interação registada e mantém o aviso", async ({ page }) => {
   await abrir(page);
-  await page.goto("./#interacoes");
+  await page.goto("v1/#interacoes");
   for (const n of ["Sinvastatina", "Gemfibrozil"]) {
     await page.fill("#ixin", n);
     await page.press("#ixin", "Enter");
@@ -99,7 +99,7 @@ test("verificador de interações deteta interação registada e mantém o aviso
 
 test("verificador sem interações registadas não afirma segurança", async ({ page }) => {
   await abrir(page);
-  await page.goto("./#interacoes");
+  await page.goto("v1/#interacoes");
   for (const n of ["Cetirizina", "Paracetamol"]) {
     await page.fill("#ixin", n);
     await page.press("#ixin", "Enter");
@@ -112,10 +112,10 @@ test("importação de JSON não executa HTML nem ligações javascript:", async 
   let dialogo = false;
   page.on("dialog", (d) => { dialogo = true; d.dismiss(); });
   const malicioso = [{ id: "teste-xss", dci: "<img src=x onerror=alert(1)>Teste XSS", grupo: 1, ind: "<script>alert(2)</script>", rcm: "javascript:alert(3)", int: [] }];
-  await page.goto("./#dados");
+  await page.goto("v1/#dados");
   await page.fill("#imp", JSON.stringify(malicioso));
   await page.click("#impb");
-  await page.goto("./#consultar");
+  await page.goto("v1/#consultar");
   await page.fill("#q", "Teste XSS");
   await page.locator('button.card[data-id="teste-xss"]').click();
   await expect(page.locator("article.mono h2")).toHaveText("<img src=x onerror=alert(1)>Teste XSS");
@@ -135,7 +135,7 @@ test("tema escolhido persiste após recarregar", async ({ page }) => {
 
 test("separador Índices abre e lista fichas", async ({ page }) => {
   await abrir(page);
-  await page.goto("./#indices/gravidez");
+  await page.goto("v1/#indices/gravidez");
   await expect(page.locator("#ixout")).not.toBeEmpty();
 });
 
