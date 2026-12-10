@@ -1,13 +1,21 @@
 # Subagentes do Claude Code
 
-Agentes usados pelo Claude Code neste repositório (pedir, por exemplo, "usa o ficha-reviewer no g05").
+Fluxo de trabalho com três papéis (proposto pelo RG, dez. 2026), atribuídos aos agentes já existentes em vez de criar agentes duplicados. Pedir, por exemplo, "usa o ficha-reviewer no g05" ou "passa o code-reviewer e o ui-ux-tester neste PR".
+
+| Papel | Responsável por | Agentes |
+|---|---|---|
+| 🤖 1. Desenvolvimento | Programação, interface, arquitetura, integração de funcionalidades, correção de erros | `javascript-pro` |
+| 🧪 2. Qualidade | Testes automatizados, regressões, segurança informática, desempenho, compatibilidade móvel, acessibilidade | `code-reviewer` (código, segurança, desempenho), `ui-ux-tester` (fluxos e telemóvel), `accessibility-tester` (WCAG) |
+| 🩺 3. Revisão de conteúdo clínico | Referências documentais, dados incompletos, inconsistências farmacológicas, relatórios de revisão | `ficha-reviewer` |
+
+Sequência por tarefa: Desenvolvimento implementa com testes → Qualidade revê o diff e corre `npm run test:all` → Revisão clínica intervém sempre que a tarefa toca em fichas ou em lógica clínica (calculadoras, interações, índices). Nenhum agente altera texto clínico ou marca fichas como validadas: isso é do RG.
 
 | Agente | Para quê | Origem |
 |---|---|---|
-| `ficha-reviewer` | Rever fichas: campos, códigos PT, formato do ajuste renal, alvos de interações e tags, ids duplicados, doses implausíveis | próprio |
+| `ficha-reviewer` | Rever fichas: fontes, dados em falta, campos, códigos PT, ajuste renal, interações e tags, ids, doses implausíveis; relatórios em `docs/revisoes/` | próprio |
 | `accessibility-tester` | Contraste dos temas, navegação por teclado, leitores de ecrã, alvos de toque no telemóvel | VoltAgent |
 | `ui-ux-tester` | Testar os fluxos da página (pesquisa, fichas, calculadora renal, interações, formulário) com Playwright | VoltAgent |
-| `code-reviewer` | Rever alterações ao `index.html` antes de juntar ao main (só leitura) | VoltAgent |
-| `javascript-pro` | Escrever ou refazer o JavaScript sem dependências do `index.html` | VoltAgent |
+| `code-reviewer` | Rever alterações antes de juntar ao main: qualidade, segurança, desempenho (só leitura) | VoltAgent |
+| `javascript-pro` | Escrever ou refazer o código (JavaScript na v1, TypeScript/React na v2) | VoltAgent |
 
 Os agentes marcados VoltAgent vêm de [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) (licença MIT, © 2025 VoltAgent), com um bloco de contexto do Prontuário acrescentado e ferramentas ajustadas.

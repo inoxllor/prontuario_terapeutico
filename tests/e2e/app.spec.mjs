@@ -1,0 +1,154 @@
+// Testes de interface da versão atual (index.html). Verificam o comportamento da aplicação,
+// não a correção clínica das fichas, que depende de revisão humana contra o RCM.
+import { test, expect } from "@playwright/test";
+
+const TOTAL_FICHAS = 459;
+
+/** Abre a página, recolhe erros de consola e espera pelo carregamento dos pacotes edicao/gNN.json. */
+async function abrir(page, { renal } = {}) {
+  const erros = [];
+  page.on("pageerror", (e) => erros.push(e.message));
+  page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
+  if (renal) await page.addInitScript((v) => localStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
+  await page.goto("./");
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  return erros;
+}
+
+async function abrirFicha(page, id) {
+  await page.goto("./#consultar");
+  await page.locator(`button.card[data-id="${id}"]`).click();
+  await expect(page.locator("article.mono")).toBeVisible();
+}
+
+test("carrega todas as fichas sem erros de JavaScript", async ({ page }) => {
+  const erros = await abrir(page);
+  expect(erros).toEqual([]);
+  await expect(page.locator("button.card")).toHaveCount(TOTAL_FICHAS);
+});
+
+test("pesquisa por DCI, nome comercial e sem acentos", async ({ page }) => {
+  await abrir(page);
+  await page.fill("#q", "metformina");
+  await expect(page.locator('button.card[data-id="metformina"]')).toBeVisible();
+  await page.fill("#q", "Risidon");
+  await expect(page.locator('button.card[data-id="metformina"]')).toBeVisible();
+  await page.fill("#q", "acido valproico");
+  await expect(page.locator('button.card[data-id="acido-valproico"]')).toBeVisible();
+  await page.fill("#q", "xyzxyzxyz");
+  await expect(page.locator("button.card")).toHaveCount(0);
+});
+
+test("monografia mostra as secções na ordem obrigatória e o aviso de confirmação", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "metformina");
+  const titulos = await page.locator("article.mono .sec h3").allTextContents();
+  const ordem = ["Indicações", "Reações adversas", "Contraindicações e precauções", "Interações", "Posologia"];
+  expect(titulos.slice(0, ordem.length)).toEqual(ordem);
+  await expect(page.locator("article.mono .meta")).toContainText("confirmar no RCM");
+});
+
+// Valores de referência calculados à mão a partir das fórmulas publicadas:
+// Cockcroft-Gault (1976): ClCr = (140 − idade) × peso / (72 × Cr) [× 0,85 se mulher]
+// CKD-EPI 2021 sem raça (Inker et al., NEJM 2021;385:1737-49).
+test("calculadora renal: Cockcroft-Gault e CKD-EPI 2021 com valores de referência", async ({ page }) => {
+  // Homem, 60 anos, 70 kg, Cr 1,0 mg/dL, sem altura → CG = 80×70/72 = 77,8; CKD-EPI 2021 = 86
+  await abrir(page, { renal: { age: "60", sex: "M", wt: "70", scr: "1.0", u: "mg" } });
+  await abrirFicha(page, "metformina");
+  const out = page.locator("#cout");
+  await expect(out).toContainText("ClCr (Cockcroft-Gault)78");
+  await expect(out).toContainText("TFGe (CKD-EPI 2021)86");
+});
+
+test("calculadora renal: mulher e creatinina em µmol/L", async ({ page }) => {
+  // Mulher, 50 anos, 60 kg, Cr 53,04 µmol/L (= 0,6 mg/dL) → CG = 90×60/(72×0,6)×0,85 = 106,3; CKD-EPI 2021 = 109
+  await abrir(page, { renal: { age: "50", sex: "F", wt: "60", scr: "53.04", u: "umol" } });
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#cout")).toContainText("ClCr (Cockcroft-Gault)106");
+  await expect(page.locator("#cout")).toContainText("TFGe (CKD-EPI 2021)109");
+});
+
+test("calculadora renal: destaca o escalão de ajuste da ficha", async ({ page }) => {
+  // Homem, 80 anos, 60 kg, Cr 2,0 mg/dL → CKD-EPI 2021 = 33: deve destacar o escalão "30–44" da ficha da metformina
+  await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#cout")).toContainText("TFGe (CKD-EPI 2021)33");
+  await expect(page.locator("#irbox .hl")).toContainText("30–44");
+});
+
+test("calculadora renal: introdução manual dos dados", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#cout")).toContainText("Preencha idade, peso e creatinina");
+  await page.fill('input[data-r="age"]', "60");
+  await page.fill('input[data-r="wt"]', "70");
+  await page.fill('input[data-r="scr"]', "1,0");
+  await expect(page.locator("#cout")).toContainText("ClCr (Cockcroft-Gault)78");
+});
+
+test("verificador de interações deteta interação registada e mantém o aviso", async ({ page }) => {
+  await abrir(page);
+  await page.goto("./#interacoes");
+  for (const n of ["Sinvastatina", "Gemfibrozil"]) {
+    await page.fill("#ixin", n);
+    await page.press("#ixin", "Enter");
+  }
+  await expect(page.locator("#ixres")).toContainText("Sinvastatina + Gemfibrozil");
+  await expect(page.locator("#ixres")).toContainText("Ausência de alerta não garante ausência de interação");
+});
+
+test("verificador sem interações registadas não afirma segurança", async ({ page }) => {
+  await abrir(page);
+  await page.goto("./#interacoes");
+  for (const n of ["Cetirizina", "Paracetamol"]) {
+    await page.fill("#ixin", n);
+    await page.press("#ixin", "Enter");
+  }
+  await expect(page.locator("#ixres")).toContainText("Ausência de alerta não garante ausência de interação");
+});
+
+test("importação de JSON não executa HTML nem ligações javascript:", async ({ page }) => {
+  await abrir(page);
+  let dialogo = false;
+  page.on("dialog", (d) => { dialogo = true; d.dismiss(); });
+  const malicioso = [{ id: "teste-xss", dci: "<img src=x onerror=alert(1)>Teste XSS", grupo: 1, ind: "<script>alert(2)</script>", rcm: "javascript:alert(3)", int: [] }];
+  await page.goto("./#dados");
+  await page.fill("#imp", JSON.stringify(malicioso));
+  await page.click("#impb");
+  await page.goto("./#consultar");
+  await page.fill("#q", "Teste XSS");
+  await page.locator('button.card[data-id="teste-xss"]').click();
+  await expect(page.locator("article.mono h2")).toHaveText("<img src=x onerror=alert(1)>Teste XSS");
+  await expect(page.locator("article.mono img")).toHaveCount(0);
+  await expect(page.locator('article.mono a[href^="javascript:"]')).toHaveCount(0);
+  expect(dialogo).toBe(false);
+});
+
+test("tema escolhido persiste após recarregar", async ({ page }) => {
+  await abrir(page);
+  const opcoes = await page.locator("#thm option").evaluateAll((os) => os.map((o) => o.value));
+  const escolhido = opcoes.find((v) => v !== "auto");
+  await page.selectOption("#thm", escolhido);
+  await page.reload();
+  await expect(page.locator("#thm")).toHaveValue(escolhido);
+});
+
+test("separador Índices abre e lista fichas", async ({ page }) => {
+  await abrir(page);
+  await page.goto("./#indices/gravidez");
+  await expect(page.locator("#ixout")).not.toBeEmpty();
+});
+
+test("calculadora renal: sem escalão correspondente não afirma que não há ajuste", async ({ page }) => {
+  // Homem, 30 anos, 80 kg, Cr 0,8 mg/dL → função renal normal; nenhum escalão da ficha da metformina corresponde
+  await abrir(page, { renal: { age: "30", sex: "M", wt: "80", scr: "0.8", u: "mg" } });
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#irnote")).toContainText("Isto não significa que o ajuste seja desnecessário");
+});
+
+test("posologia indica as vias de administração (deduzidas e marcadas como não validadas)", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#vias")).toContainText("PO");
+  await expect(page.locator("#vias")).toContainText("não validadas");
+});

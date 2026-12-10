@@ -1,0 +1,54 @@
+# Registo de alterações
+
+Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). Datas em AAAA-MM-DD.
+
+## [Por publicar]
+
+## [1.3.0] — 2026-12-10 — Fase 1, tarefas 1.2 e 1.3: v2 em pré-visualização e vias de administração
+
+### Acrescentado
+- **Vias de administração na posologia** (pedido do RG), na v1 e na v2. Campo novo opcional `vias` (vocabulário: PO, SL, IV, IM, SC, inalatória, nasal, tópica, oftálmica, auricular, retal, vaginal, transdérmica), validado pelo `npm run validar` e editável no formulário. Sem o campo, as vias são deduzidas só do texto da própria ficha (apresentações e posologia) e mostradas como "deduzidas… não validadas"; sem nada deduzível aparece "Informação não disponível ou não validada.". Relatório para revisão: `docs/revisoes/2026-12-10-vias-deduzidas.md` (443 fichas com vias deduzidas, 16 sem nenhuma).
+- **v2 (pré-visualização)** em `app/` (React 19, TypeScript strict, Vite 8, Tailwind 4), compilada para `/v2/`: lista e pesquisa, monografia com separadores acessíveis (teclado), aviso de estado de validação em cada ficha, "Informação não disponível ou não validada." em campos vazios, calculadora renal (partilha os valores com a v1), verificador de interações, tema claro/escuro, indicação da origem e data dos dados.
+- Lógica clínica em TypeScript (`app/src/domain/`): função renal, escalões de ajuste, interações, vias. Testes de paridade com a v1 (mesmos casos de referência; vias comparadas ficha a ficha).
+- `scripts/extrair-base.mjs`: prepara os dados da v2 a partir da v1 sem a alterar.
+- Testes: Vitest 32, Playwright 54 (v1 + PWA + v2, desktop e telemóvel).
+
+### Acrescentado (publicação)
+- Workflow `.github/workflows/publicar.yml`: em cada push para `main` valida, testa, compila e publica no GitHub Pages a v1 (raiz) e a v2 (`/v2/`). Requer a origem do Pages em "GitHub Actions".
+
+### Corrigido
+- Service worker: deixou de tratar como página da v1 qualquer navegação no mesmo âmbito (evita guardar a v2 no lugar da v1).
+
+### Dados
+- Nenhuma ficha alterada.
+
+## [1.2.0] — 2026-12-10 — Fase 1, tarefa 1.1: PWA
+
+### Acrescentado
+- Aplicação instalável (PWA): `manifest.webmanifest`, ícones em `icons/` (gerados por `scripts/gerar-icones.mjs`), botão "Instalar no dispositivo" quando o navegador o permite.
+- Funcionamento offline: service worker (`sw.js`) guarda a página, os 21 ficheiros de fichas e os tipos de letra; página e fichas são pedidas primeiro à rede (limite de 6 s) e só sem rede se usa a cópia local.
+- Indicação da origem e data dos dados por baixo da barra de estado: "Fichas atualizadas a partir do servidor em …", ou aviso "Sem ligação: a mostrar a cópia local das fichas obtida em …", ou aviso de lista incompleta quando algum ficheiro de fichas não carregou (antes falhava em silêncio).
+- Atualização automática das fichas quando a ligação volta.
+- Testes: `tests/e2e/pwa.spec.mjs` (manifest, com rede, sem rede, ficheiro em falta) e teste unitário que garante que o service worker guarda os mesmos ficheiros que a página carrega.
+
+### Dados
+- Nenhuma ficha alterada.
+
+## [1.1.0] — 2026-12-10 — Fase 0
+
+### Acrescentado
+- Validação estrutural de todas as fichas (`npm run validar`): campos obrigatórios, tipos, ids únicos entre origens, subgrupo PT existente e do grupo certo, formato das interações, ligação RCM só `https://`. Avisos não bloqueantes: sem RCM, sem aleitamento, marcas "(confirmar)", ajuste renal sem ClCr/TFG.
+- Testes unitários (Vitest, 12) e de interface (Playwright, 13 cenários × desktop e telemóvel).
+- CI no GitHub Actions: validação, testes e auditoria de dependências em cada pull request.
+- Documentação: ARCHITECTURE, ROADMAP, DATA_MODEL, CLINICAL_SAFETY, TESTING, CHANGELOG, decisões técnicas e problemas conhecidos.
+- Servidor local de desenvolvimento (`npm run serve`).
+
+### Alterado
+- Calculadora renal: quando o valor calculado não corresponde a nenhum escalão da ficha, o texto deixa de dizer "não há ajuste indicado" e passa a avisar que isso não significa que o ajuste seja desnecessário.
+
+### Dados
+- Nenhuma ficha alterada.
+
+## [1.0.0] — 2026-12-10
+
+Versão anterior à Fase 0: 459 fichas, 20 grupos e subgrupos PT, pesquisa, Índices (grupo, gravidez, aleitamento, pediatria), verificador de interações, calculadora renal, 12 temas, formulário com exportação/importação JSON (PRs #1–#5).
