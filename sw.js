@@ -8,7 +8,7 @@
  *  - Tipos de letra do Google: cópia local, atualizada em segundo plano.
  * Não guarda nem envia dados do utilizador (fichas próprias e calculadora ficam no localStorage da página).
  */
-const VERSAO = "2026-12-10.2";
+const VERSAO = "2026-12-10.3";
 const NUCLEO = "prontuario-nucleo-" + VERSAO;
 const DADOS = "prontuario-dados";
 const FONTES = "prontuario-fontes";

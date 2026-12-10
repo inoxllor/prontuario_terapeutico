@@ -25,7 +25,7 @@ Ordem de prioridade na fusão: `B` → `edicao/*.json` → `farmacos.json`... �
 
 Lacunas face ao briefing: sem código ATC, campo `vias` ainda por preencher (só deduzido), monitorização, data de revisão por ficha, estado de validação, versão do registo, nem proveniência por campo.
 
-## v2 (proposta, Fase 2)
+## v2 (Fase 2: implementado em `app/src/domain/esquema.ts`)
 
 ```ts
 type Proveniencia = "oficial" | "outra-fonte" | "utilizador" | "nao-validada";
@@ -52,3 +52,11 @@ interface Interacao {
 ```
 
 Regras de conversão v1 → v2 (script, sem alterar texto clínico): cada campo de texto passa a `{valor, proveniencia: "nao-validada"}`; vazio → `valor: null`; gravidade 3/2/1 → grave/moderada/ligeira (a confirmar pelo RG); ATC, vias e monitorização ficam `null` até haver fonte oficial. Teste de ida e volta garante que nenhum texto se perde.
+
+### Estado da implementação (tarefa 2.1)
+
+- `paraV2` e `paraV1` em `app/src/domain/esquema.ts`; teste `tests/unit/v2/esquema.test.ts` faz ida e volta nas 459 fichas sem perda de texto.
+- Diferenças face à proposta acima, para não perder dados da v1: `marcas` fica texto (não lista); campos extra `subgrupo {codigo, nome}`, `interacoesTexto` (`intx`), `referencias` (`fonte`), `notas`, `atualizadoEm`, `revisor`, `esquema`.
+- Interações: `gravidade` fica `"nao-determinada"` e a escala 1–3 da v1 é guardada em `escalaV1` até o RG validar o mapeamento 3/2/1 → grave/moderada/ligeira.
+- Listas (`vias`, `classes`, `alvo`) são separadas por vírgula; ao voltar à v1 são unidas com ", " (é o formato de todas as fichas atuais).
+- A aplicação continua a ler o formato v1; a troca para o esquema v2 no armazenamento será uma alteração incompatível e pede aprovação.
