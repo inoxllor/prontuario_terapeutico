@@ -13,4 +13,5 @@
 | D10 | 2026-12-10 | TypeScript 7, React 19, Vite 8, Tailwind 4 | Versões estáveis atuais, sem vulnerabilidades conhecidas (`npm audit`) | — |
 | D11 | 2026-12-10 | v1 e v2 partilham o armazenamento local (fichas, tema, calculadora) até à migração para IndexedDB | O utilizador pode alternar entre versões sem perder nada | Armazenamento separado |
 | D12 | 2026-12-10 | Pesquisa aproximada (Fuse.js) só quando não há resultados exatos, e com aviso | Evitar que um erro de escrita leve à ficha errada sem o utilizador perceber | Misturar sempre resultados aproximados |
+| D13 | 2026-12-10 | IndexedDB (via `idb`, ~1 KB) para favoritos, histórico, registo de alterações e cópia das fichas; as fichas do utilizador mantêm o localStorage como fonte enquanto a v1 existir | Manter a partilha com a v1 sem perder a rastreabilidade | Mudar já tudo para IndexedDB (a v1 deixaria de ver as fichas) |
 | D7 | 2026-12-10 | PWA primeiro na v1 (tarefa 1.1) | Benefício offline imediato; manifest, ícones e lógica de sincronização reutilizáveis na v2 | Esperar pela v2 |

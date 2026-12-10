@@ -13,6 +13,6 @@
 | P9 | Baixa (segurança) | Código residual de base de dados partilhada (`window.claude.use("db")`), inativo no GitHub Pages | Remover na v2 |
 | P10 | Baixa (segurança) | Sem Content-Security-Policy | Acrescentar na v2 (a v1 usa estilos e scripts inline) |
 | P13 | Média | Campo `vias` vazio nas 459 fichas; vias apenas deduzidas; 16 fichas sem via deduzível (ex.: soluções para perfusão, insulinas) | Revisão do relatório; tarefa 2.2b |
-| P14 | Baixa | Favoritos, histórico e fichas do utilizador em localStorage (o briefing pede IndexedDB) | Tarefa 1.7 |
-| P15 | Baixa | Acessibilidade da v2 ainda sem auditoria formal (WCAG 2.1 AA) | Tarefa 1.6 |
+| P14 | Baixa | Fichas do utilizador ainda com o localStorage como fonte (cópia em IndexedDB), por compatibilidade com a v1 | Troca 1.8 |
+| P15 | Baixa | Acessibilidade: testes automáticos sem violações; falta teste manual com leitor de ecrã (VoiceOver/TalkBack) | RG ou utilizador de teste |
 | P11 | Baixa | Fichas do utilizador só no navegador, sem cópia de segurança automática | IndexedDB + exportação na v2 |

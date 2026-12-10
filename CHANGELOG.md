@@ -4,6 +4,17 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+## [1.5.0] — 2026-12-10 — Tarefas 1.6 (acessibilidade) e 1.7 (IndexedDB)
+
+### Acrescentado
+- Testes automáticos de acessibilidade (axe-core, WCAG 2.0/2.1 A e AA) em 8 páginas da v2 × 4 temas (claro, escuro, alto contraste claro, oceano) × desktop e telemóvel: sem violações.
+- v2: favoritos e histórico passam para IndexedDB (migração automática do localStorage na primeira utilização).
+- v2: registo de alterações às fichas em IndexedDB (criada, editada com os campos alterados, removida, reposta, importada; data e versões anterior e nova), visível no separador "Fonte" de cada ficha.
+- v2: cópia de segurança das fichas do utilizador em IndexedDB.
+
+### Corrigido
+- v1: caixa de importação de JSON sem rótulo acessível (única violação axe encontrada na v1).
+
 ## [1.4.0] — 2026-12-10 — v2: paridade com a v1 e tarefas 1.4 e 1.5
 
 ### Acrescentado (v2, `/v2/`)
