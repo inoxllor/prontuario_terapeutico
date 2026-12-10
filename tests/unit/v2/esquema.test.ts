@@ -34,7 +34,7 @@ describe("esquema v2", () => {
       expect(m.monitorizacao.valor).toBeNull();
       for (const v of Object.values(m)) if (v && typeof v === "object" && "proveniencia" in v) expect(v.proveniencia).toBe("nao-validada");
       for (const i of m.interacoes) {
-        expect(i.gravidade).toBe("nao-determinada");
+        expect(i.gravidade).toBe({ 3: "grave", 2: "moderada", 1: "ligeira" }[i.escalaV1]);
         expect(i.mecanismo.valor).toBeNull();
         expect(i.recomendacao.valor).toBeNull();
       }

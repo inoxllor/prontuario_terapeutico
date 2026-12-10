@@ -5,9 +5,9 @@
  * - Nenhum texto clínico é alterado: cada campo de texto da v1 passa a { valor, proveniencia: "nao-validada" }.
  * - Campo vazio ou só com espaços → valor null (mostrado como "Informação não disponível ou não validada.").
  * - Todas as fichas convertidas ficam com estado "nao-validada"; só um revisor humano muda isso (tarefa 2.4).
- * - A gravidade das interações NÃO é traduzida para grave/moderada/ligeira enquanto o RG não validar o mapeamento:
- *   fica "nao-determinada" e a escala original (1–3) é guardada em escalaV1.
- * - ATC e monitorização ficam null até haver fonte oficial (tarefa 2.3).
+ * - Gravidade das interações: 3 → grave, 2 → moderada, 1 → ligeira (mapeamento validado pelo RG em 2026-12-10).
+ *   A escala original (1–3) também é guardada em escalaV1.
+ * - ATC e monitorização ficam null até haver fonte oficial (tarefa 2.3: base de dados do Infarmed, escolhida pelo RG).
  * - paraV1(paraV2(f)) devolve a ficha original (teste de ida e volta em todas as fichas).
  */
 import type { FichaV1, Gravidade, InteracaoV1 } from "../types/medicamento";
@@ -39,7 +39,7 @@ export interface InteracaoV2 {
   mecanismo: Campo;
   consequencia: Campo;
   gravidade: GravidadeV2;
-  /** escala da v1 (3 = evitar, 2 = ajustar/vigiar, 1 = menor), guardada até o mapeamento ser validado */
+  /** escala da v1 (3 = evitar, 2 = ajustar/vigiar, 1 = menor) */
   escalaV1: Gravidade;
   recomendacao: Campo;
   revistoEm: string | null;
@@ -82,6 +82,9 @@ export interface Medicamento {
   classes: string[];
 }
 
+/** Mapeamento validado pelo RG (2026-12-10). */
+export const GRAVIDADE_V1: Record<Gravidade, GravidadeV2> = { 3: "grave", 2: "moderada", 1: "ligeira" };
+
 const vazio = (s: string | undefined): s is undefined => s === undefined || !s.trim();
 const campo = (s: string | undefined): Campo => ({ valor: vazio(s) ? null : s, proveniencia: "nao-validada" });
 const lista = (s: string | undefined, sep: RegExp): string[] =>
@@ -113,7 +116,7 @@ export function paraV2(f: FichaV1): Medicamento {
       alvo: lista(alvo, /,/),
       mecanismo: { valor: null, proveniencia: "nao-validada" },
       consequencia: campo(efeito),
-      gravidade: "nao-determinada",
+      gravidade: GRAVIDADE_V1[g],
       escalaV1: g,
       recomendacao: { valor: null, proveniencia: "nao-validada" },
       revistoEm: null,

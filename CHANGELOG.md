@@ -4,7 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
-- Tarefa 2.1: esquema v2 com proveniência e estado de validação por campo, conversão v1 ⇄ v2 sem perda (testada nas 459 fichas). Tudo fica "não validada"; ATC, monitorização, mecanismo e recomendação ficam vazios até haver fonte.
+- Tarefa 2.1: esquema v2 com proveniência e estado de validação por campo, conversão v1 ⇄ v2 sem perda (testada nas 459 fichas). Tudo fica "não validada"; ATC, monitorização, mecanismo e recomendação ficam vazios até haver fonte. Gravidade 3/2/1 → grave/moderada/ligeira (validado pelo RG).
 - Tarefa 2.2 (v1): campos sem dados mostram "Informação não disponível ou não validada." (insuficiência renal e hepática, crianças, gravidez, posologia, interações).
 
 ## [2.0.0] — 2026-12-10 — Tarefa 1.8: a versão 2.0 passa a ser a principal
