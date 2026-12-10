@@ -48,6 +48,14 @@ test("monografia mostra as secções na ordem obrigatória e o aviso de confirma
   await expect(page.locator("article.mono .meta")).toContainText("confirmar no RCM");
 });
 
+test("campos sem dados mostram 'Informação não disponível ou não validada.'", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "naloxona");
+  const pos = page.locator("article.mono .sec", { has: page.getByRole("heading", { name: "Posologia", exact: true }) });
+  await expect(pos.locator("p.psub", { hasText: "Insuficiência renal:" })).toContainText("Informação não disponível ou não validada.");
+  await expect(pos.locator("p.psub", { hasText: "Insuficiência hepática:" })).toContainText("Informação não disponível ou não validada.");
+});
+
 // Valores de referência calculados à mão a partir das fórmulas publicadas:
 // Cockcroft-Gault (1976): ClCr = (140 − idade) × peso / (72 × Cr) [× 0,85 se mulher]
 // CKD-EPI 2021 sem raça (Inker et al., NEJM 2021;385:1737-49).
