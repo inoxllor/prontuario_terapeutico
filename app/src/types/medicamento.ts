@@ -43,3 +43,8 @@ export interface Classificacao {
 }
 
 export const NAO_DISPONIVEL = "Informação não disponível ou não validada.";
+
+/** Ficha como a aplicação a usa: indica se é da edição base, nova ou editada pelo utilizador neste navegador. */
+export interface FichaApp extends FichaV1 {
+  origem: "base" | "novo" | "editado";
+}

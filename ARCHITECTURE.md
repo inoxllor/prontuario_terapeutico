@@ -64,7 +64,7 @@ Diferenças face à proposta: os dados ficam em `data/` na raiz e não em `src/d
 
 ## Transição
 
-Estado (v1.3): a v2 compila para `v2/` e é testada no CI, mas ainda não está publicada: o GitHub Pages publica a raiz do `main` sem compilar. Para a publicar em `/v2/` é preciso um workflow de deploy e mudar a origem do Pages para "GitHub Actions" (tarefa 1.2b). Os dados da v2 são preparados a partir da v1 (`scripts/extrair-base.mjs`), que continua a ser a fonte até à troca.
+Estado (v1.4): a v2 está publicada em `/v2/` pelo workflow `publicar.yml` (GitHub Actions), com paridade funcional com a v1. Partilha com a v1 o armazenamento local (fichas, tema, calculadora); tem service worker próprio com âmbito `/v2/`. Os dados da v2 são preparados a partir da v1 (`scripts/extrair-base.mjs`), que continua a ser a fonte até à troca.
 
 
 A v2 é publicada em paralelo (`/v2/`) até haver paridade funcional verificada pelos testes Playwright; depois passa para a raiz e a v1 fica em `/v1/`. Os dados do `localStorage` (fichas, tema, calculadora) são migrados para IndexedDB no primeiro arranque. Publicar a v2 exige mudar o GitHub Pages para "GitHub Actions" como origem.

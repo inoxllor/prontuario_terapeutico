@@ -4,6 +4,22 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+## [1.4.0] — 2026-12-10 — v2: paridade com a v1 e tarefas 1.4 e 1.5
+
+### Acrescentado (v2, `/v2/`)
+- Navegação por grupos e subgrupos (subgrupos recolhíveis no telemóvel) e lista das DCI do Prontuário (11.ª ed.) ainda sem ficha, com atalho para o formulário já preenchido.
+- Separador Índices: por grupo, gravidez, aleitamento e pediatria, com filtros e categorias (mesmas regras da v1, verificadas ficha a ficha).
+- Formulário para acrescentar, editar, remover ou repor fichas; exportar (copiar ou descarregar) e importar JSON com validação. As fichas do utilizador são as mesmas na v1 e na v2 (mesmo armazenamento).
+- Os 12 temas da v1; a escolha é partilhada entre as duas versões.
+- PWA própria da v2: instalável e utilizável sem ligação, com aviso quando mostra a cópia local.
+- Pesquisa tolerante a erros de escrita (Fuse.js) quando não há resultados exatos, com aviso "resultados aproximados"; sugestões automáticas enquanto se escreve (teclado e toque); filtro por via de administração.
+- Favoritos e histórico de fichas vistas (neste navegador).
+- Ligação "Saltar para o conteúdo" e navegação por teclado nas sugestões e separadores.
+
+### Testes
+- Paridade v1 ↔ v2 em todas as fichas: subgrupo, DCI sem ficha, ordenação, categorias dos Índices.
+- Vitest 38, Playwright 70 (35 cenários × desktop e telemóvel).
+
 ## [1.3.0] — 2026-12-10 — Fase 1, tarefas 1.2 e 1.3: v2 em pré-visualização e vias de administração
 
 ### Acrescentado

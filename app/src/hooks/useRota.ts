@@ -1,19 +1,39 @@
 import { useEffect, useState } from "react";
 
 /** Rotas por hash (compatível com GitHub Pages, sem configuração de servidor). */
-export type Rota = { pagina: "consultar" } | { pagina: "ficha"; id: string } | { pagina: "interacoes" };
+export type Rota =
+  | { pagina: "consultar"; grupo: number; subgrupo: string }
+  | { pagina: "ficha"; id: string }
+  | { pagina: "indices"; tipo: "grupo" | "gravidez" | "aleitamento" | "pediatria" }
+  | { pagina: "interacoes" }
+  | { pagina: "novo"; dci: string; grupo: number; cod: string }
+  | { pagina: "editar"; id: string }
+  | { pagina: "dados" }
+  | { pagina: "favoritos" };
+
+const TIPOS = ["grupo", "gravidez", "aleitamento", "pediatria"] as const;
 
 export function lerRota(hash: string): Rota {
-  const partes = hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
-  if (partes[0] === "ficha" && partes[1]) return { pagina: "ficha", id: partes[1] };
-  if (partes[0] === "interacoes") return { pagina: "interacoes" };
-  return { pagina: "consultar" };
+  const [caminho = "", consulta = ""] = hash.replace(/^#\/?/, "").split("?");
+  const p = caminho.split("/").map((x) => decodeURIComponent(x));
+  const q = new URLSearchParams(consulta);
+  switch (p[0]) {
+    case "ficha": if (p[1]) return { pagina: "ficha", id: p[1] }; break;
+    case "grupo": return { pagina: "consultar", grupo: Number(p[1]) || 0, subgrupo: p[2] ?? "" };
+    case "indices": return { pagina: "indices", tipo: (TIPOS as readonly string[]).includes(p[1] ?? "") ? (p[1] as (typeof TIPOS)[number]) : "grupo" };
+    case "interacoes": return { pagina: "interacoes" };
+    case "novo": return { pagina: "novo", dci: q.get("dci") ?? "", grupo: Number(q.get("grupo")) || 0, cod: q.get("cod") ?? "" };
+    case "editar": if (p[1]) return { pagina: "editar", id: p[1] }; break;
+    case "dados": return { pagina: "dados" };
+    case "favoritos": return { pagina: "favoritos" };
+  }
+  return { pagina: "consultar", grupo: 0, subgrupo: "" };
 }
 
 export function useRota(): Rota {
   const [rota, setRota] = useState(() => lerRota(location.hash));
   useEffect(() => {
-    const f = () => setRota(lerRota(location.hash));
+    const f = () => { setRota(lerRota(location.hash)); window.scrollTo({ top: 0 }); };
     addEventListener("hashchange", f);
     return () => removeEventListener("hashchange", f);
   }, []);

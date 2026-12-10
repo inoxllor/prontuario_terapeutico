@@ -1,18 +1,28 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where([data-tema="escuro"], [data-tema="escuro"] *));
+@custom-variant dark (&:where([data-esquema="dark"], [data-esquema="dark"] *));
 
-/* Cores iguais às da v1 (tema claro e escuro); os 12 temas da v1 chegam na tarefa 1.6. Contraste ≥ 4,5:1. */
-:root {
+/* Temas iguais aos da v1 (mesmos nomes e mesma preferência guardada em "prontuario-tema").
+   Cada tema define as mesmas variáveis; contraste do texto ≥ 4,5:1 (WCAG AA). O cabeçalho é sempre escuro (--nav). */
+:root, :root[data-tema="light"] {
   color-scheme: light;
   --bg: #ffffff; --ink: #141b2b; --mut: #5b6476; --line: #e2e5eb; --soft: #f4f5f8;
-  --acc: #c8102e; --nav: #141b2b; --onacc: #ffffff; --aviso: #fff4d6; --aviso-ink: #4a3500;
+  --acc: #c8102e; --nav: #141b2b; --g1: #fff4d6; --g2: #fde3e3; --g3: #e8eefc; --onacc: #ffffff;
 }
-:root[data-tema="escuro"] {
+:root[data-tema="dark"] {
   color-scheme: dark;
   --bg: #0f141c; --ink: #e7ebf2; --mut: #98a2b5; --line: #263040; --soft: #161d29;
-  --acc: #ff5a6e; --nav: #0a0e14; --onacc: #0f141c; --aviso: #3a2f10; --aviso-ink: #ffe7a8;
+  --acc: #ff5a6e; --nav: #0a0e14; --g1: #3a2f10; --g2: #3d1a1f; --g3: #1b2540; --onacc: #0f141c;
 }
+:root[data-tema="papel"] { color-scheme: light; --bg:#fbf7ef; --ink:#2b2418; --mut:#675c4a; --line:#e3d8c5; --soft:#f2eadb; --acc:#9e2a1c; --nav:#3a2e22; --g1:#f5e4b8; --g2:#f4d6cd; --g3:#e6dfcd; --onacc:#ffffff; }
+:root[data-tema="menta"] { color-scheme: light; --bg:#f6fbf8; --ink:#10261f; --mut:#4a625b; --line:#d3e4dc; --soft:#e8f3ee; --acc:#0b6e52; --nav:#0f2e25; --g1:#faefcc; --g2:#fadfda; --g3:#d6ede3; --onacc:#ffffff; }
+:root[data-tema="ceu"] { color-scheme: light; --bg:#f6f9fd; --ink:#0f2240; --mut:#4c5d77; --line:#d5dfee; --soft:#e9f0fa; --acc:#1a56b0; --nav:#0f2a52; --g1:#fcf0cc; --g2:#fce0e0; --g3:#d9e6f8; --onacc:#ffffff; }
+:root[data-tema="contraste-claro"] { color-scheme: light; --bg:#ffffff; --ink:#000000; --mut:#2b2b2b; --line:#5c5c5c; --soft:#eeeeee; --acc:#9b001a; --nav:#000000; --g1:#ffe680; --g2:#ffcccc; --g3:#cfdfff; --onacc:#ffffff; }
+:root[data-tema="grafite"] { color-scheme: dark; --bg:#18191b; --ink:#e6e6e6; --mut:#a6a6a6; --line:#323438; --soft:#222326; --acc:#ff7b7b; --nav:#0e0f10; --g1:#3a3220; --g2:#45232a; --g3:#272d3a; --onacc:#18191b; }
+:root[data-tema="meia-noite"] { color-scheme: dark; --bg:#000000; --ink:#e8e8e8; --mut:#9c9c9c; --line:#2a2a2a; --soft:#111111; --acc:#ff6b7d; --nav:#0d0d0d; --g1:#2e2610; --g2:#35151b; --g3:#141c33; --onacc:#000000; }
+:root[data-tema="oceano"] { color-scheme: dark; --bg:#0b1d26; --ink:#dcecf2; --mut:#8fb0bd; --line:#1f3a47; --soft:#102833; --acc:#4fd1c5; --nav:#06141b; --g1:#35311a; --g2:#3e2027; --g3:#143a4a; --onacc:#0b1d26; }
+:root[data-tema="ambar"] { color-scheme: dark; --bg:#1c1712; --ink:#efe3cf; --mut:#b4a68f; --line:#3a3026; --soft:#251e17; --acc:#ffa24c; --nav:#120e0a; --g1:#3d3015; --g2:#46231c; --g3:#2e2b22; --onacc:#1c1712; }
+:root[data-tema="contraste-escuro"] { color-scheme: dark; --bg:#000000; --ink:#ffffff; --mut:#d6d6d6; --line:#8c8c8c; --soft:#161616; --acc:#ff8f8f; --nav:#000000; --g1:#4a3c00; --g2:#5c0f1d; --g3:#0f2a5c; --onacc:#000000; }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -23,11 +33,21 @@
   --color-acc: var(--acc);
   --color-nav: var(--nav);
   --color-onacc: var(--onacc);
-  --color-aviso: var(--aviso);
-  --color-aviso-ink: var(--aviso-ink);
+  --color-g1: var(--g1);
+  --color-g2: var(--g2);
+  --color-g3: var(--g3);
+  --color-aviso: var(--g1);
+  --color-aviso-ink: var(--ink);
   --font-sans: "IBM Plex Sans", system-ui, sans-serif;
 }
 
 body { @apply bg-bg text-ink font-sans antialiased; }
 :focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Etiquetas de gravidade/categoria, iguais às da v1. */
+.sev { @apply text-xs font-semibold rounded-full px-2.5 py-0.5 whitespace-nowrap; }
+.sev.s3 { background: var(--g2); color: var(--acc); }
+.sev.s2 { background: var(--g1); }
+.sev.s1 { background: var(--soft); color: var(--mut); }
+.sev.ok { background: var(--g3); }

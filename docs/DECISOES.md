@@ -11,4 +11,6 @@
 | D8 | 2026-12-10 | A compilação da v2 não vai para o git; publicação por GitHub Actions | Evita ficheiros gerados no repositório | Commitar `v2/` compilado |
 | D9 | 2026-12-10 | Vias de administração: campo `vias` explícito; sem ele, dedução só do texto da própria ficha, marcada como não validada | Pedido do RG; não inventar dados; o relatório permite validar e preencher | Preencher já o campo automaticamente |
 | D10 | 2026-12-10 | TypeScript 7, React 19, Vite 8, Tailwind 4 | Versões estáveis atuais, sem vulnerabilidades conhecidas (`npm audit`) | — |
+| D11 | 2026-12-10 | v1 e v2 partilham o armazenamento local (fichas, tema, calculadora) até à migração para IndexedDB | O utilizador pode alternar entre versões sem perder nada | Armazenamento separado |
+| D12 | 2026-12-10 | Pesquisa aproximada (Fuse.js) só quando não há resultados exatos, e com aviso | Evitar que um erro de escrita leve à ficha errada sem o utilizador perceber | Misturar sempre resultados aproximados |
 | D7 | 2026-12-10 | PWA primeiro na v1 (tarefa 1.1) | Benefício offline imediato; manifest, ícones e lógica de sincronização reutilizáveis na v2 | Esperar pela v2 |
