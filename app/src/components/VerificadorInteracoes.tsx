@@ -5,8 +5,7 @@ import { norm } from "../domain/texto";
 
 const GRAV = { 3: "Evitar", 2: "Ajustar / vigiar", 1: "Menor" } as const;
 
-export function VerificadorInteracoes({ fichas }: { fichas: FichaV1[] }) {
-  const [ids, setIds] = useState<string[]>([]);
+export function VerificadorInteracoes({ fichas, ids, setIds }: { fichas: FichaV1[]; ids: string[]; setIds: (ids: string[]) => void }) {
   const [texto, setTexto] = useState("");
   const porId = useMemo(() => new Map(fichas.map((f) => [f.id, f])), [fichas]);
   const selecionadas = ids.map((i) => porId.get(i)).filter((f): f is FichaV1 => !!f);

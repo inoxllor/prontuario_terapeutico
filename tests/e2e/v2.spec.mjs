@@ -27,7 +27,8 @@ test("v2: carrega as 459 fichas sem erros e indica a origem dos dados", async ({
 test("v2: pesquisa e abre monografia com separadores e estado de validação", async ({ page }) => {
   await abrir(page);
   await page.fill("#pesquisa", "Risidon");
-  await page.locator('a[data-id="metformina"]').click();
+  await page.press("#pesquisa", "Escape"); // fecha as sugestões
+  await page.locator('main a[data-id="metformina"]').click();
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await expect(page.getByTestId("estado-validacao")).toContainText("não validada");
   const tabs = await page.getByRole("tab").allTextContents();
@@ -76,11 +77,13 @@ test("v2: verificador de interações", async ({ page }) => {
   await expect(page.getByTestId("resultado-int")).toContainText("Ausência de alerta não garante ausência de interação");
 });
 
-test("v2: tema escuro persiste", async ({ page }) => {
+test("v2: os 12 temas e a escolha partilhada com a v1", async ({ page }) => {
   await abrir(page);
-  await page.getByLabel("Tema").selectOption("escuro");
-  await page.reload();
-  await expect(page.locator("html")).toHaveAttribute("data-tema", "escuro");
+  await expect(page.getByLabel("Tema de cores").locator("option")).toHaveCount(12);
+  await page.getByLabel("Tema de cores").selectOption("oceano");
+  await expect(page.locator("html")).toHaveAttribute("data-tema", "oceano");
+  await page.goto("./");
+  await expect(page.locator("#thm")).toHaveValue("oceano");
 });
 
 test("v2: ficheiro de fichas em falta avisa lista incompleta", async ({ page }) => {
@@ -88,4 +91,112 @@ test("v2: ficheiro de fichas em falta avisa lista incompleta", async ({ page }) 
   await page.goto("v2/");
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "incompleto");
   await expect(page.getByRole("status")).toContainText("lista de fármacos está incompleta");
+});
+
+test("v2: navegação por grupo e subgrupo, com DCI do Prontuário ainda sem ficha", async ({ page }) => {
+  await abrir(page);
+  await page.locator('a[data-grupo="3"]').click();
+  await expect(page.getByRole("heading", { level: 2 })).toContainText("3. Aparelho cardiovascular");
+  const resumo = page.getByText(/^Subgrupos \(\d+\)$/);
+  if (!(await page.locator("a[data-sg]").first().isVisible())) await resumo.click(); // no telemóvel começam fechados
+  const sg = page.locator("a[data-sg]").first();
+  const cod = await sg.getAttribute("data-sg");
+  await sg.click();
+  await expect(page).toHaveURL(new RegExp(`#/grupo/3/${cod.replace(/\./g, "\\.")}$`));
+  await page.goto("v2/#/grupo/1");
+  const pend = page.getByTestId("pendentes");
+  await expect(pend).toBeVisible();
+  const primeira = pend.locator("a").first();
+  const dci = (await primeira.textContent()).split(" ")[0];
+  await primeira.click();
+  await expect(page.locator('input[name="dci"]')).toHaveValue(new RegExp("^" + dci));
+});
+
+test("v2: índices por gravidez com categorias e filtro", async ({ page }) => {
+  await abrir(page, { rota: "#/indices/gravidez" });
+  const ix = page.getByTestId("indice-gravidez");
+  await expect(ix).toContainText("Categorias deduzidas automaticamente");
+  await ix.getByRole("button", { name: /Contraindicado/ }).click();
+  await expect(ix.locator("section").first()).toContainText("Contraindicado");
+  await page.goto("v2/#/indices/grupo");
+  await expect(page.getByTestId("indice-grupos")).toContainText("459 fármacos");
+});
+
+test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
+  await abrir(page);
+  await page.fill("#pesquisa", "amoxicilna");
+  await expect(page.getByTestId("aproximada")).toBeVisible();
+  await expect(page.locator('main a[data-id="amoxicilina"]')).toBeVisible();
+  await page.fill("#pesquisa", "metfor");
+  await expect(page.getByRole("option", { name: /Metformina/ })).toBeVisible();
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
+});
+
+test("v2: filtro por via de administração", async ({ page }) => {
+  await abrir(page);
+  await page.selectOption('select[name="filtro-via"]', "oftálmica");
+  const n = parseInt(await page.getByTestId("contagem").textContent());
+  expect(n).toBeGreaterThan(0);
+  expect(n).toBeLessThan(459);
+});
+
+test("v2: favoritos e histórico", async ({ page }) => {
+  await abrir(page, { rota: "#/ficha/metformina" });
+  await page.getByTestId("favorito").click();
+  await expect(page.getByTestId("favorito")).toHaveAttribute("aria-pressed", "true");
+  await page.goto("v2/#/ficha/sinvastatina");
+  await page.goto("v2/#/favoritos");
+  await expect(page.getByTestId("favoritos")).toContainText("Metformina");
+  await expect(page.getByTestId("historico")).toContainText("Sinvastatina");
+  await page.reload();
+  await expect(page.getByTestId("favoritos")).toContainText("Metformina");
+});
+
+test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async ({ page }) => {
+  await abrir(page, { rota: "#/novo" });
+  await page.fill('input[name="dci"]', "Fármaco de teste v2");
+  await page.fill('textarea[name="intx"]', "Sem interações clinicamente relevantes descritas.");
+  await page.getByRole("button", { name: "Guardar fármaco" }).click();
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("Fármaco de teste v2");
+  await expect(page.getByTestId("estado-validacao")).toContainText("introduzida pelo utilizador");
+  await page.getByRole("link", { name: "Editar" }).click();
+  await page.fill('textarea[name="ind"]', "Indicação de teste.");
+  await page.getByRole("button", { name: "Guardar fármaco" }).click();
+  await expect(page.getByRole("tabpanel")).toContainText("Indicação de teste.");
+  await page.goto("./");
+  await page.fill("#q", "Fármaco de teste v2");
+  await expect(page.locator('button.card[data-id="farmaco-de-teste-v2"]')).toBeVisible();
+  await page.goto("v2/#/ficha/farmaco-de-teste-v2");
+  await page.getByRole("button", { name: "Remover" }).click();
+  await expect(page.locator('main a[data-id="farmaco-de-teste-v2"]')).toHaveCount(0);
+});
+
+test("v2: importação valida os dados e não executa HTML", async ({ page }) => {
+  let dialogo = false;
+  page.on("dialog", (d) => { dialogo = true; d.dismiss(); });
+  await abrir(page, { rota: "#/dados" });
+  await page.fill("#imp", JSON.stringify([{ id: "teste-xss", dci: "<img src=x onerror=alert(1)>Teste XSS", grupo: 1, rcm: "javascript:alert(3)", int: [["a", "b", 9]] }]));
+  await page.getByRole("button", { name: "Importar" }).click();
+  await expect(page.getByTestId("msg-dados")).toContainText("1 fármaco(s) importado(s)");
+  await page.goto("v2/#/ficha/teste-xss");
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("<img src=x onerror=alert(1)>Teste XSS");
+  await expect(page.locator("main img")).toHaveCount(0);
+  await expect(page.locator('a[href^="javascript:"]')).toHaveCount(0);
+  expect(dialogo).toBe(false);
+});
+
+test("v2: funciona sem rede e avisa que mostra a cópia local", async ({ page, context }) => {
+  await page.goto("v2/");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload();
+  await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL ?? "")).toContain("/v2/sw.js");
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.getByRole("status")).toHaveAttribute("data-estado", "cache");
+  await expect(page.getByRole("status")).toContainText("Sem ligação: a mostrar a cópia local");
+  await page.goto("v2/#/ficha/metformina");
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
+  await context.setOffline(false);
 });

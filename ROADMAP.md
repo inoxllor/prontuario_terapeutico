@@ -8,9 +8,9 @@ Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a
 
 | Critério | Verificação | Estado |
 |---|---|---|
-| A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ⏳ parcial (v1 sem tolerância a erros) |
+| A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ✅ v2 (ATC por fazer) |
 | Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel; revisão `ui-ux-tester` | ⏳ parcial (testes corridos em Pixel 7) |
-| PWA funciona offline | Teste Playwright offline | ✅ v1 (testado em Chromium; falta confirmar em iPhone/Safari) |
+| PWA funciona offline | Teste Playwright offline | ✅ v1 e v2 (testado em Chromium; falta confirmar em iPhone/Safari) |
 | Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ⏳ Fase 2 |
@@ -40,12 +40,13 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 |---|---|---|---|
 | 1.1 | PWA na versão atual: manifest, ícones, service worker, offline, data dos dados | ✅ | Instalável; abre e pesquisa sem rede depois da 1.ª visita; mostra a data dos dados e avisa quando são de cópia local; novos dados substituem a cópia quando há rede; testes Playwright offline |
 | 1.2 | Esqueleto v2 (Vite + React + TS strict + Tailwind) em `/v2/`, com build e testes no CI | ✅ (aprovado pelo RG em 2026-12-10; publicação depende da 1.2b) |
-| 1.2b | Publicar `/v2/` no GitHub Pages: workflow de deploy + mudar a origem do Pages para "GitHub Actions" | 🔄 workflow `publicar.yml` feito; falta o RG mudar a origem do Pages e juntar o PR | v1 continua na raiz; `/v2/` acessível | Build sem erros; CI verde; v1 intacta |
-| 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | 🔄 renal, escalões, interações e vias ✅; categorias dos Índices ⏳ | Mesmos resultados que a v1 nos casos de referência |
+| 1.2b | Publicar `/v2/` no GitHub Pages: workflow de deploy + mudar a origem do Pages para "GitHub Actions" | ✅ publicado em 2026-12-10 | v1 continua na raiz; `/v2/` acessível | Build sem erros; CI verde; v1 intacta |
+| 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | ✅ | Mesmos resultados que a v1 nos casos de referência |
 | 1.3b | Vias de administração na posologia (v1 e v2), deduzidas do texto e marcadas como não validadas | ✅ | Paridade v1/v2 em todas as fichas |
-| 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ⏳ | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
-| 1.5 | Monografia com separadores; favoritos e histórico em IndexedDB | ⏳ | Persistem após recarregar; navegação por teclado |
-| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ⏳ | Contraste ≥ 4,5:1; axe sem violações graves |
+| 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ✅ (ATC quando existir o campo, Fase 2) | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
+| 1.5 | Monografia com separadores; favoritos e histórico | ✅ (localStorage; IndexedDB na 1.7) | Persistem após recarregar; navegação por teclado |
+| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | 🔄 temas ✅; auditoria de acessibilidade ⏳ | Contraste ≥ 4,5:1; axe sem violações graves |
+| 1.6b | Paridade funcional da v2: grupos/subgrupos, DCI sem ficha, Índices, formulário, exportar/importar, PWA própria | ✅ | Testes de paridade em todas as fichas |
 | 1.7 | Migração automática do localStorage da v1 para IndexedDB | ⏳ | Fichas, tema e calculadora preservados |
 | 1.8 | Troca: v2 na raiz, v1 em `/v1/` | ⛔ publicação | Paridade funcional em Playwright |
 

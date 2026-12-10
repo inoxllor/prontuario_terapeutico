@@ -1,5 +1,5 @@
 import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
-import { NAO_DISPONIVEL, type Classificacao, type FichaV1 } from "../types/medicamento";
+import { NAO_DISPONIVEL, type Classificacao, type FichaApp, type FichaV1 } from "../types/medicamento";
 import { CalculadoraRenal } from "./CalculadoraRenal";
 import { viasDe } from "../domain/vias";
 
@@ -29,7 +29,18 @@ function Vias({ ficha }: { ficha: FichaV1 }) {
 
 interface Separador { id: string; titulo: string; conteudo: ReactNode }
 
-export function Monografia({ ficha: d, classificacao: c }: { ficha: FichaV1; classificacao: Classificacao }) {
+interface Props {
+  ficha: FichaApp;
+  classificacao: Classificacao;
+  codigo: string;
+  favorito: boolean;
+  alternarFavorito: () => void;
+  juntarInteracoes: () => void;
+  remover: () => void;
+}
+
+export function Monografia({ ficha: d, classificacao: c, codigo, favorito, alternarFavorito, juntarInteracoes, remover }: Props) {
+  const [copiado, setCopiado] = useState(false);
   const base = useId();
   const separadores: Separador[] = [
     { id: "ind", titulo: "Indicações", conteudo: <Texto v={d.ind} /> },
@@ -77,17 +88,27 @@ export function Monografia({ ficha: d, classificacao: c }: { ficha: FichaV1; cla
     setAtivo(novo);
     document.getElementById(`${base}-tab-${novo}`)?.focus();
   };
-  const sub = (d.cod && c.subs[d.cod]) || d.sub;
+  const sub = (codigo && c.subs[codigo]) || d.sub;
+  const acao = "min-h-11 rounded-lg border border-line px-3 text-sm flex items-center no-underline text-ink";
 
   return (
     <article aria-labelledby={`${base}-titulo`}>
       <a href="#/" className="text-sm text-acc underline">← Voltar à lista</a>
-      <p className="mt-3 text-sm text-mut"><b className="text-acc">{d.grupo}</b> {c.grupos[String(d.grupo)]}{sub && <> › {d.cod && <b className="text-acc">{d.cod}</b>} {sub}</>}</p>
+      <p className="mt-3 text-sm text-mut"><b className="text-acc">{d.grupo}</b> {c.grupos[String(d.grupo)]}{sub && <> › {codigo && <b className="text-acc">{codigo}</b>} {sub}</>}</p>
       <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
       {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
       {d.apres && <p className="text-mut text-sm">{d.apres}</p>}
+      <div className="flex flex-wrap gap-2 mt-3">
+        <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
+        {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
+        <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
+        <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button>
+        <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
+        {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
+      </div>
       <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="estado-validacao">
-        Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.
+        {d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.</>
+          : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${d.atualizado}` : ""}; não validada. Confirmar no RCM antes de prescrever.</>}
       </p>
       <div role="tablist" aria-label="Secções da monografia" className="mt-4 flex gap-1 overflow-x-auto border-b border-line">
         {separadores.map((s, i) => (

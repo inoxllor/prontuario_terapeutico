@@ -6,10 +6,13 @@
   <meta name="theme-color" content="#141b2b">
   <title>Prontuário Clínico 2.0 (pré-visualização)</title>
   <link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
   <script>
-    // Aplica o tema antes de desenhar a página (evita o clarão em modo escuro).
-    try { var t = localStorage.getItem("prontuario-v2-tema") || "auto";
-      document.documentElement.dataset.tema = t === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro") : t; } catch (e) {}
+    // Aplica o tema guardado (o mesmo da v1) antes de desenhar a página, para evitar o clarão em modo escuro.
+    try { var t = localStorage.getItem("prontuario-tema") || "auto", d = matchMedia("(prefers-color-scheme: dark)").matches;
+      var e = t === "auto" ? (d ? "dark" : "light") : t; document.documentElement.dataset.tema = e;
+      document.documentElement.dataset.esquema = /^(dark|grafite|meia-noite|oceano|ambar|contraste-escuro)$/.test(e) ? "dark" : "light"; } catch (x) {}
   </script>
 </head>
 <body>

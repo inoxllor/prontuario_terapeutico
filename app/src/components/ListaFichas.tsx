@@ -1,25 +1,36 @@
-import type { Classificacao, FichaV1 } from "../types/medicamento";
+import type { Classificacao, FichaApp } from "../types/medicamento";
 
-export function ListaFichas({ fichas, classificacao, titulo }: { fichas: FichaV1[]; classificacao: Classificacao; titulo: string }) {
+export interface PropsLista {
+  fichas: FichaApp[];
+  classificacao: Classificacao;
+  codigo: (f: FichaApp) => string;
+  agruparPorGrupo?: boolean;
+}
+
+/** Lista de fichas (cartões com ligação para a monografia). */
+export function ListaFichas({ fichas, classificacao: c, codigo, agruparPorGrupo }: PropsLista) {
+  let ultimo = -1;
   return (
-    <section aria-label={titulo}>
-      <h2 className="text-2xl font-semibold mb-1">{titulo}</h2>
-      <p className="text-sm text-mut mb-3">{fichas.length} fármaco(s)</p>
-      {fichas.length === 0 && <p className="text-mut py-6">Nenhum fármaco encontrado.</p>}
-      <ul className="divide-y divide-line">
-        {fichas.map((d) => (
+    <ul className="divide-y divide-line" aria-label="Fármacos">
+      {fichas.map((d) => {
+        const cab = agruparPorGrupo && d.grupo !== ultimo;
+        ultimo = d.grupo;
+        const cod = codigo(d);
+        return (
           <li key={d.id}>
+            {cab && <p className="font-bold text-acc mt-6 mb-1">{d.grupo}. {c.grupos[String(d.grupo)]}</p>}
             <a href={`#/ficha/${encodeURIComponent(d.id)}`} data-id={d.id} className="block py-3 px-2 -mx-2 rounded-lg hover:bg-soft no-underline text-ink">
-              <b className="block text-base">{d.dci}</b>
-              <span className="text-sm text-mut">
-                {d.cod && <span className="font-bold text-acc mr-1">{d.cod}</span>}
-                {(d.cod && classificacao.subs[d.cod]) || d.sub || classificacao.grupos[String(d.grupo)]}
+              <b className="text-base">{d.dci}</b>
+              {d.origem !== "base" && <span className="ml-2 sev s2">{d.origem === "novo" ? "novo" : "editado"}</span>}
+              <span className="block text-sm text-mut">
+                {cod && <span className="font-bold text-acc mr-1">{cod}</span>}
+                {(cod && c.subs[cod]) || d.sub || c.grupos[String(d.grupo)]}
                 {d.marcas ? ` · ${d.marcas}` : ""}
               </span>
             </a>
           </li>
-        ))}
-      </ul>
-    </section>
+        );
+      })}
+    </ul>
   );
 }

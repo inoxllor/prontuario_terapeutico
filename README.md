@@ -43,7 +43,7 @@ A edição base foi redigida a partir de informação clínica geral e deve ser 
 
 ## Versão 2.0 (pré-visualização)
 
-Em `app/` (React + TypeScript + Vite + Tailwind). `npm run dev` abre-a em http://localhost:5173/; `npm run build` compila-a para `v2/`. Ainda não está publicada no site (ver ROADMAP, tarefa 1.2b).
+Publicada em https://inoxllor.github.io/prontuario_terapeutico/v2/. Tem as funcionalidades da versão atual e ainda pesquisa tolerante a erros com sugestões, filtro por via, favoritos, histórico e monografias com separadores. Código em `app/` (React + TypeScript + Vite + Tailwind): `npm run dev` abre-a em http://localhost:5173/; `npm run build` compila-a para `v2/`. A publicação é automática a cada alteração no `main` (GitHub Actions), só se os testes passarem.
 
 ## Desenvolvimento
 
