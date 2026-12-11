@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Datas mostradas no site (v2 e v1) passam a DD-MM-AAAA (p. ex. "revista em 09-12-2026", "atualizadas … em 11-12-2026, 08:48"), a pedido do RG. Os ficheiros de dados continuam a guardar AAAA-MM-DD. Funções em `app/src/domain/datas.ts` (v2) e `dmy`/`dataPT` no `index.html` (v1).
+
 - Tarefa 2.3: códigos ATC nas 459 fichas (`atc.json`), copiados do índice ATC/DDD da OMS (atualizado em 2026-01-20, consultado em 2026-12-10) e cruzados com os medicamentos de autorização centralizada da EMA (97 coincidem, 10 com código diferente na EMA, explicado na nota, 352 sem produto na EMA). Todos "não validados". A monografia mostra o código com ligação à OMS, fonte e datas. Validação em `npm run validar`; testes unitários e de interface. Relatório para revisão em `docs/revisoes/atc-2026-12-11.md`.
 
 - Tarefa 2.1: esquema v2 com proveniência e estado de validação por campo, conversão v1 ⇄ v2 sem perda (testada nas 459 fichas). Tudo fica "não validada"; ATC, monitorização, mecanismo e recomendação ficam vazios até haver fonte. Gravidade 3/2/1 → grave/moderada/ligeira (validado pelo RG).
