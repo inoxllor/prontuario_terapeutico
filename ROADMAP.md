@@ -77,7 +77,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 |---|---|---|---|
 | 4.1 | Cockcroft-Gault e CKD-EPI 2021 | ✅ (desde a Fase 0) | Casos de referência |
 | 4.2 | IMC, CHA₂DS₂-VASc/CHA₂DS₂-VA, HAS-BLED, CURB-65, NEWS2 no separador Calculadoras, com versão, unidades, interpretação, limitações e referências | ✅ publicado e aprovado pelo RG em 2026-12-11 | Cada limite das tabelas publicadas testado dos dois lados; axe sem violações |
-| 4.3 | Comparador de 2–3 medicamentos | ⏳ | Mostra lado a lado os mesmos campos, com "não disponível" quando faltar |
+| 4.3 | Comparador de 2–3 medicamentos | ✅ separador Comparar e botão na ficha (`app/src/domain/comparador.ts`) | Mostra lado a lado os mesmos campos, com "não disponível" quando faltar |
 
 ## Fase 5 — Módulo institucional
 

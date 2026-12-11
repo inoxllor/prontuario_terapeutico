@@ -4,7 +4,7 @@ import AxeBuilder from "@axe-core/playwright";
 
 const PAGINAS = [
   ["lista", ""], ["grupo", "#/grupo/3"], ["ficha", "#/ficha/metformina"], ["indices", "#/indices/gravidez"],
-  ["interacoes", "#/interacoes"], ["formulario", "#/novo"], ["dados", "#/dados"], ["favoritos", "#/favoritos"], ["calculadoras", "#/calculadoras"],
+  ["interacoes", "#/interacoes"], ["formulario", "#/novo"], ["dados", "#/dados"], ["favoritos", "#/favoritos"], ["calculadoras", "#/calculadoras"], ["comparar", "#/comparar?ids=ibuprofeno,naproxeno,paracetamol"],
 ];
 
 for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {

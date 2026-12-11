@@ -17,6 +17,7 @@ import { Formulario } from "./components/Formulario";
 import { Dados } from "./components/Dados";
 import { Favoritos } from "./components/Favoritos";
 import { Calculadoras } from "./components/Calculadoras";
+import { Comparador } from "./components/Comparador";
 
 const CHAVE_MISTURA = "prontuario-v2-interacoes";
 const lerMistura = (): string[] => { try { const v: unknown = JSON.parse(sessionStorage.getItem(CHAVE_MISTURA) || "[]"); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; } catch { return []; } };
@@ -80,6 +81,7 @@ export function App() {
             <a href="#/" className={separador(p === "consultar" || p === "ficha")} aria-current={p === "consultar" ? "page" : undefined}>Consultar</a>
             <a href="#/indices/grupo" className={separador(p === "indices")} aria-current={p === "indices" ? "page" : undefined}>Índices</a>
             <a href="#/interacoes" className={separador(p === "interacoes")} aria-current={p === "interacoes" ? "page" : undefined}>Interações{mistura.length ? ` (${mistura.length})` : ""}</a>
+            <a href="#/comparar" className={separador(p === "comparar")} aria-current={p === "comparar" ? "page" : undefined}>Comparar</a>
             <a href="#/calculadoras" className={separador(p === "calculadoras")} aria-current={p === "calculadoras" ? "page" : undefined}>Calculadoras</a>
             <a href="#/favoritos" className={separador(p === "favoritos")} aria-current={p === "favoritos" ? "page" : undefined}>Favoritos</a>
             <a href="#/novo" className={separador(p === "novo" || p === "editar")} aria-current={p === "novo" ? "page" : undefined}>Adicionar</a>
@@ -105,6 +107,7 @@ export function App() {
         {carga && p === "editar" && (porId.get(rota.id)
           ? <Formulario key={rota.id} classificacao={carga.classificacao} ficha={porId.get(rota.id)!} existentes={new Set(porId.keys())} aoGuardar={(id) => { recarregarLocais(); location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />
           : <p>Ficha não encontrada.</p>)}
+        {carga && p === "comparar" && <Comparador fichas={fichas} ids={rota.ids} classificacao={carga.classificacao} codigo={codigo} atc={carga.atc} />}
         {p === "calculadoras" && <Calculadoras ativa={rota.id} />}
         {carga && p === "dados" && <Dados fichas={fichas} aoImportar={recarregarLocais} />}
       </main>
