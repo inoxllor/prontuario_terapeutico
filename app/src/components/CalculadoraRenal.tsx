@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
-import { calcularRenal, escalaoAplicavel, escaloes, type DadosRenais } from "../domain/renal";
+import { calcularRenal, type DadosRenais } from "../domain/renal";
 
 /** Valores guardados no mesmo formato e na mesma chave da v1, para passarem de uma versão para a outra. */
 interface ValoresV1 { age?: string; sex?: string; wt?: string; ht?: string; scr?: string; u?: string; wm?: string; r1?: boolean }
 const CHAVE = "prontuario-renal";
 const num = (s?: string) => { const n = parseFloat(String(s ?? "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
-const f0 = (x?: number) => (x !== undefined && Number.isFinite(x) ? Math.round(x).toLocaleString("pt-PT") : "—");
+export const f0 = (x?: number) => (x !== undefined && Number.isFinite(x) ? Math.round(x).toLocaleString("pt-PT") : "—");
 const f1 = (x?: number) => (x !== undefined && Number.isFinite(x) ? x.toLocaleString("pt-PT", { maximumFractionDigits: 1 }) : "—");
 
 function ler(): ValoresV1 { try { return JSON.parse(localStorage.getItem(CHAVE) || "{}") || {}; } catch { return {}; } }
@@ -20,27 +20,26 @@ export function paraDados(v: ValoresV1): DadosRenais {
 
 const campo = "w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
 
-export function CalculadoraRenal({ ir }: { ir?: string }) {
+export type ValoresRenais = ValoresV1;
+
+/** Estado da calculadora, partilhado entre a tabela de escalões da posologia e a própria calculadora. */
+export function useFuncaoRenal() {
   const [v, setV] = useState<ValoresV1>(ler);
   useEffect(() => { try { localStorage.setItem(CHAVE, JSON.stringify(v)); } catch { /* indisponível */ } }, [v]);
   const r = useMemo(() => calcularRenal(paraDados(v)), [v]);
-  const lista = useMemo(() => escaloes(ir), [ir]);
-  const hit = r ? escalaoAplicavel(lista, r) : null;
-  const temIntervalos = lista.some((e) => e.min !== null);
+  return { v, setV, r };
+}
+export type FuncaoRenal = ReturnType<typeof useFuncaoRenal>;
+
+export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: FuncaoRenal; id?: string }) {
+  const { v, setV, r } = estado;
   const set = (k: keyof ValoresV1) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
     setV((o) => ({ ...o, [k]: e.target instanceof HTMLInputElement && e.target.type === "checkbox" ? e.target.checked : e.target.value }));
 
   return (
-    <div className="mt-4 rounded-xl border border-line p-4" data-testid="calc-renal">
+    <div id={id} className="mt-4 rounded-xl border border-line p-4 scroll-mt-4" data-testid="calc-renal">
       <h4 className="font-semibold mb-3">Calculadora da função renal</h4>
-      {ir && (
-        <p className="mb-3" data-testid="ir">
-          <b>Insuficiência renal: </b>
-          {lista.map((e, i) => (
-            <span key={i}>{i > 0 && "; "}<span className={hit?.escalao === e ? "bg-acc text-onacc rounded px-1" : ""} data-ativo={hit?.escalao === e || undefined}>{e.texto}</span></span>
-          ))}
-        </p>
-      )}
+      {ir && <p className="text-sm text-mut mb-3">O escalão correspondente fica destacado na tabela de insuficiência renal, acima.</p>}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
         <label>Idade (anos)<input className={campo} inputMode="decimal" value={v.age ?? ""} onChange={set("age")} name="idade" /></label>
         <label>Sexo<select className={campo} value={v.sex === "F" ? "F" : "M"} onChange={set("sex")} name="sexo"><option value="M">Masculino</option><option value="F">Feminino</option></select></label>
@@ -59,9 +58,6 @@ export function CalculadoraRenal({ ir }: { ir?: string }) {
               <div className="rounded-lg bg-soft p-3"><dt className="text-sm text-mut">TFGe (CKD-EPI 2021)</dt><dd className="text-2xl font-bold" data-testid="tfge">{f0(r.tfge)}</dd><dd className="text-xs text-mut">mL/min/1,73 m² · estádio {r.estadio}</dd></div>
               {r.tfgeAbsoluta !== undefined && <div className="rounded-lg bg-soft p-3"><dt className="text-sm text-mut">TFGe absoluta</dt><dd className="text-2xl font-bold">{f0(r.tfgeAbsoluta)}</dd><dd className="text-xs text-mut">mL/min · SC {f1(r.superficie)} m²</dd></div>}
             </dl>
-            {ir && (hit
-              ? <p className="mt-3 font-medium" data-testid="nota-ir">Para {hit.escalao.usaTfg ? "TFGe" : "ClCr"} {f0(hit.valor)}: {hit.escalao.texto}</p>
-              : temIntervalos && <p className="mt-3" data-testid="nota-ir">Para {f0(r.cg)} mL/min (ClCr) / {f0(r.tfge)} (TFGe), nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</p>)}
           </>
         )}
         <p className="text-xs text-mut mt-3">Fórmulas: Cockcroft-Gault (1976); CKD-EPI 2021 sem coeficiente racial (Inker et al., NEJM 2021). Não usar em lesão renal aguda ou creatinina instável. Os valores ficam apenas neste navegador.</p>

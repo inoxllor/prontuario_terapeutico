@@ -18,4 +18,16 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
       expect(resumo).toEqual([]);
     });
   }
+  test(`acessibilidade v2: posologia em tabela com escalão destacado (tema ${tema})`, async ({ page }) => {
+    await page.addInitScript((t) => {
+      localStorage.setItem("prontuario-tema", t);
+      localStorage.setItem("prontuario-renal", JSON.stringify({ age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" }));
+    }, tema);
+    await page.goto("./#/ficha/gentamicina");
+    await expect(page.getByRole("status")).toContainText("fármacos");
+    await page.getByRole("tab", { name: "Posologia" }).click();
+    await expect(page.locator("[data-ativo]")).toBeVisible();
+    const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+    expect(r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}× — ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);
+  });
 }
