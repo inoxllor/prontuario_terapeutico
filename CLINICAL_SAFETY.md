@@ -33,3 +33,21 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 
 - Casos de referência clínicos para o verificador de interações (Fase 3).
 - Fonte para códigos ATC: decidida (D16). Falta rever as escolhas dos códigos (relatório `docs/revisoes/atc-2026-12-11.md`, começar pelas marcadas "manual").
+- Casos de referência clínicos para as calculadoras (Fase 4).
+
+## Decisões de validação tomadas pelo RG
+
+- 2026-12-10: gravidade 3 "Evitar" → grave, 2 "Ajustar/vigiar" → moderada, 1 "Menor" → ligeira (D15).
+- 2026-12-10: códigos ATC a partir do índice ATC/DDD da OMS, cruzados com a informação de produto da EMA (D16).
+
+## Fontes de referência
+
+| Fonte | Uso | Endereço |
+|---|---|---|
+| Infomed (Infarmed) | RCM em vigor dos medicamentos com AIM em Portugal | https://extranet.infarmed.pt/INFOMED-fo/ |
+| Infarmed: lista de medicamentos com autorização de utilização excecional (AUE) e com código hospitalar (CHNM) | Confirmar se um medicamento sem AIM está disponível em Portugal ao abrigo de AUE, e o seu código hospitalar | https://app10.infarmed.pt/pt/medicamentos/uso_humano/chnm/lista_med_aex_aue.php |
+| Formulário Nacional de Medicamentos | Uso hospitalar | https://extranet.infarmed.pt/fnm-fo/ |
+| Índice ATC/DDD da OMS (WHOCC) | Códigos ATC (referir a fonte; sem uso comercial) | https://atcddd.fhi.no/atc_ddd_index/ |
+| EMA: informação de produto | RCM em português dos medicamentos de AIM centralizada; cruzamento dos ATC | https://www.ema.europa.eu/pt/medicines |
+
+O índice da OMS e a EMA estão acessíveis a partir do ambiente de desenvolvimento desde 2026-12-10 (usados na tarefa 2.3); `app10.infarmed.pt` redireciona para `app.infarmed.pt`, que continua bloqueado (a lista CHNM foi enviada pelo RG e não tem coluna ATC). O que for importado guarda sempre a fonte e a data.
