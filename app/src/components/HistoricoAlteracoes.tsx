@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { alteracoesDe, type Alteracao } from "../services/armazenamento";
+import { dataHoraPT } from "../domain/datas";
 
 const ROTULOS: Record<string, string> = {
   dci: "DCI", grupo: "grupo", cod: "subgrupo", sub: "subgrupo (texto)", marcas: "nomes comerciais", apres: "apresentações", vias: "vias",
@@ -26,7 +27,7 @@ export function HistoricoAlteracoes({ id }: { id: string }) {
         <ul className="text-sm divide-y divide-line">
           {lista.map((a) => {
             const c = a.acao === "editada" ? camposAlterados(a) : [];
-            return <li key={a.n} className="py-1.5"><b>{ACOES[a.acao]}</b> em {new Date(a.data).toLocaleString("pt-PT")}{c.length > 0 && <> — {c.join(", ")}</>}</li>;
+            return <li key={a.n} className="py-1.5"><b>{ACOES[a.acao]}</b> em {dataHoraPT(a.data)}{c.length > 0 && <> — {c.join(", ")}</>}</li>;
           })}
         </ul>
       )}

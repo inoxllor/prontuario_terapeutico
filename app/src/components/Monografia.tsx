@@ -2,6 +2,7 @@ import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp, type FichaV1 } from "../types/medicamento";
 import { CalculadoraRenal } from "./CalculadoraRenal";
 import { viasDe } from "../domain/vias";
+import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 
 const GRAV = { 3: "Evitar", 2: "Ajustar / vigiar", 1: "Menor" } as const;
@@ -39,7 +40,7 @@ function Atc({ id, dados }: { id: string; dados: DadosAtc | null }) {
             {e.codigos.map((c, i) => (
               <span key={c}>{i > 0 && ", "}<a className="text-acc underline font-mono" href={`https://atcddd.fhi.no/atc_ddd_index/?code=${c}`} target="_blank" rel="noopener noreferrer" title={e.nomes[i]}>{c}</a></span>
             ))}
-            <span className="text-mut"> — {dados.fonte.titulo}{dados.fonte.atualizadoEm ? ` (atualizado em ${dados.fonte.atualizadoEm})` : ""}, consultado em {dados.fonte.obtidoEm}
+            <span className="text-mut"> — {dados.fonte.titulo}{dados.fonte.atualizadoEm ? ` (atualizado em ${dataPT(dados.fonte.atualizadoEm)})` : ""}, consultado em {dataPT(dados.fonte.obtidoEm)}
               {e.concordaEma === true && "; confere com a EMA"}{e.concordaEma === false && "; a EMA indica outro código, ver nota"}. Não validado.</span>
             {e.nota && <span className="block text-mut">{e.nota}</span>}
           </>
@@ -132,7 +133,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       </div>
       <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="estado-validacao">
         {d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.</>
-          : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${d.atualizado}` : ""}; não validada. Confirmar no RCM antes de prescrever.</>}
+          : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada. Confirmar no RCM antes de prescrever.</>}
       </p>
       <div role="tablist" aria-label="Secções da monografia" className="mt-4 flex gap-1 overflow-x-auto border-b border-line">
         {separadores.map((s, i) => (

@@ -51,8 +51,12 @@ test("v2: ficha mostra o código ATC com fonte, data e estado não validado", as
   const atc = page.getByTestId("atc");
   await expect(atc).toContainText("N02BE01");
   await expect(atc).toContainText("OMS");
-  await expect(atc).toContainText(/consultado em \d{4}-\d\d-\d\d/);
+  await expect(atc).toContainText(/consultado em \d\d-\d\d-\d{4}/);
   await expect(atc).toContainText("Não validado");
+  await expect(atc).toContainText("atualizado em 20-01-2026");
+  // Datas mostradas como DD-MM-AAAA (pedido do RG)
+  await expect(page.getByRole("status")).toContainText(/em \d\d-\d\d-\d{4}, \d\d:\d\d/);
+  await expect(page.getByRole("status")).toContainText("revista em 09-12-2026");
   await expect(atc.getByRole("link", { name: "N02BE01" })).toHaveAttribute("href", /atcddd\.fhi\.no/);
 });
 
