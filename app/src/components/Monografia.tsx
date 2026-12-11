@@ -1,7 +1,6 @@
 import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
-import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp, type FichaV1 } from "../types/medicamento";
-import { CalculadoraRenal } from "./CalculadoraRenal";
-import { viasDe } from "../domain/vias";
+import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
+import { Posologia } from "./Posologia";
 import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 
@@ -15,18 +14,6 @@ function Texto({ v }: { v?: string }) {
 }
 function Bloco({ titulo, v }: { titulo: string; v?: string }) {
   return <div className="mb-4"><h4 className="font-semibold mb-1">{titulo}</h4><Texto v={v} /></div>;
-}
-
-function Vias({ ficha }: { ficha: FichaV1 }) {
-  const r = viasDe(ficha);
-  return (
-    <div className="mb-4" data-testid="vias">
-      <h4 className="font-semibold mb-1">Vias de administração</h4>
-      {r.vias.length
-        ? <p><span className="font-medium">{r.vias.join(", ")}</span>{r.deduzidas && <span className="text-sm text-mut"> (deduzidas da apresentação e posologia desta ficha; não validadas)</span>}</p>
-        : <Texto />}
-    </div>
-  );
 }
 
 /** Códigos ATC com fonte e data (tarefa 2.3). Sem código confirmado → aviso obrigatório; nunca se deduz. */
@@ -79,16 +66,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         <p className="text-sm text-mut mt-3">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
       </>
     ) },
-    { id: "pos", titulo: "Posologia", conteudo: (
-      <>
-        <Vias ficha={d} />
-        <Bloco titulo="Adultos" v={d.pos} />
-        <Bloco titulo="Insuficiência renal" v={d.ir} />
-        <Bloco titulo="Insuficiência hepática" v={d.ih} />
-        <Bloco titulo="Crianças" v={d.ped} />
-        <CalculadoraRenal ir={d.ir} />
-      </>
-    ) },
+    { id: "pos", titulo: "Posologia", conteudo: <Posologia ficha={d} /> },
     { id: "pop", titulo: "Gravidez e aleitamento", conteudo: <><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></> },
     { id: "fonte", titulo: "Fonte", conteudo: (
       <>

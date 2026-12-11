@@ -79,6 +79,18 @@ test("v2: calculadora renal com os valores de referência e partilha dos valores
   await expect(page.getByTestId("tfge")).toHaveText("86");
 });
 
+test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doente destacado", async ({ page }) => {
+  await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
+  await abrirPosologia(page, "amoxicilina");
+  const adultos = page.getByRole("region", { name: "Adultos" });
+  await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("1 g 8/8 h.");
+  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(3);
+  await abrirPosologia(page, "gentamicina");
+  await expect(page.locator("[data-ativo]")).toContainText("20–39");
+  await expect(page.locator("[data-ativo]")).toContainText("48/48 h");
+  await expect(page.getByTestId("nota-ir")).toHaveCount(0);
+});
+
 test("v2: sem escalão correspondente não afirma que não há ajuste", async ({ page }) => {
   await abrir(page, { renal: { age: "30", sex: "M", wt: "80", scr: "0.8", u: "mg" } });
   await abrirPosologia(page, "metformina");
