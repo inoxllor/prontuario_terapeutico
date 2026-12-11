@@ -60,3 +60,29 @@ Regras de conversão v1 → v2 (script, sem alterar texto clínico): cada campo 
 - Interações: `gravidade` 3 → grave, 2 → moderada, 1 → ligeira (validado pelo RG em 2026-12-10); a escala 1–3 da v1 fica também em `escalaV1`.
 - Listas (`vias`, `classes`, `alvo`) são separadas por vírgula; ao voltar à v1 são unidas com ", " (é o formato de todas as fichas atuais).
 - A aplicação continua a ler o formato v1; a troca para o esquema v2 no armazenamento será uma alteração incompatível e pede aprovação.
+
+### Códigos ATC (tarefa 2.3, decisão D16)
+
+Ficheiro à parte, `atc.json` na raiz (não altera as fichas; copiado para `data/atc.json` no build e guardado pelo service worker):
+
+```jsonc
+{
+  "fonte":      { "titulo": "Índice ATC/DDD da OMS …", "url": "https://atcddd.fhi.no/atc_ddd_index/", "atualizadoEm": "2026-01-20", "obtidoEm": "2026-12-10" },
+  "cruzamento": { "titulo": "EMA — dados dos medicamentos …", "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data", "obtidoEm": "2026-12-10" },
+  "estado": "nao-validada",
+  "fichas": {
+    "<id>": {
+      "codigos": ["J01XD01", "P01AB01"],      // 5.º nível; 4.º só quando a OMS não tem 5.º (B03AC, A07CA)
+      "nomes":   ["metronidazole", "metronidazole"], // nome no índice da OMS, pela mesma ordem
+      "ema":     [{ "nome", "numero", "atc", "url" }], // até 3 medicamentos da EMA com a mesma substância
+      "concordaEma": true,                    // true: a EMA usa um destes códigos; false: usa outro; null: sem produto na EMA
+      "nota": "…"                             // obrigatória se não houver código; explica escolhas manuais
+    }
+  }
+}
+```
+
+- Validação: `scripts/lib/atc.mjs` (corre em `npm run validar`): formato dos códigos, nomes alinhados, fonte e data, ids existentes, estado sempre "nao-validada".
+- Esquema v2: `paraV2(ficha, atc)` preenche `atc` com `{ valor: [...], proveniencia: "nao-validada", fonte }`; sem código → `null`.
+- Interface: a monografia mostra os códigos (ligação à página da OMS), a fonte, as datas, a concordância com a EMA e "Não validado"; sem código mostra "Informação não disponível ou não validada.".
+- Método e escolhas: `docs/ATC.md`; termos de pesquisa em `scripts/atc/termos.txt`; escolhas manuais justificadas em `scripts/atc/escolhas.json`.

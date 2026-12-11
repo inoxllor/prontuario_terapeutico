@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { extrairPT, extrairBase, validarConjunto } from "./lib/dados.mjs";
+import { validarAtc } from "./lib/atc.mjs";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const html = readFileSync(join(raiz, "index.html"), "utf8");
@@ -21,6 +22,15 @@ if (partilhados && partilhados.erro) erros.push(partilhados.erro); else pacotes.
 
 const r = validarConjunto(pacotes, PT);
 erros.push(...r.erros);
+// Códigos ATC (tarefa 2.3): só as fichas da edição (B, edicao/, farmacos.json).
+const atc = ler("atc.json");
+if (atc && atc.erro) erros.push(atc.erro);
+else {
+  const ids = new Set(pacotes.flatMap((p) => (Array.isArray(p.fichas) ? p.fichas.map((f) => f && f.id) : [])).filter(Boolean));
+  const ra = validarAtc(atc, ids);
+  erros.push(...ra.erros);
+  for (const [a, n] of Object.entries(ra.avisos)) r.avisos[a] = (r.avisos[a] || 0) + n;
+}
 console.log(`Fichas verificadas: ${r.total} (${pacotes.length} origens)`);
 console.log("Avisos (não bloqueiam):");
 for (const [a, n] of Object.entries(r.avisos).sort((x, y) => y[1] - x[1])) console.log(`  ${String(n).padStart(4)} × ${a}`);

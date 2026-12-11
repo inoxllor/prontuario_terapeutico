@@ -48,3 +48,42 @@ export const NAO_DISPONIVEL = "Informação não disponível ou não validada.";
 export interface FichaApp extends FichaV1 {
   origem: "base" | "novo" | "editado";
 }
+
+/** Fonte de um conjunto de códigos ATC (ver atc.json e DATA_MODEL.md). */
+export interface FonteAtc {
+  titulo: string;
+  url: string;
+  /** data de atualização indicada pela própria fonte, se houver */
+  atualizadoEm?: string;
+  /** data em que a fonte foi consultada */
+  obtidoEm: string;
+}
+
+/** Medicamento autorizado centralmente na EMA com a mesma substância (cruzamento). */
+export interface ProdutoEma {
+  nome: string;
+  numero: string;
+  atc: string;
+  url: string;
+}
+
+/** Códigos ATC de uma ficha (5.º nível; 4.º só quando a OMS não tem 5.º). Lista vazia = não foi possível confirmar na fonte (nunca se inventa). */
+export interface AtcFicha {
+  codigos: string[];
+  /** nome da substância no índice da OMS, pela mesma ordem de `codigos` */
+  nomes: string[];
+  /** produtos da EMA com a mesma substância (vazio se não houver autorização centralizada) */
+  ema: ProdutoEma[];
+  /** true: todos os códigos da EMA estão em `codigos`; false: há divergência; null: sem produto na EMA */
+  concordaEma: boolean | null;
+  nota?: string;
+}
+
+export interface DadosAtc {
+  fonte: FonteAtc;
+  cruzamento: FonteAtc;
+  estado: "nao-validada";
+  fichas: Record<string, AtcFicha>;
+}
+
+export const RE_ATC = /^[A-Z]\d\d[A-Z][A-Z](\d\d)?$/;

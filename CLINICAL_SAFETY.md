@@ -5,7 +5,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 ## Estado atual do conteúdo
 
 - **Nenhuma das 459 fichas está validada contra o RCM em vigor.** Todas foram redigidas a partir de informação clínica geral e indicam "confirmar no RCM em vigor antes de prescrever".
-- 453 fichas não têm ligação direta ao RCM; 28 têm nomes comerciais marcados "(confirmar)"; nenhuma tem código ATC.
+- 453 fichas não têm ligação direta ao RCM; 28 têm nomes comerciais marcados "(confirmar)"; os códigos ATC (tarefa 2.3) vêm do índice da OMS, cruzados com a EMA, e estão todos **não validados** (`atc.json`, relatório em `docs/revisoes/atc-2026-12-11.md`).
 - O Infomed e o site da EMA não são acessíveis a partir do ambiente de desenvolvimento automático; a confirmação contra o RCM tem de ser feita por uma pessoa ou a partir de um ficheiro oficial.
 
 ## Regras para quem desenvolve (pessoas ou IA)
@@ -32,6 +32,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 ## Pendentes de validação pelo RG
 
 - Casos de referência clínicos para o verificador de interações (Fase 3).
+- Fonte para códigos ATC: decidida (D16). Falta rever as escolhas dos códigos (relatório `docs/revisoes/atc-2026-12-11.md`, começar pelas marcadas "manual").
 - Casos de referência clínicos para as calculadoras (Fase 4).
 
 ## Decisões de validação tomadas pelo RG
@@ -49,4 +50,4 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 | Índice ATC/DDD da OMS (WHOCC) | Códigos ATC (referir a fonte; sem uso comercial) | https://atcddd.fhi.no/atc_ddd_index/ |
 | EMA: informação de produto | RCM em português dos medicamentos de AIM centralizada; cruzamento dos ATC | https://www.ema.europa.eu/pt/medicines |
 
-Nenhuma destas fontes é lida automaticamente a partir do ambiente de desenvolvimento enquanto o acesso de rede não for autorizado; o que for importado guarda sempre a fonte e a data.
+O índice da OMS e a EMA estão acessíveis a partir do ambiente de desenvolvimento desde 2026-12-10 (usados na tarefa 2.3); `app10.infarmed.pt` redireciona para `app.infarmed.pt`, que continua bloqueado (a lista CHNM foi enviada pelo RG e não tem coluna ATC). O que for importado guarda sempre a fonte e a data.

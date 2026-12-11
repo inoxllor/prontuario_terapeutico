@@ -45,6 +45,17 @@ test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
   await expect(page.getByRole("tabpanel").locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
 });
 
+test("v2: ficha mostra o código ATC com fonte, data e estado não validado", async ({ page }) => {
+  await abrir(page);
+  await page.goto("./#/ficha/paracetamol");
+  const atc = page.getByTestId("atc");
+  await expect(atc).toContainText("N02BE01");
+  await expect(atc).toContainText("OMS");
+  await expect(atc).toContainText(/consultado em \d{4}-\d\d-\d\d/);
+  await expect(atc).toContainText("Não validado");
+  await expect(atc.getByRole("link", { name: "N02BE01" })).toHaveAttribute("href", /atcddd\.fhi\.no/);
+});
+
 test("v2: posologia indica as vias de administração", async ({ page }) => {
   await abrir(page);
   await abrirPosologia(page, "metformina");
