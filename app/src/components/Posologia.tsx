@@ -3,7 +3,7 @@ import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escalaoAplicavel, escaloes } from "../domain/renal";
 import { dividirRotulo, linhasPosologia, type LinhaPosologia } from "../domain/posologia";
-import { CalculadoraRenal, f0, useFuncaoRenal } from "./CalculadoraRenal";
+import { CalculadoraRenal, f0, type FuncaoRenal } from "./CalculadoraRenal";
 
 /**
  * Separador Posologia em tabelas (proposta B). O texto mostrado é o da ficha, apenas dividido em colunas
@@ -52,7 +52,7 @@ function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalh
 
 const ID_CALC = "calculadora-renal";
 
-function Renal({ ir, estado }: { ir?: string; estado: ReturnType<typeof useFuncaoRenal> }) {
+function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   const { r } = estado;
   const lista = useMemo(() => escaloes(ir), [ir]);
   const hit = r ? escalaoAplicavel(lista, r) : null;
@@ -106,8 +106,43 @@ function Renal({ ir, estado }: { ir?: string; estado: ReturnType<typeof useFunca
   );
 }
 
-export function Posologia({ ficha: d }: { ficha: FichaV1 }) {
-  const estado = useFuncaoRenal();
+/**
+ * Faixa de apoio à prescrição, fixa no topo da ficha: vias, 1.ª linha da posologia do adulto (texto da ficha, sem alterações)
+ * e alerta de ajuste renal. Nada é deduzido: sem texto na ficha, mostra o aviso obrigatório.
+ */
+export function ResumoPrescricao({ ficha: d, estado, verPosologia }: { ficha: FichaV1; estado: FuncaoRenal; verPosologia: () => void }) {
+  const vias = viasDe(d);
+  const linhas = linhasPosologia(d.pos);
+  const primeira = linhas[0];
+  const n = linhas.length;
+  const lista = escaloes(d.ir);
+  const hit = estado.r ? escalaoAplicavel(lista, estado.r) : null;
+  const ir = d.ir?.trim();
+  const semAjuste = !!ir && /^sem ajuste\.?$/i.test(ir);
+  return (
+    <section aria-label="Resumo para prescrição" data-testid="resumo-prescricao"
+      className="sticky top-0 z-10 -mx-4 px-4 py-2 mt-3 bg-bg/95 backdrop-blur border-b border-line text-sm">
+      <div className="flex flex-wrap items-center gap-1.5">
+        {vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>)}
+        <span className="font-semibold">{d.dci}</span>
+      </div>
+      <p className="mt-1">
+        <span className="text-mut">Adulto: </span>
+        {primeira ? <b>{primeira.rotulo ? `${primeira.rotulo}: ` : ""}{primeira.texto}</b> : <span className="italic text-mut">{NAO_DISPONIVEL}</span>}
+        {n > 1 && <span className="text-mut"> (+{n - 1} {n === 2 ? "indicação" : "indicações"})</span>}
+      </p>
+      {ir && !semAjuste && (
+        <button type="button" onClick={verPosologia} className="mt-1 w-full text-left rounded-md bg-g2 px-2 py-1.5 min-h-11">
+          <b className="text-acc">⚠ Ajuste renal</b>{" "}
+          {hit ? <>para {hit.escalao.usaTfg ? "TFGe" : "ClCr"} {f0(hit.valor)}: <b>{hit.escalao.texto}</b></> : <span>— ver escalões na posologia</span>}
+        </button>
+      )}
+      {semAjuste && <p className="mt-1 text-mut">Insuficiência renal: {ir}</p>}
+    </section>
+  );
+}
+
+export function Posologia({ ficha: d, estado }: { ficha: FichaV1; estado: FuncaoRenal }) {
   return (
     <>
       <Vias ficha={d} />
