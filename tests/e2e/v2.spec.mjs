@@ -83,8 +83,8 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
   await abrirPosologia(page, "amoxicilina");
   const adultos = page.getByRole("region", { name: "Adultos" });
-  await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("1 g 8/8 h.");
-  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(3);
+  await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("500 mg–1 g 8/8 h.");
+  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(6);
   await abrirPosologia(page, "gentamicina");
   await expect(page.locator("[data-ativo]")).toContainText("20–39");
   await expect(page.locator("[data-ativo]")).toContainText("48/48 h");
@@ -98,7 +98,7 @@ test("v2: a ficha abre na posologia, com faixa de resumo para prescrição", asy
   await expect(page.getByRole("tab", { name: "Posologia" })).toHaveAttribute("aria-selected", "true");
   const resumo = page.getByTestId("resumo-prescricao");
   await expect(resumo).toContainText("IV");
-  await expect(resumo).toContainText("5–7 mg/kg IV 24/24 h (dose única diária).");
+  await expect(resumo).toContainText("3–6 mg/kg/dia IV ou IM");
   await expect(resumo).toContainText("+1 indicação");
   await expect(resumo.getByRole("button")).toContainText("Ajuste renal");
   await expect(resumo.getByRole("button")).toContainText("48/48 h");
