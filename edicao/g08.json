@@ -302,11 +302,11 @@
   "cod": "8.4.2",
   "marcas": "Januvia; Janumet (com metformina); genéricos",
   "apres": "comp. 25, 50, 100 mg",
-  "ind": "Diabetes tipo 2.",
-  "ea": "Cefaleia, nasofaringite; pancreatite aguda (rara); penfigoide bolhoso; artralgias.",
+  "ind": "Diabetes tipo 2 (adultos): monoterapia se metformina inapropriada (contraindicação/intolerância); associada a metformina, sulfonilureia ou tiazolidinediona (dupla), a sulfonilureia+metformina ou tiazolidinediona+metformina (tripla), ou como adjuvante da insulina (com ou sem metformina).",
+  "ea": "Frequentes: hipoglicemia (com sulfonilureia ou insulina), cefaleia. Pouco frequentes: tonturas, obstipação, prurido. Rara: trombocitopenia. Frequência desconhecida: pancreatite aguda (incl. necrosante/hemorrágica, fatal), hipersensibilidade (anafilaxia, angioedema, síndrome de Stevens-Johnson, vasculite cutânea), penfigoide bolhoso, doença pulmonar intersticial, vómitos, artralgia, mialgia, dorsalgia, artropatia, insuficiência renal aguda.",
   "ci": "Hipersensibilidade.",
-  "prec": "Suspender se dor abdominal sugestiva de pancreatite. Neutro no peso; não causa hipoglicemia em monoterapia.",
-  "intx": "Sulfonilureias e insulina (hipoglicemia: reduzir dose destes); digoxina (↑ ligeiro).",
+  "prec": "Não usar na DM1 nem na cetoacidose diabética. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada; precaução se história. Hipersensibilidade grave (nos primeiros 3 meses): suspender. Penfigoide bolhoso: suspender. Com sulfonilureia ou insulina considerar dose menor destes. Avaliar função renal antes de iniciar e periodicamente. Neutra no peso; sem hipoglicemia em monoterapia.",
+  "intx": "Sulfonilureias e insulina (hipoglicemia: considerar reduzir a dose destes); digoxina (↑ ligeiro da exposição: vigiar se risco de toxicidade).",
   "int": [
    [
     "sulfonilureia",
@@ -320,12 +320,14 @@
    ]
   ],
   "pos": "100 mg 1×/dia.",
-  "ir": "TFG 30–44: 50 mg/dia; <30: 25 mg/dia.",
-  "ih": "Sem ajuste em ligeira/moderada.",
-  "ped": "Não recomendada.",
-  "gr": "Evitar.",
+  "ir": "TFG ≥45: sem ajuste; 30–44: 50 mg/dia; <30 (incl. hemodiálise/diálise peritoneal): 25 mg/dia.",
+  "ih": "Ligeiro/moderado: sem ajuste; grave: não estudada, usar com precaução.",
+  "ped": "Não utilizar dos 10 aos 17 anos (eficácia insuficiente); não estudada <10 anos.",
+  "gr": "Não utilizar (dados insuficientes; toxicidade reprodutiva em animais).",
   "tags": "idpp4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Januvia (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/januvia-epar-product-information_pt.pdf",
+  "al": "Não utilizar durante a amamentação (excreção no leite em animais)."
  },
  {
   "id": "linagliptina",
@@ -334,10 +336,10 @@
   "cod": "8.4.2",
   "marcas": "Trajenta; Jentadueto (com metformina)",
   "apres": "comp. 5 mg",
-  "ind": "Diabetes tipo 2.",
-  "ea": "Nasofaringite, tosse; pancreatite (rara); penfigoide bolhoso.",
+  "ind": "Diabetes tipo 2 (adultos): monoterapia se metformina inadequada por intolerância ou contraindicada por compromisso renal; em associação com outros antidiabéticos, incl. insulina.",
+  "ea": "Muito frequente: hipoglicemia (com metformina + sulfonilureia). Frequente: ↑ lipase. Pouco frequentes: nasofaringite, tosse, hipersensibilidade, obstipação (com insulina), erupção cutânea, ↑ amilase. Raros: pancreatite, penfigoide bolhoso, angioedema, urticária.",
   "ci": "Hipersensibilidade.",
-  "prec": "Excreção biliar: sem ajuste renal (útil na DRC).",
+  "prec": "Não usar na DM1 nem na cetoacidose diabética. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada; precaução se história. Penfigoide bolhoso: suspender. Com sulfonilureia ou insulina considerar dose menor destes. Sem ajuste renal (útil na DRC).",
   "intx": "Indutores (rifampicina) reduzem eficácia; sulfonilureias e insulina (hipoglicemia).",
   "int": [
    [
@@ -358,11 +360,13 @@
   ],
   "pos": "5 mg 1×/dia.",
   "ir": "Sem ajuste.",
-  "ih": "Sem ajuste.",
-  "ped": "Não recomendada.",
+  "ih": "Sem ajuste (estudos farmacocinéticos); sem experiência clínica em compromisso hepático.",
+  "ped": "Não recomendada (eficácia não demonstrada dos 10 aos 17 anos); não estudada <10 anos.",
   "gr": "Evitar.",
   "tags": "idpp4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Trajenta (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 22-03-2016). Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trajenta-epar-product-information_pt.pdf",
+  "al": "Decidir entre suspender a amamentação ou o tratamento (excreção no leite em animais; risco não excluído)."
  },
  {
   "id": "dapagliflozina",
@@ -371,11 +375,11 @@
   "cod": "8.4.2",
   "marcas": "Forxiga; Xigduo (com metformina); genéricos",
   "apres": "comp. 5, 10 mg",
-  "ind": "Diabetes tipo 2; insuficiência cardíaca (qualquer FE); doença renal crónica.",
-  "ea": "Infeções genitais micóticas, infeção urinária, poliúria, depleção de volume, hipotensão; cetoacidose diabética euglicémica (rara); gangrena de Fournier (rara); aumento inicial da creatinina.",
+  "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos (monoterapia se metformina inapropriada por intolerância; ou em associação com outros antidiabéticos); insuficiência cardíaca crónica sintomática (adultos); doença renal crónica (adultos).",
+  "ea": "Muito frequente: hipoglicemia (com sulfonilureia ou insulina). Frequentes: vulvovaginite, balanite e infeções genitais; infeção urinária; tonturas; erupção cutânea; dorsalgia; poliúria; disúria; ↑ hematócrito; dislipidemia; ↓ inicial da depuração da creatinina. Pouco frequentes: depleção de volume, sede, obstipação, boca seca, noctúria, ↑ creatinina e ureia. Raros: cetoacidose diabética (DM2). Raros/muito raros: fasciite necrotizante do períneo (gangrena de Fournier; o RCM diz «rara» em 4.4 e coloca-a em «muito raros» na Tabela 1), nefrite tubulointersticial, angioedema.",
   "ci": "Hipersensibilidade.",
-  "prec": "Suspender 3 dias antes de cirurgia major, em jejum prolongado ou doença aguda grave (cetoacidose euglicémica). Rever diuréticos (depleção de volume).",
-  "intx": "Diuréticos (depleção de volume); insulina e sulfonilureias (hipoglicemia); lítio (↓ níveis).",
+  "prec": "Não usar na DM1. Interromper em doentes hospitalizados para cirurgia major ou doença aguda grave e monitorizar cetonas (preferir cetonemia); reiniciar quando as cetonas normalizarem e o doente estiver estável. Suspeitar de cetoacidose perante náuseas, vómitos, dor abdominal, sede, dispneia, confusão ou fadiga, mesmo com glicemia <14 mmol/L; não reiniciar após cetoacidose prévia com iSGLT2 sem causa resolvida. Risco de depleção de volume/hipotensão (idosos, anti-hipertensores, diuréticos): vigiar volémia. Suspender se suspeita de gangrena de Fournier; considerar interromper em pielonefrite/urosepsis. Cuidados preventivos dos pés (↑ amputações com iSGLT2). Monitorizar hematócrito. Testes de glucose urinária positivos; 1,5-AG não fiável.",
+  "intx": "Diuréticos da ansa e tiazidas (↑ diurese; depleção de volume e hipotensão); insulina e sulfonilureias (hipoglicemia: considerar reduzir a dose destes); lítio (pode ↓ litemia: monitorizar); teste 1,5-AG não fiável.",
   "int": [
    [
     "diuretico-ansa",
@@ -398,13 +402,15 @@
     2
    ]
   ],
-  "pos": "10 mg 1×/dia (DM2, IC, DRC).",
-  "ir": "Iniciar se TFG ≥25 (IC/DRC) e manter até diálise; o efeito hipoglicemiante diminui com TFG <45.",
-  "ih": "Grave: iniciar 5 mg.",
-  "ped": "DM2 ≥10 anos: 10 mg.",
-  "gr": "Evitar.",
+  "pos": "DM2: 10 mg 1×/dia.\nInsuficiência cardíaca: 10 mg 1×/dia.\nDoença renal crónica: 10 mg 1×/dia.",
+  "ir": "TFG ≥45: sem ajuste; 25–44: sem ajuste de dose, mas eficácia hipoglicemiante reduzida (considerar outro antidiabético na DM2); <25: não iniciar (experiência limitada).",
+  "ih": "Ligeira/moderada: sem ajuste; grave: iniciar 5 mg e, se bem tolerada, aumentar para 10 mg.",
+  "ped": "DM2 ≥10 anos: 10 mg 1×/dia, sem ajuste. Insuficiência cardíaca e DRC <18 anos: segurança e eficácia não estabelecidas.",
+  "gr": "Não recomendada no 2.º e 3.º trimestres (toxicidade renal em ratos); suspender quando se deteta gravidez.",
   "tags": "isglt2",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Forxiga (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forxiga-epar-product-information_pt.pdf",
+  "al": "Não utilizar durante a amamentação (excreção no leite em animais; risco não excluído)."
  },
  {
   "id": "pioglitazona",
@@ -413,11 +419,11 @@
   "cod": "8.4.2",
   "marcas": "Actos; genéricos",
   "apres": "comp. 15, 30, 45 mg",
-  "ind": "Diabetes tipo 2 (2.ª/3.ª linha); off-label: esteato-hepatite não alcoólica.",
-  "ea": "Aumento de peso, edema, insuficiência cardíaca; fraturas (mulheres); possível aumento do risco de cancro da bexiga; anemia.",
-  "ci": "Insuficiência cardíaca (qualquer classe); IH; cetoacidose; cancro da bexiga ou hematúria não investigada.",
-  "prec": "Reavaliar ao fim de 3–6 meses. Provas hepáticas.",
-  "intx": "Gemfibrozil (↑ níveis, CYP2C8); rifampicina (↓); insulina (edema e IC).",
+  "ind": "Diabetes tipo 2 em adultos, 2.ª ou 3.ª linha: monoterapia se metformina inadequada; com metformina; com sulfonilureia (só se metformina contraindicada/não tolerada); tripla com metformina + sulfonilureia; com insulina (se metformina inadequada). Reavaliar aos 3–6 meses e suspender se resposta inadequada. (Esteato-hepatite não alcoólica: utilização fora do RCM.)",
+  "ea": "Frequentes: infeção respiratória alta, anemia, hipoestesia, distúrbios visuais, IC (com insulina), hipoglicemia (com sulfonilureia/insulina). Pouco frequentes: sinusite, insónia, cancro da bexiga. Retenção de líquidos com aumento de peso e edema; fraturas ósseas em mulheres (ver 4.4). Muito raras: disfunção hepatocelular. Frequência desconhecida: hipersensibilidade e reações alérgicas, edema macular.",
+  "ci": "Hipersensibilidade; insuficiência cardíaca ou história de IC (NYHA I–IV); compromisso hepático; cetoacidose diabética; cancro da bexiga ou história prévia de cancro da bexiga; hematúria macroscópica não investigada.",
+  "prec": "Medir enzimas hepáticas antes de iniciar (não iniciar se ALT >2,5× LSN ou doença hepática); parar se ALT persistentemente >3× LSN ou icterícia. Retenção de líquidos/IC: iniciar com dose mais baixa se fatores de risco ou idosos; vigiar peso e edema, sobretudo com insulina ou AINE. Avaliar fatores de risco de cancro da bexiga e investigar hematúria macroscópica antes de iniciar. Risco de fraturas (mulheres). Edema macular: avaliação oftalmológica se alteração visual. Reavaliar aos 3–6 meses. Pode restabelecer a ovulação no SOP.",
+  "intx": "Gemfibrozil (↑ AUC ~3×, CYP2C8: considerar reduzir a dose); rifampicina (↓ AUC 54%: pode ser necessário aumentar a dose); insulina e AINE (edema e IC).",
   "int": [
    [
     "gemfibrozil",
@@ -430,13 +436,15 @@
     2
    ]
   ],
-  "pos": "15–30 mg 1×/dia; máx. 45 mg.",
+  "pos": "Iniciar com 15 ou 30 mg 1×/dia; aumentar progressivamente até 45 mg 1×/dia (máx.). Idosos: iniciar com a dose mais baixa. Com insulina: manter a dose de insulina; reduzir se hipoglicemia.",
   "ir": "Sem ajuste (não em diálise).",
   "ih": "Contraindicada.",
   "ped": "Não recomendada.",
-  "gr": "Contraindicada.",
+  "gr": "Não utilizar (dados humanos inadequados; ↓ crescimento fetal em animais).",
   "tags": "glitazona",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Actos (EMA), consultado em 11-12-2026; data de revisão do texto 08/2023. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actos-epar-product-information_pt.pdf",
+  "al": "Não administrar a mulheres que amamentam."
  },
  {
   "id": "semaglutido",
@@ -444,12 +452,12 @@
   "grupo": 8,
   "cod": "8.4.2",
   "marcas": "Ozempic; Rybelsus (oral); Wegovy (obesidade)",
-  "apres": "caneta SC 0,25, 0,5, 1, 2 mg/semana; comp. 3, 7, 14 mg (formulações orais mais recentes conforme RCM); Wegovy até 2,4 mg/semana",
-  "ind": "Diabetes tipo 2; obesidade/excesso de peso com comorbilidade (Wegovy); redução do risco cardiovascular.",
-  "ea": "Náuseas, vómitos, diarreia, obstipação (sobretudo na titulação); colelitíase; pancreatite (rara); agravamento de retinopatia diabética com descida rápida da HbA1c; perda de massa muscular.",
+  "apres": "Ozempic: solução injetável SC em caneta ou seringa pré-cheia (0,25, 0,5, 1 e 2 mg/semana). Rybelsus: comp. 1,5, 4, 9, 25 e 50 mg.",
+  "ind": "Diabetes tipo 2 em adultos (Ozempic, Rybelsus): monoterapia se metformina inapropriada por intolerância/contraindicação; em associação com outros antidiabéticos. (Obesidade: Wegovy, RCM próprio.)",
+  "ea": "Muito frequentes: náuseas, diarreia; hipoglicemia (com insulina ou sulfonilureia). Frequentes: vómitos, dor abdominal, distensão, obstipação, dispepsia, gastrite, DRGE, eructação, flatulência, tonturas, cefaleia, ↓ apetite, fadiga, ↑ lipase e amilase, ↓ peso, colelitíase (SC), complicações da retinopatia diabética (SC), disestesia (oral). Pouco frequentes: ↑ frequência cardíaca, esvaziamento gástrico retardado, disgeusia, hipersensibilidade; pancreatite aguda (pouco frequente SC; rara oral). Raros: reação anafilática, neuropatia ótica isquémica anterior não arterítica (NOIAN). Frequência desconhecida: obstrução intestinal, angioedema.",
   "ci": "Hipersensibilidade.",
-  "prec": "Antecedentes pessoais/familiares de carcinoma medular da tiroide ou MEN2 (precaução). Retinopatia. Aspiração em anestesia (esvaziamento gástrico lento). Desidratação com vómitos (lesão renal).",
-  "intx": "Insulina e sulfonilureias (hipoglicemia); atraso do esvaziamento gástrico altera absorção oral (varfarina: vigiar INR; contracetivos orais com vómitos).",
+  "prec": "Não usar na cetoacidose diabética (não substitui a insulina). Não recomendado em IC classe IV NYHA nem na gastroparesia grave. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. NOIAN: perda súbita de visão exige exame oftalmológico; suspender se confirmada. Retinopatia diabética: precaução, sobretudo com insulina (2 mg SC e 25/50 mg oral não recomendados se retinopatia não controlada/instável). Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Desidratação com vómitos/diarreia (lesão renal). Risco de aspiração em anestesia geral/sedação profunda. Oral: absorção muito variável (resposta inferior à esperada).",
+  "intx": "Insulina e sulfonilureias (hipoglicemia: reduzir dose destes); varfarina e outros cumarínicos (monitorizar INR com frequência ao iniciar); levotiroxina oral (↑ AUC 33%: monitorizar função tiroideia); atraso do esvaziamento gástrico pode alterar a absorção de outros fármacos orais (Rybelsus: aguardar ≥30 min antes de outros medicamentos orais). Sem efeito clinicamente relevante nos contracetivos orais.",
   "int": [
    [
     "insulina",
@@ -467,13 +475,15 @@
     1
    ]
   ],
-  "pos": "SC: 0,25 mg/semana 4 semanas, depois 0,5 mg; aumentar até 1–2 mg/semana (Wegovy até 2,4 mg).\nOral: 3 mg/dia 30 dias, depois 7 mg, até 14 mg, em jejum com ≤120 mL de água, 30 min antes de comer.",
-  "ir": "Sem ajuste; dados limitados em doença renal terminal.",
+  "pos": "Ozempic (SC): 0,25 mg 1×/semana durante 4 semanas; depois 0,5 mg; se necessário 1 mg após ≥4 semanas e 2 mg após ≥4 semanas com 1 mg (máx. 2 mg/semana; 0,25 mg não é dose de manutenção).\nRybelsus (oral): 1,5 mg 1×/dia durante 1 mês; depois 4 mg; se necessário 9, 25 e 50 mg, com ≥1 mês em cada dose (máx. 50 mg/dia; 1 comprimido por dia). Tomar em jejum (≥8 h), engolir inteiro com ≤120 mL de água e aguardar ≥30 min antes de comer, beber ou tomar outros medicamentos orais.",
+  "ir": "Sem ajuste (ligeira, moderada ou grave); doença renal terminal: experiência limitada (precaução com a forma oral).",
   "ih": "Sem ajuste; precaução em grave.",
-  "ped": "Obesidade ≥12 anos (Wegovy).",
-  "gr": "Contraindicado (suspender 2 meses antes da conceção).",
+  "ped": "Ozempic e Rybelsus: <18 anos, segurança e eficácia não estabelecidas. (Wegovy: RCM próprio.)",
+  "gr": "Não utilizar na gravidez (toxicidade reprodutiva em animais; dados limitados); suspender ≥2 meses antes de gravidez planeada; contraceção em mulheres com potencial para engravidar. Não consta de 4.3 como contraindicação.",
   "tags": "agonista-glp1",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Ozempic e RCM Rybelsus (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ozempic-epar-product-information_pt.pdf",
+  "al": "Não utilizar durante a amamentação (risco não excluído; excretado no leite em ratos)."
  },
  {
   "id": "dulaglutido",
@@ -482,10 +492,10 @@
   "cod": "8.4.2",
   "marcas": "Trulicity",
   "apres": "caneta SC 0,75, 1,5, 3, 4,5 mg",
-  "ind": "Diabetes tipo 2; redução do risco cardiovascular.",
-  "ea": "Náuseas, vómitos, diarreia, dor abdominal; pancreatite (rara); colelitíase.",
+  "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos: monoterapia se metformina contraindicada ou inadequada por intolerância; em associação com outros antidiabéticos.",
+  "ea": "Muito frequentes: náuseas, diarreia, vómitos, dor abdominal, hipoglicemia (com insulina, sulfonilureia ou metformina). Frequentes: ↓ apetite, dispepsia, obstipação, flatulência, distensão abdominal, DRGE, eructação, fadiga, taquicardia sinusal, BAV de 1.º grau. Pouco frequentes: desidratação, hipersensibilidade, disgeusia, colelitíase, colecistite, reações no local de injeção. Raros: pancreatite aguda, esvaziamento gástrico retardado, anafilaxia, angioedema.",
   "ci": "Hipersensibilidade.",
-  "prec": "Como semaglutido.",
+  "prec": "Não usar na DM1 nem na cetoacidose (não substitui a insulina; cetoacidose se a insulina for reduzida rapidamente). Não recomendado em doença gastrointestinal grave, incl. gastroparésia grave. Risco de aspiração em anestesia geral/sedação profunda. Desidratação (pode causar lesão renal). Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. Com sulfonilureia ou insulina: reduzir dose destes.",
   "intx": "Insulina e sulfonilureias (hipoglicemia).",
   "int": [
    [
@@ -499,13 +509,15 @@
     2
    ]
   ],
-  "pos": "1,5 mg SC 1×/semana (0,75 mg em populações vulneráveis); aumentar até 3–4,5 mg.",
-  "ir": "Sem ajuste.",
+  "pos": "Monoterapia: 0,75 mg SC 1×/semana.\nAssociação: 1,5 mg SC 1×/semana; se necessário, 3 mg e depois 4,5 mg após ≥4 semanas em cada dose (máx. 4,5 mg/semana).\nCrianças ≥10 anos: 0,75 mg 1×/semana; pode aumentar-se para 1,5 mg após ≥4 semanas (máx. 1,5 mg/semana).",
+  "ir": "TFG 15–89: sem ajuste; <15: não recomendado (experiência muito limitada).",
   "ih": "Sem ajuste.",
-  "ped": "≥10 anos: 0,75 mg/semana.",
-  "gr": "Evitar.",
+  "ped": "≥10 anos: 0,75 mg/semana; pode aumentar-se para 1,5 mg após ≥4 semanas (máx. 1,5 mg/semana). <10 anos: não estabelecida.",
+  "gr": "Não recomendado (toxicidade reprodutiva em animais; dados escassos).",
   "tags": "agonista-glp1",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Trulicity (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 23-08-2019). Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trulicity-epar-product-information_pt.pdf",
+  "al": "Não utilizar durante a amamentação (risco não excluído)."
  },
  {
   "id": "liraglutido",
@@ -514,11 +526,11 @@
   "cod": "8.4.2",
   "marcas": "Victoza; Saxenda (obesidade); genéricos",
   "apres": "caneta SC 6 mg/mL",
-  "ind": "Diabetes tipo 2; obesidade (Saxenda).",
-  "ea": "Náuseas, vómitos, diarreia; pancreatite (rara); colelitíase; taquicardia.",
+  "ind": "Diabetes tipo 2 em adultos, adolescentes e crianças ≥10 anos (Victoza): monoterapia se metformina inapropriada por intolerância/contraindicação; em adição a outros antidiabéticos. Obesidade (Saxenda): RCM próprio.",
+  "ea": "Muito frequentes: náuseas, diarreia. Frequentes: vómitos, dispepsia, dor abdominal superior, obstipação, gastrite, flatulência, hipoglicemia, ↓ apetite, cefaleia, tonturas, ↑ ritmo cardíaco, nasofaringite, bronquite, erupção cutânea, fadiga, reações no local de injeção, ↑ lipase e amilase. Pouco frequentes: colelitíase, colecistite, desidratação, esvaziamento gástrico retardado, compromisso/insuficiência renal aguda, urticária, prurido, disgeusia. Pancreatite; reações anafiláticas (raras); amiloidose cutânea (frequência desconhecida).",
   "ci": "Hipersensibilidade.",
-  "prec": "Como semaglutido.",
-  "intx": "Insulina e sulfonilureias.",
+  "prec": "Não usar na DM1 nem na cetoacidose (não substitui a insulina). Não recomendado em IC classe IV NYHA, doença inflamatória intestinal e gastroparesia diabética (experiência limitada). Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. Doença tiroideia pré-existente: precaução (bócio). Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Desidratação (lesão renal). Risco de aspiração em anestesia geral/sedação profunda. Alternar locais de injeção (amiloidose cutânea).",
+  "intx": "Insulina e sulfonilureias (hipoglicemia); varfarina e outros cumarínicos (monitorizar o INR mais frequentemente ao iniciar).",
   "int": [
    [
     "insulina",
@@ -535,9 +547,11 @@
   "ir": "Sem ajuste; doença renal terminal não recomendado.",
   "ih": "IH grave: não recomendado.",
   "ped": "≥10 anos (DM2) e ≥12 anos (obesidade).",
-  "gr": "Evitar.",
+  "gr": "Não utilizar (toxicidade reprodutiva em animais); preferir insulina; suspender se planeia ou ocorre gravidez.",
   "tags": "agonista-glp1",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Victoza (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 11-04-2014). Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/victoza-epar-product-information_pt.pdf",
+  "al": "Não utilizar durante a amamentação (falta de experiência; ↓ crescimento neonatal em ratinhos)."
  },
  {
   "id": "tirzepatida",
@@ -545,12 +559,12 @@
   "grupo": 8,
   "cod": "8.4.2",
   "marcas": "Mounjaro",
-  "apres": "caneta SC 2,5, 5, 7,5, 10, 12,5, 15 mg",
-  "ind": "Diabetes tipo 2; obesidade/excesso de peso com comorbilidade; apneia obstrutiva do sono com obesidade (conforme RCM).",
-  "ea": "Náuseas, diarreia, vómitos, obstipação, diminuição do apetite; pancreatite (rara); colelitíase.",
+  "apres": "Solução injetável SC: caneta pré-cheia e frasco para injetáveis (2,5, 5, 7,5, 10, 12,5 e 15 mg); KwikPen multidose (2,5 a 15 mg/dose; 4 doses por caneta).",
+  "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos (monoterapia se metformina inadequada; em associação com outros antidiabéticos); controlo do peso em adultos com IMC ≥30 ou ≥27 com pelo menos uma comorbilidade relacionada com o peso. Apneia obstrutiva do sono e ICFEp: apenas dados em 5.1, não constam como indicação.",
+  "ea": "Muito frequentes: náuseas, diarreia, vómitos, dor abdominal, obstipação, fadiga; hipoglicemia (DM2 com sulfonilureia ou insulina); ↓ apetite. Frequentes: dispepsia, distensão abdominal, eructação, flatulência, DRGE, tonturas, hipotensão, queda de cabelo, reações no local de injeção, ↑ frequência cardíaca, ↑ lipase/amilase/calcitonina, hipersensibilidade. Pouco frequentes: colelitíase, colecistite, pancreatite aguda, esvaziamento gástrico retardado, disgeusia, disestesia. Raros: reação anafilática, angioedema.",
   "ci": "Hipersensibilidade.",
-  "prec": "Como agonistas GLP-1. Reduz eficácia de contracetivos orais (usar método não oral ou de barreira 4 semanas após início e após cada aumento).",
-  "intx": "Contracetivos orais (↓ absorção); insulina e sulfonilureias.",
+  "prec": "Pancreatite: não estudada com história de pancreatite (precaução); suspender se suspeita; não reiniciar se confirmada. Doença gastrointestinal grave, incl. gastroparesia grave: precaução. Desidratação por efeitos GI (sobretudo idosos): risco de lesão renal aguda. Retinopatia diabética: monitorizar. Risco de aspiração em anestesia geral/sedação profunda. Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Contracetivos orais: sem ajuste de dose.",
+  "intx": "Insulina e sulfonilureias (hipoglicemia: reduzir dose destes); contracetivos orais (↓ transitória de Cmax/AUC; sem ajuste de dose); atraso do esvaziamento gástrico: monitorizar fármacos orais de índice terapêutico estreito.",
   "int": [
    [
     "contracetivo-hormonal",
@@ -568,13 +582,15 @@
     2
    ]
   ],
-  "pos": "2,5 mg SC 1×/semana 4 semanas, depois aumentar 2,5 mg cada ≥4 semanas até 5–15 mg.",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste.",
-  "ped": "Não estabelecida.",
-  "gr": "Contraindicada.",
+  "pos": "Adultos: 2,5 mg SC 1×/semana durante 4 semanas; depois 5 mg; se necessário, +2,5 mg após ≥4 semanas na mesma dose (manutenção 5, 10 ou 15 mg; máx. 15 mg/semana).\nCrianças ≥10 anos (DM2): manutenção 5 ou 10 mg (máx. 10 mg/semana).",
+  "ir": "Sem ajuste, incl. doença renal terminal; experiência limitada em compromisso grave/terminal: precaução.",
+  "ih": "Sem ajuste; experiência limitada em compromisso grave: precaução.",
+  "ped": "DM2 ≥10 anos: manutenção 5 ou 10 mg/semana (máx. 10 mg); precaução ao subir para 10 mg se <60 kg. <10 anos (DM2) e <18 anos (controlo do peso): não estabelecida.",
+  "gr": "Não recomendada na gravidez nem em mulheres com potencial para engravidar sem contraceção; suspender ≥1 mês antes de gravidez planeada. Não consta de 4.3 como contraindicação.",
   "tags": "agonista-glp1",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Mounjaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/mounjaro-epar-product-information_pt.pdf",
+  "al": "Pode ser considerada durante a amamentação (tirzepatida indetetável a muito baixa no leite)."
  },
  {
   "id": "glucagom",
@@ -706,11 +722,11 @@
   "cod": "8.4.1.1",
   "marcas": "NovoRapid; Fiasp; NovoMix 30 (bifásica)",
   "apres": "caneta/cartucho/frasco 100 U/mL",
-  "ind": "Diabetes mellitus (insulina prandial e correção); perfusão IV em cetoacidose e hiperglicemia hospitalar (alternativa à insulina humana).",
-  "ea": "Hipoglicemia; lipodistrofia; hipocaliemia; reações locais; aumento de peso.",
-  "ci": "Hipoglicemia.",
-  "prec": "Injetar 0–15 min antes da refeição (Fiasp até 20 min após o início). Rodar locais de injeção. Ajustar em doença aguda e exercício.",
-  "intx": "Bloqueadores beta (mascaram hipoglicemia); corticoides, tiazidas (hiperglicemia); sulfonilureias, GLP-1 e iSGLT2 (hipoglicemia aditiva); álcool.",
+  "ind": "Diabetes mellitus em adultos, adolescentes e crianças ≥1 ano (insulina prandial e de correção).",
+  "ea": "Muito frequente: hipoglicemia. Pouco frequentes: urticária, erupção cutânea, anomalias de refração, retinopatia diabética, lipodistrofia, reações no local de injeção, edema. Rara: neuropatia periférica dolorosa. Muito rara: reação anafilática. Frequência desconhecida: amiloidose cutânea.",
+  "ci": "Hipersensibilidade à insulina aspártico ou aos excipientes. Não injetar durante hipoglicemia ou suspeita de hipoglicemia.",
+  "prec": "Administrar imediatamente antes da refeição (ou logo após, se necessário). Rodar locais de injeção (lipodistrofia, amiloidose cutânea). Hipoglicemia pode ocorrer mais cedo do que com insulina humana solúvel. Pioglitazona: risco de IC. Ajustar em doença, exercício, alteração da dieta e viagens com mudança de fuso horário. Em bomba não misturar com outra insulina; em seringa só com NPH (NovoRapid primeiro).",
+  "intx": "↓ necessidades de insulina: antidiabéticos orais, IMAO, betabloqueantes, IECA, salicilatos, esteroides anabolizantes, sulfonamidas. ↑ necessidades: contracetivos orais, tiazidas, glucocorticoides, hormonas tiroideias, simpaticomiméticos, hormona do crescimento, danazol. Betabloqueantes podem mascarar a hipoglicemia; octreótido/lanreótido e álcool: efeito variável. Pioglitazona: IC.",
   "int": [
    [
     "betabloqueante",
@@ -728,13 +744,15 @@
     2
    ]
   ],
-  "pos": "Individualizada; esquema basal-bólus: dose prandial ~50% da dose diária total, distribuída pelas refeições, mais correção (fator de sensibilidade). Bomba de insulina.\nIV: 0,05–0,1 U/kg/h em protocolos.",
-  "ir": "Necessidades diminuem; vigiar glicemias.",
+  "pos": "SC: individualizada; necessidades habituais 0,5–1,0 U/kg/dia; no esquema basal-bólus, 50–70% cobertos por NovoRapid, o restante por insulina de ação intermédia ou prolongada. Administrar imediatamente antes da refeição.\nBomba (CSII): frasco ou PumpCart; não misturar com outra insulina.\nIV (só frasco, por profissionais de saúde): perfusão a 0,05–1,0 U/mL em NaCl 0,9% ou glicose 5–10%; monitorizar a glicemia.",
+  "ir": "Necessidades podem diminuir; intensificar a monitorização da glicemia e ajustar a dose.",
   "ih": "Necessidades podem diminuir.",
-  "ped": "Individualizada.",
-  "gr": "Utilizável.",
+  "ped": "≥1 ano: pode ser utilizada (preferível à insulina humana solúvel se interessar início rápido de ação); <1 ano: não estabelecida.",
+  "gr": "Pode ser utilizada (dados de ensaios sem efeitos adversos); necessidades ↓ no 1.º trimestre e ↑ no 2.º/3.º; intensificar monitorização.",
   "tags": "insulina, antidiabetico-hipo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM NovoRapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2009). Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/novorapid-epar-product-information_pt.pdf",
+  "al": "Sem restrições; pode ser necessário ajustar a dose."
  },
  {
   "id": "insulina-lispro",
@@ -742,12 +760,12 @@
   "grupo": 8,
   "cod": "8.4.1.1",
   "marcas": "Humalog; Lyumjev; Humalog Mix 25/50",
-  "apres": "caneta/cartucho/frasco 100 U/mL e 200 U/mL",
-  "ind": "Diabetes mellitus (insulina prandial).",
-  "ea": "Hipoglicemia; lipodistrofia; hipocaliemia; reações locais.",
-  "ci": "Hipoglicemia.",
-  "prec": "Atenção às concentrações de 200 U/mL (só em caneta própria). Como insulina aspártico.",
-  "intx": "Como insulina aspártico.",
+  "apres": "Humalog 100 U/mL: frasco, cartucho, KwikPen (1–60 U, passos de 1 U) e Junior KwikPen (0,5–30 U, passos de 0,5 U); Humalog 200 U/mL KwikPen.",
+  "ind": "Diabetes mellitus em adultos e crianças que necessitam de insulina para manter a homeostase da glucose; estabilização inicial da diabetes. (Humalog 200 U/mL: só adultos.)",
+  "ea": "Frequente: alergia local no local de administração. Pouco frequente: lipodistrofia. Rara: alergia sistémica (anafilaxia). Frequência desconhecida: amiloidose cutânea. Hipoglicemia (efeito mais frequente; sem frequência específica); edema.",
+  "ci": "Hipersensibilidade à insulina lispro ou aos excipientes; hipoglicemia.",
+  "prec": "Humalog 200 U/mL KwikPen: só em adultos com necessidades >20 U/dia de insulina de ação rápida; não retirar da caneta (seringa), não usar em bomba nem por via IV (risco de sobredosagem e hipoglicemia grave). Verificar sempre o rótulo (concentrações/insulinas diferentes). Administrar pouco antes da refeição (ou logo após, se necessário). Rodar locais de injeção (lipodistrofia, amiloidose cutânea). Pioglitazona: risco de IC. Betabloqueantes e diabetes prolongada podem atenuar os sinais de alerta de hipoglicemia.",
+  "intx": "↑ necessidades: contracetivos orais, corticosteroides, hormonas tiroideias, danazol, estimulantes beta-2. ↓ necessidades: antidiabéticos orais, salicilatos, sulfonamidas, IMAO, ISRS, IECA, ARA, betabloqueantes, octreótido, álcool. Pioglitazona: IC.",
   "int": [
    [
     "betabloqueante",
@@ -765,13 +783,15 @@
     2
    ]
   ],
-  "pos": "Individualizada (0–15 min antes das refeições).",
-  "ir": "Necessidades diminuem.",
-  "ih": "Necessidades podem diminuir.",
-  "ped": "Individualizada.",
-  "gr": "Utilizável.",
+  "pos": "SC: dose determinada pelo médico, de acordo com as necessidades; administrar pouco tempo antes das refeições (ou logo após, se necessário); duração de ação 2–5 h. Pode associar-se a insulina de ação prolongada ou sulfonilureias orais.\nBomba (ISCI): frasco ou cartucho compatível.\nIV (só frasco 100 U/mL): perfusão a 0,1–1,0 U/mL em NaCl 0,9% ou glicose 5%; monitorizar a glicemia.",
+  "ir": "Necessidades podem diminuir.",
+  "ih": "Necessidades podem diminuir (↓ neoglucogénese e catabolismo da insulina); na doença hepática crónica, a insulinorresistência pode ↑ as necessidades.",
+  "ped": "Pode ser usada em crianças e adolescentes (Humalog 200 U/mL: só adultos).",
+  "gr": "Pode ser utilizada (grande número de exposições sem efeitos adversos); necessidades ↓ no 1.º trimestre e ↑ no 2.º/3.º.",
   "tags": "insulina, antidiabetico-hipo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Humalog (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2006). Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/humalog-epar-product-information_pt.pdf",
+  "al": "Compatível; pode ser necessário ajustar a dose de insulina e/ou a dieta."
  },
  {
   "id": "insulina-humana",
@@ -853,12 +873,12 @@
   "grupo": 8,
   "cod": "8.4.1.3",
   "marcas": "Tresiba; Xultophy (com liraglutido)",
-  "apres": "caneta 100 U/mL e 200 U/mL",
-  "ind": "Diabetes mellitus (insulina basal de ação ultralonga).",
-  "ea": "Hipoglicemia (menor noturna que glargina U100), reações locais, lipodistrofia.",
-  "ci": "Hipoglicemia.",
-  "prec": "Duração >42 h; flexibilidade no horário (intervalo mínimo de 8 h entre doses). Titular a cada 3–4 dias.",
-  "intx": "Como outras insulinas.",
+  "apres": "FlexPen 100 U/mL; FlexTouch 100 e 200 U/mL; Penfill (cartucho) 100 U/mL.",
+  "ind": "Diabetes mellitus em adultos, adolescentes e crianças ≥1 ano (insulina basal 1×/dia).",
+  "ea": "Muito frequente: hipoglicemia. Frequentes: reações no local de injeção. Pouco frequentes: lipodistrofia, edema periférico. Raras: hipersensibilidade, urticária. Frequência desconhecida: amiloidose cutânea.",
+  "ci": "Hipersensibilidade à insulina degludec ou aos excipientes.",
+  "prec": "Ação >42 h; flexibilidade no horário (intervalo mínimo de 8 h entre doses). Apenas SC: não administrar por via IV (hipoglicemia grave) nem IM; não utilizar em bombas de perfusão; não retirar do cartucho para seringa. Rodar locais de injeção. Ajustar a dose pela glicemia em jejum.",
+  "intx": "↓ necessidades de insulina: antidiabéticos orais, agonistas GLP-1, IMAO, betabloqueantes, IECA, salicilatos, esteroides anabolizantes, sulfonamidas. ↑ necessidades: contracetivos orais, tiazidas, glucocorticoides, hormonas tiroideias, simpaticomiméticos, hormona do crescimento, danazol. Betabloqueantes podem ocultar a hipoglicemia; octreótido/lanreótido e álcool: efeito variável.",
   "int": [
    [
     "betabloqueante",
@@ -876,13 +896,15 @@
     2
    ]
   ],
-  "pos": "DM2: 10 U/dia (ou 0,1–0,2 U/kg), titular por glicemia em jejum. DM1: 1/3–1/2 da dose diária total.",
-  "ir": "Necessidades diminuem.",
-  "ih": "Necessidades podem diminuir.",
+  "pos": "DM2: iniciar 10 U/dia SC, 1×/dia (qualquer hora, de preferência à mesma hora), ajustando pela glicemia plasmática em jejum; ao adicionar a um agonista GLP-1: 10 U/dia.\nDM1: 1×/dia com insulina prandial; ajuste individual.\nTransição: de basal 1×/dia, unidade a unidade (DM2); de basal 2×/dia ou glargina 300 U/mL: considerar ↓20%; DM1: considerar ↓20%.\nAo adicionar agonista GLP-1 a Tresiba: reduzir Tresiba 20%.",
+  "ir": "Pode ser utilizada; intensificar a monitorização da glicose e ajustar a dose individualmente.",
+  "ih": "Pode ser utilizada; intensificar a monitorização da glicose e ajustar a dose individualmente.",
   "ped": "≥1 ano.",
-  "gr": "Dados crescentes; utilizável se necessária.",
+  "gr": "Pode ser considerada se clinicamente necessário (>400 gravidezes expostas sem malformações nem toxicidade fetal/neonatal).",
   "tags": "insulina, antidiabetico-hipo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Tresiba (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 21-09-2017). Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/tresiba-epar-product-information_pt.pdf",
+  "al": "Sem experiência clínica; não são esperados efeitos metabólicos no lactente."
  },
  {
   "id": "cabergolina",
