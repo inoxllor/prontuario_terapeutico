@@ -4,7 +4,7 @@
  *  - ficheiros compilados (assets/, com hash no nome): cópia local primeiro.
  * Na instalação guarda a página, os ficheiros que ela referencia e todos os ficheiros de dados.
  */
-const VERSAO = "v2-2026-12-10.1";
+const VERSAO = "v2-2026-12-10.2";
 const NUCLEO = "prontuario-v2-nucleo-" + VERSAO;
 const DADOS = "prontuario-v2-dados";
 const ESPERA_REDE_MS = 6000;
@@ -51,7 +51,7 @@ self.addEventListener("install", (ev) => {
     const nucleo = await caches.open(NUCLEO);
     await nucleo.addAll([...assets, "manifest.webmanifest"].map(url));
     const pacotes = await (await fetch(url("data/pacotes.json"), { cache: "no-store" })).json();
-    await Promise.all(["data/pacotes.json", "data/classificacao.json", ...pacotes.map((p) => "data/" + p)].map((p) => guardar(DADOS, p)));
+    await Promise.all(["data/pacotes.json", "data/classificacao.json", "data/atc.json", ...pacotes.map((p) => "data/" + p)].map((p) => guardar(DADOS, p)));
     await self.skipWaiting();
   })());
 });

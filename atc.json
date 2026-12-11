@@ -1,0 +1,6099 @@
+{
+ "fonte": {
+  "titulo": "Índice ATC/DDD da OMS (WHO Collaborating Centre for Drug Statistics Methodology, Oslo)",
+  "url": "https://atcddd.fhi.no/atc_ddd_index/",
+  "atualizadoEm": "2026-01-20",
+  "obtidoEm": "2026-12-10"
+ },
+ "cruzamento": {
+  "titulo": "EMA — dados dos medicamentos de autorização centralizada (ficheiro “Medicines”)",
+  "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data",
+  "atualizadoEm": "2026-12-10",
+  "obtidoEm": "2026-12-10"
+ },
+ "estado": "nao-validada",
+ "aviso": "Códigos copiados do índice da OMS sem alteração (© WHO Collaborating Centre for Drug Statistics Methodology; uso não comercial, com citação). Não validados por revisor humano.",
+ "fichas": {
+  "acamprosato": {
+   "codigos": [
+    "N07BB03"
+   ],
+   "nomes": [
+    "acamprosate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "aceclofenac": {
+   "codigos": [
+    "M01AB16"
+   ],
+   "nomes": [
+    "aceclofenac"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acenocumarol": {
+   "codigos": [
+    "B01AA07"
+   ],
+   "nomes": [
+    "acenocoumarol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acetazolamida": {
+   "codigos": [
+    "S01EC01"
+   ],
+   "nomes": [
+    "acetazolamide"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS classifica a acetazolamida só como antiglaucomatoso (S01EC01)."
+  },
+  "acetilcisteina": {
+   "codigos": [
+    "R05CB01"
+   ],
+   "nomes": [
+    "acetylcysteine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "aciclovir": {
+   "codigos": [
+    "J05AB01"
+   ],
+   "nomes": [
+    "aciclovir"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "aciclovir-oftalmico": {
+   "codigos": [
+    "S01AD03"
+   ],
+   "nomes": [
+    "aciclovir"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-acetilsalicilico": {
+   "codigos": [
+    "B01AC06"
+   ],
+   "nomes": [
+    "acetylsalicylic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-alendronico": {
+   "codigos": [
+    "M05BA04"
+   ],
+   "nomes": [
+    "alendronic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-bempedoico": {
+   "codigos": [
+    "C10AX15"
+   ],
+   "nomes": [
+    "bempedoic acid"
+   ],
+   "ema": [
+    {
+     "nome": "Nilemdo",
+     "numero": "EMEA/H/C/004958",
+     "atc": "C10AX",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nilemdo"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica C10AX para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "acido-folico": {
+   "codigos": [
+    "B03BB01"
+   ],
+   "nomes": [
+    "folic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-fusidico-topico": {
+   "codigos": [
+    "D06AX01"
+   ],
+   "nomes": [
+    "fusidic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-tranexamico": {
+   "codigos": [
+    "B02AA02"
+   ],
+   "nomes": [
+    "tranexamic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-ursodesoxicolico": {
+   "codigos": [
+    "A05AA02"
+   ],
+   "nomes": [
+    "ursodeoxycholic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-valproico": {
+   "codigos": [
+    "N03AG01"
+   ],
+   "nomes": [
+    "valproic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "acido-zoledronico": {
+   "codigos": [
+    "M05BA08"
+   ],
+   "nomes": [
+    "zoledronic acid"
+   ],
+   "ema": [
+    {
+     "nome": "Aclasta",
+     "numero": "EMEA/H/C/000595",
+     "atc": "M05BA08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aclasta"
+    },
+    {
+     "nome": "Zometa",
+     "numero": "EMEA/H/C/000336",
+     "atc": "M05BA08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zometa"
+    },
+    {
+     "nome": "Zoledronic Acid Accord",
+     "numero": "EMEA/H/C/002667",
+     "atc": "M05BA08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zoledronic-acid-accord"
+    }
+   ],
+   "concordaEma": true
+  },
+  "adalimumab": {
+   "codigos": [
+    "L04AB04"
+   ],
+   "nomes": [
+    "adalimumab"
+   ],
+   "ema": [
+    {
+     "nome": "Amgevita",
+     "numero": "EMEA/H/C/004212",
+     "atc": "L04AB04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amgevita"
+    },
+    {
+     "nome": "Amsparity",
+     "numero": "EMEA/H/C/004879",
+     "atc": "L04AB04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amsparity"
+    },
+    {
+     "nome": "Hefiya",
+     "numero": "EMEA/H/C/004865",
+     "atc": "L04AB04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hefiya"
+    }
+   ],
+   "concordaEma": true
+  },
+  "adapaleno-peroxido-benzoilo": {
+   "codigos": [
+    "D10AD53"
+   ],
+   "nomes": [
+    "adapalene, combinations"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "adenosina": {
+   "codigos": [
+    "C01EB10"
+   ],
+   "nomes": [
+    "adenosine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "adrenalina": {
+   "codigos": [
+    "C01CA24"
+   ],
+   "nomes": [
+    "epinephrine"
+   ],
+   "ema": [
+    {
+     "nome": "Eurneffy",
+     "numero": "EMEA/H/C/006139",
+     "atc": "C01CA24",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eurneffy"
+    }
+   ],
+   "concordaEma": true
+  },
+  "albendazol": {
+   "codigos": [
+    "P02CA03"
+   ],
+   "nomes": [
+    "albendazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "albumina-humana": {
+   "codigos": [
+    "B05AA01"
+   ],
+   "nomes": [
+    "albumin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "alfuzosina": {
+   "codigos": [
+    "G04CA01"
+   ],
+   "nomes": [
+    "alfuzosin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "alginato-bicarbonato": {
+   "codigos": [
+    "A02BX13"
+   ],
+   "nomes": [
+    "alginic acid"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS não tem código para a associação com bicarbonato; A02BX13 = ácido algínico."
+  },
+  "alirocumab": {
+   "codigos": [
+    "C10AX14"
+   ],
+   "nomes": [
+    "alirocumab"
+   ],
+   "ema": [
+    {
+     "nome": "Praluent",
+     "numero": "EMEA/H/C/003882",
+     "atc": "C10AX14",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/praluent"
+    }
+   ],
+   "concordaEma": true
+  },
+  "alopurinol": {
+   "codigos": [
+    "M04AA01"
+   ],
+   "nomes": [
+    "allopurinol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "alprazolam": {
+   "codigos": [
+    "N05BA12"
+   ],
+   "nomes": [
+    "alprazolam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "alteplase": {
+   "codigos": [
+    "B01AD02"
+   ],
+   "nomes": [
+    "alteplase"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amantadina": {
+   "codigos": [
+    "N04BB01"
+   ],
+   "nomes": [
+    "amantadine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ambroxol": {
+   "codigos": [
+    "R02AD05",
+    "R05CB06"
+   ],
+   "nomes": [
+    "ambroxol",
+    "ambroxol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amicacina": {
+   "codigos": [
+    "J01GB06"
+   ],
+   "nomes": [
+    "amikacin"
+   ],
+   "ema": [
+    {
+     "nome": "Arikayce liposomal",
+     "numero": "EMEA/H/C/005264",
+     "atc": "J01GB06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arikayce-liposomal"
+    }
+   ],
+   "concordaEma": true
+  },
+  "aminofilina": {
+   "codigos": [
+    "R03DA05"
+   ],
+   "nomes": [
+    "aminophylline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amiodarona": {
+   "codigos": [
+    "C01BD01"
+   ],
+   "nomes": [
+    "amiodarone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amitriptilina": {
+   "codigos": [
+    "N06AA09"
+   ],
+   "nomes": [
+    "amitriptyline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amlodipina": {
+   "codigos": [
+    "C08CA01"
+   ],
+   "nomes": [
+    "amlodipine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amoxicilina": {
+   "codigos": [
+    "J01CA04"
+   ],
+   "nomes": [
+    "amoxicillin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "amoxicilina-clavulanico": {
+   "codigos": [
+    "J01CR02"
+   ],
+   "nomes": [
+    "amoxicillin and beta-lactamase inhibitor"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ampicilina": {
+   "codigos": [
+    "J01CA01"
+   ],
+   "nomes": [
+    "ampicillin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "anastrozol": {
+   "codigos": [
+    "L02BG03"
+   ],
+   "nomes": [
+    "anastrozole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "anticorpos-antidigoxina": {
+   "codigos": [
+    "V03AB24"
+   ],
+   "nomes": [
+    "digitalis antitoxin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "apixabano": {
+   "codigos": [
+    "B01AF02"
+   ],
+   "nomes": [
+    "apixaban"
+   ],
+   "ema": [
+    {
+     "nome": "Eliquis",
+     "numero": "EMEA/H/C/002148",
+     "atc": "B01AF02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eliquis"
+    },
+    {
+     "nome": "Apixaban Accord",
+     "numero": "EMEA/H/C/005358",
+     "atc": "B01AF02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/apixaban-accord"
+    }
+   ],
+   "concordaEma": true
+  },
+  "aripiprazol": {
+   "codigos": [
+    "N05AX12"
+   ],
+   "nomes": [
+    "aripiprazole"
+   ],
+   "ema": [
+    {
+     "nome": "Abilify",
+     "numero": "EMEA/H/C/000471",
+     "atc": "N05AX12",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abilify"
+    },
+    {
+     "nome": "Abilify Maintena",
+     "numero": "EMEA/H/C/002755",
+     "atc": "N05AX12",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abilify-maintena"
+    },
+    {
+     "nome": "Aripiprazole Accord",
+     "numero": "EMEA/H/C/004021",
+     "atc": "N05AX12",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aripiprazole-accord"
+    }
+   ],
+   "concordaEma": true
+  },
+  "artemeter-lumefantrina": {
+   "codigos": [
+    "P01BF01"
+   ],
+   "nomes": [
+    "artemether and lumefantrine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "atenolol": {
+   "codigos": [
+    "C07AB03"
+   ],
+   "nomes": [
+    "atenolol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "atorvastatina": {
+   "codigos": [
+    "C10AA05"
+   ],
+   "nomes": [
+    "atorvastatin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "atovaquona-proguanil": {
+   "codigos": [
+    "P01BB51"
+   ],
+   "nomes": [
+    "proguanil and atovaquone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "atropina": {
+   "codigos": [
+    "A03BA01"
+   ],
+   "nomes": [
+    "atropine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "azatioprina": {
+   "codigos": [
+    "L04AX01"
+   ],
+   "nomes": [
+    "azathioprine"
+   ],
+   "ema": [
+    {
+     "nome": "Jayempi",
+     "numero": "EMEA/H/C/005055",
+     "atc": "L04AX01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jayempi"
+    }
+   ],
+   "concordaEma": true
+  },
+  "azelastina-nasal": {
+   "codigos": [
+    "R01AC03"
+   ],
+   "nomes": [
+    "azelastine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "azitromicina": {
+   "codigos": [
+    "J01FA10"
+   ],
+   "nomes": [
+    "azithromycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "azul-de-metileno": {
+   "codigos": [
+    "V03AB17"
+   ],
+   "nomes": [
+    "methylthioninium chloride"
+   ],
+   "ema": [
+    {
+     "nome": "Methylthioninium chloride Proveblue",
+     "numero": "EMEA/H/C/002108",
+     "atc": "V03AB17",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/methylthioninium-chloride-proveblue"
+    }
+   ],
+   "concordaEma": true
+  },
+  "baclofeno": {
+   "codigos": [
+    "M03BX01"
+   ],
+   "nomes": [
+    "baclofen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "beclometasona-formoterol": {
+   "codigos": [
+    "R03AK08"
+   ],
+   "nomes": [
+    "formoterol and beclometasone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "beclometasona-inalada": {
+   "codigos": [
+    "R03BA01"
+   ],
+   "nomes": [
+    "beclometasone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "benzilpenicilina-benzatinica": {
+   "codigos": [
+    "J01CE08"
+   ],
+   "nomes": [
+    "benzathine benzylpenicillin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "betaistina": {
+   "codigos": [
+    "N07CA01"
+   ],
+   "nomes": [
+    "betahistine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "betametasona-topica": {
+   "codigos": [
+    "D07AC01"
+   ],
+   "nomes": [
+    "betamethasone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "bicalutamida": {
+   "codigos": [
+    "L02BB03"
+   ],
+   "nomes": [
+    "bicalutamide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "bicarbonato-de-sodio": {
+   "codigos": [
+    "B05XA02"
+   ],
+   "nomes": [
+    "sodium bicarbonate"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "B05XA02 = solução IV. A OMS tem ainda B05CB04 (irrigação)."
+  },
+  "bilastina": {
+   "codigos": [
+    "R06AX29"
+   ],
+   "nomes": [
+    "bilastine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "biperideno": {
+   "codigos": [
+    "N04AA02"
+   ],
+   "nomes": [
+    "biperiden"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "bisacodilo": {
+   "codigos": [
+    "A06AB02"
+   ],
+   "nomes": [
+    "bisacodyl"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "bisoprolol": {
+   "codigos": [
+    "C07AB07"
+   ],
+   "nomes": [
+    "bisoprolol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "brimonidina": {
+   "codigos": [
+    "S01EA05"
+   ],
+   "nomes": [
+    "brimonidine"
+   ],
+   "ema": [
+    {
+     "nome": "Mirvaso",
+     "numero": "EMEA/H/C/002642",
+     "atc": "D11AX21",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mirvaso"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica D11AX21 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "brometo-de-ipratropio": {
+   "codigos": [
+    "R03BB01"
+   ],
+   "nomes": [
+    "ipratropium bromide"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Inalação: R03BB01 (a forma nasal é R01AX03)."
+  },
+  "brometo-de-otilonio": {
+   "codigos": [
+    "A03AB06"
+   ],
+   "nomes": [
+    "otilonium bromide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "brometo-de-tiotropio": {
+   "codigos": [
+    "R03BB04"
+   ],
+   "nomes": [
+    "tiotropium bromide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "budesonida-formoterol": {
+   "codigos": [
+    "R03AK07"
+   ],
+   "nomes": [
+    "formoterol and budesonide"
+   ],
+   "ema": [
+    {
+     "nome": "BiResp Spiromax",
+     "numero": "EMEA/H/C/003890",
+     "atc": "R03AK07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/biresp-spiromax"
+    },
+    {
+     "nome": "DuoResp Spiromax",
+     "numero": "EMEA/H/C/002348",
+     "atc": "R03AK07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duoresp-spiromax"
+    }
+   ],
+   "concordaEma": true
+  },
+  "budesonida-inalada": {
+   "codigos": [
+    "R03BA02"
+   ],
+   "nomes": [
+    "budesonide"
+   ],
+   "ema": [
+    {
+     "nome": "Jorveza",
+     "numero": "EMEA/H/C/004655",
+     "atc": "A07EA06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jorveza"
+    },
+    {
+     "nome": "Kinpeygo",
+     "numero": "EMEA/H/C/005653",
+     "atc": "A07EA06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kinpeygo"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica A07EA06 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "budesonida-oral": {
+   "codigos": [
+    "A07EA06"
+   ],
+   "nomes": [
+    "budesonide"
+   ],
+   "ema": [
+    {
+     "nome": "Jorveza",
+     "numero": "EMEA/H/C/004655",
+     "atc": "A07EA06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jorveza"
+    },
+    {
+     "nome": "Kinpeygo",
+     "numero": "EMEA/H/C/005653",
+     "atc": "A07EA06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kinpeygo"
+    }
+   ],
+   "concordaEma": true
+  },
+  "buprenorfina": {
+   "codigos": [
+    "N02AE01",
+    "N07BC01"
+   ],
+   "nomes": [
+    "buprenorphine",
+    "buprenorphine"
+   ],
+   "ema": [
+    {
+     "nome": "Buprenorphine Neuraxpharm",
+     "numero": "EMEA/H/C/006188",
+     "atc": "N07BC01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/buprenorphine-neuraxpharm"
+    },
+    {
+     "nome": "Buvidal",
+     "numero": "EMEA/H/C/004651",
+     "atc": "N07BC01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/buvidal"
+    }
+   ],
+   "concordaEma": true
+  },
+  "bupropiom": {
+   "codigos": [
+    "N06AX12"
+   ],
+   "nomes": [
+    "bupropion"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "butilescopolamina": {
+   "codigos": [
+    "A03BB01"
+   ],
+   "nomes": [
+    "butylscopolamine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cabergolina": {
+   "codigos": [
+    "G02CB03",
+    "N04BC06"
+   ],
+   "nomes": [
+    "cabergoline",
+    "cabergoline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "calcipotriol-betametasona": {
+   "codigos": [
+    "D05AX52"
+   ],
+   "nomes": [
+    "calcipotriol, combinations"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "calcitriol": {
+   "codigos": [
+    "A11CC04"
+   ],
+   "nomes": [
+    "calcitriol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "candesartan": {
+   "codigos": [
+    "C09CA06"
+   ],
+   "nomes": [
+    "candesartan"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "capecitabina": {
+   "codigos": [
+    "L01BC06"
+   ],
+   "nomes": [
+    "capecitabine"
+   ],
+   "ema": [
+    {
+     "nome": "Xeloda",
+     "numero": "EMEA/H/C/000316",
+     "atc": "L01BC06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xeloda"
+    },
+    {
+     "nome": "Capecitabine Accord",
+     "numero": "EMEA/H/C/002386",
+     "atc": "L01BC06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/capecitabine-accord"
+    },
+    {
+     "nome": "Capecitabine Medac",
+     "numero": "EMEA/H/C/002568",
+     "atc": "L01BC06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/capecitabine-medac"
+    }
+   ],
+   "concordaEma": true
+  },
+  "captopril": {
+   "codigos": [
+    "C09AA01"
+   ],
+   "nomes": [
+    "captopril"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "carbamazepina": {
+   "codigos": [
+    "N03AF01"
+   ],
+   "nomes": [
+    "carbamazepine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "carbocisteina": {
+   "codigos": [
+    "R05CB03"
+   ],
+   "nomes": [
+    "carbocisteine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "carbonato-de-calcio": {
+   "codigos": [
+    "A12AA04"
+   ],
+   "nomes": [
+    "calcium carbonate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "carboximaltose-ferrica": {
+   "codigos": [
+    "B03AC"
+   ],
+   "nomes": [
+    "Iron, parenteral preparations"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS não dá código de 5.º nível ao ferro parentérico: fica no grupo B03AC."
+  },
+  "carmelose": {
+   "codigos": [
+    "S01XA20"
+   ],
+   "nomes": [
+    "artificial tears and other indifferent preparations"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS não nomeia a carmelose; S01XA20 = lágrimas artificiais e outras preparações indiferentes."
+  },
+  "carvao-ativado": {
+   "codigos": [
+    "A07BA01"
+   ],
+   "nomes": [
+    "medicinal charcoal"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "carvedilol": {
+   "codigos": [
+    "C07AG02"
+   ],
+   "nomes": [
+    "carvedilol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cefadroxil": {
+   "codigos": [
+    "J01DB05"
+   ],
+   "nomes": [
+    "cefadroxil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cefepima": {
+   "codigos": [
+    "J01DE01"
+   ],
+   "nomes": [
+    "cefepime"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cefixima": {
+   "codigos": [
+    "J01DD08"
+   ],
+   "nomes": [
+    "cefixime"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ceftazidima": {
+   "codigos": [
+    "J01DD02"
+   ],
+   "nomes": [
+    "ceftazidime"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ceftriaxona": {
+   "codigos": [
+    "J01DD04"
+   ],
+   "nomes": [
+    "ceftriaxone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cefuroxima": {
+   "codigos": [
+    "J01DC02"
+   ],
+   "nomes": [
+    "cefuroxime"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "celecoxib": {
+   "codigos": [
+    "M01AH01"
+   ],
+   "nomes": [
+    "celecoxib"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cetamina": {
+   "codigos": [
+    "N01AX03"
+   ],
+   "nomes": [
+    "ketamine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cetirizina": {
+   "codigos": [
+    "R06AE07"
+   ],
+   "nomes": [
+    "cetirizine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cetoconazol-topico": {
+   "codigos": [
+    "D01AC08"
+   ],
+   "nomes": [
+    "ketoconazole"
+   ],
+   "ema": [
+    {
+     "nome": "Ketoconazole Esteve (previously Ketoconazole HRA)",
+     "numero": "EMEA/H/C/003906",
+     "atc": "H02CA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ketoconazole-esteve"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica H02CA03 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "cetoprofeno": {
+   "codigos": [
+    "M01AE03",
+    "M02AA10"
+   ],
+   "nomes": [
+    "ketoprofen",
+    "ketoprofen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cetotifeno-oftalmico": {
+   "codigos": [
+    "S01GX08"
+   ],
+   "nomes": [
+    "ketotifen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cianocobalamina": {
+   "codigos": [
+    "B03BA01"
+   ],
+   "nomes": [
+    "cyanocobalamin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ciclobenzaprina": {
+   "codigos": [
+    "M03BX08"
+   ],
+   "nomes": [
+    "cyclobenzaprine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ciclosporina": {
+   "codigos": [
+    "L04AD01"
+   ],
+   "nomes": [
+    "ciclosporin"
+   ],
+   "ema": [
+    {
+     "nome": "Ikervis",
+     "numero": "EMEA/H/C/002066",
+     "atc": "S01XA18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ikervis"
+    },
+    {
+     "nome": "Verkazia",
+     "numero": "EMEA/H/C/004411",
+     "atc": "S01XA18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verkazia"
+    },
+    {
+     "nome": "Vevizye",
+     "numero": "EMEA/H/C/006250",
+     "atc": "S01XA18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vevizye"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica S01XA18 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "ciclossilicato-de-zirconio": {
+   "codigos": [
+    "V03AE10"
+   ],
+   "nomes": [
+    "sodium zirconium cyclosilicate"
+   ],
+   "ema": [
+    {
+     "nome": "Lokelma",
+     "numero": "EMEA/H/C/004029",
+     "atc": "V03AE10",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lokelma"
+    }
+   ],
+   "concordaEma": true
+  },
+  "cinarizina": {
+   "codigos": [
+    "N07CA02"
+   ],
+   "nomes": [
+    "cinnarizine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ciprofloxacina": {
+   "codigos": [
+    "J01MA02"
+   ],
+   "nomes": [
+    "ciprofloxacin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "citalopram": {
+   "codigos": [
+    "N06AB04"
+   ],
+   "nomes": [
+    "citalopram"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "citrato-de-potassio": {
+   "codigos": [
+    "A12BA02"
+   ],
+   "nomes": [
+    "potassium citrate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "claritromicina": {
+   "codigos": [
+    "J01FA09"
+   ],
+   "nomes": [
+    "clarithromycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clemastina": {
+   "codigos": [
+    "R06AA04"
+   ],
+   "nomes": [
+    "clemastine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clindamicina": {
+   "codigos": [
+    "J01FF01"
+   ],
+   "nomes": [
+    "clindamycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clobetasol": {
+   "codigos": [
+    "D07AD01"
+   ],
+   "nomes": [
+    "clobetasol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clonazepam": {
+   "codigos": [
+    "N03AE01"
+   ],
+   "nomes": [
+    "clonazepam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clonidina": {
+   "codigos": [
+    "C02AC01"
+   ],
+   "nomes": [
+    "clonidine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clopidogrel": {
+   "codigos": [
+    "B01AC04"
+   ],
+   "nomes": [
+    "clopidogrel"
+   ],
+   "ema": [
+    {
+     "nome": "Clopidogrel Zentiva (previously Clopidogrel Winthrop)",
+     "numero": "EMEA/H/C/000975",
+     "atc": "B01AC04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/clopidogrel-zentiva"
+    },
+    {
+     "nome": "Iscover",
+     "numero": "EMEA/H/C/000175",
+     "atc": "B01AC04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/iscover"
+    },
+    {
+     "nome": "Plavix",
+     "numero": "EMEA/H/C/000174",
+     "atc": "B01AC04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/plavix"
+    }
+   ],
+   "concordaEma": true
+  },
+  "cloranfenicol-oftalmico": {
+   "codigos": [
+    "S01AA01"
+   ],
+   "nomes": [
+    "chloramphenicol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cloreto-de-potassio-iv": {
+   "codigos": [
+    "B05XA01"
+   ],
+   "nomes": [
+    "potassium chloride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cloreto-de-potassio-oral": {
+   "codigos": [
+    "A12BA01"
+   ],
+   "nomes": [
+    "potassium chloride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cloreto-de-sodio": {
+   "codigos": [
+    "B05XA03"
+   ],
+   "nomes": [
+    "sodium chloride"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "B05XA03 = aditivo/solução de eletrólitos IV. A OMS tem ainda A12CA01 (oral), B05CB01 (irrigação) e S01XA03 (oftálmico hipertónico)."
+  },
+  "clorohexidina": {
+   "codigos": [
+    "A01AB03",
+    "D08AC02"
+   ],
+   "nomes": [
+    "chlorhexidine",
+    "chlorhexidine"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "D08AC02 = antisséptico cutâneo; A01AB03 = colutório."
+  },
+  "clorotalidona": {
+   "codigos": [
+    "C03BA04"
+   ],
+   "nomes": [
+    "chlortalidone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clotrimazol-topico": {
+   "codigos": [
+    "D01AC01"
+   ],
+   "nomes": [
+    "clotrimazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clotrimazol-vaginal": {
+   "codigos": [
+    "G01AF02"
+   ],
+   "nomes": [
+    "clotrimazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "clozapina": {
+   "codigos": [
+    "N05AH02"
+   ],
+   "nomes": [
+    "clozapine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "codeina": {
+   "codigos": [
+    "R05DA04"
+   ],
+   "nomes": [
+    "codeine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "colchicina": {
+   "codigos": [
+    "M04AC01"
+   ],
+   "nomes": [
+    "colchicine"
+   ],
+   "ema": [
+    {
+     "nome": "Colchicine Agepha Pharma",
+     "numero": "EMEA/H/C/006653",
+     "atc": "M04AC01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/colchicine-agepha-pharma"
+    }
+   ],
+   "concordaEma": true
+  },
+  "colecalciferol": {
+   "codigos": [
+    "A11CC05"
+   ],
+   "nomes": [
+    "colecalciferol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "complexo-protrombinico": {
+   "codigos": [
+    "B02BD01"
+   ],
+   "nomes": [
+    "coagulation factor IX, II, VII and X in combination"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cotrimoxazol": {
+   "codigos": [
+    "J01EE01"
+   ],
+   "nomes": [
+    "sulfamethoxazole and trimethoprim"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dabigatrano": {
+   "codigos": [
+    "B01AE07"
+   ],
+   "nomes": [
+    "dabigatran etexilate"
+   ],
+   "ema": [
+    {
+     "nome": "Pradaxa",
+     "numero": "EMEA/H/C/000829",
+     "atc": "B01AE07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pradaxa"
+    },
+    {
+     "nome": "Dabigatran Etexilate Accord",
+     "numero": "EMEA/H/C/005639",
+     "atc": "B01AE07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dabigatran-etexilate-accord"
+    },
+    {
+     "nome": "Dabigatran etexilate Teva (previously Dabigatran etexilate Leon Farma)",
+     "numero": "EMEA/H/C/005922",
+     "atc": "B01AE07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dabigatran-etexilate-teva"
+    }
+   ],
+   "concordaEma": true
+  },
+  "dantroleno": {
+   "codigos": [
+    "M03CA01"
+   ],
+   "nomes": [
+    "dantrolene"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dapagliflozina": {
+   "codigos": [
+    "A10BK01"
+   ],
+   "nomes": [
+    "dapagliflozin"
+   ],
+   "ema": [
+    {
+     "nome": "Edistride",
+     "numero": "EMEA/H/C/004161",
+     "atc": "A10BK01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/edistride"
+    },
+    {
+     "nome": "Forxiga",
+     "numero": "EMEA/H/C/002322",
+     "atc": "A10BK01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forxiga"
+    },
+    {
+     "nome": "Dapagliflozin Viatris",
+     "numero": "EMEA/H/C/006006",
+     "atc": "A10BK01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dapagliflozin-viatris"
+    }
+   ],
+   "concordaEma": true
+  },
+  "daptomicina": {
+   "codigos": [
+    "J01XX09"
+   ],
+   "nomes": [
+    "daptomycin"
+   ],
+   "ema": [
+    {
+     "nome": "Cubicin",
+     "numero": "EMEA/H/C/000637",
+     "atc": "J01XX09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cubicin"
+    },
+    {
+     "nome": "Daptomycin Hospira",
+     "numero": "EMEA/H/C/004310",
+     "atc": "J01XX09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/daptomycin-hospira"
+    }
+   ],
+   "concordaEma": true
+  },
+  "darbepoetina-alfa": {
+   "codigos": [
+    "B03XA02"
+   ],
+   "nomes": [
+    "darbepoetin alfa"
+   ],
+   "ema": [
+    {
+     "nome": "Aranesp",
+     "numero": "EMEA/H/C/000332",
+     "atc": "B03XA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aranesp"
+    }
+   ],
+   "concordaEma": true
+  },
+  "denosumab": {
+   "codigos": [
+    "M05BX04"
+   ],
+   "nomes": [
+    "denosumab"
+   ],
+   "ema": [
+    {
+     "nome": "Acvybra",
+     "numero": "EMEA/H/C/006734",
+     "atc": "M05BX04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/acvybra"
+    },
+    {
+     "nome": "Bildyos",
+     "numero": "EMEA/H/C/006434",
+     "atc": "M05BX04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bildyos"
+    },
+    {
+     "nome": "Bilprevda",
+     "numero": "EMEA/H/C/006435",
+     "atc": "M05BX04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bilprevda"
+    }
+   ],
+   "concordaEma": true
+  },
+  "desferroxamina": {
+   "codigos": [
+    "V03AC01"
+   ],
+   "nomes": [
+    "deferoxamine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "desloratadina": {
+   "codigos": [
+    "R06AX27"
+   ],
+   "nomes": [
+    "desloratadine"
+   ],
+   "ema": [
+    {
+     "nome": "Aerius",
+     "numero": "EMEA/H/C/000313",
+     "atc": "R06AX27",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aerius"
+    },
+    {
+     "nome": "Azomyr",
+     "numero": "EMEA/H/C/000310",
+     "atc": "R06AX27",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/azomyr"
+    },
+    {
+     "nome": "Neoclarityn",
+     "numero": "EMEA/H/C/000314",
+     "atc": "R06AX27",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neoclarityn"
+    }
+   ],
+   "concordaEma": true
+  },
+  "desmopressina": {
+   "codigos": [
+    "H01BA02"
+   ],
+   "nomes": [
+    "desmopressin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "desogestrel": {
+   "codigos": [
+    "G03AC09"
+   ],
+   "nomes": [
+    "desogestrel"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dexametasona": {
+   "codigos": [
+    "H02AB02"
+   ],
+   "nomes": [
+    "dexamethasone"
+   ],
+   "ema": [
+    {
+     "nome": "Neofordex",
+     "numero": "EMEA/H/C/004071",
+     "atc": "H02AB02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neofordex"
+    }
+   ],
+   "concordaEma": true
+  },
+  "dexametasona-oftalmica": {
+   "codigos": [
+    "S01BA01"
+   ],
+   "nomes": [
+    "dexamethasone"
+   ],
+   "ema": [
+    {
+     "nome": "Ozurdex",
+     "numero": "EMEA/H/C/001140",
+     "atc": "S01BA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozurdex"
+    }
+   ],
+   "concordaEma": true
+  },
+  "dexcetoprofeno": {
+   "codigos": [
+    "M01AE17"
+   ],
+   "nomes": [
+    "dexketoprofen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dextrometorfano": {
+   "codigos": [
+    "R05DA09"
+   ],
+   "nomes": [
+    "dextromethorphan"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "diazepam": {
+   "codigos": [
+    "N05BA01"
+   ],
+   "nomes": [
+    "diazepam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "diclofenac": {
+   "codigos": [
+    "M01AB05",
+    "M02AA15"
+   ],
+   "nomes": [
+    "diclofenac",
+    "diclofenac"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "digoxina": {
+   "codigos": [
+    "C01AA05"
+   ],
+   "nomes": [
+    "digoxin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "diltiazem": {
+   "codigos": [
+    "C08DB01"
+   ],
+   "nomes": [
+    "diltiazem"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dimenidrinato": {
+   "codigos": [
+    "R06AA11"
+   ],
+   "nomes": [
+    "dimenhydrinate"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS classifica o dimenidrinato só como anti-histamínico (R06AA11)."
+  },
+  "dinitrato-de-isossorbida": {
+   "codigos": [
+    "C01DA08"
+   ],
+   "nomes": [
+    "isosorbide dinitrate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "diosmina": {
+   "codigos": [
+    "C05CA03"
+   ],
+   "nomes": [
+    "diosmin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dobutamina": {
+   "codigos": [
+    "C01CA07"
+   ],
+   "nomes": [
+    "dobutamine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "domperidona": {
+   "codigos": [
+    "A03FA03"
+   ],
+   "nomes": [
+    "domperidone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "donepezilo": {
+   "codigos": [
+    "N06DA02"
+   ],
+   "nomes": [
+    "donepezil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dorzolamida": {
+   "codigos": [
+    "S01EC03"
+   ],
+   "nomes": [
+    "dorzolamide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "doxazosina": {
+   "codigos": [
+    "C02CA04"
+   ],
+   "nomes": [
+    "doxazosin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "doxiciclina": {
+   "codigos": [
+    "J01AA02"
+   ],
+   "nomes": [
+    "doxycycline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "dulaglutido": {
+   "codigos": [
+    "A10BJ05"
+   ],
+   "nomes": [
+    "dulaglutide"
+   ],
+   "ema": [
+    {
+     "nome": "Trulicity",
+     "numero": "EMEA/H/C/002825",
+     "atc": "A10BJ05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trulicity"
+    }
+   ],
+   "concordaEma": true
+  },
+  "duloxetina": {
+   "codigos": [
+    "N06AX21"
+   ],
+   "nomes": [
+    "duloxetine"
+   ],
+   "ema": [
+    {
+     "nome": "Cymbalta",
+     "numero": "EMEA/H/C/000572",
+     "atc": "N06AX21",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cymbalta"
+    },
+    {
+     "nome": "Duloxetine Lilly",
+     "numero": "EMEA/H/C/004000",
+     "atc": "N06AX21",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duloxetine-lilly"
+    },
+    {
+     "nome": "Yentreve",
+     "numero": "EMEA/H/C/000545",
+     "atc": "N06AX21",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yentreve"
+    }
+   ],
+   "concordaEma": true
+  },
+  "dutasterida": {
+   "codigos": [
+    "G04CB02"
+   ],
+   "nomes": [
+    "dutasteride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ebastina": {
+   "codigos": [
+    "R06AX22"
+   ],
+   "nomes": [
+    "ebastine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "edoxabano": {
+   "codigos": [
+    "B01AF03"
+   ],
+   "nomes": [
+    "edoxaban"
+   ],
+   "ema": [
+    {
+     "nome": "Roteas",
+     "numero": "EMEA/H/C/004339",
+     "atc": "B01AF03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roteas"
+    }
+   ],
+   "concordaEma": true
+  },
+  "empagliflozina": {
+   "codigos": [
+    "A10BK03"
+   ],
+   "nomes": [
+    "empagliflozin"
+   ],
+   "ema": [
+    {
+     "nome": "Jardiance",
+     "numero": "EMEA/H/C/002677",
+     "atc": "A10BK03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jardiance"
+    }
+   ],
+   "concordaEma": true
+  },
+  "emulsao-lipidica": {
+   "codigos": [
+    "B05BA02"
+   ],
+   "nomes": [
+    "fat emulsions"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "enalapril": {
+   "codigos": [
+    "C09AA02"
+   ],
+   "nomes": [
+    "enalapril"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "enoxaparina": {
+   "codigos": [
+    "B01AB05"
+   ],
+   "nomes": [
+    "enoxaparin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "eplerenona": {
+   "codigos": [
+    "C03DA04"
+   ],
+   "nomes": [
+    "eplerenone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "epoetina-alfa": {
+   "codigos": [
+    "B03XA01"
+   ],
+   "nomes": [
+    "erythropoietin"
+   ],
+   "ema": [
+    {
+     "nome": "Abseamed",
+     "numero": "EMEA/H/C/000727",
+     "atc": "B03XA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abseamed"
+    },
+    {
+     "nome": "Binocrit",
+     "numero": "EMEA/H/C/000725",
+     "atc": "B03XA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/binocrit"
+    },
+    {
+     "nome": "Epoetin Alfa Hexal",
+     "numero": "EMEA/H/C/000726",
+     "atc": "B03XA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epoetin-alfa-hexal"
+    }
+   ],
+   "concordaEma": true
+  },
+  "ertapenem": {
+   "codigos": [
+    "J01DH03"
+   ],
+   "nomes": [
+    "ertapenem"
+   ],
+   "ema": [
+    {
+     "nome": "Invanz",
+     "numero": "EMEA/H/C/000389",
+     "atc": "J01DH03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/invanz"
+    }
+   ],
+   "concordaEma": true
+  },
+  "escitalopram": {
+   "codigos": [
+    "N06AB10"
+   ],
+   "nomes": [
+    "escitalopram"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "eslicarbazepina": {
+   "codigos": [
+    "N03AF04"
+   ],
+   "nomes": [
+    "eslicarbazepine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "esomeprazol": {
+   "codigos": [
+    "A02BC05"
+   ],
+   "nomes": [
+    "esomeprazole"
+   ],
+   "ema": [
+    {
+     "nome": "Nexium Control",
+     "numero": "EMEA/H/C/002618",
+     "atc": "A02BC05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nexium-control"
+    }
+   ],
+   "concordaEma": true
+  },
+  "espironolactona": {
+   "codigos": [
+    "C03DA01"
+   ],
+   "nomes": [
+    "spironolactone"
+   ],
+   "ema": [
+    {
+     "nome": "Qaialdo",
+     "numero": "EMEA/H/C/005535",
+     "atc": "C03DA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qaialdo"
+    }
+   ],
+   "concordaEma": true
+  },
+  "estradiol": {
+   "codigos": [
+    "G03CA03"
+   ],
+   "nomes": [
+    "estradiol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "estriol-vaginal": {
+   "codigos": [
+    "G03CA04"
+   ],
+   "nomes": [
+    "estriol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "etambutol": {
+   "codigos": [
+    "J04AK02"
+   ],
+   "nomes": [
+    "ethambutol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "etanercept": {
+   "codigos": [
+    "L04AB01"
+   ],
+   "nomes": [
+    "etanercept"
+   ],
+   "ema": [
+    {
+     "nome": "Benepali",
+     "numero": "EMEA/H/C/004007",
+     "atc": "L04AB01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali"
+    },
+    {
+     "nome": "Enbrel",
+     "numero": "EMEA/H/C/000262",
+     "atc": "L04AB01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enbrel"
+    },
+    {
+     "nome": "Erelzi",
+     "numero": "EMEA/H/C/004192",
+     "atc": "L04AB01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/erelzi"
+    }
+   ],
+   "concordaEma": true
+  },
+  "etinilestradiol-levonorgestrel": {
+   "codigos": [
+    "G03AA07"
+   ],
+   "nomes": [
+    "levonorgestrel and ethinylestradiol"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "G03AA07 = associação fixa (monofásica); a sequencial é G03AB03."
+  },
+  "etomidato": {
+   "codigos": [
+    "N01AX07"
+   ],
+   "nomes": [
+    "etomidate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "etoricoxib": {
+   "codigos": [
+    "M01AH05"
+   ],
+   "nomes": [
+    "etoricoxib"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "evolocumab": {
+   "codigos": [
+    "C10AX13"
+   ],
+   "nomes": [
+    "evolocumab"
+   ],
+   "ema": [
+    {
+     "nome": "Repatha",
+     "numero": "EMEA/H/C/003766",
+     "atc": "C10AX13",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha"
+    }
+   ],
+   "concordaEma": true
+  },
+  "ezetimiba": {
+   "codigos": [
+    "C10AX09"
+   ],
+   "nomes": [
+    "ezetimibe"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "famotidina": {
+   "codigos": [
+    "A02BA03"
+   ],
+   "nomes": [
+    "famotidine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "febuxostate": {
+   "codigos": [
+    "M04AA03"
+   ],
+   "nomes": [
+    "febuxostat"
+   ],
+   "ema": [
+    {
+     "nome": "Adenuric",
+     "numero": "EMEA/H/C/000777",
+     "atc": "M04AA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adenuric"
+    },
+    {
+     "nome": "Febuxostat Krka",
+     "numero": "EMEA/H/C/004773",
+     "atc": "M04AA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/febuxostat-krka"
+    },
+    {
+     "nome": "Febuxostat Viatris (previously Febuxostat Mylan)",
+     "numero": "EMEA/H/C/004374",
+     "atc": "M04AA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/febuxostat-viatris"
+    }
+   ],
+   "concordaEma": true
+  },
+  "felodipina": {
+   "codigos": [
+    "C08CA02"
+   ],
+   "nomes": [
+    "felodipine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fenitoina": {
+   "codigos": [
+    "N03AB02"
+   ],
+   "nomes": [
+    "phenytoin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fenobarbital": {
+   "codigos": [
+    "N03AA02"
+   ],
+   "nomes": [
+    "phenobarbital"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fenofibrato": {
+   "codigos": [
+    "C10AB05"
+   ],
+   "nomes": [
+    "fenofibrate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fentanilo": {
+   "codigos": [
+    "N01AH01",
+    "N02AB03"
+   ],
+   "nomes": [
+    "fentanyl",
+    "fentanyl"
+   ],
+   "ema": [
+    {
+     "nome": "Effentora",
+     "numero": "EMEA/H/C/000833",
+     "atc": "N02AB03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/effentora"
+    },
+    {
+     "nome": "Instanyl",
+     "numero": "EMEA/H/C/000959",
+     "atc": "N02AB03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/instanyl"
+    },
+    {
+     "nome": "PecFent",
+     "numero": "EMEA/H/C/001164",
+     "atc": "N02AB03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pecfent"
+    }
+   ],
+   "concordaEma": true
+  },
+  "ferro-sacarose": {
+   "codigos": [
+    "B03AC"
+   ],
+   "nomes": [
+    "Iron, parenteral preparations"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS não dá código de 5.º nível ao ferro parentérico: fica no grupo B03AC."
+  },
+  "filgrastim": {
+   "codigos": [
+    "L03AA02"
+   ],
+   "nomes": [
+    "filgrastim"
+   ],
+   "ema": [
+    {
+     "nome": "Accofil",
+     "numero": "EMEA/H/C/003956",
+     "atc": "L03AA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/accofil"
+    },
+    {
+     "nome": "Filgrastim Hexal",
+     "numero": "EMEA/H/C/000918",
+     "atc": "L03AA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/filgrastim-hexal"
+    },
+    {
+     "nome": "Nivestim",
+     "numero": "EMEA/H/C/001142",
+     "atc": "L03AA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nivestim"
+    }
+   ],
+   "concordaEma": true
+  },
+  "finasterida": {
+   "codigos": [
+    "G04CB01"
+   ],
+   "nomes": [
+    "finasteride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fitomenadiona": {
+   "codigos": [
+    "B02BA01"
+   ],
+   "nomes": [
+    "phytomenadione"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "flecainida": {
+   "codigos": [
+    "C01BC04"
+   ],
+   "nomes": [
+    "flecainide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "flucloxacilina": {
+   "codigos": [
+    "J01CF05"
+   ],
+   "nomes": [
+    "flucloxacillin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fluconazol": {
+   "codigos": [
+    "J02AC01"
+   ],
+   "nomes": [
+    "fluconazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fludrocortisona": {
+   "codigos": [
+    "H02AA02"
+   ],
+   "nomes": [
+    "fludrocortisone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "flumazenilo": {
+   "codigos": [
+    "V03AB25"
+   ],
+   "nomes": [
+    "flumazenil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fluoxetina": {
+   "codigos": [
+    "N06AB03"
+   ],
+   "nomes": [
+    "fluoxetine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fluticasona-nasal": {
+   "codigos": [
+    "R01AD08"
+   ],
+   "nomes": [
+    "fluticasone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fluticasona-salmeterol": {
+   "codigos": [
+    "R03AK06"
+   ],
+   "nomes": [
+    "salmeterol and fluticasone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fondaparinux": {
+   "codigos": [
+    "B01AX05"
+   ],
+   "nomes": [
+    "fondaparinux"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "formoterol": {
+   "codigos": [
+    "R03AC13"
+   ],
+   "nomes": [
+    "formoterol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fosfato-de-potassio": {
+   "codigos": [
+    "B05XA06"
+   ],
+   "nomes": [
+    "potassium phosphate, incl. combinations with other potassium salts"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "fosfomicina": {
+   "codigos": [
+    "J01XX01"
+   ],
+   "nomes": [
+    "fosfomycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "furosemida": {
+   "codigos": [
+    "C03CA01"
+   ],
+   "nomes": [
+    "furosemide"
+   ],
+   "ema": [
+    {
+     "nome": "Bopediat",
+     "numero": "EMEA/H/C/006617",
+     "atc": "C03CA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bopediat"
+    }
+   ],
+   "concordaEma": true
+  },
+  "gabapentina": {
+   "codigos": [
+    "N02BF01"
+   ],
+   "nomes": [
+    "gabapentin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "gadobutrol": {
+   "codigos": [
+    "V08CA09"
+   ],
+   "nomes": [
+    "gadobutrol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "gemfibrozil": {
+   "codigos": [
+    "C10AB04"
+   ],
+   "nomes": [
+    "gemfibrozil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "gentamicina": {
+   "codigos": [
+    "J01GB03"
+   ],
+   "nomes": [
+    "gentamicin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "gliclazida": {
+   "codigos": [
+    "A10BB09"
+   ],
+   "nomes": [
+    "gliclazide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "glimepirida": {
+   "codigos": [
+    "A10BB12"
+   ],
+   "nomes": [
+    "glimepiride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "glucagom": {
+   "codigos": [
+    "H04AA01"
+   ],
+   "nomes": [
+    "glucagon"
+   ],
+   "ema": [
+    {
+     "nome": "Baqsimi",
+     "numero": "EMEA/H/C/003848",
+     "atc": "H04AA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baqsimi"
+    },
+    {
+     "nome": "Ogluo",
+     "numero": "EMEA/H/C/005391",
+     "atc": "H04AA01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ogluo"
+    }
+   ],
+   "concordaEma": true
+  },
+  "gluconato-de-calcio": {
+   "codigos": [
+    "A12AA03",
+    "B05XA19"
+   ],
+   "nomes": [
+    "calcium gluconate",
+    "calcium gluconate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "glucose": {
+   "codigos": [
+    "B05CX01"
+   ],
+   "nomes": [
+    "glucose"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "goserrelina": {
+   "codigos": [
+    "L02AE03"
+   ],
+   "nomes": [
+    "goserelin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "haloperidol": {
+   "codigos": [
+    "N05AD01"
+   ],
+   "nomes": [
+    "haloperidol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "heparina-sodica": {
+   "codigos": [
+    "B01AB01"
+   ],
+   "nomes": [
+    "heparin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "hidralazina": {
+   "codigos": [
+    "C02DB02"
+   ],
+   "nomes": [
+    "hydralazine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "hidroclorotiazida": {
+   "codigos": [
+    "C03AA03"
+   ],
+   "nomes": [
+    "hydrochlorothiazide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "hidrocortisona": {
+   "codigos": [
+    "H02AB09"
+   ],
+   "nomes": [
+    "hydrocortisone"
+   ],
+   "ema": [
+    {
+     "nome": "Alkindi",
+     "numero": "EMEA/H/C/004416",
+     "atc": "H02AB09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alkindi"
+    },
+    {
+     "nome": "Efmody",
+     "numero": "EMEA/H/C/005105",
+     "atc": "H02AB09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efmody"
+    },
+    {
+     "nome": "Plenadren",
+     "numero": "EMEA/H/C/002185",
+     "atc": "H02AB09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/plenadren"
+    }
+   ],
+   "concordaEma": true
+  },
+  "hidrocortisona-topica": {
+   "codigos": [
+    "D07AA02"
+   ],
+   "nomes": [
+    "hydrocortisone"
+   ],
+   "ema": [
+    {
+     "nome": "Alkindi",
+     "numero": "EMEA/H/C/004416",
+     "atc": "H02AB09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alkindi"
+    },
+    {
+     "nome": "Efmody",
+     "numero": "EMEA/H/C/005105",
+     "atc": "H02AB09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efmody"
+    },
+    {
+     "nome": "Plenadren",
+     "numero": "EMEA/H/C/002185",
+     "atc": "H02AB09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/plenadren"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica H02AB09 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "hidroxicloroquina": {
+   "codigos": [
+    "P01BA02"
+   ],
+   "nomes": [
+    "hydroxychloroquine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "hidroxiureia": {
+   "codigos": [
+    "L01XX05"
+   ],
+   "nomes": [
+    "hydroxycarbamide"
+   ],
+   "ema": [
+    {
+     "nome": "Siklos",
+     "numero": "EMEA/H/C/000689",
+     "atc": "L01XX05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/siklos"
+    },
+    {
+     "nome": "Xromi",
+     "numero": "EMEA/H/C/004837",
+     "atc": "L01XX05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xromi"
+    }
+   ],
+   "concordaEma": true
+  },
+  "hidroxizina": {
+   "codigos": [
+    "N05BB01"
+   ],
+   "nomes": [
+    "hydroxyzine"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS classifica a hidroxizina como ansiolítico (N05BB01)."
+  },
+  "hidroxocobalamina": {
+   "codigos": [
+    "V03AB33"
+   ],
+   "nomes": [
+    "hydroxocobalamin"
+   ],
+   "ema": [
+    {
+     "nome": "Cyanokit",
+     "numero": "EMEA/H/C/000806",
+     "atc": "V03AB33",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit"
+    }
+   ],
+   "concordaEma": true,
+   "nota": "Antídoto: V03AB33 (como vitamina B12 é B03BA03)."
+  },
+  "ibuprofeno": {
+   "codigos": [
+    "M01AE01"
+   ],
+   "nomes": [
+    "ibuprofen"
+   ],
+   "ema": [
+    {
+     "nome": "Pedea",
+     "numero": "EMEA/H/C/000549",
+     "atc": "C01EB16",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pedea"
+    },
+    {
+     "nome": "Vlustozik (previously Ibuprofen Gen.Orph)",
+     "numero": "EMEA/H/C/006129",
+     "atc": "C01EB16",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica C01EB16 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "idarucizumab": {
+   "codigos": [
+    "V03AB37"
+   ],
+   "nomes": [
+    "idarucizumab"
+   ],
+   "ema": [
+    {
+     "nome": "Praxbind",
+     "numero": "EMEA/H/C/003986",
+     "atc": "V03AB",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/praxbind"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica V03AB para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "imipenem-cilastatina": {
+   "codigos": [
+    "J01DH51"
+   ],
+   "nomes": [
+    "imipenem and cilastatin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "imiquimod": {
+   "codigos": [
+    "D06BB10"
+   ],
+   "nomes": [
+    "imiquimod"
+   ],
+   "ema": [
+    {
+     "nome": "Aldara",
+     "numero": "EMEA/H/C/000179",
+     "atc": "D06BB10",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aldara"
+    },
+    {
+     "nome": "Zyclara",
+     "numero": "EMEA/H/C/002387",
+     "atc": "D06BB10",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zyclara"
+    }
+   ],
+   "concordaEma": true
+  },
+  "imunoglobulina-anti-d": {
+   "codigos": [
+    "J06BB01"
+   ],
+   "nomes": [
+    "anti-D (rh) immunoglobulin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "imunoglobulina-antitetanica": {
+   "codigos": [
+    "J06BB02"
+   ],
+   "nomes": [
+    "tetanus immunoglobulin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "indapamida": {
+   "codigos": [
+    "C03BA11"
+   ],
+   "nomes": [
+    "indapamide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "indometacina": {
+   "codigos": [
+    "M01AB01"
+   ],
+   "nomes": [
+    "indometacin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "infliximab": {
+   "codigos": [
+    "L04AB02"
+   ],
+   "nomes": [
+    "infliximab"
+   ],
+   "ema": [
+    {
+     "nome": "Flixabi",
+     "numero": "EMEA/H/C/004020",
+     "atc": "L04AB02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flixabi"
+    },
+    {
+     "nome": "Remicade",
+     "numero": "EMEA/H/C/000240",
+     "atc": "L04AB02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade"
+    },
+    {
+     "nome": "Remsima",
+     "numero": "EMEA/H/C/002576",
+     "atc": "L04AB02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remsima"
+    }
+   ],
+   "concordaEma": true
+  },
+  "insulina-aspartico": {
+   "codigos": [
+    "A10AB05"
+   ],
+   "nomes": [
+    "insulin aspart"
+   ],
+   "ema": [
+    {
+     "nome": "Dazparda",
+     "numero": "EMEA/H/C/006187",
+     "atc": "A10AB05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dazparda"
+    },
+    {
+     "nome": "Fiasp",
+     "numero": "EMEA/H/C/004046",
+     "atc": "A10AB05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fiasp"
+    },
+    {
+     "nome": "Insulin aspart Sanofi",
+     "numero": "EMEA/H/C/005033",
+     "atc": "A10AB05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/insulin-aspart-sanofi"
+    }
+   ],
+   "concordaEma": true,
+   "nota": "A10AB = insulinas de ação rápida; A10AD05 é a pré-mistura com aspártico protamina."
+  },
+  "insulina-degludec": {
+   "codigos": [
+    "A10AE06"
+   ],
+   "nomes": [
+    "insulin degludec"
+   ],
+   "ema": [
+    {
+     "nome": "Tresiba",
+     "numero": "EMEA/H/C/002498",
+     "atc": "A10AE06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tresiba"
+    }
+   ],
+   "concordaEma": true
+  },
+  "insulina-glargina": {
+   "codigos": [
+    "A10AE04"
+   ],
+   "nomes": [
+    "insulin glargine"
+   ],
+   "ema": [
+    {
+     "nome": "Abasaglar (previously Abasria)",
+     "numero": "EMEA/H/C/002835",
+     "atc": "A10AE04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abasaglar"
+    },
+    {
+     "nome": "Lantus",
+     "numero": "EMEA/H/C/000284",
+     "atc": "A10AE04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lantus"
+    },
+    {
+     "nome": "Ondibta",
+     "numero": "EMEA/H/C/006136",
+     "atc": "A10AE04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ondibta"
+    }
+   ],
+   "concordaEma": true
+  },
+  "insulina-humana": {
+   "codigos": [
+    "A10AB01"
+   ],
+   "nomes": [
+    "insulin (human)"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A10AB = insulinas de ação rápida (solúvel)."
+  },
+  "insulina-isofanica": {
+   "codigos": [
+    "A10AC01"
+   ],
+   "nomes": [
+    "insulin (human)"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A10AC = insulinas de ação intermédia (NPH)."
+  },
+  "insulina-lispro": {
+   "codigos": [
+    "A10AB04"
+   ],
+   "nomes": [
+    "insulin lispro"
+   ],
+   "ema": [
+    {
+     "nome": "Bysumlog",
+     "numero": "EMEA/H/C/006158",
+     "atc": "A10AB04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bysumlog"
+    },
+    {
+     "nome": "Humalog",
+     "numero": "EMEA/H/C/000088",
+     "atc": "A10AB04;A10AD04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/humalog"
+    },
+    {
+     "nome": "Insulin lispro Sanofi",
+     "numero": "EMEA/H/C/004303",
+     "atc": "A10AB04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/insulin-lispro-sanofi"
+    }
+   ],
+   "concordaEma": true,
+   "nota": "A10AB = insulinas de ação rápida; A10AC04 e A10AD04 são as formas intermédia e pré-mistura."
+  },
+  "iodopovidona": {
+   "codigos": [
+    "D08AG02",
+    "G01AX11"
+   ],
+   "nomes": [
+    "povidone-iodine",
+    "povidone-iodine"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "D08AG02 = antisséptico cutâneo; G01AX11 = solução vaginal."
+  },
+  "ioexol": {
+   "codigos": [
+    "V08AB02"
+   ],
+   "nomes": [
+    "iohexol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "irbesartan": {
+   "codigos": [
+    "C09CA04"
+   ],
+   "nomes": [
+    "irbesartan"
+   ],
+   "ema": [
+    {
+     "nome": "Aprovel",
+     "numero": "EMEA/H/C/000141",
+     "atc": "C09CA04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aprovel"
+    },
+    {
+     "nome": "Irbesartan Zentiva (previously Irbesartan Winthrop)",
+     "numero": "EMEA/H/C/000785",
+     "atc": "C09CA04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/irbesartan-zentiva"
+    },
+    {
+     "nome": "Karvea",
+     "numero": "EMEA/H/C/000142",
+     "atc": "C09CA04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/karvea"
+    }
+   ],
+   "concordaEma": true
+  },
+  "isoniazida": {
+   "codigos": [
+    "J04AC01"
+   ],
+   "nomes": [
+    "isoniazid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "isotretinoina": {
+   "codigos": [
+    "D10BA01"
+   ],
+   "nomes": [
+    "isotretinoin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "itraconazol": {
+   "codigos": [
+    "J02AC02"
+   ],
+   "nomes": [
+    "itraconazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ivabradina": {
+   "codigos": [
+    "C01EB17"
+   ],
+   "nomes": [
+    "ivabradine"
+   ],
+   "ema": [
+    {
+     "nome": "Corlentor",
+     "numero": "EMEA/H/C/000598",
+     "atc": "C01EB17",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/corlentor"
+    },
+    {
+     "nome": "Ivabradine Anpharm",
+     "numero": "EMEA/H/C/004187",
+     "atc": "C01EB17",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ivabradine-anpharm"
+    },
+    {
+     "nome": "Procoralan",
+     "numero": "EMEA/H/C/000597",
+     "atc": "C01EB17",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/procoralan"
+    }
+   ],
+   "concordaEma": true
+  },
+  "ivermectina": {
+   "codigos": [
+    "P02CF01"
+   ],
+   "nomes": [
+    "ivermectin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "labetalol": {
+   "codigos": [
+    "C07AG01"
+   ],
+   "nomes": [
+    "labetalol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "lacosamida": {
+   "codigos": [
+    "N03AX18"
+   ],
+   "nomes": [
+    "lacosamide"
+   ],
+   "ema": [
+    {
+     "nome": "Lacosamide UCB",
+     "numero": "EMEA/H/C/005243",
+     "atc": "N03AX18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lacosamide-ucb"
+    },
+    {
+     "nome": "Vimpat",
+     "numero": "EMEA/H/C/000863",
+     "atc": "N03AX18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vimpat"
+    },
+    {
+     "nome": "Lacosamide Accord",
+     "numero": "EMEA/H/C/004443",
+     "atc": "N03AX18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lacosamide-accord"
+    }
+   ],
+   "concordaEma": true
+  },
+  "lactato-de-ringer": {
+   "codigos": [
+    "B05BB01"
+   ],
+   "nomes": [
+    "electrolytes"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS não nomeia o lactato de Ringer; B05BB01 = soluções de eletrólitos."
+  },
+  "lactulose": {
+   "codigos": [
+    "A06AD11"
+   ],
+   "nomes": [
+    "lactulose"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "lamotrigina": {
+   "codigos": [
+    "N03AX09"
+   ],
+   "nomes": [
+    "lamotrigine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "lansoprazol": {
+   "codigos": [
+    "A02BC03"
+   ],
+   "nomes": [
+    "lansoprazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "latanoprost": {
+   "codigos": [
+    "S01EE01"
+   ],
+   "nomes": [
+    "latanoprost"
+   ],
+   "ema": [
+    {
+     "nome": "Catiolanze",
+     "numero": "EMEA/H/C/005933",
+     "atc": "S01EE01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/catiolanze"
+    }
+   ],
+   "concordaEma": true
+  },
+  "leflunomida": {
+   "codigos": [
+    "L04AK01"
+   ],
+   "nomes": [
+    "leflunomide"
+   ],
+   "ema": [
+    {
+     "nome": "Arava",
+     "numero": "EMEA/H/C/000235",
+     "atc": "L04AK01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arava"
+    },
+    {
+     "nome": "Leflunomide Zentiva (previously Leflunomide Winthrop)",
+     "numero": "EMEA/H/C/001129",
+     "atc": "L04AK01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-zentiva"
+    },
+    {
+     "nome": "Leflunomide medac",
+     "numero": "EMEA/H/C/001227",
+     "atc": "L04AK01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-medac"
+    }
+   ],
+   "concordaEma": true
+  },
+  "lercanidipina": {
+   "codigos": [
+    "C08CA13"
+   ],
+   "nomes": [
+    "lercanidipine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "letrozol": {
+   "codigos": [
+    "L02BG04"
+   ],
+   "nomes": [
+    "letrozole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "leuprorrelina": {
+   "codigos": [
+    "L02AE02"
+   ],
+   "nomes": [
+    "leuprorelin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "levetiracetam": {
+   "codigos": [
+    "N03AX14"
+   ],
+   "nomes": [
+    "levetiracetam"
+   ],
+   "ema": [
+    {
+     "nome": "Keppra",
+     "numero": "EMEA/H/C/000277",
+     "atc": "N03AX14",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keppra"
+    },
+    {
+     "nome": "Levetiracetam Accord",
+     "numero": "EMEA/H/C/002290",
+     "atc": "N03AX14",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levetiracetam-accord"
+    },
+    {
+     "nome": "Levetiracetam Actavis",
+     "numero": "EMEA/H/C/002355",
+     "atc": "N03AX14",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levetiracetam-actavis"
+    }
+   ],
+   "concordaEma": true
+  },
+  "levocetirizina": {
+   "codigos": [
+    "R06AE09"
+   ],
+   "nomes": [
+    "levocetirizine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "levodopa-benserazida": {
+   "codigos": [
+    "N04BA02"
+   ],
+   "nomes": [
+    "levodopa and decarboxylase inhibitor"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "levodopa-carbidopa": {
+   "codigos": [
+    "N04BA02"
+   ],
+   "nomes": [
+    "levodopa and decarboxylase inhibitor"
+   ],
+   "ema": [
+    {
+     "nome": "Hopledo",
+     "numero": "EMEA/H/C/006629",
+     "atc": "N04BA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hopledo"
+    },
+    {
+     "nome": "Onerji",
+     "numero": "EMEA/H/C/006429",
+     "atc": "N04BA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/onerji"
+    }
+   ],
+   "concordaEma": true
+  },
+  "levodropropizina": {
+   "codigos": [
+    "R05DB27"
+   ],
+   "nomes": [
+    "levodropropizine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "levofloxacina": {
+   "codigos": [
+    "J01MA12"
+   ],
+   "nomes": [
+    "levofloxacin"
+   ],
+   "ema": [
+    {
+     "nome": "Quinsair",
+     "numero": "EMEA/H/C/002789",
+     "atc": "J01MA12",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/quinsair"
+    }
+   ],
+   "concordaEma": true
+  },
+  "levonorgestrel": {
+   "codigos": [
+    "G03AD01"
+   ],
+   "nomes": [
+    "levonorgestrel"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "G03AD = contracetivos de emergência."
+  },
+  "levotiroxina": {
+   "codigos": [
+    "H03AA01"
+   ],
+   "nomes": [
+    "levothyroxine sodium"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "lidocaina": {
+   "codigos": [
+    "N01BB02"
+   ],
+   "nomes": [
+    "lidocaine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "linagliptina": {
+   "codigos": [
+    "A10BH05"
+   ],
+   "nomes": [
+    "linagliptin"
+   ],
+   "ema": [
+    {
+     "nome": "Trajenta",
+     "numero": "EMEA/H/C/002110",
+     "atc": "A10BH05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trajenta"
+    }
+   ],
+   "concordaEma": true
+  },
+  "linezolida": {
+   "codigos": [
+    "J01XX08"
+   ],
+   "nomes": [
+    "linezolid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "liraglutido": {
+   "codigos": [
+    "A10BJ02"
+   ],
+   "nomes": [
+    "liraglutide"
+   ],
+   "ema": [
+    {
+     "nome": "Ablymico",
+     "numero": "EMEA/H/C/006620",
+     "atc": "A10BJ02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ablymico"
+    },
+    {
+     "nome": "Liraglutide STADA",
+     "numero": "EMEA/H/C/006615",
+     "atc": "A10BJ02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada"
+    },
+    {
+     "nome": "Saxenda",
+     "numero": "EMEA/H/C/003780",
+     "atc": "A10BJ02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/saxenda"
+    }
+   ],
+   "concordaEma": true
+  },
+  "lisinopril": {
+   "codigos": [
+    "C09AA03"
+   ],
+   "nomes": [
+    "lisinopril"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "litio": {
+   "codigos": [
+    "N05AN01"
+   ],
+   "nomes": [
+    "lithium"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "loperamida": {
+   "codigos": [
+    "A07DA03"
+   ],
+   "nomes": [
+    "loperamide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "loratadina": {
+   "codigos": [
+    "R06AX13"
+   ],
+   "nomes": [
+    "loratadine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "lorazepam": {
+   "codigos": [
+    "N05BA06"
+   ],
+   "nomes": [
+    "lorazepam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "losartan": {
+   "codigos": [
+    "C09CA01"
+   ],
+   "nomes": [
+    "losartan"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "macrogol": {
+   "codigos": [
+    "A06AD15"
+   ],
+   "nomes": [
+    "macrogol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "magnesio-oral": {
+   "codigos": [
+    "A12CC05",
+    "A12CC01",
+    "A12CC08"
+   ],
+   "nomes": [
+    "magnesium aspartate",
+    "magnesium chloride",
+    "magnesium pidolate"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Um código por sal: pidolato, aspartato e cloreto."
+  },
+  "manitol": {
+   "codigos": [
+    "B05BC01"
+   ],
+   "nomes": [
+    "mannitol"
+   ],
+   "ema": [
+    {
+     "nome": "Bronchitol",
+     "numero": "EMEA/H/C/001252",
+     "atc": "R05CB16",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bronchitol"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A OMS tem outros códigos para o manitol por outras vias ou usos (A06AD16, B05CX04, R05CB16, V04CX04)."
+  },
+  "mebendazol": {
+   "codigos": [
+    "P02CA01"
+   ],
+   "nomes": [
+    "mebendazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "mebeverina": {
+   "codigos": [
+    "A03AA04"
+   ],
+   "nomes": [
+    "mebeverine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "melatonina": {
+   "codigos": [
+    "N05CH01"
+   ],
+   "nomes": [
+    "melatonin"
+   ],
+   "ema": [
+    {
+     "nome": "Circadin",
+     "numero": "EMEA/H/C/000695",
+     "atc": "N05CH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/circadin"
+    },
+    {
+     "nome": "Melatonin Neurim",
+     "numero": "EMEA/H/C/005603",
+     "atc": "N05CH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/melatonin-neurim"
+    },
+    {
+     "nome": "Slenyto",
+     "numero": "EMEA/H/C/004425",
+     "atc": "N05CH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/slenyto"
+    }
+   ],
+   "concordaEma": true
+  },
+  "meloxicam": {
+   "codigos": [
+    "M01AC06"
+   ],
+   "nomes": [
+    "meloxicam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "memantina": {
+   "codigos": [
+    "N06DX01"
+   ],
+   "nomes": [
+    "memantine"
+   ],
+   "ema": [
+    {
+     "nome": "Axura",
+     "numero": "EMEA/H/C/000378",
+     "atc": "N06DX01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/axura"
+    },
+    {
+     "nome": "Ebixa",
+     "numero": "EMEA/H/C/000463",
+     "atc": "N06DX01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebixa"
+    },
+    {
+     "nome": "Marixino (previously Maruxa)",
+     "numero": "EMEA/H/C/002658",
+     "atc": "N06DX01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/marixino"
+    }
+   ],
+   "concordaEma": true
+  },
+  "meropenem": {
+   "codigos": [
+    "J01DH02"
+   ],
+   "nomes": [
+    "meropenem"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "messalazina": {
+   "codigos": [
+    "A07EC02"
+   ],
+   "nomes": [
+    "mesalazine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metadona": {
+   "codigos": [
+    "N07BC02"
+   ],
+   "nomes": [
+    "methadone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metamizol": {
+   "codigos": [
+    "N02BB02"
+   ],
+   "nomes": [
+    "metamizole sodium"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Na OMS o código está como “metamizole sodium”; a ficha é do sal magnésico."
+  },
+  "metformina": {
+   "codigos": [
+    "A10BA02"
+   ],
+   "nomes": [
+    "metformin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metildigoxina": {
+   "codigos": [
+    "C01AA08"
+   ],
+   "nomes": [
+    "metildigoxin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metildopa": {
+   "codigos": [
+    "C02AB01"
+   ],
+   "nomes": [
+    "methyldopa (levorotatory)"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS distingue metildopa levógira (C02AB01) e racémica (C02AB02); escolhida a levógira, por confirmar no RCM."
+  },
+  "metilergometrina": {
+   "codigos": [
+    "G02AB01"
+   ],
+   "nomes": [
+    "methylergometrine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metilfenidato": {
+   "codigos": [
+    "N06BA04"
+   ],
+   "nomes": [
+    "methylphenidate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metilprednisolona": {
+   "codigos": [
+    "H02AB04"
+   ],
+   "nomes": [
+    "methylprednisolone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metilprednisolona-aceponato": {
+   "codigos": [
+    "D07AC14"
+   ],
+   "nomes": [
+    "methylprednisolone aceponate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metoclopramida": {
+   "codigos": [
+    "A03FA01"
+   ],
+   "nomes": [
+    "metoclopramide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metoprolol": {
+   "codigos": [
+    "C07AB02"
+   ],
+   "nomes": [
+    "metoprolol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metotrexato": {
+   "codigos": [
+    "L04AX03"
+   ],
+   "nomes": [
+    "methotrexate"
+   ],
+   "ema": [
+    {
+     "nome": "Jylamvo",
+     "numero": "EMEA/H/C/003756",
+     "atc": "L04AX03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jylamvo"
+    },
+    {
+     "nome": "Nordimet",
+     "numero": "EMEA/H/C/003983",
+     "atc": "L04AX03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nordimet"
+    }
+   ],
+   "concordaEma": true
+  },
+  "metronidazol": {
+   "codigos": [
+    "J01XD01",
+    "P01AB01"
+   ],
+   "nomes": [
+    "metronidazole",
+    "metronidazole"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "J01XD01 = antibacteriano (incl. perfusão); P01AB01 = antiprotozoário oral. Formas vaginal e tópica têm fichas próprias."
+  },
+  "metronidazol-topico": {
+   "codigos": [
+    "D06BX01"
+   ],
+   "nomes": [
+    "metronidazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "metronidazol-vaginal": {
+   "codigos": [
+    "G01AF01"
+   ],
+   "nomes": [
+    "metronidazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "micofenolato-de-mofetil": {
+   "codigos": [
+    "L04AA06"
+   ],
+   "nomes": [
+    "mycophenolic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "midazolam": {
+   "codigos": [
+    "N05CD08"
+   ],
+   "nomes": [
+    "midazolam"
+   ],
+   "ema": [
+    {
+     "nome": "Buccolam",
+     "numero": "EMEA/H/C/002267",
+     "atc": "N05CD08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/buccolam"
+    }
+   ],
+   "concordaEma": true
+  },
+  "midodrina": {
+   "codigos": [
+    "C01CA17"
+   ],
+   "nomes": [
+    "midodrine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "mirabegrom": {
+   "codigos": [
+    "G04BD12"
+   ],
+   "nomes": [
+    "mirabegron"
+   ],
+   "ema": [
+    {
+     "nome": "Betmiga",
+     "numero": "EMEA/H/C/002388",
+     "atc": "G04BD12",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/betmiga"
+    }
+   ],
+   "concordaEma": true
+  },
+  "mirtazapina": {
+   "codigos": [
+    "N06AX11"
+   ],
+   "nomes": [
+    "mirtazapine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "misoprostol": {
+   "codigos": [
+    "A02BB01"
+   ],
+   "nomes": [
+    "misoprostol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "mometasona-nasal": {
+   "codigos": [
+    "R01AD09"
+   ],
+   "nomes": [
+    "mometasone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "mononitrato-de-isossorbida": {
+   "codigos": [
+    "C01DA14"
+   ],
+   "nomes": [
+    "isosorbide mononitrate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "montelucaste": {
+   "codigos": [
+    "R03DC03"
+   ],
+   "nomes": [
+    "montelukast"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "morfina": {
+   "codigos": [
+    "N02AA01"
+   ],
+   "nomes": [
+    "morphine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "moxifloxacina": {
+   "codigos": [
+    "J01MA14"
+   ],
+   "nomes": [
+    "moxifloxacin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "moxifloxacina-oftalmica": {
+   "codigos": [
+    "S01AE07"
+   ],
+   "nomes": [
+    "moxifloxacin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "mupirocina": {
+   "codigos": [
+    "D06AX09",
+    "R01AX06"
+   ],
+   "nomes": [
+    "mupirocin",
+    "mupirocin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "naloxona": {
+   "codigos": [
+    "V03AB15"
+   ],
+   "nomes": [
+    "naloxone"
+   ],
+   "ema": [
+    {
+     "nome": "Nyxoid",
+     "numero": "EMEA/H/C/004325",
+     "atc": "V03AB15",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nyxoid"
+    }
+   ],
+   "concordaEma": true
+  },
+  "naltrexona": {
+   "codigos": [
+    "N07BB04"
+   ],
+   "nomes": [
+    "naltrexone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "naproxeno": {
+   "codigos": [
+    "M01AE02"
+   ],
+   "nomes": [
+    "naproxen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nebivolol": {
+   "codigos": [
+    "C07AB12"
+   ],
+   "nomes": [
+    "nebivolol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nicotina": {
+   "codigos": [
+    "N07BA01"
+   ],
+   "nomes": [
+    "nicotine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nifedipina": {
+   "codigos": [
+    "C08CA05"
+   ],
+   "nomes": [
+    "nifedipine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nimesulida": {
+   "codigos": [
+    "M01AX17"
+   ],
+   "nomes": [
+    "nimesulide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nimodipina": {
+   "codigos": [
+    "C08CA06"
+   ],
+   "nomes": [
+    "nimodipine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nistatina": {
+   "codigos": [
+    "A07AA02"
+   ],
+   "nomes": [
+    "nystatin"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Suspensão oral: A07AA02. A OMS tem outros códigos para a nistatina tópica (D01AA01) e vaginal (G01AA01)."
+  },
+  "nitrofurantoina": {
+   "codigos": [
+    "J01XE01"
+   ],
+   "nomes": [
+    "nitrofurantoin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "nitroglicerina": {
+   "codigos": [
+    "C01DA02"
+   ],
+   "nomes": [
+    "glyceryl trinitrate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "noradrenalina": {
+   "codigos": [
+    "C01CA03"
+   ],
+   "nomes": [
+    "norepinephrine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ocitocina": {
+   "codigos": [
+    "H01BB02"
+   ],
+   "nomes": [
+    "oxytocin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "octreotido": {
+   "codigos": [
+    "H01CB02"
+   ],
+   "nomes": [
+    "octreotide"
+   ],
+   "ema": [
+    {
+     "nome": "Oczyesa",
+     "numero": "EMEA/H/C/006322",
+     "atc": "H01CB02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oczyesa"
+    }
+   ],
+   "concordaEma": true
+  },
+  "olanzapina": {
+   "codigos": [
+    "N05AH03"
+   ],
+   "nomes": [
+    "olanzapine"
+   ],
+   "ema": [
+    {
+     "nome": "Zypadhera",
+     "numero": "EMEA/H/C/000890",
+     "atc": "N05AH03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zypadhera"
+    },
+    {
+     "nome": "Zyprexa",
+     "numero": "EMEA/H/C/000115",
+     "atc": "N05AH03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zyprexa"
+    },
+    {
+     "nome": "Zyprexa Velotab",
+     "numero": "EMEA/H/C/000287",
+     "atc": "N05AH03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zyprexa-velotab"
+    }
+   ],
+   "concordaEma": true
+  },
+  "olmesartan-medoxomilo": {
+   "codigos": [
+    "C09CA08"
+   ],
+   "nomes": [
+    "olmesartan medoxomil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "olopatadina": {
+   "codigos": [
+    "S01GX09"
+   ],
+   "nomes": [
+    "olopatadine"
+   ],
+   "ema": [
+    {
+     "nome": "Opatanol",
+     "numero": "EMEA/H/C/000407",
+     "atc": "S01GX09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opatanol"
+    }
+   ],
+   "concordaEma": true
+  },
+  "omega-3": {
+   "codigos": [
+    "C10AX06"
+   ],
+   "nomes": [
+    "omega-3-triglycerides incl. other esters and acids"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "omeprazol": {
+   "codigos": [
+    "A02BC01"
+   ],
+   "nomes": [
+    "omeprazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ondansetrom": {
+   "codigos": [
+    "A04AA01"
+   ],
+   "nomes": [
+    "ondansetron"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "oseltamivir": {
+   "codigos": [
+    "J05AH02"
+   ],
+   "nomes": [
+    "oseltamivir"
+   ],
+   "ema": [
+    {
+     "nome": "Tamiflu",
+     "numero": "EMEA/H/C/000402",
+     "atc": "J05AH02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tamiflu"
+    },
+    {
+     "nome": "Ebilfumin",
+     "numero": "EMEA/H/C/003717",
+     "atc": "J05AH02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebilfumin"
+    }
+   ],
+   "concordaEma": true
+  },
+  "oxcarbazepina": {
+   "codigos": [
+    "N03AF02"
+   ],
+   "nomes": [
+    "oxcarbazepine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "oxibuprocaina": {
+   "codigos": [
+    "S01HA02"
+   ],
+   "nomes": [
+    "oxybuprocaine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "oxibutinina": {
+   "codigos": [
+    "G04BD04"
+   ],
+   "nomes": [
+    "oxybutynin"
+   ],
+   "ema": [
+    {
+     "nome": "Kentera (previously Oxybutynin Nicobrand)",
+     "numero": "EMEA/H/C/000532",
+     "atc": "G04BD04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kentera"
+    }
+   ],
+   "concordaEma": true
+  },
+  "oxicodona": {
+   "codigos": [
+    "N02AA05"
+   ],
+   "nomes": [
+    "oxycodone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "oxigenio": {
+   "codigos": [
+    "V03AN01"
+   ],
+   "nomes": [
+    "oxygen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "oxigenio-protoxido-azoto": {
+   "codigos": [
+    "N01AX63"
+   ],
+   "nomes": [
+    "nitrous oxide, combinations"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "N01AX63 = protóxido de azoto em associação (inclui a mistura com oxigénio)."
+  },
+  "oximetazolina": {
+   "codigos": [
+    "R01AA05"
+   ],
+   "nomes": [
+    "oxymetazoline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "pancreatina": {
+   "codigos": [
+    "A09AA02"
+   ],
+   "nomes": [
+    "multienzymes (lipase, protease etc.)"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS classifica a pancreatina como “multienzymes (lipase, protease etc.)”."
+  },
+  "pantoprazol": {
+   "codigos": [
+    "A02BC02"
+   ],
+   "nomes": [
+    "pantoprazole"
+   ],
+   "ema": [
+    {
+     "nome": "Controloc Control",
+     "numero": "EMEA/H/C/001097",
+     "atc": "A02BC02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/controloc-control"
+    },
+    {
+     "nome": "Pantozol Control",
+     "numero": "EMEA/H/C/001013",
+     "atc": "A02BC02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pantozol-control"
+    },
+    {
+     "nome": "Somac Control",
+     "numero": "EMEA/H/C/001098",
+     "atc": "A02BC02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somac-control"
+    }
+   ],
+   "concordaEma": true
+  },
+  "paracetamol": {
+   "codigos": [
+    "N02BE01"
+   ],
+   "nomes": [
+    "paracetamol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "paroxetina": {
+   "codigos": [
+    "N06AB05"
+   ],
+   "nomes": [
+    "paroxetine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "patiromero": {
+   "codigos": [
+    "V03AE09"
+   ],
+   "nomes": [
+    "patiromer calcium"
+   ],
+   "ema": [
+    {
+     "nome": "Veltassa",
+     "numero": "EMEA/H/C/004180",
+     "atc": "V03AE09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veltassa"
+    }
+   ],
+   "concordaEma": true
+  },
+  "pentoxifilina": {
+   "codigos": [
+    "C04AD03"
+   ],
+   "nomes": [
+    "pentoxifylline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "perindopril": {
+   "codigos": [
+    "C09AA04"
+   ],
+   "nomes": [
+    "perindopril"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "permetrina": {
+   "codigos": [
+    "P03AC04"
+   ],
+   "nomes": [
+    "permethrin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "pioglitazona": {
+   "codigos": [
+    "A10BG03"
+   ],
+   "nomes": [
+    "pioglitazone"
+   ],
+   "ema": [
+    {
+     "nome": "Actos",
+     "numero": "EMEA/H/C/000285",
+     "atc": "A10BG03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/actos"
+    },
+    {
+     "nome": "Pioglitazone Accord",
+     "numero": "EMEA/H/C/002277",
+     "atc": "A10BG03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pioglitazone-accord"
+    },
+    {
+     "nome": "Pioglitazone Actavis",
+     "numero": "EMEA/H/C/002324",
+     "atc": "A10BG03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pioglitazone-actavis"
+    }
+   ],
+   "concordaEma": true
+  },
+  "piperacilina-tazobactam": {
+   "codigos": [
+    "J01CR05"
+   ],
+   "nomes": [
+    "piperacillin and beta-lactamase inhibitor"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "pirazinamida": {
+   "codigos": [
+    "J04AK01"
+   ],
+   "nomes": [
+    "pyrazinamide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "piridostigmina": {
+   "codigos": [
+    "N07AA02"
+   ],
+   "nomes": [
+    "pyridostigmine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "plantago-ovata": {
+   "codigos": [
+    "A06AC01"
+   ],
+   "nomes": [
+    "ispaghula (psylla seeds)"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "poliestireno-sulfonato-de-calcio": {
+   "codigos": [
+    "V03AE01"
+   ],
+   "nomes": [
+    "polystyrene sulfonate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "pramipexol": {
+   "codigos": [
+    "N04BC05"
+   ],
+   "nomes": [
+    "pramipexole"
+   ],
+   "ema": [
+    {
+     "nome": "Mirapexin",
+     "numero": "EMEA/H/C/000134",
+     "atc": "N04BC05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mirapexin"
+    },
+    {
+     "nome": "Sifrol",
+     "numero": "EMEA/H/C/000133",
+     "atc": "N04BC05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sifrol"
+    },
+    {
+     "nome": "Oprymea",
+     "numero": "EMEA/H/C/000941",
+     "atc": "N04BC05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oprymea"
+    }
+   ],
+   "concordaEma": true
+  },
+  "prasugrel": {
+   "codigos": [
+    "B01AC22"
+   ],
+   "nomes": [
+    "prasugrel"
+   ],
+   "ema": [
+    {
+     "nome": "Efient",
+     "numero": "EMEA/H/C/000984",
+     "atc": "B01AC22",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efient"
+    },
+    {
+     "nome": "Prasugrel Viatris (previously Prasugrel Mylan)",
+     "numero": "EMEA/H/C/004644",
+     "atc": "B01AC22",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prasugrel-viatris"
+    }
+   ],
+   "concordaEma": true
+  },
+  "pravastatina": {
+   "codigos": [
+    "C10AA03"
+   ],
+   "nomes": [
+    "pravastatin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "prednisolona": {
+   "codigos": [
+    "H02AB06"
+   ],
+   "nomes": [
+    "prednisolone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "pregabalina": {
+   "codigos": [
+    "N02BF02"
+   ],
+   "nomes": [
+    "pregabalin"
+   ],
+   "ema": [
+    {
+     "nome": "Lyrica",
+     "numero": "EMEA/H/C/000546",
+     "atc": "N02BF02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica"
+    },
+    {
+     "nome": "Pregabalin Viatris Pharma (previously Pregabalin Pfizer)",
+     "numero": "EMEA/H/C/003880",
+     "atc": "N02BF02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pregabalin-viatris-pharma"
+    },
+    {
+     "nome": "Pregabalin Sandoz",
+     "numero": "EMEA/H/C/004010",
+     "atc": "N02BF02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pregabalin-sandoz"
+    }
+   ],
+   "concordaEma": true
+  },
+  "progesterona": {
+   "codigos": [
+    "G03DA04"
+   ],
+   "nomes": [
+    "progesterone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "propafenona": {
+   "codigos": [
+    "C01BC03"
+   ],
+   "nomes": [
+    "propafenone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "propiltiouracilo": {
+   "codigos": [
+    "H03BA02"
+   ],
+   "nomes": [
+    "propylthiouracil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "propofol": {
+   "codigos": [
+    "N01AX10"
+   ],
+   "nomes": [
+    "propofol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "propranolol": {
+   "codigos": [
+    "C07AA05"
+   ],
+   "nomes": [
+    "propranolol"
+   ],
+   "ema": [
+    {
+     "nome": "Hemangiol",
+     "numero": "EMEA/H/C/002621",
+     "atc": "C07AA05",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemangiol"
+    }
+   ],
+   "concordaEma": true
+  },
+  "protamina": {
+   "codigos": [
+    "V03AB14"
+   ],
+   "nomes": [
+    "protamine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "quetiapina": {
+   "codigos": [
+    "N05AH04"
+   ],
+   "nomes": [
+    "quetiapine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "racecadotril": {
+   "codigos": [
+    "A07XA04"
+   ],
+   "nomes": [
+    "racecadotril"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ramipril": {
+   "codigos": [
+    "C09AA05"
+   ],
+   "nomes": [
+    "ramipril"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ranolazina": {
+   "codigos": [
+    "C01EB18"
+   ],
+   "nomes": [
+    "ranolazine"
+   ],
+   "ema": [
+    {
+     "nome": "Ranexa (previously Latixa)",
+     "numero": "EMEA/H/C/000805",
+     "atc": "C01EB18",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranexa"
+    }
+   ],
+   "concordaEma": true
+  },
+  "rasagilina": {
+   "codigos": [
+    "N04BD02"
+   ],
+   "nomes": [
+    "rasagiline"
+   ],
+   "ema": [
+    {
+     "nome": "Azilect",
+     "numero": "EMEA/H/C/000574",
+     "atc": "N04BD02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/azilect"
+    },
+    {
+     "nome": "Rasagiline ratiopharm",
+     "numero": "EMEA/H/C/003957",
+     "atc": "N04BD02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasagiline-ratiopharm"
+    },
+    {
+     "nome": "Rasagiline Viatris (previously Rasagiline Mylan)",
+     "numero": "EMEA/H/C/004064",
+     "atc": "N04BD02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasagiline-viatris"
+    }
+   ],
+   "concordaEma": true
+  },
+  "rifampicina": {
+   "codigos": [
+    "J04AB02"
+   ],
+   "nomes": [
+    "rifampicin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "risedronato": {
+   "codigos": [
+    "M05BA07"
+   ],
+   "nomes": [
+    "risedronic acid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "risperidona": {
+   "codigos": [
+    "N05AX08"
+   ],
+   "nomes": [
+    "risperidone"
+   ],
+   "ema": [
+    {
+     "nome": "Okedi",
+     "numero": "EMEA/H/C/005406",
+     "atc": "N05AX08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/okedi"
+    }
+   ],
+   "concordaEma": true
+  },
+  "rivaroxabano": {
+   "codigos": [
+    "B01AF01"
+   ],
+   "nomes": [
+    "rivaroxaban"
+   ],
+   "ema": [
+    {
+     "nome": "Xarelto",
+     "numero": "EMEA/H/C/000944",
+     "atc": "B01AF01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto"
+    },
+    {
+     "nome": "Rivaroxaban Accord",
+     "numero": "EMEA/H/C/005279",
+     "atc": "B01AF01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rivaroxaban-accord"
+    },
+    {
+     "nome": "Rivaroxaban Viatris (previously Rivaroxaban Mylan)",
+     "numero": "EMEA/H/C/005600",
+     "atc": "B01AF01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rivaroxaban-viatris"
+    }
+   ],
+   "concordaEma": true
+  },
+  "rivastigmina": {
+   "codigos": [
+    "N06DA03"
+   ],
+   "nomes": [
+    "rivastigmine"
+   ],
+   "ema": [
+    {
+     "nome": "Exelon",
+     "numero": "EMEA/H/C/000169",
+     "atc": "N06DA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exelon"
+    },
+    {
+     "nome": "Prometax",
+     "numero": "EMEA/H/C/000255",
+     "atc": "N06DA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prometax"
+    },
+    {
+     "nome": "Rivastigmine 1 A Pharma",
+     "numero": "EMEA/H/C/001181",
+     "atc": "N06DA03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rivastigmine-1-pharma"
+    }
+   ],
+   "concordaEma": true
+  },
+  "rizatriptano": {
+   "codigos": [
+    "N02CC04"
+   ],
+   "nomes": [
+    "rizatriptan"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "rocuronio": {
+   "codigos": [
+    "M03AC09"
+   ],
+   "nomes": [
+    "rocuronium bromide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "roflumilaste": {
+   "codigos": [
+    "R03DX07"
+   ],
+   "nomes": [
+    "roflumilast"
+   ],
+   "ema": [
+    {
+     "nome": "Daxas",
+     "numero": "EMEA/H/C/001179",
+     "atc": "R03DX07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/daxas"
+    }
+   ],
+   "concordaEma": true
+  },
+  "ropinirol": {
+   "codigos": [
+    "N04BC04"
+   ],
+   "nomes": [
+    "ropinirole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "rosuvastatina": {
+   "codigos": [
+    "C10AA07"
+   ],
+   "nomes": [
+    "rosuvastatin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "rupatadina": {
+   "codigos": [
+    "R06AX28"
+   ],
+   "nomes": [
+    "rupatadine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "saccharomyces-boulardii": {
+   "codigos": [
+    "A07FA02"
+   ],
+   "nomes": [
+    "saccharomyces boulardii"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sacubitril-valsartan": {
+   "codigos": [
+    "C09DX04"
+   ],
+   "nomes": [
+    "valsartan and sacubitril"
+   ],
+   "ema": [
+    {
+     "nome": "Entresto",
+     "numero": "EMEA/H/C/004062",
+     "atc": "C09DX04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/entresto"
+    },
+    {
+     "nome": "Neparvis",
+     "numero": "EMEA/H/C/004343",
+     "atc": "C09DX04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neparvis"
+    }
+   ],
+   "concordaEma": true
+  },
+  "sais-de-rehidratacao-oral": {
+   "codigos": [
+    "A07CA"
+   ],
+   "nomes": [
+    "Oral rehydration salt formulations"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "A OMS não dá código de 5.º nível: fica no grupo A07CA."
+  },
+  "salbutamol": {
+   "codigos": [
+    "R03AC02"
+   ],
+   "nomes": [
+    "salbutamol"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Inalação/nebulização: R03AC02 (a forma oral é R03CC02)."
+  },
+  "salmeterol": {
+   "codigos": [
+    "R03AC12"
+   ],
+   "nomes": [
+    "salmeterol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "semaglutido": {
+   "codigos": [
+    "A10BJ06"
+   ],
+   "nomes": [
+    "semaglutide"
+   ],
+   "ema": [
+    {
+     "nome": "Kayshild",
+     "numero": "EMEA/H/C/006426",
+     "atc": "A10BJ06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kayshild"
+    },
+    {
+     "nome": "Ozempic",
+     "numero": "EMEA/H/C/004174",
+     "atc": "A10BJ06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic"
+    },
+    {
+     "nome": "Rybelsus",
+     "numero": "EMEA/H/C/004953",
+     "atc": "A10BJ06",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rybelsus"
+    }
+   ],
+   "concordaEma": true
+  },
+  "sertralina": {
+   "codigos": [
+    "N06AB06"
+   ],
+   "nomes": [
+    "sertraline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sevelamero": {
+   "codigos": [
+    "V03AE02"
+   ],
+   "nomes": [
+    "sevelamer"
+   ],
+   "ema": [
+    {
+     "nome": "Renagel",
+     "numero": "EMEA/H/C/000254",
+     "atc": "V03AE02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/renagel"
+    }
+   ],
+   "concordaEma": true
+  },
+  "sildenafil": {
+   "codigos": [
+    "G04BE03"
+   ],
+   "nomes": [
+    "sildenafil"
+   ],
+   "ema": [
+    {
+     "nome": "Revatio",
+     "numero": "EMEA/H/C/000638",
+     "atc": "G04BE03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revatio"
+    },
+    {
+     "nome": "Viagra",
+     "numero": "EMEA/H/C/000202",
+     "atc": "G04BE03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/viagra"
+    },
+    {
+     "nome": "Granpidam",
+     "numero": "EMEA/H/C/004289",
+     "atc": "G04BE03",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/granpidam"
+    }
+   ],
+   "concordaEma": true
+  },
+  "silodosina": {
+   "codigos": [
+    "G04CA04"
+   ],
+   "nomes": [
+    "silodosin"
+   ],
+   "ema": [
+    {
+     "nome": "Silodyx",
+     "numero": "EMEA/H/C/001209",
+     "atc": "G04CA04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/silodyx"
+    },
+    {
+     "nome": "Urorec",
+     "numero": "EMEA/H/C/001092",
+     "atc": "G04CA04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/urorec"
+    },
+    {
+     "nome": "Silodosin Recordati",
+     "numero": "EMEA/H/C/004964",
+     "atc": "G04CA04",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/silodosin-recordati"
+    }
+   ],
+   "concordaEma": true
+  },
+  "sinvastatina": {
+   "codigos": [
+    "C10AA01"
+   ],
+   "nomes": [
+    "simvastatin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sitagliptina": {
+   "codigos": [
+    "A10BH01"
+   ],
+   "nomes": [
+    "sitagliptin"
+   ],
+   "ema": [
+    {
+     "nome": "Januvia",
+     "numero": "EMEA/H/C/000722",
+     "atc": "A10BH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/januvia"
+    },
+    {
+     "nome": "Ristaben",
+     "numero": "EMEA/H/C/001234",
+     "atc": "A10BH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ristaben"
+    },
+    {
+     "nome": "Tesavel",
+     "numero": "EMEA/H/C/000910",
+     "atc": "A10BH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tesavel"
+    }
+   ],
+   "concordaEma": true
+  },
+  "solifenacina": {
+   "codigos": [
+    "G04BD08"
+   ],
+   "nomes": [
+    "solifenacin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sotalol": {
+   "codigos": [
+    "C07AA07"
+   ],
+   "nomes": [
+    "sotalol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sucralfato": {
+   "codigos": [
+    "A02BX02"
+   ],
+   "nomes": [
+    "sucralfate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sugamadex": {
+   "codigos": [
+    "V03AB35"
+   ],
+   "nomes": [
+    "sugammadex"
+   ],
+   "ema": [
+    {
+     "nome": "Bridion",
+     "numero": "EMEA/H/C/000885",
+     "atc": "V03AB35",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bridion"
+    },
+    {
+     "nome": "Sugammadex Adroiq",
+     "numero": "EMEA/H/C/006046",
+     "atc": "V03AB35",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sugammadex-adroiq"
+    },
+    {
+     "nome": "Sugammadex Amomed",
+     "numero": "EMEA/H/C/005935",
+     "atc": "V03AB35",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sugammadex-amomed"
+    }
+   ],
+   "concordaEma": true
+  },
+  "sulfadiazina-de-prata": {
+   "codigos": [
+    "D06BA01"
+   ],
+   "nomes": [
+    "silver sulfadiazine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sulfassalazina": {
+   "codigos": [
+    "A07EC01"
+   ],
+   "nomes": [
+    "sulfasalazine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sulfato-de-magnesio": {
+   "codigos": [
+    "A12CC02",
+    "B05XA05"
+   ],
+   "nomes": [
+    "magnesium sulfate",
+    "magnesium sulfate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sulfato-ferroso": {
+   "codigos": [
+    "B03AA07"
+   ],
+   "nomes": [
+    "ferrous sulfate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "sumatriptano": {
+   "codigos": [
+    "N02CC01"
+   ],
+   "nomes": [
+    "sumatriptan"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "suxametonio": {
+   "codigos": [
+    "M03AB01"
+   ],
+   "nomes": [
+    "suxamethonium"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tacrolimus": {
+   "codigos": [
+    "L04AD02"
+   ],
+   "nomes": [
+    "tacrolimus"
+   ],
+   "ema": [
+    {
+     "nome": "Advagraf",
+     "numero": "EMEA/H/C/000712",
+     "atc": "L04AD02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/advagraf"
+    },
+    {
+     "nome": "Envarsus",
+     "numero": "EMEA/H/C/002655",
+     "atc": "L04AD02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/envarsus"
+    },
+    {
+     "nome": "Modigraf",
+     "numero": "EMEA/H/C/000954",
+     "atc": "L04AD02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/modigraf"
+    }
+   ],
+   "concordaEma": true
+  },
+  "tacrolimus-topico": {
+   "codigos": [
+    "D11AH01"
+   ],
+   "nomes": [
+    "tacrolimus"
+   ],
+   "ema": [
+    {
+     "nome": "Protopic",
+     "numero": "EMEA/H/C/000374",
+     "atc": "D11AH01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/protopic"
+    }
+   ],
+   "concordaEma": true
+  },
+  "tadalafil": {
+   "codigos": [
+    "G04BE08"
+   ],
+   "nomes": [
+    "tadalafil"
+   ],
+   "ema": [
+    {
+     "nome": "Adcirca (previously Tadalafil Lilly)",
+     "numero": "EMEA/H/C/001021",
+     "atc": "G04BE08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcirca"
+    },
+    {
+     "nome": "Cialis",
+     "numero": "EMEA/H/C/000436",
+     "atc": "G04BE08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cialis"
+    },
+    {
+     "nome": "Tadalafil Lilly",
+     "numero": "EMEA/H/C/004666",
+     "atc": "G04BE08",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tadalafil-lilly"
+    }
+   ],
+   "concordaEma": true
+  },
+  "tamoxifeno": {
+   "codigos": [
+    "L02BA01"
+   ],
+   "nomes": [
+    "tamoxifen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tansulosina": {
+   "codigos": [
+    "G04CA02"
+   ],
+   "nomes": [
+    "tamsulosin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tapentadol": {
+   "codigos": [
+    "N02AX06"
+   ],
+   "nomes": [
+    "tapentadol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "teicoplanina": {
+   "codigos": [
+    "J01XA02"
+   ],
+   "nomes": [
+    "teicoplanin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "telmisartan": {
+   "codigos": [
+    "C09CA07"
+   ],
+   "nomes": [
+    "telmisartan"
+   ],
+   "ema": [
+    {
+     "nome": "Micardis",
+     "numero": "EMEA/H/C/000209",
+     "atc": "C09CA07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/micardis"
+    },
+    {
+     "nome": "Telmisartan Actavis",
+     "numero": "EMEA/H/C/001168",
+     "atc": "C09CA07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/telmisartan-actavis"
+    },
+    {
+     "nome": "Telmisartan Teva Pharma",
+     "numero": "EMEA/H/C/002511",
+     "atc": "C09CA07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/telmisartan-teva-pharma"
+    }
+   ],
+   "concordaEma": true
+  },
+  "tenecteplase": {
+   "codigos": [
+    "B01AD11"
+   ],
+   "nomes": [
+    "tenecteplase"
+   ],
+   "ema": [
+    {
+     "nome": "Metalyse",
+     "numero": "EMEA/H/C/000306",
+     "atc": "B01AD11",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/metalyse"
+    }
+   ],
+   "concordaEma": true
+  },
+  "teofilina": {
+   "codigos": [
+    "R03DA04"
+   ],
+   "nomes": [
+    "theophylline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "terbinafina": {
+   "codigos": [
+    "D01AE15",
+    "D01BA02"
+   ],
+   "nomes": [
+    "terbinafine",
+    "terbinafine"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "D01BA02 = uso sistémico (comprimidos); D01AE15 = uso tópico (creme)."
+  },
+  "teriparatida": {
+   "codigos": [
+    "H05AA02"
+   ],
+   "nomes": [
+    "teriparatide"
+   ],
+   "ema": [
+    {
+     "nome": "Forsteo",
+     "numero": "EMEA/H/C/000425",
+     "atc": "H05AA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forsteo"
+    },
+    {
+     "nome": "Kauliv",
+     "numero": "EMEA/H/C/004932",
+     "atc": "H05AA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kauliv"
+    },
+    {
+     "nome": "Livogiva",
+     "numero": "EMEA/H/C/005087",
+     "atc": "H05AA02",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/livogiva"
+    }
+   ],
+   "concordaEma": true
+  },
+  "terlipressina": {
+   "codigos": [
+    "H01BA04"
+   ],
+   "nomes": [
+    "terlipressin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "testosterona": {
+   "codigos": [
+    "G03BA03"
+   ],
+   "nomes": [
+    "testosterone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tiamazol": {
+   "codigos": [
+    "H03BB02"
+   ],
+   "nomes": [
+    "thiamazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tiamina": {
+   "codigos": [
+    "A11DA01"
+   ],
+   "nomes": [
+    "thiamine (vit B1)"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tiaprida": {
+   "codigos": [
+    "N05AL03"
+   ],
+   "nomes": [
+    "tiapride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ticagrelor": {
+   "codigos": [
+    "B01AC24"
+   ],
+   "nomes": [
+    "ticagrelor"
+   ],
+   "ema": [
+    {
+     "nome": "Brilique",
+     "numero": "EMEA/H/C/001241",
+     "atc": "B01AC24",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brilique"
+    }
+   ],
+   "concordaEma": true
+  },
+  "timolol-oftalmico": {
+   "codigos": [
+    "S01ED01"
+   ],
+   "nomes": [
+    "timolol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tinidazol": {
+   "codigos": [
+    "J01XD02",
+    "P01AB02"
+   ],
+   "nomes": [
+    "tinidazole",
+    "tinidazole"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tinzaparina": {
+   "codigos": [
+    "B01AB10"
+   ],
+   "nomes": [
+    "tinzaparin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tiocolquicosido": {
+   "codigos": [
+    "M03BX05"
+   ],
+   "nomes": [
+    "thiocolchicoside"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tirzepatida": {
+   "codigos": [
+    "A10BX16"
+   ],
+   "nomes": [
+    "tirzepatide"
+   ],
+   "ema": [
+    {
+     "nome": "Mounjaro",
+     "numero": "EMEA/H/C/005620",
+     "atc": "A10BX16",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro"
+    }
+   ],
+   "concordaEma": true
+  },
+  "tizanidina": {
+   "codigos": [
+    "M03BX02"
+   ],
+   "nomes": [
+    "tizanidine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tobramicina-oftalmica": {
+   "codigos": [
+    "S01AA12"
+   ],
+   "nomes": [
+    "tobramycin"
+   ],
+   "ema": [
+    {
+     "nome": "Tobi Podhaler",
+     "numero": "EMEA/H/C/002155",
+     "atc": "J01GB01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tobi-podhaler"
+    },
+    {
+     "nome": "Vantobra (previously Tobramycin PARI)",
+     "numero": "EMEA/H/C/005086",
+     "atc": "J01GB01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vantobra"
+    }
+   ],
+   "concordaEma": false,
+   "nota": "A EMA indica J01GB01 para os medicamentos desta substância que autoriza (outra forma, via ou indicação, ou código antigo)."
+  },
+  "topiramato": {
+   "codigos": [
+    "N03AX11"
+   ],
+   "nomes": [
+    "topiramate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "torasemida": {
+   "codigos": [
+    "C03CA04"
+   ],
+   "nomes": [
+    "torasemide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tramadol": {
+   "codigos": [
+    "N02AX02"
+   ],
+   "nomes": [
+    "tramadol"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "trazodona": {
+   "codigos": [
+    "N06AX05"
+   ],
+   "nomes": [
+    "trazodone"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "trimetazidina": {
+   "codigos": [
+    "C01EB15"
+   ],
+   "nomes": [
+    "trimetazidine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tropicamida": {
+   "codigos": [
+    "S01FA06"
+   ],
+   "nomes": [
+    "tropicamide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "umeclidinio-vilanterol": {
+   "codigos": [
+    "R03AL03"
+   ],
+   "nomes": [
+    "vilanterol and umeclidinium bromide"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "urapidil": {
+   "codigos": [
+    "C02CA06"
+   ],
+   "nomes": [
+    "urapidil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "ureia-13c": {
+   "codigos": [
+    "V04CX05"
+   ],
+   "nomes": [
+    "13C-urea"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-colera": {
+   "codigos": [
+    "J07AE01"
+   ],
+   "nomes": [
+    "cholera, inactivated, whole cell"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Vacina oral inativada de células inteiras (J07AE01); a viva atenuada é J07AE02."
+  },
+  "vacina-encefalite-carraca": {
+   "codigos": [
+    "J07BA01"
+   ],
+   "nomes": [
+    "encephalitis, tick borne, inactivated, whole virus"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-encefalite-japonesa": {
+   "codigos": [
+    "J07BA02"
+   ],
+   "nomes": [
+    "encephalitis, Japanese, inactivated, whole virus"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-febre-amarela": {
+   "codigos": [
+    "J07BL01"
+   ],
+   "nomes": [
+    "yellow fever, live attenuated"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-febre-tifoide": {
+   "codigos": [
+    "J07AP01",
+    "J07AP03"
+   ],
+   "nomes": [
+    "typhoid, oral, live attenuated",
+    "typhoid, purified polysaccharide antigen"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "J07AP03 = injetável (polissacárido Vi); J07AP01 = oral, viva atenuada."
+  },
+  "vacina-gripe": {
+   "codigos": [
+    "J07BB02",
+    "J07BB01",
+    "J07BB03"
+   ],
+   "nomes": [
+    "influenza, inactivated, split virus or surface antigen",
+    "influenza, inactivated, whole virus",
+    "influenza, live attenuated"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Códigos por tipo de vacina (inativada fracionada/subunitária, inativada de vírus inteiro, viva atenuada); confirmar a vacina em uso."
+  },
+  "vacina-hepatite-a": {
+   "codigos": [
+    "J07BC02"
+   ],
+   "nomes": [
+    "hepatitis A, inactivated, whole virus"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-hepatite-b": {
+   "codigos": [
+    "J07BC01"
+   ],
+   "nomes": [
+    "hepatitis B, purified antigen"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-herpes-zoster": {
+   "codigos": [
+    "J07BK03"
+   ],
+   "nomes": [
+    "zoster, purified antigen"
+   ],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Vacina recombinante (antigénio purificado); a viva atenuada é J07BK02."
+  },
+  "vacina-meningococica-acwy": {
+   "codigos": [
+    "J07AH08"
+   ],
+   "nomes": [
+    "meningococcus A,C,Y,W-135, tetravalent purified polysaccharides antigen conjugated"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-pneumococica": {
+   "codigos": [
+    "J07AL02"
+   ],
+   "nomes": [
+    "pneumococcus, purified polysaccharides antigen conjugated"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-raiva": {
+   "codigos": [
+    "J07BG01"
+   ],
+   "nomes": [
+    "rabies, inactivated, whole virus"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-td": {
+   "codigos": [
+    "J07AM51"
+   ],
+   "nomes": [
+    "tetanus toxoid, combinations with diphtheria toxoid"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vacina-vsr": {
+   "codigos": [
+    "J07BX05"
+   ],
+   "nomes": [
+    "respiratory syncytial virus vaccines"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "valaciclovir": {
+   "codigos": [
+    "J05AB11"
+   ],
+   "nomes": [
+    "valaciclovir"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "valsartan": {
+   "codigos": [
+    "C09CA03"
+   ],
+   "nomes": [
+    "valsartan"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "vancomicina": {
+   "codigos": [
+    "J01XA01"
+   ],
+   "nomes": [
+    "vancomycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "varfarina": {
+   "codigos": [
+    "B01AA03"
+   ],
+   "nomes": [
+    "warfarin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "venlafaxina": {
+   "codigos": [
+    "N06AX16"
+   ],
+   "nomes": [
+    "venlafaxine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "verapamilo": {
+   "codigos": [
+    "C08DA01"
+   ],
+   "nomes": [
+    "verapamil"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "zolpidem": {
+   "codigos": [
+    "N05CF02"
+   ],
+   "nomes": [
+    "zolpidem"
+   ],
+   "ema": [],
+   "concordaEma": null
+  }
+ }
+}

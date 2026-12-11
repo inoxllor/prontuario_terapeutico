@@ -22,6 +22,8 @@ const pacotes = readdirSync(join(raiz, "edicao")).filter((n) => /^g\d\d\.json$/.
 mkdirSync(join(saida, "edicao"), { recursive: true });
 for (const p of pacotes) copyFileSync(join(raiz, "edicao", p), join(saida, "edicao", p));
 copyFileSync(join(raiz, "farmacos.json"), join(saida, "farmacos.json"));
+// Códigos ATC (tarefa 2.3): ficheiro à parte, não altera as fichas.
+copyFileSync(join(raiz, "atc.json"), join(saida, "atc.json"));
 // Ícones da aplicação (os mesmos da v1), servidos pela v2 em icons/.
 mkdirSync(join(raiz, "app", "public", "icons"), { recursive: true });
 for (const f of readdirSync(join(raiz, "icons"))) copyFileSync(join(raiz, "icons", f), join(raiz, "app", "public", "icons", f));

@@ -91,7 +91,7 @@ export function App() {
         {!carga && !erro && <p className="text-mut">A carregar as fichas…</p>}
         {carga && p === "consultar" && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
         {carga && p === "ficha" && (ficha
-          ? <Monografia key={ficha.id} ficha={ficha} classificacao={carga.classificacao} codigo={codigo(ficha)} favorito={favoritos.includes(ficha.id)}
+          ? <Monografia key={ficha.id} ficha={ficha} classificacao={carga.classificacao} atc={ficha.origem === "novo" ? null : carga.atc} codigo={codigo(ficha)} favorito={favoritos.includes(ficha.id)}
               alternarFavorito={() => setFavoritos((f) => alternarFavorito(f, ficha.id))}
               juntarInteracoes={() => { if (!mistura.includes(ficha.id)) setMistura([...mistura, ficha.id]); location.hash = "#/interacoes"; }}
               remover={() => { removerFicha(ficha.id, ficha.origem === "editado"); recarregarLocais(); if (ficha.origem === "novo") location.hash = "#/"; }} />

@@ -1,5 +1,5 @@
 import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
-import { NAO_DISPONIVEL, type Classificacao, type FichaApp, type FichaV1 } from "../types/medicamento";
+import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp, type FichaV1 } from "../types/medicamento";
 import { CalculadoraRenal } from "./CalculadoraRenal";
 import { viasDe } from "../domain/vias";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
@@ -28,11 +28,32 @@ function Vias({ ficha }: { ficha: FichaV1 }) {
   );
 }
 
+/** Códigos ATC com fonte e data (tarefa 2.3). Sem código confirmado → aviso obrigatório; nunca se deduz. */
+function Atc({ id, dados }: { id: string; dados: DadosAtc | null }) {
+  const e = dados?.fichas[id];
+  return (
+    <div className="mt-2 text-sm" data-testid="atc">
+      <span className="font-semibold">ATC: </span>
+      {e && e.codigos.length && dados
+        ? <>
+            {e.codigos.map((c, i) => (
+              <span key={c}>{i > 0 && ", "}<a className="text-acc underline font-mono" href={`https://atcddd.fhi.no/atc_ddd_index/?code=${c}`} target="_blank" rel="noopener noreferrer" title={e.nomes[i]}>{c}</a></span>
+            ))}
+            <span className="text-mut"> — {dados.fonte.titulo}{dados.fonte.atualizadoEm ? ` (atualizado em ${dados.fonte.atualizadoEm})` : ""}, consultado em {dados.fonte.obtidoEm}
+              {e.concordaEma === true && "; confere com a EMA"}{e.concordaEma === false && "; a EMA indica outro código, ver nota"}. Não validado.</span>
+            {e.nota && <span className="block text-mut">{e.nota}</span>}
+          </>
+        : <span className="text-mut italic" data-vazio="true">{NAO_DISPONIVEL}{e?.nota ? ` ${e.nota}` : ""}</span>}
+    </div>
+  );
+}
+
 interface Separador { id: string; titulo: string; conteudo: ReactNode }
 
 interface Props {
   ficha: FichaApp;
   classificacao: Classificacao;
+  atc: DadosAtc | null;
   codigo: string;
   favorito: boolean;
   alternarFavorito: () => void;
@@ -40,7 +61,7 @@ interface Props {
   remover: () => void;
 }
 
-export function Monografia({ ficha: d, classificacao: c, codigo, favorito, alternarFavorito, juntarInteracoes, remover }: Props) {
+export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, alternarFavorito, juntarInteracoes, remover }: Props) {
   const [copiado, setCopiado] = useState(false);
   const base = useId();
   const separadores: Separador[] = [
@@ -100,6 +121,7 @@ export function Monografia({ ficha: d, classificacao: c, codigo, favorito, alter
       <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
       {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
       {d.apres && <p className="text-mut text-sm">{d.apres}</p>}
+      <Atc id={d.id} dados={atc} />
       <div className="flex flex-wrap gap-2 mt-3">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}

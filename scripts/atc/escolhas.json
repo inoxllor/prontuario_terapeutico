@@ -1,0 +1,534 @@
+{
+ "aceclofenac": {
+  "codigos": [
+   "M01AB16"
+  ]
+ },
+ "acetazolamida": {
+  "codigos": [
+   "S01EC01"
+  ],
+  "nota": "A OMS classifica a acetazolamida só como antiglaucomatoso (S01EC01)."
+ },
+ "acido-fusidico-topico": {
+  "codigos": [
+   "D06AX01"
+  ]
+ },
+ "adapaleno-peroxido-benzoilo": {
+  "codigos": [
+   "D10AD53"
+  ]
+ },
+ "alginato-bicarbonato": {
+  "codigos": [
+   "A02BX13"
+  ],
+  "nota": "A OMS não tem código para a associação com bicarbonato; A02BX13 = ácido algínico."
+ },
+ "amoxicilina-clavulanico": {
+  "codigos": [
+   "J01CR02"
+  ]
+ },
+ "anticorpos-antidigoxina": {
+  "codigos": [
+   "V03AB24"
+  ]
+ },
+ "artemeter-lumefantrina": {
+  "codigos": [
+   "P01BF01"
+  ]
+ },
+ "atovaquona-proguanil": {
+  "codigos": [
+   "P01BB51"
+  ],
+  "nomes": [
+   "proguanil and atovaquone"
+  ]
+ },
+ "betametasona-topica": {
+  "codigos": [
+   "D07AC01"
+  ]
+ },
+ "bicarbonato-de-sodio": {
+  "codigos": [
+   "B05XA02"
+  ],
+  "nota": "B05XA02 = solução IV. A OMS tem ainda B05CB04 (irrigação)."
+ },
+ "bisacodilo": {
+  "codigos": [
+   "A06AB02"
+  ]
+ },
+ "brimonidina": {
+  "codigos": [
+   "S01EA05"
+  ]
+ },
+ "brometo-de-ipratropio": {
+  "codigos": [
+   "R03BB01"
+  ],
+  "nota": "Inalação: R03BB01 (a forma nasal é R01AX03)."
+ },
+ "cabergolina": {
+  "codigos": [
+   "G02CB03",
+   "N04BC06"
+  ]
+ },
+ "calcipotriol-betametasona": {
+  "codigos": [
+   "D05AX52"
+  ]
+ },
+ "carboximaltose-ferrica": {
+  "codigos": [
+   "B03AC"
+  ],
+  "nomes": [
+   "Iron, parenteral preparations"
+  ],
+  "nota": "A OMS não dá código de 5.º nível ao ferro parentérico: fica no grupo B03AC."
+ },
+ "carmelose": {
+  "codigos": [
+   "S01XA20"
+  ],
+  "nota": "A OMS não nomeia a carmelose; S01XA20 = lágrimas artificiais e outras preparações indiferentes."
+ },
+ "carvao-ativado": {
+  "codigos": [
+   "A07BA01"
+  ]
+ },
+ "citrato-de-potassio": {
+  "codigos": [
+   "A12BA02"
+  ]
+ },
+ "cloreto-de-potassio-iv": {
+  "codigos": [
+   "B05XA01"
+  ]
+ },
+ "cloreto-de-sodio": {
+  "codigos": [
+   "B05XA03"
+  ],
+  "nota": "B05XA03 = aditivo/solução de eletrólitos IV. A OMS tem ainda A12CA01 (oral), B05CB01 (irrigação) e S01XA03 (oftálmico hipertónico)."
+ },
+ "clorohexidina": {
+  "codigos": [
+   "D08AC02",
+   "A01AB03"
+  ],
+  "nota": "D08AC02 = antisséptico cutâneo; A01AB03 = colutório."
+ },
+ "complexo-protrombinico": {
+  "codigos": [
+   "B02BD01"
+  ]
+ },
+ "cotrimoxazol": {
+  "codigos": [
+   "J01EE01"
+  ]
+ },
+ "dexametasona-oftalmica": {
+  "codigos": [
+   "S01BA01"
+  ]
+ },
+ "dexcetoprofeno": {
+  "codigos": [
+   "M01AE17"
+  ]
+ },
+ "diltiazem": {
+  "codigos": [
+   "C08DB01"
+  ]
+ },
+ "dimenidrinato": {
+  "codigos": [
+   "R06AA11"
+  ],
+  "nota": "A OMS classifica o dimenidrinato só como anti-histamínico (R06AA11)."
+ },
+ "dinitrato-de-isossorbida": {
+  "codigos": [
+   "C01DA08"
+  ]
+ },
+ "emulsao-lipidica": {
+  "codigos": [
+   "B05BA02"
+  ]
+ },
+ "estriol-vaginal": {
+  "codigos": [
+   "G03CA04"
+  ]
+ },
+ "etinilestradiol-levonorgestrel": {
+  "codigos": [
+   "G03AA07"
+  ],
+  "nota": "G03AA07 = associação fixa (monofásica); a sequencial é G03AB03."
+ },
+ "ferro-sacarose": {
+  "codigos": [
+   "B03AC"
+  ],
+  "nomes": [
+   "Iron, parenteral preparations"
+  ],
+  "nota": "A OMS não dá código de 5.º nível ao ferro parentérico: fica no grupo B03AC."
+ },
+ "filgrastim": {
+  "codigos": [
+   "L03AA02"
+  ]
+ },
+ "formoterol": {
+  "codigos": [
+   "R03AC13"
+  ]
+ },
+ "fosfato-de-potassio": {
+  "codigos": [
+   "B05XA06"
+  ]
+ },
+ "hidrocortisona-topica": {
+  "codigos": [
+   "D07AA02"
+  ]
+ },
+ "hidroxizina": {
+  "codigos": [
+   "N05BB01"
+  ],
+  "nota": "A OMS classifica a hidroxizina como ansiolítico (N05BB01)."
+ },
+ "hidroxocobalamina": {
+  "codigos": [
+   "V03AB33"
+  ],
+  "nota": "Antídoto: V03AB33 (como vitamina B12 é B03BA03)."
+ },
+ "ibuprofeno": {
+  "codigos": [
+   "M01AE01"
+  ]
+ },
+ "idarucizumab": {
+  "codigos": [
+   "V03AB37"
+  ]
+ },
+ "imipenem-cilastatina": {
+  "codigos": [
+   "J01DH51"
+  ]
+ },
+ "imunoglobulina-anti-d": {
+  "codigos": [
+   "J06BB01"
+  ]
+ },
+ "imunoglobulina-antitetanica": {
+  "codigos": [
+   "J06BB02"
+  ]
+ },
+ "indometacina": {
+  "codigos": [
+   "M01AB01"
+  ]
+ },
+ "insulina-aspartico": {
+  "codigos": [
+   "A10AB05"
+  ],
+  "nota": "A10AB = insulinas de ação rápida; A10AD05 é a pré-mistura com aspártico protamina."
+ },
+ "insulina-humana": {
+  "codigos": [
+   "A10AB01"
+  ],
+  "nota": "A10AB = insulinas de ação rápida (solúvel)."
+ },
+ "insulina-isofanica": {
+  "codigos": [
+   "A10AC01"
+  ],
+  "nota": "A10AC = insulinas de ação intermédia (NPH)."
+ },
+ "insulina-lispro": {
+  "codigos": [
+   "A10AB04"
+  ],
+  "nota": "A10AB = insulinas de ação rápida; A10AC04 e A10AD04 são as formas intermédia e pré-mistura."
+ },
+ "iodopovidona": {
+  "codigos": [
+   "D08AG02",
+   "G01AX11"
+  ],
+  "nota": "D08AG02 = antisséptico cutâneo; G01AX11 = solução vaginal."
+ },
+ "isotretinoina": {
+  "codigos": [
+   "D10BA01"
+  ]
+ },
+ "lactato-de-ringer": {
+  "codigos": [
+   "B05BB01"
+  ],
+  "nota": "A OMS não nomeia o lactato de Ringer; B05BB01 = soluções de eletrólitos."
+ },
+ "levodopa-benserazida": {
+  "codigos": [
+   "N04BA02"
+  ]
+ },
+ "levodopa-carbidopa": {
+  "codigos": [
+   "N04BA02"
+  ]
+ },
+ "levonorgestrel": {
+  "codigos": [
+   "G03AD01"
+  ],
+  "nota": "G03AD = contracetivos de emergência."
+ },
+ "levotiroxina": {
+  "codigos": [
+   "H03AA01"
+  ]
+ },
+ "magnesio-oral": {
+  "codigos": [
+   "A12CC08",
+   "A12CC05",
+   "A12CC01"
+  ],
+  "nota": "Um código por sal: pidolato, aspartato e cloreto."
+ },
+ "manitol": {
+  "codigos": [
+   "B05BC01"
+  ],
+  "nota": "A OMS tem outros códigos para o manitol por outras vias ou usos (A06AD16, B05CX04, R05CB16, V04CX04)."
+ },
+ "metamizol": {
+  "codigos": [
+   "N02BB02"
+  ],
+  "nota": "Na OMS o código está como “metamizole sodium”; a ficha é do sal magnésico."
+ },
+ "metildopa": {
+  "codigos": [
+   "C02AB01"
+  ],
+  "nota": "A OMS distingue metildopa levógira (C02AB01) e racémica (C02AB02); escolhida a levógira, por confirmar no RCM."
+ },
+ "metronidazol": {
+  "codigos": [
+   "J01XD01",
+   "P01AB01"
+  ],
+  "nota": "J01XD01 = antibacteriano (incl. perfusão); P01AB01 = antiprotozoário oral. Formas vaginal e tópica têm fichas próprias."
+ },
+ "naproxeno": {
+  "codigos": [
+   "M01AE02"
+  ]
+ },
+ "nimesulida": {
+  "codigos": [
+   "M01AX17"
+  ]
+ },
+ "nistatina": {
+  "codigos": [
+   "A07AA02"
+  ],
+  "nota": "Suspensão oral: A07AA02. A OMS tem outros códigos para a nistatina tópica (D01AA01) e vaginal (G01AA01)."
+ },
+ "nitrofurantoina": {
+  "codigos": [
+   "J01XE01"
+  ]
+ },
+ "nitroglicerina": {
+  "codigos": [
+   "C01DA02"
+  ]
+ },
+ "omega-3": {
+  "codigos": [
+   "C10AX06"
+  ]
+ },
+ "oxigenio-protoxido-azoto": {
+  "codigos": [
+   "N01AX63"
+  ],
+  "nota": "N01AX63 = protóxido de azoto em associação (inclui a mistura com oxigénio)."
+ },
+ "oximetazolina": {
+  "codigos": [
+   "R01AA05"
+  ]
+ },
+ "pancreatina": {
+  "codigos": [
+   "A09AA02"
+  ],
+  "nota": "A OMS classifica a pancreatina como “multienzymes (lipase, protease etc.)”."
+ },
+ "patiromero": {
+  "codigos": [
+   "V03AE09"
+  ]
+ },
+ "permetrina": {
+  "codigos": [
+   "P03AC04"
+  ]
+ },
+ "piperacilina-tazobactam": {
+  "codigos": [
+   "J01CR05"
+  ]
+ },
+ "plantago-ovata": {
+  "codigos": [
+   "A06AC01"
+  ]
+ },
+ "rocuronio": {
+  "codigos": [
+   "M03AC09"
+  ]
+ },
+ "sais-de-rehidratacao-oral": {
+  "codigos": [
+   "A07CA"
+  ],
+  "nomes": [
+   "Oral rehydration salt formulations"
+  ],
+  "nota": "A OMS não dá código de 5.º nível: fica no grupo A07CA."
+ },
+ "salbutamol": {
+  "codigos": [
+   "R03AC02"
+  ],
+  "nota": "Inalação/nebulização: R03AC02 (a forma oral é R03CC02)."
+ },
+ "terbinafina": {
+  "codigos": [
+   "D01BA02",
+   "D01AE15"
+  ],
+  "nota": "D01BA02 = uso sistémico (comprimidos); D01AE15 = uso tópico (creme)."
+ },
+ "tiamina": {
+  "codigos": [
+   "A11DA01"
+  ]
+ },
+ "ureia-13c": {
+  "codigos": [
+   "V04CX05"
+  ]
+ },
+ "vacina-colera": {
+  "codigos": [
+   "J07AE01"
+  ],
+  "nota": "Vacina oral inativada de células inteiras (J07AE01); a viva atenuada é J07AE02."
+ },
+ "vacina-encefalite-carraca": {
+  "codigos": [
+   "J07BA01"
+  ]
+ },
+ "vacina-encefalite-japonesa": {
+  "codigos": [
+   "J07BA02"
+  ]
+ },
+ "vacina-febre-amarela": {
+  "codigos": [
+   "J07BL01"
+  ]
+ },
+ "vacina-febre-tifoide": {
+  "codigos": [
+   "J07AP03",
+   "J07AP01"
+  ],
+  "nota": "J07AP03 = injetável (polissacárido Vi); J07AP01 = oral, viva atenuada."
+ },
+ "vacina-gripe": {
+  "codigos": [
+   "J07BB02",
+   "J07BB01",
+   "J07BB03"
+  ],
+  "nota": "Códigos por tipo de vacina (inativada fracionada/subunitária, inativada de vírus inteiro, viva atenuada); confirmar a vacina em uso."
+ },
+ "vacina-hepatite-a": {
+  "codigos": [
+   "J07BC02"
+  ]
+ },
+ "vacina-hepatite-b": {
+  "codigos": [
+   "J07BC01"
+  ]
+ },
+ "vacina-herpes-zoster": {
+  "codigos": [
+   "J07BK03"
+  ],
+  "nota": "Vacina recombinante (antigénio purificado); a viva atenuada é J07BK02."
+ },
+ "vacina-meningococica-acwy": {
+  "codigos": [
+   "J07AH08"
+  ]
+ },
+ "vacina-pneumococica": {
+  "codigos": [
+   "J07AL02"
+  ]
+ },
+ "vacina-raiva": {
+  "codigos": [
+   "J07BG01"
+  ]
+ },
+ "vacina-td": {
+  "codigos": [
+   "J07AM51"
+  ]
+ },
+ "vacina-vsr": {
+  "codigos": [
+   "J07BX05"
+  ]
+ }
+}

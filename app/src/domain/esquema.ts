@@ -7,10 +7,11 @@
  * - Todas as fichas convertidas ficam com estado "nao-validada"; só um revisor humano muda isso (tarefa 2.4).
  * - Gravidade das interações: 3 → grave, 2 → moderada, 1 → ligeira (mapeamento validado pelo RG em 2026-12-10).
  *   A escala original (1–3) também é guardada em escalaV1.
- * - ATC e monitorização ficam null até haver fonte oficial (tarefa 2.3: índice ATC da OMS cruzado com a EMA, escolha do RG).
+ * - ATC (tarefa 2.3, D16): vem de atc.json (índice ATC/DDD da OMS, cruzado com a EMA), com fonte e data, sempre "nao-validada";
+ *   sem entrada ou sem código confirmado → null. Monitorização fica null até haver fonte.
  * - paraV1(paraV2(f)) devolve a ficha original (teste de ida e volta em todas as fichas).
  */
-import type { FichaV1, Gravidade, InteracaoV1 } from "../types/medicamento";
+import type { DadosAtc, FichaV1, Gravidade, InteracaoV1 } from "../types/medicamento";
 
 export const VERSAO_ESQUEMA = 2;
 
@@ -90,8 +91,15 @@ const campo = (s: string | undefined): Campo => ({ valor: vazio(s) ? null : s, p
 const lista = (s: string | undefined, sep: RegExp): string[] =>
   vazio(s) ? [] : s.split(sep).map((x) => x.trim()).filter(Boolean);
 
-/** Converte uma ficha v1 para o esquema v2. Não altera nenhum texto. */
-export function paraV2(f: FichaV1): Medicamento {
+function campoAtc(id: string, dados?: DadosAtc | null): Campo<string[]> {
+  const e = dados?.fichas[id];
+  if (!dados || !e || !e.codigos.length) return { valor: null, proveniencia: "nao-validada" };
+  const { titulo, url, obtidoEm, atualizadoEm } = dados.fonte;
+  return { valor: [...e.codigos], proveniencia: "nao-validada", fonte: { titulo, url, obtidoEm, ...(atualizadoEm ? { identificador: `atualizado em ${atualizadoEm}` } : {}) } };
+}
+
+/** Converte uma ficha v1 para o esquema v2. Não altera nenhum texto. `atc` = conteúdo de atc.json (opcional). */
+export function paraV2(f: FichaV1, atc?: DadosAtc | null): Medicamento {
   const vias = lista(f.vias, /,/);
   return {
     esquema: VERSAO_ESQUEMA,
@@ -104,7 +112,7 @@ export function paraV2(f: FichaV1): Medicamento {
     grupo: f.grupo,
     subgrupo: { codigo: vazio(f.cod) ? null : f.cod, nome: vazio(f.sub) ? null : f.sub },
     marcas: campo(f.marcas),
-    atc: { valor: null, proveniencia: "nao-validada" },
+    atc: campoAtc(f.id, atc),
     apresentacoes: campo(f.apres),
     vias: { valor: vias.length ? vias : null, proveniencia: "nao-validada" },
     indicacoes: campo(f.ind),
