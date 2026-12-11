@@ -102,6 +102,19 @@ test("v2: verificador de interações", async ({ page }) => {
   for (const n of ["Sinvastatina", "Gemfibrozil"]) { await page.fill("#int-in", n); await page.press("#int-in", "Enter"); }
   await expect(page.getByTestId("resultado-int")).toContainText("Sinvastatina + Gemfibrozil");
   await expect(page.getByTestId("resultado-int")).toContainText("Ausência de alerta não garante ausência de interação");
+  // 3.1: modelo com gravidade, consequência, mecanismo, recomendação e fonte
+  const r = page.getByTestId("resultado-int");
+  await expect(r.locator('[data-gravidade="grave"]').first()).toContainText("Grave");
+  await expect(r.locator('[data-gravidade="grave"]').first()).toContainText("Mecanismo");
+  await expect(r).toContainText("Informação não disponível ou não validada.");
+  await expect(r).toContainText("Ficha de Sinvastatina (não validada contra o RCM)");
+  await expect(page.getByTestId("duplicacoes")).toContainText("Sem duplicações");
+});
+
+test("v2: duplicação terapêutica (3.2)", async ({ page }) => {
+  await abrir(page, { rota: "#/interacoes" });
+  for (const n of ["Ibuprofeno", "Naproxeno"]) { await page.fill("#int-in", n); await page.press("#int-in", "Enter"); }
+  await expect(page.getByTestId("duplicacoes")).toContainText("Ibuprofeno + Naproxeno: mesmo subgrupo químico ATC (M01AE); mesma classe (aine)");
 });
 
 test("v2: os 12 temas e a escolha partilhada com a v1", async ({ page }) => {

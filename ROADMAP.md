@@ -14,7 +14,7 @@ Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a
 | Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | 🔄 alterações locais registadas (v2); edição base pelo git/CHANGELOG; autor e versão por ficha na Fase 2 |
-| Verificador de interações validado | Casos de referência aprovados pelo RG passam | ⏳ Fase 3 |
+| Verificador de interações validado | Casos de referência aprovados pelo RG passam | 🔄 20 casos propostos e a passar; ⛔ aprovação do RG |
 | Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas, aprovados pelo RG em 2026-12-11) |
 | Módulos institucionais respeitam permissões | Testes de autorização no backend | ⏳ Fases 5–6 |
 | Testes automatizados essenciais passam | CI verde no `main` | ✅ |
@@ -65,11 +65,11 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
-| 3.1 | Modelo de interação com mecanismo, consequência, recomendação, fonte e data | ⏳ | Campos em falta mostram "não disponível ou não validada" |
-| 3.2 | Duplicações terapêuticas (mesmo subgrupo/classe) | ⏳ | Regra determinística testada |
+| 3.1 | Modelo de interação com mecanismo, consequência, recomendação, fonte e data | ✅ modelo e interface (`app/src/domain/verificador.ts`); mecanismo e recomendação vazios até haver fonte | Campos em falta mostram "não disponível ou não validada" |
+| 3.2 | Duplicações terapêuticas (mesmo subgrupo/classe) | ✅ regra (ATC 5.º/4.º nível, lista fechada de classes) · ⛔ RG confirmar a lista de classes | Regra determinística testada |
 | 3.3 | Associações contraindicadas e situações a monitorizar | ⛔ validação clínica | Só a partir de dados documentados |
-| 3.4 | Classificação grave/moderada/ligeira/não determinada | ⛔ validação do mapeamento | — |
-| 3.5 | Casos de referência validados por profissionais de saúde | ⛔ RG | Lista revista pelo RG |
+| 3.4 | Classificação grave/moderada/ligeira/não determinada | ✅ mapeamento (D15) aplicado no verificador e na monografia · ⛔ 465 pares com gravidade diferente nos dois sentidos para harmonizar | — |
+| 3.5 | Casos de referência validados por profissionais de saúde | 🔄 20 casos propostos e fixados em teste (`docs/revisoes/interacoes-2026-12-11.md`) · ⛔ aprovação do RG | Lista revista pelo RG |
 
 ## Fase 4 — Calculadoras e comparador
 

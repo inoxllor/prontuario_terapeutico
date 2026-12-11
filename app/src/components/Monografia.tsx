@@ -4,7 +4,8 @@ import { Posologia } from "./Posologia";
 import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 
-const GRAV = { 3: "Evitar", 2: "Ajustar / vigiar", 1: "Menor" } as const;
+/** Gravidade 3/2/1 → grave/moderada/ligeira (mapeamento validado pelo RG, D15). */
+const GRAV = { 3: "Grave", 2: "Moderada", 1: "Ligeira" } as const;
 
 /** Texto clínico ou o aviso obrigatório quando não há informação. */
 function Texto({ v }: { v?: string }) {
