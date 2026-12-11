@@ -6,11 +6,11 @@
 "cod": "1.1.1.1",
 "marcas": "Lentocilin S",
 "apres": "pó e veículo p/ susp. inj. 1,2 MUI e 2,4 MUI",
-"ind": "Sífilis; faringite estreptocócica; profilaxia da febre reumática.",
-"ea": "Dor no local de injeção, reações de hipersensibilidade incluindo anafilaxia; reação de Jarisch-Herxheimer no tratamento da sífilis.",
-"ci": "Hipersensibilidade às penicilinas. Nunca administrar por via IV.",
-"prec": "Injeção IM profunda, lenta. Vigiar 30 min após a administração.",
-"intx": "A probenecida aumenta as concentrações de penicilina.",
+"ind": "Faringite/amigdalite estreptocócica; sífilis primária, secundária e latente (exceto neurossífilis); erisipela; bouba (pian) e pinta. Profilaxia da febre reumática, da glomerulonefrite pós-estreptocócica e da erisipela.",
+"ea": "Dor ou infiltração no local de injeção, candidíase, náuseas, diarreia, exantema e prurido; reação de Jarisch-Herxheimer na sífilis; hipersensibilidade incluindo anafilaxia e doença do soro; reações cutâneas graves (SJS, NET, DRESS, PEGA); encefalopatia/convulsões com doses altas; nefrite intersticial; discrasias sanguíneas (raras). Injeção intravascular acidental: síndrome de Hoigné.",
+"ci": "Hipersensibilidade às penicilinas ou a qualquer excipiente (lecitina de soja: alergia a amendoim ou soja). Nunca administrar por via IV. Evitar se reação alérgica imediata prévia a cefalosporinas.",
+"prec": "Apenas IM profunda, lenta, longe de vasos e nervos; não usar em tecidos com perfusão reduzida (risco de lesão vascular/neurológica). Vigiar ≥30 min após a administração. Reação de Jarisch-Herxheimer na sífilis. Tratamento >5 dias: hemograma e função renal. Se não se puder excluir atingimento neurológico (sífilis congénita, neurossífilis), usar penicilina com maior nível no LCR.",
+"intx": "Probenecida e AINE (indometacina, salicilatos em dose alta): ↑ níveis de penicilina. Metotrexato: ↓ excreção, evitar ou monitorizar níveis. Anticoagulantes orais: ↑ efeito e risco hemorrágico. Alopurinol: ↑ exantema. Digoxina: risco de bradicardia. Bacteriostáticos (tetraciclinas, cloranfenicol): possível antagonismo.",
 "int": [
 [
 "metotrexato",
@@ -18,12 +18,15 @@
 2
 ]
 ],
-"pos": "Sífilis primária, secundária ou latente precoce: 2,4 MUI IM dose única.\nSífilis latente tardia: 2,4 MUI IM semanal, 3 semanas.\nFaringite: 1,2 MUI IM dose única.\nProfilaxia da febre reumática: 1,2 MUI IM cada 3–4 semanas.",
+"pos": "Faringite/amigdalite: 1,2 MUI IM dose única.\nSífilis primária e secundária: 2,4 MUI IM dose única.\nSífilis latente tardia: 2,4 MUI IM 1×/semana, 3 semanas.\nErisipela, bouba ou pinta: 1,2 MUI IM dose única.\nProfilaxia da febre reumática, glomerulonefrite pós-estreptocócica e erisipela: 1,2 MUI IM cada 3–4 semanas.",
 "ir": "Sem ajuste habitual.",
-"ih": "Sem ajuste.",
-"ped": "<27 kg: 600 000 UI IM; ≥27 kg: 1,2 MUI IM.",
-"gr": "Tratamento de eleição da sífilis na gravidez.",
-"tags": "penicilina, betalactamico"
+"ih": "Sem ajuste habitual; na insuficiência hepática e renal muito graves pode haver atraso na degradação e excreção das penicilinas.",
+"ped": "Faringite, erisipela, bouba/pinta e profilaxia: <30 kg 600 000 UI; >30 kg 1,2 MUI (dose única, ou cada 3–4 semanas na profilaxia). Sífilis: 50 000 UI/kg IM dose única (máx. 2,4 MUI); sífilis congénita sem atingimento neurológico: 50 000 UI/kg dose única.",
+"gr": "Usar se benefício superar o risco (RCM); é o tratamento de eleição da sífilis na gravidez (orientações clínicas).",
+"tags": "penicilina, betalactamico",
+"al": "Excretada no leite; possível sensibilização ou alteração da flora intestinal do lactente. Suspender a amamentação se diarreia, candidíase ou exantema; pode retomar 24 h após terminar o tratamento.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/22295/FT_22295.html",
+"fonte": "Ficha técnica Benzetacil (AEMPS/CIMA, Espanha, nreg 22295), de 19-06-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "amoxicilina",
@@ -32,11 +35,11 @@
 "cod": "1.1.1.2",
 "marcas": "Clamoxyl e genéricos",
 "apres": "cáps. 500 mg; comp. 1 g; pó p/ susp. oral",
-"ind": "Infeções respiratórias (otite, sinusite, pneumonia da comunidade), erradicação de H. pylori, profilaxia da endocardite, doença de Lyme.",
-"ea": "Diarreia, náuseas, exantema (frequente na mononucleose infecciosa), reações de hipersensibilidade, colite por C. difficile.",
-"ci": "Hipersensibilidade a beta-lactâmicos.",
-"prec": "Evitar na suspeita de mononucleose infecciosa.",
-"intx": "",
+"ind": "Sinusite bacteriana aguda; otite média aguda; amigdalite/faringite estreptocócica; exacerbações agudas de bronquite crónica; pneumonia da comunidade; cistite aguda; bacteriúria assintomática na gravidez; pielonefrite aguda; febre tifoide e paratifoide; abcessos dentários com celulite; infeção protésica articular; erradicação de H. pylori; doença de Lyme. Profilaxia da endocardite.",
+"ea": "Diarreia e náuseas (frequentes), exantema; vómitos, urticária e prurido (pouco frequentes); colite associada a antibióticos; reações alérgicas graves (anafilaxia, doença do soro, síndrome de Kounis); reações cutâneas graves (SJS, NET, DRESS, PEGA); convulsões; cristalúria; nefrite intersticial; hepatite e icterícia colestática; discrasias sanguíneas; reação de Jarisch-Herxheimer (Lyme).",
+"ci": "Hipersensibilidade às penicilinas ou a qualquer excipiente; antecedentes de reação de hipersensibilidade imediata grave (ex. anafilaxia) a outro beta-lactâmico.",
+"prec": "Evitar na suspeita de mononucleose infecciosa. Convulsões possíveis na IR, doses altas ou predisposição. Cristalúria com doses altas: manter hidratação/diurese. PEGA: suspender e não reintroduzir. Reação de Jarisch-Herxheimer na doença de Lyme. Tratamento prolongado: avaliar função renal, hepática e hematológica. Anticoagulantes orais: monitorizar INR.",
+"intx": "Probenecida: uso concomitante não recomendado (↑ níveis de amoxicilina). Alopurinol: ↑ reações cutâneas alérgicas. Tetraciclinas e outros bacteriostáticos: possível antagonismo. Anticoagulantes orais (acenocumarol, varfarina): ↑ INR, monitorizar. Metotrexato: ↓ excreção, ↑ toxicidade.",
 "int": [
 [
 "alopurinol",
@@ -54,12 +57,15 @@
 1
 ]
 ],
-"pos": "500 mg–1 g 8/8 h.\nPneumonia da comunidade: 1 g 8/8 h.\nH. pylori: 1 g 12/12 h (em associação).\nProfilaxia da endocardite: 2 g dose única 30–60 min antes do procedimento.",
-"ir": "ClCr 10–30: máximo 500 mg 12/12 h; <10: máximo 500 mg 24/24 h.",
-"ih": "Sem ajuste.",
-"ped": "40–90 mg/kg/dia em 2–3 tomas (otite média aguda: 80–90 mg/kg/dia).",
+"pos": "Infeções ORL, respiratórias, urinárias e outras (adultos e ≥40 kg): 250–500 mg 8/8 h ou 750 mg–1 g 12/12 h; graves: 750 mg–1 g 8/8 h.\nPneumonia da comunidade, amigdalite/faringite, exacerbação de bronquite crónica: 500 mg–1 g 8/8 h.\nCistite aguda: 3 g 12/12 h, 1 dia (alternativa).\nFebre tifoide/paratifoide: 500 mg–2 g 8/8 h.\nInfeção protésica articular: 500 mg–1 g 8/8 h.\nH. pylori: 750 mg–1 g 12/12 h, 7 dias (com IBP e outro antibiótico).\nDoença de Lyme: precoce 500 mg–1 g 8/8 h (máx. 4 g/dia), 14 dias (10–21); tardia 500 mg–2 g 8/8 h (máx. 6 g/dia), 10–30 dias.\nProfilaxia da endocardite: 2 g dose única, 30–60 min antes do procedimento.",
+"ir": "ClCr 10–30: máximo 500 mg 12/12 h; <10: máximo 500 mg/dia. Hemodiálise: 500 mg/24 h, com dose adicional de 500 mg antes e outra após cada sessão. Diálise peritoneal: máx. 500 mg/dia.",
+"ih": "Dosear com precaução e monitorizar regularmente a função hepática.",
+"ped": "<40 kg: 20–90 mg/kg/dia em doses divididas (amigdalite/faringite: 40–90); 2 tomas/dia só nas doses do limite superior. Febre tifoide: 100 mg/kg/dia em 3 tomas. Lyme: precoce 25–50 mg/kg/dia em 3 tomas, 10–21 dias; tardia 100 mg/kg/dia em 3 tomas, 10–30 dias. Profilaxia da endocardite: 50 mg/kg dose única. ≥40 kg: dose de adulto. [a ficha atual refere ‘otite 80–90 mg/kg/dia’, que não consta na FT: a confirmar]",
 "gr": "Pode ser usada.",
-"tags": "penicilina, betalactamico"
+"tags": "penicilina, betalactamico",
+"al": "Excretada no leite em pequenas quantidades (risco de sensibilização, diarreia e candidíase no lactente); usar só após avaliação benefício-risco.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/50239/FT_50239.html",
+"fonte": "Ficha técnica Clamoxyl 500 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 50239), de 06-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "ampicilina",
@@ -130,11 +136,11 @@
 "cod": "1.1.5",
 "marcas": "Tazocin e genéricos",
 "apres": "pó p/ sol. perfusão 4 g/0,5 g",
-"ind": "Pneumonia nosocomial, infeções intra-abdominais, urinárias, pele e tecidos moles complicadas; neutropenia febril.",
-"ea": "Diarreia, colite por C. difficile, trombocitopenia, hipocaliemia, nefrite intersticial; ↑ lesão renal aguda associada à vancomicina.",
-"ci": "Hipersensibilidade a beta-lactâmicos.",
+"ind": "Adultos e adolescentes: pneumonia grave (incl. nosocomial e associada a ventilação); ITU complicadas (incl. pielonefrite); infeções intra-abdominais complicadas; pele e tecidos moles complicadas (incl. pé diabético); bacteriemia associada; neutropenia febril. Crianças 2–12 anos: infeções intra-abdominais complicadas e neutropenia febril. Não recomendado em bacteriemia por E. coli/K. pneumoniae ESBL não sensíveis a ceftriaxona.",
+"ea": "Diarreia (muito frequente); náuseas, vómitos, exantema, prurido, cefaleia, insónia, candidíase; hipocaliemia; trombocitopenia, anemia, leucopenia; colite pseudomembranosa; reações de hipersensibilidade (incl. anafilaxia e síndrome de Kounis); reações cutâneas graves (SJS, NET, DRESS, PEGA); convulsões/encefalopatia; insuficiência renal/nefrite; ↑ transaminases.",
+"ci": "Hipersensibilidade a penicilinas ou a qualquer excipiente; antecedentes de reações alérgicas agudas graves a outro beta-lactâmico (cefalosporinas, monobactâmicos, carbapenemes).",
 "prec": "Perfusão prolongada (4 h) é uma opção em infeções graves.",
-"intx": "Não misturar com aminoglicosídeos na mesma solução (inativação).",
+"intx": "Relaxantes musculares não despolarizantes (vecurónio): prolongam o bloqueio neuromuscular. Anticoagulantes (heparina, orais): vigiar coagulação. Metotrexato: ↓ eliminação, monitorizar níveis. Probenecida: ↑ semivida. Aminoglicosídeos: inativação na IR grave; não misturar. Vancomicina: ↑ lesão renal aguda.",
 "int": [
 [
 "vancomicina",
@@ -147,12 +153,15 @@
 2
 ]
 ],
-"pos": "4,5 g IV 8/8 h; infeções graves ou neutropenia febril: 4,5 g 6/6 h.",
+"pos": "4 g/0,5 g (4,5 g) IV 8/8 h, em perfusão de 30 min.\nPneumonia grave/nosocomial e neutropenia febril: 4 g/0,5 g 6/6 h (também em outras infeções particularmente graves).\nDuração habitual: 5–14 dias.",
 "ir": "ClCr 20–40: 4,5 g 8/8 h; <20: 4,5 g 12/12 h. Hemodiálise: 4,5 g 12/12 h + 2,25 g após cada sessão.",
 "ih": "Sem ajuste.",
-"ped": "2–12 anos: 100/12,5 mg/kg 8/8 h (máximo 4 g/0,5 g por dose).",
-"gr": "Usar se necessário.",
-"tags": "penicilina, betalactamico"
+"ped": "2–12 anos: infeções intra-abdominais complicadas 100/12,5 mg/kg 8/8 h; neutropenia febril 80/10 mg/kg 6/6 h (máx. 4 g/0,5 g por dose). IR (ClCr ≤50; símbolo ilegível no HTML, a confirmar): 70/8,75 mg/kg 8/8 h. <2 anos: segurança e eficácia não estabelecidas.",
+"gr": "Atravessa a placenta; toxicidade reprodutiva em animais sem teratogenicidade. Usar só se claramente indicado (benefício > risco).",
+"tags": "penicilina, betalactamico",
+"al": "Piperacilina excretada no leite em baixas concentrações; tazobactam não estudado. Tratar só se o benefício superar o risco.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/71601/FT_71601.html",
+"fonte": "Ficha técnica Piperacilina/Tazobactam Kabi 4 g/0,5 g (AEMPS/CIMA, Espanha, nreg 71601), de 14-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "cefadroxil",
@@ -162,17 +171,20 @@
 "marcas": "genéricos",
 "apres": "cáps. 500 mg; comp. 1 g; pó p/ susp. oral",
 "ind": "Faringoamigdalite, infeções da pele e tecidos moles, ITU.",
-"ea": "Diarreia, náuseas, exantema, hipersensibilidade.",
-"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"ea": "Náuseas, vómitos, diarreia, dispepsia, dor abdominal, prurido, exantema, urticária (frequentes); candidiose; eosinofilia, neutropenia, trombocitopenia (raras, uso prolongado); anemia hemolítica imune; colite pseudomembranosa; colestase/↑ transaminases; nefrite intersticial; SJS e eritema multiforme; doença do soro; anafilaxia.",
+"ci": "Hipersensibilidade a cefalosporinas ou excipientes; antecedentes de reações graves a penicilinas ou a outro beta-lactâmico. Cápsulas de 500 mg: crianças ≥6 anos <40 kg com insuficiência renal ou em hemodiálise.",
 "prec": "",
-"intx": "Sem interações clinicamente relevantes descritas.",
+"intx": "Evitar bacteriostáticos (tetraciclina, eritromicina, sulfonamidas, cloranfenicol): antagonismo. Evitar com aminoglicosídeos, polimixina B, colistina ou diuréticos de ansa em dose alta (↑ nefrotoxicidade). Anticoagulantes/antiagregantes: controlar coagulação. Probenecida: ↑ níveis. Colestiramina: ↓ biodisponibilidade.",
 "int": [],
-"pos": "500 mg–1 g 12/12 h; faringite: 1 g/dia, 10 dias.",
-"ir": "ClCr 25–50: 500 mg 12/12 h; 10–25: 500 mg 24/24 h; <10: 500 mg 36/36 h.",
+"pos": "Faringoamigdalite: 1 g 1×/dia, 10 dias.\nITU não complicada: 1 g 12/12 h.\nInfeções não complicadas da pele e tecidos moles: 1 g 12/12 h.",
+"ir": "ClCr 25–50: 1 g dose inicial, depois 500 mg–1 g 12/12 h; 10–24: 1 g inicial, depois 500 mg–1 g 24/24 h; <10: 1 g inicial, depois 500 mg–1 g 36/36 h. Hemodiálise: dose adicional de 500 mg–1 g no fim da sessão.",
 "ih": "Sem ajuste.",
-"ped": "30 mg/kg/dia em 2 tomas.",
-"gr": "Pode ser usado.",
-"tags": "betalactamico, cefalosporina"
+"ped": "≥6 anos e <40 kg: 30 mg/kg/dia em 2 tomas (máx. 2 g/dia). Cápsulas de 500 mg não permitem dose adequada nem são recomendadas <6 anos (usar suspensão oral); contraindicadas se IR ou hemodiálise nesta faixa.",
+"gr": "Sem evidência de teratogenicidade em animais; a segurança na gravidez não está estabelecida: usar só se necessário e com vigilância.",
+"tags": "betalactamico, cefalosporina",
+"al": "Excretado no leite em baixas concentrações: possível sensibilização, diarreia ou candidíase no lactente; vigiar.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/55730/FT_55730.html",
+"fonte": "Ficha técnica Duracef 500 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 55730), de 22-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "cefuroxima",
@@ -181,11 +193,11 @@
 "cod": "1.1.2.2",
 "marcas": "Zinnat e genéricos",
 "apres": "comp. 250 e 500 mg (axetil); pó p/ sol. inj. 750 mg e 1,5 g",
-"ind": "Infeções respiratórias, ITU, pele e tecidos moles, doença de Lyme; profilaxia cirúrgica (IV).",
+"ind": "Oral: amigdalite/faringite estreptocócica, sinusite bacteriana aguda, otite média aguda, exacerbação aguda de DPOC, cistite, pielonefrite, infeções não complicadas da pele e tecidos moles, doença de Lyme precoce (≥3 meses). IV/IM: pneumonia da comunidade, exacerbação de bronquite crónica, ITU complicadas, celulite/erisipela/feridas infetadas, infeções intra-abdominais; profilaxia cirúrgica (gastrintestinal, ortopédica, cardiovascular, ginecológica).",
 "ea": "Diarreia, náuseas, cefaleias, eosinofilia, colite por C. difficile.",
 "ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
 "prec": "Oral: tomar com refeições (↑ absorção).",
-"intx": "",
+"intx": "Probenecida: não recomendada (↑ níveis). Anticoagulantes orais: ↑ INR. Fármacos que reduzem a acidez gástrica: ↓ biodisponibilidade da forma oral. Doses altas IV com diuréticos de ansa ou nefrotóxicos (aminoglicosídeos): vigiar a função renal. Pode ↓ eficácia dos contracetivos orais combinados.",
 "int": [
 [
 "ibp",
@@ -193,12 +205,15 @@
 1
 ]
 ],
-"pos": "Oral: 250–500 mg 12/12 h; Lyme 500 mg 12/12 h, 14–21 dias.\nIV: 750 mg–1,5 g 8/8 h.",
-"ir": "IV: ClCr 10–20: 750 mg 12/12 h; <10: 750 mg 24/24 h.",
+"pos": "Oral: 250 mg 12/12 h (faringite, sinusite, cistite, pielonefrite, pele); 500 mg 12/12 h (otite média aguda, DPOC); Lyme 500 mg 12/12 h, 14 dias (10–21).\nIV/IM: pneumonia da comunidade e bronquite: 750 mg 8/8 h; ITU complicada, tecidos moles e intra-abdominais: 1,5 g 8/8 h; infeções graves: 750 mg 6/6 h ou 1,5 g 8/8 h.\nProfilaxia cirúrgica: 1,5 g na indução (cirurgia cardiovascular/esofágica: seguida de 750 mg IM 8/8 h durante 24 h).",
+"ir": "Oral — ClCr ≥30: sem ajuste; 10–29: dose habitual 24/24 h; <10: dose habitual 48/48 h; hemodiálise: dose no fim de cada sessão. IV — ClCr >20: sem ajuste; 10–20: 750 mg 12/12 h; <10: 750 mg 24/24 h; hemodiálise: +750 mg após cada sessão.",
 "ih": "Sem ajuste.",
-"ped": "Oral: 10–15 mg/kg 12/12 h; IV: 30–100 mg/kg/dia em 3–4 tomas.",
-"gr": "Pode ser usada.",
-"tags": "betalactamico, cefalosporina"
+"ped": "Oral (≥3 meses, <40 kg): 10–15 mg/kg 12/12 h, máx. 250 mg por toma; sem experiência <3 meses; comprimidos e suspensão não são bioequivalentes. IV: >3 semanas: 30–100 mg/kg/dia em 3–4 tomas (60 mg/kg/dia na maioria); recém-nascidos (até 3 semanas): 30–100 mg/kg/dia em 2–3 tomas.",
+"gr": "Dados limitados, sem toxicidade reprodutiva em animais; usar só se o benefício compensar o risco. Atravessa a placenta.",
+"tags": "betalactamico, cefalosporina",
+"al": "Excretada no leite em pequenas quantidades; sem reações esperadas a doses terapêuticas, mas possível diarreia/candidíase e sensibilização; ponderar benefício/risco.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/58309/FT_58309.html",
+"fonte": "Ficha técnica Zinnat 500 mg comprimidos (nreg 58309, 15-10-2026) e Cefuroxima Normon 750 mg (nreg 62908, 14-07-2023; urlHtml https://cima.aemps.es/cima/dochtml/ft/62908/FT_62908.html) (AEMPS/CIMA, Espanha, nreg 58309), de 15-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "cefixima",
@@ -207,11 +222,11 @@
 "cod": "1.1.2.3",
 "marcas": "genéricos",
 "apres": "cáps. 400 mg; pó p/ susp. oral",
-"ind": "ITU, otite média, faringite, bronquite; alternativa na gonorreia não complicada.",
-"ea": "Diarreia (frequente), dor abdominal, cefaleias.",
-"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"ind": "Sinusite aguda; faringite/amigdalite; otite média; bronquite aguda e exacerbação de bronquite crónica; pneumonia; ITU não complicada (incl. pielonefrite aguda não complicada). [Gonorreia não consta na FT espanhola: confirmar no RCM PT antes de manter]",
+"ea": "Diarreia, fezes moles (frequentes); dor abdominal, náuseas, vómitos, cefaleia, exantema, urticária; ↑ reversível de enzimas hepáticas; eosinofilia; colite associada a antibióticos; reações cutâneas graves (NET, SJS, DRESS); anemia hemolítica, pancitopenia; hepatite; nefrite intersticial; encefalopatia.",
+"ci": "Hipersensibilidade a cefixima, outras cefalosporinas, cefamicinas ou excipientes. Precaução (não contraindicação formal) em anafilaxia prévia a penicilinas.",
 "prec": "",
-"intx": "",
+"intx": "Aminoglicosídeos, colistina, polimixina, cloranfenicol, diuréticos potentes (furosemida, ácido etacrínico): ↑ risco de lesão renal. Nifedipina: ↑ biodisponibilidade (sem ajuste). Cumarínicos: ↑ tempo de protrombina, monitorizar. Falsos positivos de cetonas/glicose urinárias (métodos redutores) e de Coombs.",
 "int": [
 [
 "varfarina",
@@ -220,11 +235,14 @@
 ]
 ],
 "pos": "400 mg/dia em 1 toma (ou 200 mg 12/12 h).\nGonorreia (alternativa à ceftriaxona): 400–800 mg dose única.",
-"ir": "ClCr <20: 200 mg/dia.",
+"ir": "ClCr <20: reduzir para metade (200 mg/dia). Hemodiálise: máx. 200 mg/dia.",
 "ih": "Sem ajuste.",
-"ped": "≥6 meses: 8 mg/kg/dia em 1–2 tomas.",
-"gr": "Pode ser usada.",
-"tags": "betalactamico, cefalosporina"
+"ped": "6 meses–12 anos: 8 mg/kg/dia em 1 toma ou 4 mg/kg 12/12 h (máx. 12 mg/kg/dia); usar suspensão (cápsulas pouco adequadas). Não recomendado <6 meses.",
+"gr": "Dados clínicos insuficientes; sem efeitos nocivos em animais. Usar só após avaliação cuidadosa benefício-risco, sobretudo no 1.º trimestre.",
+"tags": "betalactamico, cefalosporina",
+"al": "Não se sabe se é excretada no leite; não recomendada, salvo se o benefício superar o risco.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/60469/FT_60469.html",
+"fonte": "Ficha técnica Denvar 400 mg cápsulas (nreg 60469, 13-05-2026; suspensão nreg 59733, 13-05-2026) (AEMPS/CIMA, Espanha, nreg 60469), de 13-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "ceftriaxona",
@@ -233,11 +251,11 @@
 "cod": "1.1.2.3",
 "marcas": "Rocephin e genéricos",
 "apres": "pó p/ sol. inj. IM/IV 500 mg, 1 g e 2 g",
-"ind": "Pneumonia, meningite, infeções intra-abdominais (com metronidazol), pielonefrite, gonorreia, doença de Lyme disseminada; profilaxia da PBE na HDA do cirrótico.",
+"ind": "Meningite bacteriana; pneumonia da comunidade e nosocomial; otite média aguda; infeções intra-abdominais; ITU complicadas (incl. pielonefrite); infeções osteoarticulares; pele e tecidos moles complicadas; gonorreia; sífilis; endocardite bacteriana; exacerbação de DPOC; doença de Lyme disseminada (estádios II e III); neutropenia febril; bacteriemia associada; profilaxia cirúrgica pré-operatória.",
 "ea": "Diarreia, colite por C. difficile, pseudolitíase biliar, eosinofilia, ↑ transaminases; anemia hemolítica imune rara.",
-"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas. Recém-nascidos com hiperbilirrubinemia ou a receber cálcio IV.",
-"prec": "Não misturar nem administrar em simultâneo na mesma linha com soluções com cálcio.",
-"intx": "",
+"ci": "Hipersensibilidade a cefalosporinas; hipersensibilidade grave prévia (ex. anafilaxia) a outro beta-lactâmico. Recém-nascidos prematuros até 41 semanas de idade pós-menstrual; recém-nascidos de termo (≤28 dias) com hiperbilirrubinemia, icterícia, hipoalbuminemia ou acidose, ou que necessitem de cálcio IV. Soluções com lidocaína nunca por via IV.",
+"prec": "Não usar diluentes com cálcio (Ringer, Hartmann) nem administrar em simultâneo com soluções com cálcio na mesma linha; fora do período neonatal é permitida administração sequencial se a linha for lavada entre perfusões. Lidocaína como solvente só para via IM.",
+"intx": "Cálcio IV: precipitação (ver prec). Anticoagulantes orais: ↑ efeito anti-vitamina K, monitorizar INR. Aminoglicosídeos: vigiar níveis e função renal. Cloranfenicol: antagonismo in vitro. Probenecida: não reduz a eliminação. Coombs e galactosemia falsos positivos; glicosúria por métodos enzimáticos.",
 "int": [
 [
 "calcio-iv",
@@ -250,12 +268,15 @@
 1
 ]
 ],
-"pos": "1–2 g IV ou IM 24/24 h.\nMeningite: 2 g 12/12 h.\nGonorreia: 1 g IM dose única.\nProfilaxia da PBE na HDA: 1 g/dia.",
-"ir": "Sem ajuste; máximo 2 g/dia se insuficiência renal e hepática graves.",
-"ih": "Sem ajuste isolado.",
-"ped": "50–80 mg/kg/dia; meningite 100 mg/kg/dia (máximo 4 g).",
-"gr": "Pode ser usada.",
-"tags": "betalactamico, cefalosporina"
+"pos": "Adultos e crianças ≥50 kg: 1–2 g 1×/dia (PAC, DPOC, intra-abdominais, ITU complicada); 2 g/dia (pneumonia nosocomial, pele, osteoarticular); 2–4 g/dia (neutropenia febril, endocardite, meningite). Doses >2 g/dia: considerar 12/12 h.\nOtite média aguda: 1–2 g IM dose única.\nProfilaxia cirúrgica: 2 g dose única pré-operatória.\nGonorreia: 500 mg IM dose única (RCM espanhol; a ficha atual diz 1 g — confirmar no RCM PT e nas orientações nacionais).\nSífilis: 500 mg–1 g/dia; neurossífilis 2 g/dia, 10–14 dias.\nDoença de Lyme disseminada: 2 g/dia, 14–21 dias.",
+"ir": "ClCr ≥10: sem ajuste da dose; <10: não exceder 2 g/dia. Diálise (hemodiálise ou peritoneal): sem dose suplementar. Insuficiência renal e hepática graves em simultâneo: vigilância clínica estreita.",
+"ih": "Sem ajuste na IH ligeira a moderada com função renal normal; sem dados na IH grave (vigilância clínica estreita).",
+"ped": "Neonatos 0–14 dias: 20–50 mg/kg/dia (máx. 50 mg/kg/dia). 15 dias–12 anos (<50 kg): 50–80 mg/kg/dia; pele, osteoarticular, neutropenia: 50–100 mg/kg (máx. 4 g); meningite e endocardite: 80–100 mg/kg (máx. 4 g). ≥50 kg: dose de adulto. IV em neonatos: perfusão de 60 min.",
+"gr": "Atravessa a placenta; dados limitados, sem efeitos nocivos em animais. Usar só se o benefício superar o risco, sobretudo no 1.º trimestre.",
+"tags": "betalactamico, cefalosporina",
+"al": "Excretada no leite em baixas concentrações; sem efeitos esperados a doses terapêuticas, mas possível diarreia, candidíase e sensibilização; decidir entre amamentar e tratar.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/62635/FT_62635.html",
+"fonte": "Ficha técnica Ceftriaxona Normon 1000 mg IV (AEMPS/CIMA, Espanha, nreg 62635), de 13-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "ceftazidima",
@@ -264,11 +285,11 @@
 "cod": "1.1.2.3",
 "marcas": "genéricos (uso hospitalar)",
 "apres": "pó p/ sol. inj. 1 g e 2 g",
-"ind": "Infeções por Pseudomonas aeruginosa; neutropenia febril; pneumonia nosocomial.",
+"ind": "Pneumonia nosocomial; infeções broncopulmonares na fibrose quística; meningite bacteriana; otite média supurativa crónica; otite externa maligna; ITU, pele e tecidos moles e intra-abdominais complicadas; infeções osteoarticulares; peritonite associada a DPCA; bacteriemia associada; neutropenia febril; profilaxia perioperatória na RTU da próstata. Espetro restrito a Gram-negativos aeróbios: associar outros antibacterianos quando necessário.",
 "ea": "Diarreia, flebite, eosinofilia; neurotoxicidade (encefalopatia, convulsões) na insuficiência renal.",
 "ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
 "prec": "",
-"intx": "",
+"intx": "Doses altas com nefrotóxicos: pode alterar a função renal. Cloranfenicol: antagonismo in vitro. Estudos de interação só com probenecida e furosemida.",
 "int": [
 [
 "aminoglicosideo",
@@ -276,12 +297,15 @@
 1
 ]
 ],
-"pos": "1–2 g IV 8/8 h.",
-"ir": "ClCr 31–50: 1 g 12/12 h; 16–30: 1 g 24/24 h; 6–15: 500 mg 24/24 h; <6: 500 mg 48/48 h.",
-"ih": "Sem ajuste.",
-"ped": "100–150 mg/kg/dia em 3 tomas (máximo 6 g).",
-"gr": "Pode ser usada.",
-"tags": "betalactamico, cefalosporina"
+"pos": "Adultos e ≥40 kg: 1–2 g 8/8 h (pneumonia nosocomial, meningite, osteoarticular, pele, intra-abdominais, bacteriemia).\nNeutropenia febril: 2 g 8/8 h.\nFibrose quística broncopulmonar: 100–150 mg/kg/dia 8/8 h (máx. 9 g/dia).\nITU complicada: 1–2 g 8/8 h ou 12/12 h.\nProfilaxia na RTU da próstata: 1 g na indução da anestesia e 1 g ao retirar a algália.\n>80 anos: dose diária habitualmente ≤3 g.",
+"ir": "Dose de carga inicial 1 g. ClCr 31–50: 1 g 12/12 h; 16–30: 1 g 24/24 h; 6–15: 500 mg 24/24 h; <6: 500 mg 48/48 h. Infeções graves: aumentar a dose unitária em 50% ou a frequência. Hemodiálise: repetir a dose de manutenção após cada sessão.",
+"ih": "Sem ajuste na IH ligeira a moderada; sem dados na IH grave (monitorização clínica estreita).",
+"ped": "≥2 meses e <40 kg: 100–150 mg/kg/dia em 3 tomas (máx. 6 g/dia; neutropenia 150 mg/kg/dia). Neonatos e lactentes ≤2 meses: 25–60 mg/kg/dia em 2 tomas (semivida 3–4× a do adulto).",
+"gr": "Dados limitados, sem efeitos nocivos em animais; usar só se o benefício superar o risco.",
+"tags": "betalactamico, cefalosporina",
+"al": "Excretada no leite em pequenas quantidades; sem efeitos previstos no lactente a doses terapêuticas: pode ser usada.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/71574/FT_71574.html",
+"fonte": "Ficha técnica Ceftazidima Kabi 1 g (AEMPS/CIMA, Espanha, nreg 71574), de 20-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "cefepima",
@@ -290,11 +314,11 @@
 "cod": "1.1.2.4",
 "marcas": "genéricos (uso hospitalar)",
 "apres": "pó p/ sol. inj. 1 g e 2 g",
-"ind": "Pneumonia nosocomial, neutropenia febril, infeções por Gram-negativos incluindo Pseudomonas.",
+"ind": "Adultos: bacteriemia associada; pneumonia aguda; ITU complicadas; infeção intra-abdominal incl. peritonite; infeções da vesícula e vias biliares; tratamento empírico de febre com neutropenia. Crianças: bacteriemia associada, pneumonia, ITU complicadas, meningite bacteriana, neutropenia febril. [Ficha Kabi 2017: pneumonia nosocomial, ITU, intra-abdominais complicadas e neutropenia febril]",
 "ea": "Diarreia, exantema; neurotoxicidade (encefalopatia, mioclonias, estado de mal não convulsivo), sobretudo na insuficiência renal.",
-"ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
+"ci": "Hipersensibilidade a cefepima, a qualquer cefalosporina ou a qualquer outro beta-lactâmico (penicilinas, monobactâmicos, carbapenemes).",
 "prec": "Ajustar sempre à função renal.",
-"intx": "",
+"intx": "Bacteriostáticos podem antagonizar os beta-lactâmicos. Nefrotóxicos (aminoglicosídeos, diuréticos potentes): vigiar função renal. Cumarínicos: possível potenciação. Coombs e glicosúria falsos positivos com métodos não enzimáticos. [Os dois primeiros itens vêm da FT Kabi; a Qilu refere ‘no se han realizado estudios’]",
 "int": [
 [
 "aminoglicosideo",
@@ -302,12 +326,15 @@
 1
 ]
 ],
-"pos": "1–2 g IV 12/12 h; neutropenia febril ou Pseudomonas: 2 g 8/8 h.",
-"ir": "ClCr 30–50: 2 g 24/24 h (ou 2 g 12/12 h no esquema de 8/8 h); 11–29: 1–2 g 24/24 h; ≤10: 0,5–1 g 24/24 h.",
+"pos": "Infeções graves (sépsis, pneumonia, ITU complicada, vias biliares): 2 g 12/12 h.\nInfeções muito graves (intra-abdominais incl. peritonite) e neutropenia febril empírica: 2 g 8/8 h.\nDuração habitual 7–10 dias (neutropenia: 7 dias ou até resolução). [A opção ‘1 g 12/12 h’ e ‘Pseudomonas: 2 g 8/8 h’ da ficha atual não constam nestas FT: a confirmar no RCM PT]",
+"ir": "ClCr 30–50: 2 g 24/24 h (grave) ou 2 g 12/12 h (muito grave); 11–29: 1 g 24/24 h (grave) ou 2 g 24/24 h (muito grave); <11: 500 mg 24/24 h (grave) ou 1 g 24/24 h (muito grave). Hemodiálise: 1 g no 1.º dia e 500 mg/dia (neutropenia febril: 1 g/dia), dado após a diálise.",
 "ih": "Sem ajuste.",
-"ped": ">2 meses: 50 mg/kg 8/8 a 12/12 h.",
-"gr": "Usar se necessário.",
-"tags": "betalactamico, cefalosporina"
+"ped": "2 meses–12 anos e <40 kg: 50 mg/kg 12/12 h (infeções graves: 8/8 h; sépsis, meningite, neutropenia febril: 50 mg/kg 8/8 h), máx. 2 g/dose; 1–2 meses: 30 mg/kg 12/12 h ou 8/8 h (Qilu; a FT Kabi refere dados insuficientes <2 meses: a confirmar). >40 kg: dose de adulto.",
+"gr": "Atravessa a placenta; dados insuficientes. Usar só após avaliação cuidadosa benefício-risco, sobretudo no 1.º trimestre.",
+"tags": "betalactamico, cefalosporina",
+"al": "Excretada no leite: usar só após avaliação estrita benefício-risco; se surgir diarreia, candidíase ou exantema no lactente, interromper a amamentação.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/83635/FT_83635.html",
+"fonte": "Ficha técnica Cefepima Qilu 1 g (nreg 83635, 09-12-2024; confrontada com Cefepima Kabi nreg 72750, 24-05-2017) (AEMPS/CIMA, Espanha, nreg 83635), de 09-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "meropenem",
@@ -316,11 +343,11 @@
 "cod": "1.1.4",
 "marcas": "Meronem e genéricos",
 "apres": "pó p/ sol. inj. 500 mg e 1 g",
-"ind": "Infeções graves por Gram-negativos multirresistentes (ESBL), pneumonia nosocomial, intra-abdominais, meningite, neutropenia febril.",
+"ind": "Adultos e crianças >3 meses: pneumonia grave (incl. nosocomial e associada a ventilação); infeções broncopulmonares na fibrose quística; ITU complicadas; intra-abdominais complicadas; infeções intra e pós-parto; pele e tecidos moles complicadas; meningite bacteriana aguda; bacteriemia associada; neutropenia febril. [‘Gram-negativos multirresistentes (ESBL)’ não é indicação da FT: a confirmar]",
 "ea": "Diarreia, cefaleias, ↑ transaminases, trombocitose; convulsões (menos que o imipenem); colite por C. difficile.",
-"ci": "Hipersensibilidade a carbapenemes; anafilaxia a outros beta-lactâmicos.",
+"ci": "Hipersensibilidade a carbapenemes; hipersensibilidade grave (anafilaxia, reação cutânea grave) a outros beta-lactâmicos.",
 "prec": "Perfusão prolongada (3 h) é uma opção.",
-"intx": "",
+"intx": "Valproato/valproato de sódio/valpromida: ↓ 60–100% dos níveis em ~2 dias; evitar. Probenecida: ↑ semivida e níveis de meropenem (precaução). Anticoagulantes orais: ↑ INR, monitorizar.",
 "int": [
 [
 "valproato",
@@ -328,12 +355,15 @@
 3
 ]
 ],
-"pos": "1 g IV 8/8 h; meningite ou fibrose quística: 2 g 8/8 h.",
+"pos": "500 mg ou 1 g IV 8/8 h (pneumonia grave, ITU complicada, intra-abdominais, intra e pós-parto, pele).\nFibrose quística e meningite bacteriana aguda: 2 g 8/8 h.\nNeutropenia febril: 1 g 8/8 h.\nMicrorganismos menos sensíveis ou infeções muito graves: até 2 g 8/8 h.",
 "ir": "ClCr 26–50: 1 g 12/12 h; 10–25: 500 mg 12/12 h; <10: 500 mg 24/24 h.",
 "ih": "Sem ajuste.",
-"ped": "10–20 mg/kg 8/8 h; meningite 40 mg/kg 8/8 h.",
-"gr": "Usar se necessário.",
-"tags": "betalactamico, carbapenem"
+"ped": "3 meses–11 anos (até 50 kg): 10 ou 20 mg/kg 8/8 h; fibrose quística e meningite: 40 mg/kg 8/8 h; neutropenia febril: 20 mg/kg 8/8 h. >50 kg: dose de adulto. <3 meses: segurança/eficácia não estabelecidas (20 mg/kg 8/8 h sugerido por dados limitados).",
+"gr": "Dados insuficientes; como precaução, preferível evitar na gravidez.",
+"tags": "betalactamico, carbapenem",
+"al": "Pequenas quantidades excretadas no leite; não usar na amamentação, salvo se o benefício para a mãe justificar o risco para o lactente.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/72611/FT_72611.html",
+"fonte": "Ficha técnica Meropenem Kabi 1000 mg (AEMPS/CIMA, Espanha, nreg 72611), de 14-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "ertapenem",
@@ -368,11 +398,11 @@
 "cod": "1.1.4",
 "marcas": "Tienam e genéricos",
 "apres": "pó p/ sol. perfusão 500/500 mg",
-"ind": "Infeções graves polimicrobianas e por Gram-negativos multirresistentes.",
+"ind": "Adultos e crianças ≥1 ano: infeções intra-abdominais complicadas; pneumonia grave (incl. nosocomial e associada a ventilação); infeções intra e pós-parto; ITU complicadas; pele e tecidos moles complicadas; neutropenia febril; bacteriemia associada.",
 "ea": "Náuseas (perfusão rápida), diarreia, convulsões (sobretudo com doses altas, insuficiência renal ou doença do SNC).",
-"ci": "Hipersensibilidade a carbapenemes; anafilaxia a outros beta-lactâmicos.",
+"ci": "Hipersensibilidade a carbapenemes ou excipientes; hipersensibilidade grave (anafilaxia, reação cutânea intensa) a outros beta-lactâmicos.",
 "prec": "Preferir meropenem se doença do SNC.",
-"intx": "",
+"intx": "Ganciclovir: convulsões generalizadas, não associar salvo benefício > risco. Valproato: não recomendado (níveis subterapêuticos). Anticoagulantes orais: ↑ INR. Probenecida: ↑ mínimo dos níveis de imipenem.",
 "int": [
 [
 "valproato",
@@ -380,12 +410,15 @@
 3
 ]
 ],
-"pos": "500 mg IV 6/6 h ou 1 g 6/6–8/8 h (máximo 4 g/dia).",
+"pos": "500 mg/500 mg IV 6/6 h ou 1 g/1 g 8/8 h ou 6/6 h (máx. 4 g/dia). Microrganismos menos sensíveis (ex. P. aeruginosa) e infeções muito graves (neutropenia febril): 1 g 6/6 h. Perfusão: ≤500 mg em 20–30 min; >500 mg em 40–60 min.",
 "ir": "Esquema de 2 g/dia: ClCr 60–89: 400 mg 6/6 h; 30–59: 300 mg 6/6 h; 15–29: 200 mg 6/6 h; <15: não usar sem hemodiálise.",
 "ih": "Sem ajuste.",
-"ped": "≥1 ano: 15–25 mg/kg 6/6 h.",
-"gr": "Usar se necessário.",
-"tags": "betalactamico, carbapenem"
+"ped": "≥1 ano: 15/15 ou 25/25 mg/kg 6/6 h (25/25 se P. aeruginosa ou infeção muito grave). <1 ano e crianças com IR (creatinina >2 mg/dl): dados insuficientes.",
+"gr": "Toxicidade reprodutiva em macacas gestantes; risco humano desconhecido. Usar só se o benefício justificar o risco fetal.",
+"tags": "betalactamico, carbapenem",
+"al": "Excretados no leite em pequenas quantidades, com pouca absorção oral; ponderar o benefício da amamentação face ao risco para o lactente.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/71285/FT_71285.html",
+"fonte": "Ficha técnica Imipenem/Cilastatina Kabi 500 mg/500 mg (AEMPS/CIMA, Espanha, nreg 71285), de 27-01-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "gentamicina",
@@ -394,11 +427,11 @@
 "cod": "1.1.7",
 "marcas": "genéricos",
 "apres": "sol. inj. 40 mg/mL e 80 mg/2 mL",
-"ind": "Infeções graves por Gram-negativos (sépsis urinária, pielonefrite), endocardite (sinergia), neutropenia febril.",
+"ind": "Infeções graves por bactérias sensíveis quando antimicrobianos menos tóxicos não são eficazes. Exceto ITU complicadas, usar só em associação com outro antibiótico (sobretudo beta-lactâmico ou ativo em anaeróbios). Usos: ITU complicadas e recorrentes; infeções nosocomiais do trato respiratório inferior (pneumonia grave); intra-abdominais (peritonite); pele e tecidos moles (queimaduras graves); septicemia e bacteriemia; endocardite bacteriana; infeções cirúrgicas. [‘Neutropenia febril’ não consta na FT: a confirmar]",
 "ea": "Nefrotoxicidade, ototoxicidade (vestibular e coclear, irreversível), bloqueio neuromuscular.",
-"ci": "Miastenia gravis.",
-"prec": "Dose única diária. Doseamento sérico (vale indetetável/<1 mg/L). Usar peso ajustado no obeso. Evitar tratamentos >5–7 dias.",
-"intx": "",
+"ci": "Hipersensibilidade à gentamicina, a outros aminoglicosídeos ou a excipientes; miastenia gravis.",
+"prec": "Dose única diária NÃO recomendada em imunodeprimidos (ex. neutropenia), IR grave, ascite, endocardite bacteriana, queimaduras >20% e gravidez. Duração 7–10 dias. Vale (antes da dose seguinte) ≤1 µg/mL em dose única diária (≤2 µg/mL se 2 doses/dia); pico (30–90 min) <12 µg/mL. Obesos: peso ideal + 40% do excesso. Precaução em doenças neuromusculares (ex. Parkinson), surdez prévia e IR avançada.",
+"intx": "Relaxantes musculares e éter: ↑ bloqueio neuromuscular (cloreto de cálcio pode reverter). Metoxiflurano: nefropatia grave. Nefrotóxicos/ototóxicos (anfotericina B, colistina, ciclosporina, cisplatina, vancomicina, outros aminoglicosídeos, algumas cefalosporinas, diuréticos de ansa): ↑ toxicidade; cisplatina até 3–4 semanas depois. Carbenicilina na IR grave: ↓ semivida da gentamicina.",
 "int": [
 [
 "diuretico-ansa, vancomicina, ciclosporina, nefrotoxico",
@@ -411,12 +444,15 @@
 2
 ]
 ],
-"pos": "5–7 mg/kg IV 24/24 h (dose única diária).\nEndocardite (sinergia): 3 mg/kg/dia.",
+"pos": "3–6 mg/kg/dia IV ou IM, em 1 toma (preferível) ou até 2; 6 mg/kg/dia em infeções graves ou menor sensibilidade. Duração 7–10 dias.\nEndocardite e outras situações em que a dose única diária não é recomendada: doses divididas, com doseamentos.",
 "ir": "ClCr ≥60: 24/24 h; 40–59: 36/36 h; 20–39: 48/48 h (nomograma de dose única diária, com doseamentos).",
 "ih": "Sem ajuste.",
-"ped": "7 mg/kg/dia em dose única (>1 mês).",
-"gr": "Evitar (ototoxicidade fetal).",
-"tags": "aminoglicosideo, nefrotoxico"
+"ped": "Recém-nascidos: 4–7 mg/kg/dia em dose única. Lactentes após o 1.º mês: 4,5–7,5 mg/kg/dia em 1 (preferível) ou 2 doses. 2–12 anos: 3–6 mg/kg/dia em 1 (preferível) ou 2 doses. Não dar às crianças que precisem de menos de 40 mg (frasco 2 ml de 20 mg/ml), 80 mg (40 mg/ml) ou 240 mg (80 mg/ml).",
+"gr": "Atravessa a placenta; risco de lesão renal e do ouvido interno fetal. Não usar, salvo indicação com risco de vida sem alternativa; vigiar função renal e auditiva do recém-nascido.",
+"tags": "aminoglicosideo, nefrotoxico",
+"al": "Excretada no leite em baixas concentrações (detetada no soro do lactente); possível diarreia, candidíase e sensibilização; decidir suspender a amamentação ou o tratamento.",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/51885/FT_51885.html",
+"fonte": "Ficha técnica Genta Gobens 40 mg/ml (AEMPS/CIMA, Espanha, nreg 51885), de 14-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico."
 },
 {
 "id": "amicacina",
