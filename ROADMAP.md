@@ -15,7 +15,7 @@ Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | 🔄 alterações locais registadas (v2); edição base pelo git/CHANGELOG; autor e versão por ficha na Fase 2 |
 | Verificador de interações validado | Casos de referência aprovados pelo RG passam | ⏳ Fase 3 |
-| Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas) · ⛔ RG aprovar os casos e os textos de interpretação |
+| Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas, aprovados pelo RG em 2026-12-11) |
 | Módulos institucionais respeitam permissões | Testes de autorização no backend | ⏳ Fases 5–6 |
 | Testes automatizados essenciais passam | CI verde no `main` | ✅ |
 | Sem vulnerabilidades críticas conhecidas | `npm audit --audit-level=high` no CI; revisão `code-reviewer` | ✅ |
@@ -76,7 +76,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
 | 4.1 | Cockcroft-Gault e CKD-EPI 2021 | ✅ (desde a Fase 0) | Casos de referência |
-| 4.2 | IMC, CHA₂DS₂-VASc/CHA₂DS₂-VA, HAS-BLED, CURB-65, NEWS2 no separador Calculadoras, com versão, unidades, interpretação, limitações e referências | 🔄 feito e testado · ⛔ ativação (merge) e revisão dos textos de interpretação pelo RG | Cada limite das tabelas publicadas testado dos dois lados; axe sem violações |
+| 4.2 | IMC, CHA₂DS₂-VASc/CHA₂DS₂-VA, HAS-BLED, CURB-65, NEWS2 no separador Calculadoras, com versão, unidades, interpretação, limitações e referências | ✅ publicado e aprovado pelo RG em 2026-12-11 | Cada limite das tabelas publicadas testado dos dois lados; axe sem violações |
 | 4.3 | Comparador de 2–3 medicamentos | ⏳ | Mostra lado a lado os mesmos campos, com "não disponível" quando faltar |
 
 ## Fase 5 — Módulo institucional

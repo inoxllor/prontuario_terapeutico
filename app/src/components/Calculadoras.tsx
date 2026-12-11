@@ -159,7 +159,7 @@ export function Calculadoras({ ativa }: { ativa: string }) {
     <div>
       <h2 className="text-2xl font-semibold">Calculadoras</h2>
       <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="aviso-calculadoras">
-        Calculadoras em revisão clínica: fórmulas verificadas com as tabelas publicadas, mas os textos de interpretação ainda não foram validados. Não substituem o juízo clínico. Os valores das escalas não ficam guardados.
+        Fórmulas verificadas com as tabelas publicadas; textos de interpretação revistos pelo RG em 11-12-2026. Não substituem o juízo clínico. Os valores das escalas não ficam guardados.
       </p>
       <nav aria-label="Calculadoras" className="mt-4 flex flex-wrap gap-2">
         {LISTA.map((c) => <a key={c.id} href={`#/calculadoras/${c.id}`} className="min-h-11 flex items-center rounded-lg border border-line px-3 text-sm no-underline">{c.nome}</a>)}

@@ -264,7 +264,7 @@ test("troca de versões: /v2/ redireciona para a raiz mantendo o endereço da fi
 
 test("v2: calculadoras (Fase 4) com resultados das tabelas publicadas", async ({ page }) => {
   const erros = await abrir(page, { rota: "#/calculadoras" });
-  await expect(page.getByTestId("aviso-calculadoras")).toBeVisible();
+  await expect(page.getByTestId("aviso-calculadoras")).toContainText("revistos pelo RG em 11-12-2026");
 
   const imc = page.getByTestId("calc-imc");
   await imc.locator('[name="imc-peso"]').fill("70");

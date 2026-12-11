@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Calculadoras da Fase 4: textos de interpretação e casos de referência aprovados pelo RG (2026-12-11); o aviso "em revisão clínica" passa a indicar a data da revisão.
+
 - Fase 4 (calculadoras): novo separador **Calculadoras** com função renal (Cockcroft-Gault, CKD-EPI 2021), IMC (classes da OMS), CHA₂DS₂-VASc e CHA₂DS₂-VA (Lip 2010; ESC 2024), HAS-BLED (Pisters 2010), CURB-65 (Lim 2003, ureia em mmol/L ou mg/dL) e NEWS2 (RCP 2017, escalas 1 e 2 de SpO₂). Cada uma mostra versão, limitações e referências com ligação; aviso de que os textos de interpretação estão em revisão clínica. Os valores das escalas não ficam guardados. Lógica em `app/src/domain/escalas.ts`; 70 testes unitários com os limites das tabelas publicadas (`tests/unit/v2/escalas.test.ts`) e teste de interface.
 - Pesquisa por código ATC: completo ("J01CA04") ou parcial ("C09AA" lista todos os IECA simples), e pelo nome da substância no índice da OMS ("amoxicillin"). Não se aplica a fichas novas do utilizador. Sem `atc.json` a pesquisa fica igual à da v1 (testado).
 

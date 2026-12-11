@@ -4,8 +4,8 @@
  * tal como está na fonte publicada (sem extrapolações). Os testes (tests/unit/v2/escalas.test.ts)
  * usam os valores das tabelas originais.
  *
- * Nenhuma escala substitui o juízo clínico. Os textos de interpretação estão marcados como
- * "não validados" na interface até revisão clínica do RG (CLINICAL_SAFETY.md).
+ * Nenhuma escala substitui o juízo clínico. Textos de interpretação e casos de referência
+ * aprovados pelo RG em 2026-12-11 (CLINICAL_SAFETY.md); qualquer alteração volta a precisar de revisão.
  */
 
 export interface Referencia { texto: string; url?: string }
