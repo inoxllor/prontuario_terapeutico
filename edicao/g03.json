@@ -6,11 +6,11 @@
   "cod": "3.1.1",
   "marcas": "Lanitop",
   "apres": "comp. 0,1 mg",
-  "ind": "Insuficiência cardíaca com fibrilhação auricular; controlo da frequência ventricular na fibrilhação auricular.",
+  "ind": "Insuficiência cardíaca congestiva; alterações do ritmo cardíaco: fibrilhação auricular, flutter auricular e taquicardia paroxística supraventricular.",
   "ea": "Náuseas, vómitos, anorexia, diarreia; bradicardia, bloqueio AV, arritmias ventriculares; alterações visuais (xantopsia), confusão (sinais de toxicidade).",
-  "ci": "Bloqueio AV de 2.º/3.º grau sem pacemaker; síndrome de Wolff-Parkinson-White com FA; taquicardia ou fibrilhação ventricular; miocardiopatia hipertrófica obstrutiva.",
+  "ci": "Hipersensibilidade; síndrome do seio carotídeo e aneurisma da aorta torácica; miocardiopatia hipertrófica obstrutiva; síndrome de Wolff-Parkinson-White ou outra via acessória; taquicardia ou fibrilhação ventricular. BAV de 2.º/3.º grau sem pacemaker (da ficha; não consta do 4.3 do RCM consultado; confirmar).",
   "prec": "Hipocaliemia, hipomagnesiemia e hipercalcemia aumentam a toxicidade. Idosos e IR: maior risco de acumulação. Margem terapêutica estreita.",
-  "intx": "Os mesmos da digoxina: amiodarona, verapamilo, diltiazem, claritromicina e propafenona aumentam a concentração; diuréticos hipocaliemiantes aumentam a toxicidade.",
+  "intx": "Aumentam os níveis: verapamilo, diltiazem, captopril, quinidina, amiodarona, procainamida, propafenona. Cálcio (sobretudo IV): potencia a toxicidade. Diuréticos, laxantes, penicilinas, anfotericina B, glucocorticoides, ACTH e salicilatos: hipocaliemia/hipomagnesemia e toxicidade. Reserpina e betabloqueantes: bradicardia. Tetraciclinas e eritromicina: alteram a biodisponibilidade.",
   "int": [
    [
     "amiodarona",
@@ -33,13 +33,15 @@
     2
    ]
   ],
-  "pos": "Manutenção: 0,05–0,2 mg/dia (habitualmente 0,1 mg 1–2×/dia), ajustada pela frequência e pelo nível sérico.",
-  "ir": "Reduzir dose e vigiar níveis. ClCr 30–49: reduzir dose cerca de 25–50%; <30: reduzir 50% ou mais e vigiar níveis.",
+  "pos": "Manutenção: a maioria dos doentes 0,2–0,3 mg/dia; em casos isolados 0,1 mg/dia; necessidades elevadas até 0,4 mg/dia. Início semirrápido: necessidade pequena 0,2 mg 2×/dia durante 3 dias e depois 0,1 mg 2×/dia; necessidade elevada 0,1 mg 3×/dia durante 5 dias. Individualizar, monitorizando a concentração plasmática; sem digitálico nas 2 semanas anteriores.",
+  "ir": "ClCr >70: dose habitual completa; 45–70: ½ da dose habitual; 30–44: ⅓ da dose habitual; <30: ¼ da dose habitual.",
   "ih": "Sem ajuste habitual.",
-  "ped": "Uso pouco frequente; preferir digoxina com dose por peso.",
-  "gr": "Pode ser usada se necessária, com vigilância de níveis.",
+  "ped": "Sem recomendação posológica específica no RCM; preferir digoxina com dose por peso (da ficha).",
+  "gr": "Usar apenas se o benefício esperado para a mãe superar o risco para o feto.",
   "tags": "digitalico, bradicardizante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Lanirapid 0,1mg Comprimidos (AEMPS/CIMA, Espanha, nreg 50560), de 22-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Elimina-se no leite; usar apenas se estritamente necessário, sob controlo médico, vigiando a frequência cardíaca do lactente.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50560/FT_50560.html"
  },
  {
   "id": "flecainida",
@@ -48,9 +50,9 @@
   "cod": "3.2.1.3",
   "marcas": "Apocard; genéricos",
   "apres": "comp. 100 mg; cáps. LP 50, 100, 150, 200 mg; sol. inj. 10 mg/mL",
-  "ind": "Fibrilhação auricular paroxística em doentes sem cardiopatia estrutural (controlo de ritmo e cardioversão farmacológica, incluindo estratégia \"pill in the pocket\"); taquicardias supraventriculares; arritmias ventriculares graves selecionadas.",
+  "ind": "Em doentes sem cardiopatia de base: prevenção de TSV paroxística, taquicardia por reentrada AV nodal, síndrome de WPW e FA/flutter paroxísticos sintomáticos; tratamento (reversão a ritmo sinusal) de FA/flutter paroxístico sintomático, incluindo \"pill in the pocket\", e de FA com via acessória. Arritmias ventriculares documentadas com risco de vida (extrassistolia/TV não sustentada sintomáticas resistentes a outra terapêutica; TV sustentada sintomática), com início em meio hospitalar.",
   "ea": "Tonturas, perturbações visuais (visão turva, diplopia); efeito pró-arrítmico (taquicardia ventricular, flutter 1:1); alargamento do QRS; agravamento de insuficiência cardíaca.",
-  "ci": "Cardiopatia estrutural (enfarte prévio, disfunção ventricular, hipertrofia significativa); insuficiência cardíaca; choque cardiogénico; bloqueio AV de 2.º/3.º grau ou bloqueio de ramo sem pacemaker; doença do nó sinusal.",
+  "ci": "Hipersensibilidade; insuficiência cardíaca; antecedentes de EAM com ectopia ventricular assintomática ou TV não sustentada assintomática; choque cardiogénico; FA de longa duração sem tentativa de reversão; valvulopatia hemodinamicamente significativa; síndrome de Brugada; disfunção do nó sinusal, defeitos da condução AV, BAV de 2.º grau ou superior, bloqueio de ramo ou distal, salvo com pacemaker.",
   "prec": "Associar bloqueador beta ou antagonista do cálcio não di-hidropiridínico na FA/flutter (risco de flutter com condução 1:1). ECG antes e após início: suspender se QRS alarga >25%. Corrigir potássio.",
   "intx": "Metabolizada pelo CYP2D6: inibidores (fluoxetina, paroxetina, quinidina, amiodarona) aumentam níveis. Outros antiarrítmicos e fármacos que prolongam o QT ou deprimem a condução aumentam o risco pró-arrítmico.",
   "int": [
@@ -75,13 +77,15 @@
     1
    ]
   ],
-  "pos": "FA paroxística (manutenção): 50–150 mg 2×/dia (máx. 300 mg/dia); LP 100–200 mg 1×/dia.\nCardioversão oral (\"pill in the pocket\"): 200 mg (<70 kg) ou 300 mg (≥70 kg) dose única.\nIV: 2 mg/kg em 10–30 min (máx. 150 mg), com monitorização.",
-  "ir": "ClCr <35: dose inicial máx. 100 mg/dia e ajustar por níveis/ECG.",
+  "pos": "Arritmias supraventriculares: iniciar 50 mg 12/12 h; aumentar 50 mg 12/12 h a cada 3–5 dias até máximo 300 mg/dia.\nArritmias ventriculares: iniciar 100 mg 12/12 h; aumentar 50 mg 12/12 h a cada 3–5 dias até máximo 400 mg/dia.\nReversão de FA paroxística/recente: 300 mg oral em dose única, doente deitado (esquema por peso 200/300 mg e formulação LP 100–200 mg 1×/dia: não constam do RCM consultado; confirmar).\nIV: bólus 2 mg/kg em ≥10 min (máx. 150 mg; mais lento, <30 min, se TV persistente ou IC), com ECG contínuo; perfusão: 2 mg/kg em 30 min, depois 1,5 mg/kg/h na 1.ª hora e 0,1–0,25 mg/kg/h; máximo 600 mg nas primeiras 24 h.\nIdosos, IC prévia ou ClCr ≤35: dose inicial máxima 50 mg 12/12 h.",
+  "ir": "ClCr ≤35: dose inicial máxima 100 mg/dia (50 mg 12/12 h); IV: reduzir a dose a metade; monitorizar os níveis plasmáticos.",
   "ih": "Evitar em doença hepática grave; se necessária, doses baixas com vigilância.",
-  "ped": "Uso especializado (cardiologia pediátrica), dose por superfície corporal.",
-  "gr": "Dados limitados; usar só se benefício justificar. Passa para o leite.",
+  "ped": "Dados limitados em crianças; uso sob supervisão de cardiologista com experiência em arritmias pediátricas (a dose por superfície corporal não consta do RCM consultado; confirmar).",
+  "gr": "Atravessa a placenta; dados limitados; usar apenas se o benefício superar o risco.",
   "tags": "antiarritmico, antiarritmico-ic, cyp2d6",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Apocard 100mg Comprimidos (nreg 57532), de 07-06-2025; Apocard 10mg/Ml Solucion Inyectable (nreg 57514), de 06-06-2025 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreta-se no leite (concentrações no lactente 5–10× inferiores às terapêuticas); usar apenas se o benefício superar o risco.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57532/FT_57532.html"
  },
  {
   "id": "propafenona",
@@ -92,9 +96,9 @@
   "apres": "comp. 150, 300 mg",
   "ind": "Fibrilhação auricular paroxística sem cardiopatia estrutural; taquicardias supraventriculares, incluindo por vias acessórias; arritmias ventriculares sintomáticas selecionadas.",
   "ea": "Sabor metálico, náuseas, obstipação, tonturas; bradicardia, bloqueio AV, efeito pró-arrítmico; broncospasmo (atividade bloqueadora beta).",
-  "ci": "Cardiopatia estrutural significativa, insuficiência cardíaca não controlada, choque cardiogénico; bradicardia grave, doença do nó sinusal, bloqueio AV sem pacemaker; síndrome de Brugada; DPOC grave ou asma; alterações eletrolíticas não corrigidas.",
+  "ci": "Hipersensibilidade; síndrome de Brugada; EAM nos últimos 3 meses; cardiopatia estrutural significativa (IC não controlada com FEVE <35%, choque cardiogénico salvo se por arritmia, bradicardia sintomática grave, hipotensão grave); disfunção do nó sinusal, defeitos da condução AV, BAV de 2.º grau ou superior, bloqueio de ramo ou distal sem pacemaker; alterações eletrolíticas manifestas; doença pulmonar obstrutiva grave; miastenia gravis; tratamento com ritonavir.",
   "prec": "ECG no início (QRS, PR). Possível flutter com condução 1:1: associar frenador do nódulo AV. Metabolizadores lentos do CYP2D6 com maior exposição.",
-  "intx": "Inibidores do CYP2D6 e CYP3A4 aumentam níveis. Aumenta níveis de digoxina, varfarina e metoprolol/propranolol.",
+  "intx": "Anestésicos locais e fármacos que reduzem a FC/contratilidade (betabloqueantes, tricíclicos): ↑ reações adversas. Aumenta os níveis de propranolol, metoprolol, desipramina, ciclosporina, teofilina, digoxina e substratos do CYP2D6 (ex.: venlafaxina). Inibidores do CYP2D6, CYP1A2 e CYP3A4 (cetoconazol, cimetidina, quinidina, eritromicina) e toranja aumentam os níveis de propafenona. Amiodarona: alterações da condução e repolarização. Ritonavir: contraindicado.",
   "int": [
    [
     "digoxina",
@@ -117,13 +121,15 @@
     3
    ]
   ],
-  "pos": "150 mg 3×/dia; aumentar após 3–4 dias até 300 mg 2–3×/dia (máx. 900 mg/dia).\nCardioversão oral (\"pill in the pocket\"): 450 mg (<70 kg) ou 600 mg (≥70 kg) dose única.",
-  "ir": "Usar com precaução; titular lentamente.",
+  "pos": "Ajuste e manutenção: 450–600 mg/dia em 2–3 tomas (doente de ~70 kg); ocasionalmente até 900 mg/dia (dose superior só em casos excecionais e sob controlo cardiológico). Iniciar com 150 mg 2×/dia, com aumentos só após 3–4 dias; peso mais baixo: reduzir a dose. Dano miocárdico grave, idosos ou FEVE <35%: iniciar 150 mg 1×/dia, com aumentos só após 5–8 dias. Reduzir ou suspender se alargamento do QRS, prolongamento do QTc ou BAV de 2.º/3.º grau. Reversão oral \"pill in the pocket\" 450 mg (<70 kg) / 600 mg (≥70 kg): não consta do RCM; confirmar.",
+  "ir": "Possível acumulação com doses padrão; ajustar a dose com monitorização do ECG e dos níveis plasmáticos.",
   "ih": "Reduzir dose (cerca de 20–30% da habitual) e vigiar ECG.",
-  "ped": "Uso especializado.",
-  "gr": "Usar apenas se claramente necessária.",
+  "ped": "Dose diária média de 10–20 mg/kg em 3–4 tomas no ajuste e na manutenção; aumentos só após 3–4 dias; controlo cardiológico com ECG e PA.",
+  "gr": "Usar apenas se o benefício esperado justificar o risco potencial para o feto; atravessa a placenta.",
   "tags": "antiarritmico, antiarritmico-ic, cyp2d6",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Rytmonorm 150mg Comprimidos Recubiertos (AEMPS/CIMA, Espanha, nreg 55538), de 20-03-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Dados limitados sugerem excreção no leite; usar com precaução.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55538/FT_55538.html"
  },
  {
   "id": "sotalol",
@@ -134,7 +140,7 @@
   "apres": "comp. 80, 160 mg",
   "ind": "Prevenção de recorrência de fibrilhação/flutter auricular; arritmias ventriculares sintomáticas.",
   "ea": "Bradicardia, fadiga, dispneia, broncospasmo; prolongamento do QT e torsade de pointes (dose-dependente); hipotensão.",
-  "ci": "Asma ou broncospasmo; bradicardia sinusal, doença do nó sinusal, bloqueio AV de 2.º/3.º grau sem pacemaker; QT longo congénito ou adquirido; insuficiência cardíaca descompensada; choque; ClCr <30 (para a indicação de FA, segundo o RCM); hipocaliemia.",
+  "ci": "Doença do nó sinusal (incl. bloqueio sinoauricular) e BAV de 2.º/3.º grau sem pacemaker; síndromes de QT longo congénito ou adquirido; torsade de pointes; bradicardia sinusal sintomática; IC congestiva não controlada; choque cardiogénico; anestesia com depressão miocárdica; feocromocitoma não tratado; hipotensão (exceto por arritmia); Raynaud e perturbações circulatórias periféricas graves; antecedentes de DPOC ou asma brônquica; acidose metabólica; angina de Prinzmetal; ClCr <10 mL/min; hipersensibilidade; associação com fármacos que prolongam o QT (antiarrítmicos Ia e III, alguns antipsicóticos, antidepressivos, macrólidos, fluoroquinolonas, azóis, pentamidina, anti-histamínicos, domperidona…) e com floctafenina. Hipocaliemia e ClCr <30 na FA (da ficha): não constam do 4.3 do RCM consultado; confirmar.",
   "prec": "Iniciar com ECG e vigiar QTc (não exceder 500 ms). Corrigir potássio e magnésio. Não suspender abruptamente.",
   "intx": "Fármacos que prolongam o QT (macrólidos, quinolonas, antipsicóticos, antidepressivos tricíclicos, antiarrítmicos Ia/III) aumentam risco de torsade. Verapamilo/diltiazem: bradicardia.",
   "int": [
@@ -159,13 +165,15 @@
     2
    ]
   ],
-  "pos": "Iniciar 80 mg 2×/dia; aumentar a cada 2–3 dias até 120–160 mg 2×/dia (máx. 320 mg/dia em geral).",
-  "ir": "ClCr 30–59: cada 24 h; 10–29: cada 36–48 h; <10: evitar ou individualizar.",
+  "pos": "Iniciar 80 mg/dia (dose única ou 2 tomas), em centro com monitorização do ritmo e com ECG (QTc), função renal e eletrólitos; aumentar a intervalos de 2–3 dias; resposta habitual com 160–320 mg/dia em 2 tomas de 12/12 h. Arritmias ventriculares refratárias com risco de vida: 480–640 mg/dia, só se o benefício superar o risco de proarritmia. Não suspender bruscamente (reduzir ao longo de 1–2 semanas).",
+  "ir": "ClCr >60: dose habitual; 30–60: ½ da dose; 10–29: ¼ da dose; <10: evitar (contraindicado). RCM consultado define redução por fração da dose e não por intervalo (ficha: intervalos de 24 h e 36–48 h): confirmar no RCM português.",
   "ih": "Sem ajuste.",
-  "ped": "Uso especializado.",
-  "gr": "Pode causar bradicardia e hipoglicemia fetais; usar só se necessário.",
+  "ped": "Eficácia e segurança não estabelecidas em <18 anos.",
+  "gr": "Atravessa a placenta; usar apenas se o benefício superar o risco para o feto; os betabloqueantes reduzem a perfusão placentar; vigiar o recém-nascido 48–72 h (bradicardia, hipoglicemia, hipotensão).",
   "tags": "betabloqueante, antiarritmico, qt, bradicardizante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Sotapor 80mg Comprimidos (AEMPS/CIMA, Espanha, nreg 62001), de 19-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreta-se no leite; descritas hipoglicemia e bradicardia em lactentes com alguns betabloqueantes; decidir interromper a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62001/FT_62001.html"
  },
  {
   "id": "diltiazem",
@@ -176,7 +184,7 @@
   "apres": "comp. 60 mg; cáps./comp. LP 90, 120, 180, 200, 240, 300 mg",
   "ind": "Angina de peito (estável e vasospástica); hipertensão arterial; controlo da frequência ventricular na fibrilhação/flutter auricular.",
   "ea": "Edema maleolar, cefaleia, rubor, tonturas; bradicardia, bloqueio AV; obstipação; exantema.",
-  "ci": "Doença do nó sinusal ou bloqueio AV de 2.º/3.º grau sem pacemaker; bradicardia grave; insuficiência cardíaca com fração de ejeção reduzida; FA com síndrome de Wolff-Parkinson-White; hipotensão grave.",
+  "ci": "Hipersensibilidade; disfunção sinusal e BAV de 2.º/3.º grau sem pacemaker ventricular funcional; insuficiência ventricular esquerda com congestão pulmonar; bradicardia grave (<40 bpm); dantroleno em perfusão; ivabradina; lomitapida. FA com WPW e hipotensão grave (da ficha): não constam do 4.3 do RCM consultado; confirmar.",
   "prec": "Associação com bloqueador beta exige vigilância (bradicardia, bloqueio). Inibidor moderado do CYP3A4.",
   "intx": "Aumenta níveis de sinvastatina, lovastatina, ciclosporina, tacrolímus, carbamazepina, digoxina. Bloqueadores beta, amiodarona e ivabradina: bradicardia aditiva.",
   "int": [
@@ -214,10 +222,12 @@
   "pos": "Angina/HTA: 60 mg 3×/dia ou LP 120–360 mg/dia em 1–2 tomas.\nControlo de frequência na FA: 60 mg 3×/dia a LP 360 mg/dia.\nIV (FA): 0,25 mg/kg em 2 min; pode repetir 0,35 mg/kg após 15 min.",
   "ir": "Sem ajuste; titular com precaução.",
   "ih": "Iniciar com dose baixa.",
-  "ped": "Não estabelecido.",
-  "gr": "Evitar no 1.º trimestre; usar só se necessário.",
+  "ped": "Eficácia e segurança não estabelecidas; não deve ser utilizado em crianças.",
+  "gr": "Não recomendado na gravidez nem em mulheres em idade fértil sem contraceção eficaz (toxicidade reprodutiva em animais).",
   "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Masdil 60Mg Comprimidos (AEMPS/CIMA, Espanha, nreg 55285), de 03-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Passa para o leite em baixas concentrações; evitar a amamentação (alimentação alternativa se o uso for essencial).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55285/FT_55285.html"
  },
  {
   "id": "verapamilo",
@@ -226,9 +236,9 @@
   "cod": "3.4.3",
   "marcas": "Isoptin; genéricos",
   "apres": "comp. 40, 80 mg; comp. LP 120, 240 mg; sol. inj. 2,5 mg/mL",
-  "ind": "Taquicardias supraventriculares; controlo da frequência na fibrilhação/flutter auricular; angina de peito; hipertensão arterial; profilaxia de cefaleia em salvas (off-label).",
+  "ind": "Oral: angina de peito (incluindo Prinzmetal e instável); hipertensão arterial; profilaxia da TSV paroxística após tratamento IV; controlo de flutter/FA crónica (exceto com via acessória); prevenção secundária pós-EAM sem IC na fase aguda. IV: TSV paroxística (incluindo WPW) e flutter/FA sem via acessória. Profilaxia de cefaleia em salvas (off-label; não consta do RCM; confirmar).",
   "ea": "Obstipação (frequente), cefaleia, rubor, edema; bradicardia, bloqueio AV, hipotensão; hiperplasia gengival.",
-  "ci": "Choque cardiogénico; bloqueio AV de 2.º/3.º grau ou doença do nó sinusal sem pacemaker; insuficiência cardíaca com FE reduzida; FA/flutter com via acessória (WPW); taquicardia de complexos largos de origem incerta; associação com ivabradina; bloqueador beta IV.",
+  "ci": "Hipersensibilidade; choque cardiogénico; hipotensão grave (IV); BAV de 2.º/3.º grau e síndrome do nó sinusal sem pacemaker; IC com FE <35% e/ou pressão capilar pulmonar >20 mmHg (salvo se secundária a TSV sensível ao verapamilo); flutter/FA com via acessória (WPW, Lown-Ganong-Levine); ivabradina; IV: betabloqueante IV (não administrar com poucas horas de diferença) e taquicardia ventricular de complexos largos (QRS >0,12 s).",
   "prec": "Não administrar IV em doentes sob bloqueador beta. Inibidor moderado do CYP3A4 e da gp-P.",
   "intx": "Aumenta níveis de digoxina, sinvastatina, ciclosporina, carbamazepina, dabigatrano, colchicina. Bloqueadores beta: bradicardia grave e assistolia.",
   "int": [
@@ -268,13 +278,15 @@
     2
    ]
   ],
-  "pos": "Oral: 80–120 mg 3×/dia ou LP 240–480 mg/dia em 1–2 tomas.\nIV (TSV): 5 mg em 2–3 min (5–10 mg); pode repetir 5 mg após 5–10 min (máx. 20 mg), com monitorização.",
+  "pos": "Oral: angina e prevenção secundária pós-EAM 240–480 mg/dia (a maioria 360 mg/dia); HTA 240 mg/dia, podendo subir ao fim de 1 semana a 360 e máximo 480 mg/dia; profilaxia de TSV 240–480 mg/dia (120–360 mg/dia se digitalizado). Máximo 480 mg/dia a longo prazo; não suspender abruptamente.\nIV (TSV): 5–10 mg (0,075–0,15 mg/kg) em bólus lento ≥2 min (≥3 min em idosos), com ECG e PA contínuos; se insuficiente, 10 mg (0,15 mg/kg) 30 min depois. (Esquema da ficha com 5 mg repetidos após 5–10 min, máx. 20 mg: não consta do RCM; confirmar.)",
   "ir": "Sem ajuste; precaução.",
   "ih": "Reduzir dose (cerca de 30% da habitual) em cirrose.",
-  "ped": "IV com extrema precaução e uso especializado; contraindicado em lactentes.",
-  "gr": "Usar só se necessário; compatível com aleitamento.",
+  "ped": "Oral (≥6 anos): máximo 10 mg/kg/dia em várias tomas. IV (uso especializado, com ECG contínuo): 0–1 ano 0,1–0,2 mg/kg (0,75–2 mg) em bólus ≥2 min; 1–15 anos 0,1–0,3 mg/kg (2–5 mg; máximo 5 mg); repetir a mesma dose aos 30 min se resposta inadequada.",
+  "gr": "Preferível evitar na gravidez (dados insuficientes; atravessa a placenta).",
   "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4, inibidor-pgp",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Manidon 80mg Comprimidos Con Cubierta Pelicular (nreg 50891), de 24-06-2024; Manidon 2,5mg/Ml Solucion Inyectable (nreg 39784), de 24-06-2024 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreta-se no leite (0,1–1% da dose materna); pode ser compatível com a amamentação, mas só administrar se o tratamento for essencial para a mãe (reações graves possíveis no lactente).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50891/FT_50891.html"
  },
  {
   "id": "adenosina",
@@ -285,9 +297,9 @@
   "apres": "sol. inj. 3 mg/mL (frasco 2 mL)",
   "ind": "Reversão rápida de taquicardia supraventricular paroxística por reentrada envolvendo o nódulo AV; auxiliar diagnóstico de taquicardias de complexos estreitos/largos.",
   "ea": "Rubor, dispneia, opressão torácica, sensação de morte iminente (transitórios); bradicardia ou assistolia transitória; broncospasmo; FA.",
-  "ci": "Bloqueio AV de 2.º/3.º grau ou doença do nó sinusal sem pacemaker; QT longo; asma ou DPOC com broncospasmo; hipotensão grave.",
+  "ci": "Hipersensibilidade; doença do nó sinusal e BAV de 2.º/3.º grau sem pacemaker; DPOC com broncospasmo (ex.: asma brônquica); síndrome de QT longo; hipotensão grave; estados descompensados de insuficiência cardíaca.",
   "prec": "Administrar com monitorização ECG e desfibrilhador disponível. Em FA/flutter com via acessória pode acelerar a condução. Em transplantados cardíacos e sob dipiridamol reduzir a dose.",
-  "intx": "Dipiridamol potencia o efeito (reduzir dose). Teofilina e cafeína antagonizam.",
+  "intx": "Dipiridamol potencia a adenosina (cerca de 4×): não administrar; se imprescindível, suspender o dipiridamol 24 h antes ou reduzir consideravelmente a dose de adenosina. Aminofilina, teofilina e outras xantinas antagonizam (evitar nas 24 h anteriores); evitar alimentos e bebidas com xantinas (chá, café, chocolate, cola) pelo menos 12 h antes.",
   "int": [
    [
     "dipiridamol",
@@ -305,13 +317,15 @@
     1
    ]
   ],
-  "pos": "6 mg IV em bólus rápido (1–2 s) em veia grande, seguido de flush de soro; se ineficaz em 1–2 min: 12 mg; pode repetir 12 mg uma vez.",
+  "pos": "Utilizar apenas em meio hospitalar com monitorização ECG e reanimação disponível. Adultos (bólus IV rápido de 2 s, em veia grande ou o mais proximal possível, seguido de flush de soro): 3 mg; se não reverter em 1–2 min, 6 mg; se não reverter em 1–2 min, 12 mg. Não se recomendam doses superiores nem adicionais; não dar doses suplementares após BAV de alto grau.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "0,1 mg/kg (máx. 6 mg) em bólus; depois 0,2 mg/kg (máx. 12 mg).",
-  "gr": "Usada na gravidez quando necessária (semivida muito curta).",
+  "ped": "0,1 mg/kg (máx. 6 mg) em bólus; se necessário, incrementos de 0,1 mg/kg até reversão (máximo 12 mg); com monitorização ECG contínua e reanimação disponível.",
+  "gr": "Não administrar na gravidez salvo se o médico considerar que o benefício compensa o risco (dados insuficientes).",
   "tags": "antiarritmico, bradicardizante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Adenocor 6mg/2 Ml Solucion Inyectable (AEMPS/CIMA, Espanha, nreg 60375), de 01-08-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se a excreção no leite; não administrar durante a amamentação (alimentação alternativa se for imprescindível).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60375/FT_60375.html"
  },
  {
   "id": "midodrina",
@@ -320,11 +334,11 @@
   "cod": "3.3",
   "marcas": "Gutron",
   "apres": "comp. 2,5 mg",
-  "ind": "Hipotensão ortostática grave sintomática.",
+  "ind": "Hipotensão ortostática grave por disfunção do sistema nervoso autónomo, quando as medidas corretivas não foram eficazes e outras formas de tratamento são inadequadas.",
   "ea": "Hipertensão em decúbito, piloereção, prurido do couro cabeludo, parestesias, retenção urinária, bradicardia reflexa.",
-  "ci": "Doença cardiovascular grave, hipertensão, feocromocitoma, retenção urinária, glaucoma de ângulo fechado, IR aguda, tirotoxicose.",
+  "ci": "Disfunção cardíaca grave (bradicardia, cardiopatia isquémica, IC congestiva, arritmias, aneurisma aórtico); hipertensão; doença trombótica vascular grave, trombose cerebrovascular e espasmo vascular; doença renal aguda; IR grave (ClCr <30 mL/min); hipertrofia da próstata; retenção urinária; retinopatia diabética proliferativa; feocromocitoma; hipertiroidismo; glaucoma de ângulo fechado; hipersensibilidade.",
   "prec": "Última toma ≥4 h antes de deitar; não tomar em decúbito. Vigiar a pressão arterial em decúbito e sentado.",
-  "intx": "Simpaticomiméticos e fludrocortisona aumentam efeito pressor. Bloqueadores alfa antagonizam. Digitálicos: bradicardia.",
+  "intx": "Inibidor do CYP2D6 (pode aumentar a exposição a perfenazina, amiodarona, metoclopramida). Evitar simpaticomiméticos e outros vasoconstritores (reserpina, guanetidina, tricíclicos, anti-histamínicos, hormonas tiroideias, IMAO): ↑ PA. Bloqueadores alfa (prazosina, fentolamina) antagonizam o efeito. Digitálicos: não recomendado (bradicardia e bloqueio cardíaco). Corticoides: podem ↑ efeito hipertensor. Fludrocortisona potencia o efeito pressor (da ficha; não consta do RCM; confirmar).",
   "int": [
    [
     "simpaticomimetico",
@@ -342,13 +356,15 @@
     1
    ]
   ],
-  "pos": "2,5 mg 2–3×/dia; aumentar semanalmente até 10 mg 3×/dia (tomas diurnas, intervalo 3–4 h).",
-  "ir": "Contraindicada em IR aguda; em IR crónica iniciar 2,5 mg e titular com precaução.",
-  "ih": "Precaução.",
-  "ped": "Não recomendada.",
-  "gr": "Não recomendada.",
+  "pos": "Iniciar 2,5 mg 3×/dia; aumentar semanalmente, conforme a PA em decúbito e de pé, até 10 mg 3×/dia (dose habitual de manutenção); doses superiores não estudadas. Última toma ≥4 h antes de deitar. Intervalo entre tomas de 3–4 h (da ficha; não consta do RCM; confirmar).",
+  "ir": "ClCr <30: contraindicada; doença renal aguda: contraindicada. Sem estudos de redução de dose noutros graus de IR: iniciar com precaução e monitorizar a função renal.",
+  "ih": "Sem estudos em disfunção hepática: avaliar marcadores hepáticos antes de iniciar tratamento prolongado; precaução.",
+  "ped": "Segurança e eficácia não estabelecidas; não recomendada.",
+  "gr": "Não recomendada (sem estudos em grávidas; evitar também em mulheres em idade fértil sem contraceção).",
   "tags": "simpaticomimetico, vasopressor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Gutron 5mg Comprimidos (AEMPS/CIMA, Espanha, nreg 65058), de 26-07-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se a excreção no leite; contraindicada durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65058/FT_65058.html"
  },
  {
   "id": "noradrenalina",
@@ -357,11 +373,11 @@
   "cod": "3.3",
   "marcas": "Levophed; genéricos",
   "apres": "sol. p/ perf. 1 mg/mL (como tartarato; confirmar se a concentração é expressa em base ou em sal)",
-  "ind": "Choque distributivo (sético) e outras formas de hipotensão grave refratária ao preenchimento vascular.",
+  "ind": "Hipotensão aguda (ex.: após feocromocitomectomia, simpatectomia, anestesia espinal, EAM, choque séptico, transfusões, reações a fármacos); coadjuvante temporário na paragem cardíaca. Choque distributivo (séptico) refratário ao preenchimento vascular.",
   "ea": "Hipertensão, bradicardia reflexa, arritmias; isquemia periférica e mesentérica; necrose tecidular por extravasão; cefaleia, ansiedade.",
-  "ci": "Hipovolemia não corrigida (relativa). Uso com anestésicos halogenados (arritmias).",
+  "ci": "Hipersensibilidade; hipotensão por hipovolemia (exceto como medida de urgência até reposição da volemia); anestésicos ciclopropano e halotano (arritmias). Evitar a administração em veias dos membros inferiores em idosos e em doentes com doença oclusiva.",
   "prec": "Administrar por cateter venoso central sempre que possível; via periférica de grande calibre transitoriamente. Extravasão: infiltrar fentolamina. Monitorização invasiva da pressão arterial.",
-  "intx": "IMAO, antidepressivos tricíclicos e linezolida potenciam efeito pressor. Halotano: arritmias.",
+  "intx": "Anestésicos halogenados voláteis (halotano, ciclopropano): arritmia ventricular grave. Antidepressivos imipramínicos e serotoninérgicos-adrenérgicos: hipertensão paroxística com arritmia. Digitálicos, levodopa, anti-histamínicos (clorfenamina, tripelenamina), desipramina: ↑ toxicidade. IMAO, inibidores da MAO-A e linezolida: ↑ efeito vasopressor.",
   "int": [
    [
     "imao",
@@ -379,13 +395,15 @@
     2
    ]
   ],
-  "pos": "Perfusão contínua: iniciar 0,05–0,1 µg/kg/min (base) e titular até PAM alvo (habitualmente ≥65 mmHg); doses habituais até 0,5–1 µg/kg/min. Desmame gradual.",
+  "pos": "Perfusão IV contínua, diluída, doses em base: iniciar 8–12 µg/min e manter 2–4 µg/min, titulando à PA pretendida; choque séptico: cerca de 0,5 µg/kg/min (máx. 1 µg/kg/min) até à PAM alvo. Alternativa moderna da ficha (não consta do RCM; confirmar): iniciar 0,05–0,1 µg/kg/min, PAM ≥65 mmHg, doses habituais até 0,5–1 µg/kg/min. Desmame gradual, evitando suspensão brusca. Associar reposição adequada da volemia.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "0,05–0,1 µg/kg/min, titular (até 1–2 µg/kg/min).",
-  "gr": "Usar se necessária (pode reduzir o fluxo uteroplacentário).",
+  "ped": "Perfusão IV 0,1 µg/kg/min (base), ajustando gradualmente até à PA pretendida, máximo 1 µg/kg/min.",
+  "gr": "Pode alterar a perfusão placentar, causar bradicardia fetal e contração do útero grávido (asfixia fetal no fim da gravidez); ponderar o benefício materno face ao risco para o feto.",
   "tags": "simpaticomimetico, vasopressor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Noradrenalina Normon 0,5mg/Ml Concentrado Para Solucion Para Perfusion Efg (AEMPS/CIMA, Espanha, nreg 70000), de 16-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se a excreção no leite; em geral a amamentação não é recomendada durante o uso na hipotensão aguda.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/70000/FT_70000.html"
  },
  {
   "id": "dobutamina",
@@ -396,7 +414,7 @@
   "apres": "sol. p/ perf. 12,5 mg/mL (250 mg/20 mL)",
   "ind": "Suporte inotrópico em baixo débito cardíaco (choque cardiogénico, insuficiência cardíaca aguda com hipoperfusão, pós-cirurgia cardíaca); ecocardiografia de sobrecarga.",
   "ea": "Taquicardia, arritmias (incluindo ventriculares), hipertensão ou hipotensão, angina, cefaleia, náuseas; flebite.",
-  "ci": "Miocardiopatia hipertrófica obstrutiva; estenose aórtica grave.",
+  "ci": "Hipersensibilidade à dobutamina, ao metabissulfito de sódio ou a outros sulfitos; obstrução mecânica do enchimento/esvaziamento ventricular (tamponamento, estenose aórtica grave, pericardite constritiva, miocardiopatia hipertrófica obstrutiva, estenose subaórtica hipertrófica); hipovolemia não corrigida; arritmias ventriculares graves não controladas; feocromocitoma. Prova de esforço: ainda EAM <30 dias, dissecção ou aneurisma aórtico, angina instável, HTA ou arritmias não controladas, alterações eletrolíticas e anemia grave.",
   "prec": "Corrigir hipovolemia antes. Pode aumentar a frequência ventricular na FA. Monitorização contínua. Tolerância após 48–72 h.",
   "intx": "Bloqueadores beta antagonizam o efeito inotrópico. IMAO potenciam.",
   "int": [
@@ -411,13 +429,15 @@
     2
    ]
   ],
-  "pos": "Perfusão IV 2–20 µg/kg/min (iniciar 2–5 µg/kg/min e titular pela resposta hemodinâmica).",
+  "pos": "Suporte inotrópico: dose habitual 2,5–10 µg/kg/min, iniciando a 2,5 µg/kg/min e aumentando a intervalos de 10–30 min conforme FC, ritmo, PA, débito cardíaco e diurese (ocasionalmente 0,5 µg/kg/min basta; podem ser necessárias doses até 40 µg/kg/min: confirmar). Perfusão prolongada (48–72 h): possível tolerância.\nEcocardiografia/prova de esforço farmacológica: aumentos graduais de 5, 10, 20, 30 e máx. 40 µg/kg/min, 3 min por escalão (atropina opcional), com ECG contínuo e desfibrilhador disponível.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "2–20 µg/kg/min.",
-  "gr": "Usar só se necessária.",
+  "gr": "Sem dados inequívocos de segurança; não usar na gravidez salvo se os benefícios para a mãe superarem os riscos para o feto.",
   "tags": "simpaticomimetico, inotropico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Dobutamina Hikma 12,5mg/Ml Concentrado Para Solucion Para Perfusion Efg (AEMPS/CIMA, Espanha, nreg 85914), de 17-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se a excreção no leite; decidir interromper a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/85914/FT_85914.html"
  },
  {
   "id": "indapamida",
@@ -454,12 +474,14 @@
    ]
   ],
   "pos": "1,5 mg LP 1×/dia de manhã (ou 2,5 mg 1×/dia).",
-  "ir": "TFG 30–59: sem ajuste, vigiar ionograma; <30: contraindicada.",
+  "ir": "TFG 30–59: eficácia completa apenas se a função renal for normal ou minimamente alterada; vigiar ionograma e creatinina; <30: contraindicada.",
   "ih": "Contraindicada em IH grave.",
-  "ped": "Não recomendada.",
-  "gr": "Evitar (pode reduzir o volume plasmático materno).",
+  "ped": "Segurança e eficácia não estabelecidas (sem dados).",
+  "gr": "Preferível evitar (dados limitados; a exposição prolongada a tiazidas no 3.º trimestre pode reduzir o volume plasmático materno e o fluxo útero-placentar).",
   "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Tertensif 2,5mg Comprimidos Recubiertos Con Pelicula (nreg 53338), de 27-04-2026; Tertensif Retard 1,5mg Comprimidos Recubiertos Con Pelicula De Liberacion Prolongada (nreg 61252), de 01-12-2021 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Informação insuficiente sobre a excreção; relacionada com as tiazidas (que podem suprimir a lactação); não recomendada durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53338/FT_53338.html"
  },
  {
   "id": "clorotalidona",
@@ -468,9 +490,9 @@
   "cod": "3.4.1.1",
   "marcas": "Hygroton",
   "apres": "comp. 50 mg",
-  "ind": "Hipertensão arterial; edema associado a insuficiência cardíaca, cirrose ou síndrome nefrótico.",
+  "ind": "Hipertensão arterial; edemas (IR, ascite da cirrose estável); diabetes insípida. Edema de IC e síndrome nefrótico (da ficha; não constam do RCM; confirmar).",
   "ea": "Hipocaliemia, hiponatremia, hipomagnesiemia, hiperuricemia e gota, hiperglicemia; tonturas, disfunção erétil; fotossensibilidade.",
-  "ci": "Anúria; IR grave; IH grave; hipocaliemia ou hiponatremia refratárias; hipercalcemia; gota sintomática; hipersensibilidade às sulfonamidas.",
+  "ci": "Hipersensibilidade (incluindo sulfonamidas); anúria; IR grave (ClCr <30 mL/min); IH grave; hipocaliemia refratária ou perdas importantes de K; hiponatremia; hipercalcemia; hiperuricemia sintomática (gota, litíase úrica); hipertensão na gravidez; doença de Addison.",
   "prec": "Semivida longa (efeito >48 h). Vigiar ionograma e função renal.",
   "intx": "Idênticas às das tiazidas: lítio, AINE, digoxina, fármacos que prolongam o QT.",
   "int": [
@@ -495,13 +517,15 @@
     2
    ]
   ],
-  "pos": "HTA: 12,5–25 mg 1×/dia (meio comprimido de 50 mg ou menos).\nEdemas: 25–50 mg/dia (até 100 mg/dia).",
-  "ir": "TFG <30: pouco eficaz em monoterapia; evitar em IR grave.",
+  "pos": "HTA: 25 mg/dia (ou 50 mg 3×/semana); se necessário até 50 mg/dia (12,5 mg: dose da ficha, não consta do RCM; confirmar).\nEdemas: menor dose eficaz após titulação gradual, sem exceder 50 mg/dia.\nDiabetes insípida: 100 mg 2×/dia no início; manutenção habitual 50 mg/dia.\nToma única de manhã ao pequeno-almoço; idosos: dose mínima eficaz.",
+  "ir": "ClCr <30: contraindicada (as tiazidas perdem o efeito diurético); IR ligeira: dose eficaz mais baixa possível.",
   "ih": "Precaução (risco de encefalopatia por hipocaliemia).",
-  "ped": "Uso especializado.",
-  "gr": "Evitar.",
+  "ped": "Não administrar em <12 anos; >12 anos: menor dose eficaz (ex.: início 0,5 mg/kg a cada 48 h; máximo 1,7 mg/kg a cada 48 h).",
+  "gr": "Contraindicada na hipertensão da gravidez; evitar durante a gravidez (hipoperfusão placentar, alterações eletrolíticas e trombocitopenia neonatal).",
   "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Higrotona 50mg Comprimidos (AEMPS/CIMA, Espanha, nreg 45843), de 15-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreta-se no leite em baixas quantidades; as tiazidas podem suprimir a lactação; evitar; interromper a amamentação durante o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/45843/FT_45843.html"
  },
  {
   "id": "hidroclorotiazida",
@@ -510,7 +534,7 @@
   "cod": "3.4.1.1",
   "marcas": "Genéricos; sobretudo em associações fixas com IECA/ARA",
   "apres": "comp. 12,5, 25, 50 mg (e associações)",
-  "ind": "Hipertensão arterial; edemas.",
+  "ind": "Adultos: hipertensão arterial (em monoterapia ou associação); edema por IC crónica estável ligeira a moderada (NYHA II–III), por IR ou ascite da cirrose estável; prevenção de recidiva de litíase de oxalato de cálcio na hipercalciúria idiopática normocalcémica; diabetes insípida nefrogénica.",
   "ea": "Hipocaliemia, hiponatremia, hiperuricemia, hiperglicemia, dislipidemia; fotossensibilidade; risco aumentado de cancro cutâneo não melanoma com uso prolongado; miopia aguda/glaucoma de ângulo fechado (raro).",
   "ci": "Anúria; IR grave; IH grave; hipocaliemia refratária, hipercalcemia; gota sintomática; hipersensibilidade às sulfonamidas.",
   "prec": "Proteção solar e vigilância da pele. Vigiar ionograma. Diabetes.",
@@ -537,13 +561,15 @@
     2
    ]
   ],
-  "pos": "HTA: 12,5–25 mg 1×/dia.\nEdemas: 25–100 mg/dia.",
-  "ir": "ClCr 30–59: eficácia reduzida; <30: evitar (preferir diurético da ansa).",
+  "pos": "HTA: intervalo útil 12,5–50 mg/dia; iniciar 12,5 ou 25 mg 1×/dia (efeito completo em 3–4 semanas); se insuficiente, associar outro anti-hipertensor em vez de aumentar a dose.\nEdemas: menor dose eficaz por períodos limitados; máximo 50 mg/dia.\nLitíase de oxalato de cálcio: 25–50 mg/dia.\nDiabetes insípida nefrogénica: doses iniciais até 100 mg.",
+  "ir": "TFG ≥30: sem ajuste da dose inicial; <30: usar com precaução (pode perder o efeito diurético; ineficaz em monoterapia, útil em associação a diurético da ansa); anúria: contraindicada.",
   "ih": "Precaução; evitar em IH grave.",
   "ped": "1–2 mg/kg/dia em 1–2 tomas (máx. 37,5 mg/dia <2 anos; 100 mg/dia em maiores).",
-  "gr": "Evitar.",
+  "gr": "Evitar: pode causar hipoperfusão placentar, icterícia ou trombocitopenia neonatais; não usar na HTA da grávida.",
   "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Esidrex 25mg Comprimidos (AEMPS/CIMA, Espanha, nreg 31556), de 25-01-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreta-se no leite e pode inibir a lactação; evitar.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/31556/FT_31556.html"
  },
  {
   "id": "torasemida",
@@ -581,11 +607,13 @@
   ],
   "pos": "Edemas: 5–20 mg 1×/dia (até 200 mg/dia em IR).\nHTA: 2,5–5 mg 1×/dia.",
   "ir": "Sem ajuste de dose (mantém eficácia na IR).",
-  "ih": "Precaução; risco de encefalopatia por alterações eletrolíticas.",
+  "ih": "Sem ajuste na disfunção hepática ligeira a moderada; precaução especial na cirrose com ascite (iniciar a diurese em meio hospitalar) e em antecedentes de encefalopatia hepática (risco por alterações eletrolíticas).",
   "ped": "Não estabelecida.",
-  "gr": "Evitar.",
+  "gr": "Não utilizar na gravidez salvo se a condição clínica o exigir (dados insuficientes; toxicidade reprodutiva em animais).",
   "tags": "diuretico, diuretico-ansa, diuretico-hipocaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Dilutol 5mg Comprimidos (AEMPS/CIMA, Espanha, nreg 60449), de 12-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreção no leite desconhecida; os diuréticos da ansa podem suprimir a lactação; decidir interromper a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60449/FT_60449.html"
  },
  {
   "id": "eplerenona",
@@ -594,10 +622,10 @@
   "cod": "3.4.1.3",
   "marcas": "Inspra; genéricos",
   "apres": "comp. 25, 50 mg",
-  "ind": "Insuficiência cardíaca com fração de ejeção reduzida (classe NYHA II) e disfunção ventricular esquerda pós-enfarte, em associação à terapêutica standard.",
-  "ea": "Hipercaliemia; tonturas, hipotensão; agravamento da função renal; diarreia, náuseas. Menos ginecomastia que a espironolactona.",
-  "ci": "K⁺ >5,0 mmol/L no início; ClCr <30; IH grave (Child-Pugh C); inibidores potentes do CYP3A4 (cetoconazol, claritromicina, ritonavir); associação com outros poupadores de potássio ou suplementos de potássio.",
-  "prec": "Potássio e creatinina antes, após 1 semana e 1 mês do início e depois periodicamente. Cuidado com IECA + ARA (tripla associação).",
+  "ind": "Insuficiência cardíaca após enfarte agudo do miocárdio recente, em doentes estáveis com disfunção ventricular esquerda (FEVE ≤40 %) e sinais clínicos de IC, em associação à terapêutica standard (incl. β-bloqueantes); insuficiência cardíaca crónica NYHA II com disfunção sistólica (FEVE ≤30 %), em associação à terapêutica ótima.",
+  "ea": "Frequentes: hipercaliemia, hipercolesterolemia, insónia, síncope, tonturas, cefaleia, IC esquerda, fibrilhação auricular, hipotensão, tosse, diarreia, náuseas, obstipação, vómitos, exantema, prurido, espasmos musculares, dorsalgia, alteração renal, astenia, aumento de ureia e creatinina. Pouco frequentes: angioedema, ginecomastia. Menos ginecomastia que a espironolactona (não consta do RCM; confirmar).",
+  "ci": "Hipersensibilidade à eplerenona; K⁺ sérico >5,0 mmol/L no início; IR grave (TFGe <30 mL/min/1,73 m²); IH grave (Child-Pugh C); diuréticos poupadores de potássio e inibidores potentes do CYP3A4 (itraconazol, cetoconazol, ritonavir, nelfinavir, claritromicina, telitromicina, nefazodona); suplementos de potássio; associação de IECA e ARA com eplerenona.",
+  "prec": "K⁺ e creatinina antes de iniciar, na 1.ª semana, ao mês e depois periodicamente (idosos, IR, diabetes/microalbuminúria: risco acrescido). Não usar suplementos de K⁺ após o início; evitar lítio, ciclosporina e tacrolímus; não recomendados indutores potentes do CYP3A4. Não dializável.",
   "intx": "Inibidores do CYP3A4 aumentam níveis. IECA, ARA, suplementos de K⁺, trimetoprim: hipercaliemia.",
   "int": [
    [
@@ -631,13 +659,15 @@
     2
    ]
   ],
-  "pos": "Iniciar 25 mg 1×/dia; aumentar para 50 mg 1×/dia em 4 semanas conforme o potássio.",
-  "ir": "ClCr 30–59: iniciar 25 mg em dias alternados e vigiar K⁺; <30: contraindicada.",
+  "pos": "Pós-enfarte: iniciar 25 mg 1×/dia (3–14 dias após o EAM) e aumentar para 50 mg 1×/dia, de preferência em 4 semanas, conforme o K⁺.\nIC crónica NYHA II: iniciar 25 mg 1×/dia; aumentar para 50 mg 1×/dia (dose máxima), de preferência em 4 semanas.\nAjuste pelo K⁺: <5,0 aumentar; 5,0–5,4 manter; 5,5–5,9 reduzir; ≥6,0 suspender (reiniciar com 25 mg em dias alternados se K⁺ <5,0).\nInibidores moderados do CYP3A4 (amiodarona, diltiazem, verapamilo): máx. 25 mg/dia.",
+  "ir": "ClCr ≥60: sem ajuste da dose inicial; 30–59: iniciar 25 mg em dias alternados e ajustar pelo K⁺; <30: contraindicada. Sem experiência com ClCr <50 após EAM (doses >25 mg/dia não estudadas). Não dializável.",
   "ih": "Child-Pugh A/B: sem ajuste, vigiar K⁺; C: contraindicada.",
   "ped": "Não estabelecida.",
   "gr": "Dados limitados; usar só se necessária.",
   "tags": "diuretico, k-poupador, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Inspra 25 mg (AEMPS/CIMA, Espanha, nreg 66356), de 28-01-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66356/FT_66356.html",
+  "al": "Desconhece-se se é excretada no leite humano (presente no leite de rata); decidir entre suspender a amamentação ou o fármaco, conforme a importância do tratamento para a mãe."
  },
  {
   "id": "acetazolamida",
@@ -646,11 +676,11 @@
   "cod": "3.4.1.4",
   "marcas": "Diamox",
   "apres": "comp. 250 mg",
-  "ind": "Glaucoma (adjuvante, incluindo crise de glaucoma agudo); prevenção e tratamento do mal agudo de montanha; edema; epilepsia (adjuvante); alcalose metabólica (off-label).",
-  "ea": "Parestesias, alteração do paladar (bebidas gaseificadas), poliúria, fadiga; acidose metabólica, hipocaliemia; litíase renal; raramente discrasias sanguíneas e reações cutâneas graves (sulfonamida).",
-  "ci": "Hipersensibilidade às sulfonamidas; hipocaliemia ou hiponatremia; acidose hiperclorémica; IR ou IH graves; insuficiência suprarrenal; uso prolongado no glaucoma de ângulo fechado crónico.",
-  "prec": "Vigiar ionograma em tratamentos prolongados. Doentes com DPOC grave (risco de acidose).",
-  "intx": "Aspirina em doses altas (toxicidade de ambos). Aumenta níveis de fenitoína, carbamazepina. Lítio: aumenta excreção.",
+  "ind": "Edema associado a IC congestiva, edema medicamentoso e outras retenções hidrossalinas (isolada ou com outros diuréticos); glaucoma de ângulo aberto e glaucoma secundário (adjuvante); glaucoma agudo de ângulo fechado (tratamento pré-operatório); epilepsia (petit mal, adjuvante). Prevenção e tratamento do mal agudo de montanha; alcalose metabólica (não constam do RCM; confirmar).",
+  "ea": "Parestesias, acufenos, alterações do paladar, anorexia, náuseas/vómitos/diarreia, poliúria, cefaleia, tonturas, fadiga, sonolência, fotossensibilidade; em tratamentos prolongados acidose metabólica, hipocaliemia, hiponatremia, cálculos renais/cristalúria; discrasias sanguíneas; reações cutâneas graves (SSJ, NET) e PEGA; edema pulmonar não cardiogénico; osteomalacia com carbamazepina/primidona/fenitoína. Frequências não definidas no RCM.",
+  "ci": "Hipersensibilidade à acetazolamida ou às sulfonamidas; IR grave (TFG <10 mL/min); IH grave ou cirrose; depleção de sódio ou potássio (hiponatremia/hipocaliemia avançadas); acidose hiperclorémica; insuficiência suprarrenal (ex.: doença de Addison); 1.º trimestre da gravidez; uso prolongado no glaucoma crónico de ângulo fechado não congestivo; antecedentes de edema pulmonar não cardiogénico ou de PEGA com acetazolamida.",
+  "prec": "Hemograma e ionograma antes e durante o tratamento; acidose em tratamentos prolongados (idosos, DPOC/enfisema); cálculos renais; hiperamoniemia em IH; fotossensibilidade; derrame/descolamento coroideu; edema pulmonar não cardiogénico (suspender); PEGA; reações cutâneas graves; vigiar comportamento suicida (uso em epilepsia). Interfere com o doseamento de teofilina por HPLC; pode dar teste de dopagem positivo.",
+  "intx": "AAS em doses altas: acidose grave e toxicidade do SNC. ↑ fenitoína (e carbamazepina; ↓ primidona); osteomalacia com antiepiléticos. Lítio: ↑ excreção (↓ níveis). Topiramato: evitar (cálculos renais); outros inibidores da anidrase carbónica: não aconselhado. Ciclosporina, quinidina, anfetaminas, efedrina, memantina: alcalinização da urina com alteração da eliminação. Metenamina: não recomendado. Ciprofloxacina (cristalúria), triazolam (depressão respiratória), timolol. Hipocaliemia com corticoides, anfotericina B, digoxina e tiazidas. Pode potenciar antidiabéticos orais.",
   "int": [
    [
     "acido-acetilsalicilico",
@@ -668,13 +698,15 @@
     1
    ]
   ],
-  "pos": "Mal de montanha (prevenção): 125 mg 2×/dia, desde 1 dia antes da subida até 2 dias no ponto mais alto (ou após descida). Tratamento: 250 mg 2×/dia.\nGlaucoma: 250–1000 mg/dia em tomas divididas.",
-  "ir": "ClCr 10–50: cada 12 h; <10: evitar.",
-  "ih": "Evitar (risco de encefalopatia hepática).",
-  "ped": "Mal de montanha: 2,5 mg/kg (máx. 125 mg) cada 12 h.",
-  "gr": "Evitar, sobretudo no 1.º trimestre.",
+  "pos": "Edema: 250 mg/dia de manhã; se resposta insuficiente, 250 mg em dias alternados ou 250 mg/dia durante 2 dias seguidos e 1 de pausa.\nGlaucoma de ângulo aberto: 250 mg 1–4×/dia (>1 g/dia sem benefício adicional).\nGlaucoma secundário e pré-operatório do agudo de ângulo fechado: 250–1000 mg/dia em várias tomas (250 mg cada 4 h).\nEpilepsia (adjuvante): iniciar 250 mg 1×/dia; 250–1000 mg/dia (8–20 mg/kg/dia) em várias tomas.\nMal agudo de montanha, prevenção: 125 mg 2×/dia, desde 1 dia antes da subida até 2 dias no ponto mais alto (ou após descida); tratamento: 250 mg 2×/dia (não consta do RCM; confirmar).",
+  "ir": "ClCr ≥60: sem ajuste sistemático; 10–59: reduzir a dose para metade ou espaçar as tomas (de cada 6–8 h para cada 12 h); <10: contraindicada.",
+  "ih": "Contraindicada na IH grave e na cirrose; precaução na IH ligeira a moderada (pode agravar a hiperamoniemia).",
+  "ped": "Segurança e eficácia não estabelecidas em ≤12 anos. Diurético (>12 anos): 5 mg/kg 1×/dia de manhã. Epilepsia e glaucoma: 8–30 mg/kg/dia em doses divididas, máx. 750 mg/dia. Mal agudo de montanha: 2,5 mg/kg (máx. 125 mg) cada 12 h (não consta do RCM; confirmar).",
+  "gr": "Contraindicada no 1.º trimestre; depois, só na ausência de alternativas mais seguras (toxicidade embriofetal em animais).",
   "tags": "diuretico, inibidor-anidrase-carbonica, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Edemox 250 mg (AEMPS/CIMA, Espanha, nreg 24408), de 21-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/24408/FT_24408.html",
+  "al": "Excretada no leite em níveis baixos; improvável efeito adverso, mas ponderar interromper a amamentação ou o tratamento."
  },
  {
   "id": "manitol",
@@ -683,11 +715,11 @@
   "cod": "3.4.1.5",
   "marcas": "Manitol (vários; sol. 10% e 20%)",
   "apres": "sol. p/ perf. 10%, 20%",
-  "ind": "Hipertensão intracraniana (edema cerebral); hipertensão intraocular grave; promoção de diurese em situações selecionadas.",
+  "ind": "Prevenção da insuficiência renal aguda (após resposta positiva ao teste de perfusão); redução da pressão intracraniana e edema cerebral com barreira hematoencefálica íntegra; diurese forçada para promover a excreção urinária de substâncias tóxicas; apoio ao tratamento sistémico do glaucoma agudo.",
   "ea": "Sobrecarga de volume e edema pulmonar, desequilíbrios eletrolíticos (hipo/hipernatremia), desidratação; lesão renal aguda com doses elevadas; flebite.",
-  "ci": "Anúria estabelecida; edema pulmonar ou insuficiência cardíaca congestiva; desidratação grave; hemorragia intracraniana ativa (exceto durante craniotomia).",
-  "prec": "Vigiar osmolalidade sérica (evitar >320 mOsm/kg) ou gap osmolar, sódio, função renal e balanço hídrico. Pode cristalizar a baixas temperaturas: usar filtro.",
-  "intx": "Aumenta excreção do lítio. Potencia nefrotoxicidade de aminoglicosídeos e ciclosporina.",
+  "ci": "Hipersensibilidade; oligúria ou anúria persistente após o teste de perfusão; IC grave; edema ou congestão pulmonar graves; desidratação grave; hiperosmolaridade sérica (>320 mOsm/L); hemorragia intracraniana (exceto durante craniotomia); obstrução do trato urinário; alteração da barreira hematoencefálica.",
+  "prec": "Monitorizar água, eletrólitos, equilíbrio ácido-base, osmolaridade sérica (evitar >320 mOsm/L), função renal e cardíaca e PA. Precaução na hipervolemia e IC compensada; corrigir a desidratação antes; suspender se surgir lesão renal; possível hipertensão intracraniana de rebound; não usar o mesmo sistema de perfusão que o de sangue (pseudoaglutinação); extravasamento da solução a 20 % pode causar necrose. Interfere no doseamento de fosfato inorgânico e etilenoglicol. Pode cristalizar a baixas temperaturas: usar filtro.",
+  "intx": "Aumenta a excreção renal do lítio (monitorizar níveis). Ciclosporina: vacuolização renal em transplantados. Glicósidos cardíacos: monitorizar K⁺ (perdas aumentadas, sobretudo com diuréticos) e ajustar a dose. Diuréticos: ajustar a dose. Potencia a nefrotoxicidade de aminoglicosídeos (não consta do RCM; confirmar).",
   "int": [
    [
     "litio",
@@ -706,12 +738,14 @@
    ]
   ],
   "pos": "Hipertensão intracraniana: 0,25–1 g/kg IV em 15–30 min; repetir cada 6–8 h se necessário, de acordo com osmolalidade.",
-  "ir": "Contraindicado em anúria; em IR usar dose de teste (0,2 g/kg) e vigiar diurese.",
+  "ir": "Oligúria marcada ou suspeita de IR: teste de perfusão com 0,2 g/kg em bólus (diurese ≥30–50 mL/h nas 2–3 h seguintes; repetir 1 vez); se persistir oligúria ou anúria, contraindicado.",
   "ih": "Sem ajuste.",
-  "ped": "0,25–1 g/kg IV.",
-  "gr": "Usar só se necessário.",
+  "ped": "<12 anos: necessidades não estabelecidas; fazer o mesmo teste de perfusão que nos adultos; considera-se adequada a dose de 0,25–2 g/kg.",
+  "gr": "Atravessa a placenta; sem dados em grávidas (estudos em animais sem efeitos adversos); usar com precaução e a dose mais baixa possível.",
   "tags": "diuretico, diuretico-osmotico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Osmofundina Concentrada 20 % (AEMPS/CIMA, Espanha, nreg 43560), de 16-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. A FT de Osmofundina 10 % (nreg 43559, 05-02-2020) tem texto idêntico nas secções consultadas. Secção 4.8 inexistente nas duas FT.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/43560/FT_43560.html",
+  "al": "Desconhece-se se é excretado no leite; administrar com a devida precaução durante a amamentação."
  },
  {
   "id": "captopril",
@@ -720,9 +754,9 @@
   "cod": "3.4.2.1",
   "marcas": "Genéricos",
   "apres": "comp. 25, 50 mg",
-  "ind": "Hipertensão arterial (incluindo urgência hipertensiva, via oral); insuficiência cardíaca; pós-enfarte; nefropatia diabética.",
-  "ea": "Tosse seca, hipotensão, hipercaliemia, agravamento da função renal; angioedema; disgeusia, exantema; neutropenia (rara).",
-  "ci": "Antecedentes de angioedema; gravidez (2.º e 3.º trimestres); associação com aliscireno em diabéticos ou TFG <60; associação com sacubitril/valsartan (intervalo de 36 h).",
+  "ind": "Hipertensão arterial; insuficiência cardíaca crónica com disfunção sistólica (com diurético e, se apropriado, digitálicos e β-bloqueantes); enfarte do miocárdio (curta duração, 4 semanas, nas primeiras 24 h em doentes estáveis; prevenção a longo prazo da IC sintomática na disfunção VE assintomática, FE <40 %); nefropatia diabética macroproteinúrica no diabetes tipo 1. Urgência hipertensiva por via oral (não consta do RCM; confirmar).",
+  "ea": "Frequentes: anorexia, alterações do sono, disgeusia, tonturas, cefaleia, parestesia, tosse seca irritativa, dispneia, náuseas, vómitos, dor abdominal, diarreia. Pouco frequentes: hipotensão, taquicardia, angina, rubor. Muito raros: neutropenia/agranulocitose (sobretudo com IR ou doença do colagénio), hipercaliemia, hipoglicemia (síndrome de autoimunidade à insulina). Angioedema.",
+  "ci": "Hipersensibilidade ao captopril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (intervalo de 36 h; não consta desta FT, ver RCM dos IECA com a CI).",
   "prec": "Estenose bilateral da artéria renal; hipovolemia (hipotensão da 1.ª dose); vigiar creatinina e potássio 1–2 semanas após início. Semivida curta (2–3 tomas/dia).",
   "intx": "Diuréticos poupadores de K⁺, suplementos de K⁺, trimetoprim: hipercaliemia. AINE: lesão renal (tripla associação com diurético). Lítio: ↑ níveis.",
   "int": [
@@ -757,13 +791,15 @@
     2
    ]
   ],
-  "pos": "HTA: 12,5–25 mg 2–3×/dia; máx. 150 mg/dia.\nIC: iniciar 6,25–12,5 mg 2–3×/dia; alvo 50 mg 3×/dia.",
-  "ir": "ClCr 30–59: iniciar 12,5 mg 2×/dia; <30: iniciar 6,25 mg/dia, máx. 75 mg/dia.",
+  "pos": "HTA: iniciar 25–50 mg/dia em 2 tomas; aumentar com intervalos ≥2 semanas até 100–150 mg/dia (máx. 150 mg/dia). SRAA muito ativado (hipovolemia, HTA renovascular, descompensação cardíaca): iniciar 6,25–12,5 mg.\nIC: iniciar 6,25–12,5 mg 2–3×/dia; manutenção 75–150 mg/dia (máx. 150 mg/dia).\nEAM, curto prazo: 6,25 mg, 12,5 mg às 2 h, 25 mg às 12 h; depois 100 mg/dia em 2 tomas durante 4 semanas. Longo prazo (início dias 3–16): 6,25 mg, depois 12,5 mg 3×/dia durante 2 dias, 25 mg 3×/dia; 75–150 mg/dia.\nNefropatia diabética tipo 1: 75–100 mg/dia em várias tomas.",
+  "ir": "ClCr >40: iniciar 25–50 mg/dia, máx. 150 mg/dia; 21–40: iniciar 25 mg/dia, máx. 100 mg/dia; 10–20: iniciar 12,5 mg/dia, máx. 75 mg/dia; <10: iniciar 6,25 mg/dia, máx. 37,5 mg/dia.",
   "ih": "Sem ajuste.",
-  "ped": "0,3 mg/kg/dose 2–3×/dia (uso especializado).",
+  "ped": "Eficácia e segurança não completamente estabelecidas; só se outras medidas de controlo da PA falharem. Dose inicial 0,30 mg/kg (0,15 mg/kg em disfunção renal, prematuros, recém-nascidos e lactentes), geralmente 3×/dia; ajustar individualmente. Neonatos: risco de hipotensão prolongada, oligúria e convulsões.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; evitar no 1.º.",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Captopril Cinfa 25 mg (AEMPS/CIMA, Espanha, nreg 62304), de 26-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. (Capoten não consta como comercializado no CIMA.)",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62304/FT_62304.html",
+  "al": "Concentrações muito baixas no leite; não recomendado em lactentes prematuros nem nas primeiras semanas pós-parto; decidir entre interromper a amamentação ou o tratamento. Em lactentes mais velhos pode considerar-se se necessário para a mãe, com vigilância do lactente."
  },
  {
   "id": "enalapril",
@@ -772,9 +808,9 @@
   "cod": "3.4.2.1",
   "marcas": "Renitec; genéricos",
   "apres": "comp. 5, 20 mg",
-  "ind": "Hipertensão arterial; insuficiência cardíaca; disfunção ventricular esquerda assintomática.",
+  "ind": "Hipertensão arterial; insuficiência cardíaca sintomática; prevenção da insuficiência cardíaca sintomática na disfunção ventricular esquerda assintomática (FE ≤35 %).",
   "ea": "Tosse seca, tonturas, hipotensão, hipercaliemia, agravamento da função renal; angioedema; cefaleia.",
-  "ci": "Antecedentes de angioedema; gravidez (2.º e 3.º trimestres); associação com aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (intervalo de 36 h).",
+  "ci": "Hipersensibilidade ao enalapril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose).",
   "prec": "Estenose bilateral da artéria renal; hipovolemia; vigiar creatinina e potássio. Estenose aórtica grave.",
   "intx": "Hipercaliemia com poupadores de K⁺, suplementos, trimetoprim; AINE; lítio.",
   "int": [
@@ -809,13 +845,15 @@
     2
    ]
   ],
-  "pos": "HTA: iniciar 5 mg 1×/dia (2,5 mg se diurético ou hipovolemia); manutenção 10–20 mg/dia; máx. 40 mg/dia.\nIC: iniciar 2,5 mg 1–2×/dia; alvo 10–20 mg 2×/dia.",
-  "ir": "ClCr 30–80: iniciar 5–10 mg/dia; 10–29: iniciar 2,5 mg/dia; diálise: 2,5 mg nos dias de diálise.",
+  "pos": "HTA: iniciar 5 mg 1×/dia (5 mg ou menos se SRAA muito ativado ou diurético em dose alta); manutenção habitual 20 mg/dia; máx. 40 mg/dia.\nIC/disfunção VE assintomática: iniciar 2,5 mg/dia; aumentar em 2–4 semanas até 20 mg/dia em 1–2 tomas (máx. 40 mg/dia em 2 tomas).",
+  "ir": "ClCr 31–79: iniciar 5–10 mg/dia; 11–30: iniciar 2,5 mg/dia; <11: 2,5 mg nos dias de diálise (enalaprilato dialisável), ajustando à PA nos restantes dias.",
   "ih": "Sem ajuste habitual.",
-  "ped": ">20 kg: 2,5 mg/dia, até 20 mg (20–50 kg) ou 40 mg (>50 kg).",
-  "gr": "Contraindicado no 2.º e 3.º trimestres; evitar no 1.º. Compatível com aleitamento.",
+  "ped": "Hipertensão, comprimidos: 20 a <50 kg: iniciar 2,5 mg 1×/dia (máx. 20 mg/dia); ≥50 kg: iniciar 5 mg 1×/dia (máx. 40 mg/dia). Não recomendado em recém-nascidos nem com TFG <30 mL/min/1,73 m².",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (salvo se o tratamento for essencial).",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Renitec 20 mg (AEMPS/CIMA, Espanha, nreg 57773), de 19-01-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57773/FT_57773.html",
+  "al": "Concentrações muito baixas no leite; não recomendado em lactentes prematuros nem nas primeiras semanas pós-parto (risco hipotético CV e renal); em lactentes mais velhos pode considerar-se se necessário para a mãe, com vigilância do lactente."
  },
  {
   "id": "lisinopril",
@@ -824,9 +862,9 @@
   "cod": "3.4.2.1",
   "marcas": "Zestril; genéricos",
   "apres": "comp. 5, 20 mg",
-  "ind": "Hipertensão arterial; insuficiência cardíaca; enfarte agudo do miocárdio (nas primeiras 24 h, com estabilidade hemodinâmica); nefropatia diabética.",
+  "ind": "Hipertensão arterial; insuficiência cardíaca sintomática; tratamento de curta duração (6 semanas) de doentes hemodinamicamente estáveis nas 24 h seguintes a um enfarte agudo do miocárdio; doença renal em hipertensos com diabetes tipo 2 e nefropatia incipiente.",
   "ea": "Tosse seca, tonturas, hipotensão, hipercaliemia, agravamento da função renal; angioedema.",
-  "ci": "Antecedentes de angioedema; gravidez (2.º e 3.º trimestres); associação com aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (intervalo de 36 h).",
+  "ci": "Hipersensibilidade ao lisinopril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose).",
   "prec": "Como os outros IECA. Excreção renal inalterada.",
   "intx": "Hipercaliemia com poupadores de K⁺; AINE; lítio.",
   "int": [
@@ -859,10 +897,12 @@
   "pos": "HTA: iniciar 10 mg 1×/dia; manutenção 20 mg; máx. 80 mg/dia.\nIC: iniciar 2,5 mg 1×/dia; alvo 20–35 mg/dia.\nEAM: 5 mg, 5 mg após 24 h, depois 10 mg/dia.",
   "ir": "ClCr 31–80: iniciar 5–10 mg; 10–30: iniciar 2,5–5 mg; <10 ou diálise: 2,5 mg.",
   "ih": "Sem ajuste.",
-  "ped": "6–16 anos: 2,5 mg (20–50 kg) ou 5 mg (>50 kg) 1×/dia.",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ped": "Hipertensão, 6–16 anos: iniciar 2,5 mg 1×/dia (20 a <50 kg) ou 5 mg 1×/dia (≥50 kg); máx. 20 mg/dia (20–<50 kg) ou 40 mg/dia (≥50 kg). Não recomendado <6 anos, com TFG <30 mL/min/1,73 m² nem noutras indicações que não a hipertensão.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Zestril 20 mg (AEMPS/CIMA, Espanha, nreg 59127), de 31-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59127/FT_59127.html",
+  "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com perfil de segurança melhor estabelecido, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "perindopril",
@@ -873,7 +913,7 @@
   "apres": "comp. 5, 10 mg (arginina); 4, 8 mg (terc-butilamina); associações com amlodipina e indapamida",
   "ind": "Hipertensão arterial; insuficiência cardíaca; doença coronária estável (redução de eventos).",
   "ea": "Tosse, tonturas, cefaleia, hipotensão, hipercaliemia, agravamento da função renal; angioedema.",
-  "ci": "Antecedentes de angioedema; gravidez (2.º e 3.º trimestres); aliscireno em diabéticos ou TFG <60; sacubitril/valsartan.",
+  "ci": "Hipersensibilidade ao perindopril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose; não consta da FT consultada).",
   "prec": "Atenção às duas formas de sal (doses não equivalentes em mg: 5 mg arginina ≈ 4 mg terc-butilamina).",
   "intx": "Hipercaliemia com poupadores de K⁺; AINE; lítio.",
   "int": [
@@ -904,12 +944,14 @@
    ]
   ],
   "pos": "HTA e doença coronária: 5 mg (arginina) 1×/dia, aumentar a 10 mg após 1 mês.\nIC: 2,5 mg 1×/dia, até 5 mg.\nIdosos: iniciar 2,5 mg.",
-  "ir": "ClCr 30–59: 2,5 mg/dia; 15–29: 2,5 mg em dias alternados; diálise: 2,5 mg no dia de diálise.",
+  "ir": "ClCr ≥60: dose habitual; 30–59: 2,5 mg arginina (2 mg terc-butilamina)/dia; 15–29: 2,5 mg arginina (2 mg terc-butilamina) em dias alternados; <15 (hemodiálise): 2,5 mg arginina (2 mg terc-butilamina) no dia da diálise, tomado após a diálise.",
   "ih": "Sem ajuste.",
   "ped": "Não recomendado.",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Perindopril TecniGen 4 mg (terc-butilamina) (AEMPS/CIMA, Espanha, nreg 72240), de 26-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. Esta FT cobre apenas o sal terc-butilamina (4 e 8 mg) e HTA/IC: o sal arginina e a doença coronária estável ficam por confirmar.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/72240/FT_72240.html",
+  "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "candesartan",
@@ -918,9 +960,9 @@
   "cod": "3.4.2.2",
   "marcas": "Atacand; Blopress; genéricos",
   "apres": "comp. 8, 16, 32 mg (e associação com hidroclorotiazida)",
-  "ind": "Hipertensão arterial; insuficiência cardíaca com FE reduzida (quando IECA não tolerado ou em associação).",
+  "ind": "Hipertensão arterial primária em adultos e hipertensão em crianças e adolescentes dos 6 aos <18 anos; insuficiência cardíaca em adultos com disfunção sistólica VE (FEVE ≤40 %) quando os IECA não são tolerados, ou como adjuvante do IECA na IC sintomática apesar de terapêutica ótima quando não toleram antagonistas dos mineralocorticoides.",
   "ea": "Tonturas, hipotensão, hipercaliemia, agravamento da função renal; raramente angioedema.",
-  "ci": "Gravidez (2.º e 3.º trimestres); IH grave ou colestase; associação com aliscireno em diabéticos ou TFG <60.",
+  "ci": "Hipersensibilidade; 2.º e 3.º trimestres da gravidez; IH grave e/ou colestase; crianças <1 ano; aliscireno em diabéticos ou TFG <60.",
   "prec": "Estenose bilateral da artéria renal; hipovolemia; vigiar creatinina e potássio. Evitar associação IECA + ARA (duplo bloqueio).",
   "intx": "Poupadores de K⁺, suplementos, trimetoprim: hipercaliemia. AINE: lesão renal. Lítio: ↑ níveis.",
   "int": [
@@ -950,13 +992,15 @@
     2
    ]
   ],
-  "pos": "HTA: 8 mg 1×/dia; até 32 mg 1×/dia.\nIC: iniciar 4 mg 1×/dia; duplicar cada 2 semanas até 32 mg.",
-  "ir": "ClCr <30: iniciar 4 mg; vigiar K⁺ e creatinina.",
+  "pos": "HTA: iniciar e manter 8 mg 1×/dia (4 mg se risco de depleção de volume); aumentar a 16 mg e até 32 mg 1×/dia.\nIC: iniciar 4 mg 1×/dia; duplicar a intervalos ≥2 semanas até 32 mg 1×/dia ou à dose máxima tolerada; pode associar-se a IECA na IC sintomática se intolerância aos antagonistas dos mineralocorticoides (evitar IECA + poupador de K⁺ + candesartan).",
+  "ir": "Qualquer grau de IR (incl. hemodiálise): na HTA iniciar 4 mg e ajustar à resposta; na IC não é necessário ajuste inicial. ClCr <15: experiência limitada.",
   "ih": "Ligeira/moderada: iniciar 4 mg; grave: contraindicado.",
-  "ped": "6–18 anos: 4 mg (até 8 mg se <50 kg; 16 mg se ≥50 kg).",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ped": "6 a <18 anos (HTA): iniciar 4 mg 1×/dia; <50 kg: até 8 mg; ≥50 kg: até 8 mg e depois 16 mg se necessário. Contraindicado <1 ano; 1 a <6 anos sem recomendação posológica; IC pediátrica: não estabelecido. Não estudado com TFG <30 mL/min/1,73 m².",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (usar alternativa em planeamento de gravidez, salvo essencial).",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Atacand 8 mg (AEMPS/CIMA, Espanha, nreg 61893), de 26-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61893/FT_61893.html",
+  "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "losartan",
@@ -965,9 +1009,9 @@
   "cod": "3.4.2.2",
   "marcas": "Cozaar; genéricos",
   "apres": "comp. 50, 100 mg (e associação com hidroclorotiazida)",
-  "ind": "Hipertensão arterial; nefropatia diabética tipo 2 com proteinúria; insuficiência cardíaca (quando IECA não tolerado).",
+  "ind": "Hipertensão essencial em adultos e em crianças e adolescentes dos 6 aos 18 anos; doença renal em adultos hipertensos com diabetes tipo 2 e proteinúria ≥0,5 g/dia; IC crónica em adultos quando o IECA não é adequado (incompatibilidade, sobretudo tosse, ou contraindicação), FEVE ≤40 % e clinicamente estáveis (não trocar IECA em doentes estabilizados); redução do risco de AVC em hipertensos com hipertrofia ventricular esquerda no ECG.",
   "ea": "Tonturas, hipotensão, hipercaliemia; ligeira descida do ácido úrico (efeito uricosúrico).",
-  "ci": "Gravidez (2.º e 3.º trimestres); IH grave; associação com aliscireno em diabéticos ou TFG <60.",
+  "ci": "Hipersensibilidade; 2.º e 3.º trimestres da gravidez; IH grave; aliscireno em diabéticos ou TFG <60.",
   "prec": "Como os outros ARA. Hipovolemia: iniciar 25 mg.",
   "intx": "Poupadores de K⁺; AINE; lítio. Fluconazol e rifampicina alteram o metabolito ativo (CYP2C9).",
   "int": [
@@ -997,13 +1041,15 @@
     2
    ]
   ],
-  "pos": "HTA: 50 mg 1×/dia; até 100 mg.\nIC: iniciar 12,5 mg 1×/dia; titular até 150 mg.",
+  "pos": "HTA: 50 mg 1×/dia (iniciar com 25 mg se depleção de volume; considerar 25 mg se >75 anos); até 100 mg 1×/dia.\nNefropatia diabética tipo 2 com proteinúria: 50 mg 1×/dia; aumentar a 100 mg ao fim de 1 mês.\nIC: iniciar 12,5 mg 1×/dia; aumentos semanais (25, 50, 100 mg) até máx. 150 mg/dia.\nRedução do risco de AVC (HVE): 50 mg 1×/dia; juntar hidroclorotiazida em dose baixa e/ou aumentar a 100 mg.",
   "ir": "Sem ajuste de dose inicial; vigiar K⁺.",
-  "ih": "Iniciar com dose mais baixa; evitar em IH grave.",
-  "ped": "≥6 anos, 20–50 kg: 25 mg (máx. 50 mg); >50 kg: 50 mg (máx. 100 mg).",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ih": "IH com antecedentes: considerar dose mais baixa; IH grave: contraindicado (sem experiência clínica). Não recomendado em crianças com IH.",
+  "ped": "6–18 anos (comprimidos): >20 a <50 kg: 25 mg 1×/dia (excecionalmente até 50 mg); >50 kg: 50 mg 1×/dia (excecionalmente até 100 mg); doses >1,4 mg/kg ou >100 mg/dia não estudadas. Não recomendado <6 anos, com TFG <30 mL/min/1,73 m² ou com IH.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Cozaar 50 mg (AEMPS/CIMA, Espanha, nreg 60913), de 13-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html",
+  "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "valsartan",
@@ -1012,9 +1058,9 @@
   "cod": "3.4.2.2",
   "marcas": "Diovan; genéricos",
   "apres": "comp. 40, 80, 160, 320 mg (e associações com amlodipina e hidroclorotiazida)",
-  "ind": "Hipertensão arterial; insuficiência cardíaca; pós-enfarte com disfunção ventricular.",
+  "ind": "Hipertensão arterial essencial em adultos e hipertensão em crianças e adolescentes dos 6 aos <18 anos; insuficiência cardíaca sintomática em adultos quando os IECA não são tolerados (ou como adjuvante do IECA em intolerantes a β-bloqueantes sem possibilidade de antagonistas dos mineralocorticoides); enfarte do miocárdio recente (12 h–10 dias), clinicamente estável, com IC sintomática ou disfunção sistólica VE assintomática.",
   "ea": "Tonturas, hipotensão, hipercaliemia, agravamento da função renal.",
-  "ci": "Gravidez (2.º e 3.º trimestres); IH grave, cirrose biliar, colestase; associação com aliscireno em diabéticos ou TFG <60.",
+  "ci": "Hipersensibilidade; IH grave, cirrose biliar e colestase; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60.",
   "prec": "Como os outros ARA.",
   "intx": "Poupadores de K⁺; AINE; lítio.",
   "int": [
@@ -1044,13 +1090,15 @@
     2
    ]
   ],
-  "pos": "HTA: 80–160 mg 1×/dia; máx. 320 mg.\nIC: 40 mg 2×/dia, titular até 160 mg 2×/dia.\nPós-EAM: 20 mg 2×/dia, até 160 mg 2×/dia.",
-  "ir": "ClCr <30: precaução (dados limitados).",
+  "pos": "HTA: iniciar 80 mg 1×/dia; aumentar a 160 mg e até máx. 320 mg.\nIC: iniciar 40 mg 2×/dia; aumentar a intervalos ≥2 semanas até 160 mg 2×/dia (máx. 320 mg/dia em doses divididas).\nPós-EAM: iniciar 12 h–10 dias após o enfarte com 20 mg 2×/dia; titular até 160 mg 2×/dia (80 mg 2×/dia por volta das 2 semanas; dose máxima por volta dos 3 meses).",
+  "ir": "ClCr >10: sem ajuste de dose; <10 ou diálise: sem experiência de segurança, usar com precaução.",
   "ih": "Ligeira/moderada: máx. 80 mg/dia; grave: contraindicado.",
-  "ped": "6–18 anos: 40 mg (<35 kg) ou 80 mg (≥35 kg) 1×/dia.",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ped": "6 a <18 anos (HTA, comprimidos): iniciar 40 mg 1×/dia (<35 kg) ou 80 mg 1×/dia (≥35 kg); doses máximas estudadas: 18–<35 kg 80 mg; 35–<80 kg 160 mg; 80–160 kg 320 mg. Solução oral: exposição ~1,7× superior (preferida se não deglute comprimidos). Não recomendado com ClCr <30 mL/min, em diálise, nem em IC/pós-EAM <18 anos.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Diovan 160 mg (AEMPS/CIMA, Espanha, nreg 64473), de 12-05-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64473/FT_64473.html",
+  "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "irbesartan",
@@ -1059,11 +1107,11 @@
   "cod": "3.4.2.2",
   "marcas": "Aprovel; Karvea; genéricos",
   "apres": "comp. 75, 150, 300 mg (e associação com hidroclorotiazida)",
-  "ind": "Hipertensão arterial; nefropatia diabética tipo 2 com hipertensão.",
-  "ea": "Tonturas, hipercaliemia, fadiga, hipotensão ortostática.",
-  "ci": "Gravidez (2.º e 3.º trimestres); associação com aliscireno em diabéticos ou TFG <60.",
+  "ind": "Hipertensão arterial essencial em adultos; doença renal em adultos com hipertensão e diabetes tipo 2, no âmbito de um regime anti-hipertensor.",
+  "ea": "Frequentes: tonturas, tontura/hipotensão ortostática, náuseas/vómitos, dor musculosquelética, fadiga. Hipercaliemia (muito frequente em diabéticos com doença renal), aumento da CK. Pouco frequentes: taquicardia, rubor, tosse, diarreia, disfunção sexual. Raros: angioedema intestinal. Frequência desconhecida: angioedema, hipersensibilidade, hepatite, insuficiência renal, trombocitopenia, hipoglicemia.",
+  "ci": "Hipersensibilidade; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60.",
   "prec": "Como os outros ARA.",
-  "intx": "Poupadores de K⁺; AINE; lítio.",
+  "intx": "Poupadores de K⁺, suplementos, substitutos de sal e heparina: hipercaliemia (não recomendado). Lítio: não recomendado (monitorizar níveis). AINE: ↓ efeito anti-hipertensor e risco de agravamento renal. Repaglinida: ↑ Cmax 1,8× e AUC 1,3× (pode requerer ajuste). IECA/aliscireno/outro ARA: duplo bloqueio não recomendado.",
   "int": [
    [
     "k-poupador",
@@ -1086,13 +1134,15 @@
     2
    ]
   ],
-  "pos": "150 mg 1×/dia; até 300 mg (dose da nefropatia).",
+  "pos": "Iniciar e manter 150 mg 1×/dia, com ou sem alimentos (considerar 75 mg em hemodialisados e em >75 anos); se necessário 300 mg 1×/dia ou associar outro anti-hipertensor (ex.: hidroclorotiazida).\nDiabetes tipo 2 hipertensos: iniciar 150 mg e titular até 300 mg 1×/dia (dose de manutenção preferível para a doença renal).",
   "ir": "Sem ajuste; em hemodiálise iniciar 75 mg.",
-  "ih": "Sem ajuste em IH ligeira/moderada.",
-  "ped": "Não recomendado.",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ih": "Ligeira a moderada: sem ajuste; sem experiência clínica em IH grave.",
+  "ped": "Segurança e eficácia não estabelecidas em <18 anos; sem recomendação posológica.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Aprovel (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aprovel-epar-product-information_pt.pdf",
+  "al": "Sem informação sobre o uso durante o aleitamento: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "olmesartan-medoxomilo",
@@ -1101,9 +1151,9 @@
   "cod": "3.4.2.2",
   "marcas": "Olmetec; Benicar; genéricos",
   "apres": "comp. 10, 20, 40 mg (e associações com amlodipina e hidroclorotiazida)",
-  "ind": "Hipertensão arterial.",
+  "ind": "Hipertensão essencial em adultos e hipertensão em crianças e adolescentes dos 6 aos <18 anos.",
   "ea": "Tonturas, cefaleia; hipercaliemia; enteropatia tipo sprue (diarreia crónica, perda de peso) rara mas característica.",
-  "ci": "Gravidez (2.º e 3.º trimestres); obstrução biliar; associação com aliscireno em diabéticos ou TFG <60.",
+  "ci": "Hipersensibilidade; 2.º e 3.º trimestres da gravidez; obstrução biliar; aliscireno em diabéticos ou TFG <60.",
   "prec": "Suspeitar de enteropatia perante diarreia crónica grave. Como os outros ARA.",
   "intx": "Poupadores de K⁺; AINE; lítio; colesevelam (separar tomas 4 h).",
   "int": [
@@ -1131,10 +1181,12 @@
   "pos": "10–20 mg 1×/dia; até 40 mg.",
   "ir": "ClCr 20–60: máx. 20 mg/dia; <20: não recomendado.",
   "ih": "Moderada: iniciar 10 mg, máx. 20 mg; grave: não recomendado.",
-  "ped": "6–18 anos: 10 mg (20–35 kg, máx. 20 mg) ou 20 mg (≥35 kg, máx. 40 mg).",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ped": "6 a <18 anos: iniciar 10 mg 1×/dia; se PA não controlada, 20 mg/dia; peso >35 kg: até 40 mg/dia; peso <35 kg: máx. 20 mg/dia. 1–5 anos: sem recomendação posológica; <1 ano: não usar.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Olmetec 20 mg (AEMPS/CIMA, Espanha, nreg 65496), de 10-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65496/FT_65496.html",
+  "al": "Desconhece-se se é excretado no leite humano (excretado no leite de rata): não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "telmisartan",
@@ -1143,11 +1195,11 @@
   "cod": "3.4.2.2",
   "marcas": "Micardis; Pritor; genéricos",
   "apres": "comp. 20, 40, 80 mg (e associações)",
-  "ind": "Hipertensão arterial; prevenção cardiovascular em doentes de alto risco.",
+  "ind": "Hipertensão essencial no adulto; redução da morbilidade cardiovascular em adultos com doença aterotrombótica cardiovascular manifesta (história de doença coronária, AVC ou doença arterial periférica) ou diabetes tipo 2 com lesão de órgãos-alvo documentada.",
   "ea": "Tonturas, hipotensão, hipercaliemia; dor lombar; sintomas gastrointestinais.",
-  "ci": "Gravidez (2.º e 3.º trimestres); obstrução biliar; IH grave; associação com aliscireno em diabéticos ou TFG <60.",
+  "ci": "Hipersensibilidade; 2.º e 3.º trimestres da gravidez; perturbações obstrutivas biliares; compromisso hepático grave; aliscireno em diabéticos ou TFG <60.",
   "prec": "Excreção biliar: precaução em IH. Aumenta níveis de digoxina.",
-  "intx": "Digoxina (↑ níveis), poupadores de K⁺, AINE, lítio.",
+  "intx": "Digoxina: ↑ Cmax 49 % e vale 20 % (monitorizar níveis ao iniciar, ajustar e suspender). Poupadores de K⁺, suplementos e substitutos de sal: não recomendado. Lítio: monitorizar níveis. AINE: ↓ efeito anti-hipertensor e risco renal. Diuréticos em dose alta prévia: hipotensão. Corticosteroides sistémicos: ↓ efeito. Ramipril: ↑ Cmax/AUC até 2,5×. Duplo bloqueio do SRAA não recomendado.",
   "int": [
    [
     "digoxina",
@@ -1170,13 +1222,15 @@
     2
    ]
   ],
-  "pos": "40 mg 1×/dia (20–80 mg). Prevenção CV: 80 mg 1×/dia.",
-  "ir": "Sem ajuste; precaução em diálise.",
+  "pos": "HTA: 40 mg 1×/dia (algumas doses de 20 mg; Micardis 20 mg não é comercializado); máx. 80 mg 1×/dia; efeito máximo em 4–8 semanas.\nPrevenção CV: 80 mg 1×/dia (doses <80 mg: eficácia desconhecida); vigiar a PA no início. Comprimidos inteiros, retirados do blister só na altura da toma.",
+  "ir": "Ligeiro a moderado: sem ajuste; grave ou hemodiálise: experiência limitada, dose inicial 20 mg; não é removido por hemofiltração (não dialisável).",
   "ih": "Ligeira/moderada: máx. 40 mg/dia; grave: contraindicado.",
-  "ped": "Não recomendado.",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "ped": "Segurança e eficácia não estabelecidas em <18 anos; sem recomendação posológica.",
+  "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (toxicidade reprodutiva em animais).",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Micardis (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/micardis-epar-product-information_pt.pdf",
+  "al": "Sem informação sobre o uso durante o aleitamento: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros."
  },
  {
   "id": "sacubitril-valsartan",
@@ -1185,11 +1239,11 @@
   "cod": "3.4.2.2",
   "marcas": "Entresto",
   "apres": "comp. 24/26, 49/51, 97/103 mg",
-  "ind": "Insuficiência cardíaca crónica sintomática com fração de ejeção reduzida.",
-  "ea": "Hipotensão (frequente), hipercaliemia, agravamento da função renal, tonturas, tosse; angioedema.",
-  "ci": "Associação com IECA (suspender IECA ≥36 h antes); antecedentes de angioedema; IH grave, cirrose biliar ou colestase; gravidez (2.º e 3.º trimestres); associação com aliscireno em diabéticos ou TFG <60.",
-  "prec": "Não associar a outro ARA. Iniciar com PA sistólica ≥100 mmHg. Vigiar K⁺ e creatinina. O BNP sobe com o sacubitril (usar NT-proBNP).",
-  "intx": "IECA: angioedema. Poupadores de K⁺ e suplementos: hipercaliemia. AINE; lítio. Estatinas: ↑ ligeiro dos níveis (OATP1B1).",
+  "ind": "Insuficiência cardíaca crónica sintomática com fração de ejeção reduzida em adultos; insuficiência cardíaca crónica sintomática com disfunção sistólica ventricular esquerda em crianças e adolescentes com ≥1 ano.",
+  "ea": "Muito frequentes: hipotensão (17,6 %), hipercaliemia (11,6 %), compromisso renal (10,1 %). Frequentes: tonturas, cefaleias, síncope, hipotensão ortostática, tosse, diarreia, náuseas, gastrite, anemia, hipocaliemia, hipoglicemia, fadiga, astenia, insuficiência renal. Pouco frequentes: angioedema (0,5 %; 2,4 % em raça negra), hipersensibilidade. Raros: alucinações.",
+  "ci": "Hipersensibilidade; uso concomitante de IECA (e até 36 h após suspender o IECA); antecedentes de angioedema associado a IECA ou ARA; angioedema hereditário ou idiopático; aliscireno em diabéticos ou TFGe <60; IH grave, cirrose biliar ou colestase; 2.º e 3.º trimestres da gravidez.",
+  "prec": "Não associar a outro ARA nem a IECA; PAS ≥100 mmHg e K⁺ ≤5,4 mmol/L para iniciar; vigiar PA, K⁺ e função renal; hipotensão sintomática (sobretudo ≥65 anos, doença renal, PAS <112); corrigir depleção de volume; angioedema: suspender e não reintroduzir (maior incidência em raça negra); doença renal terminal: não recomendado. O BNP sobe com o sacubitril (usar NT-proBNP) (não consta do RCM consultado; confirmar).",
+  "intx": "IECA: contraindicado (36 h). ARA/aliscireno: não associar. Poupadores de K⁺, antagonistas mineralocorticoides, suplementos e heparina: monitorizar K⁺ e creatinina. AINE: risco renal. Lítio: não recomendado. Estatinas (OATP1B1/1B3): precaução (Cmax da atorvastatina até 2×). Sildenafil/IPDE5: ↓ adicional da PA. Furosemida: ↓ Cmax 50 %. Rifampicina, ciclosporina, tenofovir/cidofovir, ritonavir: ↑ exposição. Metformina: ↓ Cmax e AUC 23 %.",
   "int": [
    [
     "ieca",
@@ -1222,13 +1276,15 @@
     2
    ]
   ],
-  "pos": "Iniciar 49/51 mg 2×/dia (24/26 mg 2×/dia se PAS 100–110, sem IECA/ARA prévio ou com dose baixa, TFG <30 ou IH moderada); duplicar cada 2–4 semanas até 97/103 mg 2×/dia.",
-  "ir": "TFG 30–60: considerar iniciar 24/26 mg 2×/dia; <30: iniciar 24/26 mg 2×/dia com precaução; doença renal terminal: não recomendado.",
-  "ih": "Child-Pugh B: iniciar 24/26 mg 2×/dia; C: contraindicado.",
-  "ped": "≥1 ano com disfunção sistólica: dose por peso (uso especializado).",
-  "gr": "Contraindicado no 2.º e 3.º trimestres.",
+  "pos": "Iniciar 49/51 mg 2×/dia; duplicar a cada 2–4 semanas até 97/103 mg 2×/dia, conforme tolerado.\nIniciar 24/26 mg 2×/dia (duplicar a cada 3–4 semanas) se sem IECA/ARA ou com doses baixas, PAS 100–110 mmHg, TFGe <60 ou IH moderada.\nNão iniciar se K⁺ >5,4 mmol/L ou PAS <100 mmHg, nem até 36 h após o último IECA. Dose esquecida: tomar a seguinte à hora habitual.",
+  "ir": "TFG 60–90: sem ajuste; 30–59: considerar metade da dose inicial (24/26 mg 2×/dia); <30: precaução, metade da dose inicial (experiência muito limitada); doença renal terminal: não recomendado.",
+  "ih": "Child-Pugh A: sem ajuste; B ou AST/ALT >2× LSN: precaução, metade da dose inicial; C, cirrose biliar e colestase: contraindicado.",
+  "ped": "≥1 ano: comprimidos só se ≥40 kg; <40 kg: granulado. Dose inicial/alvo 2×/dia: <40 kg: 1,6 mg/kg (alvo 3,1 mg/kg); 40–<50 kg: 24/26 mg (alvo 72/78 mg); ≥50 kg: 49/51 mg (alvo 97/103 mg); aumentar a cada 2–4 semanas. Metade da dose inicial se sem IECA/ARA ou doses baixas, TFGe <60 ou IH moderada. Não iniciar com K⁺ >5,3 mmol/L ou PAS <5.º percentil. <1 ano: não estabelecido.",
+  "gr": "Não recomendado no 1.º trimestre; contraindicado no 2.º e 3.º. Sem dados em grávidas (toxicidade reprodutiva em animais).",
   "tags": "ara, inibidor-neprilisina, anti-hipertensor, hipercaliemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Entresto (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/entresto-epar-product-information_pt.pdf",
+  "al": "Sacubitril e o metabolito LBQ657 excretados no leite em quantidades muito baixas (valsartan abaixo do limite de deteção); sem informação suficiente: amamentação não recomendada."
  },
  {
   "id": "lercanidipina",
@@ -1237,10 +1293,10 @@
   "cod": "3.4.3",
   "marcas": "Zanidip; genéricos",
   "apres": "comp. 10, 20 mg (e associação com enalapril)",
-  "ind": "Hipertensão arterial ligeira a moderada.",
+  "ind": "Hipertensão essencial ligeira a moderada em adultos.",
   "ea": "Cefaleia, rubor, edema periférico (menos que amlodipina), taquicardia, palpitações.",
-  "ci": "Estenose aórtica grave; angina instável ou EAM recente (<1 mês); insuficiência cardíaca descompensada; IR ou IH graves; inibidores potentes do CYP3A4; ciclosporina; sumo de toranja.",
-  "prec": "Tomar ≥15 min antes da refeição.",
+  "ci": "Hipersensibilidade; obstrução da via de saída do ventrículo esquerdo; IC congestiva não tratada; angina instável ou EAM no último mês; IH grave; IR grave (TFG <30 mL/min), incluindo diálise; inibidores potentes do CYP3A4, ciclosporina e sumo de toranja.",
+  "prec": "Tomar de preferência de manhã, ≥15 min antes da refeição, sem sumo de toranja; evitar álcool. Precaução na doença do nó sinusal sem pacemaker, disfunção VE e doença coronária isquémica (angina pode agravar-se); diálise peritoneal: possível turvação do efluente (triglicéridos), sem confundir com peritonite; indutores do CYP3A4 reduzem o efeito.",
   "intx": "Inibidores potentes do CYP3A4 e ciclosporina (contraindicados); indutores reduzem efeito.",
   "int": [
    [
@@ -1260,12 +1316,14 @@
    ]
   ],
   "pos": "10 mg 1×/dia antes do pequeno-almoço; aumentar a 20 mg após 2 semanas se necessário.",
-  "ir": "ClCr 30–59: precaução; <30: contraindicada.",
-  "ih": "Ligeira/moderada: precaução; grave: contraindicada.",
+  "ir": "ClCr 30–89: precaução ao iniciar e ao aumentar para 20 mg; <30 (incluindo diálise): contraindicada.",
+  "ih": "Ligeira a moderada: precaução ao iniciar e ao aumentar para 20 mg (o efeito anti-hipertensor pode aumentar; considerar ajuste); grave: contraindicada.",
   "ped": "Não recomendada.",
   "gr": "Não recomendada.",
   "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Zanidip 10 mg (AEMPS/CIMA, Espanha, nreg 61653), de 16-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61653/FT_61653.html",
+  "al": "Desconhece-se se é excretada no leite; não pode excluir-se risco para o lactente: não deve ser utilizada durante a amamentação."
  },
  {
   "id": "nifedipina",
@@ -1277,7 +1335,7 @@
   "ind": "Hipertensão arterial; angina estável; fenómeno de Raynaud (off-label); tocólise (off-label).",
   "ea": "Cefaleia, rubor, edema maleolar, taquicardia reflexa, tonturas; hiperplasia gengival.",
   "ci": "Choque cardiogénico; estenose aórtica grave; angina instável ou EAM no 1.º mês; associação com rifampicina. Não usar cápsulas de libertação imediata na crise hipertensiva (hipotensão e isquemia).",
-  "prec": "Formulações de libertação controlada não devem ser partidas. Em doentes com estenose GI, risco de obstrução (comprimido inerte nas fezes).",
+  "prec": "Comprimidos de libertação prolongada engolidos inteiros, sem partir; risco de obstrução em estenose GI (bezoar, comprimido inerte nas fezes); falsos positivos em exames de bário. Cautela em hipotensão grave (PAS <90), IC manifesta, estenose aórtica severa, hemodiálise/hipertensão maligna, hipovolemia e função ventricular deprimida (β-bloqueantes, digoxina). Monitorizar PA com sulfato de magnésio IV. Evitar sumo de toranja.",
   "intx": "Indutores do CYP3A4 (rifampicina, carbamazepina, fenitoína) reduzem acentuadamente; inibidores aumentam; sumo de toranja.",
   "int": [
    [
@@ -1303,11 +1361,13 @@
   ],
   "pos": "LP: 30–60 mg 1×/dia; máx. 90–120 mg/dia.",
   "ir": "Sem ajuste.",
-  "ih": "Reduzir dose em IH; vigiar.",
-  "ped": "Uso especializado.",
-  "gr": "Usada como anti-hipertensor e tocolítico na gravidez (prática corrente fora do RCM).",
+  "ih": "IH ligeira, moderada ou grave: seguimento cuidadoso; pode ser necessária redução da dose (farmacocinética não estudada na IH grave: usar com precaução).",
+  "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
+  "gr": "Não usar na gravidez salvo necessidade clínica; reservar para hipertensão grave sem resposta ao tratamento standard (efeitos teratogénicos, embriotóxicos e fetotóxicos em animais; aumento descrito de asfixia perinatal, cesariana, prematuridade e RCIU). Edema agudo do pulmão descrito como tocolítico (sobretudo gémeos, via IV, β2-agonistas). Uso como tocolítico: prática corrente fora do RCM (não consta do RCM; confirmar).",
   "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Adalat Oros 30 mg (AEMPS/CIMA, Espanha, nreg 59538), de 21-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. Atenção: a ficha refere Adalat CR (libertação controlada), a FT é de Adalat Oros (libertação prolongada, OROS): produtos distintos, pelo que as alterações dependentes da formulação ficam como 'A confirmar'.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59538/FT_59538.html",
+  "al": "Excretada no leite em concentração próxima da sérica; não recomendado na amamentação (nas formulações de libertação imediata propõe-se adiar a amamentação 3–4 h após a toma)."
  },
  {
   "id": "nimodipina",
@@ -1318,7 +1378,7 @@
   "apres": "comp. 30 mg; sol. p/ perf. 0,2 mg/mL",
   "ind": "Prevenção do défice neurológico isquémico por vasospasmo após hemorragia subaracnoideia aneurismática.",
   "ea": "Hipotensão, cefaleia, rubor, náuseas; elevação de enzimas hepáticas; flebite (IV).",
-  "ci": "Associação com rifampicina ou antiepiléticos indutores (fenobarbital, fenitoína, carbamazepina) na forma oral.",
+  "ci": "Via oral: hipersensibilidade; associação com rifampicina ou antiepiléticos indutores (fenobarbital, fenitoína, carbamazepina); IH grave; edema cerebral generalizado; hipertensão intracraniana grave. Perfusão IV: hipersensibilidade (a FT IV não lista as restantes).",
   "prec": "Vigiar PA; reduzir dose se hipotensão. A solução IV contém etanol e adsorve a PVC (usar sistemas de polietileno).",
   "intx": "Indutores do CYP3A4 (contraindicados na via oral); inibidores aumentam níveis; anti-hipertensores potenciam.",
   "int": [
@@ -1334,12 +1394,14 @@
    ]
   ],
   "pos": "Oral: 60 mg cada 4 h durante 21 dias (iniciar até 4 dias após a HSA).\nIV: 1 mg/h nas primeiras 2 h (0,5 mg/h se <70 kg ou PA instável), depois 2 mg/h.",
-  "ir": "Precaução; vigiar.",
-  "ih": "Cirrose: reduzir dose (ex.: 30 mg cada 4 h) e vigiar PA.",
-  "ped": "Não estabelecida.",
-  "gr": "Usar só se necessária.",
+  "ir": "ClCr <20: precaução; avaliar a necessidade do tratamento e vigiar a função renal.",
+  "ih": "IH ligeira a moderada: precaução; cirrose e IH grave aumentam a biodisponibilidade: ajustar a dose à PA ou suspender (ex.: 30 mg cada 4 h, não consta do RCM; confirmar); IH grave: contraindicada na via oral.",
+  "ped": "Via oral: não recomendado <18 anos (experiência insuficiente); IV: segurança e eficácia não estabelecidas <18 anos.",
+  "gr": "Oral: não indicado na gravidez (sem dados clínicos; estudos em animais não excluem efeitos no desenvolvimento embrionário). IV: ponderar risco/benefício conforme a gravidade.",
   "tags": "antagonista-calcio, di-hidropiridina, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Nimodipino Stadafarma 30 mg comprimidos (AEMPS/CIMA, Espanha, nreg 84780), de 01-10-2024, e Nimodipino Altan 0,2 mg/mL solução para perfusão (nreg 67042), de 19-06-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/84780/FT_84780.html",
+  "al": "Excretado no leite materno em concentrações da ordem das plasmáticas: aconselha-se suspender a amamentação durante o tratamento."
  },
  {
   "id": "felodipina",
@@ -1350,7 +1412,7 @@
   "apres": "comp. LP 2,5, 5, 10 mg",
   "ind": "Hipertensão arterial; angina estável.",
   "ea": "Edema periférico, cefaleia, rubor, palpitações, tonturas; hiperplasia gengival.",
-  "ci": "Angina instável, EAM recente, IC descompensada, estenose aórtica grave, choque cardiogénico; gravidez.",
+  "ci": "Hipersensibilidade; gravidez; IC não compensada; enfarte agudo do miocárdio; angina instável; obstrução valvular hemodinamicamente significativa; obstrução dinâmica do fluxo cardíaco; choque cardiogénico (não consta do RCM consultado; confirmar).",
   "prec": "Sumo de toranja aumenta muito a biodisponibilidade.",
   "intx": "Inibidores do CYP3A4 (itraconazol, claritromicina, toranja) e indutores.",
   "int": [
@@ -1365,13 +1427,15 @@
     2
    ]
   ],
-  "pos": "5 mg 1×/dia (2,5 mg em idosos); 2,5–10 mg/dia.",
+  "pos": "HTA: iniciar 5 mg 1×/dia de manhã (2,5 mg ou 10 mg conforme resposta); manutenção habitual 5 mg.\nAngina: iniciar 5 mg 1×/dia; aumentar a 10 mg se necessário.\nIdosos: considerar iniciar com a dose mais baixa disponível (2,5 mg). Comprimidos inteiros, em jejum ou após refeição ligeira pouco gorda.",
   "ir": "Sem ajuste.",
-  "ih": "Iniciar 2,5 mg.",
-  "ped": "Não recomendada.",
+  "ih": "Concentrações plasmáticas aumentadas: podem responder a doses mais baixas (iniciar 2,5 mg).",
+  "ped": "Experiência limitada em ensaios clínicos em hipertensos pediátricos; sem recomendação posológica no RCM consultado.",
   "gr": "Contraindicada.",
   "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Plendil 5 mg (AEMPS/CIMA, Espanha, nreg 59269), de 23-06-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59269/FT_59269.html",
+  "al": "Felodipina detetada no leite materno; dados insuficientes: tratamento não recomendado durante a amamentação."
  },
  {
   "id": "atenolol",
@@ -1382,7 +1446,7 @@
   "apres": "comp. 50, 100 mg (e associação com clorotalidona)",
   "ind": "Hipertensão arterial; angina de peito; arritmias supraventriculares; fase precoce do enfarte.",
   "ea": "Bradicardia, extremidades frias, fadiga, perturbações do sono; broncospasmo em suscetíveis; disfunção erétil.",
-  "ci": "Bradicardia sintomática; bloqueio AV de 2.º/3.º grau; doença do nó sinusal; choque cardiogénico; IC descompensada; doença arterial periférica grave; acidose metabólica; feocromocitoma não tratado.",
+  "ci": "Hipersensibilidade; bradicardia; choque cardiogénico; hipotensão; acidose metabólica; perturbações graves da circulação arterial periférica; bloqueio AV de 2.º ou 3.º grau; síndrome do nó sinusal (seno enfermo); feocromocitoma não tratado; insuficiência cardíaca não controlada.",
   "prec": "Asma/DPOC: preferir outros (cardiosseletividade relativa). Diabetes: mascara hipoglicemia. Não suspender abruptamente. Excreção renal.",
   "intx": "Verapamilo/diltiazem: bradicardia, bloqueio. Clonidina: rebound hipertensivo na suspensão. Antiarrítmicos.",
   "int": [
@@ -1407,13 +1471,15 @@
     1
    ]
   ],
-  "pos": "HTA: 50–100 mg 1×/dia. Angina: 100 mg/dia em 1–2 tomas.",
-  "ir": "ClCr 15–35: máx. 50 mg/dia; <15: máx. 25 mg/dia ou 50 mg em dias alternados; hemodiálise: 25–50 mg após diálise.",
+  "pos": "HTA: 50–100 mg 1×/dia.\nAngina: 100 mg 1×/dia ou 50 mg 2×/dia (doses superiores raramente aumentam a eficácia).\nArritmias (após controlo IV): manutenção 50–100 mg/dia em toma única.\nEAM precoce (≤12 h): 5–10 mg IV lentos (1 mg/min), 50 mg oral 15 min depois, 50 mg às 12 h e depois 100 mg 1×/dia; tardio: 100 mg/dia.\nIdosos: considerar reduzir a dose, sobretudo com IR.",
+  "ir": "ClCr >35: sem acumulação significativa; 15–35: 50 mg/dia; <15: 25 mg/dia ou 50 mg em dias alternados; hemodiálise: 50 mg após cada diálise, em meio hospitalar (risco de descida brusca da PA).",
   "ih": "Sem ajuste.",
-  "ped": "0,5–1 mg/kg/dia (uso especializado).",
-  "gr": "Associado a restrição do crescimento fetal; preferir labetalol.",
+  "ped": "Sem experiência em crianças: uso não recomendado. 0,5–1 mg/kg/dia usado em contexto especializado (não consta do RCM; confirmar).",
+  "gr": "Atravessa a placenta; sem estudos no 1.º trimestre (dano fetal não excluível); associado a restrição do crescimento fetal em HTA leve a moderada; usar só se o benefício justificar o risco, sobretudo no 1.º e 2.º trimestres. Preferir labetalol (não consta do RCM; confirmar).",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Tenormin 50 mg (AEMPS/CIMA, Espanha, nreg 56967), de 25-03-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56967/FT_56967.html",
+  "al": "Excretado no leite materno; risco de hipoglicemia e bradicardia no lactente: precaução."
  },
  {
   "id": "metoprolol",
@@ -1422,9 +1488,9 @@
   "cod": "3.4.4.2.1",
   "marcas": "Lopresor; Seloken; genéricos",
   "apres": "comp. 100 mg (tartarato); comp. LP 47,5, 95, 190 mg (succinato); sol. inj. 1 mg/mL",
-  "ind": "Hipertensão arterial; angina de peito; arritmias (controlo da frequência); pós-enfarte; insuficiência cardíaca com FE reduzida (succinato); profilaxia da enxaqueca.",
+  "ind": "Hipertensão arterial; angina de peito (profilaxia prolongada); arritmias cardíacas (sobretudo taquicardias supraventriculares); hipertiroidismo (adjuvante); profilaxia da enxaqueca; enfarte do miocárdio confirmado ou suspeito (via IV e seguimento oral); insuficiência cardíaca com FE reduzida (succinato) (não consta das FT consultadas; confirmar).",
   "ea": "Bradicardia, fadiga, extremidades frias, tonturas; broncospasmo em suscetíveis; perturbações do sono.",
-  "ci": "Bradicardia sintomática; bloqueio AV de 2.º/3.º grau; doença do nó sinusal; choque cardiogénico; IC descompensada; doença arterial periférica grave.",
+  "ci": "Hipersensibilidade; bloqueio AV de 2.º ou 3.º grau; IC descompensada; bradicardia sinusal clinicamente relevante (<45–50 bpm); doença do nó sinusal; perturbações graves da circulação arterial periférica; choque cardiogénico; feocromocitoma não tratado; hipotensão; asma brônquica grave e antecedentes de broncospasmo grave; no enfarte: FC <45–50 bpm, intervalo PR >0,24 s, PAS <100 mmHg e/ou IC grave.",
   "prec": "Metabolizado pelo CYP2D6 (inibidores aumentam níveis). Não suspender abruptamente. Mascara hipoglicemia e tirotoxicose.",
   "intx": "Inibidores do CYP2D6 (fluoxetina, paroxetina, bupropiom, propafenona); verapamilo/diltiazem; clonidina.",
   "int": [
@@ -1449,13 +1515,15 @@
     2
    ]
   ],
-  "pos": "HTA: 100–200 mg/dia.\nIC (succinato): iniciar 11,875–23,75 mg 1×/dia; duplicar cada 2 semanas até 190 mg.\nTaquiarritmia IV: 2,5–5 mg em 2 min, repetir até 15 mg.",
+  "pos": "HTA: 100–200 mg/dia de manhã ou em 2 tomas (até 400 mg).\nAngina: 100–200 mg/dia em 2 tomas (até 400 mg).\nArritmias: 100–150 mg/dia em 2–3 tomas (até 300 mg).\nHipertiroidismo: 150–200 mg/dia (até 400 mg) em 3–4 tomas.\nEnxaqueca: 100 mg de manhã; se necessário 200 mg/dia em 2 tomas.\nTaquiarritmia IV: até 5 mg a 1–2 mg/min, repetir a cada 5 min; dose total habitual 10–15 mg.\nEAM IV (UCI): 3 bólus de 5 mg com intervalos de 2 min, seguidos de 50 mg oral 4×/dia durante 48 h; manutenção 100 mg 2×/dia.\nIC (succinato): iniciar 11,875–23,75 mg 1×/dia; duplicar cada 2 semanas até 190 mg (não consta das FT consultadas; confirmar).",
   "ir": "Sem ajuste.",
-  "ih": "Reduzir dose em IH grave.",
-  "ped": "Uso especializado.",
-  "gr": "Pode ser usado; vigiar crescimento fetal e bradicardia/hipoglicemia neonatais.",
+  "ih": "Oral: iniciar com dose baixa e aumentar gradualmente conforme a resposta (níveis aumentados). IV: habitualmente sem ajuste na cirrose; considerar reduzir a dose só com sinais de IH grave (ex.: shunt hepático).",
+  "ped": "Segurança e eficácia não estabelecidas; sem estudos em crianças (experiência limitada).",
+  "gr": "Dados limitados: sem malformações atribuíveis ao metoprolol, mas os β-bloqueantes podem reduzir a perfusão placentária (RCIU, morte intrauterina, aborto, parto prematuro) e causar bradicardia fetal/neonatal. Não administrar na gravidez salvo se imprescindível (RCM do injetável); vigiar bradicardia/hipoglicemia neonatais.",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor, cyp2d6",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Lopresor 100 mg (tartarato, oral; AEMPS/CIMA, Espanha, nreg 54503), de 27-11-2026, e Beloken 1 mg/ml (injetável; nreg 56989), de 27-11-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. A forma de succinato (libertação prolongada) e a IC com FE reduzida não foram cobertas.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54503/FT_54503.html",
+  "al": "Excretado em pequenas quantidades no leite (<1 mg/dia para 1 L de leite); vigiar sinais de bloqueio β no lactente."
  },
  {
   "id": "nebivolol",
@@ -1464,9 +1532,9 @@
   "cod": "3.4.4.2.1",
   "marcas": "Nebilet; genéricos",
   "apres": "comp. 5 mg",
-  "ind": "Hipertensão arterial; insuficiência cardíaca crónica estável em idosos ≥70 anos.",
+  "ind": "Hipertensão essencial; insuficiência cardíaca crónica estável ligeira a moderada, em associação à terapêutica standard, em idosos ≥70 anos.",
   "ea": "Cefaleia, tonturas, fadiga, parestesias, bradicardia; edema.",
-  "ci": "IH; insuficiência cardíaca descompensada; choque; bradicardia, doença do nó sinusal, bloqueio AV de 2.º/3.º grau; broncospasmo; doença arterial periférica grave.",
+  "ci": "Hipersensibilidade; IH ou função hepática alterada; IC aguda, choque cardiogénico ou descompensação com inotrópicos IV; doença do seio (incl. bloqueio sino-auricular); bloqueio AV de 2.º/3.º grau (sem pacemaker); antecedentes de broncospasmo e asma; feocromocitoma não tratado; acidose metabólica; bradicardia (FC <60 bpm antes do início); hipotensão (PAS <90 mmHg); alterações graves da circulação periférica.",
   "prec": "Metabolizado pelo CYP2D6. Não suspender abruptamente.",
   "intx": "Inibidores do CYP2D6; verapamilo/diltiazem; antiarrítmicos.",
   "int": [
@@ -1486,13 +1554,15 @@
     2
    ]
   ],
-  "pos": "HTA: 5 mg 1×/dia (idosos: 2,5 mg).\nIC: iniciar 1,25 mg/dia; titular até 10 mg/dia.",
-  "ir": "Iniciar 2,5 mg.",
+  "pos": "HTA: 5 mg 1×/dia à mesma hora (idosos >65 anos: iniciar 2,5 mg; precaução >75 anos).\nIC: iniciar 1,25 mg/dia; aumentar semanal ou quinzenalmente para 2,5, 5 e 10 mg/dia (máx. 10 mg/dia); início e cada aumento sob supervisão ≥2 h; IC estável sem agudização nas últimas 6 semanas; não suspender bruscamente (reduzir a dose semanal para metade).",
+  "ir": "HTA: iniciar 2,5 mg/dia (aumentar a 5 mg se necessário); IC: sem ajuste na IR ligeira a moderada; creatinina sérica ≥250 µmol/L (IR grave): não recomendado.",
   "ih": "Contraindicado.",
   "ped": "Não recomendado.",
-  "gr": "Usar só se necessário.",
+  "gr": "Não usar na gravidez salvo se claramente necessário (β-bloqueantes reduzem a perfusão placentária: RCIU, morte intrauterina, aborto, parto prematuro); se necessário, vigiar o fluxo uteroplacentário e o crescimento fetal; vigiar o recém-nascido (hipoglicemia e bradicardia nos 3 primeiros dias).",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor, cyp2d6",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Lobivon 5 mg (AEMPS/CIMA, Espanha, nreg 61428), de 08-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61428/FT_61428.html",
+  "al": "Excretado no leite de animais; desconhece-se se passa para o leite humano; os β-bloqueantes lipofílicos (como o nebivolol) passam em grau variável e o risco para o lactente não pode ser excluído: as mães não devem amamentar."
  },
  {
   "id": "carvedilol",
@@ -1501,9 +1571,9 @@
   "cod": "3.4.4.2.3",
   "marcas": "Dilbloc; genéricos",
   "apres": "comp. 6,25, 25 mg",
-  "ind": "Insuficiência cardíaca com FE reduzida; hipertensão arterial; angina estável.",
+  "ind": "Hipertensão essencial; cardiopatia isquémica (tratamento prolongado: angina crónica estável, isquemia miocárdica silenciosa, angina instável, disfunção isquémica do VE); insuficiência cardíaca congestiva sintomática moderada a grave, de origem isquémica ou não, em associação à terapêutica standard (diuréticos, IECA, digoxina e/ou vasodilatadores).",
   "ea": "Tonturas, hipotensão ortostática, fadiga, bradicardia; agravamento transitório da IC no início; edema; hiperglicemia.",
-  "ci": "IC descompensada a necessitar inotrópicos IV; asma; bradicardia grave, bloqueio AV de 2.º/3.º grau, doença do nó sinusal; choque; IH clinicamente significativa.",
+  "ci": "Hipersensibilidade; IC descompensada NYHA IV com inotrópicos IV; DPOC com componente broncospástico sob terapêutica oral ou inalada; disfunção hepática clinicamente manifesta; asma brônquica; bloqueio AV de 2.º/3.º grau (sem pacemaker); bradicardia grave (<50 bpm); choque cardiogénico; doença do nó sinusal (incl. bloqueio sino-auricular); hipotensão grave (PAS <85 mmHg).",
   "prec": "Titulação lenta. Tomar com alimentos para reduzir hipotensão ortostática. Não suspender abruptamente.",
   "intx": "Verapamilo/diltiazem; amiodarona; digoxina (↑ níveis); ciclosporina (↑ níveis).",
   "int": [
@@ -1533,13 +1603,15 @@
     2
    ]
   ],
-  "pos": "IC: 3,125 mg 2×/dia; duplicar a cada ≥2 semanas até 25 mg 2×/dia (50 mg 2×/dia se >85 kg).\nHTA: 12,5 mg/dia durante 2 dias, depois 25 mg/dia (até 50 mg).",
-  "ir": "Sem ajuste.",
+  "pos": "HTA: 12,5 mg 1×/dia durante 2 dias; depois 25 mg 1×/dia; se necessário aumentar a intervalos ≥2 semanas até máx. 50 mg/dia (1 ou 2 tomas). Idosos: iniciar 12,5 mg/dia.\nCardiopatia isquémica: 12,5 mg 2×/dia durante 2 dias; depois 25 mg 2×/dia; máx. 100 mg/dia em 2 tomas (idosos: máx. 50 mg/dia).\nIC: 3,125 mg 2×/dia durante 2 semanas; duplicar a intervalos ≥2 semanas até 25 mg 2×/dia (50 mg 2×/dia se >85 kg), tomado com alimentos; se interrompido >1 semana, reiniciar com 3,125 mg 2×/dia. Suspensão gradual (1–2 semanas).",
+  "ir": "Sem evidência de necessidade de ajuste; monitorizar a função renal na IC com PAS <100 mmHg, cardiopatia isquémica, doença vascular difusa e/ou IR subjacente.",
   "ih": "Contraindicado se IH significativa.",
-  "ped": "Não recomendado.",
-  "gr": "Usar só se necessário.",
+  "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
+  "gr": "Não usar na gravidez salvo se os benefícios esperados compensarem amplamente os riscos (β-bloqueantes ↓ perfusão placentária: morte intrauterina, prematuridade; hipoglicemia e bradicardia fetais/neonatais). Sem evidência de teratogenicidade em animais.",
   "tags": "betabloqueante, bloqueador-alfa, bradicardizante, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Carvedilol Cinfa 25 mg (AEMPS/CIMA, Espanha, nreg 68328), de 01-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68328/FT_68328.html",
+  "al": "Excreção em leite humano não estabelecida (leite de rata: sim); como a maioria dos β-bloqueantes lipofílicos, passará para o leite: amamentação não recomendada."
  },
  {
   "id": "propranolol",
@@ -1548,9 +1620,9 @@
   "cod": "3.4.4.2.2",
   "marcas": "Inderal; genéricos",
   "apres": "comp. 10, 40 mg; cáps. LP 80, 160 mg",
-  "ind": "Hipertensão portal (profilaxia da hemorragia varicosa); profilaxia da enxaqueca; tremor essencial; tirotoxicose (controlo sintomático); ansiedade somática; hemangioma infantil (formulação própria); angina, arritmias e HTA (menos usado).",
+  "ind": "Hipertensão portal (profilaxia da hemorragia digestiva alta por varizes esofágicas); profilaxia da enxaqueca; tremor essencial; hipertiroidismo e tirotoxicose; angina de peito; hipertensão arterial; profilaxia a longo prazo do reenfarte; miocardiopatia hipertrófica obstrutiva; arritmias supraventriculares e ventriculares; feocromocitoma (com bloqueador α). Ansiedade somática (não consta do RCM; confirmar); hemangioma infantil: formulação própria (Hemangiol).",
   "ea": "Bradicardia, fadiga, extremidades frias, broncospasmo; pesadelos, insónia, depressão; hipoglicemia (crianças); mascara sinais de hipoglicemia.",
-  "ci": "Asma ou antecedentes de broncospasmo; bradicardia, bloqueio AV de 2.º/3.º grau; choque; IC descompensada; doença arterial periférica grave; angina de Prinzmetal; acidose metabólica.",
+  "ci": "Hipersensibilidade; descompensação cardíaca não tratada adequadamente; síndrome do nó sinusal/bloqueio sino-auricular; antecedentes de broncospasmo ou asma, DPOC; acidose metabólica; bloqueio AV de 2.º/3.º grau; propensão para hipoglicemia (ex.: jejum prolongado); choque cardiogénico; feocromocitoma não tratado; bradicardia intensa; hipotensão grave; perturbações arteriais periféricas graves; angina de Prinzmetal.",
   "prec": "Não suspender abruptamente. Cirrose: titular pela frequência (alvo 55–60/min) e PA; suspender se hipotensão, LRA ou PBE com instabilidade.",
   "intx": "Verapamilo/diltiazem; lidocaína e rizatriptano (↑ níveis); fluvoxamina (↑ níveis); clonidina.",
   "int": [
@@ -1581,12 +1653,14 @@
    ]
   ],
   "pos": "Hipertensão portal: 20–40 mg 2×/dia; titular até frequência 55–60/min (máx. 160 mg/dia, 80 mg com ascite).\nEnxaqueca: 40 mg 2–3×/dia ou LP 80–160 mg/dia.\nTremor essencial: 40 mg 2–3×/dia, até 120–320 mg/dia.\nTirotoxicose: 10–40 mg 3–4×/dia.",
-  "ir": "Sem ajuste habitual; precaução.",
-  "ih": "Reduzir dose (metabolização hepática extensa).",
-  "ped": "Hemangioma: formulação pediátrica própria. Arritmias: 0,25–0,5 mg/kg 3–4×/dia.",
-  "gr": "Pode ser usado; vigiar crescimento fetal e bradicardia/hipoglicemia neonatais.",
+  "ir": "Concentrações podem aumentar na IR significativa e em hemodiálise: precaução ao iniciar e ao escolher a dose inicial.",
+  "ih": "Biodisponibilidade aumentada: pode ser necessário ajustar a dose; hepatopatia grave (ex.: cirrose): dose inicial baixa (≤20 mg 3×/dia) com vigilância da resposta (FC).",
+  "ped": "Arritmias: 0,25–0,5 mg/kg 3–4×/dia, ajustado à resposta. Enxaqueca: <12 anos 20 mg 2–3×/dia; >12 anos dose de adulto. Hemangioma: formulação pediátrica própria.",
+  "gr": "Não administrar na gravidez salvo se fundamental; sem indícios de teratogenia; β-bloqueantes reduzem o fluxo placentário (morte fetal intrauterina, imaturidade, parto prematuro); hipoglicemia e bradicardia no recém-nascido, bradicardia fetal; maior risco de complicações cardíacas e pulmonares no neonato.",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Propranolol Accord 40 mg (AEMPS/CIMA, Espanha, nreg 77175), de 28-05-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. Hemangiol (solução oral pediátrica) não foi usado.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/77175/FT_77175.html",
+  "al": "Os β-bloqueantes, sobretudo lipofílicos, passam para o leite em grau variável: amamentação não recomendada."
  },
  {
   "id": "labetalol",
@@ -1595,10 +1669,10 @@
   "cod": "3.4.4.2.3",
   "marcas": "Trandate",
   "apres": "comp. 100, 200 mg; sol. inj. 5 mg/mL",
-  "ind": "Hipertensão na gravidez (incluindo pré-eclâmpsia); emergências hipertensivas (IV); hipertensão arterial.",
+  "ind": "Oral: hipertensão arterial; hipertensão na gravidez; angina de peito com hipertensão coexistente.\nIV (doentes hospitalizados): hipertensão grave, incluindo a da gravidez, quando é essencial o controlo rápido da PA; anestesia hipotensora; episódios hipertensivos após EAM.",
   "ea": "Hipotensão postural, tonturas, fadiga, congestão nasal, formigueiro do couro cabeludo; broncospasmo; hepatotoxicidade (rara).",
-  "ci": "Asma ou DPOC com broncospasmo; bradicardia, bloqueio AV de 2.º/3.º grau; choque cardiogénico; IC descompensada.",
-  "prec": "Administrar IV em decúbito. Vigiar provas hepáticas se sintomas.",
+  "ci": "Bloqueio AV de 2.º ou 3.º grau; choque cardiogénico e outros estados com hipotensão grave e prolongada ou bradicardia grave; asma ou antecedentes de obstrução das vias aéreas (mesmo com bloqueadores beta cardiosseletivos); hipersensibilidade ao labetalol. IV: episódios hipertensivos pós-EAM com vasoconstrição periférica sugestiva de baixo débito cardíaco.",
+  "prec": "Administrar IV em decúbito dorsal ou lateral esquerdo; não levantar o doente nas 3 h seguintes. Lesão hepatocelular grave rara: pedir provas hepáticas ao primeiro sinal e suspender definitivamente se disfunção hepática ou icterícia. Cautela com antiarrítmicos classe I e verapamilo. IC: controlar com digitálico e diurético antes de iniciar (IC descompensada: precaução; não consta como contraindicação no RCM). Não suspender bruscamente (cardiopatia isquémica). Interfere nos doseamentos fluorimétricos de catecolaminas urinárias (feocromocitoma).",
   "intx": "Verapamilo/diltiazem; anestésicos halogenados (hipotensão).",
   "int": [
    [
@@ -1612,13 +1686,15 @@
     2
    ]
   ],
-  "pos": "Oral: 100 mg 2×/dia; aumentar até 200–400 mg 2×/dia (máx. 2,4 g/dia em 3–4 tomas).\nIV bólus: 20 mg em 2 min; repetir 20–80 mg cada 10 min (máx. 300 mg).\nPerfusão: 1–2 mg/min (ou 20–160 mg/h), titular.",
+  "pos": "Oral: 100 mg 2×/dia; aumentar 100 mg 2×/dia cada 2–14 dias; muitos doentes controlam com 200 mg 2×/dia; até 400 mg 2×/dia (máx. 800 mg/dia). Idosos: iniciar 50 mg 2×/dia. Gravidez: aumentos semanais de 100 mg 2×/dia, podendo ser necessário esquema 3×/dia (máx. 800 mg/dia).\nIV bólus (doente em decúbito dorsal ou lateral esquerdo): 50 mg em ≥1 min; repetir cada 5 min até resposta (máx. 200 mg).\nPerfusão (1 mg/mL): gravidez 20 mg/h, duplicando cada 30 min até 160 mg/h; hipertensão pós-EAM 15 mg/h até 120 mg/h; outras causas ~2 mg/min até resposta (dose eficaz habitual 50–200 mg).",
   "ir": "Sem ajuste.",
   "ih": "Reduzir dose.",
-  "ped": "Uso especializado.",
-  "gr": "Fármaco de 1.ª linha na hipertensão da gravidez. Compatível com aleitamento.",
+  "ped": "Segurança e eficácia não estabelecidas em crianças.",
+  "gr": "Usar no 1.º trimestre só se o benefício superar o risco; atravessa a placenta (possível bradicardia, hipotensão, hipoglicemia e depressão respiratória neonatais; vigiar o recém-nascido). Evitar uso prolongado de doses altas e associação com hidralazina. Fármaco de 1.ª linha na hipertensão da gravidez (não consta do RCM; confirmar).",
   "tags": "betabloqueante, bloqueador-alfa, anti-hipertensor, bradicardizante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Trandate 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54527), de 18-06-2024, e Trandate 5 mg/ml solução injetável (nreg 55318), de 03-07-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretado no leite materno; não foram descritos efeitos adversos em lactentes; descritos dor e fenómeno de Raynaud nos mamilos.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54527/FT_54527.html"
  },
  {
   "id": "clonidina",
@@ -1627,9 +1703,9 @@
   "cod": "3.4.4.3",
   "marcas": "Catapresan",
   "apres": "comp. 0,15 mg; sol. inj. 0,15 mg/mL",
-  "ind": "Hipertensão arterial (3.ª/4.ª linha); off-label: síndrome de abstinência de opioides/álcool, sedação em cuidados intensivos, afrontamentos.",
+  "ind": "Hipertensão arterial (todas as formas) (3.ª/4.ª linha: não consta do RCM; confirmar). Off-label (não consta do RCM; confirmar): síndrome de abstinência de opioides/álcool, sedação em cuidados intensivos, afrontamentos.",
   "ea": "Sonolência, boca seca, obstipação, tonturas, bradicardia, hipotensão ortostática; depressão; hipertensão de rebound na suspensão abrupta.",
-  "ci": "Bradicardia grave por doença do nó sinusal ou bloqueio AV de 2.º/3.º grau.",
+  "ci": "Hipersensibilidade à clonidina ou aos excipientes; bradiarritmia grave por síndrome do nó sinusal ou bloqueio AV de 2.º ou 3.º grau.",
   "prec": "Suspender gradualmente (2–4 dias). Se associada a bloqueador beta, suspender este primeiro.",
   "intx": "Bloqueadores beta (rebound, bradicardia); antidepressivos tricíclicos (↓ efeito); depressores do SNC (sedação).",
   "int": [
@@ -1649,13 +1725,15 @@
     2
    ]
   ],
-  "pos": "HTA: 0,075–0,15 mg 2–3×/dia; máx. 0,9 mg/dia (habitual ≤0,6 mg/dia).\nIV (urgência): 0,15–0,3 mg lento (10 min).",
-  "ir": "Reduzir dose em IR grave; não é dialisável.",
+  "pos": "HTA: iniciar 0,15 mg à noite; após 10–15 dias 0,15 mg de manhã e à noite; dose média habitual 0,3 mg/dia; se necessário aumentar após 2–4 semanas, de preferência na toma noturna; HTA grave: até 0,3 mg por toma, até 4×/dia (máx. 1,2 mg/dia).\nIV (urgência): 0,15–0,3 mg lento (10 min) (não consta do RCM consultado, que é de comprimidos; confirmar).",
+  "ir": "Ajustar cuidadosamente a dose em função do grau de IR (o RCM não fixa escalões de ClCr). Não dialisável (não consta do RCM; confirmar).",
   "ih": "Sem ajuste.",
-  "ped": "Uso especializado.",
-  "gr": "Usar só se necessária.",
+  "ped": "Não recomendada em menores de 18 anos (dados insuficientes).",
+  "gr": "Preferível evitar na gravidez; se usada, vigiar a mãe e o recém-nascido (atravessa a placenta; pode reduzir a frequência cardíaca fetal; possível subida transitória da PA no recém-nascido).",
   "tags": "agonista-alfa2, anti-hipertensor, sedativo, bradicardizante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Catapresan 0,150 mg comprimidos (AEMPS/CIMA, Espanha, nreg 50669), de 03-05-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite materno; não utilizar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50669/FT_50669.html"
  },
  {
   "id": "metildopa",
@@ -1664,9 +1742,9 @@
   "cod": "3.4.4.3",
   "marcas": "Dopamet",
   "apres": "comp. 250 mg",
-  "ind": "Hipertensão arterial na gravidez.",
+  "ind": "Hipertensão arterial (ligeira, moderada ou grave); usada na hipertensão da gravidez (não consta do RCM; confirmar).",
   "ea": "Sonolência, sedação, cefaleia, boca seca, congestão nasal, depressão; hipotensão ortostática; teste de Coombs positivo e anemia hemolítica; hepatite.",
-  "ci": "Depressão ativa; doença hepática ativa; feocromocitoma; antecedentes de anemia hemolítica pela metildopa; associação com IMAO.",
+  "ci": "Hipersensibilidade à metildopa (incluindo alterações hepáticas associadas a tratamento prévio com metildopa); doença hepática ativa (hepatite aguda, cirrose ativa); depressão; tratamento com IMAO; tumor secretor de catecolaminas (feocromocitoma, paraganglioma); porfiria.",
   "prec": "Hemograma e provas hepáticas periódicas. Suspender após o parto (risco de depressão pós-parto).",
   "intx": "IMAO (crise hipertensiva); lítio (↑ toxicidade); ferro oral (↓ absorção).",
   "int": [
@@ -1686,13 +1764,15 @@
     1
    ]
   ],
-  "pos": "250 mg 2–3×/dia; aumentar a cada 2 dias até 0,5–2 g/dia em 2–4 tomas (máx. 3 g/dia).",
-  "ir": "Aumentar intervalo: ClCr 10–50: cada 8–12 h; <10: cada 12–24 h.",
+  "pos": "Iniciar 250 mg 2–3×/dia durante 48 h; ajustar a intervalos ≥2 dias (habitual 0,5–2 g/dia em 2–4 tomas, não consta do RCM; confirmar); máx. 3 g/dia. Se já medicado com outros anti-hipertensores: dose inicial ≤500 mg/dia. Idosos (>65 anos): iniciar com ≤250 mg/dia; máx. 2 g/dia.",
+  "ir": "ClCr 10–50: aumentar o intervalo para cada 8–12 h; <10: cada 12–24 h (esquema não consta do RCM; confirmar). Doentes com IR podem responder a doses menores.",
   "ih": "Contraindicada em doença hepática ativa.",
   "ped": "10 mg/kg/dia em 2–4 tomas (máx. 65 mg/kg/dia ou 3 g).",
-  "gr": "Fármaco de 1.ª linha na hipertensão crónica da gravidez. Compatível com aleitamento.",
+  "gr": "Usada sob vigilância na hipertensão da gravidez, sem indício de anomalias fetais; atravessa a placenta; avaliar o risco para o feto face ao benefício materno. Fármaco de 1.ª linha na hipertensão crónica da gravidez (não consta do RCM; confirmar).",
   "tags": "agonista-alfa2, anti-hipertensor, sedativo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Aldomet 250 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 37932), de 23-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Passa para o leite materno; precaução na amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/37932/FT_37932.html"
  },
  {
   "id": "doxazosina",
@@ -1701,9 +1781,9 @@
   "cod": "3.4.4.1",
   "marcas": "Cardura; Cardura XL; genéricos",
   "apres": "comp. 2, 4 mg; comp. LP 4, 8 mg",
-  "ind": "Hipertensão arterial (associação); hiperplasia benigna da próstata (sintomas).",
+  "ind": "Hipertensão arterial essencial (isolada ou associada a diurético tiazídico, bloqueador beta, antagonista do cálcio ou IECA); sintomas obstrutivos e irritativos da HBP, em doentes hipertensos ou normotensos.",
   "ea": "Hipotensão ortostática e síncope da 1.ª dose, tonturas, cefaleia, edema, astenia; rinite; síndrome da íris flácida intraoperatória.",
-  "ci": "Hipotensão ortostática prévia; HBP com obstrução urinária alta, ITU crónica ou litíase vesical; hipersensibilidade às quinazolinas.",
+  "ci": "Hipersensibilidade à doxazosina, às quinazolinas ou aos excipientes; antecedentes de hipotensão ortostática; hipotensão; HBP com congestão do trato urinário superior, ITU crónica ou litíase vesical; antecedentes de obstrução gastrointestinal ou esofágica ou redução do lúmen do trato GI; contraindicada em monoterapia na bexiga de rebosamento ou anúria, com ou sem IR progressiva.",
   "prec": "Iniciar ao deitar com dose baixa. Avisar o oftalmologista antes de cirurgia de cataratas.",
   "intx": "Inibidores da PDE5 e outros anti-hipertensores: hipotensão.",
   "int": [
@@ -1718,13 +1798,15 @@
     1
    ]
   ],
-  "pos": "Libertação imediata: 1 mg ao deitar; titular cada 1–2 semanas até 2–8 mg/dia (máx. 16 mg).\nLP: 4 mg 1×/dia (máx. 8 mg).",
-  "ir": "Sem ajuste.",
+  "pos": "Libertação imediata: iniciar 1 mg 1×/dia, de manhã; aumentar após 1–2 semanas para 2, 4 e 8 mg conforme a resposta. HTA: manutenção média 2–4 mg/dia, máx. 16 mg/dia. HBP: habitual 2–4 mg/dia, máx. 8 mg/dia.\nLP: 4 mg 1×/dia; se necessário 8 mg após 4 semanas (máx. 8 mg/dia); de manhã ou à noite, com ou sem alimentos; engolir inteiro.",
+  "ir": "Sem ajuste (farmacocinética inalterada); manter a dose o mais baixa possível e vigiar os aumentos. Não dialisável.",
   "ih": "Precaução; evitar em IH grave.",
-  "ped": "Não recomendada.",
-  "gr": "Usar só se necessária.",
+  "ped": "Segurança e eficácia não estabelecidas em crianças e adolescentes.",
+  "gr": "Só usar na gravidez se o benefício potencial superar o risco (sem estudos adequados em grávidas).",
   "tags": "bloqueador-alfa, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Doxazosina Cinfa 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63067), de 02-02-2022, e Carduran Neo 4 mg comprimidos de libertação modificada (nreg 62655), de 22-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreção no leite muito baixa (dose relativa do lactente <1%), mas dados humanos muito limitados; usar só se o benefício superar os riscos.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63067/FT_63067.html"
  },
  {
   "id": "urapidil",
@@ -1733,11 +1815,11 @@
   "cod": "3.4.4.1",
   "marcas": "Ebrantil",
   "apres": "cáps. LP 30, 60 mg; sol. inj. 5 mg/mL",
-  "ind": "Emergências hipertensivas e hipertensão perioperatória (IV); hipertensão arterial (oral).",
+  "ind": "IV: crises hipertensivas; hipertensão peri e pós-operatória, sobretudo em neurocirurgia e cirurgia cardíaca, em adultos e crianças; proteção perioperatória contra subidas tensionais na anestesia (intubação, extubação).\nOral (LP): hipertensão arterial (não consta do RCM consultado, que é só IV; confirmar).",
   "ea": "Tonturas, cefaleia, náuseas, hipotensão ortostática, palpitações, fadiga.",
-  "ci": "Estenose aórtica ou shunt arteriovenoso (via IV); aleitamento.",
+  "ci": "Hipersensibilidade ao urapidil ou aos excipientes; estenose do istmo da aorta (coartação) ou shunt arteriovenoso, exceto shunt de diálise hemodinamicamente inativo (via IV); aleitamento (não consta do RCM consultado; confirmar).",
   "prec": "Descer a PA de forma controlada (não mais de 25% na 1.ª hora na maioria das emergências). Vigilância hemodinâmica.",
-  "intx": "Outros anti-hipertensores, álcool e cimetidina (↑ efeito).",
+  "intx": "Outros anti-hipertensores, bloqueadores alfa, hipovolemia (diarreia, vómitos) e álcool (↑ efeito); cimetidina (↑ níveis séricos ~15%); associação com IECA não recomendada (informação insuficiente); doses altas prolongam a ação dos barbitúricos.",
   "int": [
    [
     "anti-hipertensor",
@@ -1750,13 +1832,15 @@
     2
    ]
   ],
-  "pos": "IV: 10–50 mg em bólus lento, com PA monitorizada; pode repetir após 5 min. Perfusão: iniciar até 2 mg/min, manutenção média 9 mg/h.\nOral: 30–90 mg 2×/dia.",
-  "ir": "Sem ajuste habitual.",
-  "ih": "Reduzir dose.",
-  "ped": "Não recomendado.",
-  "gr": "Usar só se necessário (dados limitados); evitar durante aleitamento.",
+  "pos": "IV: 10–50 mg em bólus lento, com PA monitorizada; pode repetir após 5 min. Perfusão: iniciar até 2 mg/min, manutenção média 9 mg/h (valores a confirmar no esquema do RCM). Duração máxima da via IV: 7 dias.\nOral: 30–90 mg 2×/dia (não consta do RCM consultado; confirmar).",
+  "ir": "Precaução em IR moderada a grave (vigilância; sem escalões de ClCr no RCM).",
+  "ih": "Precaução em disfunção hepática (redução de dose: não consta do RCM consultado; confirmar).",
+  "ped": "IV: não recomendado por ausência de dados de segurança e eficácia (não usar <5 anos); o RCM refere, para crianças, dose inicial 2 mg/kg/h e manutenção 0,8 mg/kg/h. Oral: não recomendado.",
+  "gr": "Não recomendado na gravidez (atravessa a placenta) nem em mulheres com potencial para engravidar sem contraceção.",
   "tags": "bloqueador-alfa, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Urapidil Accord 5 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 76741), de 17-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretado no leite materno; evitar durante o aleitamento (o propilenoglicol do excipiente deve ser ponderado caso a caso).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/76741/FT_76741.html"
  },
  {
   "id": "hidralazina",
@@ -1765,9 +1849,9 @@
   "cod": "3.4.5",
   "marcas": "Nepresol (confirmar disponibilidade em PT)",
   "apres": "comp. 25 mg; pó p/ sol. inj. 25 mg",
-  "ind": "Hipertensão grave na gravidez/pré-eclâmpsia (IV); insuficiência cardíaca com FE reduzida em associação com nitrato (quando IECA/ARA/ARNI não tolerados); HTA resistente.",
+  "ind": "Oral: hipertensão moderada a grave em associação com outros anti-hipertensores; IC congestiva crónica moderada a grave como complemento de nitratos de ação prolongada em doentes sem resposta adequada a diuréticos e digitálicos.\nIV: hipertensão essencial grave quando a via oral não é possível ou é urgente baixar a PA; pré-eclâmpsia e eclâmpsia.\nIC com FE reduzida em associação com nitrato quando IECA/ARA/ARNI não são tolerados; HTA resistente (não constam do RCM; confirmar).",
   "ea": "Taquicardia reflexa, cefaleia, rubor, palpitações, retenção hídrica; angina; síndrome lúpus-like (doses >100 mg/dia, acetiladores lentos).",
-  "ci": "Lúpus eritematoso sistémico; taquicardia grave; IC de alto débito; cor pulmonale; aneurisma dissecante da aorta; doença coronária sem bloqueador beta.",
+  "ci": "Hipersensibilidade à hidralazina ou aos excipientes; taquicardia intensa; aneurisma dissecante da aorta; IC de alto débito (tirotoxicose); IC direita isolada (cor pulmonale); insuficiência miocárdica por obstrução mecânica (estenose mitral/aórtica, pericardite constritiva); doença reumática da válvula mitral; lúpus eritematoso sistémico idiopático e afins; porfiria; doença arterial coronária (antecedentes); 1.º e 2.º trimestres da gravidez (oral).",
   "prec": "Associar bloqueador beta e diurético na HTA crónica. Vigiar ANA em tratamentos prolongados.",
   "intx": "Outros anti-hipertensores e nitratos: hipotensão.",
   "int": [
@@ -1782,13 +1866,15 @@
     1
    ]
   ],
-  "pos": "IV (pré-eclâmpsia): 5–10 mg lento; repetir cada 20–30 min (máx. 20–30 mg).\nOral: 25 mg 2–3×/dia; IC com nitrato: titular até 75 mg 3×/dia.",
-  "ir": "ClCr <30: aumentar intervalo (cada 8–16 h).",
+  "pos": "Oral, HTA: 12,5 mg cada 6–12 h durante 2–4 dias; depois 25 mg cada 6 h na 1.ª semana e 50 mg cada 6 h; manter a dose mínima eficaz; máx. 200 mg/dia; em associação com diurético e/ou bloqueador beta. IC: iniciar 12,5 mg cada 6–12 h e titular individualmente (máx. 225–300 mg/dia), com nitrato de ação prolongada; antes das refeições.\nIV (adulto): 10–40 mg IM, IV lenta ou perfusão intermitente, repetindo se necessário; pré-eclâmpsia/eclâmpsia: 5 mg IV seguidos de 5–10 mg (intervalo 5–20 mg) cada 20–30 min. Perfusão contínua não recomendada.",
+  "ir": "ClCr 10–50: dose habitual com intervalo de 8 h; <10: cada 8–16 h (acetiladores rápidos) ou cada 12–24 h (acetiladores lentos).",
   "ih": "Reduzir dose.",
-  "ped": "Uso especializado.",
-  "gr": "Usada em emergências hipertensivas da gravidez.",
+  "ped": "Oral: não utilizar (segurança e eficácia não estabelecidas). IV: sem estudos controlados; 1,7–3,5 mg/kg/dia (ou 50–100 mg/m²/dia) em 4–6 doses; dose inicial ≤20 mg.",
+  "gr": "Oral: teratogénica em animais; atravessa a placenta; contraindicada no 1.º e 2.º trimestres; usar só se o benefício justificar o risco (casos isolados de trombocitopenia e hemorragia neonatais no 3.º trimestre). IV: só se o benefício esperado justificar o risco potencial. Usada em emergências hipertensivas da gravidez (não consta do RCM oral; confirmar).",
   "tags": "vasodilatador, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Hydrapres 50 mg comprimidos (AEMPS/CIMA, Espanha, nreg 55960), de 22-10-2024, e Hydrapres 20 mg pó para solução injetável (nreg 56236), de 30-06-2023, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite em baixas concentrações, sem efeitos adversos descritos; vigiar o recém-nascido.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55960/FT_55960.html"
  },
  {
   "id": "nitroglicerina",
@@ -1797,9 +1883,9 @@
   "cod": "3.5.1",
   "marcas": "Nitradisc; Nitromint; Trinipatch; genéricos",
   "apres": "comp. sublingual 0,5 mg; spray sublingual 0,4 mg/dose; sistemas transdérmicos 5, 10 mg/24 h; sol. p/ perf. 1 mg/mL e 5 mg/mL",
-  "ind": "Crise de angina e profilaxia antes de esforço (sublingual); angina estável (transdérmico); síndrome coronária aguda, edema pulmonar agudo e emergências hipertensivas com componente cardíaco (IV).",
+  "ind": "Sublingual: crise de angina de peito e profilaxia antes do esforço; recuperação pós-enfarte; IC ventricular esquerda congestiva.\nTransdérmico: prevenção da angina de peito (monoterapia ou associação).\nIV: dor torácica isquémica grave e prolongada no EAM ou angina instável; IC ventricular esquerda e congestão pulmonar no EAM (edema pulmonar agudo); hipertensão em cirurgia cardíaca ou outras cirurgias; crise hipertensiva com descompensação cardíaca; hipotensão controlada em cirurgia.",
   "ea": "Cefaleia (muito frequente), rubor, hipotensão, tonturas, taquicardia reflexa; tolerância com uso contínuo; metemoglobinemia (doses elevadas).",
-  "ci": "Associação com inibidores da PDE5 (sildenafil, tadalafil, vardenafil) ou riociguat; hipotensão (PAS <90 mmHg); EAM do ventrículo direito; miocardiopatia hipertrófica obstrutiva; estenose aórtica ou mitral grave; tamponamento cardíaco; hipertensão intracraniana.",
+  "ci": "Hipersensibilidade à nitroglicerina ou a nitroderivados; inibidores da PDE5 (sildenafil, tadalafil, vardenafil) e riociguat; hipotensão grave (PAS <90 mmHg); hipovolemia não corrigida; choque/colapso circulatório; choque cardiogénico (salvo manutenção de pressões de enchimento adequadas); anemia grave; hemorragia cerebral, traumatismo craniano ou hipertensão intracraniana; pressão intraocular aumentada (SL e IV); miocardiopatia obstrutiva hipertrófica; estenose aórtica ou mitral, pericardite constritiva; tamponamento cardíaco. EAM do ventrículo direito (não consta do RCM; confirmar).",
   "prec": "Transdérmico: intervalo livre de nitratos de 8–12 h (retirar à noite) para evitar tolerância. Perfusão em sistemas sem PVC.",
   "intx": "Inibidores da PDE5: hipotensão grave (contraindicado). Outros vasodilatadores e álcool.",
   "int": [
@@ -1819,13 +1905,15 @@
     1
    ]
   ],
-  "pos": "Sublingual: 0,4–0,5 mg; repetir cada 5 min até 3 doses (se persistir dor, ativar emergência).\nTransdérmico: 5–10 mg/24 h aplicado 12–14 h/dia.\nIV: iniciar 10–20 µg/min, aumentar 5–10 µg/min cada 3–5 min (até ~200 µg/min) conforme PA e sintomas.",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste.",
+  "pos": "Sublingual: 0,4–0,5 mg; repetir cada 5 min até 3 doses (se persistir dor, ativar emergência) (RCM espanhol, comprimido de 0,8 mg: repetir após 10 min e uma 3.ª dose após mais 10 min; confirmar intervalo e dose no RCM PT).\nTransdérmico: iniciar 5 mg/24 h; se necessário 10 mg ou dois sistemas (máx. 20 mg/dia), aplicado 12–16 h/dia com intervalo livre de nitratos de 8–12 h.\nIV (hospitalar, diluída): iniciar 10–20 µg/min; aumentar 10–20 µg/min cada 5–10 min; resposta habitual 50–100 µg/min (3–6 mg/h); angina grave/EAM 2–8 mg/h (máx. 10 mg/h em situações excecionais); edema pulmonar: 1 mg em 3 min e depois 2–8 mg/h; hipotensão controlada na anestesia 2–10 µg/kg/min.",
+  "ir": "Sem ajuste posológico; precaução em doença renal grave.",
+  "ih": "Sem ajuste posológico; precaução em doença hepática grave.",
   "ped": "Uso especializado.",
-  "gr": "Usar só se necessária.",
+  "gr": "Usar na gravidez só se claramente necessária e sob supervisão médica (sem estudos adequados em grávidas).",
   "tags": "nitrato, vasodilatador, anti-hipertensor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Solinitrina 0,8 mg comprimidos sublinguais (AEMPS/CIMA, Espanha, nreg 55768), de 30-06-2023; Cordiplast 10 mg/24 h sistemas transdérmicos (nreg 60314), de 27-09-2025; e Solinitrina Fuerte 5 mg/ml concentrado para perfusão (nreg 57127), de 05-12-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretada no leite materno; decidir entre interromper a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57127/FT_57127.html"
  },
  {
   "id": "dinitrato-de-isossorbida",
@@ -1834,10 +1922,10 @@
   "cod": "3.5.1",
   "marcas": "Cedocard; Isordil",
   "apres": "comp. 5 mg sublingual; comp. 10 mg; comp. LP 20, 40 mg",
-  "ind": "Profilaxia e tratamento da angina de peito; insuficiência cardíaca (associação com hidralazina).",
+  "ind": "Profilaxia e tratamento da angina de peito. IC em associação com hidralazina (não consta do RCM; confirmar).",
   "ea": "Cefaleia, rubor, hipotensão ortostática, taquicardia reflexa, tonturas; tolerância.",
-  "ci": "Como nitroglicerina: inibidores da PDE5 e riociguat; hipotensão; miocardiopatia hipertrófica obstrutiva; estenose aórtica grave; EAM do VD.",
-  "prec": "Esquema assimétrico com intervalo livre de nitratos (8–12 h) para evitar tolerância.",
+  "ci": "Hipersensibilidade ao dinitrato de isossorbida, a nitratos orgânicos ou aos excipientes; hipotensão grave (PAS ≤90 mmHg); colapso cardiocirculatório/choque; EAM com baixa pressão de enchimento ventricular; anemia grave; choque cardiogénico (até manutenção da pressão telediastólica); hipovolemia grave; traumatismo craniano ou hemorragia cerebral; inibidores da PDE5 (sildenafil e afins); riociguat (não consta do RCM consultado; confirmar).",
+  "prec": "Precaução e supervisão médica estrita (RCM 4.4): miocardiopatia hipertrófica obstrutiva, pericardite constritiva, tamponamento cardíaco, estenose mitral ou aórtica, alterações ortostáticas, pressão intracraniana elevada; EAM do VD (não consta do RCM; confirmar). Iniciar gradualmente se diuréticos/anti-hipertensores ou PAS <90 mmHg; administrar sentado; não suspender bruscamente. Esquema assimétrico com intervalo livre de nitratos (8–12 h) para evitar tolerância (não consta do RCM consultado; confirmar).",
   "intx": "Inibidores da PDE5 (contraindicado); riociguat; anti-hipertensores.",
   "int": [
    [
@@ -1858,11 +1946,13 @@
   ],
   "pos": "Sublingual: 5 mg na crise ou antes do esforço.\nProfilaxia: 10–40 mg 2–3×/dia (tomas às 8 e 14 h) ou LP 20–40 mg 1–2×/dia, mantendo intervalo livre noturno.\nIC com hidralazina: 20 mg 3×/dia, até 40 mg 3×/dia.",
   "ir": "Sem ajuste.",
-  "ih": "Precaução.",
+  "ih": "Sem ajuste (cirrose hepática).",
   "ped": "Não recomendado.",
-  "gr": "Usar só se necessário.",
+  "gr": "Usar só se absolutamente necessário, sobretudo nos 3 primeiros meses, e sob supervisão médica estrita.",
   "tags": "nitrato, vasodilatador",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Iso-Lacer 5 mg comprimidos (dinitrato de isossorbida; não comercializado em Espanha) (AEMPS/CIMA, Espanha, nreg 49679), de 28-04-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Informação limitada sobre a secreção no leite; risco para o lactente não excluído; decidir entre interromper a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/49679/FT_49679.html"
  },
  {
   "id": "mononitrato-de-isossorbida",
@@ -1873,7 +1963,7 @@
   "apres": "comp. 20, 40 mg; comp./cáps. LP 50, 60 mg",
   "ind": "Profilaxia da angina de peito (não para a crise aguda).",
   "ea": "Cefaleia, rubor, hipotensão, tonturas, taquicardia; náuseas.",
-  "ci": "Inibidores da PDE5 e riociguat; hipotensão grave; choque; miocardiopatia hipertrófica obstrutiva; estenose aórtica grave.",
+  "ci": "Hipersensibilidade ao mononitrato de isossorbida, a nitratos orgânicos ou aos excipientes; hipotensão grave (PAS ≤90 mmHg); choque/colapso circulatório; anemia grave; choque cardiogénico (salvo manutenção da pressão telediastólica); hipovolemia grave; miocardiopatia hipertrófica obstrutiva; pericardite constritiva; tamponamento cardíaco; inibidores da PDE5 (sildenafil, tadalafil, vardenafil); riociguat (não consta do RCM consultado; confirmar). Estenose aórtica/mitral: precaução (4.4).",
   "prec": "Formas de libertação imediata em esquema assimétrico (ex.: 8 h e 15 h); LP 1×/dia de manhã.",
   "intx": "Inibidores da PDE5 (contraindicado); riociguat; anti-hipertensores.",
   "int": [
@@ -1893,13 +1983,15 @@
     1
    ]
   ],
-  "pos": "20 mg 2×/dia (8 h e 14–15 h), até 40 mg 2×/dia; ou LP 50–60 mg 1×/dia de manhã (até 100–120 mg).",
+  "pos": "Libertação imediata: iniciar 10 mg 2×/dia durante 2 dias; depois 20 mg 2×/dia; se necessário 20 mg 3×/dia (máx. 60 mg/dia com comprimidos de 20 mg); com comprimidos de 40 mg: 2–3×/dia (80–120 mg/dia; máx. 120 mg/dia). Esquema assimétrico (8 h e 14–15 h) para evitar tolerância (não consta do RCM consultado; confirmar).\nLP: 50 mg 1×/dia de manhã (ou à noite se crises noturnas); raramente são necessárias doses >200 mg/dia.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Não recomendado.",
-  "gr": "Usar só se necessário.",
+  "gr": "Usar só se absolutamente necessário e sob supervisão médica estrita.",
   "tags": "nitrato, vasodilatador",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Uniket 20 mg comprimidos (cobre Uniket 40 mg e Uniket Retard 50 mg) (AEMPS/CIMA, Espanha, nreg 56946), de 26-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Os nitratos são excretados no leite materno e podem causar metemoglobinemia no recém-nascido; a proporção de mononitrato excretada não foi determinada; precaução.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56946/FT_56946.html"
  },
  {
   "id": "ivabradina",
@@ -1908,11 +2000,11 @@
   "cod": "3.5.1",
   "marcas": "Procoralan; genéricos",
   "apres": "comp. 5, 7,5 mg",
-  "ind": "Insuficiência cardíaca com FE ≤35%, em ritmo sinusal com frequência ≥75/min apesar de bloqueador beta otimizado (ou intolerância); angina estável em ritmo sinusal (com frequência ≥70/min).",
+  "ind": "Angina de peito crónica estável (tratamento sintomático): adultos com doença arterial coronária, ritmo sinusal normal e FC ≥70 bpm, com intolerância ou contraindicação aos bloqueadores beta, ou em associação com bloqueador beta em dose ótima insuficientemente controlados.\nIC crónica NYHA II–IV com disfunção sistólica: adultos em ritmo sinusal com FC ≥75 bpm, em associação com a terapêutica padrão incluindo bloqueador beta, ou quando este está contraindicado ou não é tolerado.",
   "ea": "Fenómenos luminosos (fosfenos), bradicardia, visão turva, cefaleia; fibrilhação auricular; hipertensão não controlada.",
-  "ci": "Frequência em repouso <70/min antes do início; choque cardiogénico; EAM agudo; IC instável; doença do nó sinusal, bloqueio sinoauricular, bloqueio AV de 3.º grau; pacemaker-dependência; IH grave; inibidores potentes do CYP3A4; verapamilo ou diltiazem; gravidez.",
+  "ci": "Hipersensibilidade à ivabradina ou aos excipientes; FC em repouso <70 bpm antes do tratamento; choque cardiogénico; EAM; hipotensão grave (<90/50 mmHg); IH grave; síndrome do nó sinusal; bloqueio sino-auricular; IC aguda ou instável; dependência de pacemaker; angina instável; bloqueio AV de 3.º grau; inibidores potentes do CYP3A4 (antifúngicos azólicos, macrólidos, inibidores da protease do VIH, nefazodona); verapamilo ou diltiazem; gravidez, aleitamento e mulheres com potencial para engravidar sem contraceção apropriada.",
   "prec": "Ineficaz em FA. Suspender se FA persistente ou frequência <50/min sintomática.",
-  "intx": "Inibidores do CYP3A4 (contraindicados os potentes; também verapamilo, diltiazem, toranja). Fármacos que prolongam o QT.",
+  "intx": "Inibidores potentes do CYP3A4 e verapamilo/diltiazem (contraindicados); sumo de toranja (evitar); inibidores moderados do CYP3A4 (ex.: fluconazol): iniciar 2,5 mg 2×/dia; indutores do CYP3A4 (rifampicina, fenitoína, barbitúricos, hipericão): ↓ eficácia; fármacos que prolongam o QT (evitar); diuréticos depletores de potássio (hipocaliemia + bradicardia: risco de arritmias).",
   "int": [
    [
     "cyp3a4-forte",
@@ -1935,13 +2027,15 @@
     2
    ]
   ],
-  "pos": "5 mg 2×/dia com as refeições; após 2 semanas ajustar a 7,5 mg 2×/dia (se FC >60) ou 2,5 mg 2×/dia (se FC <50 ou sintomas). Idosos ≥75 anos: iniciar 2,5 mg 2×/dia.",
+  "pos": "Angina: dose inicial ≤5 mg 2×/dia (<75 anos); após 3–4 semanas, se persistirem sintomas e FC em repouso >60 bpm, aumentar para 7,5 mg 2×/dia (máx. 7,5 mg 2×/dia); se FC <50 bpm ou sintomas de bradicardia, reduzir (mín. 2,5 mg 2×/dia); suspender se sem melhoria aos 3 meses ou se FC <50 bpm persistir.\nIC: 5 mg 2×/dia; após 2 semanas, 7,5 mg 2×/dia se FC persistentemente >60 bpm ou 2,5 mg 2×/dia se <50 bpm ou sintomas; manter 5 mg 2×/dia se FC 50–60 bpm.\nIdosos ≥75 anos: considerar iniciar com 2,5 mg 2×/dia. Tomar de manhã e à noite durante as refeições.",
   "ir": "ClCr ≥15: sem ajuste; <15: precaução (sem dados).",
   "ih": "Moderada: precaução; grave: contraindicada.",
-  "ped": "IC pediátrica: uso especializado.",
+  "ped": "Segurança e eficácia não estabelecidas em menores de 18 anos; sem recomendação posológica (dados em IC pediátrica em 5.1/5.2).",
   "gr": "Contraindicada; usar contraceção eficaz.",
   "tags": "bradicardizante, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Procoralan (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Contraindicada durante a amamentação (excretada no leite em animais); as mulheres que precisam de ivabradina devem parar de amamentar.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/procoralan-epar-product-information_pt.pdf"
  },
  {
   "id": "ranolazina",
@@ -1952,8 +2046,8 @@
   "apres": "comp. LP 375, 500, 750 mg",
   "ind": "Angina de peito estável como terapêutica adicional em doentes insuficientemente controlados ou intolerantes a outros antianginosos.",
   "ea": "Tonturas, cefaleia, obstipação, náuseas, astenia; prolongamento do QT (dose-dependente).",
-  "ci": "ClCr <30; IH moderada ou grave; inibidores potentes do CYP3A4; antiarrítmicos classe Ia (exceto lidocaína) e III (exceto amiodarona).",
-  "prec": "Vigiar ECG se fatores de risco de QT longo. Idosos e baixo peso: titular com cuidado.",
+  "ci": "Hipersensibilidade à ranolazina ou aos excipientes; compromisso renal grave (ClCr <30 ml/min); compromisso hepático moderado ou grave; inibidores potentes do CYP3A4 (itraconazol, cetoconazol, voriconazol, posaconazol, inibidores da protease do VIH, claritromicina, telitromicina, nefazodona); antiarrítmicos de classe Ia (ex.: quinidina) ou III (ex.: sotalol), exceto amiodarona.",
+  "prec": "Vigiar ECG se fatores de risco de QT longo (bloqueio da IKr; QTc dose-dependente). Aumentar a dose com cautela em idosos, baixo peso (≤60 kg), ICC NYHA III–IV, IR ligeira a moderada, IH ligeira, inibidores moderados do CYP3A4 ou da P-gp; maior risco em metabolizadores fracos de CYP2D6. Não iniciar com indutores do CYP3A4 (rifampicina, fenitoína, fenobarbital, carbamazepina, hipericão). Verificar a função renal regularmente.",
   "intx": "Inibidores do CYP3A4 e gp-P; aumenta sinvastatina (máx. 20 mg), digoxina, metformina (máx. 1700 mg/dia com 1000 mg 2×/dia de ranolazina), ciclosporina, tacrolímus.",
   "int": [
    [
@@ -1985,10 +2079,12 @@
   "pos": "375 mg 2×/dia; após 2–4 semanas 500 mg 2×/dia; até 750 mg 2×/dia.",
   "ir": "ClCr 30–80: titular com cuidado; <30: contraindicada.",
   "ih": "Ligeira: precaução; moderada/grave: contraindicada.",
-  "ped": "Não estabelecida.",
-  "gr": "Não recomendada.",
+  "ped": "Segurança e eficácia não estabelecidas em menores de 18 anos; sem dados.",
+  "gr": "Dados limitados; toxicidade embrionária em animais; não utilizar na gravidez a menos que claramente necessário.",
   "tags": "antianginoso, qt, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Ranexa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Excretada no leite em ratos; risco para o lactente não excluído; não utilizar durante a amamentação.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ranexa-epar-product-information_pt.pdf"
  },
  {
   "id": "trimetazidina",
@@ -1997,19 +2093,21 @@
   "cod": "3.5.1",
   "marcas": "Vastarel LM; genéricos",
   "apres": "comp. LM 35 mg",
-  "ind": "Angina estável, como terapêutica adicional em doentes insuficientemente controlados ou intolerantes à 1.ª linha.",
+  "ind": "Angina de peito estável em adultos, como terapêutica adicional em doentes insuficientemente controlados ou intolerantes às terapêuticas antianginosas de 1.ª linha.",
   "ea": "Tonturas, cefaleia, dor abdominal, náuseas; sintomas parkinsónicos, tremor, síndrome de pernas inquietas e alterações da marcha (reversíveis).",
-  "ci": "Doença de Parkinson, parkinsonismo, tremor, síndrome de pernas inquietas e outras perturbações do movimento; ClCr <30.",
-  "prec": "Suspender se surgirem perturbações do movimento. Risco de queda em idosos.",
+  "ci": "Hipersensibilidade à trimetazidina ou aos excipientes; doença de Parkinson, sintomas parkinsónicos, tremor, síndrome de pernas inquietas e outras perturbações do movimento relacionadas; IR grave (ClCr <30).",
+  "prec": "Suspender se surgirem perturbações do movimento; vigiar regularmente sintomas parkinsónicos, sobretudo em idosos. Não é tratamento da crise de angina nem da angina instável ou EAM; não utilizar na fase pré-hospitalar nem nos primeiros dias de hospitalização. Reavaliar o benefício aos 3 meses. Risco de queda em idosos (não consta do RCM; confirmar).",
   "intx": "Sem interações relevantes descritas.",
   "int": [],
   "pos": "35 mg 2×/dia às refeições.",
   "ir": "ClCr 30–60: 35 mg 1×/dia; <30: contraindicada.",
   "ih": "Sem ajuste.",
   "ped": "Não recomendada.",
-  "gr": "Evitar.",
+  "gr": "Preferível evitar na gravidez (sem dados em grávidas).",
   "tags": "antianginoso",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Idaptan 20 mg comprimidos revestidos por película (20 mg 3×/dia; formulação diferente da ficha, 35 mg LM) (AEMPS/CIMA, Espanha, nreg 56704), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretada no leite; risco não excluído; não utilizar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56704/FT_56704.html"
  },
  {
   "id": "pentoxifilina",
@@ -2018,10 +2116,10 @@
   "cod": "3.5.2",
   "marcas": "Trental; genéricos",
   "apres": "comp. LP 400, 600 mg",
-  "ind": "Claudicação intermitente por doença arterial periférica (benefício modesto); úlceras venosas (adjuvante, off-label).",
+  "ind": "Arteriopatia obliterante periférica; perturbações circulatórias de causa aterosclerótica, diabética, inflamatória ou funcional; alterações tróficas; úlceras distais dos membros inferiores e gangrena. Claudicação intermitente com benefício modesto; úlceras venosas (adjuvante, off-label) (não consta do RCM; confirmar).",
   "ea": "Náuseas, dispepsia, rubor, tonturas, cefaleia; arritmias; hemorragias (raras).",
-  "ci": "Hemorragia ativa grave, hemorragia retiniana; EAM agudo; intolerância às xantinas.",
-  "prec": "Doentes sob anticoagulantes ou antiagregantes: vigiar hemorragia.",
+  "ci": "Hipersensibilidade à pentoxifilina, a outras metilxantinas ou aos excipientes; enfarte do miocárdio recente; hemorragia grave ou hemorragia retiniana extensa.",
+  "prec": "Doentes sob anticoagulantes orais ou antiagregantes: vigiar hemorragia e INR. Iniciar com doses baixas e aumentar gradualmente em hipotensos, circulação lábil ou risco especial de queda da PA (doença coronária grave, estenose cerebrovascular). Atenção em arritmias graves, EAM, IR (ClCr <30) e IH grave. Interromper de imediato se sinais de reação anafilática.",
   "intx": "Anticoagulantes e antiagregantes (↑ risco hemorrágico); teofilina (↑ níveis); ciprofloxacina.",
   "int": [
    [
@@ -2036,12 +2134,14 @@
    ]
   ],
   "pos": "400 mg 2–3×/dia ou 600 mg 2×/dia após as refeições.",
-  "ir": "ClCr <30: reduzir para 400 mg 1–2×/dia.",
+  "ir": "ClCr <30: reduzir a dose em 30–50%, conforme a tolerância individual.",
   "ih": "Reduzir dose em IH grave.",
   "ped": "Não recomendada.",
-  "gr": "Evitar.",
+  "gr": "Não recomendada na gravidez (experiência insuficiente).",
   "tags": "vasodilatador, antiagregante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Hemovas 400 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 54634), de 06-10-2021, e Hemovas 600 mg (nreg 63374), de 06-08-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Passa para o leite materno em pequenas quantidades; ponderar benefício e risco.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54634/FT_54634.html"
  },
  {
   "id": "diosmina",
@@ -2050,19 +2150,21 @@
   "cod": "3.6",
   "marcas": "Daflon 500 (fração flavonoica purificada micronizada); genéricos",
   "apres": "comp. 500, 1000 mg",
-  "ind": "Sintomas de insuficiência venosa crónica (pernas pesadas, dor, edema); crise hemorroidária.",
+  "ind": "Tratamento dos sintomas da insuficiência venosa ligeira em adultos; alívio dos sintomas hemorroidários (dor, inflamação anal) em adultos.",
   "ea": "Dispepsia, náuseas, diarreia; cefaleia; exantema (raro).",
   "ci": "Hipersensibilidade.",
-  "prec": "Benefício sintomático modesto; não substitui compressão elástica.",
+  "prec": "O tratamento sintomático das hemorroidas não substitui o tratamento de outras patologias anais e só deve ser usado a curto prazo; se não houver melhoria rápida, fazer exame proctológico. Não utilizar de forma prolongada sem controlo médico. Benefício sintomático modesto; não substitui a compressão elástica (não consta do RCM; confirmar).",
   "intx": "Sem interações relevantes.",
   "int": [],
-  "pos": "Insuficiência venosa: 1000 mg/dia (1 ou 2 tomas).\nCrise hemorroidária: 3000 mg/dia durante 4 dias, depois 2000 mg/dia durante 3 dias.",
+  "pos": "Insuficiência venosa: 1000 mg/dia em duas tomas (meio-dia e noite), às refeições; alívio habitual em 2 semanas; pode continuar até 2–3 meses.\nCrise hemorroidária: 3000 mg/dia durante 4 dias, depois 2000 mg/dia durante 3 dias; manutenção 1000 mg/dia; apenas a curto prazo (reavaliar se sem melhoria após 1 semana).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Não recomendada.",
-  "gr": "Dados limitados; usada na crise hemorroidária da gravidez.",
+  "gr": "Dados limitados; preferível evitar na gravidez. Uso na crise hemorroidária da gravidez (não consta do RCM; confirmar).",
   "tags": "venotropico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Daflon 500 mg comprimidos revestidos (fração flavonoica purificada micronizada) (AEMPS/CIMA, Espanha, nreg 59080), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretada no leite; risco para o lactente não excluído; decidir entre interromper a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59080/FT_59080.html"
  },
  {
   "id": "sinvastatina",
@@ -2071,11 +2173,11 @@
   "cod": "3.7",
   "marcas": "Zocor; genéricos",
   "apres": "comp. 10, 20, 40 mg (e associação com ezetimiba)",
-  "ind": "Hipercolesterolemia; prevenção cardiovascular em doentes de alto risco.",
-  "ea": "Mialgias, miopatia, raramente rabdomiólise (dose-dependente; 80 mg não recomendado); elevação das transaminases; sintomas GI; aumento ligeiro do risco de diabetes.",
-  "ci": "Doença hepática ativa; gravidez e aleitamento; inibidores potentes do CYP3A4 (itraconazol, cetoconazol, claritromicina, eritromicina, inibidores da protease, cobicistat); gemfibrozil, ciclosporina, danazol.",
+  "ind": "Hipercolesterolemia primária ou dislipidemia mista, como complemento da dieta quando a resposta a esta e a outras medidas não farmacológicas é inadequada; hipercolesterolemia familiar homozigótica (com dieta e outros hipolipemiantes); redução da morbimortalidade cardiovascular em doentes com doença cardiovascular aterosclerótica manifesta ou diabetes mellitus.",
+  "ea": "Mialgias, miopatia, raramente rabdomiólise (dose-dependente: incidência de miopatia ~0,03%, 0,08% e 0,61% com 20, 40 e 80 mg/dia); elevação das transaminases; sintomas GI; aumento ligeiro do risco de diabetes.",
+  "ci": "Hipersensibilidade à sinvastatina ou aos excipientes; doença hepática ativa ou elevações persistentes e inexplicadas das transaminases; gravidez e aleitamento; inibidores potentes do CYP3A4 (itraconazol, cetoconazol, posaconazol, voriconazol, inibidores da protease do VIH, boceprevir, telaprevir, eritromicina, claritromicina, telitromicina, nefazodona, cobicistat); gemfibrozil, ciclosporina, danazol; na HF homozigótica, lomitapida com sinvastatina >40 mg.",
   "prec": "Fortemente dependente do CYP3A4. Vigiar CK se sintomas musculares. Toranja.",
-  "intx": "Inibidores do CYP3A4 (contraindicados os potentes); verapamilo, diltiazem, amlodipina (máx. 20 mg sinvastatina); amiodarona e ranolazina (máx. 20 mg); gemfibrozil e ciclosporina (contraindicados); ácido fusídico.",
+  "intx": "Inibidores potentes do CYP3A4, gemfibrozil, ciclosporina, danazol (contraindicados); lomitapida (máx. 40 mg/dia); fibratos exceto gemfibrozil, incluindo fenofibrato (máx. 10 mg/dia); amiodarona, amlodipina, verapamilo, diltiazem, elbasvir/grazoprevir (máx. 20 mg/dia); ranolazina (máx. 20 mg/dia, RCM Ranexa); ácido fusídico.",
   "int": [
    [
     "cyp3a4-forte",
@@ -2118,13 +2220,15 @@
     3
    ]
   ],
-  "pos": "20–40 mg 1×/dia à noite.",
-  "ir": "ClCr <30: doses >10 mg com precaução.",
+  "pos": "Intervalo 5–80 mg/dia, em toma única à noite; ajustes a intervalos ≥4 semanas; 80 mg só em hipercolesterolemia grave com alto risco cardiovascular sem controlo com doses menores, se o benefício superar o risco.\nHipercolesterolemia: 10–20 mg/dia (20–40 mg se necessária redução de LDL-C >45%).\nHF homozigótica: 40 mg/dia à noite, como adjuvante de outros tratamentos.\nPrevenção cardiovascular: 20–40 mg/dia.\nResinas: tomar >2 h antes ou >4 h depois.",
+  "ir": "ClCr 30–89: sem ajuste (IR moderada); <30: ponderar cuidadosamente doses >10 mg/dia e, se necessárias, usar com precaução.",
   "ih": "Contraindicada em doença hepática ativa.",
-  "ped": "≥10 anos com hipercolesterolemia familiar heterozigótica: 10–40 mg.",
+  "ped": "10–17 anos (rapazes Tanner ≥II; raparigas ≥1 ano após a menarca) com HF heterozigótica: iniciar 10 mg/dia à tarde/noite; intervalo 10–40 mg/dia (máx. 40 mg/dia); ajustes a intervalos ≥4 semanas, após dieta.",
   "gr": "Contraindicada; suspender durante aleitamento.",
   "tags": "estatina, substrato-cyp3a4",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Zocor 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 58846), de 29-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicada durante o aleitamento (RCM 4.3).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58846/FT_58846.html"
  },
  {
   "id": "pravastatina",
@@ -2133,11 +2237,11 @@
   "cod": "3.7",
   "marcas": "Genéricos",
   "apres": "comp. 10, 20, 40 mg",
-  "ind": "Hipercolesterolemia; prevenção cardiovascular; dislipidemia pós-transplante.",
+  "ind": "Hipercolesterolemia primária ou dislipidemia mista, como complemento da dieta; prevenção primária (hipercolesterolemia moderada ou grave e risco elevado de um primeiro evento cardiovascular) e secundária (antecedentes de EAM ou angina instável) da morbimortalidade cardiovascular; hiperlipidemia pós-transplante de órgão sólido em doentes imunossuprimidos.",
   "ea": "Mialgias, miopatia (rara), elevação das transaminases, cefaleia, sintomas GI.",
-  "ci": "Doença hepática ativa; gravidez e aleitamento.",
+  "ci": "Hipersensibilidade à pravastatina ou aos excipientes; doença hepática ativa, incluindo elevações persistentes e inexplicadas das transaminases >3× o limite superior do normal; gravidez e aleitamento.",
   "prec": "Pouco dependente do CYP450: opção útil em polimedicados (ex.: com inibidores da protease ou ciclosporina, em dose baixa).",
-  "intx": "Ciclosporina (↑ níveis; iniciar 20 mg); gemfibrozil (evitar); ácido fusídico.",
+  "intx": "Ciclosporina (↑ ~4× a exposição; iniciar 20 mg/dia e controlo clínico e bioquímico); resinas (colestiramina, colestipol): 1 h antes ou ≥4 h depois; gemfibrozil (evitar); ácido fusídico.",
   "int": [
    [
     "ciclosporina",
@@ -2155,13 +2259,15 @@
     3
    ]
   ],
-  "pos": "10–40 mg 1×/dia.",
+  "pos": "Hipercolesterolemia: 10–40 mg 1×/dia, preferencialmente à noite, com ou sem alimentos (máx. 40 mg/dia); prevenção cardiovascular: 40 mg/dia.\nPós-transplante: iniciar 20 mg/dia (até 40 mg sob supervisão). Com ciclosporina: iniciar 20 mg/dia e subir a 40 mg com precaução.\nResinas: tomar 1 h antes ou ≥4 h depois.",
   "ir": "Iniciar 10 mg em IR moderada a grave.",
-  "ih": "Contraindicada em doença hepática ativa.",
+  "ih": "Contraindicada em doença hepática ativa; em alteração hepática significativa, dose inicial de 10 mg/dia.",
   "ped": "8–13 anos: 10–20 mg; 14–18 anos: 10–40 mg.",
   "gr": "Contraindicada.",
   "tags": "estatina",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Pravastatina Cinfamed 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 70154), de 30-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada em pequena quantidade no leite; contraindicada durante o aleitamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/70154/FT_70154.html"
  },
  {
   "id": "fenofibrato",
@@ -2170,9 +2276,9 @@
   "cod": "3.7",
   "marcas": "Lipanthyl; Supralip; genéricos",
   "apres": "cáps. 200 mg (micronizado); comp. 145, 160, 267 mg",
-  "ind": "Hipertrigliceridemia grave; dislipidemia mista quando estatina contraindicada ou como adjuvante à estatina com triglicéridos elevados.",
+  "ind": "Hipertrigliceridemia grave com ou sem HDL-C baixo; hiperlipidemia mista quando as estatinas estão contraindicadas ou não são toleradas; hiperlipidemia mista em doentes de alto risco cardiovascular, em associação com estatina, quando triglicéridos e HDL-C não estão controlados — sempre como complemento da dieta.",
   "ea": "Sintomas GI, elevação das transaminases, aumento da creatinina (reversível), miopatia; litíase biliar; pancreatite; tromboembolismo venoso.",
-  "ci": "IH, doença da vesícula biliar; IR grave; pancreatite (exceto por hipertrigliceridemia); fotossensibilidade a cetoprofeno/fibratos.",
+  "ci": "Hipersensibilidade ao fenofibrato ou aos excipientes; insuficiência hepática (incluindo cirrose biliar e alteração hepática persistente inexplicada); doença da vesícula biliar conhecida; doença renal grave (TFGe <30); pancreatite aguda ou crónica, exceto pancreatite aguda por hipertrigliceridemia grave; fotossensibilidade ou fototoxicidade a fibratos ou cetoprofeno.",
   "prec": "Com estatina: risco de miopatia menor que com gemfibrozil mas existente. Vigiar creatinina e transaminases.",
   "intx": "Varfarina (↑ INR); estatinas (miopatia); ciclosporina (nefrotoxicidade).",
   "int": [
@@ -2193,12 +2299,14 @@
    ]
   ],
   "pos": "145 ou 160 mg 1×/dia (ou 200 mg micronizado com a refeição).",
-  "ir": "TFG 30–59: máx. 100 mg/dia (ou 145 mg nanopartículas segundo o RCM); <30: contraindicado.",
+  "ir": "TFG 30–59: máx. 100 mg/dia (padrão) ou 67 mg/dia (micronizado), 1×/dia; <30: contraindicado (suspender se a TFG se mantiver <30).",
   "ih": "Contraindicado.",
   "ped": "Não recomendado.",
-  "gr": "Não recomendado.",
+  "gr": "Só usar na gravidez após cuidadosa avaliação benefício/risco (sem dados em grávidas; efeitos embriotóxicos em animais a doses tóxicas para a mãe).",
   "tags": "fibrato",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Fichas técnicas Fenofibrato Kern Pharma 145 mg comprimidos (AEMPS/CIMA, Espanha, nreg 79122), de 29-05-2025, e Fenofibrato Pensa 200 mg cápsulas duras (nreg 69368), de 30-12-2022, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretado no leite; risco não excluído; não utilizar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/79122/FT_79122.html"
  },
  {
   "id": "gemfibrozil",
@@ -2207,9 +2315,9 @@
   "cod": "3.7",
   "marcas": "Lopid; genéricos",
   "apres": "comp. 600, 900 mg",
-  "ind": "Hipertrigliceridemia grave; dislipidemia mista com intolerância a outros.",
+  "ind": "Hipertrigliceridemia grave com ou sem HDL-C baixo; hiperlipidemia mista e hipercolesterolemia primária quando as estatinas estão contraindicadas ou não são toleradas; prevenção primária da morbilidade cardiovascular em homens com colesterol não-HDL elevado e alto risco de um primeiro evento, quando a estatina está contraindicada ou não é tolerada — como complemento da dieta.",
   "ea": "Dispepsia, dor abdominal, diarreia; litíase biliar; miopatia; elevação das transaminases.",
-  "ci": "IH; IR grave; doença da vesícula biliar; associação com sinvastatina, repaglinida, dasabuvir ou selexipag.",
+  "ci": "Hipersensibilidade ao gemfibrozil ou aos excipientes; disfunção hepática; disfunção renal grave; antecedentes ou doença da vesícula e vias biliares, incluindo litíase; associação com repaglinida, dasabuvir, selexipag, sinvastatina ou rosuvastatina 40 mg; antecedentes de fotoalergia ou reação fototóxica a fibratos.",
   "prec": "Forte inibidor do CYP2C8 e OATP1B1: evitar com estatinas (risco de rabdomiólise).",
   "intx": "Estatinas (rabdomiólise; contraindicado com sinvastatina); repaglinida (hipoglicemia grave, contraindicado); varfarina (↑ INR).",
   "int": [
@@ -2234,13 +2342,15 @@
     2
    ]
   ],
-  "pos": "600 mg 2×/dia ou 900 mg 1×/dia, 30 min antes da refeição.",
-  "ir": "ClCr 30–80: iniciar 900 mg/dia e vigiar; <30: contraindicado.",
+  "pos": "900–1200 mg/dia (a única dose com efeito documentado na morbilidade é 1200 mg/dia): 600 mg 2×/dia, 30 min antes do pequeno-almoço e do jantar; ou 900 mg em toma única 30 min antes do jantar.",
+  "ir": "TFG 30–80: iniciar 900 mg/dia e avaliar a função renal antes de aumentar a dose; <30: contraindicado.",
   "ih": "Contraindicado.",
   "ped": "Não recomendado.",
-  "gr": "Não recomendado.",
+  "gr": "Não utilizar na gravidez a menos que claramente necessário (sem dados adequados; risco desconhecido).",
   "tags": "fibrato, inibidor-cyp2c8",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Lopid 600 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 58832), de 18-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem dados sobre a excreção no leite; não utilizar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58832/FT_58832.html"
  },
  {
   "id": "ezetimiba",
@@ -2249,9 +2359,9 @@
   "cod": "3.7",
   "marcas": "Ezetrol; genéricos",
   "apres": "comp. 10 mg (e associações com sinvastatina, atorvastatina, rosuvastatina)",
-  "ind": "Hipercolesterolemia primária, em associação com estatina ou em monoterapia se estatina não tolerada; sitosterolemia.",
+  "ind": "Hipercolesterolemia primária (familiar heterozigótica e não familiar) em associação com estatina quando não controlada com estatina isolada, ou em monoterapia quando a estatina é inadequada ou não tolerada; prevenção de eventos cardiovasculares em doentes com doença coronária e antecedentes de SCA, associada a estatina; HF homozigótica (com estatina); sitosterolemia homozigótica (fitosterolemia).",
   "ea": "Dor abdominal, diarreia, flatulência, fadiga; elevação de transaminases (com estatina); mialgias.",
-  "ci": "Associada a estatina: doença hepática ativa ou transaminases persistentemente elevadas; gravidez e aleitamento (com estatina).",
+  "ci": "Hipersensibilidade à ezetimiba ou aos excipientes; em associação com estatina: doença hepática ativa ou elevações persistentes e inexplicadas das transaminases, gravidez e aleitamento (consultar o RCM da estatina).",
   "prec": "IH moderada/grave: não recomendada.",
   "intx": "Ciclosporina (↑ níveis de ambos); fibratos (litíase); colestiramina (separar tomas: ezetimiba ≥2 h antes ou ≥4 h depois).",
   "int": [
@@ -2269,10 +2379,12 @@
   "pos": "10 mg 1×/dia.",
   "ir": "Sem ajuste.",
   "ih": "Ligeira: sem ajuste; moderada/grave: não recomendada.",
-  "ped": "≥6 anos: 10 mg.",
-  "gr": "Evitar.",
+  "ped": "Segurança e eficácia não estabelecidas em menores de 18 anos (6–17 anos: dados em 4.4/4.8/5.1 mas sem recomendação posológica); início sob supervisão de especialista.",
+  "gr": "Só usar na gravidez se claramente necessária (sem dados clínicos); contraindicada em associação com estatina.",
   "tags": "hipolipemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Ezetrol 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65376), de 28-04-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite em ratos; não utilizar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65376/FT_65376.html"
  },
  {
   "id": "evolocumab",
@@ -2281,19 +2393,21 @@
   "cod": "3.7",
   "marcas": "Repatha",
   "apres": "sol. inj. caneta pré-cheia 140 mg/mL",
-  "ind": "Hipercolesterolemia primária e dislipidemia mista em doentes não controlados com estatina em dose máxima tolerada (com ou sem ezetimiba) ou intolerantes; doença cardiovascular aterosclerótica estabelecida; hipercolesterolemia familiar homozigótica.",
-  "ea": "Nasofaringite, infeções respiratórias altas, reações no local de injeção, dorsalgia, artralgias; hipersensibilidade.",
+  "ind": "Adultos com hipercolesterolemia primária (familiar heterozigótica e não familiar) ou dislipidemia mista, e doentes pediátricos ≥10 anos com HF heterozigótica, como complemento da dieta: com estatina (± outros hipolipemiantes) em doentes que não atingem o LDL-C alvo com a dose máxima tolerada, ou isolado/associado em intolerantes ou com contraindicação às estatinas. HF homozigótica (adultos e ≥10 anos) em associação com outros hipolipemiantes. Adultos com doença cardiovascular aterosclerótica estabelecida ou alto risco, para reduzir o risco cardiovascular.",
+  "ea": "Gripe, nasofaringite, infeção das vias respiratórias superiores, hipersensibilidade, erupção cutânea, cefaleia, náuseas, dorsalgia, artralgia, mialgia, reações no local da injeção (frequentes); urticária e síndrome tipo gripal (pouco frequentes); angioedema (raro).",
   "ci": "Hipersensibilidade.",
   "prec": "Prescrição sujeita a critérios de financiamento. Sem interações farmacocinéticas relevantes.",
   "intx": "Sem interações relevantes conhecidas.",
   "int": [],
-  "pos": "140 mg SC cada 2 semanas ou 420 mg SC 1×/mês.",
-  "ir": "Sem ajuste em IR ligeira/moderada; dados limitados na grave.",
-  "ih": "Precaução em IH moderada; dados escassos na grave.",
-  "ped": "HF heterozigótica ≥10 anos: mesma dose do adulto.",
-  "gr": "Evitar (anticorpo IgG atravessa a placenta).",
+  "pos": "Hipercolesterolemia primária/dislipidemia mista e doença cardiovascular aterosclerótica: 140 mg SC cada 2 semanas ou 420 mg SC 1×/mês (clinicamente equivalentes). HF homozigótica: 420 mg SC 1×/mês; após 12 semanas pode passar a 420 mg cada 2 semanas se resposta insuficiente (em aférese: 420 mg cada 2 semanas). A dose de 420 mg administra-se com 3 seringas/canetas de 140 mg em 30 min ou com 1 cartucho de 420 mg.",
+  "ir": "Sem ajuste em compromisso renal (RCM 4.2).",
+  "ih": "Ligeiro: sem ajuste. Moderado: menor exposição, com possível menor efeito sobre o LDL-C; monitorização rigorosa. Grave (Child-Pugh C): não avaliado; precaução.",
+  "ped": "≥10 anos com HF heterozigótica ou homozigótica: mesma dose do adulto (HFHe: 140 mg cada 2 semanas ou 420 mg 1×/mês; HFHo: 420 mg 1×/mês). Não estabelecida em <10 anos nem noutras hiperlipidemias pediátricas.",
+  "gr": "Dados limitados ou inexistentes; não utilizar na gravidez a menos que o estado clínico da mulher exija evolocumab.",
   "tags": "hipolipemiante, anti-pcsk9",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Repatha (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretado no leite; decidir entre descontinuar a amamentação ou a terapêutica.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/repatha-epar-product-information_pt.pdf"
  },
  {
   "id": "alirocumab",
@@ -2302,19 +2416,21 @@
   "cod": "3.7",
   "marcas": "Praluent",
   "apres": "sol. inj. caneta pré-cheia 75, 150, 300 mg",
-  "ind": "Hipercolesterolemia primária e dislipidemia mista não controladas com estatina (com ou sem ezetimiba) ou com intolerância; doença cardiovascular aterosclerótica estabelecida.",
-  "ea": "Reações no local de injeção, sintomas das vias respiratórias superiores, prurido; hipersensibilidade.",
+  "ind": "Adultos com hipercolesterolemia primária (familiar heterozigótica e não familiar) ou dislipidemia mista, e doentes pediátricos ≥8 anos com HF heterozigótica, como complemento da dieta: com estatina (± outros hipolipemiantes) em doentes que não atingem o LDL-C alvo com a dose máxima tolerada, ou em monoterapia/associação em intolerantes ou com contraindicação às estatinas. Adultos com doença cardiovascular aterosclerótica estabelecida, para reduzir o risco cardiovascular.",
+  "ea": "Reações no local da injeção, sinais e sintomas do trato respiratório superior, prurido (frequentes); hipersensibilidade, vasculite de hipersensibilidade, urticária e eczema numular (raros); angioedema (frequência desconhecida).",
   "ci": "Hipersensibilidade.",
   "prec": "Prescrição sujeita a critérios de financiamento.",
   "intx": "Sem interações relevantes conhecidas.",
   "int": [],
-  "pos": "75–150 mg SC cada 2 semanas ou 300 mg SC cada 4 semanas; reavaliar LDL 4–8 semanas após início.",
-  "ir": "Sem ajuste em IR ligeira/moderada.",
-  "ih": "Sem ajuste em IH ligeira/moderada.",
-  "ped": "HF heterozigótica ≥8 anos: por peso (uso especializado).",
-  "gr": "Evitar.",
+  "pos": "75 mg SC cada 2 semanas, 150 mg SC cada 2 semanas (dose máxima) ou 300 mg SC cada 4 semanas; qualquer dose pode ser usada ao iniciar; reavaliar lípidos 4–8 semanas após início ou titulação. Dose esquecida: administrar logo que possível e retomar o calendário.",
+  "ir": "Sem ajuste em IR ligeira ou moderada; dados limitados na IR grave (TFGe <30): precaução.",
+  "ih": "Sem ajuste em IH ligeira ou moderada; sem dados em IH grave (Child-Pugh C): precaução.",
+  "ped": "HF heterozigótica ≥8 anos: <50 kg: 150 mg SC cada 4 semanas (se necessária maior redução de LDL-C, 75 mg cada 2 semanas); ≥50 kg: 300 mg cada 4 semanas (ou 150 mg cada 2 semanas). Adolescentes ≥12 anos: administração por ou sob supervisão de adulto; <12 anos: por prestador de cuidados. Não estabelecida em <8 anos.",
+  "gr": "Sem dados em grávidas; IgG1 recombinante, esperada passagem placentar; não recomendado exceto se a condição clínica da mulher exigir alirocumab.",
   "tags": "hipolipemiante, anti-pcsk9",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Praluent (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretado no leite; a IgG humana é excretada no leite, sobretudo no colostro: não recomendado durante este período; decidir entre descontinuar a amamentação ou a terapêutica.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/praluent-epar-product-information_pt.pdf"
  },
  {
   "id": "acido-bempedoico",
@@ -2323,11 +2439,11 @@
   "cod": "3.7",
   "marcas": "Nilemdo; Nustendi (com ezetimiba)",
   "apres": "comp. 180 mg; comp. 180 mg + 10 mg ezetimiba",
-  "ind": "Hipercolesterolemia primária e dislipidemia mista, com estatina ou em doentes intolerantes a estatinas; redução do risco cardiovascular.",
-  "ea": "Hiperuricemia e gota, anemia, elevação das transaminases e da creatinina; dor nas extremidades; rutura tendinosa (rara).",
-  "ci": "Gravidez e aleitamento; sinvastatina >40 mg/dia.",
-  "prec": "Vigiar ácido úrico em doentes com gota. Suspender se dor tendinosa.",
-  "intx": "Sinvastatina e pravastatina: ↑ níveis (limitar sinvastatina a 40 mg, pravastatina a 40 mg).",
+  "ind": "Adultos com hipercolesterolemia primária (familiar heterozigótica e não familiar) ou dislipidemia mista, como complemento da dieta: com estatina (± outros hipolipemiantes) em doentes que não atingem o LDL-C alvo com a dose máxima tolerada, ou isolado/com ezetimiba em intolerantes ou com contraindicação às estatinas. Adultos com doença cardiovascular aterosclerótica estabelecida ou risco elevado, para reduzir o risco cardiovascular.",
+  "ea": "Hiperuricemia, gota, anemia, dor nas extremidades, aumento da AST, diminuição da TFG (frequentes); diminuição da hemoglobina, aumento da ALT e das provas hepáticas, aumento da creatinina e da ureia, diminuição do peso (pouco frequentes). Rutura tendinosa (rara) (não consta do RCM; confirmar).",
+  "ci": "Hipersensibilidade ao ácido bempedoico ou aos excipientes; gravidez; sinvastatina >40 mg/dia.",
+  "prec": "Testes da função hepática no início; suspender se transaminases persistirem >3× LSN. Vigiar ácido úrico (hiperuricemia e gota; suspender se hiperuricemia com sintomas de gota). Risco de miopatia com estatinas: suspender se CPK >10× LSN. Com fibratos: vigiar triglicéridos e HDL-C às 4 semanas. Contraceção eficaz em mulheres com potencial para engravidar. Suspender se dor tendinosa (rutura tendinosa: não consta do RCM; confirmar).",
+  "intx": "Sinvastatina: ↑ 2× a exposição (limitar a 20 mg/dia; >40 mg contraindicada); atorvastatina, pravastatina, rosuvastatina: ↑ 1,4–1,5× a AUC; fibratos: ↑ triglicéridos e ↓ HDL-C (vigiar às 4 semanas); ezetimiba: ↑ <20%, sem relevância; probenecida: ↑ 1,7×, sem ajuste.",
   "int": [
    [
     "sinvastatina",
@@ -2340,13 +2456,15 @@
     1
    ]
   ],
-  "pos": "180 mg 1×/dia.",
-  "ir": "Sem ajuste em IR ligeira/moderada; precaução em IR grave.",
-  "ih": "Sem ajuste em IH ligeira/moderada.",
+  "pos": "180 mg 1×/dia, com ou sem alimentos; comprimidos engolidos inteiros. Com sinvastatina: limitar a sinvastatina a 20 mg/dia (40 mg/dia em hipercolesterolemia grave e alto risco cardiovascular sem controlo com doses menores, se o benefício superar o risco).",
+  "ir": "TFG 30–89: sem ajuste (IR ligeira ou moderada); <30 e diálise: dados limitados; pode justificar-se monitorização adicional de reações adversas.",
+  "ih": "Ligeira ou moderada (Child-Pugh A/B): sem ajuste. Grave (Child-Pugh C): sem dados; considerar testes periódicos da função hepática.",
   "ped": "Não estabelecido.",
-  "gr": "Contraindicado.",
+  "gr": "Contraindicado na gravidez (toxicidade reprodutiva em animais; possíveis danos fetais); suspender antes da conceção ou assim que a gravidez for planeada ou reconhecida; contraceção eficaz em mulheres com potencial para engravidar.",
   "tags": "hipolipemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Nilemdo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Excretado no leite em quantidades muito baixas (dose relativa do lactente ~0,5%); o uso durante a amamentação pode ser ponderado face ao benefício da amamentação e do tratamento.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/nilemdo-epar-product-information_pt.pdf"
  },
  {
   "id": "omega-3",
@@ -2355,10 +2473,10 @@
   "cod": "3.7",
   "marcas": "Omacor; genéricos",
   "apres": "cáps. 1000 mg",
-  "ind": "Hipertrigliceridemia (adjuvante da dieta), em monoterapia ou com estatina.",
-  "ea": "Dispepsia, eructação com sabor a peixe, náuseas, diarreia; possível aumento do risco de fibrilhação auricular em doses altas.",
-  "ci": "Hipersensibilidade ao peixe ou soja (conforme excipientes).",
-  "prec": "Pode prolongar ligeiramente o tempo de hemorragia; vigiar se anticoagulação.",
+  "ind": "Hipertrigliceridemia endógena, como complemento da dieta quando as medidas dietéticas isoladas são insuficientes: tipo IV em monoterapia; tipo IIb/III em associação com estatinas quando o controlo dos triglicéridos é insuficiente.",
+  "ea": "Fibrilhação auricular e perturbações GI (distensão, dor abdominal, obstipação, diarreia, dispepsia, flatulência, eructação, refluxo, náuseas, vómitos) (frequentes); hiperglicemia, gota, tonturas, disgeusia, cefaleia, hipotensão, epistaxe, hemorragia GI, erupção cutânea (pouco frequentes); hipersensibilidade, alterações hepáticas, urticária (raras).",
+  "ci": "Hipersensibilidade à substância ativa, à soja ou aos excipientes (contém óleo de soja: não usar em alergia ao amendoim ou à soja). Alergia conhecida ao peixe: precaução (4.4).",
+  "prec": "Risco de fibrilhação auricular dependente da dose (maior com 4 g/dia): suspender definitivamente se surgir FA. Aumento moderado do tempo de hemorragia com a dose elevada: vigiar doentes anticoagulados e com alto risco hemorrágico. Precaução na alergia ao peixe.",
   "intx": "Anticoagulantes: vigiar INR/hemorragia.",
   "int": [
    [
@@ -2367,12 +2485,14 @@
     1
    ]
   ],
-  "pos": "2–4 g/dia com as refeições.",
-  "ir": "Sem ajuste.",
+  "pos": "2 cápsulas/dia; se resposta inadequada, até 4 cápsulas/dia (2–4 g/dia), com as refeições para evitar perturbações GI.",
+  "ir": "Dados clínicos limitados em IR; sem ajuste referido no RCM.",
   "ih": "Vigiar transaminases em IH.",
   "ped": "Não recomendado.",
-  "gr": "Usar só se necessário.",
+  "gr": "Sem dados adequados; não utilizar na gravidez a menos que claramente necessário.",
   "tags": "hipolipemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Omacor 1000 mg cápsulas moles (AEMPS/CIMA, Espanha, nreg 65476), de 26-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem dados sobre a excreção no leite; não utilizar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65476/FT_65476.html"
  }
 ]
