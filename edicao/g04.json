@@ -403,10 +403,10 @@
   "cod": "4.3.1.2",
   "marcas": "Pradaxa; genéricos",
   "apres": "cáps. 75, 110, 150 mg",
-  "ind": "Prevenção de AVC e embolia sistémica na FA não valvular; tratamento e prevenção de recorrência de TVP/TEP; profilaxia de TEV após artroplastia da anca ou joelho.",
+  "ind": "Prevenção de AVC e embolismo sistémico na FA não valvular; tratamento da TVP/EP e prevenção da recorrência (adultos); profilaxia primária do TEV após artroplastia total da anca ou joelho; TEV em doentes pediátricos dos 8 aos <18 anos.",
   "ea": "Hemorragia (GI mais frequente que com varfarina), dispepsia, dor abdominal.",
-  "ci": "ClCr <30; hemorragia ativa; próteses valvulares mecânicas; IH grave; inibidores potentes da gp-P (cetoconazol sistémico, ciclosporina, itraconazol, dronedarona).",
-  "prec": "Cápsulas não devem ser abertas. Antídoto: idarucizumab. Avaliar função renal antes e pelo menos anualmente (mais se ClCr <60 ou >75 anos).",
+  "ci": "ClCr <30 (adultos) ou TFGe <50 mL/min/1,73 m² (crianças); hemorragia ativa clinicamente significativa; lesão/condição com risco significativo de hemorragia major; outros anticoagulantes (exceto transição ou HNF para cateter/ablação); doença hepática com previsível impacto na sobrevivência; cetoconazol sistémico, ciclosporina, itraconazol, dronedarona, glecaprevir+pibrentasvir; próteses valvulares cardíacas que requeiram anticoagulação.",
+  "prec": "Cápsulas não devem ser abertas. Antídoto: idarucizumab (adultos). Avaliar a ClCr antes do início e pelo menos 1×/ano se compromisso renal ligeiro a moderado ou >75 anos (e sempre que suspeita de deterioração). Evitar indutores da gp-P. Pode ponderar-se IBP para reduzir hemorragia GI.",
   "intx": "Inibidores da gp-P (verapamilo, amiodarona, claritromicina, ticagrelor) aumentam níveis; indutores (rifampicina, carbamazepina, hipericão) reduzem. Antiagregantes, AINE e ISRS aumentam hemorragia.",
   "int": [
    [
@@ -440,13 +440,15 @@
     2
    ]
   ],
-  "pos": "FA: 150 mg 2×/dia (110 mg 2×/dia se ≥80 anos ou com verapamilo; considerar se 75–80 anos, ClCr 30–50, gastrite/esofagite ou risco hemorrágico).\nTEV: 150 mg 2×/dia após ≥5 dias de anticoagulante parentérico.",
-  "ir": "ClCr 30–50: 150 mg 2×/dia ou 110 mg 2×/dia se alto risco hemorrágico; <30: contraindicado.",
-  "ih": "Contraindicado se IH com impacto na sobrevida ou transaminases >2× LSN.",
-  "ped": "Formulações pediátricas para TEV (uso especializado).",
-  "gr": "Contraindicado.",
+  "pos": "FA: 150 mg 2×/dia; 110 mg 2×/dia se ≥80 anos ou com verapamilo (considerar 110 mg se 75–80 anos, ClCr 30–50, gastrite/esofagite/refluxo ou risco hemorrágico).\nTVP/EP: 150 mg 2×/dia após ≥5 dias de anticoagulante parentérico (mesmas regras de redução).\nArtroplastia: 110 mg 1–4 h após a cirurgia, depois 220 mg 1×/dia (joelho 10 dias; anca 28–35 dias); se ClCr 30–50, verapamilo/amiodarona/quinidina ou ≥75 anos: 75 mg inicial, depois 150 mg 1×/dia.",
+  "ir": "ClCr 30–50: FA/TVP/EP 150 mg 2×/dia (110 mg 2×/dia se alto risco hemorrágico); artroplastia 150 mg 1×/dia; <30: contraindicado.",
+  "ih": "Contraindicado se compromisso/doença hepática com impacto previsível na sobrevivência; ALT/AST >2× LSN: não recomendado (excluídos dos ensaios).",
+  "ped": "TEV, 8–<18 anos, cápsulas inteiras, após ≥5 dias de anticoagulante parentérico; 12/12 h, por peso e idade: 11–<13 kg: 75 mg; 13–<21 kg: 110 mg; 21–<31 kg: 150 mg; 31–<41 kg: 185 mg; 41–<51 kg: 220 mg; 51–<61 kg: 260 mg; ≥61 kg: 300 mg (limites de idade por escalão na tabela do RCM). TFGe <50 mL/min/1,73 m²: contraindicado.",
+  "gr": "Não utilizar, exceto se claramente necessário (dados limitados; toxicidade reprodutiva em animais).",
   "tags": "anticoagulante, doac",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Pradaxa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 08-01-2018). Não validada por revisor clínico.",
+  "al": "Interromper a amamentação durante o tratamento (sem dados no recém-nascido).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/pradaxa-epar-product-information_pt.pdf"
  },
  {
   "id": "edoxabano",
@@ -457,8 +459,8 @@
   "apres": "comp. 15, 30, 60 mg",
   "ind": "Prevenção de AVC e embolia sistémica na FA não valvular; tratamento e prevenção de recorrência de TVP/TEP.",
   "ea": "Hemorragia (epistaxe, GI, urogenital), anemia, exantema, elevação de transaminases.",
-  "ci": "Hemorragia ativa; doença hepática com coagulopatia; HTA grave não controlada; próteses valvulares mecânicas; gravidez e aleitamento.",
-  "prec": "Na FA, eficácia reduzida com ClCr >95 mL/min (usar só após avaliação). Antídoto específico: andexanet alfa (aprovado para inibidores do Xa, conforme RCM) ou concentrado de complexo protrombínico.",
+  "ci": "Hemorragia ativa clinicamente significativa; doença hepática com coagulopatia e risco hemorrágico; lesão/condição com risco significativo de hemorragia major; hipertensão grave não controlada; outros anticoagulantes (exceto transição ou HNF para cateter); gravidez e amamentação.",
+  "prec": "Sem antídoto específico (o RCM não refere andexanet alfa). Hemorragia com risco de vida não controlada: CCP de 4 fatores 50 UI/kg; considerar fVIIa (experiência limitada); carvão ativado se sobredosagem recente. Não dialisável. Função renal (ClCr) antes do início; eficácia reduzida na FA com ClCr elevada (usar só após avaliação individual).",
   "intx": "Ciclosporina, dronedarona, eritromicina, cetoconazol (reduzir para 30 mg); indutores (evitar); antiagregantes, AINE, ISRS.",
   "int": [
    [
@@ -490,10 +492,12 @@
   "pos": "60 mg 1×/dia. 30 mg 1×/dia se ClCr 15–50, peso ≤60 kg ou inibidores da gp-P (ciclosporina, dronedarona, eritromicina, cetoconazol).\nTEV: após ≥5 dias de anticoagulante parentérico.",
   "ir": "ClCr 15–50: 30 mg/dia; <15: não recomendado.",
   "ih": "Ligeira/moderada: sem ajuste; grave: não recomendado.",
-  "ped": "Não estabelecido.",
+  "ped": "Não recomendado (<18 anos; eficácia não estabelecida no TEV).",
   "gr": "Contraindicado.",
   "tags": "anticoagulante, doac",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Lixiana (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 24-02-2020). Não validada por revisor clínico.",
+  "al": "Contraindicado (excretado no leite em animais); decidir entre interromper a amamentação ou a terapêutica.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lixiana-epar-product-information_pt.pdf"
  },
  {
   "id": "ticagrelor",
@@ -501,11 +505,11 @@
   "grupo": 4,
   "cod": "4.3.1.4",
   "marcas": "Brilique",
-  "apres": "comp. 60, 90 mg",
+  "apres": "comp. 60, 90 mg; comp. orodispersíveis 90 mg",
   "ind": "Síndrome coronária aguda (com AAS); doentes com antecedentes de EAM ≥1 ano e alto risco aterotrombótico (60 mg).",
   "ea": "Dispneia (frequente, geralmente ligeira e transitória), hemorragia, hiperuricemia, bradiarritmias (pausas ventriculares), tonturas.",
   "ci": "Hemorragia patológica ativa; antecedentes de hemorragia intracraniana; IH grave; inibidores potentes do CYP3A4.",
-  "prec": "AAS associado não deve exceder 100 mg/dia (reduz eficácia). Suspender 5 dias antes de cirurgia. Precaução em asma/DPOC e bradicardia.",
+  "prec": "AAS associado: 75–150 mg/dia (não >300 mg). Suspender 5 dias antes de cirurgia eletiva. Precaução em asma/DPOC, bradicardia/bloqueio AV, hiperuricemia/gota, hepática moderada. Monitorizar a creatinina 1 mês após o início na SCA.",
   "intx": "Inibidores potentes do CYP3A4 (contraindicados); indutores (evitar); sinvastatina/lovastatina >40 mg; digoxina (↑ níveis); anticoagulantes, AINE.",
   "int": [
    [
@@ -539,13 +543,15 @@
     2
    ]
   ],
-  "pos": "SCA: carga 180 mg, depois 90 mg 2×/dia durante 12 meses (com AAS 75–100 mg).\nPós-EAM >1 ano: 60 mg 2×/dia.",
-  "ir": "Sem ajuste; não recomendado em diálise.",
+  "pos": "SCA: carga 180 mg, depois 90 mg 2×/dia durante 12 meses, com AAS 75–150 mg/dia (após ICP com risco hemorrágico elevado pode considerar-se parar o AAS aos 3 meses e manter ticagrelor em monoterapia 9 meses).\nEAM há ≥1 ano e risco aterotrombótico elevado: 60 mg 2×/dia com AAS; pode iniciar-se até 2 anos após o EAM.",
+  "ir": "Sem ajuste posológico (incl. hemodiálise; ticagrelor não é dialisável). Monitorizar a creatinina (pode aumentar) 1 mês após o início na SCA, sobretudo ≥75 anos, ClCr reduzida ou com ARA.",
   "ih": "Moderada: precaução; grave: contraindicado.",
   "ped": "Não estabelecido.",
   "gr": "Não recomendado.",
   "tags": "antiagregante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Brilique (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 17-07-2015). Não validada por revisor clínico.",
+  "al": "Excretado no leite em animais; decidir entre interromper a amamentação ou a terapêutica.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf"
  },
  {
   "id": "prasugrel",
@@ -571,13 +577,15 @@
     2
    ]
   ],
-  "pos": "Carga 60 mg, depois 10 mg 1×/dia (5 mg se <60 kg ou ≥75 anos) durante até 12 meses.",
-  "ir": "Sem ajuste; experiência limitada em IR terminal.",
-  "ih": "Contraindicado em IH grave.",
-  "ped": "Não recomendado.",
+  "pos": "Carga 60 mg, depois 10 mg 1×/dia com AAS 75–325 mg/dia; 5 mg 1×/dia se <60 kg ou ≥75 anos (se usado). EAMSEST com angiografia ≤48 h: carga só na altura da ICP. Duração recomendada: 12 meses.",
+  "ir": "Sem ajuste, incluindo doença renal terminal; experiência limitada: precaução (risco hemorrágico).",
+  "ih": "Child-Pugh A/B: sem ajuste (experiência limitada, precaução na moderada); Child-Pugh C: contraindicado.",
+  "ped": "Segurança e eficácia não estabelecidas (<18 anos).",
   "gr": "Usar só se necessário.",
   "tags": "antiagregante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Efient (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 13-11-2013). Não validada por revisor clínico.",
+  "al": "Não recomendado durante a amamentação (excreção no leite em animais).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/efient-epar-product-information_pt.pdf"
  },
  {
   "id": "alteplase",
