@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- A ficha (v2) abre no separador Posologia, que passa a ser o primeiro, e mostra por baixo do nome uma faixa de resumo para prescrição, fixa ao descer: vias, primeira linha da posologia do adulto e alerta de ajuste renal com o escalão do doente (texto da ficha, sem alterações). Pedido do RG: o site serve sobretudo de apoio à prescrição.
+
 - Fase 3 (verificador de interações): cada alerta mostra gravidade (grave/moderada/ligeira, mapeamento D15, também na monografia em vez de "Evitar/Ajustar/Menor"), consequência, mecanismo, recomendação e fonte (ficha de origem, com ligação ao RCM quando existe). Mecanismo e recomendação aparecem como "Informação não disponível ou não validada." até haver fonte. Novo aviso de possível duplicação terapêutica (mesma substância ou subgrupo químico ATC, ou mesma classe de uma lista fechada). 20 casos de referência propostos ao RG e 465 pares com gravidade diferente nos dois sentidos em `docs/revisoes/interacoes-2026-12-11.md`. Nenhum texto clínico alterado.
 
 - Calculadoras da Fase 4: textos de interpretação e casos de referência aprovados pelo RG (2026-12-11); o aviso "em revisão clínica" passa a indicar a data da revisão.

@@ -1,6 +1,7 @@
 import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
-import { Posologia } from "./Posologia";
+import { Posologia, ResumoPrescricao } from "./Posologia";
+import { useFuncaoRenal } from "./CalculadoraRenal";
 import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 
@@ -53,7 +54,10 @@ interface Props {
 export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, alternarFavorito, juntarInteracoes, remover }: Props) {
   const [copiado, setCopiado] = useState(false);
   const base = useId();
+  const renal = useFuncaoRenal();
+  // Posologia primeiro: o site serve sobretudo de apoio à prescrição (pedido do RG, 11-12-2026).
   const separadores: Separador[] = [
+    { id: "pos", titulo: "Posologia", conteudo: <Posologia ficha={d} estado={renal} /> },
     { id: "ind", titulo: "Indicações", conteudo: <Texto v={d.ind} /> },
     { id: "ea", titulo: "Reações adversas", conteudo: <Texto v={d.ea} /> },
     { id: "ci", titulo: "Contraindicações e precauções", conteudo: <><Bloco titulo="Contraindicações" v={d.ci} /><Bloco titulo="Precauções" v={d.prec} /></> },
@@ -67,7 +71,6 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         <p className="text-sm text-mut mt-3">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
       </>
     ) },
-    { id: "pos", titulo: "Posologia", conteudo: <Posologia ficha={d} /> },
     { id: "pop", titulo: "Gravidez e aleitamento", conteudo: <><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></> },
     { id: "fonte", titulo: "Fonte", conteudo: (
       <>
@@ -101,6 +104,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
       {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
       {d.apres && <p className="text-mut text-sm">{d.apres}</p>}
+      <ResumoPrescricao ficha={d} estado={renal} verPosologia={() => { setAtivo(0); document.getElementById(`${base}-tab-0`)?.focus(); }} />
       <Atc id={d.id} dados={atc} />
       <div className="flex flex-wrap gap-2 mt-3">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>

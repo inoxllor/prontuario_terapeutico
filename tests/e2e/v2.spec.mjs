@@ -32,11 +32,11 @@ test("v2: pesquisa e abre monografia com separadores e estado de validação", a
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await expect(page.getByTestId("estado-validacao")).toContainText("não validada");
   const tabs = await page.getByRole("tab").allTextContents();
-  expect(tabs.slice(0, 5)).toEqual(["Indicações", "Reações adversas", "Contraindicações e precauções", "Interações", "Posologia"]);
+  expect(tabs.slice(0, 5)).toEqual(["Posologia", "Indicações", "Reações adversas", "Contraindicações e precauções", "Interações"]);
   // navegação por teclado entre separadores
-  await page.getByRole("tab", { name: "Indicações", exact: true }).focus();
+  await page.getByRole("tab", { name: "Posologia" }).focus();
   await page.keyboard.press("ArrowRight");
-  await expect(page.getByRole("tab", { name: "Reações adversas" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByRole("tab", { name: "Indicações", exact: true })).toHaveAttribute("aria-selected", "true");
 });
 
 test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
@@ -89,6 +89,23 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await expect(page.locator("[data-ativo]")).toContainText("20–39");
   await expect(page.locator("[data-ativo]")).toContainText("48/48 h");
   await expect(page.getByTestId("nota-ir")).toHaveCount(0);
+});
+
+test("v2: a ficha abre na posologia, com faixa de resumo para prescrição", async ({ page }) => {
+  await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
+  await page.goto("./#/ficha/gentamicina");
+  await expect(page.getByRole("tab").first()).toHaveText("Posologia");
+  await expect(page.getByRole("tab", { name: "Posologia" })).toHaveAttribute("aria-selected", "true");
+  const resumo = page.getByTestId("resumo-prescricao");
+  await expect(resumo).toContainText("IV");
+  await expect(resumo).toContainText("5–7 mg/kg IV 24/24 h (dose única diária).");
+  await expect(resumo).toContainText("+1 indicação");
+  await expect(resumo.getByRole("button")).toContainText("Ajuste renal");
+  await expect(resumo.getByRole("button")).toContainText("48/48 h");
+  await page.goto("./#/ficha/amoxicilina");
+  await page.getByRole("tab", { name: "Indicações", exact: true }).click();
+  await page.getByTestId("resumo-prescricao").getByRole("button").click();
+  await expect(page.getByRole("tab", { name: "Posologia" })).toHaveAttribute("aria-selected", "true");
 });
 
 test("v2: sem escalão correspondente não afirma que não há ajuste", async ({ page }) => {
@@ -215,6 +232,7 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.getByRole("link", { name: "Editar" }).click();
   await page.fill('textarea[name="ind"]', "Indicação de teste.");
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
+  await page.getByRole("tab", { name: "Indicações", exact: true }).click();
   await expect(page.getByRole("tabpanel")).toContainText("Indicação de teste.");
   await page.getByRole("tab", { name: "Fonte" }).click();
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
