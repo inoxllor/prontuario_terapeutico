@@ -1,15 +1,36 @@
 import { useMemo, useState, type FormEvent } from "react";
-import type { FichaV1 } from "../types/medicamento";
-import { verificarInteracoes } from "../domain/interacoes";
+import { NAO_DISPONIVEL, type DadosAtc, type FichaV1 } from "../types/medicamento";
+import { alertasInteracao, duplicacoes, textoMotivo, type AlertaInteracaoV2 } from "../domain/verificador";
+import type { Campo, GravidadeV2 } from "../domain/esquema";
 import { norm } from "../domain/texto";
 
-const GRAV = { 3: "Evitar", 2: "Ajustar / vigiar", 1: "Menor" } as const;
+/** Gravidade 3/2/1 → grave/moderada/ligeira (mapeamento validado pelo RG, D15). */
+const GRAV: Record<GravidadeV2, string> = { grave: "Grave", moderada: "Moderada", ligeira: "Ligeira", "nao-determinada": "Não determinada" };
+const valor = (c: Campo) => c.valor ?? <span className="text-mut">{NAO_DISPONIVEL}</span>;
 
-export function VerificadorInteracoes({ fichas, ids, setIds }: { fichas: FichaV1[]; ids: string[]; setIds: (ids: string[]) => void }) {
+function Alerta({ a }: { a: AlertaInteracaoV2 }) {
+  return (
+    <li className="py-3 flex gap-3" data-gravidade={a.gravidade}>
+      <span className={`shrink-0 text-xs font-bold rounded px-2 py-1 h-fit ${a.gravidade === "grave" ? "bg-acc text-onacc" : "bg-soft"}`}>{GRAV[a.gravidade]}</span>
+      <div className="min-w-0">
+        <b>{a.a.dci} + {a.b.dci}</b>
+        <dl className="text-sm grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 mt-1">
+          <dt className="text-mut">Consequência</dt><dd>{valor(a.consequencia)}</dd>
+          <dt className="text-mut">Mecanismo</dt><dd>{valor(a.mecanismo)}</dd>
+          <dt className="text-mut">Recomendação</dt><dd>{valor(a.recomendacao)}</dd>
+          <dt className="text-mut">Fonte</dt><dd>{a.fonte.url ? <a href={a.fonte.url} target="_blank" rel="noopener noreferrer" className="underline">{a.fonte.titulo} ↗</a> : a.fonte.titulo}{a.data ? `, atualizada em ${a.data.split("-").reverse().join("-")}` : ""}</dd>
+        </dl>
+      </div>
+    </li>
+  );
+}
+
+export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: FichaV1[]; ids: string[]; setIds: (ids: string[]) => void; atc?: DadosAtc | null }) {
   const [texto, setTexto] = useState("");
   const porId = useMemo(() => new Map(fichas.map((f) => [f.id, f])), [fichas]);
   const selecionadas = ids.map((i) => porId.get(i)).filter((f): f is FichaV1 => !!f);
-  const alertas = useMemo(() => verificarInteracoes(selecionadas), [selecionadas]);
+  const alertas = useMemo(() => alertasInteracao(selecionadas), [selecionadas]);
+  const dup = useMemo(() => duplicacoes(selecionadas, atc), [selecionadas, atc]);
 
   const juntar = (e: FormEvent) => {
     e.preventDefault();
@@ -38,13 +59,19 @@ export function VerificadorInteracoes({ fichas, ids, setIds }: { fichas: FichaV1
       <div className="mt-4" data-testid="resultado-int" aria-live="polite">
         {selecionadas.length < 2 ? <p className="text-mut">Junte pelo menos dois fármacos.</p> : (
           <>
+            <h3 className="font-semibold">Interações registadas</h3>
             {alertas.length === 0
               ? <p className="font-medium">Sem interações registadas entre estes fármacos.</p>
-              : <ul className="divide-y divide-line">{alertas.map((a, n) => (
-                  <li key={n} className="py-3 flex gap-3"><span className={`shrink-0 text-xs font-bold rounded px-2 py-1 h-fit ${a.interacao[2] === 3 ? "bg-acc text-onacc" : "bg-soft"}`}>{GRAV[a.interacao[2]]}</span>
-                    <span><b>{a.a.dci} + {a.b.dci}</b><br />{a.interacao[1]}</span></li>
-                ))}</ul>}
-            <p className="text-sm text-mut mt-3">Só são detetadas as interações registadas nas fichas, que não estão validadas contra o RCM. Ausência de alerta não garante ausência de interação.</p>
+              : <ul className="divide-y divide-line">{alertas.map((a, n) => <Alerta key={n} a={a} />)}</ul>}
+            <h3 className="font-semibold mt-4">Possível duplicação terapêutica</h3>
+            <div data-testid="duplicacoes">
+              {dup.length === 0
+                ? <p className="text-sm">Sem duplicações pelas regras usadas (mesma substância, mesmo subgrupo químico ATC ou mesma classe).</p>
+                : <ul className="divide-y divide-line">{dup.map((d) => (
+                    <li key={d.a.id + d.b.id} className="py-2"><b>{d.a.dci} + {d.b.dci}</b>: {d.motivos.map(textoMotivo).join("; ")}. Confirmar se a associação é intencional.</li>
+                  ))}</ul>}
+            </div>
+            <p className="text-sm text-mut mt-3">Só são detetadas as interações registadas nas fichas, que não estão validadas contra o RCM. Ausência de alerta não garante ausência de interação. Códigos ATC da OMS, não validados.</p>
           </>
         )}
       </div>

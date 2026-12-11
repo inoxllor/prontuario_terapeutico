@@ -99,7 +99,7 @@ export function App() {
               remover={() => { removerFicha(ficha.id, ficha.origem === "editado"); recarregarLocais(); if (ficha.origem === "novo") location.hash = "#/"; }} />
           : <p>Ficha não encontrada. <a href="#/" className="text-acc underline">Voltar à lista</a></p>)}
         {carga && p === "indices" && <Indices tipo={rota.tipo} fichas={fichas} classificacao={carga.classificacao} codigo={codigo} />}
-        {carga && p === "interacoes" && <VerificadorInteracoes fichas={fichas} ids={mistura} setIds={setMistura} />}
+        {carga && p === "interacoes" && <VerificadorInteracoes fichas={fichas} ids={mistura} setIds={setMistura} atc={carga.atc} />}
         {carga && p === "favoritos" && <Favoritos favoritos={favoritos} historico={historico} porId={porId} classificacao={carga.classificacao} codigo={codigo} limpar={() => setHistorico(limparHistorico())} />}
         {carga && p === "novo" && <Formulario key={location.hash} classificacao={carga.classificacao} inicial={rota} existentes={new Set(porId.keys())} aoGuardar={(id) => { recarregarLocais(); location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />}
         {carga && p === "editar" && (porId.get(rota.id)
