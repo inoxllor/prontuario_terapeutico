@@ -33,7 +33,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 
 - Casos de referência clínicos para o verificador de interações (Fase 3).
 - Fonte para códigos ATC: decidida (D16). Falta rever as escolhas dos códigos (relatório `docs/revisoes/atc-2026-12-11.md`, começar pelas marcadas "manual").
-- Casos de referência clínicos para as calculadoras (Fase 4).
+- Casos de referência clínicos para as calculadoras (Fase 4): testes feitos a partir das tabelas publicadas (`tests/unit/v2/escalas.test.ts`); falta o RG aprovar os casos e os textos de interpretação.
 
 ## Decisões de validação tomadas pelo RG
 

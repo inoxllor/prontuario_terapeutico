@@ -1,11 +1,12 @@
 /**
- * Pesquisa por DCI, nome comercial, grupo, subgrupo, código, indicação e classes.
+ * Pesquisa por DCI, nome comercial, grupo, subgrupo, código, indicação, classes e código ATC
+ * (completo ou parcial, ex.: "C09AA02" ou "C09AA", e o nome da substância no índice da OMS).
  * 1) Correspondência exata (todas as palavras, sem acentos), igual à v1.
  * 2) Se não houver resultados exatos, pesquisa tolerante a erros de escrita (Fuse.js), marcada como aproximada.
  * Tudo local: funciona sem ligação.
  */
 import Fuse from "fuse.js";
-import type { Classificacao, FichaV1 } from "../types/medicamento";
+import type { Classificacao, DadosAtc, FichaV1 } from "../types/medicamento";
 import { norm } from "../domain/texto";
 import { cmpc } from "../domain/classificacao";
 
@@ -20,11 +21,21 @@ export interface ResultadoPesquisa<T> { fichas: T[]; aproximada: boolean }
 
 interface Doc<T> { f: T; dci: string; marcas: string; resto: string }
 
+/** Códigos ATC e nomes da OMS de uma ficha, como texto pesquisável (vazio se não houver). */
+export function textoAtc(id: string, atc: DadosAtc | null | undefined): string {
+  const a = atc?.fichas[id];
+  return a ? norm([...a.codigos, ...a.nomes].join(" ")) : "";
+}
+
 export class Pesquisa<T extends FichaV1> {
   private readonly docs: Doc<T>[];
   private readonly fuse: Fuse<Doc<T>>;
-  constructor(private readonly fichas: T[], c: Classificacao) {
-    this.docs = fichas.map((f) => ({ f, dci: norm(f.dci), marcas: norm(f.marcas), resto: textoPesquisavel(f, c) }));
+  /** `atc`: códigos de atc.json; as fichas novas do utilizador ficam de fora (o código só vale para a ficha base). */
+  constructor(private readonly fichas: T[], c: Classificacao, atc?: DadosAtc | null) {
+    this.docs = fichas.map((f) => {
+      const a = (f as { origem?: string }).origem === "novo" ? "" : textoAtc(f.id, atc);
+      return { f, dci: norm(f.dci), marcas: norm(f.marcas), resto: a ? `${textoPesquisavel(f, c)} ${a}` : textoPesquisavel(f, c) };
+    });
     this.fuse = new Fuse(this.docs, {
       keys: [{ name: "dci", weight: 3 }, { name: "marcas", weight: 2 }, { name: "resto", weight: 1 }],
       threshold: 0.34, ignoreLocation: true, minMatchCharLength: 3, includeScore: true,

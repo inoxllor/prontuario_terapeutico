@@ -9,7 +9,8 @@ export type Rota =
   | { pagina: "novo"; dci: string; grupo: number; cod: string }
   | { pagina: "editar"; id: string }
   | { pagina: "dados" }
-  | { pagina: "favoritos" };
+  | { pagina: "favoritos" }
+  | { pagina: "calculadoras"; id: string };
 
 const TIPOS = ["grupo", "gravidez", "aleitamento", "pediatria"] as const;
 
@@ -26,6 +27,7 @@ export function lerRota(hash: string): Rota {
     case "editar": if (p[1]) return { pagina: "editar", id: p[1] }; break;
     case "dados": return { pagina: "dados" };
     case "favoritos": return { pagina: "favoritos" };
+    case "calculadoras": return { pagina: "calculadoras", id: p[1] ?? "" };
   }
   return { pagina: "consultar", grupo: 0, subgrupo: "" };
 }

@@ -22,7 +22,7 @@ export function BarraPesquisa({ valor, mudar, sugerir, abrir }: Props) {
       <input id="pesquisa" type="search" role="combobox" aria-expanded={sugestoes.length > 0} aria-controls={`${id}-lista`} aria-autocomplete="list"
         aria-activedescendant={ativo >= 0 ? `${id}-op-${ativo}` : undefined} value={valor} autoComplete="off"
         onChange={(e) => { mudar(e.target.value); setAberto(true); setAtivo(-1); }} onKeyDown={teclas} onFocus={() => setAberto(true)} onBlur={() => setTimeout(() => setAberto(false), 150)}
-        placeholder="DCI, nome comercial, grupo, código ou indicação…" className="w-full rounded-xl bg-white text-[#141b2b] px-4 py-3 text-base" />
+        placeholder="DCI, nome comercial, grupo, código, ATC ou indicação…" className="w-full rounded-xl bg-white text-[#141b2b] px-4 py-3 text-base" />
       {sugestoes.length > 0 && (
         <ul id={`${id}-lista`} role="listbox" aria-label="Sugestões" className="absolute z-20 left-0 right-0 mt-1 rounded-xl border border-line bg-bg text-ink shadow-lg overflow-hidden">
           {sugestoes.map((f, i) => (
