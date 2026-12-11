@@ -4,6 +4,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Fase 4 (calculadoras): novo separador **Calculadoras** com função renal (Cockcroft-Gault, CKD-EPI 2021), IMC (classes da OMS), CHA₂DS₂-VASc e CHA₂DS₂-VA (Lip 2010; ESC 2024), HAS-BLED (Pisters 2010), CURB-65 (Lim 2003, ureia em mmol/L ou mg/dL) e NEWS2 (RCP 2017, escalas 1 e 2 de SpO₂). Cada uma mostra versão, limitações e referências com ligação; aviso de que os textos de interpretação estão em revisão clínica. Os valores das escalas não ficam guardados. Lógica em `app/src/domain/escalas.ts`; 70 testes unitários com os limites das tabelas publicadas (`tests/unit/v2/escalas.test.ts`) e teste de interface.
+- Pesquisa por código ATC: completo ("J01CA04") ou parcial ("C09AA" lista todos os IECA simples), e pelo nome da substância no índice da OMS ("amoxicillin"). Não se aplica a fichas novas do utilizador. Sem `atc.json` a pesquisa fica igual à da v1 (testado).
+
 - Separador Posologia (v2) em tabelas, proposta B escolhida pelo RG: adultos em "Situação / Dose", insuficiência renal em tabela de escalões com barra de ClCr/TFGe e o escalão do doente destacado a partir da calculadora (que passa a partilhar os valores com a tabela). O texto clínico não muda: só é dividido em colunas no primeiro ": " (`app/src/domain/posologia.ts`; teste verifica que o texto de todas as fichas se reconstrói sem alterações).
 
 - Datas mostradas no site (v2 e v1) passam a DD-MM-AAAA (p. ex. "revista em 09-12-2026", "atualizadas … em 11-12-2026, 08:48"), a pedido do RG. Os ficheiros de dados continuam a guardar AAAA-MM-DD. Funções em `app/src/domain/datas.ts` (v2) e `dmy`/`dataPT` no `index.html` (v1).

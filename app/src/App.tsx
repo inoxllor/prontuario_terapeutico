@@ -16,6 +16,7 @@ import { Indices } from "./components/Indices";
 import { Formulario } from "./components/Formulario";
 import { Dados } from "./components/Dados";
 import { Favoritos } from "./components/Favoritos";
+import { Calculadoras } from "./components/Calculadoras";
 
 const CHAVE_MISTURA = "prontuario-v2-interacoes";
 const lerMistura = (): string[] => { try { const v: unknown = JSON.parse(sessionStorage.getItem(CHAVE_MISTURA) || "[]"); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; } catch { return []; } };
@@ -51,7 +52,7 @@ export function App() {
   const pt = useMemo(() => (carga ? listaPT(carga.classificacao) : []), [carga]);
   const codigos = useMemo(() => new Map(carga ? fichas.map((f) => [f.id, codigoDe(f, carga.classificacao, pt)]) : []), [fichas, carga, pt]);
   const codigo = useCallback((f: FichaApp) => codigos.get(f.id) ?? "", [codigos]);
-  const pesquisa = useMemo(() => (carga ? new Pesquisa(fichas, carga.classificacao) : null), [fichas, carga]);
+  const pesquisa = useMemo(() => (carga ? new Pesquisa(fichas, carga.classificacao, carga.atc) : null), [fichas, carga]);
   const resultado = useMemo(() => pesquisa?.procurar(consulta) ?? { fichas: [], aproximada: false }, [pesquisa, consulta]);
 
   const ficha = rota.pagina === "ficha" ? porId.get(rota.id) : undefined;
@@ -79,6 +80,7 @@ export function App() {
             <a href="#/" className={separador(p === "consultar" || p === "ficha")} aria-current={p === "consultar" ? "page" : undefined}>Consultar</a>
             <a href="#/indices/grupo" className={separador(p === "indices")} aria-current={p === "indices" ? "page" : undefined}>Índices</a>
             <a href="#/interacoes" className={separador(p === "interacoes")} aria-current={p === "interacoes" ? "page" : undefined}>Interações{mistura.length ? ` (${mistura.length})` : ""}</a>
+            <a href="#/calculadoras" className={separador(p === "calculadoras")} aria-current={p === "calculadoras" ? "page" : undefined}>Calculadoras</a>
             <a href="#/favoritos" className={separador(p === "favoritos")} aria-current={p === "favoritos" ? "page" : undefined}>Favoritos</a>
             <a href="#/novo" className={separador(p === "novo" || p === "editar")} aria-current={p === "novo" ? "page" : undefined}>Adicionar</a>
             <a href="#/dados" className={separador(p === "dados")} aria-current={p === "dados" ? "page" : undefined}>Dados</a>
@@ -103,6 +105,7 @@ export function App() {
         {carga && p === "editar" && (porId.get(rota.id)
           ? <Formulario key={rota.id} classificacao={carga.classificacao} ficha={porId.get(rota.id)!} existentes={new Set(porId.keys())} aoGuardar={(id) => { recarregarLocais(); location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />
           : <p>Ficha não encontrada.</p>)}
+        {p === "calculadoras" && <Calculadoras ativa={rota.id} />}
         {carga && p === "dados" && <Dados fichas={fichas} aoImportar={recarregarLocais} />}
       </main>
       <footer className="max-w-6xl mx-auto px-4 pb-10 text-xs text-mut">

@@ -8,14 +8,14 @@ Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a
 
 | Critério | Verificação | Estado |
 |---|---|---|
-| A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ✅ v2 (ATC por fazer) |
+| A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ✅ v2 (ATC incluído) |
 | Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel; revisão `ui-ux-tester` | ⏳ parcial (testes corridos em Pixel 7) |
 | PWA funciona offline | Teste Playwright offline | ✅ v1 e v2 (testado em Chromium; falta confirmar em iPhone/Safari) |
 | Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | 🔄 alterações locais registadas (v2); edição base pelo git/CHANGELOG; autor e versão por ficha na Fase 2 |
 | Verificador de interações validado | Casos de referência aprovados pelo RG passam | ⏳ Fase 3 |
-| Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal · ⏳ restantes (Fase 4) |
+| Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas) · ⛔ RG aprovar os casos e os textos de interpretação |
 | Módulos institucionais respeitam permissões | Testes de autorização no backend | ⏳ Fases 5–6 |
 | Testes automatizados essenciais passam | CI verde no `main` | ✅ |
 | Sem vulnerabilidades críticas conhecidas | `npm audit --audit-level=high` no CI; revisão `code-reviewer` | ✅ |
@@ -43,7 +43,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 1.2b | Publicar `/v2/` no GitHub Pages: workflow de deploy + mudar a origem do Pages para "GitHub Actions" | ✅ publicado em 2026-12-10 | v1 continua na raiz; `/v2/` acessível | Build sem erros; CI verde; v1 intacta |
 | 1.3 | Portar lógica clínica para `src/domain/` (renal, interações, índices) com os testes da Fase 0 | ✅ | Mesmos resultados que a v1 nos casos de referência |
 | 1.3b | Vias de administração na posologia (v1 e v2), deduzidas do texto e marcadas como não validadas | ✅ | Paridade v1/v2 em todas as fichas |
-| 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ✅ (ATC quando existir o campo, Fase 2) | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
+| 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ✅ (ATC desde 2026-12-11) | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
 | 1.5 | Monografia com separadores; favoritos e histórico | ✅ (localStorage; IndexedDB na 1.7) | Persistem após recarregar; navegação por teclado |
 | 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ✅ automático (axe, 0 violações); ⏳ teste manual com leitor de ecrã | Contraste ≥ 4,5:1; axe sem violações graves |
 | 1.6b | Paridade funcional da v2: grupos/subgrupos, DCI sem ficha, Índices, formulário, exportar/importar, PWA própria | ✅ | Testes de paridade em todas as fichas |
@@ -73,7 +73,11 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 
 ## Fase 4 — Calculadoras e comparador
 
-Cockcroft-Gault e CKD-EPI 2021 (já existem), CHA2DS2-VASc, HAS-BLED, IMC, CURB-65, NEWS2, cada uma com fórmula e versão, validação de unidades, interpretação, limitações, referências e testes com valores publicados. Comparador de 2–3 medicamentos. ⛔ ativação após revisão clínica.
+| # | Tarefa | Estado | Critérios de aceitação |
+|---|---|---|---|
+| 4.1 | Cockcroft-Gault e CKD-EPI 2021 | ✅ (desde a Fase 0) | Casos de referência |
+| 4.2 | IMC, CHA₂DS₂-VASc/CHA₂DS₂-VA, HAS-BLED, CURB-65, NEWS2 no separador Calculadoras, com versão, unidades, interpretação, limitações e referências | 🔄 feito e testado · ⛔ ativação (merge) e revisão dos textos de interpretação pelo RG | Cada limite das tabelas publicadas testado dos dois lados; axe sem violações |
+| 4.3 | Comparador de 2–3 medicamentos | ⏳ | Mostra lado a lado os mesmos campos, com "não disponível" quando faltar |
 
 ## Fase 5 — Módulo institucional
 

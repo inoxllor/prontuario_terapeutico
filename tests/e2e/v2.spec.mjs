@@ -161,6 +161,17 @@ test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
 });
 
+test("v2: pesquisa por código ATC completo e parcial", async ({ page }) => {
+  await abrir(page);
+  await page.fill("#pesquisa", "J01CA04");
+  await page.press("#pesquisa", "Escape");
+  await expect(page.locator('main a[data-id="amoxicilina"]')).toBeVisible();
+  await expect(page.getByTestId("aproximada")).toHaveCount(0);
+  await page.fill("#pesquisa", "C09AA");
+  await page.press("#pesquisa", "Escape");
+  await expect(page.locator('main a[data-id="ramipril"]')).toBeVisible();
+});
+
 test("v2: filtro por via de administração", async ({ page }) => {
   await abrir(page);
   await page.selectOption('select[name="filtro-via"]', "oftálmica");
@@ -249,4 +260,34 @@ test("troca de versões: /v2/ redireciona para a raiz mantendo o endereço da fi
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await page.getByRole("link", { name: "Versão anterior (v1)" }).click();
   await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+});
+
+test("v2: calculadoras (Fase 4) com resultados das tabelas publicadas", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/calculadoras" });
+  await expect(page.getByTestId("aviso-calculadoras")).toBeVisible();
+
+  const imc = page.getByTestId("calc-imc");
+  await imc.locator('[name="imc-peso"]').fill("70");
+  await imc.locator('[name="imc-altura"]').fill("175");
+  await expect(imc.getByTestId("valor")).toHaveText("22,9");
+  await expect(imc.getByTestId("resultado")).toContainText("Peso normal");
+
+  const cha = page.getByTestId("calc-cha2ds2");
+  await cha.locator('[name="cha-idade"]').fill("78");
+  await cha.locator('[name="cha-sexo"]').selectOption("F");
+  await cha.getByLabel("Hipertensão").check();
+  await expect(cha.getByTestId("valor")).toHaveText("3");
+  await expect(cha.getByTestId("vasc")).toHaveText("4");
+
+  const curb = page.getByTestId("calc-curb65");
+  for (const [n, v] of [["curb-idade", "70"], ["curb-ureia", "50"], ["curb-fr", "20"], ["curb-pas", "120"], ["curb-pad", "70"]]) await curb.locator(`[name="${n}"]`).fill(v);
+  await curb.locator('[name="curb-unidade"]').selectOption("mg");
+  await expect(curb.getByTestId("valor")).toHaveText("2"); // idade ≥ 65 + ureia 50 mg/dL (> 7 mmol/L)
+
+  const news = page.getByTestId("calc-news2");
+  for (const [n, v] of [["news-fr", "26"], ["news-spo2", "95"], ["news-pas", "105"], ["news-pulso", "115"], ["news-temp", "38,5"]]) await news.locator(`[name="${n}"]`).fill(v);
+  await news.getByLabel("Com oxigénio suplementar").check();
+  await expect(news.getByTestId("valor")).toHaveText("10"); // 3 + 1 + 2 + 1 + 2 + 0 + 1
+  await expect(news.getByTestId("resultado")).toContainText("alto");
+  expect(erros).toEqual([]);
 });
