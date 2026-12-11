@@ -327,7 +327,11 @@ test("v2: comparador de medicamentos (4.3)", async ({ page }) => {
   const erros = await abrir(page, { rota: "#/ficha/ibuprofeno" });
   await page.getByRole("link", { name: "Comparar", exact: true }).last().click();
   await expect(page).toHaveURL(/#\/comparar\?ids=ibuprofeno$/);
-  for (const n of ["Naproxeno", "Paracetamol"]) { await page.fill("#cmp-in", n); await page.press("#cmp-in", "Enter"); }
+  for (const n of ["Naproxeno", "Paracetamol"]) {
+    await page.fill("#cmp-in", n);
+    await page.press("#cmp-in", "Enter");
+    await expect(page).toHaveURL(new RegExp("ids=.*" + n.toLowerCase() + "$"));
+  }
   await expect(page).toHaveURL(/ids=ibuprofeno,naproxeno,paracetamol$/);
   await expect(page.locator("#cmp-in")).toBeDisabled();
   const t = page.getByTestId("comparacao");
