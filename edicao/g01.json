@@ -860,11 +860,11 @@
 "cod": "7.3",
 "marcas": "Furadantina",
 "apres": "cáps. 50 e 100 mg (macrocristais)",
-"ind": "Cistite aguda não complicada; profilaxia de ITU recorrente.",
-"ea": "Náuseas, cefaleias; reações pulmonares agudas e crónicas (fibrose), hepatotoxicidade, neuropatia periférica (sobretudo em uso prolongado ou insuficiência renal).",
-"ci": "Hipersensibilidade a nitrofurantoína/nitrofuranos. Tratamentos prolongados, contínuos ou intermitentes (>7 dias). ClCr <45 mL/min. Porfiria aguda. Défice de G6PD. Últimas 2 semanas de gravidez (ficha atual: no termo, 38–42 semanas; confirmar). Idade <3 meses.",
-"prec": "Em profilaxia prolongada vigiar função pulmonar e hepática.",
-"intx": "Antiácidos (trissilicato de magnésio) ↓ absorção: espaçar ≥2 h. Probenecida e sulfimpirazona ↓ excreção renal. Acetazolamida, diclorfenamida e alcalinizantes da urina (citrato, bicarbonato) ↓ atividade antibacteriana. Quinolonas: possível antagonismo. Alimentos ↑ absorção.",
+"ind": "Adultos: infeções do trato urinário inferior por estirpes sensíveis. Profilaxia de infeções espontâneas ou em contexto de procedimentos cirúrgicos ou intervenções transuretrais.",
+"ea": "Náuseas, vómitos, anorexia, diarreia, cefaleias, tonturas, sonolência; reações pulmonares agudas (1.ª semana), subagudas e crónicas (pneumonite intersticial, fibrose); hepatotoxicidade (icterícia colestática, hepatite crónica ativa, necrose hepática); neuropatia periférica (pode ser grave ou irreversível); anemia hemolítica (défice de G6PD), agranulocitose, anemia aplástica (rara); reações cutâneas incl. SJS; nefrite intersticial; hipertensão intracraniana idiopática.",
+"ci": "Hipersensibilidade à nitrofurantoína. TFGe <45 mL/min. Défice de G6PD. Porfiria aguda. Lactentes <3 meses. Grávidas no termo (trabalho de parto e parto).",
+"prec": "Tomar com alimentos ou leite. Precaução na doença pulmonar, disfunção hepática, perturbações neurológicas, diátese alérgica, anemia, diabetes, desequilíbrio eletrolítico, doença debilitante e défice de vitaminas B/folato; idosos. Suspender aos primeiros sinais de neuropatia (parestesias; pode ser grave ou irreversível) ou de reação pulmonar, hepática ou hematológica. Tratamento a longo prazo: vigiar função pulmonar (sobretudo idosos) e provas hepáticas periodicamente. Não eficaz em infeções parenquimatosas de rim não funcionante. Urina amarela/castanha; falsos positivos na glicosúria.",
+"intx": "Alimentos e fármacos que atrasam o esvaziamento gástrico ↑ absorção. Trissilicato de magnésio ↓ absorção. Probenecida e sulfimpirazona ↓ excreção renal. Inibidores da anidrase carbónica e alcalinizantes da urina ↓ atividade antibacteriana. Quinolonas: antagonismo. Vacina oral contra a febre tifoide: inativada. Interfere com algumas análises de glicosúria.",
 "int": [
 [
 "antiacido",
@@ -872,15 +872,14 @@
 1
 ]
 ],
-"pos": "Cistite: 100 mg 12/12 h (libertação modificada) ou 50–100 mg 6/6 h, 5 dias.\nProfilaxia: 50–100 mg ao deitar.",
-"ir": "ClCr 30–44: apenas se antecedentes ou suspeita de microrganismos multirresistentes, após avaliar o benefício/risco; <30: contraindicada.",
+"pos": "Tratamento: 100 mg 3–4×/dia, com alimentos, durante ≥1 semana ou ≥3 dias após urina estéril.\nProfilaxia e supressão a longo prazo: 100 mg/dia ao deitar.\nCistite não complicada, ciclo curto: 100 mg 12/12 h (libertação modificada) ou 50–100 mg 6/6 h, 5 dias (não consta do RCM da Furadantina MC; confirmar).",
+"ir": "TFG <45: contraindicada.",
 "ih": "Precaução.",
-"ped": "Raparigas >6 anos e adolescentes: 5–7 mg/kg/dia em 4 tomas, 5–7 dias, sem exceder a dose de adulto. <6 anos: comprimidos inadequados (usar suspensão). <3 meses: contraindicada. (Esquema da ficha atual — ≥3 meses 3 mg/kg/dia; profilaxia 1 mg/kg ao deitar — não consta da FT consultada; confirmar.)",
-"gr": "Evitar no termo.",
+"ped": "Sem utilização relevante na população pediátrica para ITU (RCM). <3 meses: contraindicada. Esquemas pediátricos (raparigas >6 anos 5–7 mg/kg/dia em 4 tomas; profilaxia 1 mg/kg ao deitar) não constam do RCM da Furadantina MC; confirmar.",
+"gr": "Utilização clínica extensa sem teratogenicidade; usar a dose mais baixa após avaliação cuidadosa. Contraindicada no termo (trabalho de parto e parto).",
 "tags": "",
-"al": "Vestígios no leite materno: evitar em lactentes <3 meses (hemólise) e em lactentes com suspeita ou diagnóstico de défice de G6PD.",
-"fonte": "Ficha técnica Furantoína 50 mg comprimidos (AEMPS/CIMA, Espanha, nreg 22974), de 28-02-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-"rcm": "https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html"
+"al": "Contraindicada durante a amamentação (RCM 4.6); vestígios no leite — evitar sobretudo se o lactente tiver défice enzimático eritrocitário conhecido ou suspeito.",
+"fonte": "RCM Furadantina MC 100 mg cápsulas (Amdipharm; Infarmed), data de revisão do texto 09-2025; documento enviado pelo RG em 11-12-2026. Não validada por revisor clínico."
 },
 {
 "id": "isoniazida",
