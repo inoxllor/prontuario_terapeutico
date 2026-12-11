@@ -6,9 +6,9 @@
   "cod": "6.2.2.3",
   "marcas": "Losec; genéricos",
   "apres": "cáps. gastrorresistentes 10, 20, 40 mg; pó p/ sol. inj. 40 mg",
-  "ind": "Doença de refluxo gastroesofágico; úlcera péptica gástrica e duodenal; erradicação do Helicobacter pylori (associação); prevenção e tratamento de lesões por AINE; síndrome de Zollinger-Ellison; dispepsia.",
-  "ea": "Cefaleia, dor abdominal, diarreia, náuseas; uso prolongado: hipomagnesiemia, défice de B12, fraturas, infeção por Clostridioides difficile, pneumonia; nefrite intersticial; lúpus cutâneo subagudo.",
-  "ci": "Associação com nelfinavir ou atazanavir.",
+  "ind": "Adultos: tratamento e prevenção de recidiva de úlcera duodenal e gástrica; erradicação de H. pylori na úlcera péptica (com antibióticos); tratamento de úlceras gástricas e duodenais associadas a AINE e sua prevenção em doentes de risco; esofagite de refluxo; controlo a longo prazo da DRGE curada; DRGE sintomática; síndrome de Zollinger-Ellison.\nCrianças ≥1 ano e ≥10 kg: esofagite de refluxo; pirose e regurgitação ácida da DRGE. Crianças >4 anos e adolescentes: úlcera duodenal por H. pylori (com antibióticos).\nIV (alternativa à via oral, só adultos): mesmas indicações.\nDispepsia: não consta do RCM; confirmar.",
+  "ea": "Frequentes: cefaleia, dor abdominal, obstipação, diarreia, flatulência, náuseas/vómitos, pólipos das glândulas fúndicas (benignos). Pouco frequentes: insónia, tonturas, parestesias, sonolência, vertigem. Raras: leucopenia, trombocitopenia, hipersensibilidade (angioedema, anafilaxia), hiponatremia, confusão, depressão, broncospasmo, boca seca. Muito raras: agranulocitose, pancitopenia. Frequência desconhecida: hipomagnesemia, colite microscópica, reações cutâneas graves (SSJ, NET, DRESS, PEGA).",
+  "ci": "Hipersensibilidade ao omeprazol, a benzimidazóis substituídos ou a algum excipiente; associação com nelfinavir. (Atazanavir: associação não recomendada, não contraindicada.)",
   "prec": "Reavaliar necessidade periodicamente e desmamar (rebound ácido). Pode mascarar sintomas de neoplasia gástrica.",
   "intx": "Inibe CYP2C19: reduz ativação do clopidogrel (preferir pantoprazol); aumenta níveis de diazepam, citalopram, fenitoína. Reduz absorção de fármacos dependentes do pH ácido (cetoconazol, itraconazol, atazanavir, ferro, sais de cálcio carbonato). Metotrexato em doses altas.",
   "int": [
@@ -33,13 +33,14 @@
     1
    ]
   ],
-  "pos": "DRGE/úlcera: 20–40 mg/dia, 4–8 semanas; manutenção 10–20 mg/dia.\nH. pylori: 20 mg 2×/dia com antibióticos (10–14 dias).\nProteção com AINE: 20 mg/dia.\nHemorragia digestiva alta (IV): 80 mg bólus, depois 40 mg cada 12 h (ou perfusão 8 mg/h).",
+  "pos": "Úlcera duodenal: 20 mg/dia, 2 semanas (+2 se necessário; 40 mg se má resposta, 4 semanas); prevenção de recidiva: 20 mg/dia (10 mg pode bastar; até 40 mg).\nÚlcera gástrica: 20 mg/dia, 4 semanas (+4; 40 mg se má resposta, 8 semanas).\nH. pylori: 20 mg 2×/dia com antibióticos (claritromicina+amoxicilina ou metronidazol/tinidazol), 1 semana.\nÚlcera ou prevenção associada a AINE: 20 mg/dia.\nEsofagite de refluxo: 20 mg/dia 4 semanas (grave 40 mg, 8 semanas); manutenção 10 mg/dia (até 20–40 mg).\nDRGE sintomática: 20 mg/dia (10 mg pode bastar).\nZollinger-Ellison: 60 mg/dia inicial, ajustar (20–120 mg); >80 mg/dia dividir em 2 tomas.\nIV (se a via oral não for possível): 40 mg/dia em perfusão de 20–30 min; Zollinger-Ellison 60 mg/dia inicial (>60 mg dividir em 2).\nHemorragia digestiva alta (IV): 80 mg em bólus, depois 40 mg 12/12 h ou 8 mg/h (não consta do RCM; confirmar).",
   "ir": "Sem ajuste.",
-  "ih": "Máx. 20 mg/dia em IH grave.",
-  "ped": "≥1 ano: 10–20 mg/dia conforme peso.",
+  "ih": "IH: 10–20 mg/dia pode ser suficiente.",
+  "ped": "≥1 ano e 10–20 kg: 10 mg/dia (até 20 mg); ≥2 anos e >20 kg: 20 mg/dia (até 40 mg); esofagite de refluxo 4–8 semanas, pirose/regurgitação 2–4 semanas. Úlcera duodenal por H. pylori (>4 anos): 15–30 kg omeprazol 10 mg + amoxicilina 25 mg/kg + claritromicina 7,5 mg/kg 2×/dia, 1 semana; 31–40 kg omeprazol 20 mg com doses fixas de antibióticos (rever RCM). IV: sem dados em crianças.",
   "gr": "Utilizável.",
   "tags": "ibp, omeprazol, inibidor-cyp2c19",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Excretado no leite materno, mas improvável que afete o lactente com doses terapêuticas."
  },
  {
   "id": "esomeprazol",
@@ -48,10 +49,10 @@
   "cod": "6.2.2.3",
   "marcas": "Nexium; genéricos",
   "apres": "comp. gastrorresistentes 20, 40 mg; pó p/ sol. inj. 40 mg",
-  "ind": "Como omeprazol: DRGE, úlcera, H. pylori, prevenção de lesões por AINE, Zollinger-Ellison; prevenção de recidiva hemorrágica após endoscopia (IV).",
-  "ea": "Como omeprazol.",
-  "ci": "Associação com nelfinavir.",
-  "prec": "Como omeprazol.",
+  "ind": "Adultos: DRGE (esofagite erosiva, prevenção de recidivas, tratamento sintomático); com antibióticos: cicatrização de úlcera duodenal por H. pylori e prevenção de recidiva de úlcera péptica por H. pylori; cicatrização de úlceras gástricas associadas a AINE e prevenção de úlceras gástricas e duodenais por AINE em doentes de risco; continuação da prevenção da recidiva hemorrágica de úlcera péptica após tratamento IV; síndrome de Zollinger-Ellison.\nAdolescentes ≥12 anos: DRGE; com antibióticos, úlcera duodenal por H. pylori. Crianças 1–11 anos (granulado): DRGE.\nIV (se a via oral não for possível): DRGE com esofagite/sintomas graves, úlceras associadas a AINE e sua prevenção; prevenção da recidiva hemorrágica após endoscopia terapêutica por úlcera péptica aguda; também 1–18 anos na DRGE.",
+  "ea": "Frequentes: cefaleia, dor abdominal, diarreia, náuseas, flatulência. Raras: leucopenia, trombocitopenia, hipersensibilidade (angioedema, anafilaxia), hiponatremia. Muito raras: agranulocitose, pancitopenia. Frequência desconhecida: hipomagnesemia (grave pode causar hipocalcemia), colite microscópica, reações cutâneas graves, lúpus cutâneo subagudo. Rever a lista completa no RCM (4.8).",
+  "ci": "Hipersensibilidade ao esomeprazol, a benzimidazóis substituídos ou a algum excipiente; associação com nelfinavir.",
+  "prec": "Excluir malignidade perante sinais de alarme (perda de peso, vómitos recorrentes, disfagia, hematémese, melena). Uso prolongado (>1 ano): vigilância regular. Hipomagnesemia (doseamento prévio se uso prolongado ou com digoxina/diuréticos), défice de B12, fraturas, infeção por C. difficile. Tratamento a pedido: contactar o médico se os sintomas mudarem. Confirmar restante em 4.4.",
   "intx": "Inibição do CYP2C19 (clopidogrel, citalopram, diazepam); fármacos dependentes do pH.",
   "int": [
    [
@@ -70,13 +71,14 @@
     2
    ]
   ],
-  "pos": "DRGE: 40 mg/dia 4–8 semanas; manutenção 20 mg/dia.\nH. pylori: 20 mg 2×/dia.\nPós-endoscopia (hemorragia): 80 mg IV bólus + 8 mg/h durante 72 h.",
-  "ir": "Sem ajuste.",
+  "pos": "Esofagite erosiva: 40 mg/dia 4 semanas (+4 se necessário); manutenção: 20 mg/dia; DRGE sintomática: 20 mg/dia (a pedido possível).\nH. pylori: 20 mg 2×/dia com amoxicilina 1 g e claritromicina 500 mg 2×/dia, 7 dias.\nÚlcera gástrica por AINE: 20 mg/dia 4–8 semanas; prevenção em doentes de risco: 20 mg/dia.\nContinuação após prevenção IV de recidiva hemorrágica: 40 mg/dia 4 semanas.\nZollinger-Ellison: 40 mg 2×/dia inicial, ajustar (a maioria 80–160 mg/dia).\nIV (via oral impossível): 20–40 mg/dia (esofagite 40 mg; DRGE sintomática 20 mg).\nPós-endoscopia por hemorragia de úlcera: 80 mg em bólus (30 min) + 8 mg/h durante 72 h.",
+  "ir": "Sem ajuste; precaução na IR grave (experiência limitada).",
   "ih": "Máx. 20 mg/dia em IH grave.",
-  "ped": "≥1 ano: 10–20 mg/dia conforme peso.",
-  "gr": "Utilizável.",
+  "ped": "Comprimidos: ≥12 anos (DRGE: 40 mg/dia 4 semanas na esofagite; 20 mg/dia manutenção ou sintomática). 1–11 anos (granulado, ≥10 kg): esofagite erosiva 10–<20 kg 10 mg/dia, ≥20 kg 10 ou 20 mg/dia, 8 semanas; DRGE sintomática 10 mg/dia até 8 semanas. Úlcera duodenal por H. pylori (>4 anos): <30 kg esomeprazol 10 mg + amoxicilina 25 mg/kg + claritromicina 7,5 mg/kg 2×/dia, 1 semana.",
+  "gr": "Dados clínicos com esomeprazol insuficientes; dados com omeprazol (racémico) sem malformações nem fetotoxicidade. Usar com precaução.",
   "tags": "ibp, omeprazol, inibidor-cyp2c19",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Desconhece-se se o esomeprazol é excretado no leite; não deve ser utilizado durante a amamentação."
  },
  {
   "id": "lansoprazol",
@@ -85,11 +87,11 @@
   "cod": "6.2.2.3",
   "marcas": "Ogastro; Lanzor; genéricos",
   "apres": "cáps. 15, 30 mg; comp. orodispersíveis 15, 30 mg",
-  "ind": "DRGE; úlcera péptica; H. pylori; prevenção de lesões por AINE.",
+  "ind": "Adultos: tratamento de úlcera duodenal e gástrica; esofagite de refluxo (tratamento e profilaxia); erradicação de H. pylori (com antibióticos) em úlceras associadas; úlceras gástricas e duodenais benignas associadas a AINE (tratamento) e profilaxia em doentes de risco; DRGE sintomática; síndrome de Zollinger-Ellison.",
   "ea": "Como os outros IBP.",
-  "ci": "Associação com atazanavir.",
+  "ci": "Hipersensibilidade ao lansoprazol ou a algum excipiente. Não administrar com inibidores da protease do VIH (atazanavir, nelfinavir) (RCM 4.5; não consta de 4.3).",
   "prec": "Como os outros IBP.",
-  "intx": "Fármacos dependentes do pH; teofilina (↓ ligeiro); tacrolímus (↑).",
+  "intx": "Inibidores da protease do VIH (atazanavir, nelfinavir): não administrar em simultâneo. Cetoconazol e itraconazol: evitar (concentrações subterapêuticas). Digoxina: pode aumentar os níveis, vigiar. Metotrexato em dose alta: considerar suspender temporariamente. Varfarina: vigiar INR (confirmar em 4.5). Teofilina (↓ ligeiro) e tacrolímus (↑): confirmar em 4.5.",
   "int": [
    [
     "itraconazol",
@@ -102,13 +104,14 @@
     2
    ]
   ],
-  "pos": "DRGE/úlcera: 30 mg/dia 4–8 semanas; manutenção 15 mg/dia.\nH. pylori: 30 mg 2×/dia.",
+  "pos": "Úlcera duodenal: 30 mg/dia, 2 semanas (+2 se necessário).\nÚlcera gástrica e esofagite de refluxo: 30 mg/dia, 4 semanas (+4 se necessário).\nProfilaxia da esofagite de refluxo: 15 mg/dia (até 30 mg).\nH. pylori: 30 mg 2×/dia, 7 dias, com claritromicina 250–500 mg 2×/dia + amoxicilina 1 g 2×/dia (ou metronidazol 400–500 mg 2×/dia).\nÚlcera por AINE: tratamento 30 mg/dia (confirmar duração no RCM); profilaxia em doentes de risco (>65 anos ou antecedentes de úlcera): 15 mg/dia (30 mg se falha).\nDRGE sintomática: 15 ou 30 mg/dia.\nZollinger-Ellison: 60 mg/dia inicial, ajustar (já usado até 180 mg/dia; >120 mg dividir em 2 tomas).\nIdosos: não exceder 30 mg/dia salvo razões clínicas importantes.",
   "ir": "Sem ajuste.",
   "ih": "Reduzir dose para metade em IH moderada/grave.",
-  "ped": "Uso especializado.",
-  "gr": "Utilizável.",
+  "ped": "Não recomendado em crianças (experiência clínica limitada; achados em crias de animais).",
+  "gr": "Preferível evitar por precaução (dados limitados ou inexistentes).",
   "tags": "ibp",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Desconhece-se se é excretado no leite humano (excretado no leite animal). Decidir entre manter ou suspender a amamentação ou o tratamento."
  },
  {
   "id": "famotidina",
@@ -117,7 +120,7 @@
   "cod": "6.2.2.2",
   "marcas": "Lasa; genéricos",
   "apres": "comp. 20, 40 mg",
-  "ind": "DRGE ligeira; úlcera péptica; dispepsia; pré-medicação anti-histamínica H2 em reações de hipersensibilidade (adjuvante).",
+  "ind": "Adultos: úlcera duodenal; úlcera gástrica benigna; síndromes hipersecretores (Zollinger-Ellison); prevenção de recidiva de úlcera duodenal e gástrica benigna; DRGE sintomática sem resposta a medidas higieno-dietéticas e antiácidos; esofagite de refluxo.\nPré-medicação anti-histamínica H2 em reações de hipersensibilidade (adjuvante) (não consta do RCM; confirmar).",
   "ea": "Cefaleia, tonturas, obstipação ou diarreia; confusão em idosos e IR.",
   "ci": "Hipersensibilidade a antagonistas H2.",
   "prec": "Ajustar na IR (confusão).",
@@ -129,13 +132,14 @@
     2
    ]
   ],
-  "pos": "Úlcera: 40 mg ao deitar 4–8 semanas; manutenção 20 mg.\nDRGE: 20–40 mg 2×/dia.",
+  "pos": "Úlcera duodenal ou gástrica benigna: 40 mg à noite (ou 20 mg 12/12 h na duodenal), 4–8 semanas.\nManutenção: 20 mg à noite.\nDRGE sintomática: 20 mg 2×/dia.\nEsofagite de refluxo: 40 mg 2×/dia.\nZollinger-Ellison: 20 mg 6/6 h inicial, ajustar.",
   "ir": "ClCr <50: reduzir dose 50% ou dar cada 36–48 h.",
   "ih": "Sem ajuste.",
   "ped": "0,5 mg/kg/dia (uso especializado).",
-  "gr": "Utilizável.",
+  "gr": "Não recomendada na gravidez; só se absolutamente necessária.",
   "tags": "anti-h2",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Excretada no leite materno: suspender o tratamento ou interromper a amamentação."
  },
  {
   "id": "sucralfato",
@@ -186,10 +190,10 @@
   "cod": "6.2.2.4",
   "marcas": "Cytotec (descontinuação variável); Angusta (obstetrícia); Topogyne; associação com diclofenac (Arthrotec)",
   "apres": "comp. 200 µg; comp. 25 µg (indução do trabalho de parto)",
-  "ind": "Prevenção de úlcera por AINE (uso atualmente raro); indução do trabalho de parto (25 µg); interrupção médica da gravidez e preparação do colo (formulações próprias).",
+  "ind": "Prevenção de lesões gastrointestinais induzidas por AINE em doentes sob tratamento prolongado com AINE (uso atualmente raro); tratamento da úlcera duodenal.\nIndução do trabalho de parto (25 µg; Angusta, em meio hospitalar, a partir da semana 37).\nInterrupção médica da gravidez e preparação do colo (formulações próprias; não consta dos RCM consultados; confirmar).",
   "ea": "Diarreia, dor abdominal, náuseas; contrações uterinas, hemorragia; febre e arrepios.",
-  "ci": "Gravidez (indicação gástrica) e mulheres em idade fértil sem contraceção eficaz; em obstetrícia conforme protocolo.",
-  "prec": "Abortivo e teratogénico. Uso obstétrico só em meio hospitalar.",
+  "ci": "Mulheres em idade fértil sem contraceção eficaz; grávidas, mulheres em que não se possa excluir gravidez ou que planeiem engravidar (indicação gástrica); hipersensibilidade a misoprostol ou outras prostaglandinas. Angusta: parto iniciado, sofrimento fetal, fármacos oxitócicos, lesão/cirurgia uterina prévia (incl. cesariana), anomalias uterinas, placenta prévia ou hemorragia vaginal inexplicada, má apresentação fetal, IR com TFG <15 mL/min/1,73 m².",
+  "prec": "Teratogénico e abortivo (risco ~3× de malformações no 1.º trimestre; síndrome de Moebius): excluir gravidez antes de iniciar e garantir contraceção. Diarreia: tomar com alimentos e evitar antiácidos com magnésio; vigiar DII e risco de desidratação. Precaução na doença coronária, cerebrovascular ou vascular periférica grave (hipotensão). Uso obstétrico só em meio hospitalar com monitorização fetal e uterina.",
   "intx": "Antiácidos com magnésio agravam diarreia.",
   "int": [
    [
@@ -198,13 +202,14 @@
     1
    ]
   ],
-  "pos": "Prevenção de úlcera por AINE: 200 µg 2–4×/dia.\nObstetrícia: conforme protocolo e formulação.",
-  "ir": "Sem ajuste habitual.",
+  "pos": "Prevenção de úlcera por AINE: 200 µg 2–4×/dia, durante ou após as refeições e ao deitar (máx. 400–800 µg/dia).\nÚlcera duodenal: 200 µg 4×/dia, mínimo 4 semanas (até 8).\nIndução do parto (Angusta 25 µg, só hospital): 25 µg por via oral de 2/2 h ou 50 µg de 4/4 h; máx. 200 µg/24 h; aguardar 4 h após a última dose antes de ocitocina.\nOutros usos obstétricos: conforme protocolo e formulação (não consta dos RCM; confirmar).",
+  "ir": "Pode ser necessário ajuste; na IR grave iniciar com doses baixas. Angusta: contraindicado se TFG <15 mL/min/1,73 m².",
   "ih": "Sem ajuste habitual.",
-  "ped": "Não aplicável.",
+  "ped": "Segurança e eficácia não estabelecidas <18 anos.",
   "gr": "Contraindicado fora das indicações obstétricas.",
   "tags": "prostaglandina",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Misoprostol/metabolitos detetados em lactentes; Cytotec não deve ser utilizado durante a amamentação."
  },
  {
   "id": "alginato-bicarbonato",
@@ -215,8 +220,8 @@
   "apres": "susp. oral; comp. mastigáveis; saquetas",
   "ind": "Pirose e regurgitação (refluxo gastroesofágico), incluindo na gravidez.",
   "ea": "Raros; distensão abdominal; reações alérgicas.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Conteúdo de sódio (e cálcio): precaução em IC, HTA, IR e dietas hipossalinas.",
+  "ci": "Hipersensibilidade aos componentes; IR grave; hipercalcemia ou situações que a provocam; antecedentes de hipofosfatemia; hipercalciúria; nefrolitíase por cálculos de cálcio.",
+  "prec": "Evitar uso prolongado (hipercalcemia, nefrocalcinose, cálculos renais, síndrome leite-alcalino); alto teor de sódio (≈285 mg por 2 saquetas): dietas hipossalinas. Precaução na IR ligeira/moderada (monitorizar cálcio, fosfato, magnésio), obstipação, hemorroidas e sarcoidose. Não tomar com grandes quantidades de leite.",
   "intx": "Contém carbonato de cálcio: separar 2 h de quinolonas, tetraciclinas, levotiroxina, ferro.",
   "int": [
    [
@@ -236,12 +241,13 @@
    ]
   ],
   "pos": "10–20 mL ou 2–4 comprimidos após as refeições e ao deitar (até 4×/dia).",
-  "ir": "Precaução (sódio).",
+  "ir": "IR grave: contraindicado. IR ligeira/moderada: precaução e monitorização do cálcio, fosfato e magnésio; atenção ao sódio.",
   "ih": "Precaução em ascite (sódio).",
-  "ped": "≥12 anos: dose de adulto; 6–12 anos: 5–10 mL.",
+  "ped": "<12 anos: não utilizar, salvo critério médico (RCM Gaviscon saquetas). ≥12 anos: dose de adulto.",
   "gr": "Opção de 1.ª linha para a pirose da gravidez.",
   "tags": "antiacido, catioes",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Pode ser utilizado durante a amamentação, se tomado conforme recomendado e durante curto período."
  },
  {
   "id": "domperidona",
@@ -252,7 +258,7 @@
   "apres": "comp. 10 mg; susp. oral 1 mg/mL",
   "ind": "Alívio de náuseas e vómitos (adultos e adolescentes ≥35 kg), curta duração.",
   "ea": "Boca seca, cefaleia, diarreia; hiperprolactinemia (galactorreia, ginecomastia); prolongamento do QT, arritmias ventriculares e morte súbita (sobretudo >60 anos e >30 mg/dia).",
-  "ci": "Prolongamento do QT, alterações eletrolíticas significativas, doença cardíaca (IC); IH moderada/grave; prolactinoma; hemorragia ou obstrução GI; associação com inibidores potentes do CYP3A4 ou fármacos que prolongam o QT.",
+  "ci": "Hipersensibilidade; prolactinoma; hemorragia, obstrução mecânica ou perfuração GI; IH moderada ou grave; prolongamento conhecido dos intervalos de condução cardíaca (QTc), alterações eletrolíticas significativas ou cardiopatia (ex.: IC); associação com fármacos que prolongam o QT (exceto apomorfina) ou com inibidores potentes do CYP3A4; feocromocitoma (confirmado ou suspeito).",
   "prec": "Dose máxima 30 mg/dia; duração máxima 7 dias. Menos efeitos extrapiramidais que metoclopramida (não atravessa a BHE).",
   "intx": "Inibidores potentes do CYP3A4 e fármacos que prolongam o QT (contraindicados); apomorfina.",
   "int": [
@@ -270,10 +276,11 @@
   "pos": "10 mg até 3×/dia (máx. 30 mg/dia), máx. 7 dias.",
   "ir": "Reduzir frequência para 1–2×/dia em IR grave.",
   "ih": "Contraindicada em IH moderada/grave.",
-  "ped": "≥35 kg: dose de adulto; <35 kg: 0,25 mg/kg até 3×/dia (suspensão).",
-  "gr": "Evitar.",
+  "ped": "Não deve ser utilizada em crianças <12 anos nem em adolescentes ≥12 anos com <35 kg (sem eficácia demonstrada). ≥12 anos e ≥35 kg: dose de adulto.",
+  "gr": "Usar só se os benefícios esperados justificarem (dados limitados; toxicidade reprodutiva em ratos com dose tóxica materna).",
   "tags": "procinetico, antiemetico, qt, antidopaminergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Excretada no leite (<0,1% da dose materna); efeitos adversos, sobretudo cardíacos, não podem ser excluídos. Decidir entre interromper a amamentação ou o tratamento."
  },
  {
   "id": "lactulose",
@@ -282,9 +289,9 @@
   "cod": "6.3.2.1.4",
   "marcas": "Duphalac; Laevolac; genéricos",
   "apres": "sol. oral 667 mg/mL (10 g/15 mL); saquetas",
-  "ind": "Obstipação; encefalopatia hepática (tratamento e prevenção).",
+  "ind": "Tratamento da obstipação; amolecimento das fezes e facilitação da defecação em doenças do reto e ânus (hemorroidas, fissura anal, fístulas, abcessos anais, úlceras solitárias, pós-cirurgia retoanal); tratamento e prevenção da encefalopatia hepática portossistémica.",
   "ea": "Flatulência, cólicas, distensão, diarreia (dose-dependente); desequilíbrio eletrolítico com doses altas.",
-  "ci": "Galactosemia; obstrução ou perfuração GI.",
+  "ci": "Hipersensibilidade à lactulose, excipientes ou resíduos (sulfitos) de fabrico; galactosemia; obstrução, perfuração ou risco de perfuração GI.",
   "prec": "Diabetes (conteúdo de galactose/lactose em doses altas). Na encefalopatia, titular para 2–3 dejeções moles/dia.",
   "intx": "Pode reduzir pH colónico e alterar libertação de fármacos de libertação colónica (messalazina).",
   "int": [
@@ -294,13 +301,14 @@
     1
    ]
   ],
-  "pos": "Obstipação: 15–30 mL/dia (até 45 mL), ajustar.\nEncefalopatia hepática: 20–30 mL 2–4×/dia, titulando para 2–3 dejeções moles/dia; enema de retenção 300 mL em 700 mL de água.",
+  "pos": "Obstipação (adultos): inicial 10–30 g/dia (15–45 mL), manutenção 10–20 g/dia (15–30 mL), 1 toma ou 2; efeito em 2–3 dias.\nEncefalopatia hepática: inicial 20–30 g (30–45 mL) 3–4×/dia; manutenção para 2–3 dejeções moles/dia.\nEnema de retenção 300 mL em 700 mL de água (não consta do RCM; confirmar).",
   "ir": "Sem ajuste.",
   "ih": "Indicação principal (encefalopatia).",
-  "ped": "<1 ano: 5 mL/dia; 1–6 anos: 5–10 mL; 7–14 anos: 10–15 mL.",
+  "ped": "Obstipação (manutenção): >14 anos 15–30 mL/dia (inicial até 45 mL); 7–14 anos 10–15 mL/dia (inicial 15 mL); 1–6 anos 5–10 mL/dia; <1 ano até 5 mL/dia. Encefalopatia hepática: segurança e eficácia não estabelecidas.",
   "gr": "Utilizável.",
   "tags": "laxante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Pode ser usada se necessário (exposição sistémica insignificante)."
  },
  {
   "id": "macrogol",
@@ -309,19 +317,20 @@
   "cod": "6.3.2.1.4",
   "marcas": "Movicol; Forlax; Transipeg; Moviprep e Klean-Prep (preparação intestinal)",
   "apres": "saquetas 10 g (Forlax), 13,8 g com eletrólitos (Movicol); pó p/ preparação intestinal",
-  "ind": "Obstipação crónica; fecaloma; preparação intestinal para colonoscopia ou cirurgia (formulações próprias).",
+  "ind": "Tratamento da obstipação crónica; resolução de fecaloma (obstipação refratária com carga fecal no reto e/ou cólon) (Movicol). Casenlax (macrogol 4000): tratamento sintomático da obstipação em adultos e crianças >8 anos (máx. 3 meses em crianças).\nPreparação intestinal para colonoscopia ou cirurgia (formulações próprias; não consta dos RCM consultados; confirmar).",
   "ea": "Distensão, dor abdominal, náuseas, diarreia; desequilíbrios eletrolíticos (preparação intestinal), sobretudo em idosos e IR.",
-  "ci": "Obstrução ou perfuração intestinal; íleo; doença inflamatória intestinal grave; megacólon tóxico.",
+  "ci": "Obstrução ou perfuração intestinal por alterações estruturais ou funcionais da parede, íleo; inflamação aguda do trato intestinal (doença de Crohn, colite ulcerosa, megacólon tóxico); hipersensibilidade. Casenlax: também dor abdominal de causa indeterminada e DII grave/megacólon com estenose sintomática; contém dióxido de enxofre (reações alérgicas e broncospasmo).",
   "prec": "Preparação intestinal: precaução em IR, IC e idosos; hidratação adequada.",
   "intx": "Diminui absorção de fármacos tomados durante a preparação intestinal.",
   "int": [],
-  "pos": "Obstipação: 1–2 saquetas/dia (Movicol 13,8 g ou Forlax 10 g).\nFecaloma: 8 saquetas de Movicol/dia durante até 3 dias.\nPreparação: conforme produto.",
+  "pos": "Obstipação crónica: Movicol 1–3 saquetas/dia em doses divididas (uso prolongado: 1–2/dia), tratamento normalmente ≤2 semanas, repetível; Casenlax/Forlax 10 g: 1–2 saquetas/dia, de manhã (dose pode ser 1 saqueta em dias alternados). Cada saqueta de Movicol em 125 mL de água.\nFecaloma: Movicol 8 saquetas/dia, todas em 6 h, até 3 dias; se função cardiovascular comprometida, dividir (máx. 2 saquetas por hora).\nPreparação: conforme produto.",
   "ir": "Sem ajuste (manutenção); precaução nas preparações.",
   "ih": "Sem ajuste.",
   "ped": "Movicol Pediátrico ≥2 anos (6,9 g); Forlax 4 g ≥6 meses.",
   "gr": "Utilizável.",
   "tags": "laxante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Pode ser utilizado durante a amamentação (exposição sistémica insignificante)."
  },
  {
   "id": "bisacodilo",
@@ -330,9 +339,9 @@
   "cod": "6.3.2.1.2",
   "marcas": "Dulcolax; genéricos",
   "apres": "comp. gastrorresistentes 5 mg; supositórios 10 mg",
-  "ind": "Obstipação ocasional; preparação intestinal para exames.",
+  "ind": "Alívio sintomático da obstipação ocasional em adultos, adolescentes e crianças >10 anos (comprimidos também 2–10 anos).\nPreparação intestinal para exames (não consta dos RCM consultados; confirmar).",
   "ea": "Cólicas abdominais, diarreia, desequilíbrio eletrolítico (uso prolongado); irritação retal (supositório).",
-  "ci": "Obstrução intestinal, abdómen agudo, doença inflamatória intestinal aguda, desidratação grave.",
+  "ci": "Hipersensibilidade; dor abdominal de origem desconhecida; obstrução intestinal; íleo paralítico; apendicite; perfuração intestinal; hemorragia digestiva; doença inflamatória intestinal (colite ulcerosa, Crohn); perturbações hidroeletrolíticas (desidratação); crianças <2 anos (comprimidos) ou <10 anos (supositório 10 mg); supositório: hemorroidas e/ou fissuras anais.",
   "prec": "Não tomar com leite ou antiácidos (dissolução prematura). Uso curto.",
   "intx": "Diuréticos e corticoides: hipocaliemia aditiva.",
   "int": [
@@ -342,13 +351,14 @@
     1
    ]
   ],
-  "pos": "Oral: 5–10 mg ao deitar (efeito em 6–12 h).\nSupositório: 10 mg (efeito em 15–60 min).",
+  "pos": "Oral: 5–10 mg ao deitar (efeito em ~10 h); começar pela dose mais baixa; não tomar com leite, antiácidos ou IBP.\nSupositório: 10 mg/dia (efeito em 10–30 min).\nReavaliar se sem dejeção 12 h após a dose máxima ou sintomas >7 dias.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "4–10 anos: 5 mg; supositório 5 mg.",
-  "gr": "Utilizável ocasionalmente.",
+  "ped": "Comprimidos: >10 anos 5–10 mg ao deitar; 2–10 anos 5 mg (obstipação crónica só sob supervisão médica); <2 anos contraindicado. Supositório 10 mg: só ≥10 anos (supositório 5 mg: confirmar no RCM do produto).",
+  "gr": "Não deve ser administrado na gravidez, exceto se os benefícios superarem os riscos (dados insuficientes; absorção pequena).",
   "tags": "laxante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Pode ser administrado durante a amamentação (o metabolito ativo e os glucuronidos não são excretados no leite)."
  },
  {
   "id": "plantago-ovata",
@@ -357,17 +367,17 @@
   "cod": "6.3.2.1.3",
   "marcas": "Fybogel; Metamucil (confirmar)",
   "apres": "saquetas 3,5 g",
-  "ind": "Obstipação (sobretudo com dieta pobre em fibra); síndrome do intestino irritável; hemorroidas e fissura anal (amolecimento das fezes); diarreia ligeira.",
+  "ind": "Tratamento sintomático da obstipação; facilitar a defecação em evacuações dolorosas (pós-cirurgia retal/anal, fissuras anais, hemorroides).\nSíndrome do intestino irritável; diarreia ligeira (não consta do RCM; confirmar).",
   "ea": "Flatulência, distensão; obstrução esofágica ou intestinal se pouca água.",
-  "ci": "Obstrução intestinal, fecaloma, disfagia, estenoses GI.",
+  "ci": "Hipersensibilidade; obstrução intestinal (possível ou existente), estenose do trato digestivo, impactação fecal, atonia do cólon, íleo, paralisia intestinal ou megacólon; doenças do esófago e cárdia; dificuldades de deglutição; dor abdominal, náuseas ou vómitos; diabetes mellitus difícil de regular; hemorragia retal não diagnosticada; impossibilidade de defecar após laxante.",
   "prec": "Tomar com ≥150 mL de água; não ao deitar. Efeito em 2–3 dias.",
-  "intx": "Reduz absorção de fármacos tomados simultaneamente (separar 1–2 h).",
+  "intx": "Digitálicos e sais de lítio: tomar ≥1 h antes da ispágula (associação não recomendada). Antidiarreicos e inibidores da motilidade (difenoxilato, loperamida, opioides): não associar (risco de obstrução intestinal). Reduz a absorção de outros fármacos (confirmar intervalo em 4.5).",
   "int": [],
   "pos": "1 saqueta 1–3×/dia com bastante água.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "6–12 anos: metade da dose.",
-  "gr": "Laxante de 1.ª linha na gravidez.",
+  "ped": "6–12 anos: 3–8 g/dia (1 saqueta 1–2×/dia); <6 anos: não recomendado.",
+  "gr": "Pode ser utilizada se a alteração da dieta não for possível; preferível a outros laxantes; não exceder as doses.",
   "tags": "laxante",
   "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
  },
@@ -378,10 +388,10 @@
   "cod": "6.3.2.2.1",
   "marcas": "Imodium; genéricos",
   "apres": "cáps. 2 mg; comp. orodispersíveis 2 mg",
-  "ind": "Diarreia aguda não complicada (incluindo diarreia do viajante sem febre nem sangue); diarreia crónica (sintomático).",
+  "ind": "Tratamento sintomático da diarreia aguda (ocasional) em adultos e crianças >12 anos.\nDiarreia crónica (sintomático) e diarreia do viajante sem febre nem sangue (não constam do RCM lido; confirmar).",
   "ea": "Obstipação, cólicas, náuseas; íleo paralítico; com doses muito altas: arritmias (QT longo, torsade).",
   "ci": "Diarreia com sangue ou febre alta (disenteria); colite pseudomembranosa ou associada a antibióticos; colite ulcerosa aguda; <2 anos (conforme RCM, <12 anos sem prescrição).",
-  "prec": "Não exceder dose máxima (cardiotoxicidade). Hidratação.",
+  "prec": "Tratamento apenas sintomático; reposição de líquidos e eletrólitos (sobretudo idosos). Não exceder a dose nem a duração (sobredosagem: prolongamento do QT, QRS, torsades de pointes, por vezes fatal; pode desmascarar síndrome de Brugada). Doentes com SIDA: suspender perante distensão abdominal. Abuso como substituto de opioides.",
   "intx": "Inibidores da gp-P e CYP3A4 (ritonavir, itraconazol, quinidina) aumentam exposição.",
   "int": [
    [
@@ -395,13 +405,14 @@
     2
    ]
   ],
-  "pos": "4 mg inicial, depois 2 mg após cada dejeção não formada (máx. 16 mg/dia; sem prescrição 12 mg/dia). Diarreia do viajante: até 2 dias, associar antibiótico se moderada a grave.",
+  "pos": "Adultos: 4 mg inicial, depois 2 mg após cada dejeção diarreica; máx. 16 mg/dia (8 cápsulas); suspender se sem melhoria em 48 h. Sem prescrição: máx. 12 mg/dia (não consta do RCM; confirmar). Diarreia do viajante: até 2 dias; associar antibiótico se moderada a grave (não consta do RCM; confirmar).\n>12 anos: 2 mg inicial e 2 mg após cada dejeção; máx. diário por peso (≥27 kg: 4 cápsulas; ≥34 kg: 5; ≥40 kg: 6; ≥47 kg: 7); duração máx. 2 dias.",
   "ir": "Sem ajuste.",
-  "ih": "Precaução.",
+  "ih": "Precaução (redução do metabolismo de primeira passagem; risco de toxicidade do SNC).",
   "ped": "<12 anos: não recomendada sem orientação médica; <2 anos contraindicada.",
-  "gr": "Evitar no 1.º trimestre.",
+  "gr": "Não recomendada durante a gravidez.",
   "tags": "antidiarreico, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Não recomendada durante a amamentação (pequenas quantidades no leite)."
  },
  {
   "id": "racecadotril",
@@ -410,7 +421,7 @@
   "cod": "6.3.2.2.1",
   "marcas": "Tiorfan; genéricos",
   "apres": "cáps. 100 mg; saquetas 10, 30 mg",
-  "ind": "Diarreia aguda (adjuvante da reidratação), em adultos e crianças >3 meses.",
+  "ind": "Tratamento sintomático da diarreia aguda em adultos (cápsulas) e crianças (saquetas, com reidratação oral) quando o tratamento causal não é possível; se possível, pode ser complementar. Lactentes >3 meses (saquetas de 10 mg): confirmar no RCM.",
   "ea": "Cefaleia, exantema; angioedema (raro, sobretudo com IECA).",
   "ci": "Hipersensibilidade.",
   "prec": "Diarreia com sangue ou febre: investigar. Não substitui a reidratação.",
@@ -422,13 +433,14 @@
     2
    ]
   ],
-  "pos": "100 mg inicial, depois 100 mg 3×/dia até 7 dias (parar após 2 dejeções normais).",
+  "pos": "Adultos: 100 mg inicialmente (qualquer hora), depois 100 mg 3×/dia, de preferência antes das refeições principais; até 2 dejeções normais; máx. 7 dias.",
   "ir": "Precaução.",
   "ih": "Precaução.",
-  "ped": "1,5 mg/kg/toma 3×/dia (saquetas de 10 mg <13 kg, 30 mg ≥13 kg).",
-  "gr": "Não recomendado.",
+  "ped": "Crianças ≥13 kg (saquetas 30 mg): 1,5 mg/kg/toma 3×/dia: 13–27 kg 1 saqueta de 30 mg 3×/dia; >27 kg 2 saquetas 3×/dia; até 2 dejeções normais, máx. 7 dias. <13 kg (saquetas 10 mg) e lactentes: confirmar no RCM; sem ensaios <3 meses.",
+  "gr": "Não administrar na gravidez (sem estudos clínicos específicos).",
   "tags": "antidiarreico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Não deve ser administrado durante a amamentação (sem dados sobre excreção no leite)."
  },
  {
   "id": "butilescopolamina",
@@ -437,9 +449,9 @@
   "cod": "6.4",
   "marcas": "Buscopan; Buscopan Composto (com paracetamol)",
   "apres": "comp. 10 mg; sol. inj. 20 mg/mL; supositórios",
-  "ind": "Espasmos e cólicas do trato GI, biliar e geniturinário; adjuvante em procedimentos diagnósticos; secreções terminais em cuidados paliativos.",
+  "ind": "Oral: alívio sintomático da dor abdominal ligeira a moderada associada a espasmos (cólicas) do trato GI em adultos e adolescentes >12 anos.\nInjetável: espasmos agudos do trato GI, biliar e geniturinário (cólica biliar e renal); adjuvante em procedimentos diagnósticos e terapêuticos em que o espasmo é um problema (endoscopia gastroduodenal, radiologia), adultos e adolescentes >12 anos, crianças e lactentes.\nSecreções terminais em cuidados paliativos (não consta do RCM; confirmar).",
   "ea": "Boca seca, taquicardia, retenção urinária, obstipação, visão turva; hipotensão e anafilaxia (injetável, raras).",
-  "ci": "Glaucoma de ângulo fechado não tratado; retenção urinária com obstrução; taquiarritmias; megacólon; miastenia gravis; íleo paralítico.",
+  "ci": "Hipersensibilidade; glaucoma de ângulo fechado não tratado; hipertrofia da próstata; retenção urinária por patologia uretroprostática; estenose mecânica do trato GI; estenose do piloro; íleo paralítico ou obstrutivo; taquicardia; megacólon; miastenia gravis. Via IM contraindicada em doentes sob anticoagulantes (hematomas): usar via SC ou IV.",
   "prec": "IV em doentes com doença cardíaca: vigiar (risco de taquicardia e anafilaxia). Absorção oral baixa.",
   "intx": "Outros anticolinérgicos; metoclopramida e domperidona (antagonismo).",
   "int": [
@@ -457,10 +469,11 @@
   "pos": "Oral: 10–20 mg 3–5×/dia.\nIV/IM/SC: 20 mg, repetir (máx. 100 mg/dia).\nPaliativos (secreções): 20 mg SC cada 4–8 h ou 60–120 mg/24 h em perfusão.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "≥6 anos: 10 mg 3×/dia.",
-  "gr": "Usar só se necessário.",
+  "ped": "Oral: <6 anos não indicado; 6–12 anos só sob supervisão médica (10 mg 3×/dia: não consta do RCM; confirmar). Injetável: crianças e lactentes, casos graves: 0,3–0,6 mg/kg IV lenta/IM/SC várias vezes ao dia; máx. 1,5 mg/kg/dia.",
+  "gr": "Não recomendado por precaução (dados limitados).",
   "tags": "antiespasmodico, anticolinergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Informação insuficiente sobre excreção no leite; anticolinérgicos podem inibir a lactação; preferível evitar."
  },
  {
   "id": "mebeverina",
@@ -470,18 +483,19 @@
   "marcas": "Duspatal; genéricos",
   "apres": "cáps. LP 200 mg; comp. 135 mg",
   "ind": "Síndrome do intestino irritável (dor e cólicas).",
-  "ea": "Raros: reações cutâneas, angioedema.",
+  "ea": "Frequência desconhecida: reações alérgicas (sobretudo cutâneas): urticária, angioedema, edema facial, exantema; hipersensibilidade (reações anafiláticas).",
   "ci": "Íleo paralítico.",
   "prec": "Sem efeitos anticolinérgicos relevantes.",
-  "intx": "Sem interações relevantes.",
+  "intx": "Sem estudos de interação, exceto com álcool (sem interação).",
   "int": [],
   "pos": "200 mg 2×/dia (LP) ou 135 mg 3×/dia, 20 min antes das refeições.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "Não recomendada.",
-  "gr": "Evitar.",
+  "ped": "Não recomendada em <18 anos (sem dados de segurança e eficácia).",
+  "gr": "Não se recomenda durante a gravidez (dados limitados ou inexistentes).",
   "tags": "antiespasmodico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Desconhece-se se é excretada no leite; não deve ser administrada durante a amamentação."
  },
  {
   "id": "brometo-de-otilonio",
@@ -490,19 +504,20 @@
   "cod": "6.4",
   "marcas": "Doralin; genéricos",
   "apres": "comp. 40 mg",
-  "ind": "Síndrome do intestino irritável; espasmos dolorosos do cólon.",
+  "ind": "Tratamento de estados espásticos e discinesias gastrointestinais em adultos (incl. síndrome do intestino irritável: não consta do RCM; confirmar).",
   "ea": "Raros: náuseas, tonturas, cefaleia.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Glaucoma, hiperplasia prostática, estenose pilórica (efeito anticolinérgico local).",
+  "ci": "Hipersensibilidade ao brometo de otilónio ou a algum excipiente; obstrução intestinal.",
+  "prec": "Precaução em doentes polimedicados ou idosos, glaucoma, hipertrofia da próstata, estenose pilórica, IH ou IR, taquicardia, IC, hipertiroidismo, colite ulcerosa e refluxo esofágico.",
   "intx": "Sem interações relevantes (absorção sistémica mínima).",
   "int": [],
-  "pos": "40 mg 2–3×/dia antes das refeições.",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste.",
-  "ped": "Não recomendado.",
-  "gr": "Evitar.",
+  "pos": "40 mg 2–3×/dia, 20 min antes das refeições, com meio copo de água; duração máxima 4 semanas.",
+  "ir": "Precaução (sem recomendação de ajuste no RCM).",
+  "ih": "Precaução (sem recomendação de ajuste no RCM).",
+  "ped": "Não deve ser usado em crianças e adolescentes (não estudado).",
+  "gr": "Não se recomenda durante a gravidez (sem dados).",
   "tags": "antiespasmodico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Desconhece-se se é excretado no leite; não se recomenda durante a amamentação."
  },
  {
   "id": "messalazina",
@@ -515,7 +530,7 @@
   "ea": "Cefaleia, náuseas, diarreia, dor abdominal, exantema; nefrite intersticial; pancreatite; miocardite/pericardite; discrasias sanguíneas; agravamento paradoxal da colite.",
   "ci": "Hipersensibilidade a salicilatos; IR grave; IH grave.",
   "prec": "Creatinina antes, aos 3 meses e depois anualmente. Hemograma. Litíase renal.",
-  "intx": "Azatioprina e mercaptopurina (mielotoxicidade); varfarina (↓ efeito); lactulose (↓ libertação).",
+  "intx": "Azatioprina, 6-mercaptopurina e tioguanina: maior mielossupressão (monitorizar leucócitos e ajustar tiopurinas). Varfarina: possível ↓ do efeito anticoagulante (evidência fraca). Outros nefrotóxicos: monitorizar a função renal com maior frequência. Lactulose (↓ libertação): não consta do RCM; confirmar.",
   "int": [
    [
     "azatioprina",
@@ -529,12 +544,13 @@
    ]
   ],
   "pos": "Colite ulcerosa ativa: 2,4–4,8 g/dia oral (1×/dia possível) + 1 g/dia retal.\nManutenção: 1,5–2,4 g/dia.\nProctite: supositório 1 g/dia.",
-  "ir": "Contraindicada em IR grave; precaução em ligeira/moderada.",
+  "ir": "Não recomendado na IR (monitorizar creatinina sérica e urina por fita reativa, sobretudo no início); contraindicado na IR grave; suspender se a função renal se deteriorar.",
   "ih": "Contraindicada em IH grave.",
-  "ped": "≥6 anos: 30–50 mg/kg/dia (ativa), 15–30 mg/kg/dia (manutenção).",
-  "gr": "Utilizável.",
+  "ped": "≥6 anos: fase aguda 30–50 mg/kg/dia em doses divididas (máx. 75 mg/kg/dia, até 4 g/dia); manutenção 15–30 mg/kg/dia (máx. 2 g/dia); ≤40 kg metade da dose do adulto, >40 kg dose de adulto. <6 anos: segurança e eficácia não estabelecidas.",
+  "gr": "Utilizar com precaução na gravidez e só se o benefício superar o risco, por decisão do especialista (atravessa a placenta).",
   "tags": "aminossalicilato",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Mesalazina e acetil-mesalazina passam para o leite; precaução e só se o benefício superar o risco; se o lactente tiver diarreia, interromper a amamentação."
  },
  {
   "id": "sulfassalazina",
@@ -543,11 +559,11 @@
   "cod": "6.8",
   "marcas": "Salazopyrin; Salazopyrin EN",
   "apres": "comp. 500 mg; comp. gastrorresistentes 500 mg",
-  "ind": "Colite ulcerosa; doença de Crohn cólica; artrite reumatoide e espondiloartrites (formulação gastrorresistente).",
+  "ind": "Colite ulcerosa (tratamento de episódios agudos e manutenção da remissão); doença de Crohn ativa.\nArtrite reumatoide e espondiloartrites (formulação gastrorresistente; não consta da FT lida; confirmar no RCM da formulação EN).",
   "ea": "Náuseas, anorexia, cefaleia, exantema; oligospermia reversível; coloração amarelo-laranja da urina; agranulocitose, hepatotoxicidade, DRESS (raros); anemia hemolítica (défice de G6PD).",
-  "ci": "Hipersensibilidade a sulfonamidas ou salicilatos; porfíria; obstrução intestinal ou urinária.",
+  "ci": "Hipersensibilidade à sulfassalazina, aos seus metabolitos, a sulfonamidas ou salicilatos ou a excipientes; porfíria aguda intermitente; obstrução intestinal ou urinária; crianças <2 anos (kernicterus).",
   "prec": "Hemograma e provas hepáticas a cada 2 semanas nos primeiros 3 meses, depois mensal e trimestral. Suplemento de ácido fólico.",
-  "intx": "Azatioprina e mercaptopurina (mielotoxicidade); reduz absorção de digoxina e ácido fólico; metotrexato.",
+  "intx": "Ácido fólico: inibição da absorção e do metabolismo (administrar ácido fólico ou folínico). Digoxina: ↓ absorção. Antibióticos (ampicilina, neomicina, rifamicina, etambutol): podem reduzir o efeito da sulfassalazina. Ferro (confirmar efeito em 4.5). Azatioprina/mercaptopurina (mielotoxicidade) e metotrexato: confirmar em 4.5.",
   "int": [
    [
     "azatioprina",
@@ -565,10 +581,10 @@
     2
    ]
   ],
-  "pos": "Colite ulcerosa: 1–2 g 4×/dia na fase ativa; manutenção 500 mg 4×/dia.\nArtrite reumatoide: 500 mg/dia, aumentar semanalmente até 1 g 2–3×/dia.",
-  "ir": "Precaução; evitar em IR grave.",
-  "ih": "Precaução.",
-  "ped": "≥2 anos: 40–60 mg/kg/dia (ativa).",
+  "pos": "Colite ulcerosa, fase aguda: ataque grave 1–2 g/dia (2–4 comprimidos) em 2–4 tomas; ataque ligeiro a moderado 1 g/dia em 2 tomas; aumentar gradualmente nas primeiras semanas em doentes sem tratamento prévio.\nManutenção: 1 g/dia em 2 tomas (indefinidamente; em agravamento 1–2 g/dia em 2–4 tomas).\nArtrite reumatoide (formulação EN): 500 mg/dia, aumentar semanalmente até 1 g 2–3×/dia (não consta da FT lida; confirmar no RCM).",
+  "ir": "Não administrar na IR, salvo se o benefício compensar o risco; avaliar função renal e urina ao início e mensalmente nos primeiros 3 meses.",
+  "ih": "Não administrar na IH, salvo se o benefício compensar o risco; provas hepáticas a cada 2 semanas nos primeiros 3 meses.",
+  "ped": "≥6 anos: fase aguda 40–60 mg/kg/dia em 3–6 tomas; profilaxia de recidivas 20–30 mg/kg/dia em 3–6 tomas (só se for possível com comprimidos inteiros). Contraindicada <2 anos (kernicterus).",
   "gr": "Utilizável (com ácido fólico 5 mg).",
   "tags": "aminossalicilato, sulfonamida",
   "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
@@ -582,9 +598,9 @@
   "apres": "cáps. LP 3 mg; grânulos 9 mg; comp. LP 9 mg (MMX)",
   "ind": "Doença de Crohn ileal e/ou cólon ascendente ligeira a moderada; colite microscópica; colite ulcerosa ligeira a moderada (MMX); hepatite autoimune (Budenofalk).",
   "ea": "Menor efeito sistémico que corticoides clássicos: dispepsia, cãibras, acne, alterações do humor; supressão suprarrenal com uso prolongado.",
-  "ci": "Cirrose hepática (↑ biodisponibilidade sistémica, conforme formulação).",
-  "prec": "Elevado efeito de primeira passagem; inibidores do CYP3A4 aumentam exposição.",
-  "intx": "Inibidores potentes do CYP3A4 e toranja.",
+  "ci": "Hipersensibilidade; cirrose hepática (Intestifalk Uno; no RCM Entocord apenas hipersensibilidade).",
+  "prec": "Efeitos de corticoide sistémico possíveis (Cushing, glaucoma, supressão suprarrenal ao substituir corticoide sistémico): precaução em infeção/tuberculose, hipertensão, diabetes, osteoporose, úlcera péptica, glaucoma, cataratas. Inibidores do CYP3A4 aumentam várias vezes a exposição.",
+  "intx": "Cetoconazol, itraconazol, inibidores da protease do VIH (CYP3A4): aumentam várias vezes a exposição; evitar (se inevitável, intervalo máximo entre tomas e considerar reduzir a dose). Estrogénios/contracetivos orais: podem aumentar corticoides. Toranja: confirmar em 4.5.",
   "int": [
    [
     "cyp3a4-forte",
@@ -592,13 +608,14 @@
     2
    ]
   ],
-  "pos": "Crohn e colite microscópica: 9 mg/dia de manhã durante 8 semanas, depois reduzir.\nColite ulcerosa (MMX): 9 mg/dia até 8 semanas.",
+  "pos": "Crohn e colite microscópica: 9 mg/dia numa toma de manhã (Intestifalk Uno: ~30 min antes do pequeno-almoço), até 8 semanas; efeito completo em 2–4 semanas (colite microscópica: remissão em 2–6 semanas). Não suspender abruptamente: reduzir (Intestifalk Uno: dias alternados durante 2 semanas).\nColite ulcerosa (MMX): 9 mg/dia até 8 semanas (não consta dos RCM lidos; confirmar).",
   "ir": "Sem ajuste.",
   "ih": "Evitar em cirrose.",
-  "ped": "≥8 anos (Crohn): uso especializado.",
-  "gr": "Usar só se necessária.",
+  "ped": "Crohn ativo ≥8 anos e >25 kg: 9 mg/dia de manhã até 8 semanas (experiência limitada; Entocord cápsulas); colite microscópica: não estabelecida. Intestifalk Uno granulado: não recomendado em crianças e adolescentes.",
+  "gr": "Evitar, salvo se imprescindível; ponderar benefício materno/risco fetal (anomalias de desenvolvimento em animais).",
   "tags": "corticoide",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Excretada no leite; com doses terapêuticas só são previsíveis efeitos menores no lactente (dose estimada ~0,3% da materna). Decidir sobre interromper a amamentação ou o tratamento."
  },
  {
   "id": "acido-ursodesoxicolico",
@@ -607,9 +624,9 @@
   "cod": "6.9.2",
   "marcas": "Ursofalk; Ursolit; genéricos",
   "apres": "cáps./comp. 150, 250, 300, 500 mg; susp. oral 250 mg/5 mL",
-  "ind": "Colangite biliar primária; dissolução de cálculos biliares de colesterol radiotransparentes em vesícula funcionante; colestase intra-hepática da gravidez (off-label); prevenção de litíase após cirurgia bariátrica.",
+  "ind": "Adultos: dissolução de cálculos biliares de colesterol radiotransparentes (preferencialmente ≤2 cm) em vesícula funcionante, em doentes que recusam ou não têm indicação cirúrgica; adjuvante antes e depois da litotrícia; colangite biliar primária.\nCrianças e adolescentes 6–18 anos: doença hepatobiliar associada à fibrose quística.\nColestase intra-hepática da gravidez e prevenção de litíase após cirurgia bariátrica: não constam dos RCM lidos (off-label); confirmar.",
   "ea": "Diarreia, fezes pastosas; prurido; calcificação de cálculos.",
-  "ci": "Colecistite ou colangite aguda; obstrução biliar; vesícula não funcionante; cálculos calcificados; cólicas biliares frequentes.",
+  "ci": "Hipersensibilidade ao ácido ursodesoxicólico/ácidos biliares ou a excipientes; inflamação aguda da vesícula ou vias biliares; oclusão das vias biliares; episódios frequentes de cólica biliar; cálculos calcificados radiopacos; deterioração da contratilidade da vesícula; úlceras gástricas ou duodenais ativas; crianças com atresia biliar com portoenterostomia falhada.",
   "prec": "Provas hepáticas nos primeiros meses.",
   "intx": "Colestiramina e antiácidos com alumínio reduzem absorção; ciclosporina (↑ absorção).",
   "int": [
@@ -624,11 +641,11 @@
     1
    ]
   ],
-  "pos": "Colangite biliar primária: 13–15 mg/kg/dia em 2–4 tomas ou ao deitar.\nDissolução de cálculos: 8–12 mg/kg/dia ao deitar (6–24 meses).",
+  "pos": "Dissolução de cálculos: 8–10 mg/kg/dia, em 2 tomas após o pequeno-almoço e o jantar ou ao deitar; 6 meses a 2 anos; manter 3–4 meses após dissolução confirmada por ecografia.\nColangite biliar primária (estádios I–III): 12–16 mg/kg/dia, em doses divididas nos 3 primeiros meses; depois, se a função hepática melhorar, toma única à noite.",
   "ir": "Sem ajuste.",
   "ih": "Precaução em doença hepática avançada.",
-  "ped": "Atresia biliar e outras colestases: uso especializado.",
-  "gr": "Usado na colestase intra-hepática da gravidez (off-label).",
+  "ped": "Fibrose quística (6–18 anos): 20 mg/kg/dia em 2–3 doses, podendo subir até 30 mg/kg/dia. Atresia biliar com portoenterostomia falhada ou sem recuperação do fluxo biliar: contraindicado.",
+  "gr": "Não utilizar na gravidez salvo se claramente necessário (toxicidade reprodutiva em animais na fase inicial). Mulheres em idade fértil: contraceção fiável não hormonal ou com baixa dose de estrogénio; excluir gravidez antes de iniciar. (Uso na colestase intra-hepática da gravidez: não consta do RCM; confirmar.)",
   "tags": "acido-biliar",
   "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
  },
@@ -642,16 +659,17 @@
   "ind": "Insuficiência pancreática exócrina (pancreatite crónica, fibrose quística, pós-pancreatectomia/gastrectomia, cancro do pâncreas).",
   "ea": "Dor abdominal, náuseas, obstipação ou diarreia; colonopatia fibrosante (doses muito altas em fibrose quística).",
   "ci": "Hipersensibilidade a proteínas porcinas.",
-  "prec": "Tomar durante as refeições. Em fibrose quística evitar >10 000 U lipase/kg/dia.",
+  "prec": "Colonopatia fibrosante (estenose da válvula ileocecal e cólon) com doses altas na fibrose quística (sobretudo >10 000 U de lipase/kg/dia): avaliar sintomas abdominais novos. Reações anafiláticas raras. Tomar durante ou após as refeições, cápsulas inteiras.",
   "intx": "Sem interações relevantes (pode reduzir absorção de ácido fólico).",
   "int": [],
-  "pos": "25 000–50 000 U de lipase por refeição principal e 10 000–25 000 U por merenda; ajustar pela esteatorreia.",
+  "pos": "Individualizar; começar pela dose mais baixa e aumentar gradualmente. Durante ou imediatamente após as refeições, cápsulas inteiras com líquido.\nFibrose quística: 500 U de lipase/kg/refeição (adolescentes e adultos); máx. 2500 U/kg/refeição, 10 000 U/kg/dia ou 4000 U/g de gordura ingerida.\nOutras causas de insuficiência pancreática exócrina (adultos): ~25 000–80 000 U de lipase por refeição principal e metade por merenda; ajustar pela esteatorreia.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "Fibrose quística: 1000–2500 U lipase/kg por refeição.",
-  "gr": "Utilizável.",
+  "ped": "Fibrose quística: início com 1000 U de lipase/kg/refeição se <4 anos e 500 U/kg/refeição se ≥4 anos; máx. 2500 U/kg/refeição, 10 000 U/kg/dia ou 4000 U/g de gordura. Pode ser necessário usar cápsulas com menos unidades de lipase.",
+  "gr": "Pode ser utilizada se necessário para apoio nutricional adequado da grávida com insuficiência pancreática exócrina.",
   "tags": "enzima-digestiva",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Pode ser utilizada durante a amamentação (exposição sistémica insignificante)."
  },
  {
   "id": "saccharomyces-boulardii",
@@ -660,11 +678,11 @@
   "cod": "6.6",
   "marcas": "UL-250",
   "apres": "cáps. 250 mg; saquetas 250 mg",
-  "ind": "Prevenção da diarreia associada a antibióticos; adjuvante na diarreia aguda.",
+  "ind": "Adultos e crianças >12 anos: tratamento sintomático de diarreias agudas inespecíficas; prevenção e tratamento sintomático da diarreia associada a antibióticos.",
   "ea": "Raros: distensão, obstipação; fungemia em imunodeprimidos e doentes com cateter venoso central.",
-  "ci": "Cateter venoso central; imunodepressão grave; alergia a leveduras.",
+  "ci": "Hipersensibilidade ao princípio ativo ou aos excipientes; hipersensibilidade a leveduras (sobretudo Saccharomyces boulardii); doentes com cateter venoso central, em estado crítico ou imunodeprimidos (risco de fungemia).",
   "prec": "Não abrir cápsulas perto de doentes com cateteres (contaminação ambiental).",
-  "intx": "Antifúngicos sistémicos ou orais inativam a levedura.",
+  "intx": "Não administrar com antifúngicos orais ou sistémicos (levedura viva). Não misturar com bebidas ou alimentos muito quentes (>50 ºC), gelados ou com álcool.",
   "int": [
    [
     "antifungico",
@@ -672,12 +690,13 @@
     1
    ]
   ],
-  "pos": "250–500 mg 1–2×/dia, durante o antibiótico e alguns dias após.",
+  "pos": "250–500 mg/dia distribuídos em 2 tomas (manhã e noite), de preferência antes das refeições, com a dose eficaz mais baixa; não misturar com bebidas ou alimentos muito quentes (>50 ºC), gelados ou com álcool. Reavaliar se a diarreia persistir >2 dias ou surgir sangue/febre.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Mesma dose (saquetas).",
-  "gr": "Dados limitados.",
+  "gr": "Sem dados; avaliar a relação benefício/risco antes de utilizar.",
   "tags": "probiotico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "al": "Sem dados; apesar de não ser absorvido, avaliar a relação benefício/risco antes de utilizar."
  }
 ]
