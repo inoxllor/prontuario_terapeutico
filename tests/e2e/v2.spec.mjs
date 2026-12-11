@@ -322,3 +322,22 @@ test("v2: calculadoras (Fase 4) com resultados das tabelas publicadas", async ({
   await expect(news.getByTestId("resultado")).toContainText("alto");
   expect(erros).toEqual([]);
 });
+
+test("v2: comparador de medicamentos (4.3)", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/ficha/ibuprofeno" });
+  await page.getByRole("link", { name: "Comparar", exact: true }).last().click();
+  await expect(page).toHaveURL(/#\/comparar\?ids=ibuprofeno$/);
+  for (const n of ["Naproxeno", "Paracetamol"]) { await page.fill("#cmp-in", n); await page.press("#cmp-in", "Enter"); }
+  await expect(page).toHaveURL(/ids=ibuprofeno,naproxeno,paracetamol$/);
+  await expect(page.locator("#cmp-in")).toBeDisabled();
+  const t = page.getByTestId("comparacao");
+  await expect(t.locator("thead th")).toHaveCount(3);
+  await expect(t.locator('tbody[data-campo="pos"] th')).toHaveText(/Posologia \(adultos\)/);
+  await expect(page.getByTestId("cmp-alertas")).toContainText("Possível duplicação: Ibuprofeno + Naproxeno");
+  const antes = await t.locator("tbody").count();
+  await page.getByLabel("Mostrar só os campos diferentes").check();
+  expect(await t.locator("tbody").count()).toBeLessThanOrEqual(antes);
+  await page.getByRole("button", { name: "Retirar Paracetamol" }).click();
+  await expect(page).toHaveURL(/ids=ibuprofeno,naproxeno$/);
+  expect(erros).toEqual([]);
+});
