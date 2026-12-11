@@ -60,7 +60,7 @@
 "pos": "Infeções ORL, respiratórias, urinárias e outras (adultos e ≥40 kg): 250–500 mg 8/8 h ou 750 mg–1 g 12/12 h; graves: 750 mg–1 g 8/8 h.\nPneumonia da comunidade, amigdalite/faringite, exacerbação de bronquite crónica: 500 mg–1 g 8/8 h.\nCistite aguda: 3 g 12/12 h, 1 dia (alternativa).\nFebre tifoide/paratifoide: 500 mg–2 g 8/8 h.\nInfeção protésica articular: 500 mg–1 g 8/8 h.\nH. pylori: 750 mg–1 g 12/12 h, 7 dias (com IBP e outro antibiótico).\nDoença de Lyme: precoce 500 mg–1 g 8/8 h (máx. 4 g/dia), 14 dias (10–21); tardia 500 mg–2 g 8/8 h (máx. 6 g/dia), 10–30 dias.\nProfilaxia da endocardite: 2 g dose única, 30–60 min antes do procedimento.",
 "ir": "ClCr 10–30: máximo 500 mg 12/12 h; <10: máximo 500 mg/dia. Hemodiálise: 500 mg/24 h, com dose adicional de 500 mg antes e outra após cada sessão. Diálise peritoneal: máx. 500 mg/dia.",
 "ih": "Dosear com precaução e monitorizar regularmente a função hepática.",
-"ped": "<40 kg: 20–90 mg/kg/dia em doses divididas (amigdalite/faringite: 40–90); 2 tomas/dia só nas doses do limite superior. Febre tifoide: 100 mg/kg/dia em 3 tomas. Lyme: precoce 25–50 mg/kg/dia em 3 tomas, 10–21 dias; tardia 100 mg/kg/dia em 3 tomas, 10–30 dias. Profilaxia da endocardite: 50 mg/kg dose única. ≥40 kg: dose de adulto. [a ficha atual refere ‘otite 80–90 mg/kg/dia’, que não consta na FT: a confirmar]",
+"ped": "<40 kg: 20–90 mg/kg/dia em doses divididas (amigdalite/faringite: 40–90); 2 tomas/dia só nas doses do limite superior. Febre tifoide: 100 mg/kg/dia em 3 tomas. Lyme: precoce 25–50 mg/kg/dia em 3 tomas, 10–21 dias; tardia 100 mg/kg/dia em 3 tomas, 10–30 dias. Profilaxia da endocardite: 50 mg/kg dose única. ≥40 kg: dose de adulto. [a versão anterior da ficha refere ‘otite 80–90 mg/kg/dia’, que não consta na FT: a confirmar]",
 "gr": "Pode ser usada.",
 "tags": "penicilina, betalactamico",
 "al": "Excretada no leite em pequenas quantidades (risco de sensibilização, diarreia e candidíase no lactente); usar só após avaliação benefício-risco.",
@@ -268,7 +268,7 @@
 1
 ]
 ],
-"pos": "Adultos e crianças ≥50 kg: 1–2 g 1×/dia (PAC, DPOC, intra-abdominais, ITU complicada); 2 g/dia (pneumonia nosocomial, pele, osteoarticular); 2–4 g/dia (neutropenia febril, endocardite, meningite). Doses >2 g/dia: considerar 12/12 h.\nOtite média aguda: 1–2 g IM dose única.\nProfilaxia cirúrgica: 2 g dose única pré-operatória.\nGonorreia: 500 mg IM dose única (RCM espanhol; a ficha atual diz 1 g — confirmar no RCM PT e nas orientações nacionais).\nSífilis: 500 mg–1 g/dia; neurossífilis 2 g/dia, 10–14 dias.\nDoença de Lyme disseminada: 2 g/dia, 14–21 dias.\nProfilaxia da PBE na HDA: 1 g/dia (não consta da ficha técnica; prática clínica — confirmar no RCM PT).",
+"pos": "Adultos e crianças ≥50 kg: 1–2 g 1×/dia (PAC, DPOC, intra-abdominais, ITU complicada); 2 g/dia (pneumonia nosocomial, pele, osteoarticular); 2–4 g/dia (neutropenia febril, endocardite, meningite). Doses >2 g/dia: considerar 12/12 h.\nOtite média aguda: 1–2 g IM dose única.\nProfilaxia cirúrgica: 2 g dose única pré-operatória.\nGonorreia: 500 mg IM dose única (RCM espanhol; a versão anterior da ficha diz 1 g — confirmar no RCM PT e nas orientações nacionais).\nSífilis: 500 mg–1 g/dia; neurossífilis 2 g/dia, 10–14 dias.\nDoença de Lyme disseminada: 2 g/dia, 14–21 dias.\nProfilaxia da PBE na HDA: 1 g/dia (não consta da ficha técnica; prática clínica — confirmar no RCM PT).",
 "ir": "ClCr ≥10: sem ajuste da dose; <10: não exceder 2 g/dia. Diálise (hemodiálise ou peritoneal): sem dose suplementar. Insuficiência renal e hepática graves em simultâneo: vigilância clínica estreita.",
 "ih": "Sem ajuste na IH ligeira a moderada com função renal normal; sem dados na IH grave (vigilância clínica estreita).",
 "ped": "Neonatos 0–14 dias: 20–50 mg/kg/dia (máx. 50 mg/kg/dia). 15 dias–12 anos (<50 kg): 50–80 mg/kg/dia; pele, osteoarticular, neutropenia: 50–100 mg/kg (máx. 4 g); meningite e endocardite: 80–100 mg/kg (máx. 4 g). ≥50 kg: dose de adulto. IV em neonatos: perfusão de 60 min.",
@@ -326,7 +326,7 @@
 1
 ]
 ],
-"pos": "Infeções graves (sépsis, pneumonia, ITU complicada, vias biliares): 2 g 12/12 h.\nInfeções muito graves (intra-abdominais incl. peritonite) e neutropenia febril empírica: 2 g 8/8 h.\nDuração habitual 7–10 dias (neutropenia: 7 dias ou até resolução). [A opção ‘1 g 12/12 h’ e ‘Pseudomonas: 2 g 8/8 h’ da ficha atual não constam nestas FT: a confirmar no RCM PT]",
+"pos": "Infeções graves (sépsis, pneumonia, ITU complicada, vias biliares): 2 g 12/12 h.\nInfeções muito graves (intra-abdominais incl. peritonite) e neutropenia febril empírica: 2 g 8/8 h.\nDuração habitual 7–10 dias (neutropenia: 7 dias ou até resolução). [A opção ‘1 g 12/12 h’ e ‘Pseudomonas: 2 g 8/8 h’ da versão anterior da ficha não constam nestas FT: a confirmar no RCM PT]",
 "ir": "ClCr 30–50: 2 g 24/24 h (grave) ou 2 g 12/12 h (muito grave); 11–29: 1 g 24/24 h (grave) ou 2 g 24/24 h (muito grave); <11: 500 mg 24/24 h (grave) ou 1 g 24/24 h (muito grave). Hemodiálise: 1 g no 1.º dia e 500 mg/dia (neutropenia febril: 1 g/dia), dado após a diálise.",
 "ih": "Sem ajuste.",
 "ped": "2 meses–12 anos e <40 kg: 50 mg/kg 12/12 h (infeções graves: 8/8 h; sépsis, meningite, neutropenia febril: 50 mg/kg 8/8 h), máx. 2 g/dose; 1–2 meses: 30 mg/kg 12/12 h ou 8/8 h (Qilu; a FT Kabi refere dados insuficientes <2 meses: a confirmar). >40 kg: dose de adulto.",
@@ -1182,7 +1182,7 @@
 "pos": "Equinococose quística: >60 kg 400 mg 12/12 h; <60 kg 15 mg/kg/dia em 2 tomas (máx. 800 mg/dia); ciclos de 28 dias, até 3 ciclos com 14 dias de pausa (pré-cirurgia: 2 ciclos).\nEquinococose alveolar: mesma dose, ciclos de 28 dias com 14 dias de pausa; pode prolongar-se meses ou anos.\nNeurocisticercose: mesma dose, 7–30 dias conforme a resposta (habitualmente 28 dias em quistos não parenquimatosos); 2.º ciclo após 14 dias de pausa.\nParasitoses intestinais: 400 mg dose única (enterobíase: repetir após 2 semanas) (não consta da FT consultada; confirmar).",
 "ir": "Sem ajuste.",
 "ih": "Metabolizado rapidamente no fígado para o sulfóxido ativo: avaliar com precaução se transaminases anormais antes do início; suspender se aumento significativo das enzimas ou citopenia clinicamente significativa.",
-"ped": "≥6 anos: mesma dose do adulto (por peso). <6 anos: segurança e eficácia não estabelecidas. (Esquema da ficha atual para parasitoses intestinais — ≥2 anos 400 mg; 1–2 anos 200 mg — não consta da FT consultada; confirmar.)",
+"ped": "≥6 anos: mesma dose do adulto (por peso). <6 anos: segurança e eficácia não estabelecidas. (Esquema da versão anterior da ficha para parasitoses intestinais — ≥2 anos 400 mg; 1–2 anos 200 mg — não consta da FT consultada; confirmar.)",
 "gr": "Contraindicado.",
 "tags": "",
 "al": "Sem dados suficientes sobre a excreção no leite: não usar durante a amamentação.",
