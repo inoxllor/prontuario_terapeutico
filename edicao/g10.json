@@ -6,11 +6,11 @@
   "cod": "10.1.1",
   "marcas": "Atarax",
   "apres": "comp. 25 mg; xarope 10 mg/5 mL",
-  "ind": "Prurido (urticária, dermatite atópica); ansiedade (curta duração); pré-medicação.",
+  "ind": "Prurido (urticária, dermatite atópica) em adultos, adolescentes e crianças ≥12 meses; ansiedade em adultos >18 anos (tratamento sintomático, curta duração); pré-medicação (não consta do RCM; confirmar).",
   "ea": "Sonolência, boca seca, cefaleia, fadiga; prolongamento do QT e arritmias; retenção urinária; confusão em idosos.",
-  "ci": "QT longo congénito ou adquirido; fatores de risco de arritmia (bradicardia, hipocaliemia, doença cardiovascular); porfíria; gravidez e aleitamento.",
-  "prec": "Dose máxima 100 mg/dia em adultos e 50 mg/dia em idosos (evitar em idosos). Condução.",
-  "intx": "Fármacos que prolongam o QT; depressores do SNC e álcool; anticolinérgicos.",
+  "ci": "Hipersensibilidade à hidroxizina, a cetirizina, a outros derivados da piperazina, a aminofilina ou a etilenodiamina; porfíria; QT longo conhecido (congénito ou adquirido); fatores de risco de prolongamento do QT (doença cardiovascular, hipocaliemia, hipomagnesemia, história familiar de morte súbita cardíaca, bradicardia significativa, fármacos que prolongam o QT ou induzem torsade de pointes); gravidez e amamentação.",
+  "prec": "Dose máxima 100 mg/dia em adultos e 50 mg/dia em idosos (evitar em idosos). Precaução em risco de convulsões (mais casos em crianças), glaucoma, obstrução da saída vesical, motilidade GI diminuída, miastenia gravis, demência. Evitar álcool. Suspender ≥5 dias antes de testes alérgicos ou prova de metacolina. Condução.",
+  "intx": "Fármacos que prolongam o QT; depressores do SNC e álcool (potenciação); anticolinérgicos; antagoniza betahistina e anticolinesterásicos; evitar IMAO; contraria o efeito pressor da adrenalina; cimetidina aumenta os níveis (36%).",
   "int": [
    [
     "qt",
@@ -28,13 +28,15 @@
     2
    ]
   ],
-  "pos": "25 mg 1–3×/dia (máx. 100 mg/dia; idosos máx. 50 mg/dia).",
-  "ir": "Reduzir dose para metade em IR moderada/grave.",
-  "ih": "Reduzir dose (1/3 da dose).",
-  "ped": "≥12 meses: 1–2 mg/kg/dia (≤40 kg), em tomas divididas.",
+  "pos": "Ansiedade: 50 mg/dia em 3 tomas (12,5 mg, 12,5 mg e 25 mg); casos mais graves até 100 mg/dia (máx. 100 mg/dia).\nPrurido: 25 mg 1 h antes de deitar; depois, se necessário, até 25 mg 3–4×/dia (máx. 100 mg/dia).\nIdosos: evitar; se necessário, metade da dose inicial e máx. 50 mg/dia.",
+  "ir": "TFG 60–89: dose completa; 30–59: 50% da dose; 15–29: 25% da dose; <15 (em diálise): 25% da dose, 3×/semana.",
+  "ih": "Reduzir a dose diária em 33% (não dar apenas 1/3 da dose).",
+  "ped": "Prurido, ≥12 meses: 1–2 mg/kg/dia em várias tomas; máx. 2 mg/kg/dia (≤40 kg) e 100 mg/dia (>40 kg). Comprimidos não recomendados <6 anos (preferir xarope). <12 meses: não estabelecido.",
   "gr": "Contraindicada.",
   "tags": "anti-histaminico, sedativo, qt, anticolinergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Atarax 25 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 26308), de 24-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicada (cetirizina, metabolito principal, excreta-se no leite; efeitos graves em lactentes); se imprescindível, suspender a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/26308/FT_26308.html"
  },
  {
   "id": "clemastina",
@@ -75,19 +77,21 @@
   "cod": "10.1.2",
   "marcas": "Aerius; genéricos",
   "apres": "comp. 5 mg; sol. oral 0,5 mg/mL; comp. orodispersíveis",
-  "ind": "Rinite alérgica; urticária crónica.",
-  "ea": "Cefaleia, fadiga, boca seca; sonolência pouco frequente.",
+  "ind": "Alívio dos sintomas de rinite alérgica e de urticária em adultos e adolescentes ≥12 anos (solução oral: a partir de 1 ano).",
+  "ea": "Frequentes: cefaleia, fadiga, boca seca. Muito raros: sonolência, tonturas, insónia, convulsões, taquicardia, palpitações, alucinações, dor abdominal, náuseas, hepatite e aumento das enzimas hepáticas, mialgia, hipersensibilidade (anafilaxia, angioedema). Desconhecida: prolongamento do QT, agressividade, comportamento anormal, aumento de peso e do apetite, secura ocular, fotossensibilidade.",
   "ci": "Hipersensibilidade (incluindo à loratadina).",
-  "prec": "Epilepsia (raras convulsões).",
-  "intx": "Sem interações relevantes.",
+  "prec": "Precaução na IR grave e em antecedentes pessoais ou familiares de convulsões (sobretudo crianças pequenas); considerar suspender se ocorrer convulsão.",
+  "intx": "Sem interações clinicamente relevantes (eritromicina, cetoconazol). Álcool: precaução (casos de intolerância e intoxicação pós-comercialização).",
   "int": [],
-  "pos": "5 mg 1×/dia. Urticária crónica: pode aumentar até 4× a dose (off-label, consenso).",
+  "pos": "Adultos e adolescentes ≥12 anos: 5 mg 1×/dia, com ou sem alimentos (solução oral: 10 mL). Rinite intermitente: interromper após resolução e reiniciar se reaparecer; persistente: contínuo durante a exposição ao alergénio. Urticária crónica: até 4× a dose (off-label, consenso; não consta do RCM; confirmar).",
   "ir": "Precaução em IR grave.",
   "ih": "Sem ajuste.",
   "ped": "1–5 anos: 1,25 mg; 6–11 anos: 2,5 mg.",
-  "gr": "Preferir loratadina ou cetirizina.",
+  "gr": "Mais de 1000 gravidezes expostas sem malformações nem toxicidade fetal/neonatal; por precaução, preferível evitar.",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Aerius (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Excretada no leite; decidir entre suspender a amamentação ou o tratamento.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aerius-epar-product-information_pt.pdf"
  },
  {
   "id": "bilastina",
@@ -96,10 +100,10 @@
   "cod": "10.1.2",
   "marcas": "Bilaxten; Olisir",
   "apres": "comp. 20 mg; comp. orodispersíveis 10 mg",
-  "ind": "Rinite alérgica; urticária.",
+  "ind": "Tratamento sintomático da rinoconjuntivite alérgica (sazonal e perene) e da urticária, em adultos e adolescentes ≥12 anos (comprimidos 20 mg).",
   "ea": "Cefaleia, sonolência (rara), tonturas.",
   "ci": "Hipersensibilidade.",
-  "prec": "Tomar 1 h antes ou 2 h após alimentos ou sumo de fruta (↓ absorção).",
+  "prec": "Tomar 1 h antes ou 2 h após alimentos ou sumos de fruta (↓ absorção ~30%). Prolongamento do QT notificado: precaução com arritmias, hipocaliemia, hipomagnesemia, hipocalcemia, QT longo, bradicardia significativa ou fármacos que prolongam o QT. Não usar em <2 anos ou <15 kg.",
   "intx": "Sumo de toranja e alimentos reduzem absorção; inibidores da gp-P na IR.",
   "int": [],
   "pos": "20 mg 1×/dia em jejum.",
@@ -108,7 +112,9 @@
   "ped": "6–11 anos (≥20 kg): 10 mg.",
   "gr": "Evitar.",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Ibis 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 73029), de 06-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite em animais (sem dados em humanos): decidir entre manter/suspender a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73029/FT_73029.html"
  },
  {
   "id": "levocetirizina",
@@ -117,9 +123,9 @@
   "cod": "10.1.2",
   "marcas": "Xyzal; genéricos",
   "apres": "comp. 5 mg; sol. oral 0,5 mg/mL",
-  "ind": "Rinite alérgica; urticária.",
+  "ind": "Tratamento sintomático da rinite alérgica (incluindo rinite alérgica persistente) e da urticária em adultos e crianças ≥6 anos.",
   "ea": "Sonolência, cefaleia, boca seca, fadiga.",
-  "ci": "ClCr <10; hipersensibilidade a derivados da piperazina.",
+  "ci": "Hipersensibilidade à levocetirizina, à cetirizina, à hidroxizina ou a outros derivados da piperazina; doença renal terminal com TFGe <15 mL/min (em diálise).",
   "prec": "Retenção urinária, epilepsia.",
   "intx": "Álcool e depressores do SNC.",
   "int": [
@@ -130,12 +136,14 @@
    ]
   ],
   "pos": "5 mg 1×/dia.",
-  "ir": "ClCr 50–79: 5 mg/dia; 30–49: 5 mg cada 2 dias; 10–29: 5 mg cada 3 dias; <10: contraindicada.",
+  "ir": "TFG ≥60: 5 mg/dia; 30–59: 5 mg em dias alternados; 15–29: 5 mg cada 3 dias; <15 (em diálise): contraindicada.",
   "ih": "Sem ajuste (ajustar se IR associada).",
   "ped": "2–6 anos: 1,25 mg 2×/dia; ≥6 anos: 5 mg/dia.",
   "gr": "Dados razoáveis; utilizável se necessário.",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Xazal 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 64287), de 11-10-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Provável excreção no leite (como a cetirizina): precaução na prescrição durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64287/FT_64287.html"
  },
  {
   "id": "rupatadina",
@@ -144,10 +152,10 @@
   "cod": "10.1.2",
   "marcas": "Rupafin; Tamalis",
   "apres": "comp. 10 mg; sol. oral 1 mg/mL",
-  "ind": "Rinite alérgica; urticária crónica.",
+  "ind": "Tratamento sintomático da rinite alérgica e da urticária em adultos e adolescentes (>12 anos).",
   "ea": "Sonolência, cefaleia, fadiga, boca seca.",
   "ci": "Hipersensibilidade.",
-  "prec": "Prolongamento do QT descrito (precaução).",
+  "prec": "Precaução em QT prolongado, hipocaliemia e condições pró-arrítmicas (bradicardia relevante, isquemia miocárdica aguda); precaução em idosos >65 anos. Evitar toranja e inibidores potentes do CYP3A4.",
   "intx": "Inibidores potentes do CYP3A4 e toranja (↑ níveis); estatinas (↑ CK).",
   "int": [
    [
@@ -167,7 +175,9 @@
   "ped": "2–11 anos: 2,5 mg (10–25 kg) ou 5 mg (≥25 kg).",
   "gr": "Evitar.",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Rupafin 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 64053), de 19-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite animal; desconhece-se em humanos: decidir entre suspender a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64053/FT_64053.html"
  },
  {
   "id": "ebastina",
@@ -176,10 +186,10 @@
   "cod": "10.1.2",
   "marcas": "Kestine",
   "apres": "comp. 10, 20 mg; comp. orodispersíveis",
-  "ind": "Rinite alérgica; urticária.",
+  "ind": "Rinite alérgica (sazonal e perene) com ou sem conjuntivite alérgica; urticária crónica idiopática; dermatite alérgica.",
   "ea": "Cefaleia, boca seca, sonolência.",
-  "ci": "IH grave.",
-  "prec": "QT longo, hipocaliemia (precaução).",
+  "ci": "Hipersensibilidade à ebastina ou a algum excipiente.",
+  "prec": "Precaução em risco cardíaco (QT longo, hipocaliemia, fármacos que prolongam o QT ou inibidores do CYP3A4, como cetoconazol, itraconazol e eritromicina) e na IH grave. Interação com rifampicina. Efeito terapêutico em 1–3 h: não usar na urgência alérgica aguda.",
   "intx": "Cetoconazol, eritromicina (↑ níveis, QT).",
   "int": [
    [
@@ -189,12 +199,14 @@
    ]
   ],
   "pos": "10–20 mg 1×/dia.",
-  "ir": "Sem ajuste até 5 dias.",
-  "ih": "Ligeira/moderada: máx. 10 mg; grave: contraindicada.",
-  "ped": "≥12 anos.",
+  "ir": "Sem ajuste em IR ligeira, moderada ou grave.",
+  "ih": "Ligeira a moderada: sem ajuste; grave: precaução, sem exceder 10 mg/dia (não contraindicada).",
+  "ped": "6–11 anos: 5 mg 1×/dia; 2–5 anos: 2,5 mg 1×/dia (solução oral); ≥12 anos: dose do adulto; <2 anos: segurança não estabelecida.",
   "gr": "Evitar.",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Ebastel 10 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 58357), de 25-02-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretada no leite; por precaução, preferível evitar.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58357/FT_58357.html"
  },
  {
   "id": "loratadina",
@@ -203,7 +215,7 @@
   "cod": "10.1.2",
   "marcas": "Claritine; genéricos",
   "apres": "comp. 10 mg; xarope 1 mg/mL",
-  "ind": "Rinite alérgica; urticária crónica.",
+  "ind": "Tratamento sintomático da rinite alérgica; urticária crónica (não consta da FT consultada; confirmar).",
   "ea": "Cefaleia, sonolência rara, boca seca.",
   "ci": "Hipersensibilidade.",
   "prec": "IH grave: dose em dias alternados.",
@@ -213,9 +225,11 @@
   "ir": "Sem ajuste.",
   "ih": "IH grave: 10 mg em dias alternados.",
   "ped": "2–12 anos: 5 mg (≤30 kg) ou 10 mg (>30 kg).",
-  "gr": "Anti-histamínico preferido na gravidez (com cetirizina).",
+  "gr": "Mais de 1000 gravidezes expostas sem malformações nem toxicidade fetal/neonatal; por precaução, o RCM refere ser preferível evitar. Anti-histamínico de escolha quando necessário (com cetirizina; não consta do RCM; confirmar).",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Clarityne 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 58518), de 15-03-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite: uso não recomendado na amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html"
  },
  {
   "id": "mometasona-nasal",
@@ -224,7 +238,7 @@
   "cod": "10.2",
   "marcas": "Nasomet; genéricos",
   "apres": "suspensão para pulverização nasal 50 µg/dose",
-  "ind": "Rinite alérgica sazonal e perene; polipose nasal; rinossinusite aguda (adjuvante).",
+  "ind": "Rinite alérgica sazonal ou perene (adultos e crianças ≥3 anos); polipose nasal (adultos ≥18 anos); rinossinusite aguda (adjuvante; não consta do RCM consultado; confirmar).",
   "ea": "Epistaxe, irritação nasal, cefaleia, faringite; perfuração septal (rara).",
   "ci": "Infeção nasal localizada não tratada; cirurgia ou traumatismo nasal recente.",
   "prec": "Técnica: apontar para a parede lateral. Início de efeito em 12 h a vários dias.",
@@ -236,13 +250,15 @@
     1
    ]
   ],
-  "pos": "2 pulverizações em cada narina 1×/dia (200 µg); manutenção 1 pulverização por narina. Polipose: 2 pulverizações 2×/dia.",
+  "pos": "Rinite alérgica (adultos e ≥12 anos): 2 pulverizações (50 µg) por narina 1×/dia (200 µg); manutenção: 1 por narina; se controlo inadequado, até 4 por narina 1×/dia (400 µg), reduzindo depois.\nPolipose nasal (≥18 anos): 2 pulverizações por narina 1×/dia (200 µg); se sem controlo após 5–6 semanas, 2 por narina 2×/dia (400 µg), voltando à menor dose eficaz.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "3–11 anos: 1 pulverização por narina 1×/dia.",
-  "gr": "Utilizável (preferir budesonida se iniciar na gravidez).",
+  "ped": "Rinite alérgica, 3–11 anos: 1 pulverização por narina 1×/dia (100 µg); <3 anos: não estabelecido. Polipose: <18 anos: não estabelecido.",
+  "gr": "Não utilizar na gravidez salvo se o benefício justificar o risco (toxicidade reprodutiva em animais); vigiar sinais de insuficiência suprarrenal no recém-nascido.",
   "tags": "corticoide-nasal",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Nasonex 50 microgramos suspensión para pulverización nasal (AEMPS/CIMA, Espanha, nreg 61905), de 25-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretada no leite: decidir entre suspender a amamentação ou o tratamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61905/FT_61905.html"
  },
  {
   "id": "fluticasona-nasal",
@@ -251,7 +267,7 @@
   "cod": "10.2",
   "marcas": "Flixonase; Avamys (furoato); genéricos",
   "apres": "suspensão para pulverização nasal 50 µg/dose (propionato); 27,5 µg/dose (furoato)",
-  "ind": "Rinite alérgica sazonal e perene.",
+  "ind": "Propionato: profilaxia e tratamento da rinite alérgica sazonal (incluindo febre dos fenos) e tratamento da rinite perene. Furoato: rinite alérgica sazonal e perene (não consta do RCM do propionato; confirmar).",
   "ea": "Epistaxe, irritação nasal, cefaleia, alteração do olfato.",
   "ci": "Hipersensibilidade.",
   "prec": "Com ritonavir/cobicistat: síndrome de Cushing (evitar).",
@@ -263,12 +279,14 @@
     3
    ]
   ],
-  "pos": "Propionato: 2 pulverizações por narina 1×/dia (máx. 2×/dia). Furoato: 2 pulverizações por narina 1×/dia.",
+  "pos": "Propionato: adultos e >12 anos: 2 pulverizações por narina 1×/dia (200 µg/dia), de preferência de manhã; em alguns casos 2 por narina 2×/dia; máx. 4 pulverizações por narina/dia. Furoato: 2 pulverizações por narina 1×/dia (não consta do RCM do propionato; confirmar).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "Furoato ≥6 anos: 1 pulverização por narina.",
-  "gr": "Utilizável.",
+  "ped": "Propionato, 4–11 anos: 1 pulverização por narina 1×/dia (100 µg/dia), máx. 2 pulverizações por narina/dia; eficácia não estabelecida em <4 anos. Furoato ≥6 anos: 1 pulverização por narina (não consta do RCM do propionato; confirmar).",
+  "gr": "Pesar benefícios e riscos: sem evidência suficiente de segurança na gravidez; exposição sistémica mínima por via intranasal.",
   "tags": "corticoide-nasal",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Flixonase 50 microgramos/pulverización suspensión para pulverización nasal (AEMPS/CIMA, Espanha, nreg 60483), de 21-08-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreção no leite não investigada; níveis plasmáticos esperados muito baixos com as doses recomendadas: pesar benefícios e riscos.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60483/FT_60483.html"
  }
 ]

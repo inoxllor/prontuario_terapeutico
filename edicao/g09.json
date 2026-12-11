@@ -6,9 +6,9 @@
   "cod": "9.1.2",
   "marcas": "Voltaren; genéricos; Voltaren Emulgel (tópico)",
   "apres": "comp. gastrorresistentes 50 mg; comp. LP 75, 100 mg; sol. inj. 75 mg/3 mL; supositórios 100 mg; gel 1%, 2%",
-  "ind": "Dor e inflamação musculoesquelética; artrite reumatoide, artrose, espondilite; cólica renal; dismenorreia; gota aguda; dor pós-operatória.",
+  "ind": "Doenças reumáticas inflamatórias crónicas (artrite reumatoide, espondilite anquilosante, artrose); reumatismo extra-articular; ataque agudo de gota; dismenorreia primária; inflamação e tumefação pós-traumáticas; dor aguda intensa, incluindo cólica renal e dor pós-operatória (IM).",
   "ea": "Dispepsia, úlcera e hemorragia GI; elevação das transaminases (mais frequente que com outros AINE); retenção hídrica, hipertensão, lesão renal aguda; risco trombótico cardiovascular semelhante aos coxibes.",
-  "ci": "Insuficiência cardíaca NYHA II–IV, doença coronária, doença arterial periférica e cerebrovascular estabelecidas; úlcera péptica ativa ou hemorragia GI; IH, IR graves; 3.º trimestre da gravidez; asma induzida por AINE.",
+  "ci": "Hipersensibilidade; asma, rinite, urticária ou angioedema desencadeados por AAS/AINE; úlcera/hemorragia GI ativa ou recidivante, ou antecedentes de hemorragia/perfuração GI associadas a AINE; doença de Crohn ou colite ulcerosa ativas; perturbações da coagulação; IC congestiva estabelecida (NYHA II–IV), doença coronária, doença arterial periférica e/ou cerebrovascular; IH ou IR graves; 3.º trimestre da gravidez.",
   "prec": "Menor dose eficaz durante o menor tempo. Gastroproteção com IBP em doentes de risco. Vigiar função renal com IECA/ARA/diuréticos.",
   "intx": "IECA, ARA e diuréticos (\"triple whammy\": lesão renal); anticoagulantes, antiagregantes, ISRS e corticoides (hemorragia GI); lítio e metotrexato (↑ níveis).",
   "int": [
@@ -43,13 +43,15 @@
     2
    ]
   ],
-  "pos": "Oral: 50 mg 2–3×/dia ou LP 75–100 mg 1–2×/dia (máx. 150 mg/dia).\nIM (cólica renal): 75 mg, pode repetir após 12 h; máx. 2 dias.\nTópico: 3–4×/dia.",
-  "ir": "Evitar em IR moderada/grave; contraindicado em IR grave.",
-  "ih": "Contraindicado em IH grave; vigiar transaminases.",
+  "pos": "Oral: 75–100 mg/dia em formas ligeiras e tratamentos prolongados; máx. 100–150 mg/dia, em 2–3 tomas (comprimido de 50 mg 2–3×/dia; LP 75–100 mg 1–2×/dia). Dismenorreia primária: 50–200 mg/dia.\nIM: 75 mg 1×/dia; excecionalmente, em casos graves, 2 injeções separadas por várias horas; máx. 2 dias; máx. 150 mg/dia ao associar outras formas.\nTópico: 3–4×/dia (não consta do RCM; confirmar).",
+  "ir": "Contraindicado em IR grave; precaução em IR ligeira a moderada (sem recomendação de ajuste de dose).",
+  "ih": "Contraindicado em IH grave; precaução em IH ligeira a moderada (sem recomendação de ajuste); vigiar transaminases.",
   "ped": ">1 ano (formulações próprias): 1–3 mg/kg/dia.",
-  "gr": "Evitar; contraindicado a partir das 20 semanas (oligoâmnios) e no 3.º trimestre (encerramento do canal arterial).",
+  "gr": "1.º e 2.º trimestres: evitar, salvo estrita necessidade (menor dose e duração); a partir das 20 semanas: risco de oligoâmnios e de constrição do canal arterial; 3.º trimestre: contraindicado.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Voltaren 50 mg comprimidos gastrorresistentes (AEMPS/CIMA, Espanha, nreg 55005), de 03-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não administrar durante a amamentação (passa para o leite em pequenas quantidades).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55005/FT_55005.html"
  },
  {
   "id": "naproxeno",
@@ -58,9 +60,9 @@
   "cod": "9.1.3",
   "marcas": "Naprosyn; Momendol; genéricos",
   "apres": "comp. 250, 500 mg; comp. 220 mg (sódico)",
-  "ind": "Dor e inflamação musculoesquelética; artrite, artrose; dismenorreia; gota aguda; enxaqueca (crise).",
+  "ind": "Dor ligeira a moderada; artrite reumatoide, artrose, espondilite anquilosante; gota aguda; dismenorreia primária; crise aguda de enxaqueca; menorragia primária e secundária associada a DIU.",
   "ea": "Dispepsia, úlcera e hemorragia GI; retenção hídrica, hipertensão, lesão renal; menor risco cardiovascular entre os AINE não seletivos.",
-  "ci": "Úlcera ativa; IC grave; IR ou IH graves; 3.º trimestre da gravidez; asma induzida por AINE.",
+  "ci": "Hipersensibilidade ao naproxeno; reações alérgicas graves a AAS/AINE (asma, rinite, pólipos nasais); úlcera/hemorragia GI ativa ou recidivante, ou antecedentes de hemorragia/perfuração associadas a AINE; colite ulcerosa; IC grave; IH ou IR graves; associação com outros AINE; 3.º trimestre da gravidez.",
   "prec": "Como outros AINE. Gastroproteção em doentes de risco.",
   "intx": "Como outros AINE.",
   "int": [
@@ -90,13 +92,15 @@
     2
    ]
   ],
-  "pos": "250–500 mg 2×/dia (máx. 1250 mg/dia). Gota: 750 mg, depois 250 mg cada 8 h.",
-  "ir": "Evitar se ClCr <30.",
-  "ih": "Reduzir dose; evitar em IH grave.",
+  "pos": "Dose habitual: 500–1000 mg/dia (inicial 500 mg, depois 250 mg de 6/6 a 8/8 h conforme a intensidade); artrite reumatoide, artrose, espondilite: 500 mg 2×/dia ou 500–1000 mg 1×/dia.\nGota aguda: 750 mg, depois 250 mg de 8/8 h até remissão.\nDismenorreia: 500 mg, depois 250 mg de 6/6 a 8/8 h.\nEnxaqueca: 750 mg ao primeiro sintoma, depois 250 mg após 30 min.\nMenorragia: 750–1250 mg no 1.º dia em 2 tomas; depois 500–1000 mg/dia até 4 dias.",
+  "ir": "ClCr 30–89: reduzir a dose (mínima eficaz); <30: não recomendado.",
+  "ih": "Ligeira a moderada: reduzir a dose; grave: contraindicado.",
   "ped": ">5 anos (artrite juvenil): 10 mg/kg/dia em 2 tomas.",
-  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "gr": "Evitar no 1.º e 2.º trimestres, salvo estrita necessidade; contraindicado no 3.º trimestre; não recomendado no parto.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Naprosyn 500 mg comprimidos (AEMPS/CIMA, Espanha, nreg 56267), de 27-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não se recomenda (naproxeno no leite, cerca de 1% da concentração plasmática).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56267/FT_56267.html"
  },
  {
   "id": "cetoprofeno",
@@ -105,9 +109,9 @@
   "cod": "9.1.3",
   "marcas": "Profenid; Fastum (gel); genéricos",
   "apres": "cáps. 50, 100 mg; comp. LP 150, 200 mg; sol. inj. 100 mg/2 mL; gel 2,5%",
-  "ind": "Dor e inflamação musculoesquelética; artrite; dor pós-operatória; cólica renal.",
+  "ind": "Artrite reumatoide, artrose, espondilite anquilosante, gota aguda; dor aguda ligeira a moderada (musculoesquelética, odontalgia, dismenorreia primária); dor pós-operatória e cólica renal (não constam do RCM consultado; confirmar).",
   "ea": "Como outros AINE; gel: fotossensibilidade e dermatite de contacto fotoalérgica (evitar exposição solar até 2 semanas após).",
-  "ci": "Como outros AINE; gel: antecedentes de fotossensibilidade, exposição solar.",
+  "ci": "Hipersensibilidade ao cetoprofeno, AAS ou outros AINE; asma desencadeada por AAS/AINE; úlcera péptica ativa ou antecedentes de hemorragia/úlcera/perfuração GI; IC grave; IH grave; IR moderada a grave; 3.º trimestre da gravidez e amamentação. Gel: antecedentes de fotossensibilidade, exposição solar (não consta do RCM consultado; confirmar).",
   "prec": "Como outros AINE.",
   "intx": "Como outros AINE.",
   "int": [
@@ -132,13 +136,15 @@
     2
    ]
   ],
-  "pos": "50 mg 3×/dia ou LP 150–200 mg 1×/dia (máx. 200 mg/dia). IV/IM: 100 mg 1–2×/dia.",
-  "ir": "Reduzir dose; evitar em IR grave.",
-  "ih": "Reduzir dose; evitar em IH grave.",
-  "ped": "Não recomendado <15 anos.",
+  "pos": "Oral: 100–200 mg/dia; habitual 50 mg 3×/dia; máx. 200 mg/dia (avaliar benefício/risco antes de 200 mg). LP 150–200 mg 1×/dia (não consta do RCM consultado; confirmar). IV/IM: 100 mg 1–2×/dia (não consta do RCM consultado; confirmar).",
+  "ir": "IR ligeira: reduzir a dose inicial e usar a dose mínima eficaz; moderada a grave: contraindicado.",
+  "ih": "Ligeira a moderada: dose mínima eficaz e vigilância; grave: contraindicado.",
+  "ped": "Segurança e eficácia não estabelecidas em crianças e adolescentes.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Fastum 50 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 54445), de 19-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicado (eliminado no leite materno).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54445/FT_54445.html"
  },
  {
   "id": "dexcetoprofeno",
@@ -147,9 +153,9 @@
   "cod": "9.1.3",
   "marcas": "Enantyum; Ketesse",
   "apres": "comp. 12,5, 25 mg; saquetas 25 mg; sol. inj. 50 mg/2 mL",
-  "ind": "Dor aguda ligeira a moderada (musculoesquelética, dismenorreia, dentária); dor pós-operatória e cólica renal (IV/IM).",
+  "ind": "Oral: dor aguda ligeira a moderada (musculoesquelética, dismenorreia, odontalgia). IV/IM: dor aguda moderada a intensa quando a via oral não é adequada (dor pós-operatória, cólica renal, lombalgia).",
   "ea": "Como outros AINE.",
-  "ci": "Como outros AINE.",
+  "ci": "Hipersensibilidade ao dexcetoprofeno ou a outros AINE; asma, broncospasmo, rinite aguda, pólipos nasais, urticária ou angioedema desencadeados por AAS/AINE; reações fotoalérgicas ou fototóxicas ao cetoprofeno ou a fibratos; úlcera/hemorragia GI ativa ou antecedentes de hemorragia, úlcera ou perfuração GI; dispepsia crónica; outras hemorragias ativas ou perturbações hemorrágicas; doença de Crohn ou colite ulcerosa; IC grave; IR moderada a grave (ClCr <60); IH grave; 3.º trimestre da gravidez e amamentação.",
   "prec": "Tratamento de curta duração (injetável até 2 dias).",
   "intx": "Como outros AINE.",
   "int": [
@@ -174,13 +180,15 @@
     2
    ]
   ],
-  "pos": "Oral: 25 mg cada 8 h (máx. 75 mg/dia).\nIV/IM: 50 mg cada 8–12 h (máx. 150 mg/dia), até 2 dias.",
-  "ir": "ClCr 60–89: máx. 50 mg/dia oral; <60: contraindicado (injetável) ou evitar.",
+  "pos": "Oral: 12,5 mg de 4/4 a 6/6 h ou 25 mg de 8/8 h (máx. 75 mg/dia); tratamento de curta duração.\nIV/IM: 50 mg de 8/8 a 12/12 h (pode repetir após 6 h; máx. 150 mg/dia), até 2 dias.",
+  "ir": "ClCr 60–89: dose total diária inicial de 50 mg; <60: contraindicado.",
   "ih": "Ligeira/moderada: máx. 50 mg/dia; grave: contraindicado.",
   "ped": "Não recomendado.",
-  "gr": "Evitar; contraindicado no 3.º trimestre.",
+  "gr": "Evitar no 1.º e 2.º trimestres, salvo estrita necessidade; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Enantyum 25 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60928), de 29-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicado.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60928/FT_60928.html"
  },
  {
   "id": "aceclofenac",
@@ -189,9 +197,9 @@
   "cod": "9.1.2",
   "marcas": "Airtal; genéricos",
   "apres": "comp. 100 mg; saquetas 100 mg",
-  "ind": "Dor e inflamação na artrose, artrite reumatoide e espondilite anquilosante.",
+  "ind": "Processos inflamatórios e dolorosos (lombalgia, odontalgia, periartrite escapulo-umeral, reumatismo extra-articular); tratamento crónico de artrose, artrite reumatoide e espondilite anquilosante.",
   "ea": "Como diclofenac (dispepsia, transaminases, risco cardiovascular).",
-  "ci": "Como diclofenac (incluindo doença cardiovascular estabelecida).",
+  "ci": "Hipersensibilidade; asma, rinite aguda, urticária ou angioedema desencadeados por AAS/AINE; úlcera/hemorragia GI ativa ou recidivante, ou antecedentes de hemorragia/perfuração associadas a AINE; hemorragias ativas ou perturbações hemorrágicas; IR ou IH graves; IC congestiva estabelecida (NYHA II–IV), doença coronária, arterial periférica e/ou cerebrovascular; 3.º trimestre da gravidez; amamentação.",
   "prec": "Como outros AINE.",
   "intx": "Como outros AINE.",
   "int": [
@@ -218,11 +226,13 @@
   ],
   "pos": "100 mg 2×/dia.",
   "ir": "Evitar em IR moderada/grave.",
-  "ih": "100 mg/dia em IH ligeira; evitar em moderada/grave.",
+  "ih": "Reduzir para 100 mg/dia; IH grave: contraindicado.",
   "ped": "Não recomendado.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Airtal 100 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 59024), de 21-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não administrar durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59024/FT_59024.html"
  },
  {
   "id": "etoricoxib",
@@ -231,9 +241,9 @@
   "cod": "9.1.8",
   "marcas": "Arcoxia; genéricos",
   "apres": "comp. 30, 60, 90, 120 mg",
-  "ind": "Artrose; artrite reumatoide; espondilite anquilosante; gota aguda; dor pós-operatória dentária (curto prazo).",
+  "ind": "Adultos e adolescentes ≥16 anos: alívio sintomático da artrose, artrite reumatoide e espondilite anquilosante; dor e sinais inflamatórios da artrite gotosa aguda; dor moderada pós-cirurgia dentária (curto prazo).",
   "ea": "Menor toxicidade GI; hipertensão (mais que outros), edema, risco trombótico cardiovascular; lesão renal.",
-  "ci": "Hipertensão não controlada (>140/90); IC NYHA II–IV; doença coronária, arterial periférica ou cerebrovascular; ClCr <30; IH grave; úlcera ativa.",
+  "ci": "Hipersensibilidade; úlcera péptica ou hemorragia GI ativas; broncospasmo, rinite aguda, pólipos nasais, angioedema ou urticária após AAS/AINE (incluindo inibidores COX-2); gravidez e amamentação; IH grave (albumina <25 g/L ou Child-Pugh ≥10); ClCr <30; <16 anos; doença inflamatória intestinal; IC NYHA II–IV; hipertensão persistentemente >140/90 mmHg não controlada; doença coronária, arterial periférica ou cerebrovascular estabelecidas.",
   "prec": "Vigiar PA (2 semanas após início).",
   "intx": "Como outros AINE (menor risco hemorrágico com anticoagulantes, mas presente); rifampicina (↓); etinilestradiol (↑).",
   "int": [
@@ -253,13 +263,15 @@
     2
    ]
   ],
-  "pos": "Artrose: 30–60 mg/dia. Artrite reumatoide/espondilite: 60–90 mg/dia. Gota aguda: 120 mg/dia, máx. 8 dias.",
+  "pos": "Artrose: 30 mg/dia; se necessário, 60 mg/dia (máx.).\nArtrite reumatoide e espondilite anquilosante: 60 mg/dia; se necessário, 90 mg/dia (máx.).\nGota aguda: 120 mg/dia, máx. 8 dias.\nDor pós-operatória dentária: 90 mg/dia, máx. 3 dias.",
   "ir": "ClCr ≥30: sem ajuste; <30: contraindicado.",
   "ih": "Ligeira: máx. 60 mg/dia; moderada: 30 mg/dia; grave: contraindicado.",
-  "ped": "Não recomendado <16 anos.",
+  "ped": "Contraindicado <16 anos.",
   "gr": "Contraindicado.",
   "tags": "aine, coxibe",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Arcoxia 60 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 64928), de 31-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicado (4.3); não se recomenda amamentar.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64928/FT_64928.html"
  },
  {
   "id": "celecoxib",
@@ -270,7 +282,7 @@
   "apres": "cáps. 100, 200 mg",
   "ind": "Artrose; artrite reumatoide; espondilite anquilosante.",
   "ea": "Menor toxicidade GI; edema, hipertensão, risco trombótico cardiovascular; exantema (sulfonamida).",
-  "ci": "Hipersensibilidade a sulfonamidas; doença cardiovascular estabelecida; IC NYHA II–IV; úlcera ativa; ClCr <30; IH grave.",
+  "ci": "Hipersensibilidade ao celecoxib ou a sulfonamidas; úlcera péptica ou hemorragia GI ativas; asma, rinite aguda, pólipos nasais, angioedema ou urticária após AAS/AINE; gravidez e mulheres com potencial para engravidar sem contraceção eficaz; amamentação; IH grave (albumina <25 g/L ou Child-Pugh >10); ClCr <30; doença inflamatória intestinal; IC NYHA II–IV; doença coronária, arterial periférica ou cerebrovascular estabelecidas.",
   "prec": "Metabolizado pelo CYP2C9 (fluconazol duplica níveis).",
   "intx": "Fluconazol (↑ níveis: metade da dose); anticoagulantes; IECA/ARA/diuréticos; lítio.",
   "int": [
@@ -295,13 +307,15 @@
     2
    ]
   ],
-  "pos": "200 mg/dia em 1–2 tomas (até 400 mg/dia na artrite reumatoide).",
+  "pos": "Artrose: 200 mg/dia em 1–2 tomas; se necessário, 200 mg 2×/dia.\nArtrite reumatoide: 200 mg/dia em 2 tomas; se necessário, 200 mg 2×/dia.\nEspondilite anquilosante: 200 mg/dia em 1–2 tomas; se necessário, 400 mg/dia.\nMáx. 400 mg/dia (todas as indicações).",
   "ir": "Contraindicado se ClCr <30.",
   "ih": "Moderada: metade da dose; grave: contraindicado.",
   "ped": "Não recomendado.",
-  "gr": "Contraindicado no 3.º trimestre; evitar.",
+  "gr": "Contraindicado na gravidez e em mulheres com potencial para engravidar sem contraceção eficaz (malformações em duas espécies animais).",
   "tags": "aine, coxibe, sulfonamida",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Celebrex 200 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63073), de 14-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicado.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63073/FT_63073.html"
  },
  {
   "id": "meloxicam",
@@ -312,7 +326,7 @@
   "apres": "comp. 7,5, 15 mg",
   "ind": "Artrose (agudizações); artrite reumatoide; espondilite anquilosante.",
   "ea": "Como outros AINE.",
-  "ci": "Como outros AINE; IR grave não dialisada.",
+  "ci": "Hipersensibilidade ao meloxicam ou a outros AINE/AAS; asma, pólipos nasais, angioedema ou urticária após AAS/AINE; úlcera/hemorragia GI ativa ou recidivante, ou antecedentes de hemorragia/perfuração GI associadas a AINE; hemorragia cerebrovascular ou outras perturbações hemorrágicas; IC grave; IH grave; IR grave não dialisada; <16 anos; 3.º trimestre da gravidez.",
   "prec": "Como outros AINE.",
   "intx": "Como outros AINE.",
   "int": [
@@ -337,13 +351,15 @@
     2
    ]
   ],
-  "pos": "7,5–15 mg 1×/dia.",
+  "pos": "Agudização de artrose: 7,5 mg/dia; se necessário, 15 mg/dia.\nArtrite reumatoide e espondilite anquilosante: 15 mg/dia (pode reduzir-se a 7,5 mg/dia).\nIdosos (tratamento prolongado) e doentes com risco aumentado de reações adversas: iniciar com 7,5 mg/dia.\nMáx. 15 mg/dia, em toma única.",
   "ir": "Hemodiálise: máx. 7,5 mg; IR grave não dialisada: contraindicado.",
   "ih": "Contraindicado em IH grave.",
   "ped": "≥16 anos.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Movalis 15 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61076), de 19-07-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não se recomenda (os AINE passam para o leite materno).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61076/FT_61076.html"
  },
  {
   "id": "indometacina",
@@ -352,9 +368,9 @@
   "cod": "9.1.5",
   "marcas": "Indocid (confirmar); genéricos",
   "apres": "cáps. 25 mg; supositórios 100 mg",
-  "ind": "Gota aguda; artrites inflamatórias; cefaleias responsivas à indometacina (hemicrânia paroxística, hemicrânia contínua); pericardite (alternativa).",
+  "ind": "Fases ativas de doenças reumáticas inflamatórias crónicas (artrite reumatoide, espondilite anquilosante, artrose); ataque agudo de gota; processos musculoesqueléticos agudos; inflamação, dor e tumefação pós-traumáticas; cefaleias responsivas à indometacina (hemicrânia paroxística, hemicrânia contínua) e pericardite (alternativa) (não constam do RCM consultado; confirmar).",
   "ea": "Cefaleia, tonturas, confusão (mais frequentes que com outros AINE); toxicidade GI; lesão renal; hipertensão.",
-  "ci": "Como outros AINE; supositórios: proctite ou hemorragia retal recente.",
+  "ci": "Hipersensibilidade; asma, urticária ou rinite após AAS/AINE; úlcera/hemorragia GI ativa ou recidivante, ou antecedentes de hemorragia/perfuração associadas a AINE; IC grave; 3.º trimestre da gravidez e amamentação; dor perioperatória em cirurgia de revascularização coronária (CABG); <14 anos. Supositórios: proctite ou hemorragia retal recente (não consta do RCM consultado; confirmar).",
   "prec": "Evitar em idosos (efeitos no SNC).",
   "intx": "Como outros AINE.",
   "int": [
@@ -379,13 +395,15 @@
     2
    ]
   ],
-  "pos": "25–50 mg 2–3×/dia (máx. 150–200 mg/dia). Gota: 50 mg 3×/dia até alívio.",
-  "ir": "Evitar em IR moderada/grave.",
+  "pos": "Reumatismo inflamatório crónico (artrite reumatoide, espondilite, artrose): 25 mg de 8/8 a 12/12 h; aumentar 25–50 mg por semana; máx. 200 mg/dia.\nGota aguda: 50 mg de 8/8 h até remissão; máx. 200 mg/dia.\nProcessos musculoesqueléticos agudos: 25 mg de 6/6 a 8/8 h durante 1–2 semanas.",
+  "ir": "Evitar em IR avançada; suspender em IR aguda até recuperação da função renal.",
   "ih": "Precaução.",
-  "ped": "Uso especializado.",
+  "ped": "Contraindicada <14 anos.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Inacid 25 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 40537), de 19-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicada.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/40537/FT_40537.html"
  },
  {
   "id": "nimesulida",
@@ -431,9 +449,9 @@
   "cod": "9.2",
   "marcas": "Metoject; Ebetrex; genéricos",
   "apres": "comp. 2,5, 10 mg; sol. inj. SC seringas/canetas 7,5–25 mg; sol. inj. altas doses (oncologia)",
-  "ind": "Artrite reumatoide; artrite psoriática; psoríase; doença de Crohn; outras doenças inflamatórias (off-label); neoplasias (doses altas, uso especializado).",
+  "ind": "Artrite reumatoide ativa e grave; artrite idiopática juvenil poliarticular; psoríase grave recalcitrante e artrite psoriática grave; artrite reativa; leucemia aguda linfoblástica e linfomas; neoplasia trofoblástica gestacional (doses orais, uso especializado). Doença de Crohn e outras doenças inflamatórias (não constam do RCM consultado; confirmar).",
   "ea": "Náuseas, estomatite, fadiga; elevação das transaminases e fibrose hepática; mielossupressão; pneumonite; teratogenicidade; toxicidade grave por erro de dose diária em vez de semanal.",
-  "ci": "IR grave (ClCr <30); IH grave; abuso de álcool; discrasias sanguíneas; imunodeficiência; infeções graves; gravidez e aleitamento; úlceras orais ou GI ativas.",
+  "ci": "Hipersensibilidade; IH (bilirrubina >5 mg/dL); alcoolismo; IR grave (ClCr <30); discrasias sanguíneas pré-existentes; imunodeficiência; infeções graves (tuberculose, VIH); estomatite, úlceras orais ou doença ulcerosa GI ativa; amamentação; vacinas vivas atenuadas; gravidez (indicações não oncológicas).",
   "prec": "Dose SEMANAL (sublinhar ao doente o dia da semana). Ácido fólico 5 mg/semana (noutro dia). Hemograma, creatinina e transaminases cada 2–4 semanas no início e depois cada 2–3 meses. Contraceção eficaz (homens e mulheres; até 3–6 meses após).",
   "intx": "Trimetoprim/cotrimoxazol (mielossupressão grave: evitar); AINE e IBP (↑ níveis com doses altas); penicilinas; leflunomida (hepatotoxicidade).",
   "int": [
@@ -463,13 +481,15 @@
     2
    ]
   ],
-  "pos": "Artrite reumatoide: 7,5–15 mg 1×/semana, aumentar até 20–25 mg/semana (SC se intolerância ou resposta insuficiente).\nPsoríase: 7,5–25 mg/semana.",
-  "ir": "ClCr 60–79: reduzir 25%; 30–59: reduzir 50%; <30: contraindicado.",
-  "ih": "Contraindicado em IH significativa.",
-  "ped": "Artrite idiopática juvenil: 10–15 mg/m²/semana.",
+  "pos": "Artrite reumatoide: 7,5 mg 1×/semana; aumentar 2,5 mg/semana conforme resposta; dose ótima 7,5–15 mg; máx. 20 mg/semana por via oral (via SC se intolerância ou resposta insuficiente: não consta do RCM consultado; confirmar).\nPsoríase e artrite psoriática: 7,5 mg 1×/semana; aumento gradual; geralmente máx. 25 mg/semana (>20 mg/semana: maior toxicidade, sobretudo mielossupressão).\nArtrite reativa: 7,5–20 mg 1×/semana.\nDose SEMANAL única: indicar o dia da semana na receita.",
+  "ir": "ClCr 60–89: sem ajuste; 30–59: 50% da dose; <30: contraindicado.",
+  "ih": "Contraindicado se bilirrubina >5 mg/dL; precaução máxima em doença hepática significativa, sobretudo alcoólica.",
+  "ped": "Artrite idiopática juvenil poliarticular (≥3 anos): 10–15 mg/m² 1×/semana por via oral; casos refratários até 15–20 mg/m²/semana; em unidade especializada.",
   "gr": "Contraindicado (teratogénico e abortivo).",
   "tags": "metotrexato, imunossupressor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Metotrexato Semanal Wyeth 2,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 85482), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicado.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/85482/FT_85482.html"
  },
  {
   "id": "leflunomida",
@@ -480,8 +500,8 @@
   "apres": "comp. 10, 20 mg",
   "ind": "Artrite reumatoide; artrite psoriática.",
   "ea": "Diarreia, náuseas, alopecia, hipertensão, perda de peso; hepatotoxicidade; mielossupressão; neuropatia periférica; pneumonite intersticial.",
-  "ci": "IH; imunodeficiência grave; mielossupressão; infeções graves; IR moderada/grave; gravidez (e mulheres sem contraceção eficaz).",
-  "prec": "Semivida muito longa (metabolito ativo): para engravidar ou em toxicidade, procedimento de eliminação com colestiramina. Hemograma, transaminases e PA regulares.",
+  "ci": "Hipersensibilidade à leflunomida, à teriflunomida ou aos excipientes (sobretudo com antecedentes de SSJ, NET ou eritema multiforme); disfunção hepática; imunodeficiência grave (ex.: SIDA); insuficiência medular óssea ou citopenias significativas não relacionadas com a doença; infeções graves; IR moderada a grave; hipoproteinémia grave (ex.: síndrome nefrótico); gravidez e mulheres em idade fértil sem contraceção eficaz (durante o tratamento e enquanto o metabolito ativo >0,02 mg/L); amamentação.",
+  "prec": "Semivida muito longa do metabolito ativo: para engravidar ou em toxicidade, procedimento de eliminação com colestiramina (8 g 3×/dia durante 11 dias) ou carvão ativado. ALT e hemograma completo antes de iniciar, de 2 em 2 semanas nos primeiros 6 meses e de 8 em 8 semanas depois; vigiar a PA.",
   "intx": "Metotrexato e outros hepatotóxicos; varfarina (↑ INR); colestiramina e carvão ativado (↓ níveis).",
   "int": [
    [
@@ -500,13 +520,15 @@
     1
    ]
   ],
-  "pos": "10–20 mg 1×/dia (dose de carga não habitual atualmente).",
-  "ir": "Não recomendada em IR moderada/grave.",
+  "pos": "Artrite reumatoide: dose de carga habitual 100 mg 1×/dia durante 3 dias (a omissão pode reduzir os efeitos adversos); manutenção 10–20 mg 1×/dia.\nArtrite psoriática: carga 100 mg 1×/dia durante 3 dias; manutenção 20 mg 1×/dia.",
+  "ir": "IR ligeira: sem ajuste; moderada a grave: contraindicada.",
   "ih": "Contraindicada.",
   "ped": "Não recomendada.",
-  "gr": "Contraindicada.",
+  "gr": "Contraindicada. Contraceção eficaz durante o tratamento e até 2 anos depois, ou até 11 dias após procedimento de eliminação (colestiramina ou carvão ativado), com confirmação por 2 doseamentos (<0,02 mg/L) separados por ≥14 dias.",
   "tags": "imunossupressor",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Arava (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Contraindicada (leflunomida e metabolitos excretam-se no leite em animais).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/arava-epar-product-information_pt.pdf"
  },
  {
   "id": "febuxostate",
@@ -515,11 +537,11 @@
   "cod": "9.3",
   "marcas": "Adenuric; genéricos",
   "apres": "comp. 80, 120 mg",
-  "ind": "Hiperuricemia crónica com deposição de uratos (gota); prevenção da hiperuricemia na síndrome de lise tumoral (120 mg).",
+  "ind": "Hiperuricemia crónica com deposição de uratos (história ou presença de tofos e/ou artrite gotosa); prevenção e tratamento da hiperuricemia em adultos sob quimioterapia por neoplasias hematológicas com risco intermédio a elevado de síndrome de lise tumoral.",
   "ea": "Crises de gota no início, elevação de transaminases, diarreia, náuseas, cefaleia, exantema; hipersensibilidade grave (rara); aumento de mortalidade cardiovascular em doentes com doença CV estabelecida (estudo CARES).",
-  "ci": "Associação com azatioprina ou mercaptopurina.",
+  "ci": "Hipersensibilidade ao febuxostato ou aos excipientes. Azatioprina e mercaptopurina: uso concomitante não recomendado (se inevitável, reduzir a dose destas para ≤20%).",
   "prec": "Evitar em doença cardiovascular grave (preferir alopurinol). Profilaxia de crises (colchicina ou AINE) nos primeiros 6 meses.",
-  "intx": "Azatioprina e mercaptopurina (toxicidade grave; contraindicado); teofilina.",
+  "intx": "Azatioprina e mercaptopurina (mielotoxicidade; uso concomitante não recomendado; se inevitável, reduzir a dose destas para 20% ou menos).",
   "int": [
    [
     "azatioprina, mercaptopurina",
@@ -532,13 +554,15 @@
     1
    ]
   ],
-  "pos": "80 mg 1×/dia; aumentar a 120 mg se ácido úrico >6 mg/dL após 2–4 semanas.",
+  "pos": "Gota: 80 mg 1×/dia; se urato >6 mg/dL (357 µmol/L) após 2–4 semanas, 120 mg 1×/dia.\nSíndrome de lise tumoral: 120 mg 1×/dia, iniciar 2 dias antes da quimioterapia e manter ≥7 dias (até 9, conforme a duração da quimioterapia).",
   "ir": "ClCr ≥30: sem ajuste; <30: dados limitados (precaução).",
-  "ih": "Ligeira: máx. 80 mg; moderada/grave: não estudado.",
+  "ih": "Ligeira (Child-Pugh A): 80 mg/dia; moderada: informação limitada; grave (Child-Pugh C): não estudado.",
   "ped": "Não recomendado.",
-  "gr": "Não recomendado.",
+  "gr": "Não deve ser utilizado (dados humanos muito limitados).",
   "tags": "hipouricemiante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Adenuric (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Não deve ser utilizado (excreção no leite em animais; risco para o lactente não excluído).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/adenuric-epar-product-information_pt.pdf"
  },
  {
   "id": "acido-alendronico",
@@ -549,7 +573,7 @@
   "apres": "comp. 70 mg (semanal); comp. 10 mg",
   "ind": "Osteoporose pós-menopáusica e masculina; osteoporose induzida por corticoides.",
   "ea": "Dispepsia, esofagite, úlcera esofágica; dor musculoesquelética; osteonecrose da mandíbula (rara); fraturas atípicas do fémur (uso prolongado); hipocalcemia.",
-  "ci": "Anomalias do esófago que atrasam o esvaziamento (estenose, acalasia); incapacidade de permanecer de pé ou sentado 30 min; hipocalcemia; ClCr <35.",
+  "ci": "Hipersensibilidade; anomalias do esófago que atrasam o esvaziamento (estenose, acalasia); incapacidade de permanecer de pé ou sentado durante 30 min; hipocalcemia. ClCr <35: não recomendado (ver IR).",
   "prec": "Tomar em jejum com copo cheio de água, 30 min antes de outros alimentos ou fármacos, mantendo-se de pé. Corrigir vitamina D e cálcio. Avaliação dentária antes. Reavaliar após 5 anos (pausa terapêutica).",
   "intx": "Cálcio, antiácidos, ferro e alimentos reduzem absorção; AINE (irritação GI).",
   "int": [
@@ -568,9 +592,11 @@
   "ir": "ClCr <35: não recomendado.",
   "ih": "Sem ajuste.",
   "ped": "Não recomendado.",
-  "gr": "Contraindicado.",
+  "gr": "Não deve ser utilizado na gravidez.",
   "tags": "bifosfonato",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Fosamax Semanal 70 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63955), de 20-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não deve ser utilizado durante a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63955/FT_63955.html"
  },
  {
   "id": "risedronato",
@@ -581,7 +607,7 @@
   "apres": "comp. 5 mg; 35 mg (semanal); 75 mg (2 dias/mês)",
   "ind": "Osteoporose pós-menopáusica e masculina; osteoporose induzida por corticoides; doença de Paget.",
   "ea": "Como alendronato (GI, musculoesquelético, osteonecrose da mandíbula, fraturas atípicas).",
-  "ci": "Hipocalcemia; ClCr <30; gravidez.",
+  "ci": "Hipersensibilidade; hipocalcemia; gravidez e amamentação; IR grave (ClCr <30).",
   "prec": "Como alendronato.",
   "intx": "Cálcio, ferro, antiácidos.",
   "int": [
@@ -597,7 +623,9 @@
   "ped": "Não recomendado.",
   "gr": "Contraindicado.",
   "tags": "bifosfonato",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Actonel Semanal 35 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 65167), de 04-11-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Contraindicado.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65167/FT_65167.html"
  },
  {
   "id": "acido-zoledronico",
@@ -606,9 +634,9 @@
   "cod": "9.6.2",
   "marcas": "Aclasta (osteoporose); Zometa (oncologia); genéricos",
   "apres": "sol. p/ perf. 5 mg/100 mL; 4 mg/5 mL",
-  "ind": "Osteoporose (5 mg anual); doença de Paget; prevenção de eventos ósseos em metástases ósseas e mieloma; hipercalcemia maligna (4 mg).",
+  "ind": "Aclasta (5 mg): osteoporose pós-menopáusica e em homens com risco elevado de fratura (incluindo fratura recente da anca); osteoporose associada a glucocorticoides sistémicos de longa duração; doença de Paget do osso.\nZometa (4 mg): prevenção de complicações ósseas em neoplasias avançadas com envolvimento ósseo (incl. mieloma); hipercalcemia induzida por tumores.",
   "ea": "Reação de fase aguda (febre, mialgias, sintomas gripais) nos primeiros 3 dias; hipocalcemia; lesão renal; osteonecrose da mandíbula; fibrilhação auricular; uveíte.",
-  "ci": "Hipocalcemia; ClCr <35 (Aclasta); gravidez.",
+  "ci": "Hipersensibilidade ao ácido zoledrónico ou a outros bifosfonatos; hipocalcemia e ClCr <35 (Aclasta); gravidez (Aclasta); amamentação.",
   "prec": "Hidratação antes. Corrigir vitamina D e cálcio. Paracetamol reduz reação de fase aguda. Perfusão ≥15 min.",
   "intx": "Aminoglicosídeos e diuréticos da ansa (hipocalcemia, nefrotoxicidade); outros nefrotóxicos.",
   "int": [
@@ -623,13 +651,15 @@
     2
    ]
   ],
-  "pos": "Osteoporose: 5 mg IV 1×/ano (≥15 min).\nHipercalcemia maligna: 4 mg IV em 15 min.\nMetástases ósseas: 4 mg cada 3–4 semanas (ajuste renal).",
-  "ir": "Osteoporose: ClCr <35 contraindicado. Oncologia: ClCr 50–60 3,5 mg; 40–49 3,3 mg; 30–39 3 mg; <30 não recomendado.",
+  "pos": "Osteoporose: 5 mg IV 1×/ano (perfusão ≥15 min); doente bem hidratado; cálcio e vitamina D adequados.\nDoença de Paget: 5 mg IV em perfusão única; cálcio elementar ≥500 mg 2×/dia nos 10 dias seguintes; retratamento possível após ≥1 ano.\nHipercalcemia maligna: 4 mg IV em dose única (≥15 min).\nPrevenção de complicações ósseas: 4 mg IV de 3 em 3 a 4 em 4 semanas; cálcio 500 mg e vitamina D 400 UI/dia por via oral.",
+  "ir": "Osteoporose/Paget (Aclasta): ClCr ≥35: sem ajuste; <35: contraindicado. Oncologia (Zometa): ClCr >60: 4 mg; 50–60: 3,5 mg; 40–49: 3,3 mg; 30–39: 3 mg; <30: não recomendado (prevenção de complicações ósseas).",
   "ih": "Sem ajuste.",
-  "ped": "Uso especializado.",
-  "gr": "Contraindicado.",
+  "ped": "Não deve ser utilizado <18 anos (sem recomendação posológica).",
+  "gr": "Contraindicado (Aclasta); não deve ser utilizado (Zometa). Evitar gravidez em mulheres com potencial para engravidar.",
   "tags": "bifosfonato",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Aclasta e RCM Zometa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Contraindicado.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aclasta-epar-product-information_pt.pdf"
  },
  {
   "id": "denosumab",
@@ -638,19 +668,21 @@
   "cod": "9.6.4",
   "marcas": "Prolia (60 mg); Xgeva (120 mg); biossimilares",
   "apres": "sol. inj. seringa pré-cheia 60 mg; 120 mg/1,7 mL",
-  "ind": "Osteoporose pós-menopáusica e masculina, incluindo induzida por corticoides (60 mg); prevenção de eventos ósseos em metástases e tumor de células gigantes (120 mg).",
+  "ind": "Prolia (60 mg): osteoporose pós-menopáusica e masculina com risco aumentado de fratura; perda óssea associada a ablação hormonal no cancro da próstata; perda óssea associada a corticoterapia sistémica prolongada.\nXgeva (120 mg): prevenção de acontecimentos ósseos em adultos com doenças malignas avançadas que envolvem o osso; tumor de células gigantes do osso irressecável (adultos e adolescentes com maturidade esquelética).",
   "ea": "Hipocalcemia (sobretudo IR grave), infeções cutâneas (celulite), dor musculoesquelética; osteonecrose da mandíbula; fraturas atípicas; fraturas vertebrais múltiplas por efeito rebound após suspensão.",
-  "ci": "Hipocalcemia.",
+  "ci": "Hipersensibilidade; hipocalcemia (Prolia; Xgeva: hipocalcemia grave não tratada); lesões não cicatrizadas de cirurgia dentária ou oral (Xgeva).",
   "prec": "Não interromper sem iniciar bifosfonato (rebound). Corrigir vitamina D e cálcio; vigiar cálcio na DRC avançada. Avaliação dentária.",
   "intx": "Sem interações farmacocinéticas relevantes.",
   "int": [],
-  "pos": "Osteoporose: 60 mg SC cada 6 meses (sem atrasos >4 semanas).\nOncologia: 120 mg SC cada 4 semanas.",
+  "pos": "Osteoporose (Prolia): 60 mg SC de 6 em 6 meses (sem atrasos >4 semanas: não consta do RCM; confirmar); suplementos de cálcio e vitamina D.\nOncologia (Xgeva): 120 mg SC de 4 em 4 semanas; tumor de células gigantes: doses adicionais de 120 mg nos dias 8 e 15 do 1.º mês; cálcio ≥500 mg e vitamina D 400 UI/dia, salvo hipercalcemia.",
   "ir": "Sem ajuste; risco de hipocalcemia grave se ClCr <30 ou diálise.",
   "ih": "Sem dados.",
   "ped": "Não recomendado (exceto tumor de células gigantes em adolescentes).",
-  "gr": "Contraindicado.",
+  "gr": "Não recomendado na gravidez nem em mulheres com potencial para engravidar sem contraceção; evitar gravidez durante e ≥5 meses após o tratamento (RCM: não é uma contraindicação).",
   "tags": "antirreabsortivo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Prolia e RCM Xgeva (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Desconhece-se se é excretado no leite; decidir entre suspender a amamentação ou o tratamento, ponderando benefício para o lactente e para a mulher.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prolia-epar-product-information_pt.pdf"
  },
  {
   "id": "colecalciferol",
@@ -661,7 +693,7 @@
   "apres": "sol. oral; cáps. 1000–25 000 UI; ampolas bebíveis; associações cálcio + vitamina D3",
   "ind": "Prevenção e tratamento da deficiência de vitamina D; adjuvante no tratamento da osteoporose.",
   "ea": "Raros nas doses habituais; hipercalcemia e hipercalciúria em sobredosagem (náuseas, poliúria, litíase, confusão).",
-  "ci": "Hipercalcemia; hipercalciúria grave; litíase cálcica; hipervitaminose D.",
+  "ci": "Hipersensibilidade; hipercalcemia ou hipercalciúria; hipervitaminose D; litíase renal (nefrolitíase, nefrocalcinose); IR grave.",
   "prec": "Sarcoidose e outras doenças granulomatosas (hipercalcemia). Doses únicas muito altas (≥300 000 UI) associadas a mais quedas e fraturas: preferir doses diárias, semanais ou mensais.",
   "intx": "Tiazidas (hipercalcemia); digoxina (arritmias com hipercalcemia); indutores (↑ necessidades).",
   "int": [
@@ -677,12 +709,14 @@
    ]
   ],
   "pos": "Prevenção: 800–2000 UI/dia.\nDeficiência (<20 ng/mL): 50 000 UI/semana durante 6–8 semanas (ou 6000 UI/dia), depois manutenção 1000–2000 UI/dia.",
-  "ir": "Na DRC avançada a ativação renal está comprometida (considerar calcitriol/alfacalcidol conforme PTH e fósforo).",
+  "ir": "IR ligeira a moderada: sem ajuste; grave: não utilizar (considerar calcitriol/alfacalcidol na DRC avançada, conforme PTH e fósforo; não consta do RCM; confirmar).",
   "ih": "Sem ajuste (calcifediol em doença hepática grave).",
-  "ped": "Lactentes: 400 UI/dia no 1.º ano.",
+  "ped": "Prevenção: 0–11 anos 400 UI/dia; 12–18 anos 600–800 UI/dia. Tratamento da deficiência: ajustar por 25(OH)D; máx. 1000 UI/dia (<1 ano), 2000 UI/dia (1–10 anos), 4000 UI/dia (>11 anos).",
   "gr": "400–2000 UI/dia; utilizável.",
   "tags": "vitamina-d",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Colecalciferol Normon 10.000 UI/mL gotas orais em solução (AEMPS/CIMA, Espanha, nreg 89368), de 20-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Pode ser utilizado se necessário; ter em conta a vitamina D que o lactente recebe do leite materno ao prescrever-lhe suplemento. Não substitui a suplementação do recém-nascido.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89368/FT_89368.html"
  },
  {
   "id": "calcitriol",
@@ -691,9 +725,9 @@
   "cod": "9.6.3",
   "marcas": "Rocaltrol; genéricos",
   "apres": "cáps. 0,25, 0,5 µg",
-  "ind": "Hiperparatiroidismo secundário na DRC; hipoparatiroidismo; raquitismo dependente da vitamina D.",
+  "ind": "Osteodistrofia renal na DRC (sobretudo em hemodiálise); hiperparatiroidismo secundário na DRC (não consta do RCM consultado; confirmar); hipoparatiroidismo pós-cirúrgico ou idiopático; pseudo-hipoparatiroidismo; raquitismo dependente da vitamina D e hipofosfatémico resistente; osteomalacia; pré-operatório do hiperparatiroidismo primário.",
   "ea": "Hipercalcemia, hipercalciúria, hiperfosfatemia; calcificações vasculares.",
-  "ci": "Hipercalcemia; intoxicação por vitamina D.",
+  "ci": "Hipersensibilidade; hipercalcemia; intoxicação por vitamina D.",
   "prec": "Cálcio e fósforo séricos semanais no início, depois mensais. Ajustar quelantes de fósforo.",
   "intx": "Tiazidas (hipercalcemia); digoxina; quelantes com magnésio (hipermagnesiemia na IR).",
   "int": [
@@ -708,13 +742,15 @@
     2
    ]
   ],
-  "pos": "0,25 µg/dia ou em dias alternados; ajustar a cada 2–4 semanas (0,5–1 µg/dia).",
+  "pos": "Osteodistrofia renal (dialisados): 0,25 µg/dia (ou em dias alternados se normocalcémico/hipocalcemia ligeira); aumentar 0,25 µg/dia a cada 2–4 semanas; manutenção habitual 0,5–1 µg/dia.\nHipoparatiroidismo e raquitismo: 0,25 µg/dia de manhã; aumentar a cada 2–4 semanas.\nCalcemia pelo menos 2×/semana na fase de ajuste e depois mensal; suspender se calcemia >1 mg/dL acima do normal.",
   "ir": "Indicação principal; titular por cálcio, fósforo e PTH.",
   "ih": "Sem ajuste.",
-  "ped": "Uso especializado.",
+  "ped": "Segurança e eficácia não estabelecidas; sem recomendação posológica (uso especializado).",
   "gr": "Usar só se necessário.",
   "tags": "vitamina-d",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Rocaltrol 0,25 µg cápsulas moles (AEMPS/CIMA, Espanha, nreg 55973), de 02-09-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "O calcitriol exógeno passa presumivelmente para o leite; vigiar a calcemia da mãe e do lactente.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55973/FT_55973.html"
  },
  {
   "id": "teriparatida",
@@ -723,9 +759,9 @@
   "cod": "9.6.4",
   "marcas": "Forsteo; Terrosa; Movymia",
   "apres": "caneta SC 20 µg/dose",
-  "ind": "Osteoporose grave com alto risco de fratura (pós-menopáusica, masculina, induzida por corticoides).",
+  "ind": "Adultos: osteoporose estabelecida em mulheres pós-menopáusicas e em homens com risco aumentado de fratura; osteoporose associada a glucocorticoide sistémico sustentado, em mulheres e homens com risco aumentado de fratura.",
   "ea": "Náuseas, cãibras, tonturas, hipotensão ortostática transitória, hipercalcemia transitória, artralgias.",
-  "ci": "Hipercalcemia; doença de Paget; elevação inexplicada da fosfatase alcalina; radioterapia esquelética prévia; metástases ósseas ou neoplasia óssea; IR grave; gravidez.",
+  "ci": "Hipersensibilidade; gravidez e aleitamento; hipercalcemia pré-existente; IR grave; doenças ósseas metabólicas que não a osteoporose primária ou induzida por glucocorticoides (incl. hiperparatiroidismo e doença de Paget); aumento inexplicado da fosfatase alcalina; radioterapia prévia do esqueleto; neoplasias ósseas ou metástases ósseas.",
   "prec": "Duração máxima de 24 meses (uma vez na vida). Seguir com antirreabsortivo.",
   "intx": "Digoxina (hipercalcemia transitória).",
   "int": [
@@ -735,12 +771,14 @@
     1
    ]
   ],
-  "pos": "20 µg SC 1×/dia, até 24 meses.",
+  "pos": "20 µg SC 1×/dia (coxa ou abdómen), até 24 meses (não repetir ao longo da vida); cálcio e vitamina D se a dieta for deficitária; seguir com outro tratamento da osteoporose.",
   "ir": "Contraindicada em IR grave; precaução em moderada.",
   "ih": "Precaução.",
   "ped": "Contraindicada (epífises abertas).",
   "gr": "Contraindicada.",
   "tags": "anabolico-osseo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Forsteo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Contraindicada.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forsteo-epar-product-information_pt.pdf"
  }
 ]
