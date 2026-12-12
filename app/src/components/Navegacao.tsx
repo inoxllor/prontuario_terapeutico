@@ -46,6 +46,17 @@ export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina
   const item = (ativo: boolean) => `flex-1 min-h-14 flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium no-underline ${ativo ? "text-acc" : "text-mut"}`;
   return (
     <nav ref={raiz} aria-label="Secções" className="md:hidden fixed inset-x-0 bottom-0 z-20 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] print:hidden" data-testid="nav-inferior">
+      <div className="flex">
+        {SECCOES.filter((s) => s.principal).map((s) => (
+          <a key={s.href} href={s.href} className={item(s.ativa(pagina))} aria-current={s.ativa(pagina) ? "page" : undefined}>
+            <span aria-hidden="true" className="text-lg leading-none">{s.icone}</span>{rotulo(s, interacoes)}
+          </a>
+        ))}
+        <button type="button" className={item(maisAtivo || aberto)} aria-expanded={aberto} aria-controls="menu-mais" onClick={() => setAberto((a) => !a)}>
+          <span aria-hidden="true" className="text-lg leading-none">⋯</span>Mais
+        </button>
+      </div>
+      {/* Depois do botão no DOM: Tab a partir de «Mais» entra no menu (fica visualmente por cima da barra). */}
       {aberto && (
         <ul id="menu-mais" className="absolute bottom-full right-2 mb-2 w-56 rounded-xl border border-line bg-bg shadow-lg py-1">
           {outras.map((s) => (
@@ -57,16 +68,6 @@ export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina
           ))}
         </ul>
       )}
-      <div className="flex">
-        {SECCOES.filter((s) => s.principal).map((s) => (
-          <a key={s.href} href={s.href} className={item(s.ativa(pagina))} aria-current={s.ativa(pagina) ? "page" : undefined}>
-            <span aria-hidden="true" className="text-lg leading-none">{s.icone}</span>{rotulo(s, interacoes)}
-          </a>
-        ))}
-        <button type="button" className={item(maisAtivo || aberto)} aria-expanded={aberto} aria-controls="menu-mais" onClick={() => setAberto((a) => !a)}>
-          <span aria-hidden="true" className="text-lg leading-none">⋯</span>Mais
-        </button>
-      </div>
     </nav>
   );
 }
