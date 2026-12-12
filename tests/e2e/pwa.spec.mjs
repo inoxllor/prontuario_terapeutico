@@ -47,7 +47,7 @@ test.describe("sem service worker", () => {
     await page.route("**/edicao/g05.json", (r) => r.abort());
     await page.goto("v1/");
     await expect(page.locator("#sync")).toHaveAttribute("data-estado", "incompleto");
-    await expect(page.locator("#synct")).toContainText("1 de 22 ficheiros de fichas não foram carregados");
+    await expect(page.locator("#synct")).toContainText("1 de 23 ficheiros de fichas não foram carregados");
     await expect(page.locator("#sync")).toHaveClass(/av/);
   });
 });

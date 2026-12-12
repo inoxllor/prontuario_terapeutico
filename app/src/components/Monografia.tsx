@@ -102,6 +102,11 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
     <article aria-labelledby={`${base}-titulo`}>
       <a href="#/" className="text-sm text-acc underline">← Voltar à lista</a>
       <p className="mt-3 text-sm text-mut"><b className="text-acc">{d.grupo}</b> {c.grupos[String(d.grupo)]}{sub && <> › {codigo && <b className="text-acc">{codigo}</b>} {sub}</>}</p>
+      {d.grupo === 22 && (
+        <p role="note" className="mt-3 rounded-lg border-l-4 border-current bg-aviso text-aviso-ink px-3 py-2 text-sm font-semibold" data-testid="aviso-sem-aim">
+          Sem AIM em Portugal/UE: não é um medicamento autorizado. Informação de investigação e toxicologia; doses só de protocolos de ensaio.
+        </p>
+      )}
       <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
       {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
       {d.apres && <p className="text-mut text-sm">{d.apres}</p>}

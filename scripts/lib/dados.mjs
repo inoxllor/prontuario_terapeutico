@@ -40,7 +40,7 @@ export function validarFicha(f, PT) {
   if (!f || typeof f !== "object" || Array.isArray(f)) return { erros: ["não é um objeto"], avisos };
   if (typeof f.id !== "string" || !ID_RE.test(f.id)) erros.push(`id inválido: ${JSON.stringify(f.id)}`);
   if (typeof f.dci !== "string" || !f.dci.trim()) erros.push("dci em falta");
-  if (!Number.isInteger(f.grupo) || f.grupo < 1 || f.grupo > 21) erros.push(`grupo inválido: ${JSON.stringify(f.grupo)}`);
+  if (!Number.isInteger(f.grupo) || f.grupo < 1 || f.grupo > 22) erros.push(`grupo inválido: ${JSON.stringify(f.grupo)}`);
   for (const k of CAMPOS_TEXTO) {
     if (!(k in f)) erros.push(`campo em falta: ${k}`);
     else if (typeof f[k] !== "string") erros.push(`campo ${k} não é texto`);

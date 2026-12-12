@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Novo grupo 22 **Em investigação: psicadélicos** (D23), fora da classificação do Prontuário, com 8 fichas não validadas: psilocibina, MDMA, LSD, ibogaína, ayahuasca/DMT, 5-MeO-DMT, mescalina e 2C-B/NBOMe (toxicologia). Cada ficha mostra o aviso "Sem AIM em Portugal/UE"; doses só de protocolos de ensaio; foco em intoxicação, QT e interações (IMAO, serotoninérgicos, lítio, CYP2D6). Fontes: ensaios publicados e reguladores, MAPS como complemento. Relatório em `docs/revisoes/2026-12-12-psicadelicos-lote1.md`. Total de fichas: 480.
+
 - Vigilância mensal da EMA (D22): workflow `ema-novidades.yml` abre um issue no dia 1 de cada mês com os medicamentos autorizados, pareceres positivos e retirados dos últimos 35 dias e se já têm ficha (`scripts/ema/novidades.py`). Também pode ser corrido à mão (Actions → Run workflow).
 
 - Ficha nova **vibegrom** (Obgemsa 75 mg, 7.4.2.2, bexiga hiperativa) a partir do RCM PT da EMA enviado pelo RG; não validada. ATC G04BD15.
