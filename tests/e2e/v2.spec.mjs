@@ -358,3 +358,27 @@ test("v2: comparador de medicamentos (4.3)", async ({ page }) => {
   await expect(page).toHaveURL(/ids=ibuprofeno,naproxeno$/);
   expect(erros).toEqual([]);
 });
+
+test("v2: aviso clínico visível, estado de validação na lista e navegação sem secções escondidas", async ({ page, isMobile }) => {
+  const erros = await abrir(page);
+  const aviso = page.getByTestId("aviso-clinico");
+  await expect(aviso).toBeVisible();
+  await expect(aviso).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas validadas pelo revisor`));
+  await expect(page.locator('a[data-id] [data-estado="validada"]').first()).toBeVisible();
+  await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_FICHAS);
+  if (isMobile) {
+    const barra = page.getByTestId("nav-inferior");
+    await expect(barra).toBeVisible();
+    for (const n of ["Consultar", "Interações", "Calculadoras", "Favoritos"]) await expect(barra.getByRole("link", { name: n })).toBeVisible();
+    await barra.getByRole("button", { name: "Mais" }).click();
+    await barra.getByRole("link", { name: "Dados" }).click();
+    await expect(page).toHaveURL(/#\/dados$/);
+    await expect(barra.getByRole("link", { name: "Dados" })).toHaveCount(0);
+    const largura = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    expect(largura).toBeLessThanOrEqual(0);
+  } else {
+    await expect(page.getByTestId("nav-inferior")).toBeHidden();
+    for (const n of ["Índices", "Comparar", "Adicionar", "Dados"]) await expect(page.locator("header").getByRole("link", { name: n })).toBeVisible();
+  }
+  expect(erros).toEqual([]);
+});

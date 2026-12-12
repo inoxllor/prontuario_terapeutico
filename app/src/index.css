@@ -51,3 +51,9 @@ body { @apply bg-bg text-ink font-sans antialiased; }
 .sev.s2 { background: var(--g1); }
 .sev.s1 { background: var(--soft); color: var(--mut); }
 .sev.ok { background: var(--g3); }
+
+/* Impressão: sem navegação; o aviso clínico fica sempre no papel. */
+@media print {
+  header nav, [data-testid="nav-inferior"], a[href="#conteudo"] { display: none !important; }
+  [data-testid="aviso-clinico"] { background: none !important; }
+}
