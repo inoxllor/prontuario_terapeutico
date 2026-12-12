@@ -18,6 +18,8 @@ import { Dados } from "./components/Dados";
 import { Favoritos } from "./components/Favoritos";
 import { Calculadoras } from "./components/Calculadoras";
 import { Comparador } from "./components/Comparador";
+import { NavegacaoInferior, NavegacaoTopo } from "./components/Navegacao";
+import { AvisoClinico } from "./components/AvisoClinico";
 
 const CHAVE_MISTURA = "prontuario-v2-interacoes";
 const lerMistura = (): string[] => { try { const v: unknown = JSON.parse(sessionStorage.getItem(CHAVE_MISTURA) || "[]"); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; } catch { return []; } };
@@ -59,7 +61,6 @@ export function App() {
   const ficha = rota.pagina === "ficha" ? porId.get(rota.id) : undefined;
   useEffect(() => { if (ficha && prefsProntas) setHistorico((h) => registarHistorico(h, ficha.id)); }, [ficha, prefsProntas]);
 
-  const separador = (ativo: boolean) => `min-h-11 shrink-0 flex items-center px-3 sm:px-4 rounded-t-lg font-medium no-underline text-sm sm:text-base ${ativo ? "bg-bg text-ink" : "text-white/80 hover:text-white"}`;
   const p = rota.pagina;
   const recarregarLocais = () => setVersaoLocais((n) => n + 1);
 
@@ -67,7 +68,7 @@ export function App() {
     <>
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-bg focus:p-2">Saltar para o conteúdo</a>
       <header className="bg-nav text-white">
-        <div className="max-w-6xl mx-auto px-4 pt-4 flex flex-wrap items-center gap-3">
+        <div className="max-w-6xl mx-auto px-4 py-3 md:pb-0 md:pt-4 flex flex-wrap items-center gap-3">
           <h1 className="text-2xl font-semibold mr-auto"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
           <label className="text-sm flex items-center gap-2"><span className="sr-only sm:not-sr-only">Tema</span>
             <select value={tema} onChange={(e) => setTema(e.target.value)} aria-label="Tema de cores" className="rounded-lg bg-nav border border-white/30 px-2 py-1 text-white">
@@ -77,20 +78,12 @@ export function App() {
             </select>
           </label>
           {pesquisa && <BarraPesquisa valor={consulta} mudar={(v) => { setConsulta(v); if (p !== "consultar") location.hash = "#/"; }} sugerir={(q) => pesquisa.sugerir(q)} abrir={(id) => { location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />}
-          <nav aria-label="Secções" className="w-full flex gap-1 mt-1 overflow-x-auto">
-            <a href="#/" className={separador(p === "consultar" || p === "ficha")} aria-current={p === "consultar" ? "page" : undefined}>Consultar</a>
-            <a href="#/indices/grupo" className={separador(p === "indices")} aria-current={p === "indices" ? "page" : undefined}>Índices</a>
-            <a href="#/interacoes" className={separador(p === "interacoes")} aria-current={p === "interacoes" ? "page" : undefined}>Interações{mistura.length ? ` (${mistura.length})` : ""}</a>
-            <a href="#/comparar" className={separador(p === "comparar")} aria-current={p === "comparar" ? "page" : undefined}>Comparar</a>
-            <a href="#/calculadoras" className={separador(p === "calculadoras")} aria-current={p === "calculadoras" ? "page" : undefined}>Calculadoras</a>
-            <a href="#/favoritos" className={separador(p === "favoritos")} aria-current={p === "favoritos" ? "page" : undefined}>Favoritos</a>
-            <a href="#/novo" className={separador(p === "novo" || p === "editar")} aria-current={p === "novo" ? "page" : undefined}>Adicionar</a>
-            <a href="#/dados" className={separador(p === "dados")} aria-current={p === "dados" ? "page" : undefined}>Dados</a>
-          </nav>
+          <NavegacaoTopo pagina={p} interacoes={mistura.length} />
         </div>
       </header>
+      <AvisoClinico fichas={fichas} />
       {carga && <div className="max-w-6xl mx-auto"><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
-      <main id="conteudo" className="max-w-6xl mx-auto px-4 py-6">
+      <main id="conteudo" className="max-w-6xl mx-auto px-4 py-6 pb-24 md:pb-6">
         {erro && <p role="alert" className="rounded-lg bg-aviso p-3">Não foi possível carregar os dados: {erro}</p>}
         {!carga && !erro && <p className="text-mut">A carregar as fichas…</p>}
         {carga && p === "consultar" && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
@@ -111,9 +104,10 @@ export function App() {
         {p === "calculadoras" && <Calculadoras ativa={rota.id} />}
         {carga && p === "dados" && <Dados fichas={fichas} aoImportar={recarregarLocais} />}
       </main>
-      <footer className="max-w-6xl mx-auto px-4 pb-10 text-xs text-mut">
-        Não é uma publicação oficial do Infarmed. Nenhuma ficha está validada contra o RCM em vigor: confirmar sempre no RCM antes de prescrever. <a href="v1/" className="underline">Versão anterior (v1)</a>
+      <footer className="max-w-6xl mx-auto px-4 pb-24 md:pb-10 text-xs text-mut">
+        Não é uma publicação oficial do Infarmed. <a href="v1/" className="underline">Versão anterior (v1)</a>
       </footer>
+      <NavegacaoInferior pagina={p} interacoes={mistura.length} />
     </>
   );
 }

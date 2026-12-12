@@ -1,0 +1,72 @@
+import { useEffect, useRef, useState } from "react";
+import type { Rota } from "../hooks/useRota";
+
+interface Seccao { href: string; nome: string; icone: string; ativa: (p: Rota["pagina"]) => boolean; principal: boolean }
+
+const SECCOES: Seccao[] = [
+  { href: "#/", nome: "Consultar", icone: "⌕", ativa: (p) => p === "consultar" || p === "ficha", principal: true },
+  { href: "#/indices/grupo", nome: "Índices", icone: "☰", ativa: (p) => p === "indices", principal: false },
+  { href: "#/interacoes", nome: "Interações", icone: "⇄", ativa: (p) => p === "interacoes", principal: true },
+  { href: "#/comparar", nome: "Comparar", icone: "▥", ativa: (p) => p === "comparar", principal: false },
+  { href: "#/calculadoras", nome: "Calculadoras", icone: "∑", ativa: (p) => p === "calculadoras", principal: true },
+  { href: "#/favoritos", nome: "Favoritos", icone: "★", ativa: (p) => p === "favoritos", principal: true },
+  { href: "#/novo", nome: "Adicionar", icone: "+", ativa: (p) => p === "novo" || p === "editar", principal: false },
+  { href: "#/dados", nome: "Dados", icone: "⇩", ativa: (p) => p === "dados", principal: false },
+];
+
+const rotulo = (s: Seccao, interacoes: number) => (s.href === "#/interacoes" && interacoes ? `${s.nome} (${interacoes})` : s.nome);
+
+/** Separadores no PC (≥ 768 px). No telemóvel ficam escondidos e a navegação passa para a barra inferior. */
+export function NavegacaoTopo({ pagina, interacoes }: { pagina: Rota["pagina"]; interacoes: number }) {
+  const estilo = (ativo: boolean) => `min-h-11 shrink-0 flex items-center px-3 rounded-t-lg text-sm font-medium no-underline ${ativo ? "bg-bg text-ink" : "text-white/75 hover:text-white"}`;
+  return (
+    <nav aria-label="Secções" className="hidden md:flex w-full gap-1 mt-1">
+      {SECCOES.map((s) => (
+        <a key={s.href} href={s.href} className={estilo(s.ativa(pagina))} aria-current={s.ativa(pagina) ? "page" : undefined}>{rotulo(s, interacoes)}</a>
+      ))}
+    </nav>
+  );
+}
+
+/** Barra fixa em baixo no telemóvel: quatro secções principais e "Mais" para as restantes. */
+export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina"]; interacoes: number }) {
+  const [aberto, setAberto] = useState(false);
+  const raiz = useRef<HTMLElement>(null);
+  useEffect(() => setAberto(false), [pagina]);
+  useEffect(() => {
+    if (!aberto) return;
+    const fora = (e: PointerEvent) => { if (!raiz.current?.contains(e.target as Node)) setAberto(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setAberto(false); };
+    addEventListener("pointerdown", fora);
+    addEventListener("keydown", esc);
+    return () => { removeEventListener("pointerdown", fora); removeEventListener("keydown", esc); };
+  }, [aberto]);
+  const outras = SECCOES.filter((s) => !s.principal);
+  const maisAtivo = outras.some((s) => s.ativa(pagina));
+  const item = (ativo: boolean) => `flex-1 min-h-14 flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium no-underline ${ativo ? "text-acc" : "text-mut"}`;
+  return (
+    <nav ref={raiz} aria-label="Secções" className="md:hidden fixed inset-x-0 bottom-0 z-20 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] print:hidden" data-testid="nav-inferior">
+      {aberto && (
+        <ul id="menu-mais" className="absolute bottom-full right-2 mb-2 w-56 rounded-xl border border-line bg-bg shadow-lg py-1">
+          {outras.map((s) => (
+            <li key={s.href}>
+              <a href={s.href} className={`min-h-12 flex items-center gap-3 px-4 no-underline ${s.ativa(pagina) ? "text-acc font-semibold" : "text-ink"}`} aria-current={s.ativa(pagina) ? "page" : undefined}>
+                <span aria-hidden="true" className="w-5 text-center">{s.icone}</span>{s.nome}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <div className="flex">
+        {SECCOES.filter((s) => s.principal).map((s) => (
+          <a key={s.href} href={s.href} className={item(s.ativa(pagina))} aria-current={s.ativa(pagina) ? "page" : undefined}>
+            <span aria-hidden="true" className="text-lg leading-none">{s.icone}</span>{rotulo(s, interacoes)}
+          </a>
+        ))}
+        <button type="button" className={item(maisAtivo || aberto)} aria-expanded={aberto} aria-controls="menu-mais" onClick={() => setAberto((a) => !a)}>
+          <span aria-hidden="true" className="text-lg leading-none">⋯</span>Mais
+        </button>
+      </div>
+    </nav>
+  );
+}
