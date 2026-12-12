@@ -1,0 +1,35 @@
+name: Novidades da EMA (mensal)
+
+# Uma vez por mês descarrega o ficheiro público da EMA com os medicamentos de autorização centralizada
+# e abre (ou atualiza) um issue com os autorizados, pareceres positivos e retirados nos últimos 35 dias,
+# indicando se a substância já tem ficha. Não altera fichas nem código: o RG escolhe no issue.
+on:
+  schedule:
+    - cron: "0 7 1 * *"   # dia 1 de cada mês, 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  novidades:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl==3.1.5
+      - name: Descarregar o ficheiro da EMA
+        run: curl -fsSL --retry 3 -A "prontuario-terapeutico-ci" -o ema.xlsx "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      - name: Gerar o relatório
+        run: python3 scripts/ema/novidades.py ema.xlsx --dias 35 > novidades.md
+      - name: Abrir ou atualizar o issue do mês
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          titulo="Novidades da EMA — $(date -u +%Y-%m)"
+          n=$(gh issue list --state all --search "\"$titulo\" in:title" --json number,title --jq ".[] | select(.title == \"$titulo\") | .number" | head -1)
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file novidades.md; else gh issue create --title "$titulo" --body-file novidades.md; fi

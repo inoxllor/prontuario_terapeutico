@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Vigilância mensal da EMA (D22): workflow `ema-novidades.yml` abre um issue no dia 1 de cada mês com os medicamentos autorizados, pareceres positivos e retirados dos últimos 35 dias e se já têm ficha (`scripts/ema/novidades.py`). Também pode ser corrido à mão (Actions → Run workflow).
+
 - Ficha nova **vibegrom** (Obgemsa 75 mg, 7.4.2.2, bexiga hiperativa) a partir do RCM PT da EMA enviado pelo RG; não validada. ATC G04BD15.
 
 - Novo grupo 21 **Plantas medicinais** (D21), fora da classificação do Prontuário, com as 3 primeiras fichas a partir das monografias da UE do HMPC/EMA: hipericão, valeriana e ginkgo (não validadas). O hipericão entra no verificador como indutor enzimático (contraindicações da monografia) e serotoninérgico; o ginkgo com anticoagulantes, antiagregantes, dabigatrano, nifedipina e efavirenz. ATC da OMS em `atc.json`. Relatório em `docs/revisoes/2026-12-12-plantas-lote1.md`.
