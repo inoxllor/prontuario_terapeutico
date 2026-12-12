@@ -40,7 +40,7 @@ test("v2: pesquisa e abre monografia com separadores e estado de validação", a
 });
 
 test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
-  await abrir(page, { rota: "#/ficha/metformina" });
+  await abrir(page, { rota: "#/ficha/clemastina" });
   await page.getByRole("tab", { name: "Gravidez e aleitamento" }).click();
   await expect(page.getByRole("tabpanel").locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
 });
