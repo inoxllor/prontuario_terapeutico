@@ -180,6 +180,46 @@
   "revisor": "RG"
  },
  {
+  "id": "terbutalina",
+  "dci": "Terbutalina",
+  "grupo": 5,
+  "cod": "5.1.1",
+  "marcas": "Bricanyl Turbohaler (confirmar no Infomed)",
+  "apres": "pó para inalação 500 µg/inalação (Turbohaler) (confirmar apresentações em Portugal)",
+  "ind": "Asma brônquica; bronquite crónica, enfisema e outras doenças respiratórias com broncoconstrição.",
+  "ea": "Tremor, cefaleias (muito frequentes); hipocaliemia, taquicardia, palpitações, cãibras musculares (frequentes); frequência desconhecida: agitação, hiperatividade, inquietação, perturbações do sono, arritmias (fibrilhação auricular, taquicardia supraventricular, extrassístoles), isquemia miocárdica, broncospasmo paradoxal, náuseas, urticária e exantema. Os efeitos tendem a desaparecer em 1–2 semanas.",
+  "ci": "Hipersensibilidade à terbutalina ou aos excipientes.",
+  "prec": "Usar em SOS, de preferência a uma pauta regular; manter o anti-inflamatório de base. Uso excessivo de agonistas beta de curta ação mascara o agravamento da asma e ↑ o risco de exacerbações graves e morte: reavaliar se usar mais de 2×/semana ou se a dose deixar de ser eficaz. Precaução na tirotoxicose e na doença cardíaca grave (isquemia, arritmia, insuficiência cardíaca grave): procurar o médico se dor torácica. Diabetes: risco de hiperglicemia ao iniciar. Hipocaliemia potencialmente grave, sobretudo na asma grave.",
+  "intx": "Betabloqueantes (incluindo colírios), sobretudo não seletivos: inibem o efeito. Halotano: evitar (↑ arritmias); outros anestésicos halogenados com precaução. Diuréticos, metilxantinas e corticosteroides: ↑ risco de hipocaliemia.",
+  "int": [
+   [
+    "betabloqueante",
+    "↓ efeito broncodilatador (sobretudo não seletivos)",
+    2
+   ],
+   [
+    "diuretico",
+    "↑ risco de hipocaliemia",
+    1
+   ],
+   [
+    "teofilina",
+    "↑ risco de hipocaliemia",
+    1
+   ]
+  ],
+  "pos": "Adultos e >12 anos: 500 µg (1 inalação) quando necessário; casos graves até 1500 µg (3 inalações) numa toma; máx. 6000 µg (12 inalações)/24 h.",
+  "ir": "Sem indicação específica no RCM.",
+  "ih": "Sem indicação específica no RCM.",
+  "ped": "3–12 anos: 500 µg quando necessário; casos graves até 1000 µg; máx. 4000 µg/24 h. Confirmar que a criança consegue usar o inalador.",
+  "gr": "Sem efeitos teratogénicos observados; precaução no 1.º trimestre. Hipoglicemia transitória em prematuros de mães tratadas com agonistas beta-2.",
+  "al": "Passa para o leite; efeito no lactente improvável com doses terapêuticas.",
+  "tags": "agonista-beta2",
+  "vias": "inalatória",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58859/FT_58859.html",
+  "fonte": "Ficha técnica Terbasmin Turbuhaler 500 µg (AEMPS/CIMA, Espanha, nreg 58859), de 29-10-2024, consultada em 12-12-2026. Confirmar no RCM português."
+ },
+ {
   "id": "budesonida-inalada",
   "dci": "Budesonida (inalada)",
   "grupo": 5,

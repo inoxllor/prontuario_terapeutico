@@ -1416,6 +1416,71 @@
   "revisor": "RG"
  },
  {
+  "id": "aprepitant",
+  "dci": "Aprepitant",
+  "grupo": 2,
+  "cod": "2.7",
+  "marcas": "Emend e genéricos (confirmar no Infomed)",
+  "apres": "cápsulas 80 mg e 125 mg (confirmar apresentações em Portugal)",
+  "ind": "Prevenção de náuseas e vómitos associados a quimioterapia moderada e altamente emetogénica em adultos e adolescentes ≥12 anos, como parte de terapêutica combinada.",
+  "ea": "Mais frequentes com aprepitant do que com o esquema padrão: soluços, ↑ ALT, dispepsia, obstipação, cefaleias, ↓ apetite (quimioterapia altamente emetogénica); fadiga (moderadamente emetogénica).",
+  "ci": "Hipersensibilidade ao aprepitant ou aos excipientes. Coadministração com pimozida, terfenadina, astemizol ou cisaprida.",
+  "prec": "IH moderada (dados limitados) e grave (sem dados): precaução. Precaução com substratos orais do CYP3A4 de margem estreita (ciclosporina, tacrolímus, sirolímus, everolímus, alfentanilo, alcaloides da cravagem, fentanilo, quinidina); especial prudência com irinotecano. Varfarina: vigiar INR durante e até 14 dias após cada ciclo. Contraceção hormonal menos eficaz: usar método não hormonal durante e até 2 meses após a última dose. Contém sacarose.",
+  "intx": "Substrato, inibidor moderado e indutor do CYP3A4; indutor do CYP2C9. Durante o tratamento pode ↑ até cerca de 3× a exposição a substratos orais do CYP3A4 (pimozida, terfenadina, astemizol, cisaprida contraindicados). Dexametasona oral: reduzir a dose cerca de 50%. Após o tratamento, indução transitória do CYP2C9, CYP3A4 e glucuronidação: ↓ efeito da varfarina (vigiar INR 14 dias) e dos contracetivos hormonais (até 28 dias). Indutores fortes (rifampicina, fenitoína, carbamazepina, fenobarbital) e hipericão: ↓ aprepitant, evitar. Inibidores do CYP3A4 (ex. cetoconazol) ↑ aprepitant. Sem interação com digoxina (gp-P).",
+  "int": [
+   [
+    "dexametasona",
+    "↑ exposição à dexametasona: reduzir a dose oral cerca de 50%",
+    2
+   ],
+   [
+    "varfarina",
+    "↓ INR após o ciclo: vigiar INR até 14 dias",
+    2
+   ],
+   [
+    "progestativo",
+    "↓ eficácia contracetiva: método não hormonal até 2 meses",
+    2
+   ],
+   [
+    "indutor-forte",
+    "↓ aprepitant: evitar",
+    2
+   ],
+   [
+    "cyp3a4-forte",
+    "↑ aprepitant",
+    1
+   ],
+   [
+    "calcineurina",
+    "↑ exposição à ciclosporina/tacrolímus (substratos CYP3A4 de margem estreita): precaução",
+    2
+   ],
+   [
+    "fentanilo",
+    "↑ exposição: precaução",
+    2
+   ],
+   [
+    "irinotecano",
+    "↑ toxicidade: especial prudência",
+    2
+   ]
+  ],
+  "pos": "Quimioterapia altamente emetogénica: aprepitant 125 mg PO 1 h antes da quimioterapia no dia 1 e 80 mg de manhã nos dias 2 e 3; dexametasona 12 mg PO no dia 1 e 8 mg nos dias 2–4; antagonista 5-HT3 no dia 1.\nQuimioterapia moderadamente emetogénica: aprepitant 125 mg PO no dia 1 e 80 mg nos dias 2 e 3; dexametasona 12 mg PO no dia 1; antagonista 5-HT3 no dia 1.",
+  "ir": "Sem ajuste (incluindo hemodiálise).",
+  "ih": "IH ligeira: sem ajuste; moderada (dados limitados) e grave (sem dados): precaução.",
+  "ped": "12–17 anos: 125 mg PO no dia 1 e 80 mg nos dias 2 e 3, com antagonista 5-HT3; se corticosteroide, 50% da dose habitual. <12 anos: cápsulas não estudadas (existe pó para suspensão oral a partir dos 6 meses).",
+  "gr": "Sem dados clínicos; toxicidade reprodutiva não totalmente caracterizada. Não usar na gravidez exceto se claramente necessário.",
+  "al": "Excretado no leite no animal; desconhece-se no humano. Amamentação não recomendada durante o tratamento.",
+  "tags": "antiemetico",
+  "vias": "PO",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/84781/FT_84781.html",
+  "fonte": "Ficha técnica Aprepitant Sandoz 125 mg/80 mg (AEMPS/CIMA, Espanha, nreg 84781), de 13-08-2026, consultada em 12-12-2026. Confirmar no RCM português."
+ },
+ {
   "id": "metilfenidato",
   "dci": "Metilfenidato",
   "grupo": 2,
@@ -1661,6 +1726,41 @@
   "vias": "PO",
   "validada": "2026-12-12",
   "revisor": "RG"
+ },
+ {
+  "id": "clorazepato-dipotassico",
+  "dci": "Clorazepato dipotássico",
+  "grupo": 2,
+  "cod": "2.9.1",
+  "marcas": "Tranxene (confirmar no Infomed)",
+  "apres": "cápsulas 5, 10 e 15 mg (confirmar apresentações em Portugal)",
+  "ind": "Manifestações de ansiedade de intensidade não psiquiátrica: estados de ansiedade isolados ou associados a doença orgânica, com ou sem insónia; estados depressivos com componente ansioso; perturbações do comportamento devidas à ansiedade; perturbações do sono (insónia, ansiedade noturna); ansiedade do idoso e do doente grave, da menopausa, pré-operatória; síndrome pós-traumático.",
+  "ea": "Sonolência (muito frequente, sobretudo em idosos); tonturas (frequentes); hipotonia muscular, reações de hipersensibilidade, reações paradoxais (irritabilidade, agitação, confusão; sobretudo crianças e idosos) (pouco frequentes); frequência desconhecida: amnésia anterógrada, bradifrenia, agressividade, alucinações, diplopia, ansiedade de ressalto, dependência física e síndrome de abstinência.",
+  "ci": "Hipersensibilidade ao clorazepato, aos excipientes ou a benzodiazepinas; miastenia gravis; insuficiência respiratória descompensada ou grave; síndrome de apneia do sono; insuficiência hepática grave; cápsulas de 5 mg em crianças <30 meses; cápsulas de 10 e 15 mg em crianças.",
+  "prec": "Tolerância e dependência física e psíquica (↑ com dose, duração, antecedentes de abuso de álcool ou drogas e associação a outros psicotrópicos). Suspensão brusca: síndrome de abstinência (cefaleias, mialgias, ansiedade, agitação, confusão, insónia; casos graves com alucinações e convulsões) e insónia/ansiedade de ressalto: reduzir de forma gradual. Duração máxima: 8–12 semanas na ansiedade, até 4 semanas na insónia, incluindo a retirada. Amnésia anterógrada e reações paradoxais. Idosos, IR e IH: reduzir a dose.",
+  "intx": "Álcool: potencia a sedação, evitar. Outros depressores do SNC (antipsicóticos, hipnóticos, ansiolíticos, antidepressivos, analgésicos opioides, antiepiléticos, anestésicos, anti-histamínicos H1 sedativos, barbitúricos, clonidina e afins): ↑ depressão do SNC. Opioides: ↑ sedação, depressão respiratória, coma e morte; limitar dose e duração. Associação a outras benzodiazepinas ↑ risco de síndrome de abstinência. Sinergia com relaxantes musculares (curarizantes).",
+  "int": [
+   [
+    "opioide",
+    "↑ sedação, depressão respiratória, coma e morte: limitar dose e duração",
+    3
+   ],
+   [
+    "sedativo",
+    "↑ depressão do SNC",
+    2
+   ]
+  ],
+  "pos": "Ansiedade: 5–30 mg/dia PO, em doses fracionadas ou numa toma ao deitar; iniciar com a dose mais baixa; duração total ≤8–12 semanas incluindo a retirada.\nInsónia: dose mais baixa eficaz, de alguns dias a 2 semanas (máx. 4 semanas incluindo a retirada).\nIdosos: reduzir a dose (por exemplo metade da dose média).",
+  "ir": "Reduzir a dose (por exemplo metade da dose média).",
+  "ih": "Reduzir a dose; IH grave: contraindicado.",
+  "ped": "Só em casos excecionais: cerca de 0,5 mg/kg/dia em várias tomas (cápsulas de 5 mg); cápsulas de 5 mg contraindicadas <30 meses e de 10 e 15 mg em crianças.",
+  "gr": "Dados limitados; sem evidência de malformações com benzodiazepinas no 1.º trimestre (alguns estudos com fenda labial/palatina). Não recomendado na gravidez nem em mulheres férteis sem contraceção. 3.º trimestre ou parto em dose alta: síndrome do lactente hipotónico e abstinência neonatal; vigiar o recém-nascido.",
+  "al": "Benzodiazepinas passam para o leite: contraindicado durante a amamentação.",
+  "tags": "benzodiazepina, sedativo",
+  "vias": "PO",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/48986/FT_48986.html",
+  "fonte": "Ficha técnica Tranxilium 5, 10 e 15 mg (AEMPS/CIMA, Espanha, nreg 48986), de 03-07-2023, consultada em 12-12-2026. Confirmar no RCM português."
  },
  {
   "id": "quetiapina",
@@ -1938,6 +2038,106 @@
   "vias": "PO, IV, IM",
   "validada": "2026-12-12",
   "revisor": "RG"
+ },
+ {
+  "id": "cloropromazina",
+  "dci": "Cloropromazina",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Largactil (confirmar no Infomed)",
+  "apres": "comprimidos 25 mg e 100 mg; solução oral em gotas (1 gota = 1 mg) (confirmar apresentações em Portugal)",
+  "ind": "Agitação psicomotora (psicoses agudas, crises maníacas, episódios delirantes, síndromes confusionais, situações psicogeriátricas); psicoses (esquizofrenia, síndromes delirantes crónicos); curas de sono.",
+  "ea": "Sedação e sonolência, discinesias e discinesia tardia, acatisia, síndrome extrapiramidal, aumento de peso, hipotensão ortostática, boca seca, obstipação (muito frequentes); hiperprolactinemia, amenorreia, intolerância à glicose, ansiedade, hipertonia, convulsões, prolongamento do QT (frequentes); frequência desconhecida: leucopenia, agranulocitose, trombocitopenia, síndrome maligna dos neurolépticos, distonias agudas, arritmias ventriculares e torsade de pointes, morte súbita, TEV, íleo paralítico, colite isquémica e necrose intestinal, lesão hepática e icterícia colestática, hiperglicemia, hiponatremia/SIADH, galactorreia, ginecomastia, lúpus, depósitos pigmentares oculares.",
+  "ci": "Hipersensibilidade à cloropromazina, a fenotiazinas ou aos excipientes; crianças <1 ano; coma barbitúrico ou etílico; risco de glaucoma de ângulo fechado; risco de retenção urinária por doença uretroprostática; agonistas dopaminérgicos não antiparkinsónicos (cabergolina, quinagolida); antecedentes de agranulocitose; amamentação; alergia ou intolerância ao glúten; citalopram, escitalopram.",
+  "prec": "Hemograma se febre, odinofagia ou infeção (suspender se granulocitopenia); controlo oftalmológico e hematológico em tratamentos prolongados. Síndrome maligna dos neurolépticos (suspender se hipertermia inexplicada). Prolongamento do QT e torsade de pointes, sobretudo com bradicardia, hipocaliemia ou QT longo. ↑ risco de AVC em idosos com demência. TEV: precaução se fatores de risco. Epileptogénico. Idosos: mais hipotensão ortostática, sedação e efeitos extrapiramidais. Obstipação crónica (risco de íleo).",
+  "intx": "Contraindicados: agonistas dopaminérgicos não antiparkinsónicos (cabergolina, quinagolida), citalopram e escitalopram. Não recomendados: antiparkinsónicos dopaminérgicos (levodopa, amantadina, bromocriptina, ropinirol…) por antagonismo recíproco; tratar o síndrome extrapiramidal com anticolinérgico. Fármacos que prolongam o QT: ↑ risco de arritmias.",
+  "int": [
+   [
+    "citalopram",
+    "prolongamento do QT: associação contraindicada",
+    3
+   ],
+   [
+    "escitalopram",
+    "prolongamento do QT: associação contraindicada",
+    3
+   ],
+   [
+    "levodopa",
+    "antagonismo recíproco: não recomendado",
+    2
+   ],
+   [
+    "qt",
+    "↑ risco de arritmia ventricular (torsade de pointes)",
+    3
+   ],
+   [
+    "sedativo",
+    "↑ depressão do SNC",
+    2
+   ]
+  ],
+  "pos": "Adultos: iniciar 25–50 mg/dia PO e aumentar até 75–150 mg/dia em 3 tomas; não exceder 300 mg/dia salvo casos particulares.\nIdosos (≥65 anos): iniciar com cerca de metade da dose do adulto e aumentar gradualmente.",
+  "ir": "Sem indicação específica no RCM.",
+  "ih": "Sem ajuste específico; risco de lesão hepática e icterícia colestática (precaução).",
+  "ped": "Contraindicado <1 ano. 1–5 anos: 1 mg/kg/dia; >5 anos: 1/3 a metade da dose do adulto, segundo o peso.",
+  "gr": "Toxicidade reprodutiva no animal; não se pode excluir risco de malformações nem de perturbações do neurodesenvolvimento. Não recomendado na gravidez nem em mulheres férteis sem contraceção, salvo benefício superior ao risco. Exposição no 3.º trimestre: alterações respiratórias, bradicardia, hipotonia, sintomas extrapiramidais ou de abstinência e sinais atropínicos no recém-nascido.",
+  "al": "Contraindicado durante a amamentação.",
+  "tags": "antipsicotico, qt, sedativo, anticolinergico",
+  "vias": "PO",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/42934/FT_42934.html",
+  "fonte": "Ficha técnica Largactil 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 42934), de 03-07-2023, consultada em 12-12-2026. Confirmar no RCM português."
+ },
+ {
+  "id": "amissulprida",
+  "dci": "Amissulprida",
+  "grupo": 2,
+  "cod": "2.9.2",
+  "marcas": "Solian e genéricos (confirmar no Infomed)",
+  "apres": "comprimidos 50, 100, 200 e 400 mg (confirmar apresentações em Portugal)",
+  "ind": "Esquizofrenia.",
+  "ea": "Sintomas extrapiramidais (tremor, rigidez, hipocinesia, hipersalivação, acatisia, discinesia) (muito frequentes); distonia aguda, sonolência, hiperprolactinemia (galactorreia, amenorreia, ginecomastia, mastalgia, disfunção erétil), hipotensão (frequentes); discinesia tardia, bradicardia, leucopenia, neutropenia, hiperglicemia, hipertrigliceridemia, hipercolesterolemia, reações alérgicas (pouco frequentes); raros: agranulocitose, prolactinoma, prolongamento do QT e arritmias ventriculares (torsade de pointes), morte súbita, TEV.",
+  "ci": "Hipersensibilidade à amissulprida ou aos excipientes; tumores dependentes da prolactina (prolactinoma, cancro da mama); feocromocitoma; crianças até à puberdade; levodopa.",
+  "prec": "Síndrome maligna dos neurolépticos e rabdomiólise: suspender se hipertermia inexplicada. Doença de Parkinson: só se o neuroléptico for inevitável. Prolongamento do QT: precaução na doença cardiovascular ou QT longo familiar; evitar outros neurolépticos. ↑ risco de AVC em idosos com demência. Idosos: hipotensão e sedação; ajustar à função renal.",
+  "intx": "Contraindicada: levodopa (antagonismo recíproco); opõe-se aos agonistas dopaminérgicos (bromocriptina, ropinirol). Não recomendado: álcool. Ter em conta: depressores do SNC, anti-hipertensores, clozapina (↑ amissulprida), fármacos que prolongam o QT (antiarrítmicos IA e III, alguns anti-histamínicos, outros antipsicóticos, mefloquina), lítio (sintomas extrapiramidais), sucralfato e antiácidos com magnésio ou alumínio (↓ amissulprida).",
+  "int": [
+   [
+    "levodopa",
+    "antagonismo recíproco: associação contraindicada",
+    3
+   ],
+   [
+    "qt",
+    "↑ risco de arritmia ventricular",
+    3
+   ],
+   [
+    "sedativo",
+    "↑ depressão do SNC",
+    2
+   ],
+   [
+    "litio",
+    "↑ sintomas extrapiramidais",
+    2
+   ],
+   [
+    "clozapina",
+    "↑ concentração de amissulprida",
+    1
+   ]
+  ],
+  "pos": "Esquizofrenia: 400–800 mg/dia PO; em casos selecionados até 1200 mg/dia (não exceder); 1×/dia, ou 2×/dia acima de 400 mg; manutenção com a dose mínima eficaz.",
+  "ir": "ClCr 30–60: metade da dose; 10–29: um terço da dose; <10: sem experiência, vigilância especial.",
+  "ih": "Sem ajuste (metabolismo escasso).",
+  "ped": "Contraindicada até à puberdade; não recomendada da puberdade aos 18 anos (dados limitados).",
+  "gr": "Dados insuficientes; atravessa a placenta; toxicidade reprodutiva no animal. Não recomendada na gravidez nem em mulheres férteis sem contraceção eficaz, salvo benefício superior ao risco. Exposição no 3.º trimestre: sintomas extrapiramidais e de abstinência no recém-nascido.",
+  "al": "Passa para o leite em quantidade relevante (>10% da dose materna ajustada ao peso em alguns casos): decidir entre interromper a amamentação ou o tratamento.",
+  "tags": "antipsicotico, qt",
+  "vias": "PO",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/69796/FT_69796.html",
+  "fonte": "Ficha técnica Amisulprida Normon 100 mg (AEMPS/CIMA, Espanha, nreg 69796), de 10-02-2025, consultada em 12-12-2026. Confirmar no RCM português."
  },
  {
   "id": "amitriptilina",

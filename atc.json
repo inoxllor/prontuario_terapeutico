@@ -415,6 +415,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "amissulprida": {
+   "codigos": [
+    "N05AL05"
+   ],
+   "nomes": [
+    "amisulpride"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "amitriptilina": {
    "codigos": [
     "N06AA09"
@@ -507,6 +517,16 @@
     }
    ],
    "concordaEma": true
+  },
+  "aprepitant": {
+   "codigos": [
+    "A04AD12"
+   ],
+   "nomes": [
+    "aprepitant"
+   ],
+   "ema": [],
+   "concordaEma": null
   },
   "aripiprazol": {
    "codigos": [
@@ -1435,6 +1455,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "clorazepato-dipotassico": {
+   "codigos": [
+    "N05BA05"
+   ],
+   "nomes": [
+    "potassium clorazepate"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "cloreto-de-potassio-iv": {
    "codigos": [
     "B05XA01"
@@ -1478,6 +1508,16 @@
    "ema": [],
    "concordaEma": null,
    "nota": "D08AC02 = antisséptico cutâneo; A01AB03 = colutório."
+  },
+  "cloropromazina": {
+   "codigos": [
+    "N05AA01"
+   ],
+   "nomes": [
+    "chlorpromazine"
+   ],
+   "ema": [],
+   "concordaEma": null
   },
   "clorotalidona": {
    "codigos": [
@@ -5695,6 +5735,16 @@
    "ema": [],
    "concordaEma": null,
    "nota": "D01BA02 = uso sistémico (comprimidos); D01AE15 = uso tópico (creme)."
+  },
+  "terbutalina": {
+   "codigos": [
+    "R03AC03"
+   ],
+   "nomes": [
+    "terbutaline"
+   ],
+   "ema": [],
+   "concordaEma": null
   },
   "teriparatida": {
    "codigos": [
