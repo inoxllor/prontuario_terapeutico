@@ -113,7 +113,6 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
       {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
       {d.apres && <p className="text-mut text-sm">{d.apres}</p>}
-      {atc?.fichas[d.id]?.codigos.length ? <p className="text-sm mt-1"><span className="font-semibold">ATC</span> <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span> <span className="text-mut">(não validado; fonte em «Fonte e histórico»)</span></p> : null}
       <div className="flex gap-2 mt-3 overflow-x-auto md:flex-wrap -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
@@ -123,13 +122,16 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
         {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
       </div>
-      <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="estado-validacao">
-        {d.origem === "base" && validadaEm(d) ? <>Estado: <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)} contra o RCM indicado na fonte. Confirmar no RCM em vigor antes de prescrever.</>
-          : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.</>
-          : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada. Confirmar no RCM antes de prescrever.</>}
+      <p className="mt-3 flex flex-wrap items-center gap-2 text-sm">
+        <span role="note" className="rounded-full bg-aviso text-aviso-ink px-3 py-1" data-testid="estado-validacao">
+          {d.origem === "base" && validadaEm(d) ? <>✓ <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)} · confirmar no RCM em vigor</>
+            : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor · confirmar no RCM</>
+            : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada</>}
+        </span>
+        {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-1" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
       {/* Posologia primeiro e sempre visível (maquete aprovada pelo RG, 12-12-2026). */}
-      <section aria-labelledby={`${base}-pos`} data-testid="posologia" className="mt-5 rounded-2xl border border-line bg-soft p-4 md:p-6 shadow-sm">
+      <section aria-labelledby={`${base}-pos`} data-testid="posologia" className="mt-5 rounded-2xl border border-line bg-g3 p-4 md:p-6 shadow-sm">
         <h3 id={`${base}-pos`} className="text-lg font-bold tracking-wide uppercase"><span aria-hidden="true">💊 </span>Posologia</h3>
         <p className="text-sm text-mut mb-3">Texto da ficha, sem alterações. Confirmar sempre no RCM em vigor antes de prescrever.</p>
         <CartoesPosologia ficha={d} estado={renal} />
