@@ -7,10 +7,10 @@
   "marcas": "Cloreto de potássio 7,45% e 14,9% (vários); soluções pré-diluídas",
   "apres": "concentrado p/ sol. p/ perf. 7,45% (1 mEq/mL), 14,9% (2 mEq/mL); sacos pré-misturados",
   "ind": "Hipocaliemia moderada a grave ou quando a via oral não é possível; prevenção em fluidoterapia.",
-  "ea": "Dor e flebite no local; hipercaliemia; arritmias e paragem cardíaca com administração rápida ou concentrada.",
-  "ci": "Hipercaliemia; IR grave com oligúria; administração em bólus ou não diluída.",
-  "prec": "Medicamento de alerta máximo: NUNCA em bólus nem IM. Diluir sempre. Via periférica: concentração ≤40 mEq/L (até 60–80 com protocolo); velocidade habitual ≤10 mEq/h (até 20 mEq/h com monitorização ECG, via central para concentrações maiores). Corrigir magnésio.",
-  "intx": "IECA, ARA, poupadores de K⁺, trimetoprim, heparina: hipercaliemia.",
+  "ea": "Dor no local, flebite (concentrações altas) e necrose por extravasão; hipercaliemia (alterações neuromusculares e cardíacas); arritmias e paragem cardíaca com administração rápida ou concentrada.",
+  "ci": "Hipersensibilidade; hipercaliemia; insuficiência renal ou oligúria (incl. pós-operatória); insuficiência suprarrenal; acidose metabólica; choque com reações hemolíticas ou desidratação; bloqueio cardíaco grave ou completo e doentes digitalizados; tratamento com poupadores de K⁺; administração em bólus ou não diluída.",
+  "prec": "Medicamento de alerta máximo: NUNCA em bólus nem IM. Diluir sempre (concentrado 2 mEq/mL). Concentração máxima 50 mmol/L (4 g/L de KCl); velocidade habitual 10 mmol/h, nunca acima de 15 mmol/h; dose máxima 150 mmol/dia (RCM). Concentrações de 60–80 mEq/L e velocidades até 20 mEq/h só em via central, com ECG contínuo e protocolo hospitalar (excedem o RCM; confirmar). ECG frequente e ionograma durante o tratamento. Corrigir magnésio (não consta do RCM; confirmar).",
+  "intx": "Poupadores de K⁺ e IECA/ARA, AINE, ciclosporina, tacrolímus: hipercaliemia potencialmente letal (sobretudo na IR). Heparina e trimetoprim: hipercaliemia (não consta do RCM; confirmar). Produtos sanguíneos e sais potássicos de penicilina: potássio adicional. Quinidina: ↑ efeito antiarrítmico. Tiazidas e corticoides: ↓ efeito do suplemento. Digoxina: a hipercaliemia é perigosa em digitalizados. Resinas permutadoras de sódio: ↓ potássio sérico.",
   "int": [
    [
     "k-poupador",
@@ -28,13 +28,15 @@
     2
    ]
   ],
-  "pos": "K⁺ 3,0–3,4: geralmente oral; IV 10–20 mEq em 1–2 h. K⁺ <3,0 ou sintomática: 10–20 mEq/h com monitorização (dose total conforme déficit e potássio de controlo cada 2–4 h).",
-  "ir": "Reduzir dose e vigiar de perto; contraindicado em oligúria.",
+  "pos": "Dose conforme ionograma e estado ácido-base; diluir sempre (máx. 50 mmol/L). Velocidade habitual 10 mmol/h, nunca >15 mmol/h; máx. 150 mmol/dia. K⁺ 3,0–3,4: geralmente oral. K⁺ <3,0 ou sintomática: perfusão com monitorização ECG; dose total conforme défice, com potássio de controlo cada 2–4 h (não consta do RCM; confirmar). Esquemas de 10–20 mEq/h (K⁺ 3,0–3,4: 10–20 mEq em 1–2 h) excedem o RCM; confirmar.",
+  "ir": "Contraindicado em insuficiência renal e oligúria (RCM). Se excecionalmente necessário em hipocaliemia grave, reduzir a dose e vigiar de perto (não consta do RCM; confirmar).",
   "ih": "Sem ajuste.",
   "ped": "0,5–1 mEq/kg em 1–2 h (máx. 20 mEq), com monitorização.",
-  "gr": "Utilizável.",
+  "gr": "Usar apenas se absolutamente necessário (monitorização de grávidas expostas insuficiente).",
   "tags": "potassio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Cloruro de potasio Braun 2 mEq/ml concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 60354), de 23-06-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Preferível evitar a amamentação durante o tratamento (sem dados sobre passagem para o leite).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60354/FT_60354.html"
  },
  {
   "id": "cloreto-de-sodio",
@@ -43,11 +45,11 @@
   "cod": "12.2.5",
   "marcas": "Soro fisiológico 0,9% (vários); NaCl 3%, 7,5%, 20% (hipertónicos)",
   "apres": "sol. p/ perf. 0,9%; 3%; ampolas 10% e 20% (concentrado)",
-  "ind": "0,9%: reposição de volume e de sódio, veículo de fármacos. Hipertónico: hiponatremia grave sintomática; hipertensão intracraniana.",
-  "ea": "0,9% em grande volume: acidose hiperclorémica, sobrecarga hídrica, edemas. Hipertónico: sobrecorreção da natremia e desmielinização osmótica; flebite.",
-  "ci": "Hipernatremia; sobrecarga de volume (relativo).",
-  "prec": "Hiponatremia crónica: não exceder correção de 8–10 mmol/L em 24 h (6–8 em alto risco: alcoolismo, desnutrição, hipocaliemia, cirrose). Natremia cada 2–4 h durante correção com hipertónico. Concentrados a 20% devem ser diluídos.",
-  "intx": "Lítio (excreção aumenta com sobrecarga de sódio).",
+  "ind": "0,9%: desidratação com perdas salinas, alcalose metabólica hipoclorémica, hipovolemia (reposição de volume e de sódio), veículo de fármacos. Concentrado (20%, diluído): hiponatremia, hipocloremia, hiperhidratação hipotónica. Hipertensão intracraniana (hipertónico) (não consta do RCM; confirmar).",
+  "ea": "0,9% em grande volume: acidose metabólica hiperclorémica, hipernatremia, hiperhidratação/hipervolemia e edemas; hiponatremia hospitalar (encefalopatia hiponatrémica). Hipertónico: sobrecorreção da natremia e desmielinização osmótica; irritação venosa e flebite.",
+  "ci": "Hipernatremia; hipercloremia; hiperhidratação; acidose (0,9%); hipersensibilidade.",
+  "prec": "Hiponatremia crónica: não exceder correção de 8–10 mmol/L em 24 h (RCM do concentrado: 0,35–0,5 mmol/L/h, 8–12 mmol/L/dia); 6–8 em alto risco (alcoolismo, desnutrição, hipocaliemia, cirrose) (não consta do RCM; confirmar). Natremia cada 2–4 h durante correção com hipertónico (não consta do RCM; confirmar). Concentrados a 20% devem ser diluídos (osmolaridade ≤800 mOsm/L em veia periférica). Precaução em hipertensão/pré-eclâmpsia, IC, edema pulmonar ou periférico, IR grave, cirrose descompensada, hipocaliemia, idosos e com corticoides/ACTH; vigiar o sódio com vasopressina ou SIADH (hiponatremia hospitalar).",
+  "intx": "Lítio: ↑ excreção renal (↓ efeito). Corticoides/ACTH: retenção de água e sódio. Fármacos que estimulam ou potenciam a vasopressina (carbamazepina, vincristina, ISRS, ifosfamida, antipsicóticos, opioides, AINE, ciclofosfamida) e análogos (desmopressina, ocitocina, terlipressina): risco de hiponatremia hospitalar.",
   "int": [
    [
     "litio",
@@ -55,13 +57,15 @@
     1
    ]
   ],
-  "pos": "Hiponatremia grave sintomática: NaCl 3% 150 mL (ou 2 mL/kg) IV em 20 min; repetir até 2–3 vezes até melhoria clínica ou subida de 5 mmol/L.\nHipertensão intracraniana: NaCl 3% 250 mL ou 7,5% conforme protocolo.\nVolume: 0,9% conforme necessidade.",
+  "pos": "Hiponatremia grave sintomática: NaCl 3% 150 mL (ou 2 mL/kg) IV em 20 min; repetir até 2–3 vezes até melhoria clínica ou subida de 5 mmol/L (não consta do RCM; confirmar).\nHipertensão intracraniana: NaCl 3% 250 mL ou 7,5% conforme protocolo (não consta do RCM; confirmar).\nVolume (0,9%): conforme necessidade; velocidade média 120–180 mL/h; fluidos 25–35 mL/kg/dia; máx. 40 mL/kg/dia (≤3000 mL) e 5 mL/kg/h.\nConcentrado 20%: défice de Na⁺ (mmol) = (Na⁺ desejado − atual) × água corporal total (0,5 em adultos), diluído antes de administrar.",
   "ir": "Precaução (sobrecarga).",
-  "ih": "Precaução em ascite.",
-  "ped": "Hiponatremia grave: NaCl 3% 2 mL/kg (máx. 100 mL) em 10–20 min.",
-  "gr": "Utilizável.",
+  "ih": "Precaução em ascite e cirrose descompensada.",
+  "ped": "Hiponatremia grave sintomática: NaCl 3% 2 mL/kg (máx. 100 mL) em 10–20 min (não consta do RCM; confirmar). RCM do concentrado: só em hiponatremia sintomática; 6 mmol/kg de NaCl aumentam o Na⁺ ≈10 mmol/L; não subir >10 mmol/L/dia. Fluidos diários (0,9%): <10 kg 100 mL/kg; 10–20 kg 1000 mL + 50 mL/kg acima de 10 kg; >20 kg 1500 mL + 20 mL/kg acima de 20 kg.",
+  "gr": "Utilizável; precaução no parto (vigiar o sódio se associado a ocitocina) e na pré-eclâmpsia.",
   "tags": "soro",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Cloruro de sodio Grifols 0,9% solução para perfusão (AEMPS/CIMA, Espanha, nreg 82207), de 02-12-2026; Ficha técnica Cloruro de sodio B. Braun 20% concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 61987), de 23-01-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Compatível: sódio e cloreto são componentes naturais do leite materno.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/82207/FT_82207.html"
  },
  {
   "id": "lactato-de-ringer",
@@ -70,11 +74,11 @@
   "cod": "12.2.8",
   "marcas": "Lactato de Ringer (vários); soluções equilibradas (Plasma-Lyte, Sterofundin)",
   "apres": "sol. p/ perf. 500, 1000 mL",
-  "ind": "Reposição de volume e eletrólitos (cristaloide equilibrado): sépsis, trauma, perioperatório, cetoacidose, pancreatite, queimados.",
-  "ea": "Sobrecarga hídrica; hiperlactatemia ligeira; hipercaliemia (raramente relevante).",
-  "ci": "Hipervolemia; hipercalcemia (Ringer contém cálcio).",
-  "prec": "Não administrar na mesma linha que sangue (cálcio, coagulação) nem com ceftriaxona (precipitação em recém-nascidos). Precaução em edema cerebral (ligeiramente hipotónico).",
-  "intx": "Ceftriaxona (precipitação com cálcio na mesma linha).",
+  "ind": "Reposição hidroeletrolítica do líquido extracelular (desidratação com perda de eletrólitos, cirurgia); reposição do volume plasmático a curto prazo (choque hipovolémico, hemorragia, queimaduras, hipotensão); acidose metabólica ligeira a moderada (exceto acidose láctica); veículo de fármacos compatíveis. Sépsis, trauma, perioperatório, cetoacidose e pancreatite (cristaloide equilibrado) (não consta do RCM; confirmar).",
+  "ea": "Hiperhidratação (edemas) e alterações eletrolíticas com grandes volumes; reações alérgicas/anafilactoides; hiponatremia hospitalar e encefalopatia hiponatrémica; febre, infeção, dor local, trombose venosa e flebite no local de perfusão.",
+  "ci": "Hipervolemia ou hiperhidratação extracelular; IR grave com oligúria/anúria; insuficiência cardíaca descompensada; hipercaliemia; hipernatremia; hipercalcemia; hipercloremia; alcalose metabólica; acidose metabólica grave; acidose láctica; insuficiência hepatocelular grave ou alteração do metabolismo do lactato; edema generalizado ou cirrose ascítica.",
+  "prec": "Não administrar na mesma linha que sangue (cálcio, coagulação) nem com ceftriaxona (precipitação em recém-nascidos) (não consta do RCM; confirmar). Precaução em edema cerebral (ligeiramente hipotónico) (não consta do RCM; confirmar). Grandes volumes: monitorizar doentes com disfunção cardíaca, renal ou pulmonar; vigiar eletrólitos, equilíbrio ácido-base e potássio; cuidado em hipertensão, IC, edema, pré-eclâmpsia e retenção de sódio.",
+  "intx": "Ceftriaxona: precipitação com cálcio na mesma linha (não consta do RCM; confirmar). Corticoides/ACTH e lítio: retenção de sódio e ↓ efeito do lítio. Poupadores de K⁺, IECA/ARA, tacrolímus e ciclosporina: hiperpotassemia. Digitálicos: arritmias com ↑ cálcio. Tiazidas e vitamina D: hipercalcemia. Salicilatos e barbitúricos (↑ eliminação) e simpaticomiméticos/estimulantes (efedrina, anfetaminas: ↓ eliminação) por alcalinização urinária do lactato. Fármacos nefrotóxicos: evitar.",
   "int": [
    [
     "ceftriaxona",
@@ -82,13 +86,15 @@
     2
    ]
   ],
-  "pos": "Conforme necessidade: bólus 500 mL (ou 30 mL/kg na sépsis com hipoperfusão), reavaliar resposta.",
-  "ir": "Sem ajuste habitual (potássio 4 mmol/L).",
-  "ih": "Precaução em IH grave (metabolização do lactato).",
-  "ped": "Bólus 10–20 mL/kg.",
-  "gr": "Utilizável.",
+  "pos": "Reposição de volume: 3–4 vezes o volume sanguíneo perdido; dose diária habitual em adultos 500–3000 mL/dia; velocidade conforme idade, peso, estado clínico e balanço hídrico/eletrolítico. Bólus 500 mL (ou 30 mL/kg na sépsis com hipoperfusão), reavaliar resposta (não consta do RCM; confirmar).",
+  "ir": "Contraindicado em IR grave com oligúria/anúria; nos restantes casos, precaução e vigilância do potássio e do sódio.",
+  "ih": "Contraindicado em insuficiência hepatocelular grave ou alteração do metabolismo do lactato; precaução em IH.",
+  "ped": "Dose diária: <10 kg 100 mL/kg; 10–20 kg 1000 mL + 50 mL/kg acima de 10 kg; >20 kg 1500 mL + 20 mL/kg acima de 20 kg. Bólus 10–20 mL/kg (não consta do RCM; confirmar).",
+  "gr": "Utilizável; precaução no parto (vigiar o sódio com ocitocina).",
   "tags": "soro",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Ringer lactato Physan solução para perfusão (AEMPS/CIMA, Espanha, nreg 67843), de 12-04-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem evidência de prejuízo para o lactente.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67843/FT_67843.html"
  },
  {
   "id": "glucose",
@@ -97,19 +103,21 @@
   "cod": "12.2.7",
   "marcas": "Glucose 5%, 10%, 30%, 50% (vários)",
   "apres": "sol. p/ perf. 5%, 10%; ampolas 30% e 50%",
-  "ind": "Hipoglicemia (hipertónica); aporte calórico e água livre (5%); associada à insulina na hipercaliemia e cetoacidose; veículo de fármacos.",
-  "ea": "Hiperglicemia; hiponatremia (5% em excesso); flebite e necrose por extravasão (hipertónicas); síndrome de realimentação; encefalopatia de Wernicke em doentes de risco.",
-  "ci": "Hiperglicemia; anúria (relativo); hemorragia intracraniana (hipertónica, relativo).",
+  "ind": "Hipoglicemia (hipertónica) (não consta do RCM; confirmar); desidratação hipertónica; alterações do metabolismo dos hidratos de carbono; nutrição parentérica quando a ingestão oral é limitada; aporte calórico e água livre (5%); associada à insulina na hipercaliemia e cetoacidose (não consta do RCM; confirmar); veículo de fármacos e eletrólitos.",
+  "ea": "Hiperglicemia e glicosúria (perfusão rápida ou volume excessivo); desequilíbrio de líquidos e eletrólitos; hiponatremia hospitalar e encefalopatia hiponatrémica; flebite e necrose por extravasão (hipertónicas) (não consta do RCM; confirmar); síndrome de realimentação e encefalopatia de Wernicke em doentes de risco (não consta do RCM; confirmar).",
+  "ci": "Hiperglicemia (exceto no tratamento agudo da hipoglicemia (não consta do RCM; confirmar)); hiperlactacidemia; hiperhidratação e edema por sobrecarga de líquidos; intolerância importante à glucose (incl. coma hiperosmolar); desidratação hipotónica sem reposição simultânea de eletrólitos; primeiras 24 h após traumatismo craniano; hipersensibilidade. Anúria e hemorragia intracraniana (hipertónica), relativo (não consta do RCM; confirmar).",
   "prec": "Em alcoólicos/desnutridos dar tiamina antes. Glucose 5% não é solução de reposição de volume. Hipertónica por veia de grande calibre.",
-  "intx": "Sem interações relevantes.",
+  "intx": "Insulina e antidiabéticos orais: ↓ eficácia. Corticoides sistémicos: hiperglicemia importante. Digitálicos: hipocaliemia ↑ toxicidade se a solução não contiver potássio. Fármacos que estimulam ou potenciam a vasopressina: risco de hiponatremia hospitalar.",
   "int": [],
-  "pos": "Hipoglicemia: 15–25 g IV (30–50 mL de glucose 50% ou 75–100 mL de glucose 30%/20%), depois perfusão de glucose 10% e alimentação oral.\nHipercaliemia: 25 g com 10 U de insulina.",
+  "pos": "Perfusão (glucose 10%): dose máx. 20 mL/kg/dia e velocidade máx. 2,5 mL/kg/h (0,25 g/kg/h) em adultos.\nHipoglicemia: 15–25 g IV (30–50 mL de glucose 50% ou 75–100 mL de glucose 30%/20%), depois perfusão de glucose 10% e alimentação oral (não consta do RCM; confirmar).\nHipercaliemia: 25 g com 10 U de insulina (não consta do RCM; confirmar).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "Hipoglicemia: 2–5 mL/kg de glucose 10% (0,2–0,5 g/kg).",
-  "gr": "Utilizável.",
+  "ped": "Perfusão (glucose 10%): <10 kg 50 mL/kg/24 h; 10–20 kg 500 mL + 25 mL/kg acima de 10 kg; >20 kg 750 mL + 10 mL/kg acima de 20 kg; velocidade geralmente ≤10–18 mg/kg/min. Hipoglicemia: 2–5 mL/kg de glucose 10% (0,2–0,5 g/kg) (não consta do RCM; confirmar).",
+  "gr": "Utilizável; precaução com grandes volumes no parto (hiperglicemia, hiperinsulinemia e acidose fetal) e com ocitocina (hiponatremia).",
   "tags": "soro",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Glucosa Physan 10% solução para perfusão (AEMPS/CIMA, Espanha, nreg 67796), de 19-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem evidência de efeitos adversos no lactente; usar com precaução.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67796/FT_67796.html"
  },
  {
   "id": "bicarbonato-de-sodio",
@@ -118,11 +126,11 @@
   "cod": "12.1.2",
   "marcas": "Bicarbonato de sódio 8,4% (1 mEq/mL) e 1,4% (vários); comp. 500 mg (oral)",
   "apres": "sol. inj. 8,4%; sol. p/ perf. 1,4%; comp. orais",
-  "ind": "Acidose metabólica grave (pH <7,1–7,2) em situações selecionadas; hipercaliemia com acidose; intoxicação por antidepressivos tricíclicos e outros bloqueadores dos canais de sódio (QRS largo); alcalinização urinária (salicilatos, metotrexato, rabdomiólise); acidose metabólica crónica da DRC (oral).",
-  "ea": "Hipernatremia, sobrecarga de volume, alcalose metabólica, hipocaliemia, hipocalcemia ionizada; necrose por extravasão (8,4%).",
-  "ci": "Alcalose metabólica ou respiratória; hipocalcemia; hipoventilação não corrigida (agrava acidose intracelular).",
-  "prec": "Na acidose láctica e cetoacidose o benefício é limitado. Vigiar potássio, sódio e cálcio. Não misturar com cálcio ou catecolaminas na mesma linha.",
-  "intx": "Altera excreção renal de fármacos (↑ excreção de salicilatos, lítio, fenobarbital; ↓ de anfetaminas e quinidina).",
+  "ind": "Acidose metabólica aguda grave (perda de bicarbonato, cetoacidose, acidose láctica); alcalinização urinária em intoxicações agudas (barbitúricos, salicilatos) e reações hemolíticas. Hipercaliemia com acidose; intoxicação por antidepressivos tricíclicos e outros bloqueadores dos canais de sódio (QRS largo); alcalinização urinária (metotrexato, rabdomiólise); acidose metabólica crónica da DRC (oral) (não consta do RCM; confirmar).",
+  "ea": "Hipernatremia, hiperosmolaridade, sobrecarga de volume, alcalose metabólica, hipocaliemia, hipocalcemia ionizada/tetania; acidose paradoxal intracelular e do LCR com administração rápida; hipotensão, arritmia, hemorragia cerebral; necrose, úlcera e descamação no local (extravasão; 8,4%).",
+  "ci": "Hipersensibilidade; alcalose metabólica ou respiratória; hipocalcemia; perdas excessivas de cloreto (vómitos, aspiração gástrica) ou risco de alcalose hipoclorémica por diuréticos; acidose respiratória com retenção primária de CO₂ (hipoventilação não corrigida).",
+  "prec": "Na acidose láctica e cetoacidose o benefício é limitado. Reservar para acidose grave (pH arterial <7,20) ou causa não corrigível; corrigir só parcialmente (pH 7,20–7,30): a correção rápida e completa causa sobredosagem. Exige ventilação adequada (liberta CO₂). Vigiar pH, pCO₂, potássio, sódio e cálcio. Não misturar com cálcio ou catecolaminas na mesma linha (não consta do RCM; confirmar).",
+  "intx": "Corticoides mineralocorticoides (fludrocortisona) e ACTH: retenção de água e sódio. Lítio: ↑ excreção renal. Alcalinização da urina: ↑ eliminação de ácidos fracos (salicilatos, barbitúricos/fenobarbital) e ↓ de bases fracas (efedrina, pseudoefedrina, anfetaminas), com risco de toxicidade; quinidina (não consta do RCM; confirmar).",
   "int": [
    [
     "litio",
@@ -135,13 +143,15 @@
     1
    ]
   ],
-  "pos": "Intoxicação por tricíclicos com QRS >100 ms: 1–2 mEq/kg IV em bólus, repetir até QRS estreitar e pH 7,45–7,55.\nAcidose grave: 50–100 mEq IV lento, guiado por gasometria.\nDRC (oral): 500–1000 mg 2–3×/dia.",
+  "pos": "Dose inicial ≤50% do défice calculado, guiada por gasometria (pH, pCO₂, bicarbonato, anion gap).\nPCR (adulto): 1 mEq/kg (1 mL/kg de 8,4%) IV, com ventilação adequada.\nIntoxicação por tricíclicos com QRS >100 ms: 1–2 mEq/kg IV em bólus, repetir até QRS estreitar e pH 7,45–7,55 (não consta do RCM; confirmar).\nAcidose grave: 50–100 mEq IV lento, guiado por gasometria (não consta do RCM; confirmar).\nDRC (oral): 500–1000 mg 2–3×/dia (não consta do RCM; confirmar).",
   "ir": "Precaução (sobrecarga de sódio).",
   "ih": "Precaução.",
   "ped": "1–2 mEq/kg IV lento (diluído a 4,2% em lactentes).",
   "gr": "Usar só se necessário.",
   "tags": "alcalinizante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Bicarbonato sódico 1 M Grifols solução injetável (AEMPS/CIMA, Espanha, nreg 60324), de 27-02-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Segurança não estabelecida na amamentação; usar só se claramente necessário.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60324/FT_60324.html"
  },
  {
   "id": "gluconato-de-calcio",
@@ -182,11 +192,11 @@
   "cod": "12.2.3",
   "marcas": "Sulfato de magnésio 20% e 50% (vários)",
   "apres": "sol. inj. 20% (2 g/10 mL), 50% (5 g/10 mL)",
-  "ind": "Hipomagnesiemia grave ou sintomática; torsade de pointes; prevenção e tratamento da eclâmpsia; asma aguda grave; neuroproteção fetal no parto pré-termo; arritmias com hipomagnesiemia.",
+  "ind": "Hipomagnesiemia grave ou sintomática e aporte de magnésio no reequilíbrio eletrolítico (incl. hipocaliemia aguda associada a hipomagnesiemia); torsade de pointes; nutrição parentérica; prevenção e tratamento da eclâmpsia. Asma aguda grave, neuroproteção fetal no parto pré-termo e arritmias com hipomagnesiemia (não consta do RCM; confirmar).",
   "ea": "Rubor, calor, hipotensão; com níveis elevados: perda dos reflexos osteotendinosos (>7 mEq/L), depressão respiratória, bloqueio cardíaco e paragem.",
   "ci": "Bloqueio AV; miastenia gravis (relativo); IR grave (doses de manutenção).",
-  "prec": "Vigiar reflexos rotulianos, frequência respiratória e diurese na eclâmpsia. Antídoto: gluconato de cálcio 10%.",
-  "intx": "Bloqueadores neuromusculares (potenciação); antagonistas do cálcio (hipotensão, nifedipina); aminoglicosídeos.",
+  "prec": "Vigiar reflexos rotulianos, frequência respiratória e diurese na eclâmpsia. Antídoto: gluconato de cálcio 10%. Administração IV em ambiente hospitalar com monitorização da tensão arterial e da magnesemia; suspender se hipotensão, bradicardia, magnesemia elevada ou perda do reflexo rotuliano. Precaução em perturbações da condução cardíaca, motilidade GI reduzida, miastenia gravis e síndrome de Eaton-Lambert. Défice ligeiro a moderado (1,2–1,7 mg/dL): dieta ou suplemento oral (IV reservada a emergências). Não administrar com sais de cálcio.",
+  "intx": "Bloqueadores neuromusculares: potenciação e risco de depressão respiratória. Antagonistas do cálcio (nifedipina): potenciação (hipotensão). Aminoglicosídeos. Derivados da quinidina: ↑ níveis (sobredosagem). Depressores do SNC: potenciação. Digitálicos: extrema precaução (bloqueio cardíaco, sobretudo com sais de cálcio IV). Sais de cálcio: antagonizam o magnésio (gluconato de cálcio como antídoto).",
   "int": [
    [
     "bloqueador-neuromuscular",
@@ -204,13 +214,15 @@
     1
    ]
   ],
-  "pos": "Torsade de pointes: 2 g IV em 1–2 min (ou 10–15 min se pulso).\nEclâmpsia: carga 4–6 g IV em 15–20 min, depois 1–2 g/h durante 24 h.\nAsma grave: 2 g IV em 20 min.\nHipomagnesiemia: 1–2 g em 15–60 min, depois perfusão conforme níveis.",
-  "ir": "Reduzir manutenção e vigiar níveis (eliminação renal).",
+  "pos": "Torsade de pointes: 2 g IV em 1–2 min (ou 10–15 min se pulso), seguida de perfusão de 2–4 mg/min, ou repetir 2 g até 6 g com intervalos de 5–15 min.\nEclâmpsia: carga 4 g IV em 5–10 min, depois 1–4 g/h; carga de 4–6 g em 15–20 min e manutenção de 1–2 g/h durante 24 h (não consta do RCM; confirmar).\nAsma grave: 2 g IV em 20 min (não consta do RCM; confirmar).\nHipomagnesiemia: 8–12 g IV nas primeiras 24 h, depois 4–6 g/dia durante 3–4 dias; alternativa em casos graves sem risco de vida: 1–2 g/h durante 3–6 h e depois 0,5–1 g/h (perfusão geralmente <2 g/h, exceto arritmias potencialmente fatais e eclâmpsia); 1–2 g em 15–60 min, depois perfusão conforme níveis (não consta do RCM; confirmar).\nNutrição parentérica: 2,4–3,6 g/24 h.",
+  "ir": "IR: reduzir a dose inicial em 25–50% e vigiar magnesemia, tensão arterial e função renal; IR grave: contraindicado.",
   "ih": "Sem ajuste.",
-  "ped": "Asma grave: 40–50 mg/kg (máx. 2 g) IV em 20 min.",
-  "gr": "Indicação (eclâmpsia, neuroproteção fetal).",
+  "ped": "Torsade de pointes: 25–50 mg/kg IV (máx. 2 g), em bólus lento sem pulso ou perfusão em 10–20 min com pulso. Hipomagnesiemia: 25–50 mg/kg IV (máx. 2 g por dose), repetível cada 4–6 h até 3–4 doses; manutenção 30–60 mg/kg/24 h (máx. 1 g/24 h segundo o RCM consultado; confirmar). Asma grave: 40–50 mg/kg (máx. 2 g) IV em 20 min (não consta do RCM; confirmar).",
+  "gr": "Indicação (eclâmpsia, neuroproteção fetal). Tratamento >5–7 dias associa-se a anomalias fetais (hipocalcemia, desmineralização óssea); em perfusão na toxemia o recém-nascido pode apresentar toxicidade (depressão neuromuscular/respiratória). Usar só se absolutamente necessário, monitorizando magnesemia, tensão arterial, frequência respiratória e reflexos.",
   "tags": "magnesio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Sulfato de magnesio Altan 150 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 78350), de 30-11-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretado no leite; suspender a amamentação durante o tratamento parentérico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78350/FT_78350.html"
  },
  {
   "id": "fosfato-de-potassio",
@@ -221,9 +233,9 @@
   "apres": "concentrado p/ sol. p/ perf. (conforme preparação: mmol de fosfato e mEq de potássio por mL)",
   "ind": "Hipofosfatemia moderada a grave (síndrome de realimentação, cetoacidose, alcoolismo, carboximaltose férrica); nutrição parentérica.",
   "ea": "Hipocalcemia, hipercaliemia, hiperfosfatemia, calcificações metastáticas; flebite.",
-  "ci": "Hiperfosfatemia; hipercaliemia; hipocalcemia (relativo); IR grave.",
-  "prec": "Diluir sempre e administrar lentamente (ex.: 0,08–0,16 mmol/kg em 4–6 h). Vigiar fósforo, cálcio e potássio. Usar fosfato de sódio se hipercaliemia.",
-  "intx": "Soluções com cálcio (precipitação).",
+  "ci": "Hipersensibilidade; IR grave; hiperfosfatemia de qualquer etiologia; hiperpotassemia; urolitíase por fosfato de amónio e magnésio com infeção; infeções urinárias por microrganismos que hidrolisam a ureia; hipocalcemia (relativo) (não consta do RCM; confirmar).",
+  "prec": "Diluir sempre e administrar lentamente (ex.: 0,08–0,16 mmol/kg em 4–6 h). Não ultrapassar as doses (intoxicação por fosfato, hiperpotassemia, hipocalcemia). Vigiar função renal, ECG, cálcio, fósforo, potássio e sódio. Precaução em hipoparatiroidismo, rabdomiólise, DRC, doença de Addison, desidratação aguda, pancreatite e queimaduras graves. Usar fosfato de sódio se hipercaliemia (não consta do RCM; confirmar).",
+  "intx": "Digitálicos em doentes digitalizados com bloqueio cardíaco grave ou completo: não recomendado (hiperpotassemia). Salicilatos: ↑ níveis (a acidificação urinária ↓ excreção). AINE, captopril, enalapril, lisinopril, ciclosporina, poupadores de K⁺, heparina crónica, sal dietético e outros fármacos com potássio: hiperpotassemia, sobretudo na IR. Soluções com cálcio: precipitação (não consta do RCM; confirmar).",
   "int": [
    [
     "calcio",
@@ -232,12 +244,13 @@
    ]
   ],
   "pos": "Hipofosfatemia moderada (1–2 mg/dL): 0,08–0,24 mmol/kg em 4–6 h; grave (<1 mg/dL): 0,25–0,5 mmol/kg em 8–12 h (máx. 50 mmol).",
-  "ir": "Reduzir dose (50%) e vigiar.",
-  "ih": "Sem ajuste.",
+  "ir": "IR leve a moderada: adaptar a dose aos níveis séricos de fosfato (reduzir 50% e vigiar; não consta do RCM; confirmar); IR grave: contraindicado.",
+  "ih": "IH ligeira a moderada: adaptar a dose aos níveis séricos de fosfato.",
   "ped": "0,15–0,3 mmol/kg em 6 h.",
-  "gr": "Utilizável.",
+  "gr": "Não recomendado no RCM (dados limitados): evitar na gravidez e em mulheres em idade fértil sem contraceção eficaz; usar apenas se indispensável.",
   "tags": "potassio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Fosfato dipotásico 1 M Fresenius Kabi 174,2 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 63546), de 29-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63546/FT_63546.html"
  },
  {
   "id": "albumina-humana",
@@ -247,18 +260,20 @@
   "marcas": "Albunorm; Albutein; Human Albumin (vários)",
   "apres": "sol. p/ perf. 5% e 20%",
   "ind": "Paracentese de grande volume (>5 L) na cirrose; peritonite bacteriana espontânea (prevenção da síndrome hepatorrenal); síndrome hepatorrenal (com terlipressina); restabelecimento de volume em situações selecionadas (queimados, plasmaferese).",
-  "ea": "Sobrecarga de volume e edema pulmonar; reações alérgicas; febre.",
-  "ci": "Insuficiência cardíaca grave; anemia grave (relativo).",
-  "prec": "Vigiar sinais de sobrecarga. Não é indicada para corrigir hipoalbuminemia isolada.",
+  "ea": "Rubor, urticária, febre e náuseas (raros; resolvem ao reduzir a velocidade); reações anafiláticas e choque anafilático; sobrecarga de volume e edema pulmonar.",
+  "ci": "Hipersensibilidade à albumina ou a qualquer excipiente.",
+  "prec": "Vigiar sinais de sobrecarga. Não é indicada para corrigir hipoalbuminemia isolada (a dose baseia-se no volume circulante) (não consta do RCM; confirmar). Precaução em insuficiência cardíaca descompensada, hipertensão, varizes esofágicas, edema pulmonar, diátese hemorrágica, anemia grave, anúria e traumatismo craniano (num subgrupo, ↑ da PIC e da mortalidade com albumina face a soro salino). Albumina a 20%: efeito oncótico ≈4× o do plasma, assegurar hidratação; não diluir com água para preparações injetáveis (hemólise). Registar nome e lote.",
   "intx": "Sem interações relevantes.",
   "int": [],
   "pos": "Paracentese: 6–8 g por litro removido (se >5 L).\nPBE: 1,5 g/kg no dia 1 e 1 g/kg no dia 3.\nSíndrome hepatorrenal: 1 g/kg no dia 1 (máx. 100 g), depois 20–40 g/dia.",
   "ir": "Sem ajuste.",
   "ih": "Indicação.",
   "ped": "Uso especializado.",
-  "gr": "Utilizável.",
+  "gr": "Utilizável; segurança não estabelecida em ensaios controlados, mas não se esperam efeitos nocivos.",
   "tags": "expansor-plasmatico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Albutein 200 g/l solução para perfusão (AEMPS/CIMA, Espanha, nreg 46162), de 28-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se passa para o leite; decidir pesando o benefício da amamentação e o da terapêutica.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/46162/FT_46162.html"
  },
  {
   "id": "sevelamero",
@@ -267,11 +282,11 @@
   "cod": "12.7.1",
   "marcas": "Renvela; Renagel; genéricos",
   "apres": "comp. 800 mg (carbonato); pó p/ susp. oral 2,4 g",
-  "ind": "Hiperfosfatemia na doença renal crónica (diálise e pré-diálise, conforme formulação).",
-  "ea": "Náuseas, vómitos, dispepsia, obstipação, flatulência; obstrução intestinal (rara).",
-  "ci": "Hipofosfatemia; obstrução intestinal.",
-  "prec": "Tomar com as refeições. Pode reduzir absorção de vitaminas lipossolúveis e folatos.",
-  "intx": "Reduz absorção de ciprofloxacina, micofenolato, levotiroxina, ciclosporina, tacrolímus (separar 1 h antes ou 3 h depois).",
+  "ind": "Controlo da hiperfosfatemia em adultos em hemodiálise ou diálise peritoneal e em adultos com DRC sem diálise com fósforo sérico >1,78 mmol/L (5,5 mg/dL), no contexto de abordagem múltipla (cálcio, vitamina D ou análogos).",
+  "ea": "Muito frequentes: náuseas, vómitos, dor abdominal superior, obstipação. Frequentes: diarreia, dispepsia, flatulência, dor abdominal. Muito raros: hipersensibilidade. Frequência desconhecida: prurido, erupção cutânea, obstrução intestinal, íleo/subíleo, perfuração, hemorragia, ulceração e necrose gastrointestinal, colite, massa intestinal, depósito de cristais no intestino.",
+  "ci": "Hipersensibilidade à substância ativa ou aos excipientes; hipofosfatemia; obstrução intestinal.",
+  "prec": "Tomar com as refeições; engolir os comprimidos inteiros. Pode reduzir a absorção de vitaminas lipossolúveis (A, D, E, K) e folatos. Não recomendado em DRC sem diálise com fósforo <1,78 mmol/L; segurança não estabelecida em disfagia, perturbações graves da motilidade GI, doença intestinal inflamatória ativa ou cirurgia intestinal major (avaliar benefício/risco e monitorizar). Reavaliar se obstipação grave.",
+  "intx": "Ciprofloxacina: ↓ biodisponibilidade ≈50%; não tomar em simultâneo. Ciclosporina, micofenolato de mofetil e tacrolímus: monitorizar níveis sanguíneos. Levotiroxina: monitorizar a TSH (hipotiroidismo). Antiarrítmicos e anticonvulsivantes: tomar ≥1 h antes ou 3 h depois e considerar níveis séricos. IBP: ↑ fosfato; vigiar fósforo e ajustar a dose. Separar 1 h antes ou 3 h depois nos restantes casos (não consta do RCM; confirmar).",
   "int": [
    [
     "quinolona",
@@ -294,13 +309,15 @@
     2
    ]
   ],
-  "pos": "800–1600 mg 3×/dia com as refeições, ajustar pelo fósforo (2,4–12 g/dia).",
+  "pos": "Dose inicial 2,4 g/dia (fósforo 1,78–2,42 mmol/L) ou 4,8 g/dia (>2,42 mmol/L), em 3 tomas às refeições; titular em 0,8 g 3×/dia (2,4 g/dia) a cada 2–4 semanas até fósforo aceitável; dose média ≈6 g/dia. Se vindo de hidrocloreto de sevelâmero ou quelantes cálcicos, substituir grama a grama. 800–1600 mg 3×/dia (2,4–12 g/dia) (não consta do RCM; confirmar).",
   "ir": "Indicação na DRC.",
-  "ih": "Sem ajuste.",
-  "ped": "≥6 anos: dose por superfície corporal.",
+  "ih": "Sem estudos em insuficiência hepática; idosos: sem ajuste.",
+  "ped": "≥6 anos e ASC >0,75 m²: dose inicial 2,4 g/dia (ASC 0,75 a <1,2 m²) ou 4,8 g/dia (ASC ≥1,2 m²), em 3 tomas com as principais refeições, titulada a cada 2–4 semanas conforme a ASC; usar a suspensão oral (os comprimidos não são adequados). <6 anos ou ASC <0,75 m²: segurança e eficácia não estabelecidas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-fosforo",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Renvela (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Excreção no leite improvável (não absorvível); decidir manter/suspender a amamentação ou a terapêutica pesando os benefícios para a criança e para a mulher.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/renvela-epar-product-information_pt.pdf"
  },
  {
   "id": "ciclossilicato-de-zirconio",
@@ -309,11 +326,11 @@
   "cod": "12.7.2",
   "marcas": "Lokelma",
   "apres": "pó p/ susp. oral 5 g, 10 g",
-  "ind": "Hipercaliemia (aguda e crónica), permitindo manter IECA/ARA/ARM.",
-  "ea": "Edema (conteúdo de sódio), hipocaliemia.",
+  "ind": "Tratamento da hipercaliemia em adultos. Permitir manter IECA/ARA/ARM (não consta do RCM; confirmar).",
+  "ea": "Hipocaliemia, obstipação, acontecimentos relacionados com edema (conteúdo de sódio) e agravamento de insuficiência cardíaca preexistente; náuseas, diarreia, dor abdominal, vómitos, erupção cutânea e prurido (menos frequentes).",
   "ci": "Hipersensibilidade.",
-  "prec": "Conteúdo de sódio (~400 mg por 5 g): vigiar edema em IC. Não é tratamento de emergência isolado em arritmias (início de efeito ~1 h).",
-  "intx": "Altera absorção de fármacos dependentes do pH gástrico (separar 2 h): azóis, tacrolímus, dabigatrano, antirretrovirais.",
+  "prec": "Conteúdo de sódio (~400 mg por 5 g): vigiar edema e agravamento da IC. Não é tratamento de emergência isolado em arritmias (início de efeito ~1 h) (não consta do RCM; confirmar). Vigiar o potássio após alterações de inibidores do SRAA/diuréticos e após titulação; hipocaliemia (suspender se grave); possível alongamento do QT durante a correção; pode ser radiopaco em radiografias abdominais; risco desconhecido de perfuração intestinal.",
+  "intx": "Pode ↑ transitoriamente o pH gástrico: tomar ≥2 h antes ou depois de fármacos com biodisponibilidade dependente do pH (azóis: cetoconazol, itraconazol, posaconazol; antirretrovirais: atazanavir, nelfinavir, indinavir, ritonavir, saquinavir, raltegravir, ledipasvir, rilpivirina; inibidores da tirosina-cinase: erlotinib, dasatinib, nilotinib). Tacrolímus: ↓ AUC 37% e Cmax 29%; tomar ≥2 h antes ou depois. Dabigatrano: ↓ Cmax/AUC ≈40%, sem necessidade de ajuste ou separação segundo o RCM.",
   "int": [
    [
     "tacrolimus",
@@ -326,13 +343,15 @@
     1
    ]
   ],
-  "pos": "Correção: 10 g 3×/dia até 72 h. Manutenção: 5 g 1×/dia (até 10 g/dia ou 5 g em dias alternados). Hemodiálise: 5 g nos dias sem diálise.",
-  "ir": "Indicação.",
+  "pos": "Correção: 10 g 3×/dia durante 24–48 h (prolongável por mais 24 h se persistir hipercaliemia; se não normalizar às 72 h, ponderar outras abordagens). Manutenção: 5 g 1×/dia, titulável até 10 g 1×/dia ou reduzível a 5 g em dias alternados (máx. 10 g/dia). Hemodiálise crónica: apenas nos dias sem diálise, 5 g 1×/dia, titulando semanalmente em 5 g até 15 g/dia.",
+  "ir": "Sem ajuste, exceto em hemodiálise crónica: apenas nos dias sem diálise; dose inicial 5 g/dia, ajustável semanalmente em 5 g até 15 g/dia.",
   "ih": "Sem ajuste.",
-  "ped": "Não estabelecida.",
+  "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
   "gr": "Evitar.",
   "tags": "quelante-potassio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Lokelma (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Pode ser utilizado durante a amamentação (sem absorção sistémica).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lokelma-epar-product-information_pt.pdf"
  },
  {
   "id": "patiromero",
@@ -341,10 +360,10 @@
   "cod": "12.7.2",
   "marcas": "Veltassa",
   "apres": "pó p/ susp. oral 8,4, 16,8, 25,2 g",
-  "ind": "Hipercaliemia crónica (permitindo manter IECA/ARA/ARM).",
-  "ea": "Obstipação, hipomagnesiemia, diarreia, flatulência.",
+  "ind": "Tratamento da hipercaliemia em adultos e adolescentes dos 12 aos 17 anos. Permitir manter IECA/ARA/ARM (não consta do RCM; confirmar).",
+  "ea": "Frequentes: hipomagnesemia, obstipação, diarreia, dor abdominal, náuseas, flatulência. Pouco frequentes: vómitos. Frequência desconhecida: hipersensibilidade (erupção cutânea, urticária, edema dos lábios; pós-comercialização).",
   "ci": "Hipersensibilidade.",
-  "prec": "Início de ação lento (~7 h): não usar em emergência. Vigiar magnésio. Conservar refrigerado.",
+  "prec": "Início de ação em 4–7 h: não usar em emergência. Vigiar magnésio e cálcio durante ≥1 mês e o potássio (pode subir ≤2 dias após suspender). Contém sorbitol (≈4 g por 8,4 g): intolerância hereditária à frutose, não tomar. Doença GI grave, obstrução ou cirurgia GI prévia: avaliar benefício-risco. Conservar refrigerado (não consta do RCM; confirmar).",
   "intx": "Liga-se a outros fármacos orais: separar ≥3 h (levotiroxina, ciprofloxacina, metformina).",
   "int": [
    [
@@ -358,13 +377,15 @@
     2
    ]
   ],
-  "pos": "8,4 g 1×/dia; ajustar semanalmente em 8,4 g até 25,2 g/dia.",
-  "ir": "Indicação.",
+  "pos": "Adultos: 8,4 g 1×/dia; ajustar em intervalos ≥1 semana, em passos de 8,4 g, até máx. 25,2 g/dia. Adolescentes 12–17 anos: 4 g 1×/dia, ajustado ao potássio até máx. 25,2 g/dia (usar saquetas de 8,4 g se >7 g). Administrar com intervalo de 3 h de outros fármacos orais, com ou sem refeições.",
+  "ir": "Dados limitados em diálise e com TFG <15 mL/min/1,73 m²; sem ajuste posológico específico.",
   "ih": "Sem ajuste.",
-  "ped": "≥12 anos: conforme RCM.",
+  "ped": "12–17 anos: 4 g 1×/dia (ver posologia); tratamento >6 meses com precaução; <12 anos: segurança e eficácia não estabelecidas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-potassio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Veltassa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Sem efeitos esperados no lactente (exposição sistémica negligenciável); decidir pesando o benefício da amamentação e o da terapêutica.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/veltassa-epar-product-information_pt.pdf"
  },
  {
   "id": "poliestireno-sulfonato-de-calcio",
@@ -374,10 +395,10 @@
   "marcas": "Resincalcio; Sorbisterit",
   "apres": "pó oral/retal 15 g",
   "ind": "Hipercaliemia (sobretudo em IR), quando outros quelantes não disponíveis.",
-  "ea": "Obstipação, impactação fecal, náuseas; necrose intestinal (rara, sobretudo com sorbitol); hipercalcemia, hipomagnesiemia.",
-  "ci": "K⁺ <5 mmol/L; hiperparatiroidismo, mieloma, sarcoidose (hipercalcemia); doença obstrutiva intestinal; recém-nascidos (oral).",
-  "prec": "Evitar associação com sorbitol. Início de efeito lento (horas a dias).",
-  "intx": "Antiácidos com alumínio/magnésio (alcalose); digoxina (toxicidade se hipocaliemia); levotiroxina e lítio (↓ absorção).",
+  "ea": "Frequentes: hipercalcemia, hipocaliemia, náuseas, obstipação (idosos). Pouco frequentes: diarreia, apetite diminuído. Raras: fecaloma. Muito raras: isquemia GI, colite isquémica, ulceração ou necrose com perfuração; broncopneumonia por inalação. Impactação fecal e hipomagnesiemia (não consta do RCM; confirmar).",
+  "ci": "Hipersensibilidade às resinas de poliestireno sulfonato; K⁺ <5 mmol/L; sobrecarga de cálcio; IR associada a hiperparatiroidismo, mieloma múltiplo, sarcoidose ou carcinoma metastático; doença obstrutiva intestinal; administração de sorbitol; recém-nascidos (oral).",
+  "prec": "Evitar associação com sorbitol. Início de efeito lento (horas a dias). Vigiar eletrólitos; tomar em posição correta (risco de inalação). Se obstipação, suspender até restabelecer o trânsito; evitar laxantes com magnésio ou sorbitol; não recomendado com motilidade GI alterada (incl. pós-operatório imediato). Avisar o doente: dor abdominal intensa, náuseas/vómitos, distensão ou hemorragia retal exigem observação urgente.",
+  "intx": "Sorbitol: necrose do cólon (evitar). Antiácidos e laxantes catiónicos (Mg, Al, Ca): alcalose metabólica; separar ≥2 h. Digitálicos: toxicidade se hipocaliemia ou hipercalcemia. Levotiroxina, tetraciclinas e lítio: ↓ absorção.",
   "int": [
    [
     "digoxina",
@@ -395,12 +416,14 @@
     1
    ]
   ],
-  "pos": "Oral: 15 g 3–4×/dia. Retal: 30 g em retenção 9 h.",
+  "pos": "Oral: 15 g 3–4×/dia, em suspensão em água ou água açucarada (não em sumos, pelo potássio). Retal: 30 g em retenção 9 h (não consta do RCM; confirmar).",
   "ir": "Indicação.",
   "ih": "Sem ajuste.",
-  "ped": "0,5–1 g/kg/dia.",
+  "ped": "Hiperpotassemia aguda: até 1 g/kg/dia em várias tomas; manutenção: 500 mg/kg/dia em várias tomas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-potassio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Resincalcio pó para suspensão oral (AEMPS/CIMA, Espanha, nreg 46726), de 24-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem estudos adequados; usar só se necessário, sob supervisão médica estreita.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/46726/FT_46726.html"
  }
 ]

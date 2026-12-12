@@ -8,8 +8,8 @@
   "apres": "sol. inj. 0,1 mg/mL",
   "ind": "Reversão da sedação por benzodiazepinas (procedimentos, anestesia); intoxicação por benzodiazepinas isolada em casos selecionados.",
   "ea": "Náuseas, vómitos, agitação, ansiedade; convulsões (sobretudo em dependentes de benzodiazepinas ou coingestão de pró-convulsivantes, como tricíclicos); arritmias; ressedação.",
-  "ci": "Intoxicação mista com antidepressivos tricíclicos ou outros pró-convulsivantes; doentes a receber benzodiazepinas para controlo de situações graves (estado de mal, hipertensão intracraniana).",
-  "prec": "Não usar por rotina em intoxicações de causa desconhecida ou em dependentes crónicos de benzodiazepinas. Semivida curta: vigiar ressedação.",
+  "ci": "Hipersensibilidade ao flumazenilo ou a excipientes; intoxicação mista com antidepressivos tricíclicos ou outros pró-convulsivantes; doentes a receber benzodiazepinas para controlo de situações graves (estado de mal epilético, hipertensão intracraniana).",
+  "prec": "Não usar por rotina em intoxicações de causa desconhecida (o RCM admite uso diagnóstico em inconsciência de causa desconhecida) nem em dependentes crónicos de benzodiazepinas ou epiléticos sob benzodiazepinas (convulsões). Semivida curta: vigiar ressedação (preferencialmente em UCI). Só após reversão do bloqueio neuromuscular. Pode aumentar a pressão intracraniana em lesão cerebral grave. Não recomendado no tratamento da dependência ou abstinência de benzodiazepinas.",
   "intx": "Antagoniza benzodiazepinas e fármacos Z (zolpidem).",
   "int": [
    [
@@ -23,13 +23,15 @@
     3
    ]
   ],
-  "pos": "0,2 mg IV em 15 s; depois 0,1 mg cada 60 s até resposta (máx. habitual 1 mg; 2 mg em intoxicação). Perfusão 0,1–0,4 mg/h se ressedação.",
+  "pos": "Reversão de sedação (anestesia, procedimentos): 0,2 mg IV em 15 s; depois 0,1 mg a cada 60 s até resposta (dose habitual 0,3–0,6 mg; máx. 1 mg).\nCuidados intensivos/coma de causa desconhecida: 0,3 mg IV; depois 0,1 mg a cada 60 s até máx. 2 mg; perfusão 0,1–0,4 mg/h se ressedação.\nEvitar injeção rápida (síndrome de privação em tratamento prolongado com benzodiazepinas).",
   "ir": "Sem ajuste.",
-  "ih": "Titular com precaução (semivida prolongada).",
-  "ped": "0,01 mg/kg (máx. 0,2 mg), repetir até 0,05 mg/kg ou 1 mg.",
-  "gr": "Usar só se necessário.",
+  "ih": "Ajuste cuidadoso da dose (metabolismo sobretudo hepático; eliminação retardada); observação mais prolongada por possíveis efeitos benzodiazepínicos tardios.",
+  "ped": "Crianças >1 ano: 10 µg/kg (até 200 µg) IV em 15 s; se necessário, repetir 10 µg/kg (até 200 µg) a intervalos de 60 s (máx. 4 vezes), até 50 µg/kg ou 1 mg (a menor). <1 ano: segurança e eficácia não estabelecidas; usar só após avaliação benefício-risco.",
+  "gr": "Dados insuficientes; usar com precaução (sem evidência de efeitos nocivos em animais).",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Anexate 0,5 mg/5 ml (AEMPS/CIMA, Espanha, nreg 57806), de 04-02-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "A administração parenteral em situação de urgência durante a amamentação não está contraindicada (desconhece-se se é excretado no leite).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57806/FT_57806.html"
  },
  {
   "id": "carvao-ativado",
@@ -40,17 +42,19 @@
   "apres": "pó/granulado p/ susp. oral 50 g",
   "ind": "Descontaminação GI em intoxicações por via oral, idealmente na 1.ª hora, por substâncias adsorvíveis; doses múltiplas para alguns fármacos (carbamazepina, fenobarbital, quinina, teofilina, dapsona).",
   "ea": "Vómitos, obstipação, fezes negras; aspiração pulmonar (pneumonite grave); obstrução intestinal.",
-  "ci": "Via aérea não protegida com diminuição da consciência; ingestão de corrosivos ou hidrocarbonetos; obstrução ou perfuração GI. Ineficaz para álcoois, metais (ferro, lítio), ácidos e álcalis.",
-  "prec": "Contactar o Centro de Informação Antivenenos (CIAV, 800 250 250) para decisão.",
-  "intx": "Reduz absorção de fármacos orais (incluindo antídotos orais como a acetilcisteína oral).",
+  "ci": "Hipersensibilidade ao carvão ativado ou a excipientes; ingestão de corrosivos (ácidos e bases fortes), ineficaz e dificulta a endoscopia. Via aérea não protegida com diminuição da consciência; ingestão de hidrocarbonetos; obstrução ou perfuração GI (não consta do RCM; confirmar). Ineficaz ou pouco eficaz para cianetos, etanol, etilenoglicol, sais de ferro, lítio, ácidos e bases fortes.",
+  "prec": "Contactar o Centro de Informação Antivenenos (CIAV, 800 250 250) para decisão. Suspensão: agitar antes de usar; não usar após 72 h da preparação. O glicerol pode causar cefaleia, desconforto gástrico e diarreia. Estudar a via de administração de outros fármacos concomitantes.",
+  "intx": "Adsorve a maioria dos fármacos orais: não administrar em simultâneo por via oral (considerar outra via). Adsorve antídotos orais (ex.: metionina); compatível com acetilcisteína parentérica. Diminui a eficácia dos eméticos; após ipeca, só depois de cessarem os vómitos.",
   "int": [],
-  "pos": "Dose única: 50 g (1 g/kg) oral ou por sonda. Doses múltiplas: 25–50 g cada 4–6 h.",
+  "pos": "Dose única: 50 g (≈400 ml de suspensão) por via oral ou sonda, o mais cedo possível (mais eficaz na 1.ª hora; pode estar indicado nas primeiras 4–6 h). Repetir cada 4–6 h em ingestão de grandes quantidades do tóxico, até normalizar os níveis sanguíneos (25–50 g por dose, para fármacos com recirculação: não consta do RCM; confirmar).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "1 g/kg (máx. 50 g).",
-  "gr": "Utilizável.",
+  "gr": "Sem contraindicação (a experiência clínica não demonstrou contraindicação na gravidez).",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Carbón Ultra Adsorbente Lainco 125 mg/ml (AEMPS/CIMA, Espanha, nreg 61645), de 15-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem contraindicação (a experiência clínica não demonstrou contraindicação na amamentação).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61645/FT_61645.html"
  },
  {
   "id": "atropina",
@@ -59,11 +63,11 @@
   "sub": "Antídotos",
   "marcas": "Atropina (vários)",
   "apres": "sol. inj. 0,5 mg/mL, 1 mg/mL",
-  "ind": "Bradicardia sintomática; intoxicação por organofosforados e carbamatos (e agentes nervosos); pré-medicação anestésica (antissialagogo); reversão de efeitos muscarínicos da neostigmina.",
+  "ind": "Medicação pré-anestésica; reversão dos efeitos muscarínicos da neostigmina; bradicardia com compromisso hemodinâmico ou bloqueio AV por tónus vagal excessivo; reanimação cardiopulmonar (bradicardia sintomática, bloqueio AV); antídoto em intoxicação por inibidores da acetilcolinesterase (organofosforados, carbamatos) e por cogumelos muscarínicos. Efeito antissialagogo (pré-medicação).",
   "ea": "Taquicardia, boca seca, midríase, visão turva, retenção urinária, obstipação, hipertermia; confusão e delirium (doses altas).",
-  "ci": "Glaucoma de ângulo fechado (relativo; não se aplica em emergência vital).",
-  "prec": "Doses <0,5 mg podem causar bradicardia paradoxal. Na intoxicação por organofosforados o objetivo é secar secreções brônquicas (não a midríase).",
-  "intx": "Outros anticolinérgicos (aditivo).",
+  "ci": "Hipersensibilidade; glaucoma de ângulo fechado; risco de retenção urinária por doença prostática ou uretral; acalasia do esófago, íleo paralítico, megacólon tóxico. Estas contraindicações não se aplicam em urgência com risco de vida (bradiarritmia, intoxicação).",
+  "prec": "Doses <0,5 mg podem causar bradicardia paradoxal (não consta do RCM; confirmar). Na intoxicação por organofosforados o objetivo é secar secreções brônquicas (não a midríase) (não consta do RCM; confirmar). Precaução em hipertrofia prostática, IC, arritmias, hipertiroidismo, DPOC (rolhões brônquicos), atonia intestinal, estenose pilórica, febre, crianças e idosos. Miastenia grave: só com anticolinesterásico. Não atrasar pacemaker externo em doentes instáveis (BAV de alto grau).",
+  "intx": "Outros fármacos com atividade anticolinérgica (antidepressivos tricíclicos, anti-histamínicos H1, antiparkinsónicos, disopiramida, fenotiazinas, neurolépticos, clozapina, quinidina): potenciação dos efeitos atropínicos (retenção urinária, obstipação, boca seca).",
   "int": [
    [
     "anticolinergico",
@@ -71,13 +75,15 @@
     2
    ]
   ],
-  "pos": "Bradicardia: 0,5–1 mg IV, repetir cada 3–5 min (máx. 3 mg).\nOrganofosforados: 1–3 mg IV, duplicar a dose cada 5 min até atropinização (secreções secas, FC >80, PAS >80), depois perfusão de 10–20% da dose de carga por hora.",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste.",
-  "ped": "0,02 mg/kg (mín. 0,1 mg; máx. 0,5 mg por dose); organofosforados 0,05 mg/kg.",
-  "gr": "Utilizável em emergência.",
+  "pos": "Bradicardia sinusal com compromisso hemodinâmico: 0,5 mg IV a cada 2–5 min até à FC pretendida (máx. 3 mg).\nBloqueio AV: 0,5 mg IV a cada 3–5 min (máx. 3 mg).\nPré-medicação anestésica: 0,3–0,6 mg IV imediatamente antes (ou IM 30–60 min antes).\nCom neostigmina: 0,6–1,2 mg IV.\nOrganofosforados, inibidores da colinesterase, cogumelos muscarínicos: 0,5–2 mg IV; repetir aos 5 min e depois a cada 10–15 min até desaparecerem os sinais e sintomas (a dose pode ser largamente excedida). Esquema de dobrar a dose a cada 5 min até atropinização (secreções secas, FC >80, PAS >80) e perfusão de 10–20% da dose de carga por hora: não consta do RCM; confirmar.",
+  "ir": "Precaução em insuficiência renal (sem ajuste de dose definido no RCM).",
+  "ih": "Precaução em insuficiência hepática (sem ajuste de dose definido no RCM).",
+  "ped": "Pré-medicação: 0,01–0,02 mg/kg IV (máx. 0,6 mg por dose). Com neostigmina: 0,02 mg/kg IV. Bradicardia/bloqueio AV/RCP: 0,02 mg/kg IV em dose única (máx. 0,6 mg). Organofosforados e inibidores da colinesterase: 0,02 mg/kg, repetível até desaparecerem os sinais (a ficha anterior indicava 0,05 mg/kg: confirmar). Seringa de 0,1 mg/ml não adequada a doses <0,05 ml nem a recém-nascidos <3 kg.",
+  "gr": "Dados limitados não indicam efeitos adversos; atravessa a placenta e pode causar taquicardia fetal e materna. Usar só se claramente necessário (utilizável em emergência).",
   "tags": "anticolinergico, antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Atropina Aguettant 0,1 mg/ml (AEMPS/CIMA, Espanha, nreg 81510), de 14-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Passa em pequena quantidade para o leite; lactentes mais sensíveis; pode inibir a produção de leite (sobretudo uso repetido). Decidir entre interromper a amamentação ou o tratamento, ponderando benefícios.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/81510/FT_81510.html"
  },
  {
   "id": "hidroxocobalamina",
@@ -87,18 +93,20 @@
   "marcas": "Cyanokit",
   "apres": "pó p/ sol. p/ perf. 5 g",
   "ind": "Intoxicação por cianeto (confirmada ou suspeita), incluindo inalação de fumos de incêndio com acidose láctica, alteração da consciência ou instabilidade.",
-  "ea": "Coloração vermelha da pele, mucosas e urina (dias a semanas); hipertensão transitória; interferência com análises colorimétricas e com a deteção de fugas na hemodiálise.",
+  "ea": "Coloração vermelha reversível da pele e mucosas (até cerca de 15 dias) e da urina; aumento transitório da tensão arterial (máximo no fim da perfusão); reações alérgicas (angioedema, exantema, urticária, prurido); cristais de oxalato na urina e lesão renal aguda com necrose tubular; exantema pustular (face e pescoço); cefaleia, náuseas, desconforto torácico, dispneia. Interferência com análises laboratoriais colorimétricas e com máquinas de hemodiálise.",
   "ci": "Nenhuma em situação de risco vital.",
-  "prec": "Colher amostras antes da administração (interferência laboratorial). Via separada de outros fármacos.",
+  "prec": "Não substitui oxigenoterapia nem atrasa suporte (vias aéreas, hidratação, cardiovascular, convulsões) e descontaminação. Hipersensibilidade conhecida à hidroxocobalamina ou vitamina B12: ponderar benefício-risco. Monitorizar função renal (ureia, creatinina) durante 7 dias. Colher amostras (cianeto, análises) antes da administração (interferência laboratorial até 4 dias na bilirrubina; pode interferir na avaliação de queimaduras e na hemodiálise). Administrar por via IV separada de outros fármacos.",
   "intx": "Incompatível na mesma linha com diazepam, dobutamina, dopamina, tiossulfato de sódio e outros.",
   "int": [],
   "pos": "5 g IV em 15 min; 2.ª dose de 5 g em 15 min a 2 h conforme gravidade (máx. 10 g).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "70 mg/kg (máx. 5 g).",
-  "gr": "Utilizável (risco vital).",
+  "ped": "Lactentes a adolescentes (0–18 anos): 70 mg/kg (máx. 5 g) como dose inicial; 2.ª dose igual se necessário; dose total máxima 140 mg/kg (máx. 10 g).",
+  "gr": "Utilizável em situação de risco vital: dados insuficientes e efeitos teratogénicos em animais; o RCM admite a administração na grávida (máx. duas injeções, risco vital, ausência de alternativa). Notificar a exposição ao titular da AIM.",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Cyanokit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "A amamentação não é contraindicação, mas recomenda-se interromper a amamentação após a administração (sem dados em lactentes).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cyanokit-epar-product-information_pt.pdf"
  },
  {
   "id": "emulsao-lipidica",
@@ -109,7 +117,7 @@
   "apres": "emulsão p/ perf. 20%",
   "ind": "Toxicidade sistémica por anestésicos locais (convulsões, arritmias, paragem); off-label: intoxicações graves por fármacos lipossolúveis refratárias (bupivacaína, verapamilo, tricíclicos), após consulta especializada.",
   "ea": "Pancreatite, interferência laboratorial (lipemia), síndrome de dificuldade respiratória aguda, sobrecarga de volume.",
-  "ci": "Hipersensibilidade a soja ou ovo (relativa em emergência).",
+  "ci": "Hipersensibilidade a soja, ovo ou amendoim (relativa em emergência vital). No RCM do Intralipid: choque agudo, hiperlipidemia grave, insuficiência hepática grave, síndrome hemofagocítico (não considerados na ficha para o uso em urgência; confirmar).",
   "prec": "Continuar suporte avançado de vida; paragem por anestésico local pode exigir reanimação prolongada.",
   "intx": "Pode reduzir efeito de fármacos lipossolúveis administrados em simultâneo.",
   "int": [],
@@ -119,7 +127,8 @@
   "ped": "Mesma dose por kg.",
   "gr": "Utilizável (risco vital).",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Intralipid 200 mg/ml (AEMPS/CIMA, Espanha, nreg 43165), de 30-09-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/43165/FT_43165.html"
  },
  {
   "id": "sugamadex",
@@ -128,10 +137,10 @@
   "sub": "Antídotos",
   "marcas": "Bridion; genéricos",
   "apres": "sol. inj. 100 mg/mL",
-  "ind": "Reversão do bloqueio neuromuscular induzido por rocurónio ou vecurónio (incluindo reversão imediata em \"não intubo, não oxigeno\").",
+  "ind": "Reversão do bloqueio neuromuscular induzido por rocurónio ou vecurónio em adultos; em crianças (nascimento a 17 anos) apenas reversão de rotina do bloqueio por rocurónio. Reversão imediata (16 mg/kg) só após rocurónio; sem dados com vecurónio nem em crianças. Utilização em \"não intubo, não oxigeno\": não consta do RCM; confirmar.",
   "ea": "Bradicardia, hipotensão, náuseas, tosse; anafilaxia (rara); recurarização.",
   "ci": "Hipersensibilidade.",
-  "prec": "Reduz eficácia dos contracetivos hormonais (equivale a esquecer uma toma: usar método adicional durante 7 dias). Prolonga ligeiramente aPTT/INR.",
+  "prec": "Reduz a eficácia dos contracetivos hormonais: um bólus equivale a esquecer uma toma de contracetivo oral (seguir o folheto do contracetivo); em contracetivos hormonais não orais, usar método não hormonal adicional durante 7 dias. Prolonga ligeiramente aPTT e INR (≤30 min); precaução com anticoagulantes, INR >3,5 ou 16 mg/kg. Bradicardia acentuada rara (minutos após a dose). Manter ventilação assistida até recuperação da respiração espontânea. Reações de hipersensibilidade (incl. anafilaxia).",
   "intx": "Contracetivos hormonais (↓ eficácia); toremifeno e ácido fusídico (deslocação do rocurónio).",
   "int": [
    [
@@ -145,13 +154,15 @@
     2
    ]
   ],
-  "pos": "Bloqueio moderado: 2 mg/kg IV. Profundo: 4 mg/kg. Reversão imediata após 1,2 mg/kg de rocurónio: 16 mg/kg.",
-  "ir": "ClCr <30: não recomendado.",
-  "ih": "Precaução.",
-  "ped": "2–17 anos: 2 mg/kg (rotina).",
-  "gr": "Utilizável.",
+  "pos": "Reversão de rotina: 2 mg/kg IV (bólus em 10 s) se reaparecimento de T2; 4 mg/kg se recuperação ≥1–2 PTC.\nReversão imediata após rocurónio 1,2 mg/kg: 16 mg/kg (3 min após).\nRecorrência de bloqueio: repetir 4 mg/kg.\nReadministração de bloqueador: após ≤4 mg/kg, 5 min (rocurónio 1,2 mg/kg) ou 4 h (rocurónio 0,6 mg/kg ou vecurónio 0,1 mg/kg); após 16 mg/kg, 24 h.",
+  "ir": "ClCr 30–79: mesma dose que no adulto sem compromisso renal (espera de 24 h para reutilizar rocurónio 0,6 mg/kg ou vecurónio 0,1 mg/kg após reversão de rotina); <30 (incluindo diálise): não recomendado.",
+  "ih": "Sem estudos. Compromisso ligeiro a moderado: sem ajuste (eliminação sobretudo renal). Precaução em compromisso grave ou com coagulopatia.",
+  "ped": "Nascimento–17 anos, só rocurónio e reversão de rotina: 2 mg/kg (reaparecimento de T2) ou 4 mg/kg (≥1–2 PTC). Reversão imediata não estudada. Bridion 100 mg/ml pode ser diluído a 10 mg/ml.",
+  "gr": "Sem dados clínicos; estudos em animais sem efeitos nefastos. Administrar com precaução.",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Bridion (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Excretado no leite em animais; a absorção oral de ciclodextrinas é baixa e não se prevê efeito no lactente após dose única. Decidir entre descontinuar a amamentação ou a terapêutica.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/bridion-epar-product-information_pt.pdf"
  },
  {
   "id": "protamina",
@@ -160,10 +171,10 @@
   "sub": "Antídotos",
   "marcas": "Protamina (vários)",
   "apres": "sol. inj. 10 mg/mL",
-  "ind": "Reversão da heparina não fracionada (sobredosagem, hemorragia, pós-circulação extracorporal); reversão parcial das heparinas de baixo peso molecular.",
+  "ind": "Neutralização da ação anticoagulante da heparina e das HBPM; restabelecimento rápido do tempo de coagulação após heparina em cirurgia, circulação extracorporal ou diálise; tratamento de hemorragia por heparina. Reversão apenas parcial das HBPM (não consta do RCM; confirmar).",
   "ea": "Hipotensão, bradicardia, anafilaxia, hipertensão pulmonar (administração rápida); efeito anticoagulante em excesso.",
   "ci": "Hipersensibilidade.",
-  "prec": "Administrar lentamente (≤5 mg/min). Risco aumentado de reação em diabéticos com insulina NPH, alérgicos ao peixe, vasectomizados.",
+  "prec": "Administrar lentamente (<5 mg/min): administração rápida causa hipotensão grave e bradicardia. Risco aumentado de anafilaxia em alergia a peixe, vasectomizados ou inférteis, diabéticos com insulina NPH (protamina) e exposição prévia a protamina. Não é antídoto de cumarínicos. Doses excessivas têm efeito anticoagulante; possível efeito rebound (30 min a 18 h, sobretudo após circulação extracorporal). Monitorizar aPTT/ACT.",
   "intx": "Heparinas (neutralização).",
   "int": [
    [
@@ -172,13 +183,15 @@
     2
    ]
   ],
-  "pos": "Heparina não fracionada: 1 mg por 100 UI de heparina administradas nas últimas 2–3 h (máx. 50 mg).\nEnoxaparina (<8 h): 1 mg por 1 mg de enoxaparina; repetir 0,5 mg/mg se persistir hemorragia.",
+  "pos": "Heparina não fracionada: 1 mg de protamina (0,1 ml) por 100 UI de heparina a neutralizar se passaram <15 min desde a heparina; reduzir proporcionalmente com o tempo (0,5 mg/100 UI aos 30 min, e assim sucessivamente). Máx. 50 mg numa dose. Com circulação extracorporal, guiar por aPTT/ACT 5–15 min após.\nHBPM: se passou mais de uma semivida (bemiparina 5,3 h, dalteparina 2 h, enoxaparina 4 h, nadroparina 8–10 h, tinzaparina 1,5 h), dividir a dose calculada por 2, em injeções intermitentes ou perfusão contínua. Enoxaparina (<8 h): 1 mg por 1 mg de enoxaparina; repetir 0,5 mg/mg se persistir hemorragia (não consta do RCM; confirmar).\nIV lenta (≈10 min, <5 mg/min).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "Igual ao adulto por dose de heparina.",
-  "gr": "Utilizável.",
+  "ped": "Eficácia e segurança não estabelecidas em crianças e adolescentes; se considerado necessário, usar com precaução e controlo estrito da coagulação.",
+  "gr": "Não recomendada na gravidez, salvo se claramente necessário (sem estudos de toxicidade reprodutiva).",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Protamina Hospira 10 mg/ml (AEMPS/CIMA, Espanha, nreg 45777), de 21-09-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem informação suficiente; recomenda-se evitar a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/45777/FT_45777.html"
  },
  {
   "id": "desferroxamina",
@@ -187,19 +200,21 @@
   "sub": "Antídotos",
   "marcas": "Desferal",
   "apres": "pó p/ sol. inj. 500 mg",
-  "ind": "Intoxicação aguda grave por ferro; sobrecarga crónica de ferro (transfusões); sobrecarga de alumínio na DRC.",
+  "ind": "Intoxicação aguda por ferro; sobrecarga crónica de ferro (hemossiderose transfusional, talassemia major, hemocromatose quando a flebotomia não é possível, porfíria cutânea tardia sem tolerância à flebotomia); sobrecarga crónica de alumínio na DRC terminal em diálise (osteopatia, encefalopatia, anemia); diagnóstico de sobrecarga de ferro ou alumínio (teste de desferroxamina).",
   "ea": "Hipotensão (perfusão rápida), urina cor de vinho; lesão renal; síndrome de dificuldade respiratória (perfusões prolongadas >24 h); infeções por Yersinia e mucormicose; toxicidade ocular e auditiva (uso crónico).",
   "ci": "Hipersensibilidade (relativa em intoxicação grave).",
   "prec": "Na intoxicação aguda, não exceder 24 h de perfusão sem reavaliação. Contactar CIAV.",
-  "intx": "Vitamina C (cardiotoxicidade em sobrecarga de ferro); proclorperazina (perda de consciência).",
+  "intx": "Vitamina C em doses altas (>500 mg/dia): disfunção cardíaca em sobrecarga grave de ferro (não exceder 200 mg/dia, iniciar após 1 mês de tratamento, evitar em IC); proclorperazina (alteração temporária da consciência); cintigrafia com gálio-67 distorcida (suspender 48 h antes).",
   "int": [],
-  "pos": "Intoxicação aguda: 15 mg/kg/h IV (máx. 80 mg/kg/24 h), reduzir após 4–6 h.\nSobrecarga crónica: 20–60 mg/kg/dia SC em 8–12 h, 5–7 dias/semana.",
-  "ir": "Precaução (o complexo ferrioxamina é eliminado pelo rim; dialisável).",
-  "ih": "Sem ajuste.",
-  "ped": "Igual ao adulto por kg.",
-  "gr": "Utilizável em intoxicação grave.",
+  "pos": "Intoxicação aguda por ferro (complemento das medidas convencionais): perfusão IV contínua 15 mg/kg/h, a reduzir após 4–6 h, sem exceder 80 mg/kg em 24 h; manter até ausência de sinais de toxicidade sistémica, ferro sérico normal/baixo e resolução da urina cor de vinho.\nSobrecarga crónica de ferro: média diária 20–60 mg/kg (≈25 mg/kg com ferritina <2000 ng/ml; ≈35 mg/kg com 2000–3000; até 55 mg/kg se superior); SC lenta em 8–12 h, 5–7 dias/semana; não exceder regularmente 50 mg/kg/dia; iniciar após 10–20 transfusões ou ferritina ≥1000 ng/ml.\nSobrecarga de alumínio na DRC terminal: 5 mg/kg 1×/semana (IV lenta nos últimos 60 min da diálise, ou 5 h antes se Al sérico >300 ng/ml; intraperitoneal na DPCA).",
+  "ir": "Precaução na insuficiência renal grave (cerca de metade dos complexos metálicos é eliminada por via renal; complexos de ferro e alumínio dialisáveis; doentes em diálise com ferritina baixa são mais propensos a reações oculares e auditivas); monitorizar a creatinina. O RCM não define escalões de ClCr.",
+  "ih": "Sem estudos em insuficiência hepática; usar com precaução.",
+  "ped": "Início da quelação <3 anos: dose média diária ≤40 mg/kg e vigiar de perto o crescimento; crianças em tratamento: peso e crescimento a cada 3 meses. Intoxicação aguda: doses por kg do adulto (não consta do RCM a distinção pediátrica; confirmar).",
+  "gr": "Dados limitados; toxicidade reprodutiva/teratogenicidade em coelhos. Usar só se o benefício esperado superar o risco para o feto (utilizável em intoxicação grave).",
   "tags": "antidoto, quelante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Desferin 500 mg (AEMPS/CIMA, Espanha, nreg 39710), de 24-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Desconhece-se se passa para o leite materno; decidir entre abster-se de amamentar ou do medicamento.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39710/FT_39710.html"
  },
  {
   "id": "anticorpos-antidigoxina",
@@ -240,11 +255,11 @@
   "sub": "Antídotos",
   "marcas": "Proveblue",
   "apres": "sol. inj. 5 mg/mL",
-  "ind": "Metemoglobinemia adquirida sintomática ou com MetHb >20–30%; off-label: choque vasoplégico refratário.",
+  "ind": "Tratamento sintomático agudo da meta-hemoglobinemia induzida por fármacos e produtos químicos, em adultos, crianças e adolescentes (0–17 anos); habitualmente MetHb >20–30% (não consta do RCM; confirmar). Choque vasoplégico refratário: uso fora do RCM (confirmar).",
   "ea": "Coloração azul da urina e pele, náuseas, dor torácica, cefaleia; hemólise (défice de G6PD); síndrome serotoninérgica (inibidor da MAO).",
-  "ci": "Défice de G6PD (risco de hemólise e ineficácia); metemoglobinemia por nitrito na intoxicação por cianeto; tratamento com serotoninérgicos (relativo).",
-  "prec": "Pode interferir com oximetria de pulso.",
-  "intx": "ISRS, IRSN, clomipramina e outros serotoninérgicos: síndrome serotoninérgica grave.",
+  "ci": "Hipersensibilidade ao cloreto de metiltionínio ou a outros corantes tiazínicos; défice de G6PD (hemólise); défice de NADPH-redutase; meta-hemoglobinemia induzida por nitrito no tratamento da intoxicação por cianeto; meta-hemoglobinemia por intoxicação por clorato. Medicamentos serotoninérgicos: evitar (ver precauções).",
+  "prec": "Injetar muito lentamente (5 min; pode ser diluído em glucose a 5%, com precaução em diabéticos). Pode interferir com a oximetria de pulso (usar co-oximetria) e com o BIS. Colore a urina e fezes de azul-esverdeado e a pele de azul. Fotossensibilidade cutânea. Monitorizar ECG e TA. Anilina/dapsona: agravamento da hemólise e corpos de Heinz (máx. 4 mg/kg). Ausência de resposta sugere défice de citocromo b5-redutase, G6PD ou sulfemoglobinemia. Máxima precaução em <3 meses.",
+  "intx": "ISRS, IRSN, bupropiona, buspirona, clomipramina, mirtazapina, venlafaxina, IMAO e opioides (tramadol, fentanilo, petidina, dextrometorfano): síndrome serotoninérgica grave; se inevitável, menor dose e observação até 4 h. Inibidor potente de OCT2/MATE (metformina, cimetidina, aciclovir: aumento transitório da exposição).",
   "int": [
    [
     "serotoninergico",
@@ -252,13 +267,15 @@
     3
    ]
   ],
-  "pos": "1–2 mg/kg IV em 5 min; repetir 1 mg/kg após 30–60 min se necessário (máx. 7 mg/kg).",
-  "ir": "Precaução.",
-  "ih": "Sem ajuste.",
+  "pos": "1–2 mg/kg IV (0,2–0,4 ml/kg) muito lento, em 5 min; se persistirem sintomas ou MetHb elevada, repetir 1–2 mg/kg 1 h após a 1.ª dose. Dose cumulativa máxima 7 mg/kg (4 mg/kg se MetHb por anilina ou dapsona). Habitualmente o tratamento não excede 1 dia.",
+  "ir": "TFG 60–89: sem ajuste; 30–59: 1–2 mg/kg (se 1 mg/kg, pode repetir 1 mg/kg após 1 h; dose cumulativa máx. 2 mg/kg); 15–29: dose única 1 mg/kg (máx. cumulativo 1 mg/kg); <15 e doença renal terminal: segurança e eficácia não estabelecidas. Lactentes ≤3 meses e recém-nascidos com TFG 15–59: precaução (considerar <0,5 mg/kg).",
+  "ih": "Sem recomendação de ajuste possível com os dados disponíveis.",
   "ped": ">3 meses: 1–2 mg/kg; ≤3 meses: 0,3–0,5 mg/kg.",
-  "gr": "Evitar (teratogénico intra-amniótico); usar se risco vital.",
+  "gr": "Evitar, salvo se claramente necessário (toxicidade reprodutiva em animais; dados insuficientes), p. ex. meta-hemoglobinemia potencialmente fatal.",
   "tags": "antidoto, imao",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "RCM Cloreto de metiltionina Proveblue (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "al": "Interromper a amamentação durante até 8 dias após o tratamento (desconhece-se a excreção no leite).",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/methylthioninium-chloride-proveblue-epar-product-information_pt.pdf"
  },
  {
   "id": "dantroleno",
@@ -269,9 +286,9 @@
   "apres": "pó p/ sol. inj. 20 mg (Dantrium); 120 mg (Agilus)",
   "ind": "Hipertermia maligna; off-label: síndrome maligno dos neurolépticos, hipertermia grave por fármacos simpaticomiméticos.",
   "ea": "Fraqueza muscular, flebite, hepatotoxicidade (uso oral prolongado), sonolência.",
-  "ci": "Nenhuma na hipertermia maligna.",
-  "prec": "Reconstituição demorada (Dantrium: 60 mL de água por frasco). Ter stock disponível onde se usam halogenados ou suxametónio.",
-  "intx": "Antagonistas do cálcio IV (verapamilo, diltiazem): hipercaliemia e colapso cardiovascular.",
+  "ci": "Hipersensibilidade ao dantroleno ou a excipientes; na hipertermia maligna com risco de vida o benefício sobrepõe-se, em regra, ao risco (não consta do RCM; confirmar).",
+  "prec": "Reconstituição: Agilus, 20 ml de água por frasco (volume final 22,6 ml); Dantrium, 60 ml por frasco (não consta do RCM do Agilus; confirmar). Ter stock onde se usam halogenados ou suxametónio. Via IV exclusiva: evitar extravasamento (pH 9,5; necrose) e injeção intra-arterial. Precaução na hipercaliemia. Hidroxipropilbetadex: hipoacusia (reavaliar o diagnóstico se >10 mg/kg). Lesão hepática no uso oral prolongado.",
+  "intx": "Antagonistas do cálcio (verapamilo, diltiazem): hipercaliemia e colapso cardiovascular/insuficiência cardíaca; associação não recomendada. Relaxantes neuromusculares não despolarizantes (vecurónio): potenciação do efeito.",
   "int": [
    [
     "verapamilo",
@@ -285,11 +302,13 @@
    ]
   ],
   "pos": "Hipertermia maligna: 2,5 mg/kg IV em bólus rápido; repetir 1 mg/kg até controlo (até 10 mg/kg ou mais).",
-  "ir": "Sem ajuste.",
+  "ir": "Sem ajuste de dose definido; o excipiente hidroxipropilbetadex do Agilus acumula-se na insuficiência renal (risco de hipoacusia): precaução.",
   "ih": "Sem ajuste em agudo.",
   "ped": "Igual ao adulto por kg.",
-  "gr": "Utilizável em risco vital.",
+  "gr": "Dados limitados; descritas atonia uterina puerperal e síndrome do recém-nascido hipotónico com dantroleno IV (cesariana); atravessa a placenta. Utilizável em risco vital.",
   "tags": "antidoto, relaxante-muscular",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Agilus 120 mg (AEMPS/CIMA, Espanha, nreg 1241805001; data não indicada no CIMA), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretado no leite: interromper a amamentação durante o tratamento; pode retomar-se 60 h após a última administração.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1241805001/FT_1241805001.html"
  }
 ]
