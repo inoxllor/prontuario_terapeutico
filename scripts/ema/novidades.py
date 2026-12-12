@@ -23,6 +23,14 @@ import openpyxl
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 
 
+RETIRADA = "Withdrawal / expiry / revocation / lapse of marketing authorisation date"
+SUSPENSAO = "Suspension of marketing authorisation date"
+COLUNAS = ["Category", "Name of medicine", "Medicine status", "Opinion status",
+           "International non-proprietary name (INN) / common name", "ATC code (human)", "Therapeutic indication",
+           "Generic", "Biosimilar", "Orphan medicine", "Opinion adopted date", "Marketing authorisation date",
+           RETIRADA, SUSPENSAO, "Medicine URL"]
+
+
 def norm(s):
     return re.sub(r"\s+", " ", str(s or "").strip().lower())
 
@@ -48,6 +56,9 @@ def ler(caminho):
             linhas.append(dict(zip(cab, r)))
     if cab is None:
         sys.exit("Cabeçalho 'Category' não encontrado: o formato do ficheiro da EMA mudou.")
+    falta = [c for c in COLUNAS if c not in cab]
+    if falta:
+        sys.exit("Colunas em falta no ficheiro da EMA (o formato mudou, relatório não publicado): " + "; ".join(falta))
     return linhas, gerado
 
 
@@ -95,8 +106,8 @@ def main():
 
     aut = recentes("Marketing authorisation date", lambda m: m.get("Medicine status") == "Authorised")
     par = recentes("Opinion adopted date", lambda m: m.get("Medicine status") == "Opinion" and m.get("Opinion status") == "Positive")
-    ret = [m for campo in ("Withdrawal / expiry / revocation / lapse of marketing authorisation date", "Suspension of marketing authorisation date")
-           for m in recentes(campo)]
+    # Só autorizações efetivas (com data de autorização); exclui retiradas de pedidos ou de rolling review.
+    ret = [m for campo in (RETIRADA, SUSPENSAO) for m in recentes(campo, lambda m: data(m.get("Marketing authorisation date")))]
 
     cab = "| Medicamento | INN | ATC | Data | Tipo | Tem ficha? | Indicação (EMA, EN) |\n|---|---|---|---|---|---|---|"
     out = [f"Novidades da EMA entre {desde:%d-%m-%Y} e {hoje:%d-%m-%Y} (medicamentos de uso humano, autorização centralizada).",
@@ -107,7 +118,7 @@ def main():
                                  ("Retirados, expirados, revogados ou suspensos", ret, None)):
         out += [f"## {titulo}: {len(lista)}", ""]
         if lista:
-            out += [cab] + [linha(m, codigos, nomes, campo or next(c for c in ("Withdrawal / expiry / revocation / lapse of marketing authorisation date", "Suspension of marketing authorisation date") if m.get(c))) for m in lista]
+            out += [cab] + [linha(m, codigos, nomes, campo or next(c for c in (RETIRADA, SUSPENSAO) if m.get(c))) for m in lista]
         else:
             out.append("Nenhum.")
         out.append("")

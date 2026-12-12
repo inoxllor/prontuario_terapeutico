@@ -8,6 +8,10 @@ on:
     - cron: "0 7 1 * *"   # dia 1 de cada mês, 07:00 UTC
   workflow_dispatch:
 
+concurrency:
+  group: ema-novidades
+  cancel-in-progress: false
+
 permissions:
   contents: read
   issues: write
@@ -31,5 +35,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           titulo="Novidades da EMA — $(date -u +%Y-%m)"
-          n=$(gh issue list --state all --search "\"$titulo\" in:title" --json number,title --jq ".[] | select(.title == \"$titulo\") | .number" | head -1)
+          # Só issues criados por esta automação (github-actions), com o título exato do mês.
+          n=$(gh issue list --state all --author "app/github-actions" --search "\"$titulo\" in:title" --json number,title --jq ".[] | select(.title == \"$titulo\") | .number" | head -1)
           if [ -n "$n" ]; then gh issue edit "$n" --body-file novidades.md; else gh issue create --title "$titulo" --body-file novidades.md; fi
