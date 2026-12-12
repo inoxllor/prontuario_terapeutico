@@ -833,7 +833,8 @@
   "tags": "insulina, antidiabetico-hipo",
   "fonte": "RCM Humalog (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2006). Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/humalog-epar-product-information_pt.pdf",
-  "al": "Compatível; pode ser necessário ajustar a dose de insulina e/ou a dieta."
+  "al": "Compatível; pode ser necessário ajustar a dose de insulina e/ou a dieta.",
+  "vias": "SC, IV"
  },
  {
   "id": "insulina-humana",
@@ -912,7 +913,8 @@
   "tags": "insulina, antidiabetico-hipo",
   "fonte": "RCM Insulatard (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/insulatard-epar-product-information_pt.pdf",
-  "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada."
+  "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada.",
+  "vias": "SC"
  },
  {
   "id": "insulina-degludec",
@@ -951,7 +953,8 @@
   "tags": "insulina, antidiabetico-hipo",
   "fonte": "RCM Tresiba (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 21-09-2017). Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/tresiba-epar-product-information_pt.pdf",
-  "al": "Sem experiência clínica; não são esperados efeitos metabólicos no lactente."
+  "al": "Sem experiência clínica; não são esperados efeitos metabólicos no lactente.",
+  "vias": "SC"
  },
  {
   "id": "cabergolina",

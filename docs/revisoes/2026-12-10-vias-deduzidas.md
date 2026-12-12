@@ -470,3 +470,20 @@ As vias abaixo foram deduzidas **apenas** do texto da própria ficha (apresenta�
 
 O RG validou este relatório. Aplicado o campo `vias` a 434 fichas, com os valores da tabela.
 Não aplicado (por confirmar com o RG): 16 fichas sem via deduzida e 9 em que as apresentações incluem formas injetáveis/perfusão que a dedução não apanhou (amoxicilina-clavulânico, ciprofloxacina, fluconazol, levofloxacina, moxifloxacina, cotrimoxazol, risperidona, tramadol, metoclopramida).
+
+### 25 fichas sem dedução fiável (decisão do RG, 12-12-2026)
+
+O RG aprovou as vias propostas para as 25 fichas que tinham ficado de fora:
+
+| Vias | Fichas |
+|---|---|
+| PO, IV | amoxicilina-clavulanico, ciprofloxacina, fluconazol (sem a via vaginal), levofloxacina, moxifloxacina, cotrimoxazol |
+| PO, IV, IM | metoclopramida, tramadol |
+| PO, IM | risperidona |
+| IV | noradrenalina, alteplase, complexo-protrombinico, albumina-humana, fosfato-de-potassio, lactato-de-ringer, anticorpos-antidigoxina, protamina, ioexol |
+| SC | insulina-degludec, insulina-glargina, insulina-isofanica |
+| SC, IV | insulina-lispro |
+| tópica | adapaleno-peroxido-benzoilo, clorohexidina |
+| inalatória | oxigenio |
+
+Todas as 459 fichas da base passam a ter o campo `vias`. Os testes e2e do caso "deduzidas, não validadas" usam agora uma ficha editada pelo utilizador sem o campo `vias`.

@@ -197,7 +197,8 @@
   "tags": "antidoto",
   "fonte": "Ficha técnica Protamina Hospira 10 mg/ml (AEMPS/CIMA, Espanha, nreg 45777), de 21-09-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem informação suficiente; recomenda-se evitar a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/45777/FT_45777.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/45777/FT_45777.html",
+  "vias": "IV"
  },
  {
   "id": "desferroxamina",
@@ -253,7 +254,8 @@
   "ped": "Dose por cálculo.",
   "gr": "Utilizável em risco vital.",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "IV"
  },
  {
   "id": "azul-de-metileno",

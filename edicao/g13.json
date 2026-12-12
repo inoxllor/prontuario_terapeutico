@@ -68,7 +68,8 @@
   "tags": "antissetico",
   "fonte": "Ficha técnica Cristalmina 10 mg/ml solución cutánea (AEMPS/CIMA, Espanha, nreg 56549), de 12-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56549/FT_56549.html",
-  "al": "Desconhece-se se a cloro-hexidina é excretada no leite; ter em conta o possível risco de efeitos sistémicos."
+  "al": "Desconhece-se se a cloro-hexidina é excretada no leite; ter em conta o possível risco de efeitos sistémicos.",
+  "vias": "tópica"
  },
  {
   "id": "iodopovidona",
@@ -361,7 +362,8 @@
   "tags": "retinoide",
   "fonte": "Ficha técnica Epiduo 1 mg/g + 25 mg/g gel (e Epiduo Forte 3 mg/g + 25 mg/g gel, nreg 81359) (AEMPS/CIMA, Espanha, nreg 69445), de 15-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/69445/FT_69445.html",
-  "al": "Pode ser utilizado (exposição sistémica insignificante); evitar a aplicação no peito."
+  "al": "Pode ser utilizado (exposição sistémica insignificante); evitar a aplicação no peito.",
+  "vias": "tópica"
  },
  {
   "id": "metronidazol-topico",

@@ -12,6 +12,9 @@ async function abrir(page, { renal, rota = "" } = {}) {
   await expect(page.getByRole("status")).toContainText(`${TOTAL_FICHAS} fármacos`);
   return erros;
 }
+// Todas as fichas da base já têm vias validadas: o caso deduzido usa uma ficha editada pelo utilizador sem o campo vias.
+const FICHA_SEM_VIAS = { "metoclopramida": { dci: "Metoclopramida", grupo: 6, apres: "Comprimidos 10 mg", pos: "Adultos: 10 mg PO até 3 vezes/dia.", intx: "Sem interações clinicamente relevantes descritas.", int: [] } };
+const semVias = (page) => page.addInitScript((v) => localStorage.setItem("prontuario-local", JSON.stringify(v)), FICHA_SEM_VIAS);
 const abrirPosologia = async (page, id) => {
   await page.goto(`./#/ficha/${id}`);
   await page.getByRole("tab", { name: "Posologia" }).click();
@@ -61,6 +64,7 @@ test("v2: ficha mostra o código ATC com fonte, data e estado não validado", as
 });
 
 test("v2: posologia indica as vias de administração", async ({ page }) => {
+  await semVias(page);
   await abrir(page);
   await abrirPosologia(page, "metoclopramida");
   await expect(page.getByTestId("vias")).toContainText("PO");

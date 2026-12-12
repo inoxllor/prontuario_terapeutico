@@ -664,7 +664,8 @@
   "tags": "fibrinolitico",
   "fonte": "Ficha técnica Actilyse (pó e solvente para solução injetável e para perfusão) (AEMPS/CIMA, Espanha, nreg 59494), de 01-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59494/FT_59494.html",
-  "al": "Desconhece-se se é excretada no leite; precaução; ponderar interromper a amamentação nas primeiras 24 h após o uso."
+  "al": "Desconhece-se se é excretada no leite; precaução; ponderar interromper a amamentação nas primeiras 24 h após o uso.",
+  "vias": "IV"
  },
  {
   "id": "tenecteplase",
@@ -788,7 +789,8 @@
   "tags": "hemostatico, antidoto",
   "fonte": "Ficha técnica Octaplex 1000 UI pó e solvente para solução para perfusão (AEMPS/CIMA, Espanha, nreg 80417), de 02-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/80417/FT_80417.html",
-  "al": "Segurança não estabelecida: usar só se claramente indicado."
+  "al": "Segurança não estabelecida: usar só se claramente indicado.",
+  "vias": "IV"
  },
  {
   "id": "idarucizumab",
