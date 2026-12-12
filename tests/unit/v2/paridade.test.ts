@@ -1,5 +1,6 @@
 // Paridade v1 ↔ v2: as funções da v1 são lidas do index.html e executadas num contexto isolado,
 // e comparadas com as da v2 em TODAS as fichas. Qualquer diferença de comportamento falha aqui.
+import { TOTAL_FICHAS } from "../../total-fichas.mjs";
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import vm from "node:vm";
@@ -71,6 +72,6 @@ describe("paridade v1 ↔ v2", () => {
     }
   });
   it("linhas dos índices cobrem todas as fichas", () => {
-    for (const t of ["gravidez", "aleitamento", "pediatria"] as const) expect(linhasIndice(t, fichas)).toHaveLength(459);
+    for (const t of ["gravidez", "aleitamento", "pediatria"] as const) expect(linhasIndice(t, fichas)).toHaveLength(TOTAL_FICHAS);
   });
 });

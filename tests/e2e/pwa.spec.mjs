@@ -1,7 +1,7 @@
 // PWA: manifest, service worker, funcionamento offline e indicação da origem/data dos dados.
 import { test, expect } from "@playwright/test";
 
-const TOTAL_FICHAS = 459;
+import { TOTAL_FICHAS } from "../total-fichas.mjs";
 
 test("manifest válido e ícones acessíveis", async ({ page, request }) => {
   await page.goto("v1/");
