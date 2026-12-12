@@ -5,3 +5,5 @@ playwright-report/
 app/public/data/
 _site/
 app/public/icons/
+/lighthouse-relatorios/
+/.lighthouseci/
