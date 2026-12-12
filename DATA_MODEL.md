@@ -8,8 +8,8 @@ Cada ficha é um objeto plano. Fonte de verdade: `scripts/lib/dados.mjs` (valida
 |---|---|---|---|
 | `id` | texto | sim | identificador estável, minúsculas e hífens (ex.: `acido-valproico`). Nunca reutilizar. |
 | `dci` | texto | sim | Denominação Comum Internacional |
-| `grupo` | inteiro 1–21 | sim | grupo farmacoterapêutico (Despacho n.º 4742/2014); 21 = Plantas medicinais (fora do Prontuário, D21) |
-| `cod` | texto | recomendado | subgrupo PT (ex.: `3.4.2.1`); tem de existir em `PT.subs` e pertencer ao `grupo`. Grupos 17 e 21 não têm subgrupos. |
+| `grupo` | inteiro 1–22 | sim | grupo farmacoterapêutico (Despacho n.º 4742/2014); 21 = Plantas medicinais (fora do Prontuário, D21); 22 = Em investigação: psicadélicos (sem AIM, D23) |
+| `cod` | texto | recomendado | subgrupo PT (ex.: `3.4.2.1`); tem de existir em `PT.subs` e pertencer ao `grupo`. Grupos 17, 21 e 22 não têm subgrupos. |
 | `sub` | texto | não | nome livre do subgrupo (usado quando não há `cod`) |
 | `marcas`, `apres` | texto | sim | nomes comerciais; apresentações |
 | `vias` | texto | não | vias de administração separadas por vírgula, do vocabulário: PO, SL, IV, IM, SC, inalatória, nasal, tópica, oftálmica, auricular, retal, vaginal, transdérmica. Sem o campo, a interface deduz as vias do texto de `apres` e `pos` e marca-as como não validadas. |

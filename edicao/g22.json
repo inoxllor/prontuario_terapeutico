@@ -1,0 +1,430 @@
+[
+  {
+    "id": "psilocibina",
+    "dci": "Psilocibina",
+    "marcas": "Sem AIM em Portugal/UE. Em investigação: COMP360 (psilocibina sintética, Compass Pathways).",
+    "apres": "Ensaios: cápsulas de psilocibina sintética (1, 10 e 25 mg). Uso não médico: cogumelos Psilocybe, com teor muito variável.",
+    "ind": "Sem indicação autorizada em Portugal/UE. Em investigação: depressão resistente (COMP360: 2 ensaios de fase 3 positivos, pedido à FDA previsto para o fim de 2026), depressão major, perturbação de uso de álcool e tabaco, ansiedade e depressão em doença oncológica. Prescrição autorizada fora deste quadro só em regimes especiais: Austrália (psiquiatras autorizados, depressão resistente, desde 07/2023) e Chéquia (preparação magistral, desde 01/01/2026).",
+    "ea": "Agudos (4–6 h): cefaleia (muito frequente, pode durar 24–48 h), náuseas, ansiedade, alterações da perceção, reação psicológica difícil, ↑ ligeiro a moderado da PA e da FC. Ensaios na depressão resistente: ideação e comportamento suicida em alguns doentes, sobretudo nos que não responderam. Raros: psicose prolongada em predispostos, perturbação persistente da perceção (HPPD).\nIntoxicação (Urgência): agitação, pânico, taquicardia, midríase, hipertensão, traumatismos por comportamento; raramente convulsões ou hipertermia. Toxicidade fisiológica baixa: em cogumelos colhidos, excluir confusão com espécies hepatotóxicas ou nefrotóxicas (Amanita, Galerina, Cortinarius). Tratamento: ambiente calmo, benzodiazepina se agitação.",
+    "ci": "Critérios de exclusão dos ensaios (não há contraindicações aprovadas): psicose ou perturbação bipolar (própria ou em familiar de 1.º grau), risco suicida atual elevado, doença cardiovascular não controlada (HTA, doença coronária, arritmia, AVC recente), epilepsia, gravidez e amamentação.",
+    "prec": "Só em ensaio clínico ou regime autorizado, com preparação, supervisão contínua durante a sessão (cerca de 6–8 h) e integração posterior. Vigiar a PA. Não conduzir no dia da sessão. Avaliar o risco suicida antes e nas semanas seguintes. Doses repetidas a longo prazo: preocupação teórica de valvulopatia por agonismo 5-HT2B (sem evidência com doses isoladas).",
+    "intx": "IMAO (incluindo linezolida, azul de metileno e ayahuasca): ↑ efeito e risco serotoninérgico (a psilocina é metabolizada pela MAO-A). Lítio: convulsões descritas com psicadélicos clássicos; evitar. ISRS e IRSN: atenuam o efeito psicadélico; risco serotoninérgico baixo, mas nos ensaios os antidepressivos eram suspensos com redução gradual antes da sessão. Antipsicóticos (antagonistas 5-HT2A) e benzodiazepinas atenuam o efeito e são usados como resgate. Tramadol e bupropiona baixam o limiar convulsivo.",
+    "int": [
+      [
+        "imao",
+        "↑ efeito e risco de síndrome serotoninérgica",
+        3
+      ],
+      [
+        "litio",
+        "convulsões descritas com psicadélicos clássicos: evitar",
+        3
+      ],
+      [
+        "linezolida",
+        "IMAO fraco: ↑ risco serotoninérgico",
+        2
+      ],
+      [
+        "azul-de-metileno",
+        "IMAO: ↑ risco serotoninérgico",
+        2
+      ],
+      [
+        "isrs",
+        "atenua o efeito psicadélico",
+        1
+      ],
+      [
+        "irsn",
+        "atenua o efeito psicadélico",
+        1
+      ],
+      [
+        "antipsicotico",
+        "atenua o efeito (antagonismo 5-HT2A); usado como resgate",
+        1
+      ]
+    ],
+    "pos": "Protocolo de ensaio, não posologia: COMP360 25 mg PO, dose única em sessão supervisionada (fase 2b; 10 mg e 1 mg como comparadores).\nCarhart-Harris 2021: 25 mg PO em 2 sessões com 3 semanas de intervalo.\nAustrália: dose definida pelo psiquiatra autorizado.",
+    "ir": "Sem dados (os ensaios excluíram insuficiência renal significativa). A psilocina é eliminada sobretudo por via renal como glucuronido.",
+    "ih": "Sem dados. A psilocina é metabolizada por glucuronidação (UGT1A10, UGT1A9) e pela MAO-A.",
+    "ped": "Sem dados em <18 anos. Não usar.",
+    "gr": "Sem dados; excluída nos ensaios. Não usar.",
+    "al": "Sem dados; excluída nos ensaios. Não usar.",
+    "tags": "psicadelico, serotoninergico, em-investigacao",
+    "vias": "PO",
+    "rcm": "https://doi.org/10.1056/NEJMoa2206443",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). NEJM 2022;387:1637–48 (COMP360, fase 2b, PMID 36322843); NEJM 2021;384:1402–11 (psilocibina vs escitalopram, PMID 33852780); J Psychopharmacol 2024 (revisão sistemática de interações, PMID 37982394); Expert Opin Drug Saf 2023 (5-HT2B e valvulopatia, PMID 37581427). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM na UE; EMA sem pedido de AIM conhecido. Austrália: prescrição por psiquiatras autorizados desde 07/2023. Chéquia: prescrição em preparação magistral desde 01/01/2026. EUA: COMP360 com 2 ensaios de fase 3 positivos e pedido à FDA previsto (confirmar). Análogo em investigação: CYB003/HLP003 (deuterado, fase 3).",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "mdma",
+    "dci": "MDMA (midomafetamina)",
+    "marcas": "Sem AIM. Em investigação: midomafetamina (Lykos Therapeutics, antes MAPS PBC). A FDA recusou a aprovação em 08/2024 e pediu um novo ensaio de fase 3.",
+    "apres": "Ensaios: cápsulas de cloridrato de MDMA. Uso recreativo (ecstasy, MD): comprimidos ou cristais de teor e pureza variáveis, muitas vezes adulterados (catinonas, PMA/PMMA).",
+    "ind": "Sem indicação autorizada. Em investigação: PTSD moderado a grave, associado a psicoterapia (MAPP1 e MAPP2, fase 3). Austrália: prescrição por psiquiatras autorizados para PTSD desde 07/2023.",
+    "ea": "Ensaios: tensão muscular, bruxismo e trismo, náuseas, ↓ apetite, hiperidrose, sensação de frio, midríase, ↑ PA e FC (dependente da dose), insónia, humor deprimido nos dias seguintes.\nIntoxicação (Urgência): síndrome simpaticomimética e serotoninérgica. Hipertermia (pode ser grave, com rabdomiólise, CID e falência multiorgânica); hiponatremia por SIADH e ingestão excessiva de água (confusão, convulsões, edema cerebral; mais frequente em mulheres); hipertensão, taquiarritmias, SCA, disseção aórtica, hemorragia intracraniana, convulsões, hepatite aguda. Tratamento: arrefecimento ativo, benzodiazepinas, restrição hídrica ou soro hipertónico na hiponatremia sintomática; evitar betabloqueante isolado.",
+    "ci": "Associação com IMAO. Critérios de exclusão dos ensaios (não há contraindicações aprovadas): psicose ou perturbação bipolar (própria ou em familiar de 1.º grau), risco suicida atual elevado, doença cardiovascular não controlada (HTA, doença coronária, arritmia, AVC recente), epilepsia, gravidez e amamentação. Também excluídos nos ensaios: doença hepática, valvulopatia, perturbação de uso de substâncias ativa, peso <48 kg.",
+    "prec": "Só em ensaio ou regime autorizado, com supervisão durante a sessão (cerca de 8 h) e vigilância da PA, FC e temperatura. Hidratação moderada, não excessiva. Potencial de abuso. Avaliar o risco suicida. Neurotoxicidade serotoninérgica descrita no uso recreativo repetido; relevância para doses terapêuticas incerta.",
+    "intx": "Metabolizado pelo CYP2D6 (que o próprio MDMA inibe), CYP1A2, CYP2B6 e CYP3A4. IMAO (moclobemida, selegilina, rasagilina, linezolida): crise hipertensiva e síndrome serotoninérgica fatais descritas; contraindicado. ISRS e IRSN: ↓ efeito (bloqueio do transportador da serotonina) com risco serotoninérgico; nos ensaios eram suspensos. Inibidores fortes do CYP2D6 (paroxetina, fluoxetina, bupropiona) e ritonavir/cobicistate: ↑ concentração (mortes descritas com ritonavir). Lítio e outros serotoninérgicos (tramadol, triptanos): risco serotoninérgico. Estimulantes e simpaticomiméticos: ↑ toxicidade cardiovascular e hipertermia. Tiazidas e outros fármacos que causam SIADH: ↑ risco de hiponatremia.",
+    "int": [
+      [
+        "imao",
+        "crise hipertensiva e síndrome serotoninérgica: contraindicado",
+        3
+      ],
+      [
+        "linezolida",
+        "IMAO: síndrome serotoninérgica",
+        3
+      ],
+      [
+        "serotoninergico",
+        "risco de síndrome serotoninérgica",
+        2
+      ],
+      [
+        "inibidor-cyp2d6",
+        "↑ concentração de MDMA e toxicidade",
+        2
+      ],
+      [
+        "simpaticomimetico",
+        "↑ toxicidade cardiovascular e hipertermia",
+        2
+      ],
+      [
+        "diuretico-tiazida",
+        "↑ risco de hiponatremia",
+        2
+      ],
+      [
+        "litio",
+        "risco serotoninérgico",
+        2
+      ]
+    ],
+    "pos": "Protocolo de ensaio, não posologia (MAPP1/MAPP2): 3 sessões com cerca de 4 semanas de intervalo; em cada uma, 80 mg (1.ª sessão) ou 120 mg PO, com dose suplementar facultativa de metade (40 ou 60 mg) 1,5–2 h depois. Integrado em psicoterapia (3 sessões preparatórias e 9 de integração).",
+    "ir": "Sem dados; insuficiência renal significativa excluída nos ensaios.",
+    "ih": "Metabolismo hepático extenso; doença hepática excluída nos ensaios. Hepatotoxicidade descrita no uso recreativo.",
+    "ped": "Sem dados em <18 anos. Não usar.",
+    "gr": "Sem dados; excluída nos ensaios. Não usar.",
+    "al": "Sem dados; excluída nos ensaios. Não usar.",
+    "tags": "psicadelico, entactogeneo, serotoninergico, simpaticomimetico, em-investigacao",
+    "vias": "PO",
+    "rcm": "https://doi.org/10.1038/s41591-023-02565-4",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Nat Med 2021;27:1025–33 (MAPP1, PMID 33972795); Nat Med 2023;29:2473–80 (MAPP2, PMID 37709999); FDA, carta de resposta completa à Lykos (08/2024); J Psychopharmacol 2024 (interações, PMID 37982394). Protocolos MAPP1/MAPP2 da MAPS. Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM na UE. EUA: FDA recusou a aprovação em 08/2024 (pediu novo ensaio de fase 3). Austrália: prescrição por psiquiatras autorizados para PTSD desde 07/2023.",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "lsd",
+    "dci": "LSD (lisergida)",
+    "marcas": "Sem AIM. Em investigação: MM120/DT120 (tartarato de lisergida, Definium Therapeutics, antes MindMed).",
+    "apres": "Ensaios: comprimido orodispersível (MM120). Uso não médico: papel absorvente (selos) e gotas, com teor variável; vendem-se como LSD análogos (1P-LSD) e NBOMe.",
+    "ind": "Sem indicação autorizada. Em investigação: perturbação de ansiedade generalizada (fase 2b positiva, JAMA 2025; fase 3 em curso) e depressão major (fase 3 com resultados positivos anunciados em 06/2026, por publicar).",
+    "ea": "Agudos (8–12 h): alterações da perceção, ilusões e alucinações, ansiedade, cefaleia, náuseas, midríase, ↑ ligeiro da PA, FC e temperatura. Raros: reação psicótica prolongada, perturbação persistente da perceção (HPPD).\nIntoxicação (Urgência): agitação, pânico, comportamento perigoso, taquicardia; doses maciças raramente causam hipertermia, coma ou coagulopatia. Selos com sabor amargo, convulsões ou sinais simpaticomiméticos marcados sugerem NBOMe (ver ficha 2C-B e NBOMe). Tratamento: ambiente calmo, benzodiazepina.",
+    "ci": "Critérios de exclusão dos ensaios (não há contraindicações aprovadas): psicose ou perturbação bipolar (própria ou em familiar de 1.º grau), risco suicida atual elevado, doença cardiovascular não controlada (HTA, doença coronária, arritmia, AVC recente), epilepsia, gravidez e amamentação.",
+    "prec": "Só em ensaio, com supervisão durante toda a sessão (cerca de 12 h). Não conduzir nas 24 h seguintes. Avaliar o risco suicida.",
+    "intx": "Lítio: convulsões descritas com psicadélicos clássicos; evitar. IMAO: risco serotoninérgico (dados limitados). Inibidores fortes do CYP2D6 (paroxetina, fluoxetina, bupropiona): ↑ exposição ao LSD e dos efeitos. ISRS e IRSN: atenuam o efeito. Antipsicóticos atípicos e benzodiazepinas atenuam o efeito e são usados como resgate.",
+    "int": [
+      [
+        "litio",
+        "convulsões descritas com psicadélicos clássicos: evitar",
+        3
+      ],
+      [
+        "imao",
+        "risco serotoninérgico",
+        2
+      ],
+      [
+        "inibidor-cyp2d6",
+        "↑ exposição ao LSD e efeitos",
+        2
+      ],
+      [
+        "isrs",
+        "atenua o efeito psicadélico",
+        1
+      ],
+      [
+        "antipsicotico",
+        "atenua o efeito; usado como resgate",
+        1
+      ]
+    ],
+    "pos": "Protocolo de ensaio, não posologia: MM120 100 µg PO, dose única em sessão supervisionada (fase 2b testou 25, 50, 100 e 200 µg; 100 µg escolhido para a fase 3).",
+    "ir": "Sem dados.",
+    "ih": "Sem dados. Metabolismo hepático (CYP2D6, CYP3A4 e outros).",
+    "ped": "Sem dados em <18 anos. Não usar.",
+    "gr": "Sem dados; excluída nos ensaios. Não usar.",
+    "al": "Sem dados; excluída nos ensaios. Não usar.",
+    "tags": "psicadelico, serotoninergico, em-investigacao",
+    "vias": "PO, SL",
+    "rcm": "https://doi.org/10.1001/jama.2025.13481",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). JAMA 2025 (MM120 na ansiedade generalizada, fase 2b, PMID 40906494); Br J Psychiatry 2024 (LSD na ansiedade, seguimento de 12 meses, PMID 39078038); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM em nenhum país. Suíça: uso compassivo limitado autorizado caso a caso.",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "ibogaina",
+    "dci": "Ibogaína",
+    "marcas": "Sem AIM e sem medicamento em desenvolvimento avançado. A noribogaína (metabolito ativo) está em investigação.",
+    "apres": "Cloridrato de ibogaína ou extrato da raiz de Tabernanthe iboga, obtidos fora de circuitos regulados (clínicas no México e noutros países, cerimónias).",
+    "ind": "Sem indicação autorizada. Em investigação: perturbação de uso de opioides (desabituação) e traumatismo cranioencefálico com PTSD em veteranos (estudo aberto com magnésio IV para proteção cardíaca, Nat Med 2024). Uso cerimonial (Bwiti, Gabão).",
+    "ea": "Ataxia marcada (muito frequente), náuseas e vómitos, tremor, estado onírico com alucinações durante 24–36 h, insónia.\nCardiotoxicidade: bloqueio dos canais hERG com prolongamento do QT, que pode persistir vários dias (noribogaína de semivida longa); torsade de pointes, FV e morte súbita (dezenas de mortes descritas). Bradicardia, hipotensão, convulsões.\nIntoxicação (Urgência): ECG contínuo prolongado (≥72 h ou até o QTc normalizar), corrigir K+ e Mg2+, sulfato de magnésio IV, evitar fármacos que prolongam o QT; isoprenalina ou pacing nas torsades recorrentes.",
+    "ci": "Não há contraindicações aprovadas. Excluir: QTc prolongado ou síndrome de QT longo, cardiopatia estrutural, bradicardia, hipocaliemia ou hipomagnesiemia, fármacos que prolongam o QT, opioides de longa ação (metadona) ou uso recente de álcool e estimulantes, doença hepática, psicose.",
+    "prec": "Desabituação de opioides com ibogaína seguida de recaída: ↑ risco de overdose (perda de tolerância). Mortes associadas a desabituação sem monitorização, metadona concomitante e cardiopatia. Metabolizadores lentos do CYP2D6: ↑ exposição.",
+    "intx": "Fármacos que prolongam o QT (antiarrítmicos, antipsicóticos, macrólidos, quinolonas, metadona, ondansetrom): risco aditivo de torsade de pointes. Inibidores do CYP2D6 (paroxetina, fluoxetina, bupropiona): ↑ concentração de ibogaína. Opioides, sobretudo metadona: ↑ toxicidade cardíaca e respiratória. Álcool, cocaína e estimulantes: ↑ risco arrítmico. Diuréticos hipocaliemiantes: ↑ risco de torsade.",
+    "int": [
+      [
+        "qt",
+        "prolongamento aditivo do QT, torsade de pointes",
+        3
+      ],
+      [
+        "metadona",
+        "↑ QT e depressão respiratória: evitar",
+        3
+      ],
+      [
+        "inibidor-cyp2d6",
+        "↑ concentração de ibogaína",
+        2
+      ],
+      [
+        "opioide",
+        "↑ toxicidade cardíaca e respiratória",
+        2
+      ],
+      [
+        "diuretico-hipocaliemiante",
+        "hipocaliemia: ↑ risco de torsade",
+        2
+      ],
+      [
+        "bradicardizante",
+        "bradicardia: ↑ risco de torsade",
+        2
+      ]
+    ],
+    "pos": "Protocolo de ensaio, não posologia: Nat Med 2024: ibogaína cerca de 12 mg/kg PO, dose única, com sulfato de magnésio IV e monitorização cardíaca (confirmar no artigo). Em clínicas não reguladas usam-se doses mais altas, associadas às mortes descritas.",
+    "ir": "Sem dados.",
+    "ih": "Metabolizada pelo CYP2D6 em noribogaína (semivida longa, dias). Evitar na doença hepática.",
+    "ped": "Não usar.",
+    "gr": "Sem dados. Não usar.",
+    "al": "Sem dados. Não usar.",
+    "tags": "psicadelico, qt, em-investigacao",
+    "vias": "PO",
+    "rcm": "https://doi.org/10.1038/s41591-023-02705-w",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Nat Med 2024 (magnésio-ibogaína em veteranos com TCE, PMID 38182784); NEJM 2009 (QT longo, PMID 19144953); J Emerg Med 2016 (torsade de pointes, PMID 26329675); Addiction 2026 (complicações cardiovasculares, PMID 41560340). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM em nenhum país. Prioridade na Urgência: QT e arritmias.",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "ayahuasca-dmt",
+    "dci": "Ayahuasca / DMT (N,N-dimetiltriptamina)",
+    "marcas": "Sem AIM. Em investigação: DMT IV ou inalada (fase 1–2, depressão major).",
+    "apres": "Ayahuasca: decocção de Banisteriopsis caapi (harmina, harmalina e tetra-hidroharmina, IMAO-A reversíveis) com Psychotria viridis (DMT), de teor variável, usada em cerimónias e retiros. DMT isolada: fumada ou vaporizada (efeito de 5–20 min) ou IV nos ensaios.",
+    "ind": "Sem indicação autorizada. Em investigação: depressão resistente (ayahuasca, ensaio aleatorizado pequeno, Psychol Med 2019; DMT IV em fase 2) e perturbações de uso de substâncias.",
+    "ea": "Vómitos (muito frequentes, a chamada purga) e diarreia, náuseas, ↑ PA e FC, midríase, tremor, ansiedade intensa; alterações da perceção durante 4–6 h com ayahuasca, ou 15–30 min com DMT fumada. Raros: psicose, convulsões.\nIntoxicação (Urgência): agitação, vómitos e desidratação. Síndrome serotoninérgica grave, potencialmente fatal, se associada a antidepressivos ou outros serotoninérgicos, porque a harmina é IMAO-A. Crise hipertensiva com simpaticomiméticos.",
+    "ci": "Não há contraindicações aprovadas. Excluir: toma de ISRS, IRSN, tricíclicos, IMAO, tramadol, triptanos, linezolida, lítio ou simpaticomiméticos; psicose ou perturbação bipolar; doença cardiovascular grave; gravidez.",
+    "prec": "Perguntar ativamente por ayahuasca (retiros na América do Sul e cerimónias na Europa) em doentes com síndrome serotoninérgica. Os antidepressivos têm de estar suspensos há tempo suficiente (≥5 semividas; fluoxetina cerca de 5 semanas).",
+    "intx": "Pelo componente IMAO-A (harmina, harmalina): ISRS, IRSN, tricíclicos, tramadol, dextrometorfano, triptanos, linezolida e azul de metileno → síndrome serotoninérgica (casos fatais). Simpaticomiméticos, MDMA e anfetaminas → crise hipertensiva e toxicidade serotoninérgica. A harmina também inibe o CYP2D6. DMT isolada: degradada rapidamente pela MAO-A, pelo que os IMAO ↑ muito o efeito e a duração.",
+    "int": [
+      [
+        "serotoninergico",
+        "harmina (IMAO-A) + serotoninérgico: síndrome serotoninérgica grave",
+        3
+      ],
+      [
+        "isrs",
+        "síndrome serotoninérgica grave (casos fatais)",
+        3
+      ],
+      [
+        "irsn",
+        "síndrome serotoninérgica grave",
+        3
+      ],
+      [
+        "imao",
+        "↑ marcado do efeito e toxicidade",
+        3
+      ],
+      [
+        "triptano",
+        "síndrome serotoninérgica",
+        3
+      ],
+      [
+        "linezolida",
+        "IMAO: síndrome serotoninérgica",
+        3
+      ],
+      [
+        "simpaticomimetico",
+        "crise hipertensiva",
+        3
+      ],
+      [
+        "litio",
+        "convulsões descritas com psicadélicos clássicos: evitar",
+        2
+      ],
+      [
+        "inibidor-cyp2d6",
+        "harmina inibe o CYP2D6: ↑ outros substratos",
+        1
+      ]
+    ],
+    "pos": "Protocolo de ensaio, não posologia: ayahuasca 1 mL/kg PO, dose única (cerca de 0,36 mg/kg de DMT; Psychol Med 2019). DMT IV em fase 1–2: bólus ou perfusão curta, doses variáveis por estudo.",
+    "ir": "Sem dados.",
+    "ih": "Sem dados. A DMT é metabolizada pela MAO-A.",
+    "ped": "Não usar.",
+    "gr": "Sem dados. Não usar.",
+    "al": "Sem dados. Não usar.",
+    "tags": "psicadelico, serotoninergico, imao, em-investigacao",
+    "vias": "PO, inalatória, IV",
+    "rcm": "https://doi.org/10.1017/S0033291718001356",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Psychol Med 2019 (ayahuasca na depressão resistente, PMID 29903051); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM. A ficha recebe a etiqueta imao para que o verificador avise com antidepressivos e outros serotoninérgicos.",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "5-meo-dmt",
+    "dci": "5-MeO-DMT (mebufotenina)",
+    "marcas": "Sem AIM. Em investigação: GH001 (inalado, GH Research) e BPL-003 (intranasal, AtaiBeckley).",
+    "apres": "Ensaios: formulação vaporizada para inalação (GH001) e spray nasal (BPL-003). Uso não médico: secreção do sapo Incilius (Bufo) alvarius, fumada, ou produto sintético, em cerimónias.",
+    "ind": "Sem indicação autorizada. Em investigação: depressão resistente (GH001: fase 2b, JAMA Psychiatry 2026; fase 3 prevista).",
+    "ea": "Efeito muito intenso e curto (5–30 min por inalação): perda de contacto com o ambiente, náuseas, vómitos, ↑ transitório da PA e FC, ansiedade, movimentos involuntários.\nIntoxicação (Urgência): agitação, convulsões, aspiração de vómito, traumatismos, crise hipertensiva. Mortes descritas sobretudo com IMAO concomitantes (ayahuasca). As secreções de sapo podem conter outras substâncias tóxicas.",
+    "ci": "Critérios de exclusão dos ensaios (não há contraindicações aprovadas): psicose ou perturbação bipolar (própria ou em familiar de 1.º grau), risco suicida atual elevado, doença cardiovascular não controlada (HTA, doença coronária, arritmia, AVC recente), epilepsia, gravidez e amamentação. Associação com IMAO, incluindo ayahuasca.",
+    "prec": "Só em ensaio, com supervisão e vigilância da via aérea (vómitos com perda de contacto). Não conduzir no dia da sessão.",
+    "intx": "IMAO (incluindo ayahuasca e harmina): ↑ marcado da exposição, porque é metabolizada pela MAO-A; mortes descritas. Serotoninérgicos: risco serotoninérgico. Lítio: convulsões descritas com psicadélicos; evitar.",
+    "int": [
+      [
+        "imao",
+        "↑ marcado da exposição: mortes descritas",
+        3
+      ],
+      [
+        "serotoninergico",
+        "risco de síndrome serotoninérgica",
+        2
+      ],
+      [
+        "litio",
+        "convulsões descritas com psicadélicos: evitar",
+        2
+      ]
+    ],
+    "pos": "Protocolo de ensaio, não posologia: GH001 inalado, regime individualizado no mesmo dia (6, 12 e 18 mg, escalada consoante a resposta; Front Psychiatry 2023). Fase 2b: JAMA Psychiatry 2026.",
+    "ir": "Sem dados.",
+    "ih": "Sem dados. Metabolizada pela MAO-A e, em menor grau, pelo CYP2D6 (a bufotenina).",
+    "ped": "Não usar.",
+    "gr": "Sem dados; excluída nos ensaios. Não usar.",
+    "al": "Sem dados; excluída nos ensaios. Não usar.",
+    "tags": "psicadelico, serotoninergico, em-investigacao",
+    "vias": "inalatória, nasal",
+    "rcm": "https://doi.org/10.1001/jamapsychiatry.2026.0096",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Front Pharmacol 2021 (GH001, fase 1, PMID 34912222); Front Psychiatry 2023 (GH001, fase 1/2, PMID 37409159); JAMA Psychiatry 2026 (GH001 vs placebo, PMID 41879760); CNS Drugs 2026 (farmacologia clínica, PMID 42983054). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM. GH001 com fase 3 prevista.",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "mescalina",
+    "dci": "Mescalina (peiote, cato São Pedro)",
+    "marcas": "Sem AIM. Sem ensaios controlados de eficácia publicados.",
+    "apres": "Cactos Lophophora williamsii (peiote) e Echinopsis (Trichocereus) pachanoi ou peruviana (São Pedro): botões secos, pó, infusões. Mescalina sintética rara.",
+    "ind": "Sem indicação autorizada. Só dados observacionais (inquéritos) na depressão, ansiedade e uso de álcool.",
+    "ea": "Início lento (1–2 h) e duração de 8–14 h. Náuseas e vómitos muito frequentes, midríase, taquicardia, ↑ PA, sudorese, tremor; alterações da perceção, ansiedade.\nIntoxicação (Urgência): em geral ligeira a moderada; raros hipertensão grave, rabdomiólise, convulsões, aspiração de vómito. Tratamento de suporte, benzodiazepina se agitação.",
+    "ci": "Critérios de exclusão dos ensaios (não há contraindicações aprovadas): psicose ou perturbação bipolar (própria ou em familiar de 1.º grau), risco suicida atual elevado, doença cardiovascular não controlada (HTA, doença coronária, arritmia, AVC recente), epilepsia, gravidez e amamentação.",
+    "prec": "Uso cerimonial prolongado; vómitos com risco de aspiração.",
+    "intx": "IMAO: ↑ efeito (feniletilamina). Simpaticomiméticos: ↑ efeitos cardiovasculares. Serotoninérgicos: risco teórico. Lítio: evitar, por analogia com os psicadélicos clássicos.",
+    "int": [
+      [
+        "imao",
+        "↑ efeito e toxicidade",
+        2
+      ],
+      [
+        "simpaticomimetico",
+        "↑ efeitos cardiovasculares",
+        2
+      ],
+      [
+        "litio",
+        "risco de convulsões (por analogia): evitar",
+        2
+      ]
+    ],
+    "pos": "Sem posologia terapêutica. Estudos experimentais em voluntários usaram 100–800 mg PO.",
+    "ir": "Sem dados. Eliminada sobretudo inalterada na urina.",
+    "ih": "Sem dados.",
+    "ped": "Não usar.",
+    "gr": "Sem dados. Não usar.",
+    "al": "Sem dados. Não usar.",
+    "tags": "psicadelico, simpaticomimetico, em-investigacao",
+    "vias": "PO",
+    "rcm": "https://doi.org/10.3109/15563650903586745",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Clin Toxicol 2010 (exposições a peiote e mescalina num centro antivenenos, 12 anos, PMID 20170392); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "notas": "Estado regulatório (12-12-2026): sem AIM. Uso religioso legal nos EUA (Native American Church). Ficha sobretudo de toxicologia.",
+    "grupo": 22,
+    "sub": "Em investigação (sem AIM)"
+  },
+  {
+    "id": "2c-b-nbome",
+    "dci": "2C-B e NBOMe (fenetilaminas psicadélicas)",
+    "sub": "Toxicologia (sem uso terapêutico)",
+    "marcas": "Sem AIM e sem interesse terapêutico; ficha de toxicologia para a Urgência. 2C-B (nexus); o tusi ou cocaína rosa raramente contém 2C-B (em geral cetamina e MDMA). 25I-, 25C- e 25B-NBOMe (N-bomb), muitas vezes vendidos como LSD.",
+    "apres": "2C-B: comprimidos ou pó. NBOMe: papel absorvente (selos, ativos em microgramas) ou pó, por via sublingual, bucal ou nasal.",
+    "ind": "Sem indicação terapêutica.",
+    "ea": "2C-B: efeito psicadélico e entactogéneo de 4–8 h, náuseas, taquicardia, ↑ PA, ansiedade; toxicidade dependente da dose.\nNBOMe: síndrome simpaticomimética grave com agitação extrema, taquicardia, hipertensão, hipertermia, convulsões (frequentes), rabdomiólise, lesão renal aguda, acidose metabólica, vasoespasmo e isquemia de membros; mortes descritas.\nTratamento: benzodiazepinas em doses generosas, arrefecimento, fluidos, vigiar CK, K+ e função renal; antipsicóticos com cautela (baixam o limiar convulsivo).",
+    "ci": "Sem uso clínico.",
+    "prec": "Suspeitar de NBOMe quando um suposto LSD causa convulsões, hipertermia ou sinais simpaticomiméticos marcados. Os testes toxicológicos de rotina não os detetam.",
+    "intx": "IMAO: ↑ toxicidade. Estimulantes, simpaticomiméticos e serotoninérgicos: ↑ toxicidade simpaticomimética e serotoninérgica. Lítio: convulsões.",
+    "int": [
+      [
+        "imao",
+        "↑ toxicidade",
+        3
+      ],
+      [
+        "simpaticomimetico",
+        "↑ toxicidade simpaticomimética e hipertermia",
+        3
+      ],
+      [
+        "serotoninergico",
+        "↑ toxicidade serotoninérgica",
+        2
+      ],
+      [
+        "litio",
+        "convulsões",
+        2
+      ]
+    ],
+    "pos": "Sem posologia terapêutica. Os NBOMe são ativos e tóxicos em doses de microgramas.",
+    "ir": "Não aplicável (sem uso terapêutico).",
+    "ih": "Não aplicável (sem uso terapêutico).",
+    "ped": "Não aplicável.",
+    "gr": "Não aplicável.",
+    "al": "Não aplicável.",
+    "tags": "psicadelico, simpaticomimetico, toxicologia",
+    "vias": "PO, SL, nasal",
+    "rcm": "https://doi.org/10.3109/15563650.2013.802795",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Clin Toxicol 2013 (toxicidade grave por 25I-NBOMe, série de casos, PMID 23731373); Clin Toxicol 2015 (prevalência e toxicidade aguda dos NBOMe, PMID 25658166); Sci Justice 2002 (revisão do 2C-B, PMID 12632938). Consultado a 12-12-2026.",
+    "notas": "Sem estatuto terapêutico. Substâncias controladas em Portugal.",
+    "grupo": 22
+  }
+]

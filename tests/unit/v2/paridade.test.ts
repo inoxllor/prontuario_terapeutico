@@ -51,7 +51,7 @@ describe("paridade v1 ↔ v2", () => {
     expect(pt).toEqual(v1.PTL);
   });
   it("DCI ainda sem ficha, em cada grupo", () => {
-    for (let g = 1; g <= 21; g++) {
+    for (let g = 1; g <= 22; g++) {
       const v1Lista = v1.PTL.filter((p) => p.c.split(".")[0] === String(g) && !v1.covered(p, fichas));
       const unicos = v1Lista.filter((p, i) => v1Lista.findIndex((q) => q.k === p.k) === i);
       expect(dciSemFicha(fichas, pt, g).map((p) => p.n), `grupo ${g}`).toEqual(unicos.map((p) => p.n));

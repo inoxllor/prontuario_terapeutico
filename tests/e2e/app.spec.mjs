@@ -176,6 +176,13 @@ test("grupo 21 Plantas medicinais: aparece no índice e as fichas abrem como nã
   await expect(page.locator("article.mono .grp")).toContainText("21 Plantas medicinais");
   await expect(page.locator("article.mono .meta")).not.toContainText("Validada pelo");
 });
+test("grupo 22 psicadélicos: aparece no índice e a ficha mostra o aviso sem AIM", async ({ page }) => {
+  await abrir(page);
+  await expect(page.locator('#idx button[data-g="22"]')).toContainText("Em investigação: psicadélicos");
+  await abrirFicha(page, "psilocibina");
+  await expect(page.locator("article.mono .semaim")).toContainText("Sem AIM em Portugal/UE");
+  await expect(page.locator("article.mono .meta")).not.toContainText("Validada pelo");
+});
 test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ page }) => {
   await abrir(page);
   await abrirFicha(page, "metformina");
