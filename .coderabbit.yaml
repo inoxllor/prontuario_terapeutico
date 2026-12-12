@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Configuração do CodeRabbit (revisão automática de PRs). Ver docs/DECISOES.md, D20.
+language: "pt-PT"
+tone_instructions: "Escreve em português de Portugal, de forma objetiva. Projeto de apoio à prescrição: a segurança clínica vem primeiro."
+reviews:
+  profile: "chill"
+  high_level_summary: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "edicao/*.json"
+      instructions: |
+        Fichas de medicamentos. Regras:
+        - Não proponhas alterações a texto clínico (doses, indicações, contraindicações, interações, ajuste renal/hepático, gravidez, aleitamento) sem citar a secção do RCM em vigor que as sustenta.
+        - Assinala como problema crítico doses implausíveis, unidades trocadas (mg/µg, mg/kg) e escalões de ajuste renal incoerentes.
+        - Ajuste renal no formato "ClCr 30–49: …; <30: …" ou "TFG 30–44: …".
+        - `vias` só pode usar: PO, SL, IV, IM, SC, inalatória, nasal, tópica, oftálmica, auricular, retal, vaginal, transdérmica.
+        - Não sugiras marcar fichas como validadas (só o responsável clínico o faz) nem fontes privadas com reprodução proibida (mapaterapeutico.pt).
+    - path: "index.html"
+      instructions: |
+        App v1 num só ficheiro. As fichas base estão em `const B=[...]` (uma por linha) e seguem as mesmas regras clínicas de edicao/*.json. Os ids não podem repetir-se entre index.html e edicao/*.json. A lógica tem de dar os mesmos resultados que app/src/domain (teste de paridade).
+    - path: "app/src/domain/**"
+      instructions: |
+        Lógica clínica da v2 (escalas, verificador de interações, vias, posologia). Verifica fórmulas e limites contra a referência citada no código e exige testes em tests/unit/v2 para cada alteração.
+    - path: "docs/revisoes/**"
+      instructions: |
+        Relatórios de revisão clínica. Verifica apenas a coerência interna e as citações; não reescrevas conclusões clínicas.
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - ".gemini/styleguide.md"
+      - "CLINICAL_SAFETY.md"
