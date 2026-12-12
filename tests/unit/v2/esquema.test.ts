@@ -23,6 +23,7 @@ describe("estado de validação (tarefa 2.4)", () => {
   it("sem revisor ou com data inválida não conta como validada", () => {
     expect(paraV2({ ...base, validada: "2026-12-12" }).estado).toBe("nao-validada");
     expect(paraV2({ ...base, validada: "12-12-2026", revisor: "RG" }).estado).toBe("nao-validada");
+    expect(paraV2({ ...base, validada: "2026-02-30", revisor: "RG" }).estado).toBe("nao-validada");
   });
   it("com data e revisor fica validada e volta igual para a v1", () => {
     const f = { ...base, validada: "2026-12-12", revisor: "RG" };

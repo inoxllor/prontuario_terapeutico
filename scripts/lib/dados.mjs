@@ -47,7 +47,8 @@ export function validarFicha(f, PT) {
   }
   for (const k of CAMPOS_OPCIONAIS) if (k in f && typeof f[k] !== "string") erros.push(`campo ${k} não é texto`);
   if ("validada" in f || "revisor" in f) {
-    if (!/^\d{4}-\d\d-\d\d$/.test(String(f.validada ?? ""))) erros.push("validada tem de ser uma data AAAA-MM-DD");
+    const v = String(f.validada ?? ""); const d = new Date(`${v}T00:00:00Z`);
+    if (!/^\d{4}-\d\d-\d\d$/.test(v) || Number.isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== v) erros.push("validada tem de ser uma data AAAA-MM-DD que exista");
     if (!String(f.revisor ?? "").trim()) erros.push("validada sem revisor");
   }
   if (f.cod) {
