@@ -49,10 +49,12 @@
   "ped": ">1 ano (formulações próprias): 1–3 mg/kg/dia.",
   "gr": "1.º e 2.º trimestres: evitar, salvo estrita necessidade (menor dose e duração); a partir das 20 semanas: risco de oligoâmnios e de constrição do canal arterial; 3.º trimestre: contraindicado.",
   "tags": "aine",
-  "fonte": "Ficha técnica Voltaren 50 mg comprimidos gastrorresistentes (AEMPS/CIMA, Espanha, nreg 55005), de 03-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Voltaren 50 mg comprimidos gastrorresistentes (AEMPS/CIMA, Espanha, nreg 55005), de 03-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Não administrar durante a amamentação (passa para o leite em pequenas quantidades).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55005/FT_55005.html",
-  "vias": "PO, IM, tópica, retal"
+  "vias": "PO, IM, tópica, retal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "naproxeno",
@@ -99,10 +101,12 @@
   "ped": ">5 anos (artrite juvenil): 10 mg/kg/dia em 2 tomas.",
   "gr": "Evitar no 1.º e 2.º trimestres, salvo estrita necessidade; contraindicado no 3.º trimestre; não recomendado no parto.",
   "tags": "aine",
-  "fonte": "Ficha técnica Naprosyn 500 mg comprimidos (AEMPS/CIMA, Espanha, nreg 56267), de 27-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Naprosyn 500 mg comprimidos (AEMPS/CIMA, Espanha, nreg 56267), de 27-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Não se recomenda (naproxeno no leite, cerca de 1% da concentração plasmática).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56267/FT_56267.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "cetoprofeno",
@@ -144,10 +148,12 @@
   "ped": "Segurança e eficácia não estabelecidas em crianças e adolescentes.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Ficha técnica Fastum 50 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 54445), de 19-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Fastum 50 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 54445), de 19-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado (eliminado no leite materno).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54445/FT_54445.html",
-  "vias": "PO, IV, IM"
+  "vias": "PO, IV, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dexcetoprofeno",
@@ -189,10 +195,12 @@
   "ped": "Não recomendado.",
   "gr": "Evitar no 1.º e 2.º trimestres, salvo estrita necessidade; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Ficha técnica Enantyum 25 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60928), de 29-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Enantyum 25 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60928), de 29-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60928/FT_60928.html",
-  "vias": "PO, IV, IM"
+  "vias": "PO, IV, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "aceclofenac",
@@ -234,10 +242,12 @@
   "ped": "Não recomendado.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Ficha técnica Airtal 100 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 59024), de 21-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Airtal 100 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 59024), de 21-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Não administrar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59024/FT_59024.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "etoricoxib",
@@ -274,10 +284,12 @@
   "ped": "Contraindicado <16 anos.",
   "gr": "Contraindicado.",
   "tags": "aine, coxibe",
-  "fonte": "Ficha técnica Arcoxia 60 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 64928), de 31-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Arcoxia 60 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 64928), de 31-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado (4.3); não se recomenda amamentar.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64928/FT_64928.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "celecoxib",
@@ -319,10 +331,12 @@
   "ped": "Não recomendado.",
   "gr": "Contraindicado na gravidez e em mulheres com potencial para engravidar sem contraceção eficaz (malformações em duas espécies animais).",
   "tags": "aine, coxibe, sulfonamida",
-  "fonte": "Ficha técnica Celebrex 200 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63073), de 14-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Celebrex 200 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63073), de 14-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63073/FT_63073.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "meloxicam",
@@ -364,10 +378,12 @@
   "ped": "≥16 anos.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Ficha técnica Movalis 15 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61076), de 19-07-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Movalis 15 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61076), de 19-07-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Não se recomenda (os AINE passam para o leite materno).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61076/FT_61076.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "indometacina",
@@ -409,10 +425,12 @@
   "ped": "Contraindicada <14 anos.",
   "gr": "Evitar; contraindicado no 3.º trimestre.",
   "tags": "aine",
-  "fonte": "Ficha técnica Inacid 25 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 40537), de 19-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Inacid 25 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 40537), de 19-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicada.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/40537/FT_40537.html",
-  "vias": "PO, retal"
+  "vias": "PO, retal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "nimesulida",
@@ -497,10 +515,12 @@
   "ped": "Artrite idiopática juvenil poliarticular (≥3 anos): 10–15 mg/m² 1×/semana por via oral; casos refratários até 15–20 mg/m²/semana; em unidade especializada.",
   "gr": "Contraindicado (teratogénico e abortivo).",
   "tags": "metotrexato, imunossupressor",
-  "fonte": "Ficha técnica Metotrexato Semanal Wyeth 2,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 85482), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Metotrexato Semanal Wyeth 2,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 85482), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/85482/FT_85482.html",
-  "vias": "PO, SC"
+  "vias": "PO, SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "leflunomida",
@@ -537,10 +557,12 @@
   "ped": "Não recomendada.",
   "gr": "Contraindicada. Contraceção eficaz durante o tratamento e até 2 anos depois, ou até 11 dias após procedimento de eliminação (colestiramina ou carvão ativado), com confirmação por 2 doseamentos (<0,02 mg/L) separados por ≥14 dias.",
   "tags": "imunossupressor",
-  "fonte": "RCM Arava (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Arava (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicada (leflunomida e metabolitos excretam-se no leite em animais).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/arava-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "febuxostate",
@@ -572,10 +594,12 @@
   "ped": "Não recomendado.",
   "gr": "Não deve ser utilizado (dados humanos muito limitados).",
   "tags": "hipouricemiante",
-  "fonte": "RCM Adenuric (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Adenuric (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Não deve ser utilizado (excreção no leite em animais; risco para o lactente não excluído).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/adenuric-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acido-alendronico",
@@ -607,10 +631,12 @@
   "ped": "Não recomendado.",
   "gr": "Não deve ser utilizado na gravidez.",
   "tags": "bifosfonato",
-  "fonte": "Ficha técnica Fosamax Semanal 70 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63955), de 20-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Fosamax Semanal 70 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63955), de 20-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Não deve ser utilizado durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63955/FT_63955.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "risedronato",
@@ -637,10 +663,12 @@
   "ped": "Não recomendado.",
   "gr": "Contraindicado.",
   "tags": "bifosfonato",
-  "fonte": "Ficha técnica Actonel Semanal 35 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 65167), de 04-11-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Actonel Semanal 35 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 65167), de 04-11-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65167/FT_65167.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acido-zoledronico",
@@ -672,10 +700,12 @@
   "ped": "Não deve ser utilizado <18 anos (sem recomendação posológica).",
   "gr": "Contraindicado (Aclasta); não deve ser utilizado (Zometa). Evitar gravidez em mulheres com potencial para engravidar.",
   "tags": "bifosfonato",
-  "fonte": "RCM Aclasta e RCM Zometa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Aclasta e RCM Zometa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicado.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aclasta-epar-product-information_pt.pdf",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "denosumab",
@@ -696,10 +726,12 @@
   "ped": "Não recomendado (exceto tumor de células gigantes em adolescentes).",
   "gr": "Não recomendado na gravidez nem em mulheres com potencial para engravidar sem contraceção; evitar gravidez durante e ≥5 meses após o tratamento (RCM: não é uma contraindicação).",
   "tags": "antirreabsortivo",
-  "fonte": "RCM Prolia e RCM Xgeva (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Prolia e RCM Xgeva (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretado no leite; decidir entre suspender a amamentação ou o tratamento, ponderando benefício para o lactente e para a mulher.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prolia-epar-product-information_pt.pdf",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "colecalciferol",
@@ -731,10 +763,12 @@
   "ped": "Prevenção: 0–11 anos 400 UI/dia; 12–18 anos 600–800 UI/dia. Tratamento da deficiência: ajustar por 25(OH)D; máx. 1000 UI/dia (<1 ano), 2000 UI/dia (1–10 anos), 4000 UI/dia (>11 anos).",
   "gr": "400–2000 UI/dia; utilizável.",
   "tags": "vitamina-d",
-  "fonte": "Ficha técnica Colecalciferol Normon 10.000 UI/mL gotas orais em solução (AEMPS/CIMA, Espanha, nreg 89368), de 20-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Colecalciferol Normon 10.000 UI/mL gotas orais em solução (AEMPS/CIMA, Espanha, nreg 89368), de 20-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Pode ser utilizado se necessário; ter em conta a vitamina D que o lactente recebe do leite materno ao prescrever-lhe suplemento. Não substitui a suplementação do recém-nascido.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/89368/FT_89368.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "calcitriol",
@@ -766,10 +800,12 @@
   "ped": "Segurança e eficácia não estabelecidas; sem recomendação posológica (uso especializado).",
   "gr": "Usar só se necessário.",
   "tags": "vitamina-d",
-  "fonte": "Ficha técnica Rocaltrol 0,25 µg cápsulas moles (AEMPS/CIMA, Espanha, nreg 55973), de 02-09-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Rocaltrol 0,25 µg cápsulas moles (AEMPS/CIMA, Espanha, nreg 55973), de 02-09-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "O calcitriol exógeno passa presumivelmente para o leite; vigiar a calcemia da mãe e do lactente.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55973/FT_55973.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "teriparatida",
@@ -796,9 +832,11 @@
   "ped": "Contraindicada (epífises abertas).",
   "gr": "Contraindicada.",
   "tags": "anabolico-osseo",
-  "fonte": "RCM Forsteo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Forsteo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicada.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forsteo-epar-product-information_pt.pdf",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

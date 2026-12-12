@@ -34,10 +34,12 @@
   "ped": "0,5–1 mEq/kg em 1–2 h (máx. 20 mEq), com monitorização.",
   "gr": "Usar apenas se absolutamente necessário (monitorização de grávidas expostas insuficiente).",
   "tags": "potassio",
-  "fonte": "Ficha técnica Cloruro de potasio Braun 2 mEq/ml concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 60354), de 23-06-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Cloruro de potasio Braun 2 mEq/ml concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 60354), de 23-06-2020, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Preferível evitar a amamentação durante o tratamento (sem dados sobre passagem para o leite).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60354/FT_60354.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "cloreto-de-sodio",
@@ -64,10 +66,12 @@
   "ped": "Hiponatremia grave sintomática: NaCl 3% 2 mL/kg (máx. 100 mL) em 10–20 min (não consta do RCM; confirmar). RCM do concentrado: só em hiponatremia sintomática; 6 mmol/kg de NaCl aumentam o Na⁺ ≈10 mmol/L; não subir >10 mmol/L/dia. Fluidos diários (0,9%): <10 kg 100 mL/kg; 10–20 kg 1000 mL + 50 mL/kg acima de 10 kg; >20 kg 1500 mL + 20 mL/kg acima de 20 kg.",
   "gr": "Utilizável; precaução no parto (vigiar o sódio se associado a ocitocina) e na pré-eclâmpsia.",
   "tags": "soro",
-  "fonte": "Ficha técnica Cloruro de sodio Grifols 0,9% solução para perfusão (AEMPS/CIMA, Espanha, nreg 82207), de 02-12-2026; Ficha técnica Cloruro de sodio B. Braun 20% concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 61987), de 23-01-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Cloruro de sodio Grifols 0,9% solução para perfusão (AEMPS/CIMA, Espanha, nreg 82207), de 02-12-2026; Ficha técnica Cloruro de sodio B. Braun 20% concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 61987), de 23-01-2019, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Compatível: sódio e cloreto são componentes naturais do leite materno.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/82207/FT_82207.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "lactato-de-ringer",
@@ -94,10 +98,12 @@
   "ped": "Dose diária: <10 kg 100 mL/kg; 10–20 kg 1000 mL + 50 mL/kg acima de 10 kg; >20 kg 1500 mL + 20 mL/kg acima de 20 kg. Bólus 10–20 mL/kg (não consta do RCM; confirmar).",
   "gr": "Utilizável; precaução no parto (vigiar o sódio com ocitocina).",
   "tags": "soro",
-  "fonte": "Ficha técnica Ringer lactato Physan solução para perfusão (AEMPS/CIMA, Espanha, nreg 67843), de 12-04-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Ringer lactato Physan solução para perfusão (AEMPS/CIMA, Espanha, nreg 67843), de 12-04-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem evidência de prejuízo para o lactente.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/67843/FT_67843.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "glucose",
@@ -118,10 +124,12 @@
   "ped": "Perfusão (glucose 10%): <10 kg 50 mL/kg/24 h; 10–20 kg 500 mL + 25 mL/kg acima de 10 kg; >20 kg 750 mL + 10 mL/kg acima de 20 kg; velocidade geralmente ≤10–18 mg/kg/min. Hipoglicemia: 2–5 mL/kg de glucose 10% (0,2–0,5 g/kg) (não consta do RCM; confirmar).",
   "gr": "Utilizável; precaução com grandes volumes no parto (hiperglicemia, hiperinsulinemia e acidose fetal) e com ocitocina (hiponatremia).",
   "tags": "soro",
-  "fonte": "Ficha técnica Glucosa Physan 10% solução para perfusão (AEMPS/CIMA, Espanha, nreg 67796), de 19-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Glucosa Physan 10% solução para perfusão (AEMPS/CIMA, Espanha, nreg 67796), de 19-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem evidência de efeitos adversos no lactente; usar com precaução.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/67796/FT_67796.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "bicarbonato-de-sodio",
@@ -153,10 +161,12 @@
   "ped": "1–2 mEq/kg IV lento (diluído a 4,2% em lactentes).",
   "gr": "Usar só se necessário.",
   "tags": "alcalinizante",
-  "fonte": "Ficha técnica Bicarbonato sódico 1 M Grifols solução injetável (AEMPS/CIMA, Espanha, nreg 60324), de 27-02-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Bicarbonato sódico 1 M Grifols solução injetável (AEMPS/CIMA, Espanha, nreg 60324), de 27-02-2020, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Segurança não estabelecida na amamentação; usar só se claramente necessário.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60324/FT_60324.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "gluconato-de-calcio",
@@ -226,10 +236,12 @@
   "ped": "Torsade de pointes: 25–50 mg/kg IV (máx. 2 g), em bólus lento sem pulso ou perfusão em 10–20 min com pulso. Hipomagnesiemia: 25–50 mg/kg IV (máx. 2 g por dose), repetível cada 4–6 h até 3–4 doses; manutenção 30–60 mg/kg/24 h (máx. 1 g/24 h segundo o RCM consultado; confirmar). Asma grave: 40–50 mg/kg (máx. 2 g) IV em 20 min (não consta do RCM; confirmar).",
   "gr": "Indicação (eclâmpsia, neuroproteção fetal). Tratamento >5–7 dias associa-se a anomalias fetais (hipocalcemia, desmineralização óssea); em perfusão na toxemia o recém-nascido pode apresentar toxicidade (depressão neuromuscular/respiratória). Usar só se absolutamente necessário, monitorizando magnesemia, tensão arterial, frequência respiratória e reflexos.",
   "tags": "magnesio",
-  "fonte": "Ficha técnica Sulfato de magnesio Altan 150 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 78350), de 30-11-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Sulfato de magnesio Altan 150 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 78350), de 30-11-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretado no leite; suspender a amamentação durante o tratamento parentérico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/78350/FT_78350.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "fosfato-de-potassio",
@@ -256,9 +268,11 @@
   "ped": "0,15–0,3 mmol/kg em 6 h.",
   "gr": "Não recomendado no RCM (dados limitados): evitar na gravidez e em mulheres em idade fértil sem contraceção eficaz; usar apenas se indispensável.",
   "tags": "potassio",
-  "fonte": "Ficha técnica Fosfato dipotásico 1 M Fresenius Kabi 174,2 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 63546), de 29-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Fosfato dipotásico 1 M Fresenius Kabi 174,2 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 63546), de 29-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63546/FT_63546.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "albumina-humana",
@@ -279,10 +293,12 @@
   "ped": "Uso especializado.",
   "gr": "Utilizável; segurança não estabelecida em ensaios controlados, mas não se esperam efeitos nocivos.",
   "tags": "expansor-plasmatico",
-  "fonte": "Ficha técnica Albutein 200 g/l solução para perfusão (AEMPS/CIMA, Espanha, nreg 46162), de 28-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Albutein 200 g/l solução para perfusão (AEMPS/CIMA, Espanha, nreg 46162), de 28-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se passa para o leite; decidir pesando o benefício da amamentação e o da terapêutica.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/46162/FT_46162.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sevelamero",
@@ -324,10 +340,12 @@
   "ped": "≥6 anos e ASC >0,75 m²: dose inicial 2,4 g/dia (ASC 0,75 a <1,2 m²) ou 4,8 g/dia (ASC ≥1,2 m²), em 3 tomas com as principais refeições, titulada a cada 2–4 semanas conforme a ASC; usar a suspensão oral (os comprimidos não são adequados). <6 anos ou ASC <0,75 m²: segurança e eficácia não estabelecidas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-fosforo",
-  "fonte": "RCM Renvela (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Renvela (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Excreção no leite improvável (não absorvível); decidir manter/suspender a amamentação ou a terapêutica pesando os benefícios para a criança e para a mulher.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/renvela-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "ciclossilicato-de-zirconio",
@@ -359,10 +377,12 @@
   "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
   "gr": "Evitar.",
   "tags": "quelante-potassio",
-  "fonte": "RCM Lokelma (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Lokelma (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Pode ser utilizado durante a amamentação (sem absorção sistémica).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lokelma-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "patiromero",
@@ -394,10 +414,12 @@
   "ped": "12–17 anos: 4 g 1×/dia (ver posologia); tratamento >6 meses com precaução; <12 anos: segurança e eficácia não estabelecidas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-potassio",
-  "fonte": "RCM Veltassa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Veltassa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Sem efeitos esperados no lactente (exposição sistémica negligenciável); decidir pesando o benefício da amamentação e o da terapêutica.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/veltassa-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "poliestireno-sulfonato-de-calcio",
@@ -434,9 +456,11 @@
   "ped": "Hiperpotassemia aguda: até 1 g/kg/dia em várias tomas; manutenção: 500 mg/kg/dia em várias tomas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-potassio",
-  "fonte": "Ficha técnica Resincalcio pó para suspensão oral (AEMPS/CIMA, Espanha, nreg 46726), de 24-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Resincalcio pó para suspensão oral (AEMPS/CIMA, Espanha, nreg 46726), de 24-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem estudos adequados; usar só se necessário, sob supervisão médica estreita.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/46726/FT_46726.html",
-  "vias": "PO, retal"
+  "vias": "PO, retal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

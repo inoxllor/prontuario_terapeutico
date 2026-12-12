@@ -33,7 +33,7 @@ test("v2: pesquisa e abre monografia com separadores e estado de validação", a
   await page.press("#pesquisa", "Escape"); // fecha as sugestões
   await page.locator('main a[data-id="metformina"]').click();
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
-  await expect(page.getByTestId("estado-validacao")).toContainText("não validada");
+  await expect(page.getByTestId("estado-validacao")).toContainText("validada pelo RG");
   const tabs = await page.getByRole("tab").allTextContents();
   expect(tabs.slice(0, 5)).toEqual(["Posologia", "Indicações", "Reações adversas", "Contraindicações e precauções", "Interações"]);
   // navegação por teclado entre separadores

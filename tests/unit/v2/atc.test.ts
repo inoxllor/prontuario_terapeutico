@@ -61,7 +61,8 @@ describe("esquema v2 com ATC", () => {
     expect(m.atc.valor).toEqual(atc.fichas[comCodigo.id]!.codigos);
     expect(m.atc.proveniencia).toBe("nao-validada");
     expect(m.atc.fonte?.obtidoEm).toBe(atc.fonte.obtidoEm);
-    expect(m.estado).toBe("nao-validada");
+    // o ATC continua não validado mesmo quando a ficha foi validada pelo RG (a validação é do conteúdo contra o RCM)
+    expect(m.estado).toBe(comCodigo.validada ? "validada" : "nao-validada");
   });
   it("sem código confirmado fica null", () => {
     const sem = fichas.find((f) => !atc.fichas[f.id]?.codigos.length);

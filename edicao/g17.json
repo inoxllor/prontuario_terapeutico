@@ -29,10 +29,12 @@
   "ped": "Crianças >1 ano: 10 µg/kg (até 200 µg) IV em 15 s; se necessário, repetir 10 µg/kg (até 200 µg) a intervalos de 60 s (máx. 4 vezes), até 50 µg/kg ou 1 mg (a menor). <1 ano: segurança e eficácia não estabelecidas; usar só após avaliação benefício-risco.",
   "gr": "Dados insuficientes; usar com precaução (sem evidência de efeitos nocivos em animais).",
   "tags": "antidoto",
-  "fonte": "Ficha técnica Anexate 0,5 mg/5 ml (AEMPS/CIMA, Espanha, nreg 57806), de 04-02-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Anexate 0,5 mg/5 ml (AEMPS/CIMA, Espanha, nreg 57806), de 04-02-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "A administração parenteral em situação de urgência durante a amamentação não está contraindicada (desconhece-se se é excretado no leite).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57806/FT_57806.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "carvao-ativado",
@@ -53,10 +55,12 @@
   "ped": "1 g/kg (máx. 50 g).",
   "gr": "Sem contraindicação (a experiência clínica não demonstrou contraindicação na gravidez).",
   "tags": "antidoto",
-  "fonte": "Ficha técnica Carbón Ultra Adsorbente Lainco 125 mg/ml (AEMPS/CIMA, Espanha, nreg 61645), de 15-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Carbón Ultra Adsorbente Lainco 125 mg/ml (AEMPS/CIMA, Espanha, nreg 61645), de 15-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem contraindicação (a experiência clínica não demonstrou contraindicação na amamentação).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61645/FT_61645.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "atropina",
@@ -83,10 +87,12 @@
   "ped": "Pré-medicação: 0,01–0,02 mg/kg IV (máx. 0,6 mg por dose). Com neostigmina: 0,02 mg/kg IV. Bradicardia/bloqueio AV/RCP: 0,02 mg/kg IV em dose única (máx. 0,6 mg). Organofosforados e inibidores da colinesterase: 0,02 mg/kg, repetível até desaparecerem os sinais (a ficha anterior indicava 0,05 mg/kg: confirmar). Seringa de 0,1 mg/ml não adequada a doses <0,05 ml nem a recém-nascidos <3 kg.",
   "gr": "Dados limitados não indicam efeitos adversos; atravessa a placenta e pode causar taquicardia fetal e materna. Usar só se claramente necessário (utilizável em emergência).",
   "tags": "anticolinergico, antidoto",
-  "fonte": "Ficha técnica Atropina Aguettant 0,1 mg/ml (AEMPS/CIMA, Espanha, nreg 81510), de 14-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Atropina Aguettant 0,1 mg/ml (AEMPS/CIMA, Espanha, nreg 81510), de 14-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Passa em pequena quantidade para o leite; lactentes mais sensíveis; pode inibir a produção de leite (sobretudo uso repetido). Decidir entre interromper a amamentação ou o tratamento, ponderando benefícios.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/81510/FT_81510.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "hidroxocobalamina",
@@ -107,10 +113,12 @@
   "ped": "Lactentes a adolescentes (0–18 anos): 70 mg/kg (máx. 5 g) como dose inicial; 2.ª dose igual se necessário; dose total máxima 140 mg/kg (máx. 10 g).",
   "gr": "Utilizável em situação de risco vital: dados insuficientes e efeitos teratogénicos em animais; o RCM admite a administração na grávida (máx. duas injeções, risco vital, ausência de alternativa). Notificar a exposição ao titular da AIM.",
   "tags": "antidoto",
-  "fonte": "RCM Cyanokit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Cyanokit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "A amamentação não é contraindicação, mas recomenda-se interromper a amamentação após a administração (sem dados em lactentes).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cyanokit-epar-product-information_pt.pdf",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "emulsao-lipidica",
@@ -131,9 +139,11 @@
   "ped": "Mesma dose por kg.",
   "gr": "Utilizável (risco vital).",
   "tags": "antidoto",
-  "fonte": "Ficha técnica Intralipid 200 mg/ml (AEMPS/CIMA, Espanha, nreg 43165), de 30-09-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Intralipid 200 mg/ml (AEMPS/CIMA, Espanha, nreg 43165), de 30-09-2019, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/43165/FT_43165.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sugamadex",
@@ -165,10 +175,12 @@
   "ped": "Nascimento–17 anos, só rocurónio e reversão de rotina: 2 mg/kg (reaparecimento de T2) ou 4 mg/kg (≥1–2 PTC). Reversão imediata não estudada. Bridion 100 mg/ml pode ser diluído a 10 mg/ml.",
   "gr": "Sem dados clínicos; estudos em animais sem efeitos nefastos. Administrar com precaução.",
   "tags": "antidoto",
-  "fonte": "RCM Bridion (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Bridion (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Excretado no leite em animais; a absorção oral de ciclodextrinas é baixa e não se prevê efeito no lactente após dose única. Decidir entre descontinuar a amamentação ou a terapêutica.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/bridion-epar-product-information_pt.pdf",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "protamina",
@@ -195,10 +207,12 @@
   "ped": "Eficácia e segurança não estabelecidas em crianças e adolescentes; se considerado necessário, usar com precaução e controlo estrito da coagulação.",
   "gr": "Não recomendada na gravidez, salvo se claramente necessário (sem estudos de toxicidade reprodutiva).",
   "tags": "antidoto",
-  "fonte": "Ficha técnica Protamina Hospira 10 mg/ml (AEMPS/CIMA, Espanha, nreg 45777), de 21-09-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Protamina Hospira 10 mg/ml (AEMPS/CIMA, Espanha, nreg 45777), de 21-09-2020, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem informação suficiente; recomenda-se evitar a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/45777/FT_45777.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "desferroxamina",
@@ -219,10 +233,12 @@
   "ped": "Início da quelação <3 anos: dose média diária ≤40 mg/kg e vigiar de perto o crescimento; crianças em tratamento: peso e crescimento a cada 3 meses. Intoxicação aguda: doses por kg do adulto (não consta do RCM a distinção pediátrica; confirmar).",
   "gr": "Dados limitados; toxicidade reprodutiva/teratogenicidade em coelhos. Usar só se o benefício esperado superar o risco para o feto (utilizável em intoxicação grave).",
   "tags": "antidoto, quelante",
-  "fonte": "Ficha técnica Desferin 500 mg (AEMPS/CIMA, Espanha, nreg 39710), de 24-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Desferin 500 mg (AEMPS/CIMA, Espanha, nreg 39710), de 24-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se passa para o leite materno; decidir entre abster-se de amamentar ou do medicamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/39710/FT_39710.html",
-  "vias": "IV, SC"
+  "vias": "IV, SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "anticorpos-antidigoxina",
@@ -282,10 +298,12 @@
   "ped": ">3 meses: 1–2 mg/kg; ≤3 meses: 0,3–0,5 mg/kg.",
   "gr": "Evitar, salvo se claramente necessário (toxicidade reprodutiva em animais; dados insuficientes), p. ex. meta-hemoglobinemia potencialmente fatal.",
   "tags": "antidoto, imao",
-  "fonte": "RCM Cloreto de metiltionina Proveblue (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Cloreto de metiltionina Proveblue (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Interromper a amamentação durante até 8 dias após o tratamento (desconhece-se a excreção no leite).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/methylthioninium-chloride-proveblue-epar-product-information_pt.pdf",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dantroleno",
@@ -317,9 +335,11 @@
   "ped": "Igual ao adulto por kg.",
   "gr": "Dados limitados; descritas atonia uterina puerperal e síndrome do recém-nascido hipotónico com dantroleno IV (cesariana); atravessa a placenta. Utilizável em risco vital.",
   "tags": "antidoto, relaxante-muscular",
-  "fonte": "Ficha técnica Agilus 120 mg (AEMPS/CIMA, Espanha, nreg 1241805001; data não indicada no CIMA), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Agilus 120 mg (AEMPS/CIMA, Espanha, nreg 1241805001; data não indicada no CIMA), consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretado no leite: interromper a amamentação durante o tratamento; pode retomar-se 60 h após a última administração.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/1241805001/FT_1241805001.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

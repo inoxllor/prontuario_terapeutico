@@ -18,10 +18,12 @@
   "ped": "Adultos e crianças. Recém-nascidos: pode ser necessário ajuste de dose (eliminação reduzida por metabolismo imaturo; risco de síndrome cinzento); duração máxima 10–14 dias; recomenda-se monitorização dos níveis séricos.",
   "gr": "Não utilizar na gravidez, salvo se a situação clínica o exigir (síndrome cinzento e colapso cardiovascular descritos com cloranfenicol sistémico em doses elevadas; toxicidade reprodutiva em animais).",
   "tags": "antibacteriano-oftalmico",
-  "fonte": "Ficha técnica Oftalmolosa Cusi Cloramfenicol 10 mg/g pomada oftálmica (AEMPS/CIMA, Espanha, nreg 19495), de 28-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Oftalmolosa Cusi Cloramfenicol 10 mg/g pomada oftálmica (AEMPS/CIMA, Espanha, nreg 19495), de 28-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "O cloranfenicol sistémico é excretado no leite; o risco para o lactente não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento, ponderando o benefício de cada um.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/19495/FT_19495.html",
-  "vias": "tópica, oftálmica"
+  "vias": "tópica, oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tobramicina-oftalmica",
@@ -42,10 +44,12 @@
   "ped": "Tobrex ≥1 ano e Tobradex ≥2 anos, mesma dose que adultos. Dose máxima Tobrex: 14 gotas/dia (1 a <2 anos) e 45 gotas/dia (2 a <12 anos). Segurança e eficácia não estabelecidas abaixo dessas idades.",
   "gr": "Usar só se estritamente necessário e se o benefício superar o risco (exposição sistémica baixa; sem estudos adequados). Tobradex: uso prolongado de corticoides associado a atraso de crescimento intrauterino.",
   "tags": "antibacteriano-oftalmico, aminoglicosideo",
-  "fonte": "Ficha técnica Tobrex 3 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 57594), de 18-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Tobrex 3 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 57594), de 18-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretada no leite após via oftálmica; é improvável atingir quantidade com efeito clínico no lactente, mas o risco não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57594/FT_57594.html",
-  "vias": "tópica, oftálmica"
+  "vias": "tópica, oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "moxifloxacina-oftalmica",
@@ -66,10 +70,12 @@
   "ped": "Igual ao adulto (sem ajuste de dose). Ocluir o canal nasolacrimal 2–3 min após a instilação, sobretudo em recém-nascidos e crianças.",
   "gr": "Pode ser utilizada na gravidez (exposição sistémica insignificante).",
   "tags": "antibacteriano-oftalmico, quinolona-topica",
-  "fonte": "Ficha técnica Vigamox 5 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 71576), de 02-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Vigamox 5 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 71576), de 02-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Pode ser utilizada durante o aleitamento: com doses terapêuticas não se esperam efeitos nos lactentes.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/71576/FT_71576.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "aciclovir-oftalmico",
@@ -90,10 +96,12 @@
   "ped": "Igual ao adulto.",
   "gr": "Pode ser utilizado na gravidez se necessário (exposição sistémica insignificante; registo pós-comercialização sem aumento de defeitos congénitos).",
   "tags": "antiviral",
-  "fonte": "Ficha técnica Xorox 30 mg/g pomada oftálmica (AEMPS/CIMA, Espanha, nreg 84832), de 28-06-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Xorox 30 mg/g pomada oftálmica (AEMPS/CIMA, Espanha, nreg 84832), de 28-06-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Existem dados limitados de passagem para o leite após uso sistémico; a dose recebida pelo lactente após pomada oftálmica seria insignificante. Pode considerar-se o uso durante o aleitamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84832/FT_84832.html",
-  "vias": "tópica, oftálmica"
+  "vias": "tópica, oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dexametasona-oftalmica",
@@ -114,10 +122,12 @@
   "ped": "Segurança e eficácia não estabelecidas em doentes pediátricos; o risco de hipertensão ocular induzida por corticoides pode ser maior e mais precoce em crianças.",
   "gr": "Sem estudos adequados. Uso prolongado ou repetido de corticoides na gravidez associado a atraso de crescimento intrauterino; vigiar sinais de insuficiência suprarrenal no recém-nascido. Toxicidade reprodutiva em animais (anomalias fetais em coelhos com dexametasona oftálmica 0,1%). Usar só se necessária.",
   "tags": "corticoide-oftalmico",
-  "fonte": "Ficha técnica Maxidex 1 mg/ml colírio em suspensão (AEMPS/CIMA, Espanha, nreg 42666), de 15-01-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Maxidex 1 mg/ml colírio em suspensão (AEMPS/CIMA, Espanha, nreg 42666), de 15-01-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se a dexametasona oftálmica é excretada no leite; é improvável quantidade com efeito clínico no lactente, mas o risco em recém-nascidos/crianças não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/42666/FT_42666.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "cetotifeno-oftalmico",
@@ -138,10 +148,12 @@
   "ped": "≥3 anos.",
   "gr": "Sem dados adequados; níveis sistémicos muito inferiores aos da via oral. Precaução na prescrição a grávidas.",
   "tags": "anti-histaminico",
-  "fonte": "Ficha técnica Zaditen 0,25 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 63619), de 11-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Zaditen 0,25 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 63619), de 11-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Pode ser usado durante o aleitamento (é pouco provável que a administração tópica produza quantidades detetáveis no leite).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63619/FT_63619.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "olopatadina",
@@ -162,10 +174,12 @@
   "ped": "≥3 anos.",
   "gr": "Não recomendada na gravidez nem em mulheres em idade fértil que não utilizem contraceção (toxicidade reprodutiva em animais com administração sistémica).",
   "tags": "anti-histaminico",
-  "fonte": "RCM Opatanol (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Opatanol (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Não deve ser utilizada durante a amamentação (excreção no leite em animais após administração oral; risco para o recém-nascido/criança não pode ser excluído).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/opatanol-epar-product-information_pt.pdf",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "latanoprost",
@@ -186,10 +200,12 @@
   "ped": "Mesma posologia que nos adultos (1 gota 1×/dia). Sem dados em prematuros (<36 semanas de gestação); dados em menores de 1 ano limitados. Uso especializado.",
   "gr": "Não deve ser administrado durante a gravidez (efeitos farmacológicos potencialmente perigosos para o desenvolvimento da gravidez, feto ou recém-nascido).",
   "tags": "antiglaucomatoso, prostaglandina-oftalmica",
-  "fonte": "Ficha técnica Xalatan 50 microgramas/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 61756), de 23-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Xalatan 50 microgramas/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 61756), de 23-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Latanoprost e metabolitos podem passar para o leite materno: não usar durante a amamentação ou interromper esta.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61756/FT_61756.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "timolol-oftalmico",
@@ -226,10 +242,12 @@
   "ped": "Usar com precaução em jovens com glaucoma; extrema precaução em neonatos, lactentes e crianças pequenas (apneia, respiração de Cheyne-Stokes). Uso especializado.",
   "gr": "Usar só se necessário.",
   "tags": "betabloqueante, antiglaucomatoso, bradicardizante",
-  "fonte": "Ficha técnica Cusimolol 5 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 55808), de 11-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Cusimolol 5 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 55808), de 11-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Os betabloqueantes passam para o leite materno; com timolol em colírio, é improvável que haja quantidade suficiente para causar sintomas de betabloqueio no lactente. A oclusão do canal lacrimal reduz a absorção sistémica.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55808/FT_55808.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "brimonidina",
@@ -266,10 +284,12 @@
   "ped": "Contraindicada <2 anos; evitar <12 anos.",
   "gr": "Usar só se necessária.",
   "tags": "agonista-alfa2, antiglaucomatoso",
-  "fonte": "Ficha técnica Alphagan 2 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 62010), de 29-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Alphagan 2 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 62010), de 29-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se a brimonidina é excretada no leite humano (excretada no leite de ratos): não deve ser administrada a mulheres a amamentar.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62010/FT_62010.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dorzolamida",
@@ -296,10 +316,12 @@
   "ped": "Uso especializado.",
   "gr": "Evitar.",
   "tags": "antiglaucomatoso, inibidor-anidrase-carbonica, sulfonamida",
-  "fonte": "Ficha técnica Trusopt 20 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 60651), de 26-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Trusopt 20 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 60651), de 26-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se a dorzolamida/metabolitos são excretados no leite humano (excreção no leite em animais). Decidir entre interromper a amamentação ou o tratamento; risco para neonatos/lactentes não excluído.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60651/FT_60651.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tropicamida",
@@ -320,10 +342,12 @@
   "ped": "Precaução; usar a menor dose eficaz. Concentração >0,5% (o RCM refere 10 mg/ml) não recomendada em recém-nascidos e lactentes (sobretudo prematuros e baixo peso). Evitar ou usar com extrema precaução em recém-nascidos/lactentes, síndrome de Down, paralisia espástica ou lesão cerebral. 0,5% em lactentes: não consta deste RCM; confirmar.",
   "gr": "Usar só se necessário.",
   "tags": "midriatico",
-  "fonte": "Ficha técnica Colirofta Tropicamida 10 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 57050), de 28-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Colirofta Tropicamida 10 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 57050), de 28-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se a tropicamida/metabolitos são excretados no leite; risco para o lactente não excluído. Decidir entre interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57050/FT_57050.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "oxibuprocaina",
@@ -344,10 +368,12 @@
   "ped": "Igual ao adulto.",
   "gr": "Dados insuficientes: usar apenas quando o médico considere essencial.",
   "tags": "anestesico-local",
-  "fonte": "Ficha técnica Oxibuprocaína Hidrocloruro Agepha 4 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 89170), de 12-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Oxibuprocaína Hidrocloruro Agepha 4 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 89170), de 12-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se passa para o leite: usar durante o aleitamento apenas quando o médico considere essencial.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/89170/FT_89170.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "carmelose",
@@ -368,9 +394,11 @@
   "ped": "Segurança e eficácia não estabelecidas na população pediátrica.",
   "gr": "Utilizável.",
   "tags": "lubrificante-ocular",
-  "fonte": "Ficha técnica Viscofresh 5 mg/ml colírio em solução em recipiente unidose (AEMPS/CIMA, Espanha, nreg 64260), de 13-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Viscofresh 5 mg/ml colírio em solução em recipiente unidose (AEMPS/CIMA, Espanha, nreg 64260), de 13-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Pode ser usada durante o aleitamento (exposição sistémica insignificante).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64260/FT_64260.html",
-  "vias": "oftálmica"
+  "vias": "oftálmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

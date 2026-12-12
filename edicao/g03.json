@@ -39,10 +39,12 @@
   "ped": "Sem recomendação posológica específica no RCM; preferir digoxina com dose por peso (da ficha).",
   "gr": "Usar apenas se o benefício esperado para a mãe superar o risco para o feto.",
   "tags": "digitalico, bradicardizante",
-  "fonte": "Ficha técnica Lanirapid 0,1mg Comprimidos (AEMPS/CIMA, Espanha, nreg 50560), de 22-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Lanirapid 0,1mg Comprimidos (AEMPS/CIMA, Espanha, nreg 50560), de 22-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Elimina-se no leite; usar apenas se estritamente necessário, sob controlo médico, vigiando a frequência cardíaca do lactente.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/50560/FT_50560.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "flecainida",
@@ -84,10 +86,12 @@
   "ped": "Dados limitados em crianças; uso sob supervisão de cardiologista com experiência em arritmias pediátricas (a dose por superfície corporal não consta do RCM consultado; confirmar).",
   "gr": "Atravessa a placenta; dados limitados; usar apenas se o benefício superar o risco.",
   "tags": "antiarritmico, antiarritmico-ic, cyp2d6",
-  "fonte": "Fichas técnicas Apocard 100mg Comprimidos (nreg 57532), de 07-06-2025; Apocard 10mg/Ml Solucion Inyectable (nreg 57514), de 06-06-2025 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Apocard 100mg Comprimidos (nreg 57532), de 07-06-2025; Apocard 10mg/Ml Solucion Inyectable (nreg 57514), de 06-06-2025 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreta-se no leite (concentrações no lactente 5–10× inferiores às terapêuticas); usar apenas se o benefício superar o risco.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57532/FT_57532.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "propafenona",
@@ -129,10 +133,12 @@
   "ped": "Dose diária média de 10–20 mg/kg em 3–4 tomas no ajuste e na manutenção; aumentos só após 3–4 dias; controlo cardiológico com ECG e PA.",
   "gr": "Usar apenas se o benefício esperado justificar o risco potencial para o feto; atravessa a placenta.",
   "tags": "antiarritmico, antiarritmico-ic, cyp2d6",
-  "fonte": "Ficha técnica Rytmonorm 150mg Comprimidos Recubiertos (AEMPS/CIMA, Espanha, nreg 55538), de 20-03-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Rytmonorm 150mg Comprimidos Recubiertos (AEMPS/CIMA, Espanha, nreg 55538), de 20-03-2019, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Dados limitados sugerem excreção no leite; usar com precaução.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55538/FT_55538.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sotalol",
@@ -174,10 +180,12 @@
   "ped": "Eficácia e segurança não estabelecidas em <18 anos.",
   "gr": "Atravessa a placenta; usar apenas se o benefício superar o risco para o feto; os betabloqueantes reduzem a perfusão placentar; vigiar o recém-nascido 48–72 h (bradicardia, hipoglicemia, hipotensão).",
   "tags": "betabloqueante, antiarritmico, qt, bradicardizante",
-  "fonte": "Ficha técnica Sotapor 80mg Comprimidos (AEMPS/CIMA, Espanha, nreg 62001), de 19-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Sotapor 80mg Comprimidos (AEMPS/CIMA, Espanha, nreg 62001), de 19-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreta-se no leite; descritas hipoglicemia e bradicardia em lactentes com alguns betabloqueantes; decidir interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62001/FT_62001.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "diltiazem",
@@ -229,10 +237,12 @@
   "ped": "Eficácia e segurança não estabelecidas; não deve ser utilizado em crianças.",
   "gr": "Não recomendado na gravidez nem em mulheres em idade fértil sem contraceção eficaz (toxicidade reprodutiva em animais).",
   "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4",
-  "fonte": "Ficha técnica Masdil 60Mg Comprimidos (AEMPS/CIMA, Espanha, nreg 55285), de 03-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Masdil 60Mg Comprimidos (AEMPS/CIMA, Espanha, nreg 55285), de 03-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Passa para o leite em baixas concentrações; evitar a amamentação (alimentação alternativa se o uso for essencial).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55285/FT_55285.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "verapamilo",
@@ -289,10 +299,12 @@
   "ped": "Oral (≥6 anos): máximo 10 mg/kg/dia em várias tomas. IV (uso especializado, com ECG contínuo): 0–1 ano 0,1–0,2 mg/kg (0,75–2 mg) em bólus ≥2 min; 1–15 anos 0,1–0,3 mg/kg (2–5 mg; máximo 5 mg); repetir a mesma dose aos 30 min se resposta inadequada.",
   "gr": "Preferível evitar na gravidez (dados insuficientes; atravessa a placenta).",
   "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4, inibidor-pgp",
-  "fonte": "Fichas técnicas Manidon 80mg Comprimidos Con Cubierta Pelicular (nreg 50891), de 24-06-2024; Manidon 2,5mg/Ml Solucion Inyectable (nreg 39784), de 24-06-2024 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Manidon 80mg Comprimidos Con Cubierta Pelicular (nreg 50891), de 24-06-2024; Manidon 2,5mg/Ml Solucion Inyectable (nreg 39784), de 24-06-2024 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreta-se no leite (0,1–1% da dose materna); pode ser compatível com a amamentação, mas só administrar se o tratamento for essencial para a mãe (reações graves possíveis no lactente).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/50891/FT_50891.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "adenosina",
@@ -329,10 +341,12 @@
   "ped": "0,1 mg/kg (máx. 6 mg) em bólus; se necessário, incrementos de 0,1 mg/kg até reversão (máximo 12 mg); com monitorização ECG contínua e reanimação disponível.",
   "gr": "Não administrar na gravidez salvo se o médico considerar que o benefício compensa o risco (dados insuficientes).",
   "tags": "antiarritmico, bradicardizante",
-  "fonte": "Ficha técnica Adenocor 6mg/2 Ml Solucion Inyectable (AEMPS/CIMA, Espanha, nreg 60375), de 01-08-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Adenocor 6mg/2 Ml Solucion Inyectable (AEMPS/CIMA, Espanha, nreg 60375), de 01-08-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se a excreção no leite; não administrar durante a amamentação (alimentação alternativa se for imprescindível).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60375/FT_60375.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "midodrina",
@@ -369,10 +383,12 @@
   "ped": "Segurança e eficácia não estabelecidas; não recomendada.",
   "gr": "Não recomendada (sem estudos em grávidas; evitar também em mulheres em idade fértil sem contraceção).",
   "tags": "simpaticomimetico, vasopressor",
-  "fonte": "Ficha técnica Gutron 5mg Comprimidos (AEMPS/CIMA, Espanha, nreg 65058), de 26-07-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Gutron 5mg Comprimidos (AEMPS/CIMA, Espanha, nreg 65058), de 26-07-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se a excreção no leite; contraindicada durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65058/FT_65058.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "noradrenalina",
@@ -409,10 +425,12 @@
   "ped": "Perfusão IV 0,1 µg/kg/min (base), ajustando gradualmente até à PA pretendida, máximo 1 µg/kg/min.",
   "gr": "Pode alterar a perfusão placentar, causar bradicardia fetal e contração do útero grávido (asfixia fetal no fim da gravidez); ponderar o benefício materno face ao risco para o feto.",
   "tags": "simpaticomimetico, vasopressor",
-  "fonte": "Ficha técnica Noradrenalina Normon 0,5mg/Ml Concentrado Para Solucion Para Perfusion Efg (AEMPS/CIMA, Espanha, nreg 70000), de 16-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Noradrenalina Normon 0,5mg/Ml Concentrado Para Solucion Para Perfusion Efg (AEMPS/CIMA, Espanha, nreg 70000), de 16-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se a excreção no leite; em geral a amamentação não é recomendada durante o uso na hipotensão aguda.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/70000/FT_70000.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dobutamina",
@@ -444,10 +462,12 @@
   "ped": "2–20 µg/kg/min.",
   "gr": "Sem dados inequívocos de segurança; não usar na gravidez salvo se os benefícios para a mãe superarem os riscos para o feto.",
   "tags": "simpaticomimetico, inotropico",
-  "fonte": "Ficha técnica Dobutamina Hikma 12,5mg/Ml Concentrado Para Solucion Para Perfusion Efg (AEMPS/CIMA, Espanha, nreg 85914), de 17-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Dobutamina Hikma 12,5mg/Ml Concentrado Para Solucion Para Perfusion Efg (AEMPS/CIMA, Espanha, nreg 85914), de 17-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se a excreção no leite; decidir interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/85914/FT_85914.html",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "indapamida",
@@ -489,10 +509,12 @@
   "ped": "Segurança e eficácia não estabelecidas (sem dados).",
   "gr": "Preferível evitar (dados limitados; a exposição prolongada a tiazidas no 3.º trimestre pode reduzir o volume plasmático materno e o fluxo útero-placentar).",
   "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor",
-  "fonte": "Fichas técnicas Tertensif 2,5mg Comprimidos Recubiertos Con Pelicula (nreg 53338), de 27-04-2026; Tertensif Retard 1,5mg Comprimidos Recubiertos Con Pelicula De Liberacion Prolongada (nreg 61252), de 01-12-2021 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Tertensif 2,5mg Comprimidos Recubiertos Con Pelicula (nreg 53338), de 27-04-2026; Tertensif Retard 1,5mg Comprimidos Recubiertos Con Pelicula De Liberacion Prolongada (nreg 61252), de 01-12-2021 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Informação insuficiente sobre a excreção; relacionada com as tiazidas (que podem suprimir a lactação); não recomendada durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53338/FT_53338.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "clorotalidona",
@@ -534,10 +556,12 @@
   "ped": "Não administrar em <12 anos; >12 anos: menor dose eficaz (ex.: início 0,5 mg/kg a cada 48 h; máximo 1,7 mg/kg a cada 48 h).",
   "gr": "Contraindicada na hipertensão da gravidez; evitar durante a gravidez (hipoperfusão placentar, alterações eletrolíticas e trombocitopenia neonatal).",
   "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor",
-  "fonte": "Ficha técnica Higrotona 50mg Comprimidos (AEMPS/CIMA, Espanha, nreg 45843), de 15-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Higrotona 50mg Comprimidos (AEMPS/CIMA, Espanha, nreg 45843), de 15-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreta-se no leite em baixas quantidades; as tiazidas podem suprimir a lactação; evitar; interromper a amamentação durante o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/45843/FT_45843.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "hidroclorotiazida",
@@ -579,10 +603,12 @@
   "ped": "1–2 mg/kg/dia em 1–2 tomas (máx. 37,5 mg/dia <2 anos; 100 mg/dia em maiores).",
   "gr": "Evitar: pode causar hipoperfusão placentar, icterícia ou trombocitopenia neonatais; não usar na HTA da grávida.",
   "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor",
-  "fonte": "Ficha técnica Esidrex 25mg Comprimidos (AEMPS/CIMA, Espanha, nreg 31556), de 25-01-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Esidrex 25mg Comprimidos (AEMPS/CIMA, Espanha, nreg 31556), de 25-01-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreta-se no leite e pode inibir a lactação; evitar.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/31556/FT_31556.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "torasemida",
@@ -624,10 +650,12 @@
   "ped": "Não estabelecida.",
   "gr": "Não utilizar na gravidez salvo se a condição clínica o exigir (dados insuficientes; toxicidade reprodutiva em animais).",
   "tags": "diuretico, diuretico-ansa, diuretico-hipocaliemiante",
-  "fonte": "Ficha técnica Dilutol 5mg Comprimidos (AEMPS/CIMA, Espanha, nreg 60449), de 12-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Dilutol 5mg Comprimidos (AEMPS/CIMA, Espanha, nreg 60449), de 12-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreção no leite desconhecida; os diuréticos da ansa podem suprimir a lactação; decidir interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60449/FT_60449.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "eplerenona",
@@ -679,10 +707,12 @@
   "ped": "Não estabelecida.",
   "gr": "Dados limitados; usar só se necessária.",
   "tags": "diuretico, k-poupador, hipercaliemiante",
-  "fonte": "Ficha técnica Inspra 25 mg (AEMPS/CIMA, Espanha, nreg 66356), de 28-01-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Inspra 25 mg (AEMPS/CIMA, Espanha, nreg 66356), de 28-01-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66356/FT_66356.html",
   "al": "Desconhece-se se é excretada no leite humano (presente no leite de rata); decidir entre suspender a amamentação ou o fármaco, conforme a importância do tratamento para a mãe.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acetazolamida",
@@ -719,10 +749,12 @@
   "ped": "Segurança e eficácia não estabelecidas em ≤12 anos. Diurético (>12 anos): 5 mg/kg 1×/dia de manhã. Epilepsia e glaucoma: 8–30 mg/kg/dia em doses divididas, máx. 750 mg/dia. Mal agudo de montanha: 2,5 mg/kg (máx. 125 mg) cada 12 h (não consta do RCM; confirmar).",
   "gr": "Contraindicada no 1.º trimestre; depois, só na ausência de alternativas mais seguras (toxicidade embriofetal em animais).",
   "tags": "diuretico, inibidor-anidrase-carbonica, medicina-viajante",
-  "fonte": "Ficha técnica Edemox 250 mg (AEMPS/CIMA, Espanha, nreg 24408), de 21-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Edemox 250 mg (AEMPS/CIMA, Espanha, nreg 24408), de 21-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/24408/FT_24408.html",
   "al": "Excretada no leite em níveis baixos; improvável efeito adverso, mas ponderar interromper a amamentação ou o tratamento.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "manitol",
@@ -759,10 +791,12 @@
   "ped": "<12 anos: necessidades não estabelecidas; fazer o mesmo teste de perfusão que nos adultos; considera-se adequada a dose de 0,25–2 g/kg.",
   "gr": "Atravessa a placenta; sem dados em grávidas (estudos em animais sem efeitos adversos); usar com precaução e a dose mais baixa possível.",
   "tags": "diuretico, diuretico-osmotico",
-  "fonte": "Ficha técnica Osmofundina Concentrada 20 % (AEMPS/CIMA, Espanha, nreg 43560), de 16-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. A FT de Osmofundina 10 % (nreg 43559, 05-02-2020) tem texto idêntico nas secções consultadas. Secção 4.8 inexistente nas duas FT.",
+  "fonte": "Ficha técnica Osmofundina Concentrada 20 % (AEMPS/CIMA, Espanha, nreg 43560), de 16-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026. A FT de Osmofundina 10 % (nreg 43559, 05-02-2020) tem texto idêntico nas secções consultadas. Secção 4.8 inexistente nas duas FT.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/43560/FT_43560.html",
   "al": "Desconhece-se se é excretado no leite; administrar com a devida precaução durante a amamentação.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "captopril",
@@ -814,10 +848,12 @@
   "ped": "Eficácia e segurança não completamente estabelecidas; só se outras medidas de controlo da PA falharem. Dose inicial 0,30 mg/kg (0,15 mg/kg em disfunção renal, prematuros, recém-nascidos e lactentes), geralmente 3×/dia; ajustar individualmente. Neonatos: risco de hipotensão prolongada, oligúria e convulsões.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; evitar no 1.º.",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Captopril Cinfa 25 mg (AEMPS/CIMA, Espanha, nreg 62304), de 26-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. (Capoten não consta como comercializado no CIMA.)",
+  "fonte": "Ficha técnica Captopril Cinfa 25 mg (AEMPS/CIMA, Espanha, nreg 62304), de 26-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026. (Capoten não consta como comercializado no CIMA.)",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62304/FT_62304.html",
   "al": "Concentrações muito baixas no leite; não recomendado em lactentes prematuros nem nas primeiras semanas pós-parto; decidir entre interromper a amamentação ou o tratamento. Em lactentes mais velhos pode considerar-se se necessário para a mãe, com vigilância do lactente.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "enalapril",
@@ -869,10 +905,12 @@
   "ped": "Hipertensão, comprimidos: 20 a <50 kg: iniciar 2,5 mg 1×/dia (máx. 20 mg/dia); ≥50 kg: iniciar 5 mg 1×/dia (máx. 40 mg/dia). Não recomendado em recém-nascidos nem com TFG <30 mL/min/1,73 m².",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (salvo se o tratamento for essencial).",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Renitec 20 mg (AEMPS/CIMA, Espanha, nreg 57773), de 19-01-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Renitec 20 mg (AEMPS/CIMA, Espanha, nreg 57773), de 19-01-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57773/FT_57773.html",
   "al": "Concentrações muito baixas no leite; não recomendado em lactentes prematuros nem nas primeiras semanas pós-parto (risco hipotético CV e renal); em lactentes mais velhos pode considerar-se se necessário para a mãe, com vigilância do lactente.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "lisinopril",
@@ -919,10 +957,12 @@
   "ped": "Hipertensão, 6–16 anos: iniciar 2,5 mg 1×/dia (20 a <50 kg) ou 5 mg 1×/dia (≥50 kg); máx. 20 mg/dia (20–<50 kg) ou 40 mg/dia (≥50 kg). Não recomendado <6 anos, com TFG <30 mL/min/1,73 m² nem noutras indicações que não a hipertensão.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Zestril 20 mg (AEMPS/CIMA, Espanha, nreg 59127), de 31-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Zestril 20 mg (AEMPS/CIMA, Espanha, nreg 59127), de 31-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59127/FT_59127.html",
   "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com perfil de segurança melhor estabelecido, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "perindopril",
@@ -969,10 +1009,12 @@
   "ped": "Não recomendado.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ieca, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Perindopril TecniGen 4 mg (terc-butilamina) (AEMPS/CIMA, Espanha, nreg 72240), de 26-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. Esta FT cobre apenas o sal terc-butilamina (4 e 8 mg) e HTA/IC: o sal arginina e a doença coronária estável ficam por confirmar.",
+  "fonte": "Ficha técnica Perindopril TecniGen 4 mg (terc-butilamina) (AEMPS/CIMA, Espanha, nreg 72240), de 26-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026. Esta FT cobre apenas o sal terc-butilamina (4 e 8 mg) e HTA/IC: o sal arginina e a doença coronária estável ficam por confirmar.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/72240/FT_72240.html",
   "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "candesartan",
@@ -1019,10 +1061,12 @@
   "ped": "6 a <18 anos (HTA): iniciar 4 mg 1×/dia; <50 kg: até 8 mg; ≥50 kg: até 8 mg e depois 16 mg se necessário. Contraindicado <1 ano; 1 a <6 anos sem recomendação posológica; IC pediátrica: não estabelecido. Não estudado com TFG <30 mL/min/1,73 m².",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (usar alternativa em planeamento de gravidez, salvo essencial).",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Atacand 8 mg (AEMPS/CIMA, Espanha, nreg 61893), de 26-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Atacand 8 mg (AEMPS/CIMA, Espanha, nreg 61893), de 26-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61893/FT_61893.html",
   "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "losartan",
@@ -1069,10 +1113,12 @@
   "ped": "6–18 anos (comprimidos): >20 a <50 kg: 25 mg 1×/dia (excecionalmente até 50 mg); >50 kg: 50 mg 1×/dia (excecionalmente até 100 mg); doses >1,4 mg/kg ou >100 mg/dia não estudadas. Não recomendado <6 anos, com TFG <30 mL/min/1,73 m² ou com IH.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Cozaar 50 mg (AEMPS/CIMA, Espanha, nreg 60913), de 13-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Cozaar 50 mg (AEMPS/CIMA, Espanha, nreg 60913), de 13-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html",
   "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "valsartan",
@@ -1119,10 +1165,12 @@
   "ped": "6 a <18 anos (HTA, comprimidos): iniciar 40 mg 1×/dia (<35 kg) ou 80 mg 1×/dia (≥35 kg); doses máximas estudadas: 18–<35 kg 80 mg; 35–<80 kg 160 mg; 80–160 kg 320 mg. Solução oral: exposição ~1,7× superior (preferida se não deglute comprimidos). Não recomendado com ClCr <30 mL/min, em diálise, nem em IC/pós-EAM <18 anos.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Diovan 160 mg (AEMPS/CIMA, Espanha, nreg 64473), de 12-05-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Diovan 160 mg (AEMPS/CIMA, Espanha, nreg 64473), de 12-05-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64473/FT_64473.html",
   "al": "Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "irbesartan",
@@ -1164,10 +1212,12 @@
   "ped": "Segurança e eficácia não estabelecidas em <18 anos; sem recomendação posológica.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "RCM Aprovel (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Aprovel (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aprovel-epar-product-information_pt.pdf",
   "al": "Sem informação sobre o uso durante o aleitamento: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "olmesartan-medoxomilo",
@@ -1209,10 +1259,12 @@
   "ped": "6 a <18 anos: iniciar 10 mg 1×/dia; se PA não controlada, 20 mg/dia; peso >35 kg: até 40 mg/dia; peso <35 kg: máx. 20 mg/dia. 1–5 anos: sem recomendação posológica; <1 ano: não usar.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "Ficha técnica Olmetec 20 mg (AEMPS/CIMA, Espanha, nreg 65496), de 10-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Olmetec 20 mg (AEMPS/CIMA, Espanha, nreg 65496), de 10-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65496/FT_65496.html",
   "al": "Desconhece-se se é excretado no leite humano (excretado no leite de rata): não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "telmisartan",
@@ -1254,10 +1306,12 @@
   "ped": "Segurança e eficácia não estabelecidas em <18 anos; sem recomendação posológica.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (toxicidade reprodutiva em animais).",
   "tags": "ara, anti-hipertensor, hipercaliemiante",
-  "fonte": "RCM Micardis (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Micardis (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/micardis-epar-product-information_pt.pdf",
   "al": "Sem informação sobre o uso durante o aleitamento: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sacubitril-valsartan",
@@ -1309,10 +1363,12 @@
   "ped": "≥1 ano: comprimidos só se ≥40 kg; <40 kg: granulado. Dose inicial/alvo 2×/dia: <40 kg: 1,6 mg/kg (alvo 3,1 mg/kg); 40–<50 kg: 24/26 mg (alvo 72/78 mg); ≥50 kg: 49/51 mg (alvo 97/103 mg); aumentar a cada 2–4 semanas. Metade da dose inicial se sem IECA/ARA ou doses baixas, TFGe <60 ou IH moderada. Não iniciar com K⁺ >5,3 mmol/L ou PAS <5.º percentil. <1 ano: não estabelecido.",
   "gr": "Não recomendado no 1.º trimestre; contraindicado no 2.º e 3.º. Sem dados em grávidas (toxicidade reprodutiva em animais).",
   "tags": "ara, inibidor-neprilisina, anti-hipertensor, hipercaliemiante",
-  "fonte": "RCM Entresto (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Entresto (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/entresto-epar-product-information_pt.pdf",
   "al": "Sacubitril e o metabolito LBQ657 excretados no leite em quantidades muito baixas (valsartan abaixo do limite de deteção); sem informação suficiente: amamentação não recomendada.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "lercanidipina",
@@ -1349,10 +1405,12 @@
   "ped": "Não recomendada.",
   "gr": "Não recomendada.",
   "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4",
-  "fonte": "Ficha técnica Zanidip 10 mg (AEMPS/CIMA, Espanha, nreg 61653), de 16-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Zanidip 10 mg (AEMPS/CIMA, Espanha, nreg 61653), de 16-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61653/FT_61653.html",
   "al": "Desconhece-se se é excretada no leite; não pode excluir-se risco para o lactente: não deve ser utilizada durante a amamentação.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "nifedipina",
@@ -1394,10 +1452,12 @@
   "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
   "gr": "Não usar na gravidez salvo necessidade clínica; reservar para hipertensão grave sem resposta ao tratamento standard (efeitos teratogénicos, embriotóxicos e fetotóxicos em animais; aumento descrito de asfixia perinatal, cesariana, prematuridade e RCIU). Edema agudo do pulmão descrito como tocolítico (sobretudo gémeos, via IV, β2-agonistas). Uso como tocolítico: prática corrente fora do RCM (não consta do RCM; confirmar).",
   "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4",
-  "fonte": "Ficha técnica Adalat Oros 30 mg (AEMPS/CIMA, Espanha, nreg 59538), de 21-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. Atenção: a ficha refere Adalat CR (libertação controlada), a FT é de Adalat Oros (libertação prolongada, OROS): produtos distintos, pelo que as alterações dependentes da formulação ficam como 'A confirmar'.",
+  "fonte": "Ficha técnica Adalat Oros 30 mg (AEMPS/CIMA, Espanha, nreg 59538), de 21-12-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026. Atenção: a ficha refere Adalat CR (libertação controlada), a FT é de Adalat Oros (libertação prolongada, OROS): produtos distintos, pelo que as alterações dependentes da formulação ficam como 'A confirmar'.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59538/FT_59538.html",
   "al": "Excretada no leite em concentração próxima da sérica; não recomendado na amamentação (nas formulações de libertação imediata propõe-se adiar a amamentação 3–4 h após a toma).",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "nimodipina",
@@ -1429,10 +1489,12 @@
   "ped": "Via oral: não recomendado <18 anos (experiência insuficiente); IV: segurança e eficácia não estabelecidas <18 anos.",
   "gr": "Oral: não indicado na gravidez (sem dados clínicos; estudos em animais não excluem efeitos no desenvolvimento embrionário). IV: ponderar risco/benefício conforme a gravidade.",
   "tags": "antagonista-calcio, di-hidropiridina, substrato-cyp3a4",
-  "fonte": "Fichas técnicas Nimodipino Stadafarma 30 mg comprimidos (AEMPS/CIMA, Espanha, nreg 84780), de 01-10-2024, e Nimodipino Altan 0,2 mg/mL solução para perfusão (nreg 67042), de 19-06-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Nimodipino Stadafarma 30 mg comprimidos (AEMPS/CIMA, Espanha, nreg 84780), de 01-10-2024, e Nimodipino Altan 0,2 mg/mL solução para perfusão (nreg 67042), de 19-06-2025, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84780/FT_84780.html",
   "al": "Excretado no leite materno em concentrações da ordem das plasmáticas: aconselha-se suspender a amamentação durante o tratamento.",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "felodipina",
@@ -1464,10 +1526,12 @@
   "ped": "Experiência limitada em ensaios clínicos em hipertensos pediátricos; sem recomendação posológica no RCM consultado.",
   "gr": "Contraindicada.",
   "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4",
-  "fonte": "Ficha técnica Plendil 5 mg (AEMPS/CIMA, Espanha, nreg 59269), de 23-06-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Plendil 5 mg (AEMPS/CIMA, Espanha, nreg 59269), de 23-06-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59269/FT_59269.html",
   "al": "Felodipina detetada no leite materno; dados insuficientes: tratamento não recomendado durante a amamentação.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "atenolol",
@@ -1509,10 +1573,12 @@
   "ped": "Sem experiência em crianças: uso não recomendado. 0,5–1 mg/kg/dia usado em contexto especializado (não consta do RCM; confirmar).",
   "gr": "Atravessa a placenta; sem estudos no 1.º trimestre (dano fetal não excluível); associado a restrição do crescimento fetal em HTA leve a moderada; usar só se o benefício justificar o risco, sobretudo no 1.º e 2.º trimestres. Preferir labetalol (não consta do RCM; confirmar).",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor",
-  "fonte": "Ficha técnica Tenormin 50 mg (AEMPS/CIMA, Espanha, nreg 56967), de 25-03-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Tenormin 50 mg (AEMPS/CIMA, Espanha, nreg 56967), de 25-03-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56967/FT_56967.html",
   "al": "Excretado no leite materno; risco de hipoglicemia e bradicardia no lactente: precaução.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "metoprolol",
@@ -1554,10 +1620,12 @@
   "ped": "Segurança e eficácia não estabelecidas; sem estudos em crianças (experiência limitada).",
   "gr": "Dados limitados: sem malformações atribuíveis ao metoprolol, mas os β-bloqueantes podem reduzir a perfusão placentária (RCIU, morte intrauterina, aborto, parto prematuro) e causar bradicardia fetal/neonatal. Não administrar na gravidez salvo se imprescindível (RCM do injetável); vigiar bradicardia/hipoglicemia neonatais.",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor, cyp2d6",
-  "fonte": "Fichas técnicas Lopresor 100 mg (tartarato, oral; AEMPS/CIMA, Espanha, nreg 54503), de 27-11-2026, e Beloken 1 mg/ml (injetável; nreg 56989), de 27-11-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. A forma de succinato (libertação prolongada) e a IC com FE reduzida não foram cobertas.",
+  "fonte": "Fichas técnicas Lopresor 100 mg (tartarato, oral; AEMPS/CIMA, Espanha, nreg 54503), de 27-11-2026, e Beloken 1 mg/ml (injetável; nreg 56989), de 27-11-2026, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026. A forma de succinato (libertação prolongada) e a IC com FE reduzida não foram cobertas.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54503/FT_54503.html",
   "al": "Excretado em pequenas quantidades no leite (<1 mg/dia para 1 L de leite); vigiar sinais de bloqueio β no lactente.",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "nebivolol",
@@ -1594,10 +1662,12 @@
   "ped": "Não recomendado.",
   "gr": "Não usar na gravidez salvo se claramente necessário (β-bloqueantes reduzem a perfusão placentária: RCIU, morte intrauterina, aborto, parto prematuro); se necessário, vigiar o fluxo uteroplacentário e o crescimento fetal; vigiar o recém-nascido (hipoglicemia e bradicardia nos 3 primeiros dias).",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor, cyp2d6",
-  "fonte": "Ficha técnica Lobivon 5 mg (AEMPS/CIMA, Espanha, nreg 61428), de 08-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Lobivon 5 mg (AEMPS/CIMA, Espanha, nreg 61428), de 08-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61428/FT_61428.html",
   "al": "Excretado no leite de animais; desconhece-se se passa para o leite humano; os β-bloqueantes lipofílicos (como o nebivolol) passam em grau variável e o risco para o lactente não pode ser excluído: as mães não devem amamentar.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "carvedilol",
@@ -1644,10 +1714,12 @@
   "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
   "gr": "Não usar na gravidez salvo se os benefícios esperados compensarem amplamente os riscos (β-bloqueantes ↓ perfusão placentária: morte intrauterina, prematuridade; hipoglicemia e bradicardia fetais/neonatais). Sem evidência de teratogenicidade em animais.",
   "tags": "betabloqueante, bloqueador-alfa, bradicardizante, anti-hipertensor",
-  "fonte": "Ficha técnica Carvedilol Cinfa 25 mg (AEMPS/CIMA, Espanha, nreg 68328), de 01-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Carvedilol Cinfa 25 mg (AEMPS/CIMA, Espanha, nreg 68328), de 01-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/68328/FT_68328.html",
   "al": "Excreção em leite humano não estabelecida (leite de rata: sim); como a maioria dos β-bloqueantes lipofílicos, passará para o leite: amamentação não recomendada.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "propranolol",
@@ -1694,10 +1766,12 @@
   "ped": "Arritmias: 0,25–0,5 mg/kg 3–4×/dia, ajustado à resposta. Enxaqueca: <12 anos 20 mg 2–3×/dia; >12 anos dose de adulto. Hemangioma: formulação pediátrica própria.",
   "gr": "Não administrar na gravidez salvo se fundamental; sem indícios de teratogenia; β-bloqueantes reduzem o fluxo placentário (morte fetal intrauterina, imaturidade, parto prematuro); hipoglicemia e bradicardia no recém-nascido, bradicardia fetal; maior risco de complicações cardíacas e pulmonares no neonato.",
   "tags": "betabloqueante, bradicardizante, anti-hipertensor",
-  "fonte": "Ficha técnica Propranolol Accord 40 mg (AEMPS/CIMA, Espanha, nreg 77175), de 28-05-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. Hemangiol (solução oral pediátrica) não foi usado.",
+  "fonte": "Ficha técnica Propranolol Accord 40 mg (AEMPS/CIMA, Espanha, nreg 77175), de 28-05-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026. Hemangiol (solução oral pediátrica) não foi usado.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77175/FT_77175.html",
   "al": "Os β-bloqueantes, sobretudo lipofílicos, passam para o leite em grau variável: amamentação não recomendada.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "labetalol",
@@ -1729,10 +1803,12 @@
   "ped": "Segurança e eficácia não estabelecidas em crianças.",
   "gr": "Usar no 1.º trimestre só se o benefício superar o risco; atravessa a placenta (possível bradicardia, hipotensão, hipoglicemia e depressão respiratória neonatais; vigiar o recém-nascido). Evitar uso prolongado de doses altas e associação com hidralazina. Fármaco de 1.ª linha na hipertensão da gravidez (não consta do RCM; confirmar).",
   "tags": "betabloqueante, bloqueador-alfa, anti-hipertensor, bradicardizante",
-  "fonte": "Fichas técnicas Trandate 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54527), de 18-06-2024, e Trandate 5 mg/ml solução injetável (nreg 55318), de 03-07-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Trandate 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54527), de 18-06-2024, e Trandate 5 mg/ml solução injetável (nreg 55318), de 03-07-2024, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretado no leite materno; não foram descritos efeitos adversos em lactentes; descritos dor e fenómeno de Raynaud nos mamilos.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54527/FT_54527.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "clonidina",
@@ -1769,10 +1845,12 @@
   "ped": "Não recomendada em menores de 18 anos (dados insuficientes).",
   "gr": "Preferível evitar na gravidez; se usada, vigiar a mãe e o recém-nascido (atravessa a placenta; pode reduzir a frequência cardíaca fetal; possível subida transitória da PA no recém-nascido).",
   "tags": "agonista-alfa2, anti-hipertensor, sedativo, bradicardizante",
-  "fonte": "Ficha técnica Catapresan 0,150 mg comprimidos (AEMPS/CIMA, Espanha, nreg 50669), de 03-05-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Catapresan 0,150 mg comprimidos (AEMPS/CIMA, Espanha, nreg 50669), de 03-05-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretada no leite materno; não utilizar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/50669/FT_50669.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "metildopa",
@@ -1809,10 +1887,12 @@
   "ped": "10 mg/kg/dia em 2–4 tomas (máx. 65 mg/kg/dia ou 3 g).",
   "gr": "Usada sob vigilância na hipertensão da gravidez, sem indício de anomalias fetais; atravessa a placenta; avaliar o risco para o feto face ao benefício materno. Fármaco de 1.ª linha na hipertensão crónica da gravidez (não consta do RCM; confirmar).",
   "tags": "agonista-alfa2, anti-hipertensor, sedativo",
-  "fonte": "Ficha técnica Aldomet 250 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 37932), de 23-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Aldomet 250 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 37932), de 23-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Passa para o leite materno; precaução na amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/37932/FT_37932.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "doxazosina",
@@ -1844,10 +1924,12 @@
   "ped": "Segurança e eficácia não estabelecidas em crianças e adolescentes.",
   "gr": "Só usar na gravidez se o benefício potencial superar o risco (sem estudos adequados em grávidas).",
   "tags": "bloqueador-alfa, anti-hipertensor",
-  "fonte": "Fichas técnicas Doxazosina Cinfa 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63067), de 02-02-2022, e Carduran Neo 4 mg comprimidos de libertação modificada (nreg 62655), de 22-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Doxazosina Cinfa 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63067), de 02-02-2022, e Carduran Neo 4 mg comprimidos de libertação modificada (nreg 62655), de 22-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excreção no leite muito baixa (dose relativa do lactente <1%), mas dados humanos muito limitados; usar só se o benefício superar os riscos.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63067/FT_63067.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "urapidil",
@@ -1879,10 +1961,12 @@
   "ped": "IV: não recomendado por ausência de dados de segurança e eficácia (não usar <5 anos); o RCM refere, para crianças, dose inicial 2 mg/kg/h e manutenção 0,8 mg/kg/h. Oral: não recomendado.",
   "gr": "Não recomendado na gravidez (atravessa a placenta) nem em mulheres com potencial para engravidar sem contraceção.",
   "tags": "bloqueador-alfa, anti-hipertensor",
-  "fonte": "Ficha técnica Urapidil Accord 5 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 76741), de 17-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Urapidil Accord 5 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 76741), de 17-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretado no leite materno; evitar durante o aleitamento (o propilenoglicol do excipiente deve ser ponderado caso a caso).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/76741/FT_76741.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "hidralazina",
@@ -1914,10 +1998,12 @@
   "ped": "Oral: não utilizar (segurança e eficácia não estabelecidas). IV: sem estudos controlados; 1,7–3,5 mg/kg/dia (ou 50–100 mg/m²/dia) em 4–6 doses; dose inicial ≤20 mg.",
   "gr": "Oral: teratogénica em animais; atravessa a placenta; contraindicada no 1.º e 2.º trimestres; usar só se o benefício justificar o risco (casos isolados de trombocitopenia e hemorragia neonatais no 3.º trimestre). IV: só se o benefício esperado justificar o risco potencial. Usada em emergências hipertensivas da gravidez (não consta do RCM oral; confirmar).",
   "tags": "vasodilatador, anti-hipertensor",
-  "fonte": "Fichas técnicas Hydrapres 50 mg comprimidos (AEMPS/CIMA, Espanha, nreg 55960), de 22-10-2024, e Hydrapres 20 mg pó para solução injetável (nreg 56236), de 30-06-2023, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Hydrapres 50 mg comprimidos (AEMPS/CIMA, Espanha, nreg 55960), de 22-10-2024, e Hydrapres 20 mg pó para solução injetável (nreg 56236), de 30-06-2023, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretada no leite em baixas concentrações, sem efeitos adversos descritos; vigiar o recém-nascido.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55960/FT_55960.html",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "nitroglicerina",
@@ -1954,10 +2040,12 @@
   "ped": "Uso especializado.",
   "gr": "Usar na gravidez só se claramente necessária e sob supervisão médica (sem estudos adequados em grávidas).",
   "tags": "nitrato, vasodilatador, anti-hipertensor",
-  "fonte": "Fichas técnicas Solinitrina 0,8 mg comprimidos sublinguais (AEMPS/CIMA, Espanha, nreg 55768), de 30-06-2023; Cordiplast 10 mg/24 h sistemas transdérmicos (nreg 60314), de 27-09-2025; e Solinitrina Fuerte 5 mg/ml concentrado para perfusão (nreg 57127), de 05-12-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Solinitrina 0,8 mg comprimidos sublinguais (AEMPS/CIMA, Espanha, nreg 55768), de 30-06-2023; Cordiplast 10 mg/24 h sistemas transdérmicos (nreg 60314), de 27-09-2025; e Solinitrina Fuerte 5 mg/ml concentrado para perfusão (nreg 57127), de 05-12-2025, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretada no leite materno; decidir entre interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57127/FT_57127.html",
-  "vias": "PO, SL, IV, transdérmica"
+  "vias": "PO, SL, IV, transdérmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dinitrato-de-isossorbida",
@@ -1994,10 +2082,12 @@
   "ped": "Não recomendado.",
   "gr": "Usar só se absolutamente necessário, sobretudo nos 3 primeiros meses, e sob supervisão médica estrita.",
   "tags": "nitrato, vasodilatador",
-  "fonte": "Ficha técnica Iso-Lacer 5 mg comprimidos (dinitrato de isossorbida; não comercializado em Espanha) (AEMPS/CIMA, Espanha, nreg 49679), de 28-04-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Iso-Lacer 5 mg comprimidos (dinitrato de isossorbida; não comercializado em Espanha) (AEMPS/CIMA, Espanha, nreg 49679), de 28-04-2022, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Informação limitada sobre a secreção no leite; risco para o lactente não excluído; decidir entre interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49679/FT_49679.html",
-  "vias": "PO, SL"
+  "vias": "PO, SL",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "mononitrato-de-isossorbida",
@@ -2034,10 +2124,12 @@
   "ped": "Não recomendado.",
   "gr": "Usar só se absolutamente necessário e sob supervisão médica estrita.",
   "tags": "nitrato, vasodilatador",
-  "fonte": "Ficha técnica Uniket 20 mg comprimidos (cobre Uniket 40 mg e Uniket Retard 50 mg) (AEMPS/CIMA, Espanha, nreg 56946), de 26-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Uniket 20 mg comprimidos (cobre Uniket 40 mg e Uniket Retard 50 mg) (AEMPS/CIMA, Espanha, nreg 56946), de 26-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Os nitratos são excretados no leite materno e podem causar metemoglobinemia no recém-nascido; a proporção de mononitrato excretada não foi determinada; precaução.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56946/FT_56946.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "ivabradina",
@@ -2079,10 +2171,12 @@
   "ped": "Segurança e eficácia não estabelecidas em menores de 18 anos; sem recomendação posológica (dados em IC pediátrica em 5.1/5.2).",
   "gr": "Contraindicada; usar contraceção eficaz.",
   "tags": "bradicardizante, substrato-cyp3a4",
-  "fonte": "RCM Procoralan (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Procoralan (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicada durante a amamentação (excretada no leite em animais); as mulheres que precisam de ivabradina devem parar de amamentar.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/procoralan-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "ranolazina",
@@ -2129,10 +2223,12 @@
   "ped": "Segurança e eficácia não estabelecidas em menores de 18 anos; sem dados.",
   "gr": "Dados limitados; toxicidade embrionária em animais; não utilizar na gravidez a menos que claramente necessário.",
   "tags": "antianginoso, qt, substrato-cyp3a4",
-  "fonte": "RCM Ranexa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Ranexa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Excretada no leite em ratos; risco para o lactente não excluído; não utilizar durante a amamentação.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ranexa-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "trimetazidina",
@@ -2153,10 +2249,12 @@
   "ped": "Não recomendada.",
   "gr": "Preferível evitar na gravidez (sem dados em grávidas).",
   "tags": "antianginoso",
-  "fonte": "Ficha técnica Idaptan 20 mg comprimidos revestidos por película (20 mg 3×/dia; formulação diferente da ficha, 35 mg LM) (AEMPS/CIMA, Espanha, nreg 56704), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Idaptan 20 mg comprimidos revestidos por película (20 mg 3×/dia; formulação diferente da ficha, 35 mg LM) (AEMPS/CIMA, Espanha, nreg 56704), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretada no leite; risco não excluído; não utilizar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56704/FT_56704.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "pentoxifilina",
@@ -2188,10 +2286,12 @@
   "ped": "Não recomendada.",
   "gr": "Não recomendada na gravidez (experiência insuficiente).",
   "tags": "vasodilatador, antiagregante",
-  "fonte": "Fichas técnicas Hemovas 400 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 54634), de 06-10-2021, e Hemovas 600 mg (nreg 63374), de 06-08-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Hemovas 400 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 54634), de 06-10-2021, e Hemovas 600 mg (nreg 63374), de 06-08-2026, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Passa para o leite materno em pequenas quantidades; ponderar benefício e risco.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54634/FT_54634.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "diosmina",
@@ -2212,10 +2312,12 @@
   "ped": "Não recomendada.",
   "gr": "Dados limitados; preferível evitar na gravidez. Uso na crise hemorroidária da gravidez (não consta do RCM; confirmar).",
   "tags": "venotropico",
-  "fonte": "Ficha técnica Daflon 500 mg comprimidos revestidos (fração flavonoica purificada micronizada) (AEMPS/CIMA, Espanha, nreg 59080), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Daflon 500 mg comprimidos revestidos (fração flavonoica purificada micronizada) (AEMPS/CIMA, Espanha, nreg 59080), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretada no leite; risco para o lactente não excluído; decidir entre interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59080/FT_59080.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sinvastatina",
@@ -2277,10 +2379,12 @@
   "ped": "10–17 anos (rapazes Tanner ≥II; raparigas ≥1 ano após a menarca) com HF heterozigótica: iniciar 10 mg/dia à tarde/noite; intervalo 10–40 mg/dia (máx. 40 mg/dia); ajustes a intervalos ≥4 semanas, após dieta.",
   "gr": "Contraindicada; suspender durante aleitamento.",
   "tags": "estatina, substrato-cyp3a4",
-  "fonte": "Ficha técnica Zocor 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 58846), de 29-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Zocor 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 58846), de 29-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Contraindicada durante o aleitamento (RCM 4.3).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58846/FT_58846.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "pravastatina",
@@ -2317,10 +2421,12 @@
   "ped": "8–13 anos: 10–20 mg; 14–18 anos: 10–40 mg.",
   "gr": "Contraindicada.",
   "tags": "estatina",
-  "fonte": "Ficha técnica Pravastatina Cinfamed 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 70154), de 30-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Pravastatina Cinfamed 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 70154), de 30-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretada em pequena quantidade no leite; contraindicada durante o aleitamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/70154/FT_70154.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "fenofibrato",
@@ -2357,10 +2463,12 @@
   "ped": "Não recomendado.",
   "gr": "Só usar na gravidez após cuidadosa avaliação benefício/risco (sem dados em grávidas; efeitos embriotóxicos em animais a doses tóxicas para a mãe).",
   "tags": "fibrato",
-  "fonte": "Fichas técnicas Fenofibrato Kern Pharma 145 mg comprimidos (AEMPS/CIMA, Espanha, nreg 79122), de 29-05-2025, e Fenofibrato Pensa 200 mg cápsulas duras (nreg 69368), de 30-12-2022, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Fenofibrato Kern Pharma 145 mg comprimidos (AEMPS/CIMA, Espanha, nreg 79122), de 29-05-2025, e Fenofibrato Pensa 200 mg cápsulas duras (nreg 69368), de 30-12-2022, consultadas em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretado no leite; risco não excluído; não utilizar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/79122/FT_79122.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "gemfibrozil",
@@ -2402,10 +2510,12 @@
   "ped": "Não recomendado.",
   "gr": "Não utilizar na gravidez a menos que claramente necessário (sem dados adequados; risco desconhecido).",
   "tags": "fibrato, inibidor-cyp2c8",
-  "fonte": "Ficha técnica Lopid 600 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 58832), de 18-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Lopid 600 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 58832), de 18-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem dados sobre a excreção no leite; não utilizar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58832/FT_58832.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "ezetimiba",
@@ -2437,10 +2547,12 @@
   "ped": "Segurança e eficácia não estabelecidas em menores de 18 anos (6–17 anos: dados em 4.4/4.8/5.1 mas sem recomendação posológica); início sob supervisão de especialista.",
   "gr": "Só usar na gravidez se claramente necessária (sem dados clínicos); contraindicada em associação com estatina.",
   "tags": "hipolipemiante",
-  "fonte": "Ficha técnica Ezetrol 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65376), de 28-04-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Ezetrol 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65376), de 28-04-2021, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretada no leite em ratos; não utilizar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65376/FT_65376.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "evolocumab",
@@ -2461,10 +2573,12 @@
   "ped": "≥10 anos com HF heterozigótica ou homozigótica: mesma dose do adulto (HFHe: 140 mg cada 2 semanas ou 420 mg 1×/mês; HFHo: 420 mg 1×/mês). Não estabelecida em <10 anos nem noutras hiperlipidemias pediátricas.",
   "gr": "Dados limitados ou inexistentes; não utilizar na gravidez a menos que o estado clínico da mulher exija evolocumab.",
   "tags": "hipolipemiante, anti-pcsk9",
-  "fonte": "RCM Repatha (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Repatha (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretado no leite; decidir entre descontinuar a amamentação ou a terapêutica.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/repatha-epar-product-information_pt.pdf",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "alirocumab",
@@ -2485,10 +2599,12 @@
   "ped": "HF heterozigótica ≥8 anos: <50 kg: 150 mg SC cada 4 semanas (se necessária maior redução de LDL-C, 75 mg cada 2 semanas); ≥50 kg: 300 mg cada 4 semanas (ou 150 mg cada 2 semanas). Adolescentes ≥12 anos: administração por ou sob supervisão de adulto; <12 anos: por prestador de cuidados. Não estabelecida em <8 anos.",
   "gr": "Sem dados em grávidas; IgG1 recombinante, esperada passagem placentar; não recomendado exceto se a condição clínica da mulher exigir alirocumab.",
   "tags": "hipolipemiante, anti-pcsk9",
-  "fonte": "RCM Praluent (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Praluent (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Desconhece-se se é excretado no leite; a IgG humana é excretada no leite, sobretudo no colostro: não recomendado durante este período; decidir entre descontinuar a amamentação ou a terapêutica.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/praluent-epar-product-information_pt.pdf",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acido-bempedoico",
@@ -2520,10 +2636,12 @@
   "ped": "Não estabelecido.",
   "gr": "Contraindicado na gravidez (toxicidade reprodutiva em animais; possíveis danos fetais); suspender antes da conceção ou assim que a gravidez for planeada ou reconhecida; contraceção eficaz em mulheres com potencial para engravidar.",
   "tags": "hipolipemiante",
-  "fonte": "RCM Nilemdo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Nilemdo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Validada pelo RG em 12-12-2026.",
   "al": "Excretado no leite em quantidades muito baixas (dose relativa do lactente ~0,5%); o uso durante a amamentação pode ser ponderado face ao benefício da amamentação e do tratamento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/nilemdo-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "omega-3",
@@ -2550,9 +2668,11 @@
   "ped": "Não recomendado.",
   "gr": "Sem dados adequados; não utilizar na gravidez a menos que claramente necessário.",
   "tags": "hipolipemiante",
-  "fonte": "Ficha técnica Omacor 1000 mg cápsulas moles (AEMPS/CIMA, Espanha, nreg 65476), de 26-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Omacor 1000 mg cápsulas moles (AEMPS/CIMA, Espanha, nreg 65476), de 26-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Sem dados sobre a excreção no leite; não utilizar durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65476/FT_65476.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

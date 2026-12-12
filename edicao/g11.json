@@ -44,10 +44,12 @@
   "ped": "1–3 mEq/kg/dia em tomas divididas.",
   "gr": "Usar com precaução (trânsito GI pode estar retardado); evitar doses elevadas salvo estritamente necessário e monitorizar a caliemia.",
   "tags": "potassio",
-  "fonte": "Ficha técnica Potasion 600 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 59805), de 04-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Potasion 600 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 59805), de 04-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Compatível com doses normais (concentração baixa de potássio no leite); doses elevadas não recomendadas salvo estritamente necessário.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59805/FT_59805.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "carbonato-de-calcio",
@@ -94,10 +96,12 @@
   "ped": "Deficiência de cálcio: 500–1000 mg/dia.",
   "gr": "Utilizável; ingestão total de cálcio ≤2500 mg/dia (a hipercalcemia permanente associa-se a efeitos adversos no feto). Prevenção de pré-eclâmpsia em dietas pobres em cálcio (não consta do RCM; confirmar).",
   "tags": "calcio, catioes",
-  "fonte": "Ficha técnica Mastical 500 mg comprimidos mastigáveis (AEMPS/CIMA, Espanha, nreg 58828), de 13-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Mastical 500 mg comprimidos mastigáveis (AEMPS/CIMA, Espanha, nreg 58828), de 13-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Compatível: o cálcio passa para o leite, mas em doses terapêuticas não se preveem efeitos no lactente.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58828/FT_58828.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "magnesio-oral",
@@ -139,10 +143,12 @@
   "ped": "5–10 mg/kg/dia de Mg elementar.",
   "gr": "Preferir a correção nutricional; usar apenas se necessário (risco de toxicidade com doses altas).",
   "tags": "magnesio, catioes",
-  "fonte": "Ficha técnica Magnesioboi 48,62 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54347), de 30-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Magnesioboi 48,62 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54347), de 30-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Magnésio excretado no leite; em doses terapêuticas não se esperam efeitos no lactente.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54347/FT_54347.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tiamina",
@@ -163,10 +169,12 @@
   "ped": "Défice: 10–25 mg/dia IV/IM (uso especializado).",
   "gr": "Dados limitados; o RCM não recomenda na gravidez nem em mulheres em idade fértil sem contraceção eficaz. Na hiperemese gravídica e no défice documentado, ponderar benefício-risco (não consta do RCM; confirmar).",
   "tags": "vitamina",
-  "fonte": "Ficha técnica Benerva 300 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 34041), de 22-07-2024; Ficha técnica Benerva 100 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 17464), de 04-07-2018, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Benerva 300 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 34041), de 22-07-2024; Ficha técnica Benerva 100 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 17464), de 04-07-2018, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Excretada no leite; o RCM não recomenda durante a amamentação (informação insuficiente).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/17464/FT_17464.html",
-  "vias": "PO, IV, IM"
+  "vias": "PO, IV, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sais-de-rehidratacao-oral",
@@ -187,9 +195,11 @@
   "ped": "Desidratação ligeira a moderada: 50–100 mL/kg em 3–4 h; após cada dejeção: 10 mL/kg.",
   "gr": "Utilizável.",
   "tags": "medicina-viajante",
-  "fonte": "Ficha técnica Suero ral hiposódico (AEMPS/CIMA, Espanha, nreg 59877), de 24-01-2017, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Suero ral hiposódico (AEMPS/CIMA, Espanha, nreg 59877), de 24-01-2017, consultada em 11-12-2026. Confirmar no RCM português. Validada pelo RG em 12-12-2026.",
   "al": "Compatível com a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59877/FT_59877.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]
