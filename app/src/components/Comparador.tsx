@@ -21,7 +21,9 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
 
   const juntar = (e: FormEvent) => {
     e.preventDefault();
-    const n = norm(texto).trim();
+    // Lê o valor do próprio campo: com Enter logo a seguir a escrever, o estado pode ainda não ter sido atualizado.
+    const campo = (e.currentTarget as HTMLFormElement).elements.namedItem("cmp-in") as HTMLInputElement | null;
+    const n = norm(campo?.value ?? texto).trim();
     if (!n) return;
     const f = fichas.find((d) => norm(d.dci) === n) ?? fichas.find((d) => norm(d.dci).startsWith(n));
     if (f && !sel.some((s) => s.id === f.id)) ir([...sel.map((s) => s.id), f.id]);
