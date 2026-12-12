@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Fichas novas, lote 1 (9 DCI do Prontuário 11.ª ed. que não tinham ficha): cefotaxima, aztreonam, eritromicina, rifaximina, dalteparina, nadroparina, tirofibano, glibenclamida, colquicina. Texto a partir das fichas técnicas da AEMPS/CIMA (fonte e data em cada ficha), não validadas pelo RG; ATC da OMS em `atc.json`. Relatório em `docs/revisoes/2026-12-12-fichas-novas-lote1.md`. O total de fichas esperado pelos testes passa a estar num só sítio (`tests/total-fichas.mjs`).
+
 - Tarefa 4.3: separador **Comparar** (e botão "Comparar" em cada ficha) com 2–3 fármacos lado a lado: grupo, subgrupo, ATC e marcas no cabeçalho; posologia, insuficiência renal e hepática, crianças, apresentações, indicações, reações adversas, contraindicações, precauções, gravidez, aleitamento e interações. Texto copiado das fichas sem alterações; campos vazios mostram "Informação não disponível ou não validada."; opção "só os campos diferentes"; resumo das interações e duplicações entre os fármacos. A seleção fica no endereço (`#/comparar?ids=…`) para se poder guardar ou partilhar.
 
 - A ficha (v2) abre no separador Posologia, que passa a ser o primeiro, e mostra por baixo do nome uma faixa de resumo para prescrição, fixa ao descer: vias, primeira linha da posologia do adulto e alerta de ajuste renal com o escalão do doente (texto da ficha, sem alterações). Pedido do RG: o site serve sobretudo de apoio à prescrição.

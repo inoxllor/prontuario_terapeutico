@@ -1,5 +1,6 @@
 // Testes da lógica clínica da v2 (app/src/domain). Os casos de referência são os mesmos da v1 (TESTING.md),
 // para garantir que a migração não altera resultados.
+import { TOTAL_FICHAS } from "../../total-fichas.mjs";
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import vm from "node:vm";
@@ -126,8 +127,8 @@ describe("dados importados", () => {
     expect(normalizarFicha({ id: "x" })).toBeNull();
     expect(normalizarFicha(null)).toBeNull();
   });
-  it("lê as 459 fichas sem perder nenhuma", () => {
-    expect(new Set(fichas.map((f) => f.id)).size).toBe(459);
+  it("lê todas as fichas sem perder nenhuma", () => {
+    expect(new Set(fichas.map((f) => f.id)).size).toBe(TOTAL_FICHAS);
   });
 });
 

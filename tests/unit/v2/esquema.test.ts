@@ -1,4 +1,5 @@
 // Tarefa 2.1: conversão v1 → v2 → v1 sem perda de texto, em TODAS as fichas.
+import { TOTAL_FICHAS } from "../../total-fichas.mjs";
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import { paraV1, paraV2 } from "../../../app/src/domain/esquema";
@@ -33,7 +34,7 @@ describe("estado de validação (tarefa 2.4)", () => {
 });
 
 describe("esquema v2", () => {
-  it("lê todas as fichas", () => expect(fichas).toHaveLength(459));
+  it("lê todas as fichas", () => expect(fichas).toHaveLength(TOTAL_FICHAS));
 
   it("ida e volta v1 → v2 → v1 sem perda", () => {
     for (const f of fichas) expect(paraV1(paraV2(f)), f.id).toEqual(semVazios(f));
