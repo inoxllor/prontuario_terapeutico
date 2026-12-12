@@ -31,7 +31,8 @@
   "tags": "antiestrogenio, antineoplasico",
   "fonte": "Ficha técnica Tamoxifeno Teva 20 mg comprimidos EFG (AEMPS/CIMA, Espanha, nreg 61556), de 18-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Tamoxifeno e metabolitos ativos são excretados e acumulam-se no leite: não recomendado durante o aleitamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61556/FT_61556.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61556/FT_61556.html",
+  "vias": "PO"
  },
  {
   "id": "letrozol",
@@ -65,7 +66,8 @@
   "tags": "inibidor-aromatase, antineoplasico",
   "fonte": "Ficha técnica Femara 2,5 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61628), de 14-04-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento (RCM 4.3).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61628/FT_61628.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61628/FT_61628.html",
+  "vias": "PO"
  },
  {
   "id": "anastrozol",
@@ -99,7 +101,8 @@
   "tags": "inibidor-aromatase, antineoplasico",
   "fonte": "Ficha técnica Arimidex 1 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61286), de 12-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento (RCM 4.3).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61286/FT_61286.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61286/FT_61286.html",
+  "vias": "PO"
  },
  {
   "id": "bicalutamida",
@@ -133,7 +136,8 @@
   "tags": "antiandrogenio, antineoplasico, qt",
   "fonte": "Ficha técnica Casodex 50 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61055), de 30-04-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado em mulheres, incluindo durante o aleitamento (RCM 4.6).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61055/FT_61055.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61055/FT_61055.html",
+  "vias": "PO"
  },
  {
   "id": "leuprorrelina",
@@ -161,7 +165,8 @@
   "gr": "Contraindicado.",
   "tags": "agonista-gnrh, antineoplasico, qt",
   "fonte": "Ficha técnica Eligard trimestral 22,5 mg pó e solvente para solução injetável (AEMPS/CIMA, Espanha, nreg 66627), de 03-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66627/FT_66627.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66627/FT_66627.html",
+  "vias": "IM, SC"
  },
  {
   "id": "goserrelina",
@@ -190,7 +195,8 @@
   "tags": "agonista-gnrh, antineoplasico, qt",
   "fonte": "Ficha técnica Zoladex 3,6 mg implante em seringa pré-cheia (AEMPS/CIMA, Espanha, nreg 58603), de 14-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento (RCM 4.3).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58603/FT_58603.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58603/FT_58603.html",
+  "vias": "SC"
  },
  {
   "id": "azatioprina",
@@ -239,7 +245,8 @@
   "tags": "imunossupressor, azatioprina",
   "fonte": "Ficha técnica Imurel 50 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 50043), de 19-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento (RCM 4.3).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50043/FT_50043.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50043/FT_50043.html",
+  "vias": "PO"
  },
  {
   "id": "ciclosporina",
@@ -292,7 +299,8 @@
   "gr": "Não utilizar na gravidez, salvo se o benefício potencial para a mãe superar o risco para o feto; risco de parto pré-termo (≤37 semanas) em transplantadas; toxicidade embriofetal em animais; considerar o etanol da formulação.",
   "tags": "imunossupressor, calcineurina, nefrotoxico, ciclosporina, inibidor-pgp",
   "fonte": "Ficha técnica Sandimmun Neoral 100 mg cápsulas moles (AEMPS/CIMA, Espanha, nreg 60320), de 20-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60320/FT_60320.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60320/FT_60320.html",
+  "vias": "PO"
  },
  {
   "id": "tacrolimus",
@@ -341,7 +349,8 @@
   "tags": "imunossupressor, calcineurina, nefrotoxico, qt",
   "fonte": "Ficha técnica Prograf 0,5 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63189), de 13-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite materno: as doentes não devem amamentar durante o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63189/FT_63189.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63189/FT_63189.html",
+  "vias": "PO"
  },
  {
   "id": "micofenolato-de-mofetil",
@@ -380,7 +389,8 @@
   "tags": "imunossupressor",
   "fonte": "RCM CellCept (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento (RCM 4.3).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cellcept-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cellcept-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "adalimumab",
@@ -414,7 +424,8 @@
   "tags": "anti-tnf, imunossupressor, biologico",
   "fonte": "RCM Humira (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretado no leite materno em concentrações muito baixas (0,1–1% do nível sérico materno): Humira pode ser usado durante a amamentação.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/humira-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/humira-epar-product-information_pt.pdf",
+  "vias": "SC"
  },
  {
   "id": "infliximab",
@@ -448,7 +459,8 @@
   "tags": "anti-tnf, imunossupressor, biologico",
   "fonte": "RCM Remicade (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Detetado em níveis baixos no leite materno (até 5% do nível sérico materno) e no soro de lactentes. Pode considerar-se o uso durante a amamentação; não administrar vacinas vivas a lactente amamentado enquanto a mãe recebe infliximab, salvo níveis séricos indetetáveis no lactente.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/remicade-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/remicade-epar-product-information_pt.pdf",
+  "vias": "IV, SC"
  },
  {
   "id": "etanercept",
@@ -482,7 +494,8 @@
   "tags": "anti-tnf, imunossupressor, biologico",
   "fonte": "RCM Enbrel (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Detetado em níveis baixos no leite humano: pode considerar-se o uso durante a amamentação; vacinas vivas (p. ex. BCG) a lactente amamentado podem considerar-se 16 semanas após a paragem da amamentação (ou antes, se níveis séricos indetetáveis).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/enbrel-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/enbrel-epar-product-information_pt.pdf",
+  "vias": "SC"
  },
  {
   "id": "hidroxiureia",
@@ -516,7 +529,8 @@
   "tags": "citotoxico, antineoplasico",
   "fonte": "Ficha técnica Hydrea 500 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 61633), de 04-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento (excretada no leite humano; RCM 4.3).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html",
+  "vias": "PO"
  },
  {
   "id": "capecitabina",
@@ -555,6 +569,7 @@
   "tags": "citotoxico, antineoplasico",
   "fonte": "RCM Xeloda (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Contraindicada durante o aleitamento; interromper a amamentação durante o tratamento (quantidades consideráveis de capecitabina e metabolitos no leite de ratinho).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/xeloda-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/xeloda-epar-product-information_pt.pdf",
+  "vias": "PO"
  }
 ]

@@ -36,7 +36,8 @@
   "tags": "anti-histaminico, sedativo, qt, anticolinergico",
   "fonte": "Ficha técnica Atarax 25 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 26308), de 24-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicada (cetirizina, metabolito principal, excreta-se no leite; efeitos graves em lactentes); se imprescindível, suspender a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/26308/FT_26308.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/26308/FT_26308.html",
+  "vias": "PO"
  },
  {
   "id": "clemastina",
@@ -68,7 +69,8 @@
   "ped": "IM 0,025 mg/kg/dia em 2 tomas (uso especializado).",
   "gr": "Usar só se necessária.",
   "tags": "anti-histaminico, sedativo, anticolinergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "desloratadina",
@@ -91,7 +93,8 @@
   "tags": "anti-histaminico",
   "fonte": "RCM Aerius (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretada no leite; decidir entre suspender a amamentação ou o tratamento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aerius-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aerius-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "bilastina",
@@ -114,7 +117,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Ibis 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 73029), de 06-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite em animais (sem dados em humanos): decidir entre manter/suspender a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73029/FT_73029.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73029/FT_73029.html",
+  "vias": "PO"
  },
  {
   "id": "levocetirizina",
@@ -143,7 +147,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Xazal 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 64287), de 11-10-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Provável excreção no leite (como a cetirizina): precaução na prescrição durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64287/FT_64287.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64287/FT_64287.html",
+  "vias": "PO"
  },
  {
   "id": "rupatadina",
@@ -177,7 +182,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Rupafin 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 64053), de 19-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite animal; desconhece-se em humanos: decidir entre suspender a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64053/FT_64053.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64053/FT_64053.html",
+  "vias": "PO"
  },
  {
   "id": "ebastina",
@@ -206,7 +212,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Ebastel 10 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 58357), de 25-02-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite; por precaução, preferível evitar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58357/FT_58357.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58357/FT_58357.html",
+  "vias": "PO"
  },
  {
   "id": "loratadina",
@@ -229,7 +236,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Clarityne 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 58518), de 15-03-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite: uso não recomendado na amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html",
+  "vias": "PO"
  },
  {
   "id": "mometasona-nasal",
@@ -258,7 +266,8 @@
   "tags": "corticoide-nasal",
   "fonte": "Ficha técnica Nasonex 50 microgramos suspensión para pulverización nasal (AEMPS/CIMA, Espanha, nreg 61905), de 25-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite: decidir entre suspender a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61905/FT_61905.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61905/FT_61905.html",
+  "vias": "nasal"
  },
  {
   "id": "fluticasona-nasal",
@@ -287,6 +296,7 @@
   "tags": "corticoide-nasal",
   "fonte": "Ficha técnica Flixonase 50 microgramos/pulverización suspensión para pulverización nasal (AEMPS/CIMA, Espanha, nreg 60483), de 21-08-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excreção no leite não investigada; níveis plasmáticos esperados muito baixos com as doses recomendadas: pesar benefícios e riscos.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60483/FT_60483.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60483/FT_60483.html",
+  "vias": "nasal"
  }
 ]

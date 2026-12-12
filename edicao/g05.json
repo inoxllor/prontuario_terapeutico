@@ -26,7 +26,8 @@
   "tags": "anticolinergico, broncodilatador",
   "fonte": "Fichas técnicas Atrovent 20 µg/dose inalador (nreg 54674, de 22-04-2020) e Atrovent monodose 500 µg/2 mL nebulização (nreg 61184, de 08-05-2019) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite materno; improvável que o lactente ingira quantidades significativas por via inalatória; usar com precaução.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54674/FT_54674.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54674/FT_54674.html",
+  "vias": "inalatória"
  },
  {
   "id": "brometo-de-tiotropio",
@@ -55,7 +56,8 @@
   "tags": "anticolinergico, broncodilatador, lama",
   "fonte": "Fichas técnicas Spiriva 18 µg HandiHaler (nreg 64796, de 28-04-2023) e Spiriva Respimat 2,5 µg (nreg 69589, de 23-12-2024) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite humano (pequenas quantidades em roedores); uso não recomendado na amamentação, salvo se o benefício superar o risco.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/69589/FT_69589.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/69589/FT_69589.html",
+  "vias": "PO, inalatória"
  },
  {
   "id": "umeclidinio-vilanterol",
@@ -89,7 +91,8 @@
   "tags": "anticolinergico, broncodilatador, lama, laba, beta2",
   "fonte": "RCM Anoro Ellipta (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Desconhece-se se o umeclidínio ou o vilanterol são excretados no leite humano; risco para o lactente não pode ser excluído: decidir entre suspender a amamentação ou a terapêutica.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/anoro-ellipta-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/anoro-ellipta-epar-product-information_pt.pdf",
+  "vias": "inalatória"
  },
  {
   "id": "formoterol",
@@ -128,7 +131,8 @@
   "tags": "beta2, laba, broncodilatador",
   "fonte": "Ficha técnica Foradil Aerolizer 12 µg pó para inalação em cápsula dura (AEMPS/CIMA, Espanha, nreg 62197), de 07-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite humano (excretado no leite de rata): ponderar o benefício da amamentação face à necessidade clínica do tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62197/FT_62197.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62197/FT_62197.html",
+  "vias": "PO, inalatória"
  },
  {
   "id": "salmeterol",
@@ -162,7 +166,8 @@
   "tags": "beta2, laba, broncodilatador",
   "fonte": "Ficha técnica Serevent Accuhaler 50 µg/inalação pó para inalação (AEMPS/CIMA, Espanha, nreg 59489), de 27-11-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Salmeterol é excretado no leite em animais; risco para o lactente não excluído: decidir entre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59489/FT_59489.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59489/FT_59489.html",
+  "vias": "inalatória"
  },
  {
   "id": "budesonida-inalada",
@@ -191,7 +196,8 @@
   "tags": "corticoide-inalado",
   "fonte": "Fichas técnicas Pulmicort Turbuhaler 200 µg/inalação (nreg 59254, de 20-04-2023) e Pulmicort 0,25 mg/mL suspensão para nebulização (nreg 59298, de 20-02-2024) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Budesonida excretada no leite materno; com doses terapêuticas não se esperam efeitos no lactente (dose estimada ≈0,3% da dose materna): pode ser usada durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59254/FT_59254.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59254/FT_59254.html",
+  "vias": "inalatória"
  },
  {
   "id": "beclometasona-inalada",
@@ -220,7 +226,8 @@
   "tags": "corticoide-inalado",
   "fonte": "Ficha técnica Becotide 50 µg/inalação solução para inalação em recipiente sob pressão (AEMPS/CIMA, Espanha, nreg 52810), de 10-12-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Assume-se a excreção no leite, mas com inalação a probabilidade de níveis significativos é baixa; usar na amamentação só se o benefício esperado para a mãe superar o possível risco para a criança.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/52810/FT_52810.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/52810/FT_52810.html",
+  "vias": "inalatória"
  },
  {
   "id": "fluticasona-salmeterol",
@@ -254,7 +261,8 @@
   "tags": "corticoide-inalado, beta2, laba",
   "fonte": "Fichas técnicas Seretide Accuhaler 50/100 µg (nreg 62667, de 01-10-2020) e Seretide inalador 25/125 µg (nreg 63797, de 14-03-2024) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se salmeterol e fluticasona são excretados no leite humano (excretados no leite de rata): decidir entre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62667/FT_62667.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62667/FT_62667.html",
+  "vias": "inalatória"
  },
  {
   "id": "budesonida-formoterol",
@@ -288,7 +296,8 @@
   "tags": "corticoide-inalado, beta2, laba",
   "fonte": "Fichas técnicas Symbicort Turbuhaler 160/4,5 µg (nreg 63958, de 13-04-2023) e Symbicort Turbuhaler 80/4,5 µg (nreg 63956) e Forte 320/9 µg (nreg 65044) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Budesonida é excretada no leite materno, sem efeitos esperados no lactente com doses terapêuticas; desconhece-se para o formoterol (pequenas quantidades no leite de rata): usar na amamentação só se o benefício superar o risco.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63958/FT_63958.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63958/FT_63958.html",
+  "vias": "inalatória"
  },
  {
   "id": "beclometasona-formoterol",
@@ -317,7 +326,8 @@
   "tags": "corticoide-inalado, beta2, laba",
   "fonte": "Ficha técnica Foster 100/6 µg/pulsação solução para inalação em recipiente sob pressão (AEMPS/CIMA, Espanha, nreg 68802), de 14-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem dados clínicos; assume-se a excreção da beclometasona no leite; desconhece-se para o formoterol: considerar na amamentação só se os benefícios previstos superarem os riscos potenciais.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68802/FT_68802.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68802/FT_68802.html",
+  "vias": "inalatória"
  },
  {
   "id": "montelucaste",
@@ -346,7 +356,8 @@
   "tags": "antileucotrieno",
   "fonte": "Fichas técnicas Singulair 10 mg comprimidos revestidos (nreg 61980, de 25-11-2025) e Singulair 4 mg comprimidos mastigáveis (nreg 63673) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Montelucaste é excretado no leite de rata; desconhece-se no humano: usar na amamentação só se for claramente necessário.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html",
+  "vias": "PO"
  },
  {
   "id": "teofilina",
@@ -395,7 +406,8 @@
   "tags": "xantina, broncodilatador",
   "fonte": "Ficha técnica Theo-Dur 200 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 56165), de 04-05-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Passa para o leite materno e pode atingir níveis terapêuticos no lactente: em geral não recomendado; se usada, dose mínima possível e amamentar antes da toma.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56165/FT_56165.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56165/FT_56165.html",
+  "vias": "PO"
  },
  {
   "id": "aminofilina",
@@ -434,7 +446,8 @@
   "tags": "xantina, broncodilatador",
   "fonte": "Ficha técnica Eufilina Venosa 200 mg solução injetável (teofilina anidra; produto não comercializado) (AEMPS/CIMA, Espanha, nreg 1891), de 27-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Passa para o leite materno, com níveis possivelmente terapêuticos no lactente: manter a dose o mais baixa possível e vigiar o lactente; se forem necessárias doses mais altas, interromper a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1891/FT_1891.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1891/FT_1891.html",
+  "vias": "IV"
  },
  {
   "id": "roflumilaste",
@@ -468,7 +481,8 @@
   "tags": "inibidor-pde4",
   "fonte": "RCM Daxas (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretado no leite em animais; risco para o lactente não excluído: não deve ser tomado durante a amamentação.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/daxas-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/daxas-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "acetilcisteina",
@@ -502,7 +516,8 @@
   "tags": "mucolitico, antidoto",
   "fonte": "Fichas técnicas Fluimucil Forte 600 mg comprimidos efervescentes (nreg 62663, de 18-09-2025) e Hidonac antídoto 200 mg/mL concentrado para perfusão (nreg 58931, de 24-10-2019) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite materno; risco para o lactente não excluído: decidir entre interromper a amamentação ou o tratamento, sob supervisão médica.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62663/FT_62663.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62663/FT_62663.html",
+  "vias": "PO, IV"
  },
  {
   "id": "carbocisteina",
@@ -530,7 +545,8 @@
   "gr": "Evitar durante a gravidez (ausência de dados experimentais/estudos adequados em grávidas).",
   "tags": "mucolitico",
   "fonte": "Fichas técnicas Pectox 50 mg/mL solução oral (nreg 51909, de 28-05-2022) e Cinfamucol carbocisteína 750 mg solução oral em sachês (nreg 78816, de 27-04-2026) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/51909/FT_51909.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/51909/FT_51909.html",
+  "vias": "PO"
  },
  {
   "id": "ambroxol",
@@ -559,7 +575,8 @@
   "tags": "mucolitico",
   "fonte": "Ficha técnica Mucosan 6 mg/mL xarope (AEMPS/CIMA, Espanha, nreg 68110), de 08-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite em animais; não são de esperar efeitos no lactente, mas o uso não é recomendado durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68110/FT_68110.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68110/FT_68110.html",
+  "vias": "PO"
  },
  {
   "id": "dextrometorfano",
@@ -598,7 +615,8 @@
   "tags": "antitussico, serotoninergico",
   "fonte": "Ficha técnica Cinfatos antitusivo 15 mg solução oral em sachês (AEMPS/CIMA, Espanha, nreg 78764), de 27-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem dados de excreção no leite; evidência sugere risco mínimo para o lactente, mas a administração na amamentação não é recomendada.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78764/FT_78764.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78764/FT_78764.html",
+  "vias": "PO"
  },
  {
   "id": "levodropropizina",
@@ -627,7 +645,8 @@
   "tags": "antitussico",
   "fonte": "Ficha técnica Tossevo 6 mg/mL xarope EFG (AEMPS/CIMA, Espanha, nreg 79427), de 15-09-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicada: levodropropizina é excretada no leite materno (desaconselha-se o uso durante a amamentação).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/79427/FT_79427.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/79427/FT_79427.html",
+  "vias": "PO"
  },
  {
   "id": "codeina",
@@ -666,6 +685,7 @@
   "tags": "opioide, antitussico",
   "fonte": "Ficha técnica Codeisan 28,7 mg comprimidos (AEMPS/CIMA, Espanha, nreg 1778), de 20-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicada na amamentação (em metabolizadores ultrarrápidos do CYP2D6 o metabolito ativo, morfina, atinge níveis mais altos no leite, com risco de toxicidade no lactente).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1778/FT_1778.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1778/FT_1778.html",
+  "vias": "PO"
  }
 ]

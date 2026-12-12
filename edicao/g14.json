@@ -26,7 +26,8 @@
   "tags": "simpaticomimetico, descongestionante",
   "fonte": "Ficha técnica Respibien 0,5 mg/ml solução para pulverização nasal (AEMPS/CIMA, Espanha, nreg 51889), de 07-08-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não recomendado (excreção no leite desconhecida; risco para o lactente não excluído).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/51889/FT_51889.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/51889/FT_51889.html",
+  "vias": "nasal"
  },
  {
   "id": "azelastina-nasal",
@@ -55,7 +56,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Afluon 1 mg/ml solução para pulverização nasal (AEMPS/CIMA, Espanha, nreg 59791), de 06-03-2025; Ficha técnica Dymista suspensão para pulverização nasal (AEMPS/CIMA, Espanha, nreg 76618), de 19-04-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Usar com precaução (azelastina); Dymista: só se o benefício justificar o risco para o recém-nascido.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59791/FT_59791.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59791/FT_59791.html",
+  "vias": "nasal"
  },
  {
   "id": "mupirocina",
@@ -78,6 +80,7 @@
   "tags": "antibacteriano-topico",
   "fonte": "Ficha técnica Bactroban 20 mg/g pomada (AEMPS/CIMA, Espanha, nreg 58868), de 06-02-2023; Ficha técnica Bactroban nasal 20 mg/g pomada nasal (AEMPS/CIMA, Espanha, nreg 59531), de 07-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem informação sobre excreção no leite; ponderar benefício/risco; em fissuras do mamilo, lavar bem o peito antes da amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58868/FT_58868.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58868/FT_58868.html",
+  "vias": "nasal, tópica"
  }
 ]

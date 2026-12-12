@@ -20,7 +20,8 @@
   "tags": "antibacteriano-oftalmico",
   "fonte": "Ficha técnica Oftalmolosa Cusi Cloramfenicol 10 mg/g pomada oftálmica (AEMPS/CIMA, Espanha, nreg 19495), de 28-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "O cloranfenicol sistémico é excretado no leite; o risco para o lactente não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento, ponderando o benefício de cada um.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/19495/FT_19495.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/19495/FT_19495.html",
+  "vias": "tópica, oftálmica"
  },
  {
   "id": "tobramicina-oftalmica",
@@ -43,7 +44,8 @@
   "tags": "antibacteriano-oftalmico, aminoglicosideo",
   "fonte": "Ficha técnica Tobrex 3 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 57594), de 18-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite após via oftálmica; é improvável atingir quantidade com efeito clínico no lactente, mas o risco não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57594/FT_57594.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57594/FT_57594.html",
+  "vias": "tópica, oftálmica"
  },
  {
   "id": "moxifloxacina-oftalmica",
@@ -66,7 +68,8 @@
   "tags": "antibacteriano-oftalmico, quinolona-topica",
   "fonte": "Ficha técnica Vigamox 5 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 71576), de 02-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser utilizada durante o aleitamento: com doses terapêuticas não se esperam efeitos nos lactentes.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/71576/FT_71576.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/71576/FT_71576.html",
+  "vias": "oftálmica"
  },
  {
   "id": "aciclovir-oftalmico",
@@ -89,7 +92,8 @@
   "tags": "antiviral",
   "fonte": "Ficha técnica Xorox 30 mg/g pomada oftálmica (AEMPS/CIMA, Espanha, nreg 84832), de 28-06-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Existem dados limitados de passagem para o leite após uso sistémico; a dose recebida pelo lactente após pomada oftálmica seria insignificante. Pode considerar-se o uso durante o aleitamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/84832/FT_84832.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/84832/FT_84832.html",
+  "vias": "tópica, oftálmica"
  },
  {
   "id": "dexametasona-oftalmica",
@@ -112,7 +116,8 @@
   "tags": "corticoide-oftalmico",
   "fonte": "Ficha técnica Maxidex 1 mg/ml colírio em suspensão (AEMPS/CIMA, Espanha, nreg 42666), de 15-01-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se a dexametasona oftálmica é excretada no leite; é improvável quantidade com efeito clínico no lactente, mas o risco em recém-nascidos/crianças não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/42666/FT_42666.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/42666/FT_42666.html",
+  "vias": "oftálmica"
  },
  {
   "id": "cetotifeno-oftalmico",
@@ -135,7 +140,8 @@
   "tags": "anti-histaminico",
   "fonte": "Ficha técnica Zaditen 0,25 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 63619), de 11-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser usado durante o aleitamento (é pouco provável que a administração tópica produza quantidades detetáveis no leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63619/FT_63619.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63619/FT_63619.html",
+  "vias": "oftálmica"
  },
  {
   "id": "olopatadina",
@@ -158,7 +164,8 @@
   "tags": "anti-histaminico",
   "fonte": "RCM Opatanol (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Não deve ser utilizada durante a amamentação (excreção no leite em animais após administração oral; risco para o recém-nascido/criança não pode ser excluído).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/opatanol-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/opatanol-epar-product-information_pt.pdf",
+  "vias": "oftálmica"
  },
  {
   "id": "latanoprost",
@@ -181,7 +188,8 @@
   "tags": "antiglaucomatoso, prostaglandina-oftalmica",
   "fonte": "Ficha técnica Xalatan 50 microgramas/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 61756), de 23-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Latanoprost e metabolitos podem passar para o leite materno: não usar durante a amamentação ou interromper esta.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61756/FT_61756.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61756/FT_61756.html",
+  "vias": "oftálmica"
  },
  {
   "id": "timolol-oftalmico",
@@ -220,7 +228,8 @@
   "tags": "betabloqueante, antiglaucomatoso, bradicardizante",
   "fonte": "Ficha técnica Cusimolol 5 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 55808), de 11-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Os betabloqueantes passam para o leite materno; com timolol em colírio, é improvável que haja quantidade suficiente para causar sintomas de betabloqueio no lactente. A oclusão do canal lacrimal reduz a absorção sistémica.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55808/FT_55808.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55808/FT_55808.html",
+  "vias": "oftálmica"
  },
  {
   "id": "brimonidina",
@@ -259,7 +268,8 @@
   "tags": "agonista-alfa2, antiglaucomatoso",
   "fonte": "Ficha técnica Alphagan 2 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 62010), de 29-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se a brimonidina é excretada no leite humano (excretada no leite de ratos): não deve ser administrada a mulheres a amamentar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62010/FT_62010.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62010/FT_62010.html",
+  "vias": "oftálmica"
  },
  {
   "id": "dorzolamida",
@@ -288,7 +298,8 @@
   "tags": "antiglaucomatoso, inibidor-anidrase-carbonica, sulfonamida",
   "fonte": "Ficha técnica Trusopt 20 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 60651), de 26-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se a dorzolamida/metabolitos são excretados no leite humano (excreção no leite em animais). Decidir entre interromper a amamentação ou o tratamento; risco para neonatos/lactentes não excluído.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60651/FT_60651.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60651/FT_60651.html",
+  "vias": "oftálmica"
  },
  {
   "id": "tropicamida",
@@ -311,7 +322,8 @@
   "tags": "midriatico",
   "fonte": "Ficha técnica Colirofta Tropicamida 10 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 57050), de 28-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se a tropicamida/metabolitos são excretados no leite; risco para o lactente não excluído. Decidir entre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57050/FT_57050.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57050/FT_57050.html",
+  "vias": "oftálmica"
  },
  {
   "id": "oxibuprocaina",
@@ -334,7 +346,8 @@
   "tags": "anestesico-local",
   "fonte": "Ficha técnica Oxibuprocaína Hidrocloruro Agepha 4 mg/ml colírio em solução (AEMPS/CIMA, Espanha, nreg 89170), de 12-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se passa para o leite: usar durante o aleitamento apenas quando o médico considere essencial.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89170/FT_89170.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89170/FT_89170.html",
+  "vias": "oftálmica"
  },
  {
   "id": "carmelose",
@@ -357,6 +370,7 @@
   "tags": "lubrificante-ocular",
   "fonte": "Ficha técnica Viscofresh 5 mg/ml colírio em solução em recipiente unidose (AEMPS/CIMA, Espanha, nreg 64260), de 13-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser usada durante o aleitamento (exposição sistémica insignificante).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64260/FT_64260.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64260/FT_64260.html",
+  "vias": "oftálmica"
  }
 ]

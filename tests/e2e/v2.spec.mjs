@@ -62,9 +62,12 @@ test("v2: ficha mostra o código ATC com fonte, data e estado não validado", as
 
 test("v2: posologia indica as vias de administração", async ({ page }) => {
   await abrir(page);
-  await abrirPosologia(page, "metformina");
+  await abrirPosologia(page, "metoclopramida");
   await expect(page.getByTestId("vias")).toContainText("PO");
   await expect(page.getByTestId("vias")).toContainText("não validadas");
+  await abrirPosologia(page, "metformina");
+  await expect(page.getByTestId("vias")).toContainText("PO");
+  await expect(page.getByTestId("vias")).not.toContainText("não validadas");
 });
 
 test("v2: calculadora renal com os valores de referência e partilha dos valores com a v1", async ({ page }) => {

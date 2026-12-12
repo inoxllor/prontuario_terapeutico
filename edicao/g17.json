@@ -31,7 +31,8 @@
   "tags": "antidoto",
   "fonte": "Ficha técnica Anexate 0,5 mg/5 ml (AEMPS/CIMA, Espanha, nreg 57806), de 04-02-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "A administração parenteral em situação de urgência durante a amamentação não está contraindicada (desconhece-se se é excretado no leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57806/FT_57806.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57806/FT_57806.html",
+  "vias": "IV"
  },
  {
   "id": "carvao-ativado",
@@ -54,7 +55,8 @@
   "tags": "antidoto",
   "fonte": "Ficha técnica Carbón Ultra Adsorbente Lainco 125 mg/ml (AEMPS/CIMA, Espanha, nreg 61645), de 15-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem contraindicação (a experiência clínica não demonstrou contraindicação na amamentação).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61645/FT_61645.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61645/FT_61645.html",
+  "vias": "PO"
  },
  {
   "id": "atropina",
@@ -83,7 +85,8 @@
   "tags": "anticolinergico, antidoto",
   "fonte": "Ficha técnica Atropina Aguettant 0,1 mg/ml (AEMPS/CIMA, Espanha, nreg 81510), de 14-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Passa em pequena quantidade para o leite; lactentes mais sensíveis; pode inibir a produção de leite (sobretudo uso repetido). Decidir entre interromper a amamentação ou o tratamento, ponderando benefícios.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/81510/FT_81510.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/81510/FT_81510.html",
+  "vias": "IV"
  },
  {
   "id": "hidroxocobalamina",
@@ -106,7 +109,8 @@
   "tags": "antidoto",
   "fonte": "RCM Cyanokit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "A amamentação não é contraindicação, mas recomenda-se interromper a amamentação após a administração (sem dados em lactentes).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cyanokit-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cyanokit-epar-product-information_pt.pdf",
+  "vias": "IV"
  },
  {
   "id": "emulsao-lipidica",
@@ -128,7 +132,8 @@
   "gr": "Utilizável (risco vital).",
   "tags": "antidoto",
   "fonte": "Ficha técnica Intralipid 200 mg/ml (AEMPS/CIMA, Espanha, nreg 43165), de 30-09-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/43165/FT_43165.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/43165/FT_43165.html",
+  "vias": "IV"
  },
  {
   "id": "sugamadex",
@@ -162,7 +167,8 @@
   "tags": "antidoto",
   "fonte": "RCM Bridion (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretado no leite em animais; a absorção oral de ciclodextrinas é baixa e não se prevê efeito no lactente após dose única. Decidir entre descontinuar a amamentação ou a terapêutica.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/bridion-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/bridion-epar-product-information_pt.pdf",
+  "vias": "IV"
  },
  {
   "id": "protamina",
@@ -214,7 +220,8 @@
   "tags": "antidoto, quelante",
   "fonte": "Ficha técnica Desferin 500 mg (AEMPS/CIMA, Espanha, nreg 39710), de 24-02-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se passa para o leite materno; decidir entre abster-se de amamentar ou do medicamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39710/FT_39710.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39710/FT_39710.html",
+  "vias": "IV, SC"
  },
  {
   "id": "anticorpos-antidigoxina",
@@ -275,7 +282,8 @@
   "tags": "antidoto, imao",
   "fonte": "RCM Cloreto de metiltionina Proveblue (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Interromper a amamentação durante até 8 dias após o tratamento (desconhece-se a excreção no leite).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/methylthioninium-chloride-proveblue-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/methylthioninium-chloride-proveblue-epar-product-information_pt.pdf",
+  "vias": "IV"
  },
  {
   "id": "dantroleno",
@@ -309,6 +317,7 @@
   "tags": "antidoto, relaxante-muscular",
   "fonte": "Ficha técnica Agilus 120 mg (AEMPS/CIMA, Espanha, nreg 1241805001; data não indicada no CIMA), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite: interromper a amamentação durante o tratamento; pode retomar-se 60 h após a última administração.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1241805001/FT_1241805001.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/1241805001/FT_1241805001.html",
+  "vias": "IV"
  }
 ]

@@ -36,7 +36,8 @@
   "tags": "potassio",
   "fonte": "Ficha técnica Cloruro de potasio Braun 2 mEq/ml concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 60354), de 23-06-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Preferível evitar a amamentação durante o tratamento (sem dados sobre passagem para o leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60354/FT_60354.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60354/FT_60354.html",
+  "vias": "PO, IV"
  },
  {
   "id": "cloreto-de-sodio",
@@ -65,7 +66,8 @@
   "tags": "soro",
   "fonte": "Ficha técnica Cloruro de sodio Grifols 0,9% solução para perfusão (AEMPS/CIMA, Espanha, nreg 82207), de 02-12-2026; Ficha técnica Cloruro de sodio B. Braun 20% concentrado para solução para perfusão (AEMPS/CIMA, Espanha, nreg 61987), de 23-01-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Compatível: sódio e cloreto são componentes naturais do leite materno.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/82207/FT_82207.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/82207/FT_82207.html",
+  "vias": "IV"
  },
  {
   "id": "lactato-de-ringer",
@@ -117,7 +119,8 @@
   "tags": "soro",
   "fonte": "Ficha técnica Glucosa Physan 10% solução para perfusão (AEMPS/CIMA, Espanha, nreg 67796), de 19-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem evidência de efeitos adversos no lactente; usar com precaução.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67796/FT_67796.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67796/FT_67796.html",
+  "vias": "PO, IV"
  },
  {
   "id": "bicarbonato-de-sodio",
@@ -151,7 +154,8 @@
   "tags": "alcalinizante",
   "fonte": "Ficha técnica Bicarbonato sódico 1 M Grifols solução injetável (AEMPS/CIMA, Espanha, nreg 60324), de 27-02-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Segurança não estabelecida na amamentação; usar só se claramente necessário.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60324/FT_60324.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60324/FT_60324.html",
+  "vias": "PO, IV"
  },
  {
   "id": "gluconato-de-calcio",
@@ -183,7 +187,8 @@
   "ped": "0,5 mL/kg de gluconato 10% (máx. 20 mL) IV lento.",
   "gr": "Utilizável.",
   "tags": "calcio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "IV"
  },
  {
   "id": "sulfato-de-magnesio",
@@ -222,7 +227,8 @@
   "tags": "magnesio",
   "fonte": "Ficha técnica Sulfato de magnesio Altan 150 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 78350), de 30-11-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite; suspender a amamentação durante o tratamento parentérico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78350/FT_78350.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78350/FT_78350.html",
+  "vias": "IV"
  },
  {
   "id": "fosfato-de-potassio",
@@ -317,7 +323,8 @@
   "tags": "quelante-fosforo",
   "fonte": "RCM Renvela (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excreção no leite improvável (não absorvível); decidir manter/suspender a amamentação ou a terapêutica pesando os benefícios para a criança e para a mulher.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/renvela-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/renvela-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "ciclossilicato-de-zirconio",
@@ -351,7 +358,8 @@
   "tags": "quelante-potassio",
   "fonte": "RCM Lokelma (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Pode ser utilizado durante a amamentação (sem absorção sistémica).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lokelma-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lokelma-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "patiromero",
@@ -385,7 +393,8 @@
   "tags": "quelante-potassio",
   "fonte": "RCM Veltassa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Sem efeitos esperados no lactente (exposição sistémica negligenciável); decidir pesando o benefício da amamentação e o da terapêutica.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/veltassa-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/veltassa-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "poliestireno-sulfonato-de-calcio",
@@ -424,6 +433,7 @@
   "tags": "quelante-potassio",
   "fonte": "Ficha técnica Resincalcio pó para suspensão oral (AEMPS/CIMA, Espanha, nreg 46726), de 24-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem estudos adequados; usar só se necessário, sob supervisão médica estreita.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/46726/FT_46726.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/46726/FT_46726.html",
+  "vias": "PO, retal"
  }
 ]

@@ -46,7 +46,8 @@
   "tags": "ferro, catioes",
   "fonte": "Ficha técnica Tardyferon 80 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 52994), de 28-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52994/FT_52994.html",
-  "al": "Passam quantidades baixas de ferro para o leite; sem efeitos previstos no lactente; pode ser usado."
+  "al": "Passam quantidades baixas de ferro para o leite; sem efeitos previstos no lactente; pode ser usado.",
+  "vias": "PO"
  },
  {
   "id": "carboximaltose-ferrica",
@@ -75,7 +76,8 @@
   "tags": "ferro",
   "fonte": "Ficha técnica Ferinject 50 mg/mL (AEMPS/CIMA, Espanha, nreg 69771), de 06-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/69771/FT_69771.html",
-  "al": "Passagem para o leite insignificante (≤1%); risco para o lactente improvável."
+  "al": "Passagem para o leite insignificante (≤1%); risco para o lactente improvável.",
+  "vias": "IV"
  },
  {
   "id": "ferro-sacarose",
@@ -104,7 +106,8 @@
   "tags": "ferro",
   "fonte": "Ficha técnica Venofer 20 mg/mL (AEMPS/CIMA, Espanha, nreg 64000), de 07-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64000/FT_64000.html",
-  "al": "Não se pode excluir exposição do lactente; num estudo (100 mg a 10 lactantes) o ferro no leite não aumentou; avaliar benefício/risco."
+  "al": "Não se pode excluir exposição do lactente; num estudo (100 mg a 10 lactantes) o ferro no leite não aumentou; avaliar benefício/risco.",
+  "vias": "IV"
  },
  {
   "id": "acido-folico",
@@ -133,7 +136,8 @@
   "tags": "vitamina, antianemico",
   "fonte": "Ficha técnica Acfol 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 11265), de 11-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/11265/FT_11265.html",
-  "al": "Excreta-se no leite materno; pode ser usado durante a amamentação."
+  "al": "Excreta-se no leite materno; pode ser usado durante a amamentação.",
+  "vias": "PO"
  },
  {
   "id": "cianocobalamina",
@@ -162,7 +166,8 @@
   "tags": "vitamina, antianemico",
   "fonte": "Ficha técnica Optovite B12 1.000 µg solução injetável (AEMPS/CIMA, Espanha, nreg 48877), de 27-11-2026, e Becaren 1.000 µg comprimidos (nreg 90044), de 31-10-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48877/FT_48877.html",
-  "al": "Excreta-se no leite materno; compatível com a amamentação."
+  "al": "Excreta-se no leite materno; compatível com a amamentação.",
+  "vias": "PO, IM"
  },
  {
   "id": "epoetina-alfa",
@@ -191,7 +196,8 @@
   "tags": "eritropoietico",
   "fonte": "RCM Binocrit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/binocrit-epar-product-information_pt.pdf",
-  "al": "Desconhece-se se é excretada no leite humano; usar com precaução; decidir entre interromper a amamentação ou o tratamento. Não recomendada em cirúrgicas a amamentar em pré-doação autóloga."
+  "al": "Desconhece-se se é excretada no leite humano; usar com precaução; decidir entre interromper a amamentação ou o tratamento. Não recomendada em cirúrgicas a amamentar em pré-doação autóloga.",
+  "vias": "IV, SC"
  },
  {
   "id": "darbepoetina-alfa",
@@ -214,7 +220,8 @@
   "tags": "eritropoietico",
   "fonte": "RCM Aranesp (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aranesp-epar-product-information_pt.pdf",
-  "al": "Desconhece-se se é excretada no leite humano; decidir entre interromper a amamentação ou o tratamento."
+  "al": "Desconhece-se se é excretada no leite humano; decidir entre interromper a amamentação ou o tratamento.",
+  "vias": "IV, SC"
  },
  {
   "id": "filgrastim",
@@ -237,7 +244,8 @@
   "tags": "fator-crescimento-hematopoietico",
   "fonte": "RCM Zarzio (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zarzio-epar-product-information_pt.pdf",
-  "al": "Desconhece-se se é excretado no leite humano; decidir entre interromper a amamentação ou o tratamento."
+  "al": "Desconhece-se se é excretado no leite humano; decidir entre interromper a amamentação ou o tratamento.",
+  "vias": "SC"
  },
  {
   "id": "heparina-sodica",
@@ -281,7 +289,8 @@
   "tags": "anticoagulante, heparina",
   "fonte": "Ficha técnica Heparina Sódica Rovi 5.000 UI/mL solução injetável (AEMPS/CIMA, Espanha, nreg 58693), de 16-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58693/FT_58693.html",
-  "al": "Não se excreta no leite materno; usar com precaução (casos de osteoporose grave e alterações vertebrais em lactantes tratadas)."
+  "al": "Não se excreta no leite materno; usar com precaução (casos de osteoporose grave e alterações vertebrais em lactantes tratadas).",
+  "vias": "IV, SC"
  },
  {
   "id": "tinzaparina",
@@ -320,7 +329,8 @@
   "tags": "anticoagulante, heparina",
   "fonte": "Ficha técnica Innohep 14.000 UI anti-Xa/0,7 mL (AEMPS/CIMA, Espanha, nreg 77154) e Innohep 3.500 UI anti-Xa/0,35 mL (nreg 77339), ambas de 13-02-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77154/FT_77154.html",
-  "al": "Desconhece-se se é excretada no leite materno (mínima em animais); decidir entre interromper a amamentação ou o tratamento."
+  "al": "Desconhece-se se é excretada no leite materno (mínima em animais); decidir entre interromper a amamentação ou o tratamento.",
+  "vias": "SC"
  },
  {
   "id": "fondaparinux",
@@ -359,7 +369,8 @@
   "tags": "anticoagulante",
   "fonte": "RCM Arixtra (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/arixtra-epar-product-information_pt.pdf",
-  "al": "Excretado no leite de rata (desconhecido no humano); não se recomenda a amamentação durante o tratamento (absorção oral na criança improvável)."
+  "al": "Excretado no leite de rata (desconhecido no humano); não se recomenda a amamentação durante o tratamento (absorção oral na criança improvável).",
+  "vias": "SC"
  },
  {
   "id": "acenocumarol",
@@ -418,7 +429,8 @@
   "tags": "anticoagulante, avk, varfarina",
   "fonte": "Ficha técnica Sintrom 4 mg comprimidos (AEMPS/CIMA, Espanha, nreg 25670), de 13-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/25670/FT_25670.html",
-  "al": "Passa para o leite em pequenas quantidades, sem efeitos esperados no lactente; vigiar o INR materno; recomenda-se vitamina K1 1 mg/semana ao lactente a título preventivo."
+  "al": "Passa para o leite em pequenas quantidades, sem efeitos esperados no lactente; vigiar o INR materno; recomenda-se vitamina K1 1 mg/semana ao lactente a título preventivo.",
+  "vias": "PO"
  },
  {
   "id": "dabigatrano",
@@ -472,7 +484,8 @@
   "tags": "anticoagulante, doac",
   "fonte": "RCM Pradaxa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 08-01-2018). Não validada por revisor clínico.",
   "al": "Interromper a amamentação durante o tratamento (sem dados no recém-nascido).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/pradaxa-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/pradaxa-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "edoxabano",
@@ -521,7 +534,8 @@
   "tags": "anticoagulante, doac",
   "fonte": "RCM Lixiana (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 24-02-2020). Não validada por revisor clínico.",
   "al": "Contraindicado (excretado no leite em animais); decidir entre interromper a amamentação ou a terapêutica.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lixiana-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lixiana-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "ticagrelor",
@@ -575,7 +589,8 @@
   "tags": "antiagregante",
   "fonte": "RCM Brilique (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 17-07-2015). Não validada por revisor clínico.",
   "al": "Excretado no leite em animais; decidir entre interromper a amamentação ou a terapêutica.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "prasugrel",
@@ -609,7 +624,8 @@
   "tags": "antiagregante",
   "fonte": "RCM Efient (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 13-11-2013). Não validada por revisor clínico.",
   "al": "Não recomendado durante a amamentação (excreção no leite em animais).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/efient-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/efient-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "alteplase",
@@ -682,7 +698,8 @@
   "tags": "fibrinolitico",
   "fonte": "RCM Metalyse (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/metalyse-epar-product-information_pt.pdf",
-  "al": "Desconhece-se se é excretado no leite humano; ter cuidado e decidir sobre a descontinuação da amamentação nas primeiras 24 h após a administração."
+  "al": "Desconhece-se se é excretado no leite humano; ter cuidado e decidir sobre a descontinuação da amamentação nas primeiras 24 h após a administração.",
+  "vias": "IV"
  },
  {
   "id": "acido-tranexamico",
@@ -711,7 +728,8 @@
   "tags": "antifibrinolitico",
   "fonte": "Ficha técnica Amchafibrin 500 mg solução injetável (AEMPS/CIMA, Espanha, nreg 53939), de 30-07-2026, e Amchafibrin 500 mg comprimidos (nreg 88279), de 16-06-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53939/FT_53939.html",
-  "al": "Passa para o leite (≈1/100 da concentração materna); injetável: amamentação não recomendada; comprimidos: efeito antifibrinolítico no lactente improvável, mas recomenda-se precaução."
+  "al": "Passa para o leite (≈1/100 da concentração materna); injetável: amamentação não recomendada; comprimidos: efeito antifibrinolítico no lactente improvável, mas recomenda-se precaução.",
+  "vias": "PO, IV, tópica"
  },
  {
   "id": "fitomenadiona",
@@ -740,7 +758,8 @@
   "tags": "vitamina, antidoto",
   "fonte": "Ficha técnica Konakion 10 mg/mL e Konakion 2 mg/0,2 mL pediátrico (AEMPS/CIMA, Espanha, nreg 27262), de 06-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/27262/FT_27262.html",
-  "al": "Só uma pequena fração passa para o leite; a doses terapêuticas sem risco para o recém-nascido; não recomendada como profilaxia da doença hemorrágica do recém-nascido."
+  "al": "Só uma pequena fração passa para o leite; a doses terapêuticas sem risco para o recém-nascido; não recomendada como profilaxia da doença hemorrágica do recém-nascido.",
+  "vias": "PO, IV"
  },
  {
   "id": "complexo-protrombinico",
@@ -798,6 +817,7 @@
   "tags": "antidoto",
   "fonte": "RCM Praxbind (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/praxbind-epar-product-information_pt.pdf",
-  "al": "Desconhece-se se é excretado no leite humano."
+  "al": "Desconhece-se se é excretado no leite humano.",
+  "vias": "IV"
  }
 ]

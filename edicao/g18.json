@@ -26,7 +26,8 @@
   "tags": "vacina, vacina-inativada",
   "fonte": "Fichas técnicas Diftavax (AEMPS/CIMA, Espanha, nreg 61025), de 13-12-2024, e Boostrix (nreg 63684), de 21-09-2023, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Td: a amamentação não é contraindicação. Tdpa: sem risco esperado para o lactente (antigénios inativados); avaliar benefício-risco.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61025/FT_61025.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61025/FT_61025.html",
+  "vias": "IM"
  },
  {
   "id": "vacina-gripe",
@@ -55,7 +56,8 @@
   "tags": "vacina, vacina-inativada, medicina-viajante",
   "fonte": "Ficha técnica Influvac suspensão injetável em seringa pré-cheia (AEMPS/CIMA, Espanha, nreg 89673), de 14-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser utilizada durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89673/FT_89673.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89673/FT_89673.html",
+  "vias": "IM, nasal"
  },
  {
   "id": "vacina-pneumococica",
@@ -84,7 +86,8 @@
   "tags": "vacina, vacina-inativada",
   "fonte": "RCM Prevenar 20 (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite; ponderar o benefício da amamentação e a necessidade clínica da mãe.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prevenar-20-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prevenar-20-epar-product-information_pt.pdf",
+  "vias": "IM"
  },
  {
   "id": "vacina-hepatite-a",
@@ -113,7 +116,8 @@
   "tags": "vacina, vacina-inativada, medicina-viajante",
   "fonte": "Ficha técnica Havrix 1440 Adulto (AEMPS/CIMA, Espanha, nreg 61250), de 28-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite; risco considerado insignificante; usar só se claramente necessário.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61250/FT_61250.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61250/FT_61250.html",
+  "vias": "IM"
  },
  {
   "id": "vacina-hepatite-b",
@@ -142,7 +146,8 @@
   "tags": "vacina, vacina-inativada, medicina-viajante",
   "fonte": "RCM HBVAXPRO (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento; Ficha técnica Engerix-B 20 µg/1 ml (AEMPS/CIMA, Espanha, nreg 60653), de 13-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem dados clínicos sobre o uso na amamentação.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/hbvaxpro-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/hbvaxpro-epar-product-information_pt.pdf",
+  "vias": "IM"
  },
  {
   "id": "vacina-febre-tifoide",
@@ -171,7 +176,8 @@
   "tags": "vacina, medicina-viajante",
   "fonte": "Fichas técnicas Typhim Vi (AEMPS/CIMA, Espanha, nreg 61509), de 10-12-2026, e Vivotif (nreg 83589), de 15-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Injetável: precaução. Oral: S. Typhi Ty21a não é absorvida; só se absolutamente necessário.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61509/FT_61509.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61509/FT_61509.html",
+  "vias": "PO, IM"
  },
  {
   "id": "vacina-febre-amarela",
@@ -204,7 +210,8 @@
   "gr": "Vacina viva atenuada: não administrar na gravidez, salvo se claramente necessário (viagem inadiável para zona de alto risco), após avaliação benefício-risco; dados limitados sem efeitos adversos.",
   "tags": "vacina, vacina-viva, medicina-viajante",
   "fonte": "Ficha técnica Stamaril (AEMPS/CIMA, Espanha, nreg 65098), de 13-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65098/FT_65098.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65098/FT_65098.html",
+  "vias": "IM, SC"
  },
  {
   "id": "vacina-raiva",
@@ -238,7 +245,8 @@
   "tags": "vacina, vacina-inativada, medicina-viajante",
   "fonte": "Ficha técnica Rabipur (AEMPS/CIMA, Espanha, nreg 80926), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pós-exposição: pode ser administrada em lactantes. Pré-exposição: se o benefício potencial exceder o risco para o lactente (sem risco identificado).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/80926/FT_80926.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/80926/FT_80926.html",
+  "vias": "IM"
  },
  {
   "id": "vacina-colera",
@@ -261,7 +269,8 @@
   "tags": "vacina, medicina-viajante",
   "fonte": "RCM Dukoral (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Pode ser administrada após análise cuidadosa benefício-risco.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/dukoral-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/dukoral-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "vacina-encefalite-japonesa",
@@ -290,7 +299,8 @@
   "tags": "vacina, vacina-inativada, medicina-viajante",
   "fonte": "RCM Ixiaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Evitar durante o aleitamento, como medida de precaução (exposição sistémica da mulher insignificante).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ixiaro-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ixiaro-epar-product-information_pt.pdf",
+  "vias": "IM"
  },
  {
   "id": "vacina-encefalite-carraca",
@@ -317,7 +327,8 @@
   "ped": "≥1 ano: formulação pediátrica.",
   "gr": "Usar se risco elevado.",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "IM"
  },
  {
   "id": "vacina-herpes-zoster",
@@ -346,7 +357,8 @@
   "tags": "vacina, vacina-inativada",
   "fonte": "RCM Shingrix (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Efeito nos lactentes não estudado; desconhece-se se é excretada no leite humano.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/shingrix-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/shingrix-epar-product-information_pt.pdf",
+  "vias": "IM"
  },
  {
   "id": "vacina-vsr",
@@ -369,7 +381,8 @@
   "tags": "vacina, vacina-inativada",
   "fonte": "RCM Abrysvo e RCM Arexvy (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos. Não validada por revisor clínico.",
   "al": "Abrysvo: desconhece-se se é excretado no leite; sem efeitos adversos observados em lactentes de vacinadas. Arexvy: não recomendado em mulheres a amamentar.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/abrysvo-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/abrysvo-epar-product-information_pt.pdf",
+  "vias": "IM"
  },
  {
   "id": "vacina-meningococica-acwy",
@@ -398,7 +411,8 @@
   "tags": "vacina, vacina-inativada, medicina-viajante",
   "fonte": "RCM Nimenrix e RCM MenQuadfi (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite; administrar só se os benefícios superarem os riscos.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/nimenrix-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/nimenrix-epar-product-information_pt.pdf",
+  "vias": "IM"
  },
  {
   "id": "imunoglobulina-antitetanica",
@@ -427,7 +441,8 @@
   "tags": "imunoglobulina",
   "fonte": "Ficha técnica Gamma Anti-Tétanos Grifols 250 UI (AEMPS/CIMA, Espanha, nreg 63857), de 26-09-2017, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Administrar com precaução (sem efeitos prejudiciais esperados com imunoglobulinas).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63857/FT_63857.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63857/FT_63857.html",
+  "vias": "IM"
  },
  {
   "id": "imunoglobulina-anti-d",
@@ -456,6 +471,7 @@
   "tags": "imunoglobulina",
   "fonte": "Ficha técnica Rhophylac 300 microgramos/2 ml (AEMPS/CIMA, Espanha, nreg 69377), de 08-08-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser usada na amamentação (as imunoglobulinas passam para o leite; sem reações adversas notificadas em lactentes).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/69377/FT_69377.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/69377/FT_69377.html",
+  "vias": "IV, IM"
  }
 ]

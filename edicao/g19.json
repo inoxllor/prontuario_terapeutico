@@ -54,7 +54,8 @@
   "tags": "contraste",
   "fonte": "Ficha técnica Gadovist 1 mmol/ml solução injetável em frasco (AEMPS/CIMA, Espanha, nreg 63535), de 15-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excreção no leite em quantidades muito pequenas; sem efeitos previstos no lactente; continuar ou interromper a amamentação nas 24 h após a administração, a critério do médico e da mãe.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63535/FT_63535.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63535/FT_63535.html",
+  "vias": "IV"
  },
  {
   "id": "ureia-13c",
@@ -83,6 +84,7 @@
   "tags": "diagnostico",
   "fonte": "Ficha técnica Helicobacter Test INFAI 75 mg pó para solução oral (AEMPS/CIMA, Espanha, nreg 97045001), data da FT não indicada no CIMA (medicamento não comercializado em Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não se prevê dano na amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/97045001/FT_97045001.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/97045001/FT_97045001.html",
+  "vias": "PO"
  }
 ]

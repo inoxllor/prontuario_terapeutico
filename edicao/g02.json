@@ -31,7 +31,8 @@
   "tags": "anestesico-geral, sedativo",
   "fonte": "Ficha técnica Diprivan 20 mg/ml emulsão para perfusão (AEMPS/CIMA, Espanha, nreg 60744), de 02-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60744/FT_60744.html",
-  "al": "Excretado em pequenas quantidades no leite: as mães devem interromper a amamentação durante 24 h após a administração."
+  "al": "Excretado em pequenas quantidades no leite: as mães devem interromper a amamentação durante 24 h após a administração.",
+  "vias": "IV"
  },
  {
   "id": "cetamina",
@@ -70,7 +71,8 @@
   "tags": "anestesico-geral, sedativo",
   "fonte": "Ficha técnica Ketolar 50 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 47034), de 20-03-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/47034/FT_47034.html",
-  "al": "Segurança durante a amamentação não estabelecida; uso não recomendado."
+  "al": "Segurança durante a amamentação não estabelecida; uso não recomendado.",
+  "vias": "IV, IM"
  },
  {
   "id": "etomidato",
@@ -104,7 +106,8 @@
   "tags": "anestesico-geral, sedativo",
   "fonte": "Ficha técnica Hypnomidate 2 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 57562), de 16-02-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57562/FT_57562.html",
-  "al": "Etomidato é excretado no leite: interromper a amamentação durante o tratamento e cerca de 24 h depois."
+  "al": "Etomidato é excretado no leite: interromper a amamentação durante o tratamento e cerca de 24 h depois.",
+  "vias": "IV"
  },
  {
   "id": "lidocaina",
@@ -143,7 +146,8 @@
   "tags": "anestesico-local, antiarritmico",
   "fonte": "Ficha técnica Lidocaína B. Braun 20 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 44792), de 09-07-2021, consultada em 11-12-2026. Confirmar no RCM português. Penso: ficha técnica Versatis 700 mg (nreg 71848), de 23-01-2019. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/44792/FT_44792.html",
-  "al": "Excretada no leite em pequenas quantidades; sem efeitos esperados no recém-nascido às doses recomendadas: pode continuar-se o tratamento durante a amamentação."
+  "al": "Excretada no leite em pequenas quantidades; sem efeitos esperados no recém-nascido às doses recomendadas: pode continuar-se o tratamento durante a amamentação.",
+  "vias": "IV, tópica"
  },
  {
   "id": "baclofeno",
@@ -177,7 +181,8 @@
   "tags": "relaxante-muscular, sedativo",
   "fonte": "Ficha técnica Lioresal 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 52180), de 18-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52180/FT_52180.html",
-  "al": "Excretado em pequenas quantidades no leite; não utilizar durante a amamentação salvo se o benefício superar o risco para o lactente; possível ↓ da produção de leite com uso crónico."
+  "al": "Excretado em pequenas quantidades no leite; não utilizar durante a amamentação salvo se o benefício superar o risco para o lactente; possível ↓ da produção de leite com uso crónico.",
+  "vias": "PO"
  },
  {
   "id": "ciclobenzaprina",
@@ -221,7 +226,8 @@
   "tags": "relaxante-muscular, anticolinergico, sedativo",
   "fonte": "Ficha técnica Yurelax 10 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 56428), de 25-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56428/FT_56428.html",
-  "al": "Desconhece-se se é excretada no leite; por analogia com os tricíclicos, precaução e vigilância do lactente."
+  "al": "Desconhece-se se é excretada no leite; por analogia com os tricíclicos, precaução e vigilância do lactente.",
+  "vias": "PO"
  },
  {
   "id": "tiocolquicosido",
@@ -242,7 +248,8 @@
   "ped": "<16 anos: contraindicado.",
   "gr": "Contraindicado (potencial aneugénico).",
   "tags": "relaxante-muscular",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "PO, IM"
  },
  {
   "id": "tizanidina",
@@ -286,7 +293,8 @@
   "tags": "relaxante-muscular, agonista-alfa2, sedativo, tizanidina",
   "fonte": "Ficha técnica Sirdalud 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 58313), de 07-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58313/FT_58313.html",
-  "al": "Pequenas quantidades excretadas no leite em animais; sem dados em humanos: não administrar durante a amamentação."
+  "al": "Pequenas quantidades excretadas no leite em animais; sem dados em humanos: não administrar durante a amamentação.",
+  "vias": "PO"
  },
  {
   "id": "rocuronio",
@@ -320,7 +328,8 @@
   "tags": "bloqueador-neuromuscular",
   "fonte": "Ficha técnica Rocurónio Kabi 10 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 70564), de 16-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/70564/FT_70564.html",
-  "al": "Desconhece-se se é excretado no leite humano (níveis insignificantes em animais); administrar só se o benefício superar o risco; após dose única, abster-se da amamentação seguinte durante ≈6 h (5 semividas)."
+  "al": "Desconhece-se se é excretado no leite humano (níveis insignificantes em animais); administrar só se o benefício superar o risco; após dose única, abster-se da amamentação seguinte durante ≈6 h (5 semividas).",
+  "vias": "IV"
  },
  {
   "id": "suxametonio",
@@ -353,7 +362,8 @@
   "gr": "Usado em cesariana.",
   "tags": "bloqueador-neuromuscular",
   "fonte": "Ficha técnica Suxametónio Ethypharm 50 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 84088), de 20-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/84088/FT_84088.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/84088/FT_84088.html",
+  "vias": "IV, IM"
  },
  {
   "id": "piridostigmina",
@@ -392,7 +402,8 @@
   "tags": "anticolinesterasico",
   "fonte": "Ficha técnica Mestinon 60 mg comprimidos (AEMPS/CIMA, Espanha, nreg 23524), de 16-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/23524/FT_23524.html",
-  "al": "Quantidades insignificantes excretadas no leite materno; atender a possíveis efeitos no lactente."
+  "al": "Quantidades insignificantes excretadas no leite materno; atender a possíveis efeitos no lactente.",
+  "vias": "PO"
  },
  {
   "id": "biperideno",
@@ -421,7 +432,8 @@
   "tags": "anticolinergico, antiparkinsonico",
   "fonte": "Ficha técnica Akineton 5 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 28994), de 17-07-2019, consultada em 11-12-2026. Confirmar no RCM português. Não foi possível obter texto da ficha técnica dos comprimidos (Akineton 2 mg, nreg 26692: sem secções no CIMA); as secções abaixo reportam-se só à forma injetável. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/28994/FT_28994.html",
-  "al": "Os dados fisicoquímicos sugerem excreção no leite materno: interromper a amamentação durante o tratamento."
+  "al": "Os dados fisicoquímicos sugerem excreção no leite materno: interromper a amamentação durante o tratamento.",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "levodopa-carbidopa",
@@ -465,7 +477,8 @@
   "tags": "antiparkinsonico, dopaminergico, levodopa",
   "fonte": "Ficha técnica Sinemet Plus 25 mg/100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 55866), de 18-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55866/FT_55866.html",
-  "al": "A levodopa é excretada no leite materno; segurança no lactente desconhecida: decidir entre suspender a amamentação ou o tratamento. (A inibição da lactação da versão anterior da ficha não consta da secção 4.6; confirmar.)"
+  "al": "A levodopa é excretada no leite materno; segurança no lactente desconhecida: decidir entre suspender a amamentação ou o tratamento. (A inibição da lactação da versão anterior da ficha não consta da secção 4.6; confirmar.)",
+  "vias": "PO"
  },
  {
   "id": "levodopa-benserazida",
@@ -509,7 +522,8 @@
   "tags": "antiparkinsonico, dopaminergico, levodopa",
   "fonte": "Ficha técnica Madopar 200 mg/50 mg comprimidos (AEMPS/CIMA, Espanha, nreg 52146), de 06-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52146/FT_52146.html",
-  "al": "Contraindicado durante a amamentação."
+  "al": "Contraindicado durante a amamentação.",
+  "vias": "PO"
  },
  {
   "id": "pramipexol",
@@ -548,7 +562,8 @@
   "tags": "antiparkinsonico, dopaminergico, agonista-dopaminergico",
   "fonte": "RCM Mirapexin (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/mirapexin-epar-product-information_pt.pdf",
-  "al": "Inibe a secreção de prolactina (inibição da lactação esperada); não utilizar durante a amamentação; se inevitável, interromper a amamentação."
+  "al": "Inibe a secreção de prolactina (inibição da lactação esperada); não utilizar durante a amamentação; se inevitável, interromper a amamentação.",
+  "vias": "PO"
  },
  {
   "id": "ropinirol",
@@ -592,7 +607,8 @@
   "tags": "antiparkinsonico, dopaminergico, agonista-dopaminergico",
   "fonte": "Ficha técnica Requip 0,25 mg comprimidos revestidos (Parkinson) (AEMPS/CIMA, Espanha, nreg 61464), de 07-10-2026, consultada em 11-12-2026. Confirmar no RCM português. SPI: ficha técnica Adartrel (nreg 67919), de 07-10-2026. Formas de libertação prolongada não consultadas. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61464/FT_61464.html",
-  "al": "Desconhece-se se é excretado no leite humano; pode inibir a lactação: não deve ser utilizado durante a amamentação."
+  "al": "Desconhece-se se é excretado no leite humano; pode inibir a lactação: não deve ser utilizado durante a amamentação.",
+  "vias": "PO"
  },
  {
   "id": "rasagilina",
@@ -641,7 +657,8 @@
   "tags": "antiparkinsonico, imao-b, serotoninergico",
   "fonte": "RCM Azilect (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/azilect-epar-product-information_pt.pdf",
-  "al": "Não se sabe se é excretada no leite humano; pode inibir a lactação (inibe a prolactina). Precaução em mulheres a amamentar."
+  "al": "Não se sabe se é excretada no leite humano; pode inibir a lactação (inibe a prolactina). Precaução em mulheres a amamentar.",
+  "vias": "PO"
  },
  {
   "id": "amantadina",
@@ -675,7 +692,8 @@
   "tags": "antiparkinsonico, qt, anticolinergico",
   "fonte": "Ficha técnica Amantadine Level 100 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 44541), de 27-01-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/44541/FT_44541.html",
-  "al": "Excretada no leite materno: não administrar durante a amamentação; se necessário, vigiar o lactente (exantema, retenção urinária, vómitos)."
+  "al": "Excretada no leite materno: não administrar durante a amamentação; se necessário, vigiar o lactente (exantema, retenção urinária, vómitos).",
+  "vias": "PO"
  },
  {
   "id": "acido-valproico",
@@ -724,7 +742,8 @@
   "tags": "antiepileptico, inibidor-enzimatico",
   "fonte": "Ficha técnica Depakine 500 mg comprimidos gastrorresistentes (AEMPS/CIMA, Espanha, nreg 54470), de 19-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Injetável: ficha técnica Depakine 100 mg/ml pó e solvente (nreg 60352), de 16-09-2026. Formas de libertação prolongada não consultadas. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54470/FT_54470.html",
-  "al": "Excretado no leite materno (1–10% dos níveis séricos maternos); perturbações hematológicas descritas em lactentes: decidir entre interromper a amamentação ou o tratamento, ponderando benefícios. (A versão anterior da ficha indica compatibilidade; confirmar.)"
+  "al": "Excretado no leite materno (1–10% dos níveis séricos maternos); perturbações hematológicas descritas em lactentes: decidir entre interromper a amamentação ou o tratamento, ponderando benefícios. (A versão anterior da ficha indica compatibilidade; confirmar.)",
+  "vias": "PO, IV"
  },
  {
   "id": "carbamazepina",
@@ -778,7 +797,8 @@
   "tags": "antiepileptico, indutor-forte",
   "fonte": "Ficha técnica Tegretol 200 mg comprimidos (AEMPS/CIMA, Espanha, nreg 39955), de 17-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Passa para o leite (aprox. 25–60% da concentração plasmática); pode amamentar se se vigiarem reações no lactente (sonolência excessiva, reações cutâneas alérgicas); notificados casos de hepatite colestática: vigiar efeitos hepatobiliares.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39955/FT_39955.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39955/FT_39955.html",
+  "vias": "PO"
  },
  {
   "id": "fenitoina",
@@ -832,7 +852,8 @@
   "tags": "antiepileptico, indutor-forte, antiarritmico",
   "fonte": "Ficha técnica Epanutin 100 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 45695), de 02-01-2024; e Fenitoína Rubio 50 mg/ml solução injetável (nreg 56245), de 13-07-2021, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Aleitamento não recomendado: excreta-se no leite (concentração ~1/3 da plasmática).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/45695/FT_45695.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/45695/FT_45695.html",
+  "vias": "PO, IV"
  },
  {
   "id": "lacosamida",
@@ -866,7 +887,8 @@
   "tags": "antiepileptico",
   "fonte": "RCM Vimpat (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretada no leite materno; risco para o lactente não excluído; recomenda-se interromper o aleitamento durante o tratamento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/vimpat-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/vimpat-epar-product-information_pt.pdf",
+  "vias": "PO, IV"
  },
  {
   "id": "lamotrigina",
@@ -905,7 +927,8 @@
   "tags": "antiepileptico, estabilizador-humor",
   "fonte": "Ficha técnica Lamictal comprimidos masticables/dispersables (AEMPS/CIMA, Espanha, nreg 61568), de 23-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Passa para o leite materno com níveis muito variáveis (até ~50% dos níveis maternos); nalguns lactentes podem atingir níveis com efeitos farmacológicos; ponderar benefício; se amamentar, vigiar sedação, exantema e fraco ganho de peso no lactente.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61568/FT_61568.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61568/FT_61568.html",
+  "vias": "PO"
  },
  {
   "id": "oxcarbazepina",
@@ -939,7 +962,8 @@
   "tags": "antiepileptico",
   "fonte": "Ficha técnica Trileptal 300 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 63093), de 13-01-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Oxcarbazepina e MHD excretam-se no leite (MHD no lactente até ~5% da concentração materna); risco para o lactente não excluído; decidir amamentar ponderando benefício e risco, com vigilância do lactente (sonolência, fraco ganho de peso).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63093/FT_63093.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63093/FT_63093.html",
+  "vias": "PO"
  },
  {
   "id": "eslicarbazepina",
@@ -978,7 +1002,8 @@
   "tags": "antiepileptico",
   "fonte": "RCM Zebinix (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite humano; excreção demonstrada em animais; risco para o lactente não excluído: descontinuar a amamentação durante o tratamento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zebinix-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zebinix-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "pregabalina",
@@ -1012,7 +1037,8 @@
   "tags": "antiepileptico, gabapentinoide, sedativo",
   "fonte": "RCM Lyrica (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretada no leite humano; efeito no lactente desconhecido; decidir entre descontinuar a amamentação ou a terapêutica, pesando o benefício de cada uma.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lyrica-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lyrica-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "gabapentina",
@@ -1051,7 +1077,8 @@
   "tags": "antiepileptico, gabapentinoide, sedativo",
   "fonte": "Ficha técnica Neurontin 300 mg cápsulas (AEMPS/CIMA, Espanha, nreg 60621), de 22-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite materno; efeito no lactente desconhecido; usar apenas se os benefícios superarem claramente os riscos.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60621/FT_60621.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60621/FT_60621.html",
+  "vias": "PO"
  },
  {
   "id": "topiramato",
@@ -1090,7 +1117,8 @@
   "tags": "antiepileptico, inibidor-anidrase-carbonica",
   "fonte": "Ficha técnica Topamax 25 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 61873), de 29-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excreta-se no leite materno de forma importante; notificados diarreia, sonolência, irritabilidade e ganho de peso inadequado em lactentes; decidir entre descontinuar a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61873/FT_61873.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61873/FT_61873.html",
+  "vias": "PO"
  },
  {
   "id": "clonazepam",
@@ -1124,7 +1152,8 @@
   "tags": "benzodiazepina, sedativo, antiepileptico",
   "fonte": "Ficha técnica Rivotril 0,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 52334), de 01-03-2023; e Rivotril 1 mg/ml solução injetável (nreg 52332), de 09-10-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Passa para o leite em pequenas quantidades; as mães tratadas não devem amamentar; se o tratamento for absolutamente necessário, abandonar a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/52334/FT_52334.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/52334/FT_52334.html",
+  "vias": "PO, IV"
  },
  {
   "id": "fenobarbital",
@@ -1178,7 +1207,8 @@
   "tags": "antiepileptico, indutor-forte, sedativo, barbiturico",
   "fonte": "Ficha técnica Luminal 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 35052) e Luminal 200 mg/ml solução injetável (nreg 3905), ambas de 01-07-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não aconselhado: passa para o leite; a sedação pode reduzir o reflexo de sucção e o ganho de peso do recém-nascido.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/35052/FT_35052.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/35052/FT_35052.html",
+  "vias": "PO, IV"
  },
  {
   "id": "ondansetrom",
@@ -1222,7 +1252,8 @@
   "tags": "antiemetico, setron, qt, serotoninergico",
   "fonte": "Ficha técnica Zofran 4 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 59069) e Zofran 4 mg solução injetável (nreg 59071), ambas de 13-05-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite humano (passa para o leite em animais); recomenda-se que as mães não amamentem enquanto tomam ondansetrom.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59069/FT_59069.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59069/FT_59069.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "betaistina",
@@ -1251,7 +1282,8 @@
   "tags": "antivertiginoso",
   "fonte": "Ficha técnica Betahistina Cinfa 16 mg comprimidos EFG (AEMPS/CIMA, Espanha, nreg 74833), de 10-08-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite humano (excretada no leite de rata); ponderar a importância do fármaco para a mãe face aos benefícios da amamentação e aos riscos para o lactente.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/74833/FT_74833.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/74833/FT_74833.html",
+  "vias": "PO"
  },
  {
   "id": "cinarizina",
@@ -1279,7 +1311,8 @@
   "gr": "Evitar.",
   "tags": "antivertiginoso, anti-histaminico, sedativo, medicina-viajante",
   "fonte": "Ficha técnica Stugeron 75 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 53025), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53025/FT_53025.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53025/FT_53025.html",
+  "vias": "PO"
  },
  {
   "id": "dimenidrinato",
@@ -1313,7 +1346,8 @@
   "tags": "antiemetico, anti-histaminico, anticolinergico, sedativo, medicina-viajante",
   "fonte": "Ficha técnica Cinfamar 50 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 60839) e Cinfamar Infantil 25 mg (nreg 20120), ambas de 12-11-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado em pequenas quantidades no leite; possível excitação/irritabilidade do lactente e inibição da lactação; uso na amamentação não recomendado.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60839/FT_60839.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60839/FT_60839.html",
+  "vias": "PO"
  },
  {
   "id": "metilfenidato",
@@ -1352,7 +1386,8 @@
   "tags": "estimulante-snc, simpaticomimetico",
   "fonte": "Ficha técnica Concerta 18 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 65148), de 18-03-2026; e Rubifen 10 mg comprimidos (nreg 55369), de 14-11-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite materno (dose no lactente 0,16–0,7% da dose materna ajustada ao peso); decidir entre interromper a amamentação ou o tratamento, pesando o benefício de cada um.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65148/FT_65148.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65148/FT_65148.html",
+  "vias": "PO"
  },
  {
   "id": "alprazolam",
@@ -1391,7 +1426,8 @@
   "tags": "benzodiazepina, sedativo",
   "fonte": "Ficha técnica Alprazolam Cinfa 0,5 mg comprimidos EFG (AEMPS/CIMA, Espanha, nreg 62791), de 16-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Níveis baixos no leite materno, mas uso contraindicado em mulheres a amamentar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62791/FT_62791.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62791/FT_62791.html",
+  "vias": "PO"
  },
  {
   "id": "diazepam",
@@ -1430,7 +1466,8 @@
   "tags": "benzodiazepina, sedativo, antiepileptico",
   "fonte": "Ficha técnica Valium 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 39409), de 06-09-2021; Valium 5 mg/ml solução injetável (nreg 39943), de 02-12-2025; Stesolid 5 mg solução rectal (nreg 58001), de 18-02-2025; consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite materno; uso contraindicado em mulheres a amamentar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39409/FT_39409.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39409/FT_39409.html",
+  "vias": "PO, IV, retal"
  },
  {
   "id": "midazolam",
@@ -1469,7 +1506,8 @@
   "tags": "benzodiazepina, sedativo, antiepileptico",
   "fonte": "Ficha técnica Midazolam Normon 1 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 63936), de 27-04-2026; e Oroxelam 10 mg solução bucal (nreg 85756), de 07-05-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado em pequena quantidade no leite materno; recomenda-se não amamentar durante 24 h após a administração.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63936/FT_63936.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63936/FT_63936.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "zolpidem",
@@ -1508,7 +1546,8 @@
   "tags": "hipnotico, sedativo",
   "fonte": "Ficha técnica Stilnox 10 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 58470), de 18-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite; não administrar durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58470/FT_58470.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58470/FT_58470.html",
+  "vias": "PO"
  },
  {
   "id": "melatonina",
@@ -1542,7 +1581,8 @@
   "tags": "hipnotico, medicina-viajante",
   "fonte": "RCM Circadin (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "A melatonina exógena é provavelmente secretada para o leite humano; aleitamento não recomendado durante o tratamento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/circadin-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/circadin-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "quetiapina",
@@ -1586,7 +1626,8 @@
   "tags": "antipsicotico, qt, sedativo",
   "fonte": "Ficha técnica Seroquel 25 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 63054), de 30-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excreção no leite inconsistente e com dados muito limitados; decidir entre interromper a amamentação ou o tratamento, pesando o benefício de cada um.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63054/FT_63054.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63054/FT_63054.html",
+  "vias": "PO"
  },
  {
   "id": "olanzapina",
@@ -1630,7 +1671,8 @@
   "tags": "antipsicotico, sedativo, anticolinergico",
   "fonte": "RCM Zyprexa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretada no leite materno (exposição média do lactente 1,8% da dose materna, mg/kg); as doentes devem ser avisadas para não amamentar.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zyprexa-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zyprexa-epar-product-information_pt.pdf",
+  "vias": "PO, IM"
  },
  {
   "id": "risperidona",
@@ -1713,7 +1755,8 @@
   "tags": "antipsicotico",
   "fonte": "RCM Abilify (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Aripiprazol e metabolitos são excretados no leite humano; decidir entre descontinuar a amamentação ou a terapêutica, pesando o benefício de cada uma.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/abilify-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/abilify-epar-product-information_pt.pdf",
+  "vias": "PO, IM"
  },
  {
   "id": "clozapina",
@@ -1762,7 +1805,8 @@
   "tags": "antipsicotico, anticolinergico, sedativo",
   "fonte": "Ficha técnica Leponex 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 59547), de 30-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excreta-se no leite materno (estudos em animais) com efeito no lactente: as mães tratadas não devem amamentar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59547/FT_59547.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59547/FT_59547.html",
+  "vias": "PO"
  },
  {
   "id": "tiaprida",
@@ -1801,7 +1845,8 @@
   "tags": "antipsicotico, qt, sedativo",
   "fonte": "Fichas técnicas Tiaprizal 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54279), de 15-01-2024, e Tiaprizal 100 mg solução injetável (nreg 54263), de 15-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite em animais; desconhece-se em humanos e o risco para o lactente não pode ser excluído: decidir entre interromper o aleitamento ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54279/FT_54279.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54279/FT_54279.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "amitriptilina",
@@ -1855,7 +1900,8 @@
   "tags": "antidepressivo-triciclico, serotoninergico, anticolinergico, qt, sedativo",
   "fonte": "Ficha técnica Tryptizol 25 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 37130), de 14-01-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite (0,6–1% da dose materna); risco para o lactente não excluído: decidir entre interromper o aleitamento ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/37130/FT_37130.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/37130/FT_37130.html",
+  "vias": "PO"
  },
  {
   "id": "mirtazapina",
@@ -1894,7 +1940,8 @@
   "tags": "antidepressivo, serotoninergico, sedativo",
   "fonte": "Ficha técnica Rexer 30 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61017), de 28-04-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite em quantidades muito pequenas; decidir continuar/interromper o aleitamento ou o tratamento pesando benefícios.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61017/FT_61017.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61017/FT_61017.html",
+  "vias": "PO"
  },
  {
   "id": "trazodona",
@@ -1938,7 +1985,8 @@
   "tags": "antidepressivo, serotoninergico, sedativo, qt",
   "fonte": "Ficha técnica Deprax 100 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 78762), de 14-11-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se passa para o leite humano; risco para o lactente não excluído: decidir continuar/interromper o aleitamento ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78762/FT_78762.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78762/FT_78762.html",
+  "vias": "PO"
  },
  {
   "id": "escitalopram",
@@ -1987,7 +2035,8 @@
   "tags": "isrs, serotoninergico, qt",
   "fonte": "Ficha técnica Cipralex 10 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 65230), de 19-03-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não se recomenda o aleitamento durante o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65230/FT_65230.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65230/FT_65230.html",
+  "vias": "PO"
  },
  {
   "id": "citalopram",
@@ -2036,7 +2085,8 @@
   "tags": "isrs, serotoninergico, qt",
   "fonte": "Ficha técnica Prisdal 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 60884), de 16-01-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite em pequenas quantidades (lactente recebe cerca de 5% da dose materna por kg); informação insuficiente para avaliar o risco: precaução, pesando as vantagens do aleitamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60884/FT_60884.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60884/FT_60884.html",
+  "vias": "PO"
  },
  {
   "id": "fluoxetina",
@@ -2090,7 +2140,8 @@
   "tags": "isrs, serotoninergico, inibidor-cyp2d6",
   "fonte": "Ficha técnica Fluoxetina Cinfa 20 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63499), de 30-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Fluoxetina e norfluoxetina excretam-se no leite; descritas reações adversas em lactentes: considerar interromper o aleitamento; se mantido, usar a dose mais baixa eficaz.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63499/FT_63499.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63499/FT_63499.html",
+  "vias": "PO"
  },
  {
   "id": "paroxetina",
@@ -2139,7 +2190,8 @@
   "tags": "isrs, serotoninergico, inibidor-cyp2d6, anticolinergico",
   "fonte": "Ficha técnica Motivan 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 59535), de 18-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada em pequenas quantidades no leite (níveis séricos nos lactentes indetetáveis ou muito baixos); pode considerar-se manter o aleitamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59535/FT_59535.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59535/FT_59535.html",
+  "vias": "PO"
  },
  {
   "id": "venlafaxina",
@@ -2183,7 +2235,8 @@
   "tags": "irsn, serotoninergico",
   "fonte": "Ficha técnica Vandral Retard 150 mg cápsulas duras de libertação prolongada (AEMPS/CIMA, Espanha, nreg 62402), de 16-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Venlafaxina e O-desmetilvenlafaxina excretam-se no leite; descritos choro, irritabilidade e alterações do sono no lactente; risco não excluído: decidir continuar/interromper o aleitamento ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62402/FT_62402.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62402/FT_62402.html",
+  "vias": "PO"
  },
  {
   "id": "duloxetina",
@@ -2232,7 +2285,8 @@
   "tags": "irsn, serotoninergico",
   "fonte": "RCM Cymbalta (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excreção no leite muito baixa (cerca de 0,14% da dose materna), mas não se recomenda o uso durante o aleitamento (segurança em lactentes não estudada).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cymbalta-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cymbalta-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "litio",
@@ -2286,7 +2340,8 @@
   "tags": "litio, estabilizador-humor",
   "fonte": "Ficha técnica Plenur 400 mg comprimidos de libertação modificada (AEMPS/CIMA, Espanha, nreg 48932), de 16-04-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado durante o aleitamento; o lítio passa para o leite (efeitos graves possíveis no lactente): decidir entre interromper o aleitamento ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/48932/FT_48932.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/48932/FT_48932.html",
+  "vias": "PO"
  },
  {
   "id": "sumatriptano",
@@ -2325,7 +2380,8 @@
   "tags": "triptano, serotoninergico",
   "fonte": "Fichas técnicas Imigran Neo 50 mg comprimidos (AEMPS/CIMA, Espanha, nreg 66406), Imigran 6 mg solução injetável (nreg 59973) e Imigran 10 mg solução para pulverização nasal (nreg 61629), todas de 17-10-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite (dose relativa infantil <4%); minimizar a exposição interrompendo o aleitamento durante 12 h após a toma e desprezando o leite produzido nesse período.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66406/FT_66406.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66406/FT_66406.html",
+  "vias": "PO, SC, nasal"
  },
  {
   "id": "rizatriptano",
@@ -2369,7 +2425,8 @@
   "tags": "triptano, serotoninergico",
   "fonte": "Ficha técnica Maxalt 10 mg comprimidos (AEMPS/CIMA, Espanha, nreg 62289), de 05-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado em baixa concentração no leite; precaução; minimizar a exposição evitando o aleitamento durante 12 h após a toma.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62289/FT_62289.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62289/FT_62289.html",
+  "vias": "PO"
  },
  {
   "id": "morfina",
@@ -2413,7 +2470,8 @@
   "tags": "opioide, sedativo",
   "fonte": "Fichas técnicas MST Continus 10 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 57898) e Sevredol 10 mg comprimidos revestidos por película (nreg 59656), ambas de 28-03-2025, e Oramorph 2 mg/mL solução oral (nreg 62039), de 19-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Aleitamento não recomendado (excretada no leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57898/FT_57898.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/57898/FT_57898.html",
+  "vias": "PO, IV, SC"
  },
  {
   "id": "fentanilo",
@@ -2457,7 +2515,8 @@
   "tags": "opioide, sedativo, serotoninergico",
   "fonte": "Ficha técnica Durogesic Matrix 25 microgramas/h parches transdérmicos (AEMPS/CIMA, Espanha, nreg 61959), de 06-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite (sedação/depressão respiratória no lactente): interromper o aleitamento durante o tratamento e ≥72 h após retirar o sistema.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61959/FT_61959.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61959/FT_61959.html",
+  "vias": "PO, SL, IV, nasal, transdérmica"
  },
  {
   "id": "oxicodona",
@@ -2496,7 +2555,8 @@
   "tags": "opioide, sedativo",
   "fonte": "Fichas técnicas OxyContin 10 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 63446), de 07-04-2025, e OxyNorm 10 mg cápsulas duras (nreg 66575), de 28-05-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite e pode causar depressão respiratória no lactente: não usar durante o aleitamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63446/FT_63446.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63446/FT_63446.html",
+  "vias": "PO"
  },
  {
   "id": "tapentadol",
@@ -2540,7 +2600,8 @@
   "tags": "opioide, serotoninergico, sedativo",
   "fonte": "Fichas técnicas Palexia 50 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 73242) e Palexia Retard 50 mg comprimidos de libertação prolongada (nreg 73243), ambas de 27-01-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não usar durante o aleitamento (excretado no leite em ratos; risco para o lactente não excluído).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73243/FT_73243.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73243/FT_73243.html",
+  "vias": "PO"
  },
  {
   "id": "buprenorfina",
@@ -2579,7 +2640,8 @@
   "tags": "opioide, sedativo",
   "fonte": "Fichas técnicas Transtec 35 µg/h sistema transdérmico (AEMPS/CIMA, Espanha, nreg 64684), de 02-01-2026, e Buprex 0,2 mg comprimidos sublinguais (nreg 56858), de 26-11-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Transdérmico: excretada no leite; não utilizar durante o aleitamento (aleitamento na substituição sublingual: confirmar no RCM).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64684/FT_64684.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64684/FT_64684.html",
+  "vias": "PO, SL, transdérmica"
  },
  {
   "id": "metadona",
@@ -2623,7 +2685,8 @@
   "tags": "opioide, qt, sedativo",
   "fonte": "Ficha técnica Metasedin 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 17129), de 06-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada em níveis baixos no leite; só administrar se os benefícios superarem os riscos; usar a dose mais baixa; vigiar sedação e dificuldade respiratória no lactente.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/17129/FT_17129.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/17129/FT_17129.html",
+  "vias": "PO"
  },
  {
   "id": "donepezilo",
@@ -2662,7 +2725,8 @@
   "tags": "anticolinesterasico, bradicardizante",
   "fonte": "Ficha técnica Aricept 10 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61870), de 13-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não amamentar (desconhece-se a excreção no leite humano).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61870/FT_61870.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61870/FT_61870.html",
+  "vias": "PO"
  },
  {
   "id": "rivastigmina",
@@ -2701,7 +2765,8 @@
   "tags": "anticolinesterasico, bradicardizante",
   "fonte": "RCM Exelon (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Excretada no leite em animais; não amamentar durante o tratamento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/exelon-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/exelon-epar-product-information_pt.pdf",
+  "vias": "PO, transdérmica"
  },
  {
   "id": "memantina",
@@ -2735,7 +2800,8 @@
   "tags": "antidemencia",
   "fonte": "RCM Ebixa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Não amamentar (excreção no leite provável).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ebixa-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ebixa-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "naltrexona",
@@ -2764,7 +2830,8 @@
   "tags": "antagonista-opioide",
   "fonte": "Ficha técnica Tranalex 50 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 73938), de 08-11-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se a naltrexona ou o 6-beta-naltrexol são excretados no leite; não se recomenda o aleitamento durante o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73938/FT_73938.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/73938/FT_73938.html",
+  "vias": "PO"
  },
  {
   "id": "acamprosato",
@@ -2787,7 +2854,8 @@
   "tags": "dependencia-alcool",
   "fonte": "Ficha técnica Campral 333 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 61201), de 21-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado: excretado no leite em animais; desconhece-se em humanos; não administrar durante o aleitamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61201/FT_61201.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61201/FT_61201.html",
+  "vias": "PO"
  },
  {
   "id": "bupropiom",
@@ -2831,7 +2899,8 @@
   "tags": "antidepressivo, inibidor-cyp2d6, cessacao-tabagica",
   "fonte": "Fichas técnicas Elontril 150 mg comprimidos de libertação modificada (AEMPS/CIMA, Espanha, nreg 68615) e Zyntabac 150 mg comprimidos de libertação prolongada (nreg 63265), ambas de 01-10-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Bupropiom e metabolitos passam para o leite: decidir não amamentar ou suspender o tratamento, pesando benefícios.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68615/FT_68615.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68615/FT_68615.html",
+  "vias": "PO"
  },
  {
   "id": "nicotina",
@@ -2865,6 +2934,7 @@
   "tags": "cessacao-tabagica",
   "fonte": "Fichas técnicas Nicotinell 14 mg/24 h sistema transdérmico (AEMPS/CIMA, Espanha, nreg 68301) e Nicotinell Fruit 2 mg pastilha elástica (nreg 65587), ambas de 13-11-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "A nicotina passa para o leite: evitar TSN durante o aleitamento; se não deixar de fumar, preferir formas orais aos sistemas transdérmicos; iniciar sistemas só após consulta médica.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68301/FT_68301.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68301/FT_68301.html",
+  "vias": "PO, inalatória, transdérmica"
  }
 ]

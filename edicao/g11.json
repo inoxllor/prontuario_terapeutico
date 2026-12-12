@@ -46,7 +46,8 @@
   "tags": "potassio",
   "fonte": "Ficha técnica Potasion 600 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 59805), de 04-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Compatível com doses normais (concentração baixa de potássio no leite); doses elevadas não recomendadas salvo estritamente necessário.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59805/FT_59805.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59805/FT_59805.html",
+  "vias": "PO"
  },
  {
   "id": "carbonato-de-calcio",
@@ -95,7 +96,8 @@
   "tags": "calcio, catioes",
   "fonte": "Ficha técnica Mastical 500 mg comprimidos mastigáveis (AEMPS/CIMA, Espanha, nreg 58828), de 13-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Compatível: o cálcio passa para o leite, mas em doses terapêuticas não se preveem efeitos no lactente.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58828/FT_58828.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58828/FT_58828.html",
+  "vias": "PO"
  },
  {
   "id": "magnesio-oral",
@@ -139,7 +141,8 @@
   "tags": "magnesio, catioes",
   "fonte": "Ficha técnica Magnesioboi 48,62 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54347), de 30-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Magnésio excretado no leite; em doses terapêuticas não se esperam efeitos no lactente.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54347/FT_54347.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54347/FT_54347.html",
+  "vias": "PO"
  },
  {
   "id": "tiamina",
@@ -162,7 +165,8 @@
   "tags": "vitamina",
   "fonte": "Ficha técnica Benerva 300 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 34041), de 22-07-2024; Ficha técnica Benerva 100 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 17464), de 04-07-2018, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite; o RCM não recomenda durante a amamentação (informação insuficiente).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/17464/FT_17464.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/17464/FT_17464.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "sais-de-rehidratacao-oral",
@@ -185,6 +189,7 @@
   "tags": "medicina-viajante",
   "fonte": "Ficha técnica Suero ral hiposódico (AEMPS/CIMA, Espanha, nreg 59877), de 24-01-2017, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Compatível com a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59877/FT_59877.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59877/FT_59877.html",
+  "vias": "PO"
  }
 ]

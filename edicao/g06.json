@@ -41,7 +41,8 @@
   "tags": "ibp, omeprazol, inibidor-cyp2c19",
   "fonte": "Ficha técnica Losec 20 mg (58377), 09-06-2026; Omeprazol Normon 40 mg perfusão (67270), 14-09-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretado no leite materno, mas improvável que afete o lactente com doses terapêuticas.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58377/FT_58377.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58377/FT_58377.html",
+  "vias": "PO, IV"
  },
  {
   "id": "esomeprazol",
@@ -80,7 +81,8 @@
   "tags": "ibp, omeprazol, inibidor-cyp2c19",
   "fonte": "Ficha técnica Nexium Mups 40 mg (63437), 17-09-2025; Nexium IV (66038), 19-08-2025; Nexium granulado (69980), (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se o esomeprazol é excretado no leite; não deve ser utilizado durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63437/FT_63437.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63437/FT_63437.html",
+  "vias": "PO, IV"
  },
  {
   "id": "lansoprazol",
@@ -114,7 +116,8 @@
   "tags": "ibp",
   "fonte": "Ficha técnica Opiren 30 mg (59785), 27-08-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite humano (excretado no leite animal). Decidir entre manter ou suspender a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59785/FT_59785.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59785/FT_59785.html",
+  "vias": "PO"
  },
  {
   "id": "famotidina",
@@ -143,7 +146,8 @@
   "tags": "anti-h2",
   "fonte": "Ficha técnica Famotidina Normon 40 mg (66094), 08-09-2023 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite materno: suspender o tratamento ou interromper a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66094/FT_66094.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66094/FT_66094.html",
+  "vias": "PO"
  },
  {
   "id": "sucralfato",
@@ -185,7 +189,8 @@
   "ped": "Uso especializado.",
   "gr": "Utilizável.",
   "tags": "catioes",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "PO"
  },
  {
   "id": "misoprostol",
@@ -214,7 +219,8 @@
   "tags": "prostaglandina",
   "fonte": "Ficha técnica Cytotec 200 µg (58403), 21-02-2024; Angusta 25 µg (85394), 14-02-2022 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Misoprostol/metabolitos detetados em lactentes; Cytotec não deve ser utilizado durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58403/FT_58403.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58403/FT_58403.html",
+  "vias": "PO"
  },
  {
   "id": "alginato-bicarbonato",
@@ -253,7 +259,8 @@
   "tags": "antiacido, catioes",
   "fonte": "Ficha técnica Gaviscon sobres menta (74728), 17-11-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser utilizado durante a amamentação, se tomado conforme recomendado e durante curto período.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/74728/FT_74728.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/74728/FT_74728.html",
+  "vias": "PO"
  },
  {
   "id": "domperidona",
@@ -287,7 +294,8 @@
   "tags": "procinetico, antiemetico, qt, antidopaminergico",
   "fonte": "Ficha técnica Motilium 10 mg (55410), 23-09-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite (<0,1% da dose materna); efeitos adversos, sobretudo cardíacos, não podem ser excluídos. Decidir entre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55410/FT_55410.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55410/FT_55410.html",
+  "vias": "PO"
  },
  {
   "id": "lactulose",
@@ -316,7 +324,8 @@
   "tags": "laxante",
   "fonte": "Ficha técnica Duphalac (46197), 06-03-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser usada se necessário (exposição sistémica insignificante).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/46197/FT_46197.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/46197/FT_46197.html",
+  "vias": "PO, retal"
  },
  {
   "id": "macrogol",
@@ -339,7 +348,8 @@
   "tags": "laxante",
   "fonte": "Ficha técnica Movicol (61494), 17-07-2023; Casenlax 10 g (73081), 28-09-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser utilizado durante a amamentação (exposição sistémica insignificante).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61494/FT_61494.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61494/FT_61494.html",
+  "vias": "PO"
  },
  {
   "id": "bisacodilo",
@@ -368,7 +378,8 @@
   "tags": "laxante",
   "fonte": "Ficha técnica Dulcolax comp. (28410) e sup. 10 mg (28411), 21-01-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser administrado durante a amamentação (o metabolito ativo e os glucuronidos não são excretados no leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/28410/FT_28410.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/28410/FT_28410.html",
+  "vias": "PO, retal"
  },
  {
   "id": "plantago-ovata",
@@ -390,7 +401,8 @@
   "gr": "Pode ser utilizada se a alteração da dieta não for possível; preferível a outros laxantes; não exceder as doses.",
   "tags": "laxante",
   "fonte": "Ficha técnica Plantaben 3,5 g (56342), 06-03-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56342/FT_56342.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56342/FT_56342.html",
+  "vias": "PO"
  },
  {
   "id": "loperamida",
@@ -424,7 +436,8 @@
   "tags": "antidiarreico, medicina-viajante",
   "fonte": "Ficha técnica Fortasec 2 mg cáps. (56523), 18-05-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não recomendada durante a amamentação (pequenas quantidades no leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56523/FT_56523.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56523/FT_56523.html",
+  "vias": "PO"
  },
  {
   "id": "racecadotril",
@@ -453,7 +466,8 @@
   "tags": "antidiarreico",
   "fonte": "Ficha técnica Tiorfan 100 mg (63286) e Tiorfan Niños 30 mg (64809), 07-05-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não deve ser administrado durante a amamentação (sem dados sobre excreção no leite).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63286/FT_63286.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63286/FT_63286.html",
+  "vias": "PO"
  },
  {
   "id": "butilescopolamina",
@@ -487,7 +501,8 @@
   "tags": "antiespasmodico, anticolinergico",
   "fonte": "Ficha técnica Buscapina 10 mg (18221), 17-11-2026; Buscopresc 20 mg inj. (18220), 27-03-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Informação insuficiente sobre excreção no leite; anticolinérgicos podem inibir a lactação; preferível evitar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html",
+  "vias": "PO, IV, IM, SC, retal"
  },
  {
   "id": "mebeverina",
@@ -510,7 +525,8 @@
   "tags": "antiespasmodico",
   "fonte": "Ficha técnica Duspatalin 135 mg (53900), 23-07-2024 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretada no leite; não deve ser administrada durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53900/FT_53900.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53900/FT_53900.html",
+  "vias": "PO"
  },
  {
   "id": "brometo-de-otilonio",
@@ -533,7 +549,8 @@
   "tags": "antiespasmodico",
   "fonte": "Ficha técnica Otilonio Qualigen 40 mg (79382), 08-06-2023 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite; não se recomenda durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/79382/FT_79382.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/79382/FT_79382.html",
+  "vias": "PO"
  },
  {
   "id": "messalazina",
@@ -567,7 +584,8 @@
   "tags": "aminossalicilato",
   "fonte": "Ficha técnica Pentasa 1 g comp. LP (77022), 05-08-2026; Pentasa 1 g granulado (62670), 04-08-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Mesalazina e acetil-mesalazina passam para o leite; precaução e só se o benefício superar o risco; se o lactente tiver diarreia, interromper a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/77022/FT_77022.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/77022/FT_77022.html",
+  "vias": "PO, retal"
  },
  {
   "id": "sulfassalazina",
@@ -605,7 +623,8 @@
   "gr": "Utilizável (com ácido fólico 5 mg).",
   "tags": "aminossalicilato, sulfonamida",
   "fonte": "Ficha técnica Salazopyrina 500 mg (39681), 16-12-2022 (secção 4.6 ausente no CIMA) (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39681/FT_39681.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39681/FT_39681.html",
+  "vias": "PO"
  },
  {
   "id": "budesonida-oral",
@@ -634,7 +653,8 @@
   "tags": "corticoide",
   "fonte": "Ficha técnica Entocord 3 mg (61728), 28-09-2023; Intestifalk Uno 9 mg (75467), 18-01-2022 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Excretada no leite; com doses terapêuticas só são previsíveis efeitos menores no lactente (dose estimada ~0,3% da materna). Decidir sobre interromper a amamentação ou o tratamento.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61728/FT_61728.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61728/FT_61728.html",
+  "vias": "PO"
  },
  {
   "id": "acido-ursodesoxicolico",
@@ -667,7 +687,8 @@
   "gr": "Não utilizar na gravidez salvo se claramente necessário (toxicidade reprodutiva em animais na fase inicial). Mulheres em idade fértil: contraceção fiável não hormonal ou com baixa dose de estrogénio; excluir gravidez antes de iniciar. (Uso na colestase intra-hepática da gravidez: não consta do RCM; confirmar.)",
   "tags": "acido-biliar",
   "fonte": "Ficha técnica Adisocol 500 mg (89784), 25-11-2025; Ursobilane 300 mg (65732), 11-03-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89784/FT_89784.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89784/FT_89784.html",
+  "vias": "PO"
  },
  {
   "id": "pancreatina",
@@ -690,7 +711,8 @@
   "tags": "enzima-digestiva",
   "fonte": "Ficha técnica Kreon 35 000 U (83862), 01-09-2026 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser utilizada durante a amamentação (exposição sistémica insignificante).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/83862/FT_83862.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/83862/FT_83862.html",
+  "vias": "PO"
  },
  {
   "id": "saccharomyces-boulardii",
@@ -719,6 +741,7 @@
   "tags": "probiotico",
   "fonte": "Ficha técnica Ultra-Levura 250 mg cáps. (78272), 24-01-2025 (AEMPS/CIMA, Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Sem dados; apesar de não ser absorvido, avaliar a relação benefício/risco antes de utilizar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78272/FT_78272.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/78272/FT_78272.html",
+  "vias": "PO"
  }
 ]

@@ -41,7 +41,8 @@
   "tags": "corticoide",
   "fonte": "Ficha técnica Actocortina 373 mg (AEMPS/CIMA, Espanha, nreg 52105), de 08-08-2025; Ficha técnica Hidroaltesona 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 25699), de 05-08-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52105/FT_52105.html",
-  "al": "Passa para o leite materno; em substituição pode ser usada durante a amamentação; doses altas prolongadas: risco de supressão suprarrenal no lactente."
+  "al": "Passa para o leite materno; em substituição pode ser usada durante a amamentação; doses altas prolongadas: risco de supressão suprarrenal no lactente.",
+  "vias": "PO, IV"
  },
  {
   "id": "metilprednisolona",
@@ -85,7 +86,8 @@
   "tags": "corticoide",
   "fonte": "Ficha técnica Urbason 4 mg comprimidos (AEMPS/CIMA, Espanha, nreg 32729), de 26-11-2024; Ficha técnica Solu-Moderin 125 mg (AEMPS/CIMA, Espanha, nreg 49768), de 04-12-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/32729/FT_32729.html",
-  "al": "Excretada no leite materno; tratamentos prolongados com doses elevadas podem afetar a função suprarrenal do lactente; se forem necessárias doses relativamente altas, evitar a amamentação."
+  "al": "Excretada no leite materno; tratamentos prolongados com doses elevadas podem afetar a função suprarrenal do lactente; se forem necessárias doses relativamente altas, evitar a amamentação.",
+  "vias": "PO, IV"
  },
  {
   "id": "dexametasona",
@@ -124,7 +126,8 @@
   "tags": "corticoide, medicina-viajante",
   "fonte": "Ficha técnica Fortecortin 1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 32224), de 25-08-2023; Ficha técnica Fortecortin 4 mg/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 36225), de 17-02-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/32224/FT_32224.html",
-  "al": "Excretada no leite materno; usar na amamentação só se imprescindível; com doses altas, desmamar o lactente."
+  "al": "Excretada no leite materno; usar na amamentação só se imprescindível; com doses altas, desmamar o lactente.",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "fludrocortisona",
@@ -158,7 +161,8 @@
   "tags": "mineralocorticoide",
   "fonte": "Ficha técnica Astonin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 48921), de 19-06-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48921/FT_48921.html",
-  "al": "Desconhece-se se passa para o leite humano; decidir pesando o benefício da amamentação e o do tratamento."
+  "al": "Desconhece-se se passa para o leite humano; decidir pesando o benefício da amamentação e o do tratamento.",
+  "vias": "PO"
  },
  {
   "id": "tiamazol",
@@ -187,7 +191,8 @@
   "tags": "antitiroideu",
   "fonte": "Ficha técnica Tirodril 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 24700), de 14-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/24700/FT_24700.html",
-  "al": "Passa para o leite materno (concentrações semelhantes às do soro); amamentação possível apenas com doses baixas, até 10 mg/dia, sem hormonas tiroideias adicionais."
+  "al": "Passa para o leite materno (concentrações semelhantes às do soro); amamentação possível apenas com doses baixas, até 10 mg/dia, sem hormonas tiroideias adicionais.",
+  "vias": "PO"
  },
  {
   "id": "propiltiouracilo",
@@ -214,7 +219,8 @@
   "ped": "Evitar (hepatotoxicidade).",
   "gr": "Preferido no 1.º trimestre.",
   "tags": "antitiroideu",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "PO"
  },
  {
   "id": "gliclazida",
@@ -263,7 +269,8 @@
   "tags": "sulfonilureia, antidiabetico-hipo",
   "fonte": "Ficha técnica Diamicron 30 mg comprimidos de liberación modificada (AEMPS/CIMA, Espanha, nreg 63644), de 27-03-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63644/FT_63644.html",
-  "al": "Contraindicada na amamentação (risco de hipoglicemia neonatal)."
+  "al": "Contraindicada na amamentação (risco de hipoglicemia neonatal).",
+  "vias": "PO"
  },
  {
   "id": "glimepirida",
@@ -307,7 +314,8 @@
   "tags": "sulfonilureia, antidiabetico-hipo",
   "fonte": "Ficha técnica Amaryl 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61406), de 29-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61406/FT_61406.html",
-  "al": "Desconhece-se se passa para o leite humano (passa no rato); risco de hipoglicemia no lactente; amamentação desaconselhada."
+  "al": "Desconhece-se se passa para o leite humano (passa no rato); risco de hipoglicemia no lactente; amamentação desaconselhada.",
+  "vias": "PO"
  },
  {
   "id": "sitagliptina",
@@ -341,7 +349,8 @@
   "tags": "idpp4",
   "fonte": "RCM Januvia (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/januvia-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (excreção no leite em animais)."
+  "al": "Não utilizar durante a amamentação (excreção no leite em animais).",
+  "vias": "PO"
  },
  {
   "id": "linagliptina",
@@ -380,7 +389,8 @@
   "tags": "idpp4",
   "fonte": "RCM Trajenta (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 22-03-2016). Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trajenta-epar-product-information_pt.pdf",
-  "al": "Decidir entre suspender a amamentação ou o tratamento (excreção no leite em animais; risco não excluído)."
+  "al": "Decidir entre suspender a amamentação ou o tratamento (excreção no leite em animais; risco não excluído).",
+  "vias": "PO"
  },
  {
   "id": "dapagliflozina",
@@ -424,7 +434,8 @@
   "tags": "isglt2",
   "fonte": "RCM Forxiga (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forxiga-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (excreção no leite em animais; risco não excluído)."
+  "al": "Não utilizar durante a amamentação (excreção no leite em animais; risco não excluído).",
+  "vias": "PO"
  },
  {
   "id": "pioglitazona",
@@ -458,7 +469,8 @@
   "tags": "glitazona",
   "fonte": "RCM Actos (EMA), consultado em 11-12-2026; data de revisão do texto 08/2023. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actos-epar-product-information_pt.pdf",
-  "al": "Não administrar a mulheres que amamentam."
+  "al": "Não administrar a mulheres que amamentam.",
+  "vias": "PO"
  },
  {
   "id": "semaglutido",
@@ -497,7 +509,8 @@
   "tags": "agonista-glp1",
   "fonte": "RCM Ozempic e RCM Rybelsus (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ozempic-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (risco não excluído; excretado no leite em ratos)."
+  "al": "Não utilizar durante a amamentação (risco não excluído; excretado no leite em ratos).",
+  "vias": "PO, SC"
  },
  {
   "id": "dulaglutido",
@@ -531,7 +544,8 @@
   "tags": "agonista-glp1",
   "fonte": "RCM Trulicity (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 23-08-2019). Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trulicity-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (risco não excluído)."
+  "al": "Não utilizar durante a amamentação (risco não excluído).",
+  "vias": "SC"
  },
  {
   "id": "liraglutido",
@@ -565,7 +579,8 @@
   "tags": "agonista-glp1",
   "fonte": "RCM Victoza (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 11-04-2014). Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/victoza-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (falta de experiência; ↓ crescimento neonatal em ratinhos)."
+  "al": "Não utilizar durante a amamentação (falta de experiência; ↓ crescimento neonatal em ratinhos).",
+  "vias": "SC"
  },
  {
   "id": "tirzepatida",
@@ -604,7 +619,8 @@
   "tags": "agonista-glp1",
   "fonte": "RCM Mounjaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/mounjaro-epar-product-information_pt.pdf",
-  "al": "Pode ser considerada durante a amamentação (tirzepatida indetetável a muito baixa no leite)."
+  "al": "Pode ser considerada durante a amamentação (tirzepatida indetetável a muito baixa no leite).",
+  "vias": "SC"
  },
  {
   "id": "glucagom",
@@ -633,7 +649,8 @@
   "tags": "antidoto",
   "fonte": "Ficha técnica GlucaGen HypoKit 1 mg (AEMPS/CIMA, Espanha, nreg 59327), de 13-12-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59327/FT_59327.html",
-  "al": "Pode ser usado na amamentação (degradado no tubo digestivo, sem efeito metabólico no lactente)."
+  "al": "Pode ser usado na amamentação (degradado no tubo digestivo, sem efeito metabólico no lactente).",
+  "vias": "IV, IM, SC, nasal"
  },
  {
   "id": "desmopressina",
@@ -671,7 +688,8 @@
   "gr": "Dados limitados sem efeitos adversos na gravidez; usar com precaução.",
   "tags": "antidiuretico",
   "fonte": "Ficha técnica Wetirin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65911), de 12-11-2026; Ficha técnica Minurin Flas 120 microgramos (AEMPS/CIMA, Espanha, nreg 68268), de 27-11-2026; Ficha técnica Minurin 4 microgramos/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 61413), de 23-09-2026; Ficha técnica Nictur 360 microgramos/ml solución oral (AEMPS/CIMA, Espanha, nreg 78876), de 04-11-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65911/FT_65911.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65911/FT_65911.html",
+  "vias": "PO, IV, nasal"
  },
  {
   "id": "ocitocina",
@@ -700,7 +718,8 @@
   "tags": "ocitocico",
   "fonte": "Ficha técnica Syntocinon 10 UI/ml (AEMPS/CIMA, Espanha, nreg 39393), de 20-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/39393/FT_39393.html",
-  "al": "Excretada em pequenas quantidades no leite; improvável que cause efeitos no recém-nascido (inativada no tubo digestivo)."
+  "al": "Excretada em pequenas quantidades no leite; improvável que cause efeitos no recém-nascido (inativada no tubo digestivo).",
+  "vias": "IV, IM"
  },
  {
   "id": "terlipressina",
@@ -734,7 +753,8 @@
   "tags": "vasopressor",
   "fonte": "Ficha técnica Glypressin 1 mg solución inyectable (AEMPS/CIMA, Espanha, nreg 72359), de 08-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/72359/FT_72359.html",
-  "al": "Sem dados sobre a passagem para o leite; não se pode excluir risco para o lactente; decidir pesando benefício da amamentação e do tratamento."
+  "al": "Sem dados sobre a passagem para o leite; não se pode excluir risco para o lactente; decidir pesando benefício da amamentação e do tratamento.",
+  "vias": "IV"
  },
  {
   "id": "insulina-aspartico",
@@ -773,7 +793,8 @@
   "tags": "insulina, antidiabetico-hipo",
   "fonte": "RCM NovoRapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2009). Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/novorapid-epar-product-information_pt.pdf",
-  "al": "Sem restrições; pode ser necessário ajustar a dose."
+  "al": "Sem restrições; pode ser necessário ajustar a dose.",
+  "vias": "IV"
  },
  {
   "id": "insulina-lispro",
@@ -851,7 +872,8 @@
   "tags": "insulina, antidiabetico-hipo",
   "fonte": "RCM Actrapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actrapid-epar-product-information_pt.pdf",
-  "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada."
+  "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada.",
+  "vias": "IV"
  },
  {
   "id": "insulina-isofanica",
@@ -968,7 +990,8 @@
   "tags": "agonista-dopaminergico, dopaminergico",
   "fonte": "Ficha técnica Dostinex 0,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60867), de 18-02-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60867/FT_60867.html",
-  "al": "Inibe a lactação; não administrar a mulheres com hiperprolactinemia que queiram amamentar; sem dados de excreção no leite humano."
+  "al": "Inibe a lactação; não administrar a mulheres com hiperprolactinemia que queiram amamentar; sem dados de excreção no leite humano.",
+  "vias": "PO"
  },
  {
   "id": "octreotido",
@@ -1002,7 +1025,8 @@
   "tags": "analogo-somatostatina",
   "fonte": "Ficha técnica Sandostatin 100 microgramos/ml (AEMPS/CIMA, Espanha, nreg 59559), de 19-01-2024; Ficha técnica Sandostatin LAR 20 mg (AEMPS/CIMA, Espanha, nreg 62140), de 19-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59559/FT_59559.html",
-  "al": "Desconhece-se se passa para o leite humano (passa no animal); a doente não deve amamentar durante o tratamento."
+  "al": "Desconhece-se se passa para o leite humano (passa no animal); a doente não deve amamentar durante o tratamento.",
+  "vias": "IV, IM, SC"
  },
  {
   "id": "testosterona",
@@ -1036,7 +1060,8 @@
   "tags": "androgenio",
   "fonte": "Ficha técnica Testogel 50 mg gel (AEMPS/CIMA, Espanha, nreg 65016), de 16-04-2025; Ficha técnica Reandron 1000 mg/4 ml (AEMPS/CIMA, Espanha, nreg 66470), de 29-01-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65016/FT_65016.html",
-  "al": "Não indicada em mulheres a amamentar."
+  "al": "Não indicada em mulheres a amamentar.",
+  "vias": "IM"
  },
  {
   "id": "etinilestradiol-levonorgestrel",
@@ -1075,7 +1100,8 @@
   "tags": "contracetivo-hormonal, estrogenio",
   "fonte": "Ficha técnica Microgynon 0,15 mg/0,03 mg (AEMPS/CIMA, Espanha, nreg 52612), de 09-12-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52612/FT_52612.html",
-  "al": "Podem reduzir a quantidade e modificar a composição do leite; passam pequenas quantidades de esteroides; geralmente não recomendados até ao fim da amamentação."
+  "al": "Podem reduzir a quantidade e modificar a composição do leite; passam pequenas quantidades de esteroides; geralmente não recomendados até ao fim da amamentação.",
+  "vias": "PO"
  },
  {
   "id": "desogestrel",
@@ -1104,7 +1130,8 @@
   "tags": "contracetivo-hormonal, progestativo",
   "fonte": "Ficha técnica Cerazet 75 microgramos (AEMPS/CIMA, Espanha, nreg 62285), de 18-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62285/FT_62285.html",
-  "al": "Pode ser usado na amamentação (não parece influenciar a produção nem a composição do leite; raras notificações de diminuição da produção; passam pequenas quantidades de etonogestrel)."
+  "al": "Pode ser usado na amamentação (não parece influenciar a produção nem a composição do leite; raras notificações de diminuição da produção; passam pequenas quantidades de etonogestrel).",
+  "vias": "PO"
  },
  {
   "id": "levonorgestrel",
@@ -1133,7 +1160,8 @@
   "tags": "contracetivo-hormonal, progestativo",
   "fonte": "Ficha técnica Norlevo 1,5 mg comprimido (AEMPS/CIMA, Espanha, nreg 67770), de 09-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/67770/FT_67770.html",
-  "al": "Passa para o leite materno; reduzir a exposição do lactente evitando amamentar pelo menos 8 h após a toma e desprezando o leite extraído nesse período."
+  "al": "Passa para o leite materno; reduzir a exposição do lactente evitando amamentar pelo menos 8 h após a toma e desprezando o leite extraído nesse período.",
+  "vias": "PO"
  },
  {
   "id": "progesterona",
@@ -1162,7 +1190,8 @@
   "tags": "progestativo",
   "fonte": "Ficha técnica Progeffik 200 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 64560), de 09-05-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64560/FT_64560.html",
-  "al": "Excretada no leite materno; administração não aconselhável durante a amamentação."
+  "al": "Excretada no leite materno; administração não aconselhável durante a amamentação.",
+  "vias": "PO, vaginal"
  },
  {
   "id": "estradiol",
@@ -1201,6 +1230,7 @@
   "tags": "estrogenio",
   "fonte": "Ficha técnica Estradiol Meriestra 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 82115), de 26-10-2026; Ficha técnica Estradot parche transdérmico (AEMPS/CIMA, Espanha, nreg 66103), de 26-06-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/82115/FT_82115.html",
-  "al": "Não indicado durante a amamentação."
+  "al": "Não indicado durante a amamentação.",
+  "vias": "PO, transdérmica"
  }
 ]

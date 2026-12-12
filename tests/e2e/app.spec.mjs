@@ -156,7 +156,13 @@ test("calculadora renal: sem escalão correspondente não afirma que não há aj
 
 test("posologia indica as vias de administração (deduzidas e marcadas como não validadas)", async ({ page }) => {
   await abrir(page);
-  await abrirFicha(page, "metformina");
+  await abrirFicha(page, "metoclopramida");
   await expect(page.locator("#vias")).toContainText("PO");
   await expect(page.locator("#vias")).toContainText("não validadas");
+});
+test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "metformina");
+  await expect(page.locator("#vias")).toContainText("PO");
+  await expect(page.locator("#vias")).not.toContainText("não validadas");
 });

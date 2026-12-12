@@ -465,3 +465,8 @@ As vias abaixo foram deduzidas **apenas** do texto da própria ficha (apresenta�
 | ureia-13c | Ureia (13C) | PO | comp./pó p/ sol. oral 75 mg, 100 mg (kit de teste respiratório) |
 | oxigenio | Oxigénio medicinal | **nenhuma** | gás em garrafa; oxigénio líquido; concentradores |
 | oxigenio-protoxido-azoto | Protóxido de azoto + oxigénio (50/50) | inalatória | gás medicinal em garrafa (mistura equimolar) |
+
+## Revisão do RG (12-12-2026)
+
+O RG validou este relatório. Aplicado o campo `vias` a 434 fichas, com os valores da tabela.
+Não aplicado (por confirmar com o RG): 16 fichas sem via deduzida e 9 em que as apresentações incluem formas injetáveis/perfusão que a dedução não apanhou (amoxicilina-clavulânico, ciprofloxacina, fluconazol, levofloxacina, moxifloxacina, cotrimoxazol, risperidona, tramadol, metoclopramida).
