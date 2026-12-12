@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escalaoAplicavel, escaloes } from "../domain/renal";
@@ -106,39 +106,61 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   );
 }
 
+/** Como dividirRotulo, mas aceita indicações mais longas (só muda a apresentação: o texto fica igual). */
+function dividirCartao(l?: LinhaPosologia): LinhaPosologia | undefined {
+  if (!l || l.rotulo) return l;
+  const m = l.texto.match(/^([^:\n]{2,140}?):\s+(\S[\s\S]*)$/);
+  if (!m || m[1]!.split("(").length !== m[1]!.split(")").length) return l;
+  return { rotulo: m[1]!.trim(), texto: m[2]!.trim() };
+}
+const tamanho = (t: string) => (t.length <= 40 ? "text-2xl font-bold" : t.length <= 90 ? "text-xl font-bold" : "text-base font-semibold");
+
+function Cartao({ titulo, sub, valor, nota, tom = "bg-bg", teste, extra = "border border-line" }: { titulo: string; sub?: string | null; valor?: string; nota?: ReactNode; tom?: string; teste?: string; extra?: string }) {
+  return (
+    <div className={`rounded-xl ${extra} ${tom} px-4 py-3 shadow-sm`} data-testid={teste}>
+      <p className="text-xs font-bold uppercase tracking-wide text-mut">{titulo}</p>
+      {sub && <p className="text-sm text-mut leading-snug">{sub}</p>}
+      {valor ? <p className={`leading-snug mt-1 ${tamanho(valor)}`}>{valor}</p> : <p className="italic text-mut mt-1" data-vazio="true">{NAO_DISPONIVEL}</p>}
+      {nota && <p className="text-sm text-mut mt-1">{nota}</p>}
+    </div>
+  );
+}
+const mais = (n: number, o: string, os: string) => (n > 0 ? `+${n} ${n === 1 ? o : os} nas tabelas completas` : undefined);
+
 /**
- * Faixa de apoio à prescrição, fixa no topo da ficha: vias, 1.ª linha da posologia do adulto (texto da ficha, sem alterações)
- * e alerta de ajuste renal. Nada é deduzido: sem texto na ficha, mostra o aviso obrigatório.
+ * Cartões de consulta rápida da posologia (maquete aprovada pelo RG, 12-12-2026). Cada valor é texto da ficha,
+ * sem alterações: a 1.ª linha de cada campo. Sem texto na ficha, mostra o aviso obrigatório; nada é deduzido.
  */
-export function ResumoPrescricao({ ficha: d, estado, verPosologia }: { ficha: FichaV1; estado: FuncaoRenal; verPosologia: () => void }) {
+export function CartoesPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: FuncaoRenal }) {
+  const adultos = linhasPosologia(d.pos);
+  const [a1, a2] = [dividirCartao(adultos[0]), dividirCartao(adultos[1])];
+  const ped = linhasPosologia(d.ped);
+  const p1 = dividirCartao(ped[0]);
+  const ih = linhasPosologia(d.ih);
+  const h1 = dividirCartao(ih[0]);
   const vias = viasDe(d);
-  const linhas = linhasPosologia(d.pos);
-  const primeira = linhas[0];
-  const n = linhas.length;
   const lista = escaloes(d.ir);
   const hit = estado.r ? escalaoAplicavel(lista, estado.r) : null;
   const ir = d.ir?.trim();
-  const semAjuste = !!ir && /^sem ajuste\.?$/i.test(ir);
+  // Só se destaca um escalão quando corresponde ao doente; caso contrário mostra-se o texto completo da ficha.
+  const irLinha = hit ? dividirRotulo(hit.escalao.texto) : null;
+  const gr = d.gr?.trim();
   return (
-    <section aria-label="Resumo para prescrição" data-testid="resumo-prescricao"
-      className="sticky top-0 z-10 -mx-4 px-4 py-2 mt-3 bg-bg/95 backdrop-blur border-b border-line text-sm">
-      <div className="flex flex-wrap items-center gap-1.5">
-        {vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>)}
-        <span className="font-semibold">{d.dci}</span>
-      </div>
-      <p className="mt-1">
-        <span className="text-mut">Adulto: </span>
-        {primeira ? <b>{primeira.rotulo ? `${primeira.rotulo}: ` : ""}{primeira.texto}</b> : <span className="italic text-mut">{NAO_DISPONIVEL}</span>}
-        {n > 1 && <span className="text-mut"> (+{n - 1} {n === 2 ? "indicação" : "indicações"})</span>}
-      </p>
-      {ir && !semAjuste && (
-        <button type="button" onClick={verPosologia} className="mt-1 w-full text-left rounded-md bg-g2 px-2 py-1.5 min-h-11">
-          <b className="text-acc">⚠ Ajuste renal</b>{" "}
-          {hit ? <>para {hit.escalao.usaTfg ? "TFGe" : "ClCr"} {f0(hit.valor)}: <b>{hit.escalao.texto}</b></> : <span>— ver escalões na posologia</span>}
-        </button>
-      )}
-      {semAjuste && <p className="mt-1 text-mut">Insuficiência renal: {ir}</p>}
-    </section>
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="cartoes-posologia">
+      {/* Posologia habitual do adulto em destaque (pedido do RG, 12-12-2026). */}
+      <Cartao teste="cartao-adultos" extra="border-2 border-acc" titulo="Adultos" sub={a1?.rotulo} valor={a1?.texto}
+        nota={<>{vias.vias.length > 0 && <span className="mr-2">{vias.vias.join(" · ")}{vias.deduzidas ? " (vias não validadas)" : ""}</span>}{mais(adultos.length - 2, "indicação", "indicações")}</>} />
+      {a2 ? <Cartao titulo="Adultos" sub={a2.rotulo} valor={a2.texto} /> : <Cartao titulo="Apresentação" valor={d.apres?.trim()} />}
+      <Cartao titulo="Pediatria" sub={p1?.rotulo} valor={p1?.texto} nota={mais(ped.length - 1, "linha", "linhas")} />
+      <Cartao teste="cartao-ir" tom="bg-soft" titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
+        valor={ir ? (irLinha ? irLinha.texto : ir) : undefined}
+        nota={ir && (hit ? <>Escalão do doente{irLinha?.rotulo ? `: ${irLinha.rotulo}` : ""} (da calculadora)</>
+          : estado.r && lista.some((e) => e.min !== null)
+            ? <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span>
+            : lista.length > 1 ? "Preencha a calculadora para destacar o escalão do doente." : null)} />
+      <Cartao titulo="Insuficiência hepática" sub={h1?.rotulo} valor={h1?.texto} nota={mais(ih.length - 1, "linha", "linhas")} />
+      <Cartao titulo="Gravidez" valor={gr || undefined} />
+    </div>
   );
 }
 

@@ -1,6 +1,6 @@
-import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useId, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
-import { Posologia, ResumoPrescricao } from "./Posologia";
+import { CartoesPosologia, Posologia } from "./Posologia";
 import { useFuncaoRenal } from "./CalculadoraRenal";
 import { validadaEm } from "../domain/esquema";
 import { dataPT } from "../domain/datas";
@@ -39,7 +39,22 @@ function Atc({ id, dados }: { id: string; dados: DadosAtc | null }) {
   );
 }
 
-interface Separador { id: string; titulo: string; conteudo: ReactNode }
+const SEV = { 3: "s3", 2: "s2", 1: "s1" } as const;
+const th = "text-left text-xs font-semibold uppercase tracking-wide text-mut px-2 py-1.5 border-b border-line";
+const td = "px-2 py-2 border-b border-line align-top";
+
+/** Secção recolhível da monografia; as principais abrem já expandidas. */
+function Secao({ id, titulo, icone, tom = "bg-bg", fechada, children }: { id: string; titulo: string; icone?: string; tom?: string; fechada?: boolean; children: ReactNode }) {
+  return (
+    <details open={!fechada} className={`group rounded-xl border border-line ${tom} shadow-sm`} data-secao={id}>
+      <summary className="cursor-pointer min-h-12 flex items-center justify-between gap-2 px-4 list-none [&::-webkit-details-marker]:hidden">
+        <h3 className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</h3>
+        <span aria-hidden="true" className="text-mut transition-transform group-open:rotate-90">▸</span>
+      </summary>
+      <div className="px-4 pb-4">{children}</div>
+    </details>
+  );
+}
 
 interface Props {
   ficha: FichaApp;
@@ -56,45 +71,33 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   const [copiado, setCopiado] = useState(false);
   const base = useId();
   const renal = useFuncaoRenal();
-  // Posologia primeiro: o site serve sobretudo de apoio à prescrição (pedido do RG, 11-12-2026).
-  const separadores: Separador[] = [
-    { id: "pos", titulo: "Posologia", conteudo: <Posologia ficha={d} estado={renal} /> },
-    { id: "ind", titulo: "Indicações", conteudo: <Texto v={d.ind} /> },
-    { id: "ea", titulo: "Reações adversas", conteudo: <Texto v={d.ea} /> },
-    { id: "ci", titulo: "Contraindicações e precauções", conteudo: <><Bloco titulo="Contraindicações" v={d.ci} /><Bloco titulo="Precauções" v={d.prec} /></> },
-    { id: "int", titulo: "Interações", conteudo: (
-      <>
-        {d.intx && <p className="whitespace-pre-line mb-3">{d.intx}</p>}
-        {d.int.length > 0 && <ul className="divide-y divide-line">{d.int.map((i, n) => (
-          <li key={n} className="py-2 flex gap-3"><span className={`shrink-0 text-xs font-bold rounded px-2 py-1 ${i[2] === 3 ? "bg-acc text-onacc" : "bg-soft"}`}>{GRAV[i[2]]}</span><span><b>{i[0]}</b> — {i[1]}</span></li>
-        ))}</ul>}
-        {!d.intx && d.int.length === 0 && <Texto />}
-        <p className="text-sm text-mut mt-3">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
-      </>
-    ) },
-    { id: "pop", titulo: "Gravidez e aleitamento", conteudo: <><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></> },
-    { id: "fonte", titulo: "Fonte", conteudo: (
-      <>
-        <Bloco titulo="Fonte documental" v={d.fonte} />
-        <div className="mb-4"><h4 className="font-semibold mb-1">RCM</h4>{d.rcm ? <a href={d.rcm} target="_blank" rel="noopener noreferrer" className="text-acc underline">RCM deste medicamento ↗</a> : <Texto />}</div>
-        {d.notas && <Bloco titulo="Notas" v={d.notas} />}
-        <HistoricoAlteracoes id={d.id} />
-        <p className="flex flex-wrap gap-3 text-sm">
-          <a className="text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Pesquisar no Infomed ↗</a>
-          <a className="text-acc underline" href={`https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/${encodeURIComponent(d.dci.split(/[ (+]/)[0] ?? d.dci)}`} target="_blank" rel="noopener noreferrer">Formulário Nacional ↗</a>
-        </p>
-      </>
-    ) },
-  ];
-  const [ativo, setAtivo] = useState(0);
-  const teclas = (e: KeyboardEvent<HTMLButtonElement>) => {
-    const n = separadores.length;
-    const novo = e.key === "ArrowRight" ? (ativo + 1) % n : e.key === "ArrowLeft" ? (ativo - 1 + n) % n : e.key === "Home" ? 0 : e.key === "End" ? n - 1 : -1;
-    if (novo < 0) return;
-    e.preventDefault();
-    setAtivo(novo);
-    document.getElementById(`${base}-tab-${novo}`)?.focus();
-  };
+  const interacoes = (
+    <>
+      {d.int.length > 0 && (
+        <table className="w-full border-collapse text-sm mb-3" data-testid="tabela-interacoes">
+          <thead><tr><th scope="col" className={th}>Fármaco ou classe</th><th scope="col" className={th}>Efeito</th><th scope="col" className={th}>Gravidade</th></tr></thead>
+          <tbody>{[...d.int].sort((x, y) => y[2] - x[2]).map((i, n) => (
+            <tr key={n}><th scope="row" className={`${td} font-semibold text-left`}>{i[0]}</th><td className={td}>{i[1]}</td><td className={td}><span className={`sev ${SEV[i[2]]}`}>{GRAV[i[2]]}</span></td></tr>
+          ))}</tbody>
+        </table>
+      )}
+      {d.intx && <p className="whitespace-pre-line">{d.intx}</p>}
+      {!d.intx && d.int.length === 0 && <Texto />}
+      <p className="text-sm text-mut mt-3">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
+    </>
+  );
+  const fonte = (
+    <>
+      <Bloco titulo="Fonte documental" v={d.fonte} />
+      <div className="mb-4"><h4 className="font-semibold mb-1">RCM</h4>{d.rcm ? <a href={d.rcm} target="_blank" rel="noopener noreferrer" className="text-acc underline">RCM deste medicamento ↗</a> : <Texto />}</div>
+      {d.notas && <Bloco titulo="Notas" v={d.notas} />}
+      <HistoricoAlteracoes id={d.id} />
+      <p className="flex flex-wrap gap-3 text-sm">
+        <a className="text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Pesquisar no Infomed ↗</a>
+        <a className="text-acc underline" href={`https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/${encodeURIComponent(d.dci.split(/[ (+]/)[0] ?? d.dci)}`} target="_blank" rel="noopener noreferrer">Formulário Nacional ↗</a>
+      </p>
+    </>
+  );
   const sub = (codigo && c.subs[codigo]) || d.sub;
   const acao = "min-h-11 rounded-lg border border-line px-3 text-sm flex items-center no-underline text-ink";
 
@@ -110,9 +113,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
       {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
       {d.apres && <p className="text-mut text-sm">{d.apres}</p>}
-      <ResumoPrescricao ficha={d} estado={renal} verPosologia={() => { setAtivo(0); document.getElementById(`${base}-tab-0`)?.focus(); }} />
-      <Atc id={d.id} dados={atc} />
-      <div className="flex flex-wrap gap-2 mt-3">
+      <div className="flex gap-2 mt-3 overflow-x-auto md:flex-wrap -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
         <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
@@ -121,25 +122,39 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
         {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
       </div>
-      <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="estado-validacao">
-        {d.origem === "base" && validadaEm(d) ? <>Estado: <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)} contra o RCM indicado na fonte. Confirmar no RCM em vigor antes de prescrever.</>
-          : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.</>
-          : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada. Confirmar no RCM antes de prescrever.</>}
+      <p className="mt-3 flex flex-wrap items-center gap-2 text-sm">
+        <span role="note" className="rounded-full bg-aviso text-aviso-ink px-3 py-1" data-testid="estado-validacao">
+          {d.origem === "base" && validadaEm(d) ? <>✓ <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)} · confirmar no RCM em vigor</>
+            : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor · confirmar no RCM</>
+            : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada</>}
+        </span>
+        {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-1" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
-      <div role="tablist" aria-label="Secções da monografia" className="mt-4 flex gap-1 overflow-x-auto border-b border-line">
-        {separadores.map((s, i) => (
-          <button key={s.id} id={`${base}-tab-${i}`} role="tab" type="button" aria-selected={i === ativo} aria-controls={`${base}-painel-${i}`} tabIndex={i === ativo ? 0 : -1}
-            onClick={() => setAtivo(i)} onKeyDown={teclas}
-            className={`shrink-0 min-h-11 px-3 text-sm font-medium rounded-t-lg border-b-2 ${i === ativo ? "border-acc text-ink" : "border-transparent text-mut hover:text-ink"}`}>
-            {s.titulo}
-          </button>
-        ))}
-      </div>
-      {separadores.map((s, i) => (
-        <div key={s.id} id={`${base}-painel-${i}`} role="tabpanel" aria-labelledby={`${base}-tab-${i}`} hidden={i !== ativo} className="py-4" tabIndex={0}>
-          {s.conteudo}
+      {/* Posologia primeiro e sempre visível (maquete aprovada pelo RG, 12-12-2026). */}
+      <section aria-labelledby={`${base}-pos`} data-testid="posologia" className="mt-5 rounded-2xl border border-line bg-g3 p-4 md:p-6 shadow-sm">
+        <h3 id={`${base}-pos`} className="text-lg font-bold tracking-wide uppercase"><span aria-hidden="true">💊 </span>Posologia</h3>
+        <p className="text-sm text-mut mb-3">Texto da ficha, sem alterações. Confirmar sempre no RCM em vigor antes de prescrever.</p>
+        <CartoesPosologia ficha={d} estado={renal} />
+        <details className="mt-4 rounded-xl border border-line bg-bg" data-testid="posologia-completa">
+          <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
+          <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
+        </details>
+      </section>
+      <div className="grid gap-5 mt-5 md:grid-cols-[65fr_35fr]">
+        <div className="flex flex-col gap-5 min-w-0">
+          <Secao id="ind" titulo="Indicações" icone="🎯"><Texto v={d.ind} /></Secao>
+          <Secao id="int" titulo="Interações clinicamente relevantes" icone="🔄" tom="bg-g2">{interacoes}</Secao>
         </div>
-      ))}
+        <div className="flex flex-col gap-5 min-w-0">
+          <Secao id="ci" titulo="Contraindicações" icone="⚠"><Texto v={d.ci} /></Secao>
+          <Secao id="ea" titulo="Reações adversas" fechada><Texto v={d.ea} /></Secao>
+          <Secao id="prec" titulo="Precauções" fechada><Texto v={d.prec} /></Secao>
+        </div>
+      </div>
+      <div className="grid gap-5 mt-5 md:grid-cols-2">
+        <Secao id="pop" titulo="Gravidez e aleitamento" fechada><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></Secao>
+        <Secao id="fonte" titulo="Fonte e histórico" fechada><Atc id={d.id} dados={atc} /><div className="mt-3">{fonte}</div></Secao>
+      </div>
     </article>
   );
 }

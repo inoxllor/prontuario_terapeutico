@@ -14,7 +14,7 @@ export function EstadoDados({ carga, editadas = 0 }: { carga: Omit<ResultadoCarg
   return (
     <div role="status" data-estado={estado} className={`text-sm px-4 py-2 ${aviso ? "bg-aviso text-aviso-ink font-medium" : "text-mut"}`}>
       {aviso && <span aria-hidden="true">⚠ </span>}
-      {msg} <span className="text-mut">· {fichas.length} fármacos · {editadas} acrescentados ou editados neste navegador · edição base revista em {dataPT(classificacao.revisaoBase)}</span>
+      {msg} <span className="text-mut hidden sm:inline">· {fichas.length} fármacos · {editadas} acrescentados ou editados neste navegador · edição base revista em {dataPT(classificacao.revisaoBase)}</span>
     </div>
   );
 }
