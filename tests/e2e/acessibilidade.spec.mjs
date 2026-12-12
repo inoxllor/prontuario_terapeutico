@@ -25,7 +25,7 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
     }, tema);
     await page.goto("./#/ficha/gentamicina");
     await expect(page.getByRole("status")).toContainText("fármacos");
-    await page.getByRole("tab", { name: "Posologia" }).click();
+    await page.getByTestId("posologia-completa").locator("summary").click();
     await expect(page.locator("[data-ativo]")).toBeVisible();
     const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
     expect(r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}× — ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);

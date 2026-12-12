@@ -1,4 +1,5 @@
-import { useMemo } from "react";
+import { useMemo, type ReactNode } from "react";
+import { CATEGORIAS, categoriaGravidez } from "../domain/indices";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escalaoAplicavel, escaloes } from "../domain/renal";
@@ -106,39 +107,51 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   );
 }
 
+const PRIMEIRA_FRASE = /^(.+?)(?:;|\.\s|\.$|$)/s;
+
+function Cartao({ titulo, valor, nota, tom = "bg-bg", teste }: { titulo: string; valor?: ReactNode; nota?: ReactNode; tom?: string; teste?: string }) {
+  return (
+    <div className={`rounded-xl border border-line ${tom} px-4 py-3`} data-testid={teste}>
+      <p className="text-xs font-bold uppercase tracking-wide text-mut">{titulo}</p>
+      {valor ? <p className={`leading-snug mt-1 ${typeof valor === "string" && valor.length > 90 ? "text-base font-semibold" : "text-lg md:text-xl font-bold"}`}>{valor}</p> : <p className="italic text-mut mt-1" data-vazio="true">{NAO_DISPONIVEL}</p>}
+      {nota && <p className="text-sm text-mut mt-1">{nota}</p>}
+    </div>
+  );
+}
+const mais = (n: number, o: string, os: string) => (n > 0 ? `+${n} ${n === 1 ? o : os} nas tabelas completas` : undefined);
+
 /**
- * Faixa de apoio à prescrição, fixa no topo da ficha: vias, 1.ª linha da posologia do adulto (texto da ficha, sem alterações)
- * e alerta de ajuste renal. Nada é deduzido: sem texto na ficha, mostra o aviso obrigatório.
+ * Cartões de consulta rápida da posologia (maquete aprovada pelo RG, 12-12-2026). Cada valor é texto da ficha,
+ * sem alterações: a 1.ª linha de cada campo. Sem texto na ficha, mostra o aviso obrigatório; nada é deduzido.
  */
-export function ResumoPrescricao({ ficha: d, estado, verPosologia }: { ficha: FichaV1; estado: FuncaoRenal; verPosologia: () => void }) {
+export function CartoesPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: FuncaoRenal }) {
+  const adultos = linhasPosologia(d.pos);
+  const ped = linhasPosologia(d.ped);
+  const ih = linhasPosologia(d.ih);
   const vias = viasDe(d);
-  const linhas = linhasPosologia(d.pos);
-  const primeira = linhas[0];
-  const n = linhas.length;
   const lista = escaloes(d.ir);
   const hit = estado.r ? escalaoAplicavel(lista, estado.r) : null;
   const ir = d.ir?.trim();
-  const semAjuste = !!ir && /^sem ajuste\.?$/i.test(ir);
+  const irLinha = hit ? dividirRotulo(hit.escalao.texto) : lista[0] ? dividirRotulo(lista[0].texto) : null;
+  const gr = d.gr?.trim();
+  const catGr = gr ? CATEGORIAS.gravidez.find((c) => c.id === categoriaGravidez(gr)) : undefined;
+  const titulo = (base: string, l?: LinhaPosologia) => (l?.rotulo ? `${base} · ${l.rotulo}` : base);
   return (
-    <section aria-label="Resumo para prescrição" data-testid="resumo-prescricao"
-      className="sticky top-0 z-10 -mx-4 px-4 py-2 mt-3 bg-bg/95 backdrop-blur border-b border-line text-sm">
-      <div className="flex flex-wrap items-center gap-1.5">
-        {vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>)}
-        <span className="font-semibold">{d.dci}</span>
-      </div>
-      <p className="mt-1">
-        <span className="text-mut">Adulto: </span>
-        {primeira ? <b>{primeira.rotulo ? `${primeira.rotulo}: ` : ""}{primeira.texto}</b> : <span className="italic text-mut">{NAO_DISPONIVEL}</span>}
-        {n > 1 && <span className="text-mut"> (+{n - 1} {n === 2 ? "indicação" : "indicações"})</span>}
-      </p>
-      {ir && !semAjuste && (
-        <button type="button" onClick={verPosologia} className="mt-1 w-full text-left rounded-md bg-g2 px-2 py-1.5 min-h-11">
-          <b className="text-acc">⚠ Ajuste renal</b>{" "}
-          {hit ? <>para {hit.escalao.usaTfg ? "TFGe" : "ClCr"} {f0(hit.valor)}: <b>{hit.escalao.texto}</b></> : <span>— ver escalões na posologia</span>}
-        </button>
-      )}
-      {semAjuste && <p className="mt-1 text-mut">Insuficiência renal: {ir}</p>}
-    </section>
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="cartoes-posologia">
+      <Cartao teste="cartao-adultos" titulo={titulo("Adultos", adultos[0])} valor={adultos[0]?.texto}
+        nota={<>{vias.vias.length > 0 && <span className="mr-2">{vias.vias.join(" · ")}{vias.deduzidas ? " (vias não validadas)" : ""}</span>}{adultos.length > 2 ? mais(adultos.length - 2, "indicação", "indicações") : null}</>} />
+      {adultos[1]
+        ? <Cartao titulo={titulo("Adultos", adultos[1])} valor={adultos[1].texto} />
+        : <Cartao titulo="Apresentação" valor={d.apres?.trim()} />}
+      <Cartao titulo={titulo("Pediatria", ped[0])} valor={ped[0]?.texto} nota={mais(ped.length - 1, "linha", "linhas")} />
+      <Cartao teste="cartao-ir" tom="bg-g1" titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
+        valor={ir ? (irLinha ? irLinha.texto : ir) : undefined}
+        nota={ir && (hit ? <>Escalão do doente{irLinha?.rotulo ? `: ${irLinha.rotulo}` : ""} (da calculadora)</>
+          : <>{irLinha?.rotulo && <span className="mr-2">{irLinha.rotulo}</span>}{lista.length > 1 ? `+${lista.length - 1} escalões; preencha a calculadora para destacar o do doente` : null}</>)} />
+      <Cartao tom="bg-g3" titulo={titulo("Insuficiência hepática", ih[0])} valor={ih[0]?.texto} nota={mais(ih.length - 1, "linha", "linhas")} />
+      <Cartao titulo="Gravidez" valor={gr ? PRIMEIRA_FRASE.exec(gr)?.[1] ?? gr : undefined}
+        nota={catGr && catGr.id !== "out" && catGr.id !== "nd" ? <span className={`sev ${catGr.nivel}`}>{catGr.nome}</span> : undefined} />
+    </div>
   );
 }
 

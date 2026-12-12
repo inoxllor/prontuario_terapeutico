@@ -17,7 +17,7 @@ const FICHA_SEM_VIAS = { "metoclopramida": { dci: "Metoclopramida", grupo: 6, ap
 const semVias = (page) => page.addInitScript((v) => localStorage.setItem("prontuario-local", JSON.stringify(v)), FICHA_SEM_VIAS);
 const abrirPosologia = async (page, id) => {
   await page.goto(`./#/ficha/${id}`);
-  await page.getByRole("tab", { name: "Posologia" }).click();
+  await page.getByTestId("posologia-completa").locator("summary").click();
 };
 
 test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async ({ page }) => {
@@ -27,30 +27,35 @@ test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async 
   expect(erros).toEqual([]);
 });
 
-test("v2: pesquisa e abre monografia com separadores e estado de validação", async ({ page }) => {
+test("v2: pesquisa e abre monografia com secções e estado de validação", async ({ page }) => {
   await abrir(page);
   await page.fill("#pesquisa", "Risidon");
   await page.press("#pesquisa", "Escape"); // fecha as sugestões
   await page.locator('main a[data-id="metformina"]').click();
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await expect(page.getByTestId("estado-validacao")).toContainText("validada pelo RG");
-  const tabs = await page.getByRole("tab").allTextContents();
-  expect(tabs.slice(0, 5)).toEqual(["Posologia", "Indicações", "Reações adversas", "Contraindicações e precauções", "Interações"]);
-  // navegação por teclado entre separadores
-  await page.getByRole("tab", { name: "Posologia" }).focus();
-  await page.keyboard.press("ArrowRight");
-  await expect(page.getByRole("tab", { name: "Indicações", exact: true })).toHaveAttribute("aria-selected", "true");
+  // Ordem de consulta: Posologia primeiro, depois Indicações, Interações, Contraindicações, Reações adversas, Precauções.
+  const titulos = await page.locator("article h3").allTextContents();
+  expect(titulos.slice(0, 6).map((t) => t.replace(/^\W+\s/u, ""))).toEqual(["Posologia", "Indicações", "Interações clinicamente relevantes", "Contraindicações", "Reações adversas", "Precauções"]);
+  // secções secundárias recolhidas, abrem com o teclado
+  const ea = page.locator('details[data-secao="ea"]');
+  await expect(ea).not.toHaveAttribute("open", "");
+  await ea.locator("summary").focus();
+  await page.keyboard.press("Enter");
+  await expect(ea).toHaveAttribute("open", "");
 });
 
 test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
   await abrir(page, { rota: "#/ficha/clemastina" });
-  await page.getByRole("tab", { name: "Gravidez e aleitamento" }).click();
-  await expect(page.getByRole("tabpanel").locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
+  const sec = page.locator('details[data-secao="pop"]');
+  await sec.locator("summary").click();
+  await expect(sec.locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
 });
 
 test("v2: ficha mostra o código ATC com fonte, data e estado não validado", async ({ page }) => {
   await abrir(page);
   await page.goto("./#/ficha/paracetamol");
+  await page.locator('details[data-secao="fonte"] summary').click();
   const atc = page.getByTestId("atc");
   await expect(atc).toContainText("N02BE01");
   await expect(atc).toContainText("OMS");
@@ -120,21 +125,27 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await expect(page.getByTestId("nota-ir")).toHaveCount(0);
 });
 
-test("v2: a ficha abre na posologia, com faixa de resumo para prescrição", async ({ page }) => {
+test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rápida", async ({ page }) => {
   await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
   await page.goto("./#/ficha/gentamicina");
-  await expect(page.getByRole("tab").first()).toHaveText("Posologia");
-  await expect(page.getByRole("tab", { name: "Posologia" })).toHaveAttribute("aria-selected", "true");
-  const resumo = page.getByTestId("resumo-prescricao");
-  await expect(resumo).toContainText("IV");
-  await expect(resumo).toContainText("3–6 mg/kg/dia IV ou IM");
-  await expect(resumo).toContainText("+1 indicação");
-  await expect(resumo.getByRole("button")).toContainText("Ajuste renal");
-  await expect(resumo.getByRole("button")).toContainText("48/48 h");
-  await page.goto("./#/ficha/amoxicilina");
-  await page.getByRole("tab", { name: "Indicações", exact: true }).click();
-  await page.getByTestId("resumo-prescricao").getByRole("button").click();
-  await expect(page.getByRole("tab", { name: "Posologia" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator("article h3").first()).toContainText("Posologia");
+  const cartoes = page.getByTestId("cartoes-posologia");
+  await expect(cartoes).toBeInViewport();
+  await expect(page.getByTestId("cartao-adultos")).toContainText("IV");
+  await expect(page.getByTestId("cartao-adultos")).toContainText("3–6 mg/kg/dia IV ou IM");
+  await expect(page.getByTestId("cartao-ir")).toContainText("48/48 h");
+  await expect(page.getByTestId("cartao-ir")).toContainText("Escalão do doente");
+  // tabelas completas e calculadora continuam disponíveis
+  await page.getByTestId("posologia-completa").locator("summary").click();
+  await expect(page.locator("[data-ativo]")).toBeVisible();
+  // ficha sem texto num campo mostra o aviso obrigatório no cartão, sem inventar valores
+});
+
+test("v2: cartões da posologia sem texto na ficha mostram o aviso obrigatório", async ({ page }) => {
+  await semVias(page);
+  await abrir(page, { rota: "#/ficha/metoclopramida" });
+  await expect(page.getByTestId("cartao-adultos")).toContainText("10 mg PO até 3 vezes/dia.");
+  await expect(page.getByTestId("cartao-ir").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
 });
 
 test("v2: sem escalão correspondente não afirma que não há ajuste", async ({ page }) => {
@@ -261,9 +272,8 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.getByRole("link", { name: "Editar" }).click();
   await page.fill('textarea[name="ind"]', "Indicação de teste.");
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
-  await page.getByRole("tab", { name: "Indicações", exact: true }).click();
-  await expect(page.getByRole("tabpanel")).toContainText("Indicação de teste.");
-  await page.getByRole("tab", { name: "Fonte" }).click();
+  await expect(page.locator('details[data-secao="ind"]')).toContainText("Indicação de teste.");
+  await page.locator('details[data-secao="fonte"] summary').click();
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("indicações");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Criada");
