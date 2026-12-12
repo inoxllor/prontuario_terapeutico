@@ -363,7 +363,7 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
   const erros = await abrir(page);
   const aviso = page.getByTestId("aviso-clinico");
   await expect(aviso).toBeVisible();
-  await expect(aviso).toContainText(/\d+ de 459 fichas validadas pelo revisor/);
+  await expect(aviso).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas validadas pelo revisor`));
   await expect(page.locator('a[data-id] [data-estado="validada"]').first()).toBeVisible();
   await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_FICHAS);
   if (isMobile) {
