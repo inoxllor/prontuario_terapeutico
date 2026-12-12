@@ -106,9 +106,9 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   );
 }
 
-function Cartao({ titulo, valor, nota, tom = "bg-bg", teste }: { titulo: string; valor?: ReactNode; nota?: ReactNode; tom?: string; teste?: string }) {
+function Cartao({ titulo, valor, nota, tom = "bg-bg", teste, extra = "" }: { titulo: string; valor?: ReactNode; nota?: ReactNode; tom?: string; teste?: string; extra?: string }) {
   return (
-    <div className={`rounded-xl border border-line ${tom} px-4 py-3`} data-testid={teste}>
+    <div className={`rounded-xl border border-line ${tom} px-4 py-3 ${extra}`} data-testid={teste}>
       <p className="text-xs font-bold uppercase tracking-wide text-mut">{titulo}</p>
       {valor ? <p className={`leading-snug mt-1 ${typeof valor === "string" && valor.length > 90 ? "text-base font-semibold" : "text-lg md:text-xl font-bold"}`}>{valor}</p> : <p className="italic text-mut mt-1" data-vazio="true">{NAO_DISPONIVEL}</p>}
       {nota && <p className="text-sm text-mut mt-1">{nota}</p>}
@@ -135,13 +135,16 @@ export function CartoesPosologia({ ficha: d, estado }: { ficha: FichaV1; estado:
   const titulo = (base: string, l?: LinhaPosologia) => (l?.rotulo ? `${base} · ${l.rotulo}` : base);
   return (
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="cartoes-posologia">
-      <Cartao teste="cartao-adultos" titulo={titulo("Adultos", adultos[0])} valor={adultos[0]?.texto}
-        nota={<>{vias.vias.length > 0 && <span className="mr-2">{vias.vias.join(" · ")}{vias.deduzidas ? " (vias não validadas)" : ""}</span>}{adultos.length > 2 ? mais(adultos.length - 2, "indicação", "indicações") : null}</>} />
-      {adultos[1]
-        ? <Cartao titulo={titulo("Adultos", adultos[1])} valor={adultos[1].texto} />
-        : <Cartao titulo="Apresentação" valor={d.apres?.trim()} />}
+      {/* Posologia habitual do adulto em destaque (pedido do RG, 12-12-2026). */}
+      <div className="rounded-xl border-2 border-acc bg-bg px-4 py-3 lg:col-span-2" data-testid="cartao-adultos">
+        <p className="text-xs font-bold uppercase tracking-wide text-acc">{titulo("Adultos", adultos[0])}</p>
+        {adultos[0] ? <p className={`leading-snug mt-1 font-bold ${adultos[0].texto.length > 90 ? "text-lg" : "text-xl md:text-2xl"}`}>{adultos[0].texto}</p>
+          : <p className="italic text-mut mt-1" data-vazio="true">{NAO_DISPONIVEL}</p>}
+        {adultos[1] && <p className="mt-2"><span className="text-mut text-sm">{adultos[1].rotulo ? `${adultos[1].rotulo}: ` : ""}</span><b>{adultos[1].texto}</b></p>}
+        <p className="text-sm text-mut mt-1">{vias.vias.length > 0 && <span className="mr-2">{vias.vias.join(" · ")}{vias.deduzidas ? " (vias não validadas)" : ""}</span>}{mais(adultos.length - 2, "indicação", "indicações")}</p>
+      </div>
       <Cartao titulo={titulo("Pediatria", ped[0])} valor={ped[0]?.texto} nota={mais(ped.length - 1, "linha", "linhas")} />
-      <Cartao teste="cartao-ir" tom="bg-g1" titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
+      <Cartao teste="cartao-ir" tom="bg-line/60" titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
         valor={ir ? (irLinha ? irLinha.texto : ir) : undefined}
         nota={ir && (hit ? <>Escalão do doente{irLinha?.rotulo ? `: ${irLinha.rotulo}` : ""} (da calculadora)</>
           : estado.r && lista.some((e) => e.min !== null)
