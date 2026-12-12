@@ -852,6 +852,36 @@
 "revisor": "RG"
 },
 {
+"id": "rifaximina",
+"dci": "Rifaximina",
+"grupo": 1,
+"cod": "1.1.11",
+"marcas": "(confirmar no Infomed)",
+"apres": "comprimidos 200 mg (confirmar apresentações em Portugal)",
+"ind": "Enterocolite bacteriana resistente ao tratamento sintomático em doentes de risco (comorbilidade, imunodepressão, idade avançada); colite pseudomembranosa resistente à vancomicina; diverticulite aguda; profilaxia pré e pós-operatória em cirurgia gastrointestinal; adjuvante na hiperamoniemia. (Prevenção da encefalopatia hepática com rifaximina 550 mg: outra formulação, confirmar no RCM português.)",
+"ea": "Tonturas, cefaleia; náuseas, dor abdominal, flatulência, obstipação ou diarreia; raramente hipersensibilidade, anafilaxia, trombocitopenia, colite por C. difficile.",
+"ci": "Hipersensibilidade à rifaximina ou a outras rifamicinas; obstrução intestinal; lesões ulcerativas intestinais graves; diarreia complicada com febre ou sangue nas fezes.",
+"prec": "Não usar >7 dias. Não eficaz em infeções intestinais por patógenos invasivos (Campylobacter, Salmonella, Shigella) nem em infeções sistémicas. C. difficile. Pode corar a urina de vermelho. Precaução na IR.",
+"intx": "Absorção mínima; sem inibição relevante dos CYP in vitro. Sem experiência com outras rifamicinas em infeção sistémica. Varfarina: casos de ↑ e de ↓ do INR (vigiar). Doentes com IH grave: maior exposição sistémica, precaução com substratos da gp-P.",
+"int": [
+[
+"varfarina",
+"INR alterado (↑ ou ↓): vigiar",
+2
+]
+],
+"pos": "Adultos: 200 mg PO 6/6 h até remissão; casos complicados: até 400 mg 8/8 h. Não ultrapassar 7 dias.",
+"ir": "Sem ajuste previsto; precaução na IR.",
+"ih": "Sem ajuste.",
+"ped": "<12 anos: segurança e eficácia não estabelecidas.",
+"gr": "Dados limitados; preferível evitar.",
+"al": "Desconhece-se se passa para o leite; decidir entre suspender a amamentação ou o tratamento.",
+"tags": "rifamicina",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/62250/FT_62250.html",
+"fonte": "Ficha técnica Spiraxin 200 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 62250), de 06-11-2026, consultada em 12-12-2026. Confirmar no RCM português."
+},
+{
 "id": "metronidazol",
 "dci": "Metronidazol",
 "grupo": 1,
@@ -1103,6 +1133,141 @@
 "vias": "PO",
 "validada": "2026-12-12",
 "revisor": "RG"
+},
+{
+"id": "cefotaxima",
+"dci": "Cefotaxima",
+"grupo": 1,
+"cod": "1.1.2.3",
+"marcas": "Genéricos (confirmar no Infomed)",
+"apres": "pó para solução injetável 1 g e 2 g (IV/IM) (confirmar apresentações em Portugal)",
+"ind": "Infeções graves por bactérias sensíveis, ou antes da identificação do agente: respiratórias, ORL, renais e urinárias, pele e tecidos moles, osso e articulações (osteomielite, artrite séptica), ginecológicas (incl. gonorreia), abdominais (incl. peritonite), meningite bacteriana, doença de Lyme (estádios II e III), sépsis, endocardite. Profilaxia perioperatória em doentes de maior risco.",
+"ea": "Diarreia, anorexia, náuseas, vómitos, colite pseudomembranosa; reações no local de injeção (flebite, dor); exantema, prurido, urticária; eosinofilia, granulocitopenia, trombocitopenia, raramente agranulocitose e anemia hemolítica; ↑ transaminases e bilirrubina; convulsões e encefalopatia (doses altas, IR); anafilaxia; arritmia com injeção rápida por cateter venoso central; reação de Jarisch-Herxheimer (borreliose).",
+"ci": "Hipersensibilidade à cefotaxima ou aos excipientes; antecedentes de hipersensibilidade imediata ou grave a cefalosporinas; reação anafilática a penicilinas ou outros betalactâmicos. Formulação com lidocaína (IM): não usar em crianças <30 meses.",
+"prec": "Alergia a penicilinas/betalactâmicos (reação cruzada) e outras alergias (asma, rinoconjuntivite): precaução. Suspender se colite por C. difficile. Injeção IV lenta (3–5 min): arritmias potencialmente fatais com injeção rápida por cateter venoso central. Vigiar hemograma em tratamentos >7–10 dias. Encefalopatia/convulsões com doses altas, sobretudo na IR. Ajustar a dose na IR grave. Vigiar a função renal com aminoglicosídeos ou diuréticos potentes.",
+"intx": "Bacteriostáticos (tetraciclinas, eritromicina, cloranfenicol, sulfonamidas): antagonismo in vitro, evitar associar. Aminoglicosídeos: sinergismo, mas ↑ nefrotoxicidade (vigiar função renal). Diuréticos potentes (furosemida), polimixina B, colistina: ↑ nefrotoxicidade. Probenecida: duplica a exposição à cefotaxima (ajustar na IR).",
+"int": [
+[
+"aminoglicosideo",
+"↑ nefrotoxicidade (vigiar função renal)",
+2
+],
+[
+"diuretico-ansa",
+"↑ nefrotoxicidade",
+1
+],
+[
+"probenecida",
+"↑ exposição à cefotaxima",
+1
+]
+],
+"pos": "Infeção por agente sensível: 1 g IV/IM 12/12 h (2 g/dia).\nInfeção polimicrobiana ou sensibilidade intermédia: 2 g 12/12 h (4 g/dia).\nInfeção grave ou com risco de vida: 2–3 g 8/8 h a 4/4 h (6–12 g/dia; máx. 12 g/dia).\nGonorreia: 0,5 g IM dose única.\nProfilaxia perioperatória: 1–2 g 30–60 min antes da cirurgia.\nDoença de Lyme: 6 g/dia (2 g 8/8 h), 14–21 dias.",
+"ir": "ClCr ≥10: sem ajuste; <10: após dose inicial normal, metade da dose de manutenção, mesmo intervalo. Hemodiálise e diálise peritoneal: 1–2 g/dia; nos dias de hemodiálise, dar após a sessão.",
+"ih": "Sem recomendações específicas no RCM.",
+"ped": "<12 anos: 50–100 mg/kg/dia (até 150 mg/kg/dia) em doses repartidas 12/12 h a 6/6 h; risco de vida: até 200 mg/kg/dia. Prematuros: máx. 50 mg/kg/dia. ≥12 anos: como adultos.",
+"gr": "Atravessa a placenta; usar só se o benefício superar o risco.",
+"al": "Passa para o leite (risco de diarreia, candidíase e sensibilização no lactente): decidir entre suspender a amamentação ou o tratamento.",
+"tags": "cefalosporina, betalactamico",
+"vias": "IV, IM",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/57720/FT_57720.html",
+"fonte": "Ficha técnica Cefotaxima Normon 1 g polvo y disolvente para solución inyectable (AEMPS/CIMA, Espanha, nreg 57720), de 14-07-2025, consultada em 12-12-2026. Confirmar no RCM português."
+},
+{
+"id": "aztreonam",
+"dci": "Aztreonam",
+"grupo": 1,
+"cod": "1.1.3",
+"marcas": "Azactam (confirmar no Infomed)",
+"apres": "pó para solução injetável 1 g (IV/IM) (confirmar apresentações em Portugal)",
+"ind": "Infeções por Gram-negativos sensíveis: urinárias (complicadas e não complicadas, incl. pielonefrite), respiratórias baixas (incl. pneumonia; exacerbações na fibrose quística), pele e tecidos moles (incl. feridas, úlceras, queimaduras), osso e articulações, intra-abdominais (incl. peritonite), ginecológicas, gonorreia não complicada, septicemia. Sem atividade contra Gram-positivos nem anaeróbios: associar se suspeita de infeção mista.",
+"ea": "Reações no local de injeção (flebite, dor), exantema, diarreia, náuseas, vómitos; raramente pancitopenia, trombocitopenia, neutropenia, ↑ TP/aPTT, ↑ transaminases, colite por C. difficile, anafilaxia, necrólise epidérmica tóxica.",
+"ci": "Hipersensibilidade ao aztreonam ou aos excipientes.",
+"prec": "Antecedentes de hipersensibilidade imediata a penicilinas, cefalosporinas ou carbapenemos: usar só se o benefício justificar (reatividade cruzada pouco provável, mas há sensibilização de novo). IR e IH: vigilância clínica e ajuste de dose. C. difficile. Anticoagulantes orais: vigiar INR (↑ TP).",
+"intx": "Anticoagulantes orais: vigiar coagulação, pode ser preciso ajustar a dose. Cefoxitina e imipenem: antagonismo (indução de betalactamases) em Enterobacter e Pseudomonas. Probenecida, furosemida: aumento sem relevância clínica.",
+"int": [
+[
+"varfarina",
+"↑ TP/INR: vigiar",
+2
+]
+],
+"pos": "ITU: 0,5–1 g IV/IM 8/8 h ou 12/12 h.\nInfeção sistémica moderada: 1–2 g 8/8 h ou 12/12 h.\nInfeção grave ou com risco de vida: 2 g 6/6 h ou 8/8 h (máx. 8 g/dia).\nGonorreia aguda ou cistite não complicada: 1 g IM dose única.",
+"ir": "ClCr >30: sem ajuste; 10–30: dose inicial normal e depois metade da dose de manutenção; <10 (incl. hemodiálise): dose inicial normal e depois 1/4 da dose inicial 6/6, 8/8 ou 12/12 h; em infeção grave, mais 1/8 da dose inicial após cada hemodiálise.",
+"ih": "Cirrose (sobretudo alcoólica), em tratamento prolongado: reduzir a dose 20–25%.",
+"ped": ">1 semana: 30 mg/kg 6/6 h a 8/8 h; ≥2 anos com infeção grave e P. aeruginosa: 50 mg/kg 6/6 h a 8/8 h (sem exceder a dose máxima do adulto).",
+"gr": "Atravessa a placenta; usar só se o benefício justificar o risco.",
+"al": "Excretado no leite (<1% do nível sérico materno): considerar interromper temporariamente a amamentação durante o tratamento.",
+"tags": "betalactamico",
+"vias": "IV, IM",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/57781/FT_57781.html",
+"fonte": "Ficha técnica Azactam 1 g polvo para solución inyectable (AEMPS/CIMA, Espanha, nreg 57781), de 31-07-2025, consultada em 12-12-2026. Confirmar no RCM português."
+},
+{
+"id": "eritromicina",
+"dci": "Eritromicina",
+"grupo": 1,
+"cod": "1.1.8",
+"marcas": "(confirmar no Infomed)",
+"apres": "comprimidos 500 mg (confirmar apresentações em Portugal)",
+"ind": "Faringoamigdalite por S. pyogenes e infeções da pele e tecidos moles ligeiras a moderadas (S. pyogenes, estreptococos C e G, S. aureus sensível à meticilina), só quando não é possível usar betalactâmicos; pneumonia da comunidade ligeira; eritrasma; enterocolite grave por Campylobacter jejuni; tosse convulsa e profilaxia pós-exposição; difteria (adjuvante da antitoxina) e profilaxia pós-exposição; uretrite, cervicite ou proctite não gonocócica; linfogranuloma venéreo; profilaxia secundária da febre reumática em alérgicos à penicilina.",
+"ea": "Anorexia, náuseas, vómitos, dor abdominal, diarreia; ↑ enzimas hepáticas, hepatite, colestase, icterícia; QT longo e torsades de pointes; perda auditiva transitória (doses altas, IR), acufenos; alucinações, confusão, convulsões (raras); exantema, urticária, prurido; colite por C. difficile; pancreatite.",
+"ci": "Hipersensibilidade à eritromicina ou a outros macrólidos (azitromicina, claritromicina); toma de astemizol, terfenadina, cisaprida, pimozida, ergotamina ou di-hidroergotamina; sinvastatina ou lovastatina (miopatia/rabdomiólise); antecedentes de QT longo (congénito ou adquirido) ou arritmia ventricular (incl. torsades); hipocaliemia ou hipomagnesiemia.",
+"prec": "QT longo: precaução com outros fármacos que prolongam o QT (antiarrítmicos IA e III), doença coronária, IC grave, bradicardia ou alterações de condução. IH grave (acumulação; hepatotoxicidade). Miastenia gravis (agravamento). C. difficile. Estenose hipertrófica do piloro em lactentes expostos.",
+"intx": "Inibidor moderado do CYP3A4 e da gp-P: ↑ níveis de midazolam, triazolam, ergotamínicos, carbamazepina, valproato, fenitoína, ciclosporina, tacrolimus, azóis, rifabutina, acenocumarol (↑ INR), digoxina, teofilina, alfentanilo, metilprednisolona, cilostazol, sildenafil, quinidina: vigiar e ajustar. Contraindicado com sinvastatina/lovastatina, cisaprida, pimozida, ergotamina. Indutores do CYP3A4 (rifampicina, carbamazepina, fenitoína, hipericão): ↓ eficácia da eritromicina. Fármacos que prolongam o QT: evitar.",
+"int": [
+[
+"sinvastatina",
+"miopatia/rabdomiólise: contraindicado",
+3
+],
+[
+"lovastatina",
+"miopatia/rabdomiólise: contraindicado",
+3
+],
+[
+"ergotamina",
+"ergotismo: contraindicado",
+3
+],
+[
+"pimozida",
+"QT longo: contraindicado",
+3
+],
+[
+"qt",
+"prolongamento do QT aditivo",
+3
+],
+[
+"varfarina",
+"↑ INR",
+2
+],
+[
+"digoxina",
+"↑ digoxinemia",
+2
+],
+[
+"indutor-forte",
+"↓ níveis de eritromicina",
+2
+]
+],
+"pos": "Adultos: 1–2 g/dia PO em 3–4 tomas; infeção grave: até 4 g/dia.\nDuração: faringoamigdalite 10 dias; pneumonia ligeira e pele/tecidos moles 7 dias; Campylobacter 5 dias; tosse convulsa 14 dias; difteria 10 dias; uretrite/cervicite não gonocócica 7 dias; linfogranuloma venéreo 21 dias; eritrasma 14 dias.",
+"ir": "Sem ajuste na IR ligeira a moderada; IR grave (TFG ≤10): 50% da dose habitual, mesmo intervalo.",
+"ih": "IH grave: acumulação possível; usar com precaução.",
+"ped": ">8 anos: como adultos. 2–8 anos: 30 mg/kg/dia em 3–4 tomas (infeção grave: 50 mg/kg/dia); preferir suspensão oral.",
+"gr": "Resultados contraditórios; alguns estudos associam a malformações cardíacas no 1.º trimestre e a estenose do piloro (exposição nas 10 semanas antes do parto): usar só se estritamente necessária.",
+"al": "Excretada e concentrada no leite; casos de estenose do piloro no lactente: decidir entre suspender a amamentação ou o tratamento.",
+"tags": "macrolido, qt, inibidor-cyp3a4",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/39690/FT_39690.html",
+"fonte": "Ficha técnica Eritromicina Normon 500 mg comprimidos recubiertos (AEMPS/CIMA, Espanha, nreg 39690), de 16-05-2023, consultada em 12-12-2026. Confirmar no RCM português."
 },
 {
 "id": "itraconazol",

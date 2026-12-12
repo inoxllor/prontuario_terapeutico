@@ -602,6 +602,81 @@
   "revisor": "RG"
  },
  {
+  "id": "colquicina",
+  "dci": "Colquicina",
+  "grupo": 9,
+  "cod": "9.3",
+  "marcas": "Confirmar no Infomed",
+  "apres": "comprimidos 0,5 mg e 1 mg (confirmar apresentações em Portugal)",
+  "ind": "Adultos: tratamento da crise aguda de gota; prevenção das crises de gota durante o tratamento hipouricemiante.",
+  "ea": "Dor abdominal, náuseas, vómitos e diarreia (frequentes; sinais de toxicidade); depressão medular com agranulocitose e anemia aplásica; neurite periférica, neuropatia; hepatotoxicidade; alopecia, exantema; miopatia e rabdomiólise; amenorreia, dismenorreia, oligospermia, azoospermia.",
+  "ci": "Hipersensibilidade à colquicina ou aos excipientes; discrasia sanguínea; mulheres com possibilidade de engravidar sem contraceção eficaz; insuficiência renal grave; insuficiência hepática grave.",
+  "prec": "Margem terapêutica estreita: não exceder a dose; suspender se náuseas, vómitos, dor abdominal ou diarreia. Suspender de imediato e fazer hemograma se febre, estomatite, odinofagia ou hemorragia persistente (depressão medular grave, anemia aplásica com mortalidade elevada); hemogramas regulares. Precaução na IH ou IR, doença cardiovascular, doença gastrointestinal, idosos e doentes debilitados, hemograma anormal. Malabsorção reversível de vitamina B12.",
+  "intx": "Substrato do CYP3A4 e da glicoproteína-P: inibidores aumentam a colquicina, com casos de toxicidade fatal (claritromicina, eritromicina, ciclosporina, cetoconazol, itraconazol, voriconazol, inibidores da protease do VIH, verapamilo, diltiazem); com inibidor moderado/potente do CYP3A4 ou da gp-P reduzir a dose máxima e vigiar; evitar na IR ou IH. Azitromicina: ↑ colquicina (vigiar). Cimetidina e tolbutamida podem ↑ concentrações. Sumo de toranja: não tomar junto. Estatinas, fibratos, ciclosporina, digoxina: ↑ risco de miopatia e rabdomiólise.",
+  "int": [
+   [
+    "cyp3a4-forte",
+    "↑ colquicina: toxicidade grave/fatal; reduzir dose, evitar na IR/IH",
+    3
+   ],
+   [
+    "claritromicina",
+    "↑ colquicina: toxicidade grave/fatal",
+    3
+   ],
+   [
+    "eritromicina",
+    "↑ colquicina: toxicidade grave/fatal",
+    3
+   ],
+   [
+    "ciclosporina",
+    "↑ colquicina e risco de miopatia/rabdomiólise",
+    3
+   ],
+   [
+    "verapamilo",
+    "↑ colquicina (inibidor gp-P/CYP3A4)",
+    2
+   ],
+   [
+    "diltiazem",
+    "↑ colquicina",
+    2
+   ],
+   [
+    "azitromicina",
+    "↑ concentração de colquicina (vigiar)",
+    2
+   ],
+   [
+    "estatina",
+    "↑ risco de miopatia e rabdomiólise",
+    2
+   ],
+   [
+    "fibrato",
+    "↑ risco de miopatia e rabdomiólise",
+    2
+   ],
+   [
+    "digoxina",
+    "↑ risco de miopatia e rabdomiólise",
+    1
+   ]
+  ],
+  "pos": "Crise aguda de gota: 0,5 mg PO 2–3×/dia, eventualmente precedido de 1 mg; suspender se sintomas digestivos, sem melhoria em 2–3 dias ou resolução; máx. 6 mg por curso; novo curso só após 3 dias (72 h).\nPrevenção das crises: 0,5–1 mg/dia, à noite.",
+  "ir": "IR ligeira a moderada: 0,5 mg/dia com vigilância apertada; IR grave: contraindicada.",
+  "ih": "0,5 mg/dia com vigilância apertada; IH grave: contraindicada.",
+  "ped": "Indicada apenas em adultos.",
+  "gr": "Teratogénica no animal: não usar na gravidez; contraceção eficaz em mulheres com possibilidade de engravidar.",
+  "al": "Excretada de forma considerável no leite: não usar durante a amamentação.",
+  "tags": "antigotoso",
+  "vias": "PO",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/90154/FT_90154.html",
+  "fonte": "Ficha técnica Colchicina Indoco (AEMPS/CIMA, Espanha, nreg 90154), de 18-02-2025, consultada em 12-12-2026. Confirmar no RCM português."
+ },
+ {
   "id": "acido-alendronico",
   "dci": "Ácido alendrónico",
   "grupo": 9,

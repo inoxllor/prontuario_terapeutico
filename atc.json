@@ -624,6 +624,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "aztreonam": {
+   "codigos": [
+    "J01DF01"
+   ],
+   "nomes": [
+    "aztreonam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "azul-de-metileno": {
    "codigos": [
     "V03AB17"
@@ -1109,6 +1119,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "cefotaxima": {
+   "codigos": [
+    "J01DD01"
+   ],
+   "nomes": [
+    "cefotaxime"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "ceftazidima": {
    "codigos": [
     "J01DD02"
@@ -1536,6 +1556,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "colquicina": {
+   "codigos": [
+    "M04AC01"
+   ],
+   "nomes": [
+    "colchicine"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "complexo-protrombinico": {
    "codigos": [
     "B02BD01"
@@ -1584,6 +1614,16 @@
     }
    ],
    "concordaEma": true
+  },
+  "dalteparina": {
+   "codigos": [
+    "B01AB04"
+   ],
+   "nomes": [
+    "dalteparin"
+   ],
+   "ema": [],
+   "concordaEma": null
   },
   "dantroleno": {
    "codigos": [
@@ -2107,6 +2147,16 @@
     }
    ],
    "concordaEma": true
+  },
+  "eritromicina": {
+   "codigos": [
+    "J01FA01"
+   ],
+   "nomes": [
+    "erythromycin"
+   ],
+   "ema": [],
+   "concordaEma": null
   },
   "ertapenem": {
    "codigos": [
@@ -2639,6 +2689,16 @@
    ],
    "nomes": [
     "gentamicin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "glibenclamida": {
+   "codigos": [
+    "A10BB01"
+   ],
+   "nomes": [
+    "glibenclamide"
    ],
    "ema": [],
    "concordaEma": null
@@ -4139,6 +4199,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "nadroparina": {
+   "codigos": [
+    "B01AB06"
+   ],
+   "nomes": [
+    "nadroparin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "naloxona": {
    "codigos": [
     "V03AB15"
@@ -4917,6 +4987,16 @@
    ],
    "nomes": [
     "rifampicin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "rifaximina": {
+   "codigos": [
+    "A07AA11"
+   ],
+   "nomes": [
+    "rifaximin"
    ],
    "ema": [],
    "concordaEma": null
@@ -5730,6 +5810,16 @@
    ],
    "nomes": [
     "thiocolchicoside"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "tirofibano": {
+   "codigos": [
+    "B01AC17"
+   ],
+   "nomes": [
+    "tirofiban"
    ],
    "ema": [],
    "concordaEma": null

@@ -395,6 +395,76 @@
   "revisor": "RG"
  },
  {
+  "id": "dalteparina",
+  "dci": "Dalteparina sódica",
+  "grupo": 4,
+  "cod": "4.3.1.1",
+  "marcas": "Fragmin (confirmar no Infomed)",
+  "apres": "seringas pré-cheias 2500, 5000, 7500, 10 000, 12 500, 15 000 e 18 000 UI anti-Xa (confirmar apresentações em Portugal)",
+  "ind": "Tratamento da TVP com ou sem embolia pulmonar; prevenção da coagulação no circuito extracorporal em hemodiálise e hemofiltração (IR crónica); profilaxia do TEV em cirurgia; profilaxia do TEV em doentes não cirúrgicos imobilizados de risco moderado ou elevado; angina instável e enfarte sem onda Q; prevenção secundária do TEV em doentes oncológicos com TVP e/ou EP.",
+  "ea": "Hemorragia (por vezes fatal), hematoma e dor no local de injeção, trombocitopenia não imune reversível (tipo 1), hipercaliemia, ↑ transitório das transaminases (frequentes); raros: necrose cutânea, alopecia transitória; frequência não conhecida: trombocitopenia imune induzida pela heparina (tipo 2), reações anafiláticas, hemorragia intracraniana e retroperitoneal, hematoma espinal ou epidural, exantema.",
+  "ci": "Hipersensibilidade à dalteparina, a outras HBPM, a heparinas ou a produtos derivados do porco; antecedentes confirmados ou suspeitos de trombocitopenia imune induzida pela heparina; hemorragia ativa clinicamente significativa (úlcera ou hemorragia gastrointestinal, hemorragia cerebral); alterações graves da coagulação; endocardite séptica aguda ou subaguda; traumatismo ou cirurgia recente do SNC, olhos ou ouvidos; doses altas (tratamento de TVP, EP ou doença coronária instável) em doentes que vão ter anestesia epidural ou outros procedimentos com punção espinal.",
+  "prec": "As HBPM não são intermutáveis: respeitar a posologia de cada uma. Não administrar por via IM. Precaução na trombocitopenia, alterações da função plaquetária, IR ou IH grave, HTA não controlada, retinopatia hipertensiva ou diabética e cirurgia recente (doses altas). Anestesia neuraxial: risco de hematoma espinal ou epidural. Vigiar plaquetas (TIH).",
+  "intx": "Trombolíticos, outros anticoagulantes, antiagregantes, AAS, AINE, antagonistas da vitamina K e dextrano: potenciam o efeito anticoagulante (na angina instável/enfarte sem onda Q mantém-se AAS em dose baixa). AINE ou AAS em dose alta na IR: precaução especial (↓ fluxo e excreção renal). Andexanet alfa: pode reduzir a eficácia da dalteparina.",
+  "int": [
+   [
+    "aine",
+    "↑ efeito anticoagulante/risco hemorrágico; precaução na IR",
+    2
+   ],
+   [
+    "varfarina",
+    "↑ efeito anticoagulante",
+    2
+   ]
+  ],
+  "pos": "Tratamento TVP/EP: 200 UI/kg SC 1×/dia (máx. 18 000 UI/dia) ou 100 UI/kg SC 12/12 h, durante ≥5 dias e até INR terapêutico com antagonista da vitamina K; anti-Xa 3–4 h após a dose: 0,5–1,0 UI/mL.\nHemodiálise ≤4 h (IR crónica, sem risco hemorrágico): 5000 UI IV em bólus no início; em alternativa 30–40 UI/kg IV + 10–15 UI/kg/h.\nHemodiálise >4 h: 30–40 UI/kg IV + 10–15 UI/kg/h.\nHemodiálise com IR aguda ou risco hemorrágico alto: 5–10 UI/kg IV + 4–5 UI/kg/h (anti-Xa 0,2–0,4 UI/mL).\nProfilaxia em cirurgia geral: 2500 UI SC 2–4 h antes e depois 2500 UI 1×/dia.\nProfilaxia em cirurgia oncológica ou ortopédica: 2500 UI SC 2–4 h antes, 2500 UI 12 h depois, depois 5000 UI 1×/dia (ou 2500 UI 2×/dia).\nProfilaxia em doentes não cirúrgicos: 2500 UI SC 1×/dia (risco moderado) ou 5000 UI 1×/dia (risco elevado).\nAngina instável/enfarte sem onda Q: 120 UI/kg SC 12/12 h (máx. 10 000 UI/12 h), 6–8 dias, com AAS em dose baixa.\nTEV no doente oncológico: 200 UI/kg SC 1×/dia no 1.º mês (máx. 18 000 UI/dia); meses 2–6 cerca de 150 UI/kg 1×/dia (tabela por peso no RCM).",
+  "ir": "IR significativa (creatinina >3× o limite superior do normal), doente oncológico: ajustar a dose para anti-Xa de 1 UI/mL (0,5–1,5) 4–6 h após a injeção. Precaução na IR grave.",
+  "ih": "Precaução na IH grave.",
+  "ped": "Tratamento do TEV sintomático a partir de 1 mês: dose por idade e peso com ajuste por anti-Xa (ver RCM); concentração 2500 UI/mL; <3 anos usar forma sem álcool benzílico. Profilaxia do TEV em crianças: eficácia e segurança não estabelecidas.",
+  "gr": "Não atravessa a placenta; dados em mais de 1000 gravidezes sem malformações nem toxicidade fetal/neonatal. Pode usar-se na gravidez se clinicamente necessário.",
+  "al": "Passa para o leite (anti-Xa 2–8% dos níveis plasmáticos); efeito anticoagulante no lactente pouco provável, mas não se pode excluir risco: ponderar benefício da amamentação e do tratamento.",
+  "tags": "anticoagulante, heparina",
+  "vias": "SC, IV",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62155/FT_62155.html",
+  "fonte": "Ficha técnica Fragmin (AEMPS/CIMA, Espanha, nreg 62155), de 10-06-2026, consultada em 12-12-2026. Confirmar no RCM português."
+ },
+ {
+  "id": "nadroparina",
+  "dci": "Nadroparina cálcica",
+  "grupo": 4,
+  "cod": "4.3.1.1",
+  "marcas": "Fraxiparine, Fraxiparine Forte (confirmar no Infomed)",
+  "apres": "seringas pré-cheias 0,3; 0,4; 0,6 e 0,8 mL (9500 UI anti-Xa/mL) e formulação Forte (19 000 UI anti-Xa/mL) (confirmar apresentações em Portugal)",
+  "ind": "Profilaxia do TEV em cirurgia geral e ortopédica; profilaxia da trombose venosa em doentes não cirúrgicos imobilizados de risco moderado ou elevado; prevenção da coagulação no circuito extracorporal em hemodiálise; tratamento da TVP dos membros inferiores com ou sem embolia pulmonar (formulação normal e Forte).",
+  "ea": "Manifestações hemorrágicas em vários locais, incluindo hematoma espinal, e pequenos hematomas no local de injeção (muito frequentes); ↑ transitório das transaminases (frequente); raros: trombocitopenia (incluindo TIH), trombocitose, exantema, urticária, eritema, prurido; muito raros: eosinofilia, reações de hipersensibilidade (incluindo angioedema), reação anafilactoide, hipercaliemia reversível, priapismo, necrose cutânea no local de injeção.",
+  "ci": "Hipersensibilidade à nadroparina ou aos excipientes; antecedentes de trombocitopenia induzida pela nadroparina; anestesia espinal ou epidural (tratamento) e anestesia regional em cirurgia programada; hemorragia ativa ou ↑ risco hemorrágico por alteração da hemostase (exceto CID não induzida por heparina); lesões orgânicas suscetíveis de sangrar (ex. úlcera péptica ativa); AVC hemorrágico; endocardite bacteriana aguda; IR grave (ClCr <30 mL/min) em doses de tratamento.",
+  "prec": "As HBPM não são intermutáveis; atenção à formulação (normal ou Forte). Não administrar por via IM. Avaliar a função renal antes de iniciar. Contagem de plaquetas durante o tratamento (TIH). Cuidados com o momento da injeção em relação à anestesia espinal/epidural ou punção lombar. Risco de hipercaliemia em doentes de risco.",
+  "intx": "Não recomendado com AAS (ou outros salicilatos), AINE ou antiagregantes (↑ risco hemorrágico). Precaução com anticoagulantes orais, corticosteroides sistémicos e dextranos. Ao iniciar anticoagulante oral, manter a nadroparina até INR estável no alvo.",
+  "int": [
+   [
+    "aine",
+    "↑ risco hemorrágico (associação não recomendada)",
+    2
+   ],
+   [
+    "varfarina",
+    "↑ risco hemorrágico; manter nadroparina até INR estável",
+    2
+   ]
+  ],
+  "pos": "Profilaxia em cirurgia geral: 0,3 mL (2850 UI) SC 1×/dia, 1.ª dose 2–4 h antes, durante ≥7 dias.\nProfilaxia em cirurgia ortopédica: 38 UI/kg SC 12 h antes e 12 h depois e 1×/dia até ao 3.º dia (<70 kg 0,3 mL; >70 kg 0,4 mL); a partir do 4.º dia +50% (<70 kg 0,4 mL; >70 kg 0,6 mL); ≥10 dias.\nProfilaxia em doentes não cirúrgicos: risco moderado 0,3 mL SC 1×/dia; risco alto 0,4 mL (51–70 kg) ou 0,6 mL (>70 kg) 1×/dia.\nTratamento TVP (Forte): 171 UI/kg SC 1×/dia durante cerca de 10 dias: <50 kg 0,4 mL; 50–59 kg 0,5 mL; 60–69 kg 0,6 mL; 70–79 kg 0,7 mL; 80–89 kg 0,8 mL; ≥90 kg 0,9 mL (cerca de 0,1 mL/10 kg).\nHemodiálise: dose única na linha arterial no início da sessão, ajustada ao doente (tabela por peso no RCM).",
+  "ir": "ClCr ≥50: sem ajuste; 30–49: considerar reduzir 25–33% (profilaxia e tratamento); <30: profilaxia reduzir 25–33%; tratamento contraindicado.",
+  "ih": "Sem estudos na insuficiência hepática.",
+  "ped": "Não recomendado <18 anos (dados insuficientes).",
+  "gr": "Dados clínicos muito limitados; não aconselhável na gravidez, a menos que o benefício supere o risco.",
+  "al": "Informação limitada sobre a excreção no leite; não aconselhável durante a amamentação.",
+  "tags": "anticoagulante, heparina",
+  "vias": "SC, IV",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58983/FT_58983.html",
+  "fonte": "Fichas técnicas Fraxiparina (AEMPS/CIMA, Espanha, nreg 58983) e Fraxiparina Forte (nreg 63497), de 04-05-2018, consultadas em 12-12-2026. Confirmar no RCM português."
+ },
+ {
   "id": "acenocumarol",
   "dci": "Acenocumarol",
   "grupo": 4,
@@ -658,6 +728,36 @@
   "vias": "PO",
   "validada": "2026-12-12",
   "revisor": "RG"
+ },
+ {
+  "id": "tirofibano",
+  "dci": "Tirofibano",
+  "grupo": 4,
+  "cod": "4.3.1.4",
+  "marcas": "Agrastat (confirmar no Infomed)",
+  "apres": "solução para perfusão 0,05 mg/mL; concentrado 0,25 mg/mL (confirmar apresentações em Portugal)",
+  "ind": "Prevenção do enfarte do miocárdio precoce em adultos com SCA sem supradesnivelamento de ST, com último episódio de dor torácica nas 12 h anteriores e alterações do ECG e/ou elevação das enzimas cardíacas; doentes com EAM e ICP primária programada. Uso hospitalar.",
+  "ea": "Hemorragia (hemorragia oral, gengival, gastrointestinal, retroperitoneal, intracraniana, hematoma epidural espinal, hemopericárdio, hemorragia pulmonar, hematúria, no local de punção vascular e pós-operatória); descida da hemoglobina e do hematócrito; trombocitopenia aguda e/ou grave (<20 000/mm³); cefaleias, náuseas, febre, equimoses; reações alérgicas graves, incluindo anafilaxia.",
+  "ci": "Hipersensibilidade ao tirofibano ou aos excipientes; trombocitopenia em administração anterior de antagonistas GP IIb/IIIa; AVC nos 30 dias anteriores ou qualquer antecedente de AVC hemorrágico; doença intracraniana conhecida (neoplasia, malformação arteriovenosa, aneurisma); hemorragia ativa ou recente (30 dias) clinicamente relevante; HTA maligna; traumatismo importante ou cirurgia major nas 6 semanas anteriores; plaquetas <100 000/mm³ ou alteração da função plaquetária; alterações da coagulação (TP >1,3× o normal ou INR >1,5); IH grave.",
+  "prec": "Administrar com heparina não fracionada e antiagregante oral (incluindo AAS). Vigiar regularmente parâmetros clínicos e laboratoriais da hemostase. Reduzir a dose na IR grave.",
+  "intx": "Outros antiagregantes, heparina, varfarina e trombolíticos: ↑ risco hemorrágico.",
+  "int": [
+   [
+    "varfarina",
+    "↑ risco hemorrágico",
+    2
+   ]
+  ],
+  "pos": "SCA-SEST com estratégia invasiva precoce (angiografia 4–48 h após o diagnóstico): 0,4 µg/kg/min IV durante 30 min, depois 0,1 µg/kg/min, com HNF (bólus 50–60 U/kg e cerca de 1000 U/h, aPTT cerca de 2× o normal) e antiagregante oral.\nICP nas primeiras 4 h ou ICP primária no EAM: bólus 25 µg/kg IV em 3 min, depois 0,15 µg/kg/min durante 12–24 h (máx. 48 h), com HNF e antiagregante oral.",
+  "ir": "ClCr <30: reduzir a dose (carga e perfusão) em 50%.",
+  "ih": "Contraindicado na IH grave.",
+  "ped": "Segurança e eficácia não estabelecidas <18 anos.",
+  "gr": "Dados inexistentes ou limitados; não recomendado na gravidez a menos que claramente necessário.",
+  "al": "Desconhece-se se passa para o leite humano (passa no animal); não se pode excluir risco para o lactente.",
+  "tags": "antiagregante",
+  "vias": "IV",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62713/FT_62713.html",
+  "fonte": "Ficha técnica Agrastat (AEMPS/CIMA, Espanha, nreg 62713), de 04-07-2025, consultada em 12-12-2026. Confirmar no RCM português."
  },
  {
   "id": "alteplase",

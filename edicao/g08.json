@@ -1084,6 +1084,81 @@
   "revisor": "RG"
  },
  {
+  "id": "glibenclamida",
+  "dci": "Glibenclamida",
+  "grupo": 8,
+  "cod": "8.4.2",
+  "marcas": "Genéricos (confirmar no Infomed)",
+  "apres": "comprimidos 5 mg (confirmar apresentações em Portugal)",
+  "ind": "Diabetes tipo 2 no adulto quando dieta, exercício e perda de peso não bastam para o controlo glicémico.",
+  "ea": "Hipoglicemia intensa e prolongada; náuseas, vómitos, hiperacidez gástrica, dor epigástrica, anorexia, obstipação, diarreia; cefaleias, tonturas, parestesias; visão turva; aumento de peso; prurido, eritema, dermatite, exantema, fotossensibilidade; raros/muito raros: anemia hemolítica, anemia aplásica, leucopenia, trombocitopenia, crise de porfiria, SIADH reversível, icterícia colestática, hepatite, insuficiência hepática, eritema multiforme, síndrome de Stevens-Johnson, dermatite exfoliativa.",
+  "ci": "Hipersensibilidade à glibenclamida, a outras sulfonilureias ou a derivados de sulfonamida (sulfamidas, tiazidas); diabetes tipo 1; cetoacidose, pré-coma e coma diabético; insuficiência renal ou hepática grave (usar insulina); porfiria associada a outras sulfonilureias; gravidez e amamentação; tratamento com bosentano.",
+  "prec": "Risco de hipoglicemia grave e prolongada (ação longa; mais frequente do que com sulfonilureias de ação curta): só em doentes com ingestão alimentar regular; maior risco com dietas hipocalóricas, exercício prolongado, álcool, associação a outros hipoglicemiantes, idosos, desnutrição. Défice de G6PD: risco de anemia hemolítica, considerar alternativa não sulfonilureia. Contém lactose. Condução: hipo/hiperglicemia e alterações visuais.",
+  "intx": "Metabolizada sobretudo pelo CYP2C9 (e CYP3A4). Potenciam a hipoglicemia: outros antidiabéticos e insulina, metformina, salicilatos, esteroides anabolizantes, cloranfenicol, tetraciclinas, quinolonas, anticoagulantes cumarínicos, fibratos, IECA, fluoxetina, betabloqueantes, disopiramida, ciclofosfamida, sulfonamidas de ação prolongada, IMAO, probenecida, miconazol, fluconazol, claritromicina, pentoxifilina parentérica em dose alta. Reduzem o efeito: estrogénios e progestagénios, diuréticos tiazídicos, glucocorticoides, fenotiazinas (clorpromazina), adrenalina e simpaticomiméticos, ácido nicotínico em dose alta, fenitoína, barbitúricos, rifampicina, acetazolamida, diazóxido, hormonas tiroideias, laxantes (uso prolongado). Antagonistas H2, betabloqueantes, clonidina e reserpina podem potenciar ou reduzir o efeito; simpaticolíticos (betabloqueantes, clonidina) podem atenuar os sinais adrenérgicos de hipoglicemia. Álcool: efeito imprevisível. Bosentano: ↑ enzimas hepáticas (contraindicado). Ciclosporina: ↑ concentração (vigiar e ajustar). Cumarínicos: efeito potenciado ou reduzido.",
+  "int": [
+   [
+    "bosentano",
+    "↑ enzimas hepáticas (associação contraindicada)",
+    3
+   ],
+   [
+    "fluconazol",
+    "↑ efeito hipoglicemiante",
+    2
+   ],
+   [
+    "miconazol",
+    "↑ efeito hipoglicemiante",
+    2
+   ],
+   [
+    "claritromicina",
+    "↑ efeito hipoglicemiante",
+    2
+   ],
+   [
+    "ieca",
+    "↑ efeito hipoglicemiante",
+    1
+   ],
+   [
+    "betabloqueante",
+    "efeito hipoglicemiante potenciado ou reduzido; sinais de hipoglicemia atenuados",
+    2
+   ],
+   [
+    "varfarina",
+    "efeito cumarínico potenciado ou reduzido; ↑ hipoglicemia",
+    2
+   ],
+   [
+    "rifampicina",
+    "↓ efeito hipoglicemiante",
+    2
+   ],
+   [
+    "ciclosporina",
+    "↑ concentração de ciclosporina (vigiar e ajustar)",
+    2
+   ],
+   [
+    "antidiabetico-hipo",
+    "↑ risco de hipoglicemia",
+    2
+   ]
+  ],
+  "pos": "Início: 2,5–5 mg/dia PO numa toma ao pequeno-almoço; aumentar 2,5–5 mg a cada 1–2 semanas.\nManutenção: 2,5–15 mg/dia (máx. recomendado 15 mg/dia; até 20 mg só em casos excecionais); >10 mg dividir em 2 tomas (pequeno-almoço e jantar).\nIdosos: iniciar com metade da dose (1,25–2,5 mg/dia).\nSubstituição de sulfonilureia de semivida longa: pode ser preciso intervalo de alguns dias sem tratamento.",
+  "ir": "IR grave: contraindicada (usar insulina). IR é fator de risco de hipoglicemia: precaução.",
+  "ih": "IH grave: contraindicada (usar insulina).",
+  "ped": "Não recomendada (segurança e eficácia não avaliadas).",
+  "gr": "Contraindicada: mudar para insulina na gravidez ou quando se planeia engravidar.",
+  "al": "Não usar durante a amamentação: mudar para insulina ou suspender a amamentação.",
+  "tags": "antidiabetico-hipo, sulfonilureia",
+  "vias": "PO",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50337/FT_50337.html",
+  "fonte": "Ficha técnica Glucolón (AEMPS/CIMA, Espanha, nreg 50337), de 11-12-2021, consultada em 12-12-2026. Confirmar no RCM português."
+ },
+ {
   "id": "testosterona",
   "dci": "Testosterona",
   "grupo": 8,

@@ -1,7 +1,7 @@
 // Testes de interface da v2 (na raiz do site desde a tarefa 1.8). Mesmos cenários de referência da v1.
 import { test, expect } from "@playwright/test";
 
-const TOTAL_FICHAS = 459;
+import { TOTAL_FICHAS } from "../total-fichas.mjs";
 
 async function abrir(page, { renal, rota = "" } = {}) {
   const erros = [];
@@ -20,7 +20,7 @@ const abrirPosologia = async (page, id) => {
   await page.getByRole("tab", { name: "Posologia" }).click();
 };
 
-test("v2: carrega as 459 fichas sem erros e indica a origem dos dados", async ({ page }) => {
+test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async ({ page }) => {
   const erros = await abrir(page);
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "rede");
   await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
@@ -189,7 +189,7 @@ test("v2: índices por gravidez com categorias e filtro", async ({ page }) => {
   await ix.getByRole("button", { name: /Contraindicado/ }).click();
   await expect(ix.locator("section").first()).toContainText("Contraindicado");
   await page.goto("./#/indices/grupo");
-  await expect(page.getByTestId("indice-grupos")).toContainText("459 fármacos");
+  await expect(page.getByTestId("indice-grupos")).toContainText(`${TOTAL_FICHAS} fármacos`);
 });
 
 test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
@@ -220,7 +220,7 @@ test("v2: filtro por via de administração", async ({ page }) => {
   await page.selectOption('select[name="filtro-via"]', "oftálmica");
   const n = parseInt(await page.getByTestId("contagem").textContent());
   expect(n).toBeGreaterThan(0);
-  expect(n).toBeLessThan(459);
+  expect(n).toBeLessThan(TOTAL_FICHAS);
 });
 
 test("v2: favoritos e histórico", async ({ page }) => {

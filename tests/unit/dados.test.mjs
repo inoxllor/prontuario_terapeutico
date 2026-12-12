@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
+import { TOTAL_FICHAS } from "../total-fichas.mjs";
 import { validarFicha, validarConjunto, extrairPT, extrairBase } from "../../scripts/lib/dados.mjs";
 
 const html = readFileSync(new URL("../../index.html", import.meta.url), "utf8");
@@ -68,7 +69,7 @@ describe("validarConjunto", () => {
     pacotes.push({ origem: "farmacos.json", fichas: JSON.parse(readFileSync(new URL("../../farmacos.json", import.meta.url), "utf8")) });
     const r = validarConjunto(pacotes, PT);
     expect(r.erros).toEqual([]);
-    expect(r.total).toBe(459);
+    expect(r.total).toBe(TOTAL_FICHAS);
   });
 });
 

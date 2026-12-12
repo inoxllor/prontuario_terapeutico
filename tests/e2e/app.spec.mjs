@@ -2,7 +2,7 @@
 // não a correção clínica das fichas, que depende de revisão humana contra o RCM.
 import { test, expect } from "@playwright/test";
 
-const TOTAL_FICHAS = 459;
+import { TOTAL_FICHAS } from "../total-fichas.mjs";
 
 /** Abre a página, recolhe erros de consola e espera pelo carregamento dos pacotes edicao/gNN.json. */
 async function abrir(page, { renal } = {}) {
