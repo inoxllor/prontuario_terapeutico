@@ -32,11 +32,12 @@ export function NavegacaoTopo({ pagina, interacoes }: { pagina: Rota["pagina"]; 
 export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina"]; interacoes: number }) {
   const [aberto, setAberto] = useState(false);
   const raiz = useRef<HTMLElement>(null);
+  const botao = useRef<HTMLButtonElement>(null);
   useEffect(() => setAberto(false), [pagina]);
   useEffect(() => {
     if (!aberto) return;
     const fora = (e: PointerEvent) => { if (!raiz.current?.contains(e.target as Node)) setAberto(false); };
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setAberto(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key !== "Escape") return; if (raiz.current?.contains(document.activeElement)) botao.current?.focus(); setAberto(false); };
     addEventListener("pointerdown", fora);
     addEventListener("keydown", esc);
     return () => { removeEventListener("pointerdown", fora); removeEventListener("keydown", esc); };
@@ -52,7 +53,7 @@ export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina
             <span aria-hidden="true" className="text-lg leading-none">{s.icone}</span>{rotulo(s, interacoes)}
           </a>
         ))}
-        <button type="button" className={item(maisAtivo || aberto)} aria-expanded={aberto} aria-controls="menu-mais" onClick={() => setAberto((a) => !a)}>
+        <button ref={botao} type="button" className={item(maisAtivo || aberto)} aria-expanded={aberto} aria-controls="menu-mais" onClick={() => setAberto((a) => !a)}>
           <span aria-hidden="true" className="text-lg leading-none">⋯</span>Mais
         </button>
       </div>
