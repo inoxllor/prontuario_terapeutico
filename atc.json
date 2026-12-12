@@ -2693,6 +2693,16 @@
    "ema": [],
    "concordaEma": null
   },
+  "ginkgo": {
+   "codigos": [
+    "N06DX02"
+   ],
+   "nomes": [
+    "Ginkgo folium"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
   "glibenclamida": {
    "codigos": [
     "A10BB01"
@@ -2938,6 +2948,16 @@
    ],
    "concordaEma": true,
    "nota": "Antídoto: V03AB33 (como vitamina B12 é B03BA03)."
+  },
+  "hipericao": {
+   "codigos": [
+    "N06AX25"
+   ],
+   "nomes": [
+    "Hyperici herba"
+   ],
+   "ema": [],
+   "concordaEma": null
   },
   "ibuprofeno": {
    "codigos": [
@@ -6121,6 +6141,16 @@
    ],
    "nomes": [
     "valaciclovir"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "valeriana": {
+   "codigos": [
+    "N05CM09"
+   ],
+   "nomes": [
+    "Valerianae radix"
    ],
    "ema": [],
    "concordaEma": null
