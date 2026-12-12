@@ -1,0 +1,43 @@
+name: Lighthouse (telemóvel)
+
+# Avalia acessibilidade, desempenho, boas práticas e SEO do site montado (_site/),
+# em emulação de telemóvel. Informativo: nunca bloqueia o merge (limites só como aviso).
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Montar o site
+        run: npm run build && node scripts/montar-site.mjs
+      - name: Lighthouse CI
+        run: npx -y @lhci/cli@0.14.x autorun
+      - name: Resumo
+        if: always()
+        run: |
+          node -e '
+          const fs=require("fs");const f="lighthouse-relatorios/manifest.json";
+          if(!fs.existsSync(f)){console.log("Sem relatórios.");process.exit(0)}
+          const p=(v)=>v==null?"–":Math.round(v*100);
+          let s="## Lighthouse (telemóvel)\n\n| Página | Desempenho | Acessibilidade | Boas práticas | SEO |\n|---|---|---|---|---|\n";
+          for(const r of JSON.parse(fs.readFileSync(f))){const c=r.summary;s+=`| ${new URL(r.url).pathname} | ${p(c.performance)} | ${p(c.accessibility)} | ${p(c["best-practices"])} | ${p(c.seo)} |\n`}
+          s+="\nRelatórios completos (HTML) no artefacto lighthouse-relatorios.\n";
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,s);'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-relatorios
+          path: lighthouse-relatorios/
+          retention-days: 14

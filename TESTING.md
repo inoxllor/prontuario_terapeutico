@@ -14,6 +14,8 @@ npm run test:all             # tudo
 
 O CI (`.github/workflows/testes.yml`) corre validação, unitários, interface e `npm audit --audit-level=high` em cada pull request e em cada push para `main`.
 
+O workflow `.github/workflows/lighthouse.yml` corre o Lighthouse (emulação de telemóvel) sobre `_site/` em cada pull request: página principal (v2) e `/v1/`. É só informativo (limites como aviso, `continue-on-error`): a tabela de pontuações aparece no resumo da execução e os relatórios HTML ficam no artefacto `lighthouse-relatorios`. Configuração em `lighthouserc.json`; localmente: `npm run build && node scripts/montar-site.mjs && CHROME_PATH=<chromium> npx @lhci/cli@0.14.x autorun`.
+
 ## O que está coberto
 
 | Ficheiro | Cobre |
