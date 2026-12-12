@@ -141,6 +141,13 @@ test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rá
   // ficha sem texto num campo mostra o aviso obrigatório no cartão, sem inventar valores
 });
 
+test("v2: cartão renal sem escalão correspondente não mostra a dose de outro escalão", async ({ page }) => {
+  await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "4.0", u: "mg" } });
+  await page.goto("./#/ficha/gentamicina");
+  await expect(page.getByTestId("cartao-ir-sem-escalao")).toContainText("nenhum escalão desta ficha corresponde");
+  await expect(page.getByTestId("cartao-ir")).not.toContainText("Escalão do doente");
+});
+
 test("v2: cartões da posologia sem texto na ficha mostram o aviso obrigatório", async ({ page }) => {
   await semVias(page);
   await abrir(page, { rota: "#/ficha/metoclopramida" });

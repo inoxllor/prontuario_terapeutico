@@ -1,5 +1,4 @@
 import { useMemo, type ReactNode } from "react";
-import { CATEGORIAS, categoriaGravidez } from "../domain/indices";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escalaoAplicavel, escaloes } from "../domain/renal";
@@ -107,8 +106,6 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   );
 }
 
-const PRIMEIRA_FRASE = /^(.+?)(?:;|\.\s|\.$|$)/s;
-
 function Cartao({ titulo, valor, nota, tom = "bg-bg", teste }: { titulo: string; valor?: ReactNode; nota?: ReactNode; tom?: string; teste?: string }) {
   return (
     <div className={`rounded-xl border border-line ${tom} px-4 py-3`} data-testid={teste}>
@@ -132,9 +129,9 @@ export function CartoesPosologia({ ficha: d, estado }: { ficha: FichaV1; estado:
   const lista = escaloes(d.ir);
   const hit = estado.r ? escalaoAplicavel(lista, estado.r) : null;
   const ir = d.ir?.trim();
-  const irLinha = hit ? dividirRotulo(hit.escalao.texto) : lista[0] ? dividirRotulo(lista[0].texto) : null;
+  // Só se destaca um escalão quando corresponde ao doente; caso contrário mostra-se o texto completo da ficha.
+  const irLinha = hit ? dividirRotulo(hit.escalao.texto) : null;
   const gr = d.gr?.trim();
-  const catGr = gr ? CATEGORIAS.gravidez.find((c) => c.id === categoriaGravidez(gr)) : undefined;
   const titulo = (base: string, l?: LinhaPosologia) => (l?.rotulo ? `${base} · ${l.rotulo}` : base);
   return (
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="cartoes-posologia">
@@ -147,10 +144,11 @@ export function CartoesPosologia({ ficha: d, estado }: { ficha: FichaV1; estado:
       <Cartao teste="cartao-ir" tom="bg-g1" titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
         valor={ir ? (irLinha ? irLinha.texto : ir) : undefined}
         nota={ir && (hit ? <>Escalão do doente{irLinha?.rotulo ? `: ${irLinha.rotulo}` : ""} (da calculadora)</>
-          : <>{irLinha?.rotulo && <span className="mr-2">{irLinha.rotulo}</span>}{lista.length > 1 ? `+${lista.length - 1} escalões; preencha a calculadora para destacar o do doente` : null}</>)} />
+          : estado.r && lista.some((e) => e.min !== null)
+            ? <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span>
+            : lista.length > 1 ? "Preencha a calculadora para destacar o escalão do doente." : null)} />
       <Cartao tom="bg-g3" titulo={titulo("Insuficiência hepática", ih[0])} valor={ih[0]?.texto} nota={mais(ih.length - 1, "linha", "linhas")} />
-      <Cartao titulo="Gravidez" valor={gr ? PRIMEIRA_FRASE.exec(gr)?.[1] ?? gr : undefined}
-        nota={catGr && catGr.id !== "out" && catGr.id !== "nd" ? <span className={`sev ${catGr.nivel}`}>{catGr.nome}</span> : undefined} />
+      <Cartao titulo="Gravidez" valor={gr || undefined} />
     </div>
   );
 }
