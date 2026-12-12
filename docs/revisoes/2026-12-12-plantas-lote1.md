@@ -19,4 +19,5 @@ Grupo 21 "Plantas medicinais" (decisão D21, escolhida pelo RG). Fonte: monograf
 
 - **Hipericão** com etiquetas `indutor-forte` e `serotoninergico`: a monografia descreve indução do CYP3A4, CYP2B6, CYP2C9, CYP2C19 e da gp-P com várias associações contraindicadas, e efeito serotoninérgico. A etiqueta `indutor-forte` faz com que as interações das outras fichas com indutores fortes (ex. DOAC) passem a aparecer com o hipericão. A monografia não usa a palavra "forte".
 - **Valeriana** com a etiqueta `sedativo` (a monografia diz que pode diminuir a capacidade de conduzir). Assim aparecem as interações das outras fichas com sedativos. A monografia não descreve interações.
+- Revisão do CodeRabbit: hipericão passa a usar a etiqueta `calcineurina` (ciclosporina e tacrolímus sistémico) em vez de `tacrolimus`, que também apanhava o tacrolímus tópico; ginkgo passa a incluir `aas`.
 - Alvos de interação ainda sem ficha (sirolímus, everolímus, irinotecano, imatinib, efavirenz) ficam registados e passam a funcionar quando essas fichas existirem.

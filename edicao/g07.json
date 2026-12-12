@@ -557,5 +557,55 @@
   "vias": "PO",
   "validada": "2026-12-12",
   "revisor": "RG"
+ },
+ {
+  "id": "vibegrom",
+  "dci": "Vibegrom",
+  "grupo": 7,
+  "cod": "7.4.2.2",
+  "marcas": "Obgemsa (confirmar no Infomed)",
+  "apres": "comprimidos revestidos por película 75 mg",
+  "ind": "Tratamento sintomático da síndrome da bexiga hiperativa em adultos.",
+  "ea": "Infeção do trato urinário, cefaleias, obstipação, diarreia, náuseas, aumento do volume residual urinário (frequentes); rubor quente, erupção cutânea (incluindo exantema pruriginoso e eritematoso), retenção urinária (pouco frequentes).",
+  "ci": "Hipersensibilidade ao vibegrom ou aos excipientes.",
+  "prec": "Retenção urinária notificada: risco maior com obstrução do colo vesical e com antimuscarínicos para a BH; vigiar sinais antes e durante o tratamento e suspender se ocorrer retenção. Contém lactose. Medicamento sob monitorização adicional.",
+  "intx": "Substrato do CYP3A4, de UGT e da gp-P: cetoconazol e diltiazem aumentam a AUC 2,1 e 1,6 vezes, rifampicina aumenta a Cmax 86% sem alterar a AUC; sem ajuste de dose. Digoxina: ↑ Cmax 21% e AUC 11% (vigiar digoxinemia e titular). Considerar a interação na gp-P com substratos sensíveis de janela estreita (dabigatrano, apixabano, rivaroxabano). Inibidor do OCT1 in vitro (relevância desconhecida). Sem efeito relevante na PA com metoprolol ou amlodipina. Antimuscarínicos para a BH: ↑ risco de retenção urinária.",
+  "int": [
+   [
+    "antimuscarinico-urinario",
+    "↑ risco de retenção urinária",
+    2
+   ],
+   [
+    "digoxina",
+    "↑ digoxina: vigiar concentração e titular",
+    2
+   ],
+   [
+    "dabigatrano",
+    "possível ↑ exposição (gp-P)",
+    1
+   ],
+   [
+    "apixabano",
+    "possível ↑ exposição (gp-P)",
+    1
+   ],
+   [
+    "rivaroxabano",
+    "possível ↑ exposição (gp-P)",
+    1
+   ]
+  ],
+  "pos": "Bexiga hiperativa: 75 mg PO 1×/dia, com ou sem alimentos; pode ser esmagado e misturado com uma colher de sopa de alimento mole (ex. puré de maçã) e tomado de imediato com água.",
+  "ir": "TFG 15–89: sem ajuste; <15 (com ou sem hemodiálise): não estudado, não recomendado.",
+  "ih": "Child-Pugh A e B: sem ajuste; Child-Pugh C: não estudado, não recomendado.",
+  "ped": "Segurança e eficácia não estabelecidas <18 anos (sem dados).",
+  "gr": "Dados limitados; toxicidade reprodutiva no animal. Não recomendado na gravidez nem em mulheres com potencial para engravidar sem contraceção; suspender se a gravidez for planeada ou detetada.",
+  "al": "Excretado no leite no animal; não se pode excluir risco para o lactente. Não deve ser usado durante a amamentação.",
+  "tags": "agonista-beta3",
+  "vias": "PO",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/obgemsa-epar-product-information_pt.pdf",
+  "fonte": "RCM Obgemsa 75 mg (EMA, autorização centralizada, primeira autorização 27-06-2024), PDF enviado pelo RG em 12-12-2026. Confirmar no RCM em vigor."
  }
 ]
