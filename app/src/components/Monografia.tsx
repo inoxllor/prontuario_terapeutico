@@ -2,6 +2,7 @@ import { useId, useState, type KeyboardEvent, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
 import { Posologia, ResumoPrescricao } from "./Posologia";
 import { useFuncaoRenal } from "./CalculadoraRenal";
+import { validadaEm } from "../domain/esquema";
 import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 
@@ -116,7 +117,8 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
       </div>
       <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="estado-validacao">
-        {d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.</>
+        {d.origem === "base" && validadaEm(d) ? <>Estado: <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)} contra o RCM indicado na fonte. Confirmar no RCM em vigor antes de prescrever.</>
+          : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor. Confirmar no RCM antes de prescrever.</>
           : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada. Confirmar no RCM antes de prescrever.</>}
       </p>
       <div role="tablist" aria-label="Secções da monografia" className="mt-4 flex gap-1 overflow-x-auto border-b border-line">

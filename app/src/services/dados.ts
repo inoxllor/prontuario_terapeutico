@@ -47,7 +47,7 @@ export function normalizarFicha(x: unknown): FichaV1 | null {
     ? o.int.filter((i): i is InteracaoV1 => Array.isArray(i) && typeof i[0] === "string" && typeof i[1] === "string" && [1, 2, 3].includes(i[2] as number))
     : [];
   const f: FichaV1 = { id: texto("id") || slug(o.dci), dci: o.dci, grupo: Number(o.grupo) || 1, int };
-  for (const k of ["cod", "sub", "marcas", "apres", "vias", "ind", "ea", "ci", "prec", "intx", "pos", "ir", "ih", "ped", "gr", "al", "tags", "fonte", "notas", "atualizado"] as const) {
+  for (const k of ["cod", "sub", "marcas", "apres", "vias", "ind", "ea", "ci", "prec", "intx", "pos", "ir", "ih", "ped", "gr", "al", "tags", "fonte", "notas", "atualizado", "validada", "revisor"] as const) {
     const v = texto(k);
     if (v !== undefined) f[k] = v;
   }

@@ -98,15 +98,25 @@ function campoAtc(id: string, dados?: DadosAtc | null): Campo<string[]> {
   return { valor: [...e.codigos], proveniencia: "nao-validada", fonte: { titulo, url, obtidoEm, ...(atualizadoEm ? { identificador: `atualizado em ${atualizadoEm}` } : {}) } };
 }
 
+/** Data de validação clínica, só quando a ficha tem data (AAAA-MM-DD) e revisor (tarefa 2.4). */
+export const validadaEm = (f: Pick<FichaV1, "validada" | "revisor">): string | null =>
+  f.validada && dataValida(f.validada) && f.revisor?.trim() ? f.validada : null;
+/** AAAA-MM-DD que existe no calendário (rejeita, por exemplo, 2026-02-30). */
+export function dataValida(s: string): boolean {
+  if (!/^\d{4}-\d\d-\d\d$/.test(s)) return false;
+  const d = new Date(`${s}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === s;
+}
+
 /** Converte uma ficha v1 para o esquema v2. Não altera nenhum texto. `atc` = conteúdo de atc.json (opcional). */
 export function paraV2(f: FichaV1, atc?: DadosAtc | null): Medicamento {
   const vias = lista(f.vias, /,/);
   return {
     esquema: VERSAO_ESQUEMA,
     id: f.id,
-    estado: "nao-validada",
-    revistoEm: null,
-    revisor: null,
+    estado: validadaEm(f) ? "validada" : "nao-validada",
+    revistoEm: validadaEm(f),
+    revisor: validadaEm(f) ? f.revisor!.trim() : null,
     atualizadoEm: vazio(f.atualizado) ? null : f.atualizado,
     dci: f.dci,
     grupo: f.grupo,
@@ -171,5 +181,6 @@ export function paraV1(m: Medicamento): FichaV1 {
   por("rcm", m.rcm.valor);
   por("notas", m.notas.valor);
   por("atualizado", m.atualizadoEm);
+  if (m.estado === "validada") { por("validada", m.revistoEm); por("revisor", m.revisor); }
   return f;
 }

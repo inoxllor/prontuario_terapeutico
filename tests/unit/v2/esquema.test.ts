@@ -18,6 +18,20 @@ function semVazios(f: FichaV1): FichaV1 {
   return Object.fromEntries(Object.entries(f).filter(([, v]) => !(typeof v === "string" && !v.trim()))) as unknown as FichaV1;
 }
 
+describe("estado de validação (tarefa 2.4)", () => {
+  const base: FichaV1 = { id: "x", dci: "X", grupo: 1, int: [] };
+  it("sem revisor ou com data inválida não conta como validada", () => {
+    expect(paraV2({ ...base, validada: "2026-12-12" }).estado).toBe("nao-validada");
+    expect(paraV2({ ...base, validada: "12-12-2026", revisor: "RG" }).estado).toBe("nao-validada");
+    expect(paraV2({ ...base, validada: "2026-02-30", revisor: "RG" }).estado).toBe("nao-validada");
+  });
+  it("com data e revisor fica validada e volta igual para a v1", () => {
+    const f = { ...base, validada: "2026-12-12", revisor: "RG" };
+    expect(paraV2(f)).toMatchObject({ estado: "validada", revisor: "RG", revistoEm: "2026-12-12" });
+    expect(paraV1(paraV2(f))).toEqual(f);
+  });
+});
+
 describe("esquema v2", () => {
   it("lê todas as fichas", () => expect(fichas).toHaveLength(459));
 
@@ -25,11 +39,17 @@ describe("esquema v2", () => {
     for (const f of fichas) expect(paraV1(paraV2(f)), f.id).toEqual(semVazios(f));
   });
 
-  it("tudo fica não validado e sem dados inventados", () => {
+  it("só fica validada a ficha com data e revisor (tarefa 2.4); nada de dados inventados", () => {
     for (const f of fichas) {
       const m = paraV2(f);
-      expect(m.estado).toBe("nao-validada");
-      expect(m.revisor).toBeNull();
+      if (f.validada && f.revisor) {
+        expect(m.estado, f.id).toBe("validada");
+        expect(m.revisor).toBe(f.revisor);
+        expect(m.revistoEm).toBe(f.validada);
+      } else {
+        expect(m.estado, f.id).toBe("nao-validada");
+        expect(m.revisor).toBeNull();
+      }
       expect(m.atc.valor).toBeNull();
       expect(m.monitorizacao.valor).toBeNull();
       for (const v of Object.values(m)) if (v && typeof v === "object" && "proveniencia" in v) expect(v.proveniencia).toBe("nao-validada");

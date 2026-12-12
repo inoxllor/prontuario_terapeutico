@@ -18,10 +18,12 @@
   "ped": "Igual ao adulto.",
   "gr": "Utilizável.",
   "tags": "antibacteriano-topico",
-  "fonte": "Ficha técnica Fucidine 20 mg/g crema (AEMPS/CIMA, Espanha, nreg 58016), de 06-11-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Fucidine 20 mg/g crema (AEMPS/CIMA, Espanha, nreg 58016), de 06-11-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58016/FT_58016.html",
   "al": "Pode ser utilizado durante a amamentação (exposição sistémica insignificante); evitar a aplicação nas mamas.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sulfadiazina-de-prata",
@@ -42,10 +44,12 @@
   "ped": "Contraindicada em recém-nascidos e prematuros quando a extensão das lesões permita ampla absorção sistémica (kernicterus).",
   "gr": "Contraindicada no final da gravidez.",
   "tags": "antibacteriano-topico, sulfonamida",
-  "fonte": "Ficha técnica Silvederma 10 mg/g crema (AEMPS/CIMA, Espanha, nreg 49750), de 24-01-2020, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Silvederma 10 mg/g crema (AEMPS/CIMA, Espanha, nreg 49750), de 24-01-2020, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49750/FT_49750.html",
   "al": "Contraindicada durante a amamentação quando a extensão das lesões permita ampla absorção sistémica (risco de kernicterus).",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "clorohexidina",
@@ -66,10 +70,12 @@
   "ped": "Menores de 30 meses: apenas sob controlo médico. Prematuros e recém-nascidos: risco de queimaduras químicas (sobretudo <32 semanas e nas 2 primeiras semanas de vida).",
   "gr": "Utilizável.",
   "tags": "antissetico",
-  "fonte": "Ficha técnica Cristalmina 10 mg/ml solución cutánea (AEMPS/CIMA, Espanha, nreg 56549), de 12-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Cristalmina 10 mg/ml solución cutánea (AEMPS/CIMA, Espanha, nreg 56549), de 12-07-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56549/FT_56549.html",
   "al": "Desconhece-se se a cloro-hexidina é excretada no leite; ter em conta o possível risco de efeitos sistémicos.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "iodopovidona",
@@ -90,10 +96,12 @@
   "ped": "Contraindicada <1 ano. Em crianças pequenas usar o mínimo absoluto (risco de hipotiroidismo); considerar controlo da função tiroideia (T4, TSH).",
   "gr": "Evitar, salvo se o benefício para a mãe justificar o risco (atravessa a placenta; descritas alterações da função tiroideia e hipotiroidismo congénito).",
   "tags": "antissetico",
-  "fonte": "Ficha técnica Betadine unidosis 1.000 mg solución cutánea (AEMPS/CIMA, Espanha, nreg 62093), de 10-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Betadine unidosis 1.000 mg solución cutánea (AEMPS/CIMA, Espanha, nreg 62093), de 10-03-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62093/FT_62093.html",
   "al": "Excretada no leite materno; evitar, salvo se o benefício justificar o risco.",
-  "vias": "tópica, vaginal"
+  "vias": "tópica, vaginal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "clotrimazol-topico",
@@ -114,10 +122,12 @@
   "ped": "Igual ao adulto.",
   "gr": "Pode ser utilizado, sob supervisão de profissional de saúde (absorção dérmica abaixo do limite de deteção).",
   "tags": "antifungico",
-  "fonte": "Ficha técnica Canesten 10 mg/g crema (AEMPS/CIMA, Espanha, nreg 52626), de 05-08-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Canesten 10 mg/g crema (AEMPS/CIMA, Espanha, nreg 52626), de 05-08-2021, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52626/FT_52626.html",
   "al": "Pode ser utilizado; se aplicado na zona do mamilo, lavar bem antes de amamentar.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "cetoconazol-topico",
@@ -138,10 +148,12 @@
   "ped": "Segurança e eficácia do creme não estabelecidas em crianças.",
   "gr": "Preferível evitar (dados limitados; toxicidade reprodutiva em animais com ketoconazol oral).",
   "tags": "antifungico",
-  "fonte": "Ficha técnica Ketoisdin 20 mg/g crema (AEMPS/CIMA, Espanha, nreg 57684), de 04-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Ketoisdin 20 mg/g crema (AEMPS/CIMA, Espanha, nreg 57684), de 04-08-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57684/FT_57684.html",
   "al": "Preferível evitar durante a amamentação (dados limitados).",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "permetrina",
@@ -162,10 +174,12 @@
   "ped": "≥2 meses (escabiose).",
   "gr": "Segundo o RCM, usar só se estritamente necessário (sem estudos adequados em grávidas). Tratamento de escolha da escabiose na gravidez em orientações clínicas (não consta do RCM; confirmar).",
   "tags": "antiparasitario",
-  "fonte": "Ficha técnica Sarcop 50 mg/g crema (AEMPS/CIMA, Espanha, nreg 62971), de 20-11-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Sarcop 50 mg/g crema (AEMPS/CIMA, Espanha, nreg 62971), de 20-11-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62971/FT_62971.html",
   "al": "Desconhece-se se é excretada no leite; considerar interromper temporariamente a amamentação ou adiar a aplicação.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "imiquimod",
@@ -186,10 +200,12 @@
   "ped": "Não recomendado.",
   "gr": "Usar com muita precaução (sem dados clínicos em grávidas; estudos em animais sem efeitos nefastos).",
   "tags": "imunomodulador-topico",
-  "fonte": "RCM Aldara (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Aldara (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aldara-epar-product-information_pt.pdf",
   "al": "Sem níveis séricos quantificáveis após aplicação tópica; sem aviso especial quanto ao aleitamento.",
-  "vias": "PO, tópica"
+  "vias": "PO, tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "hidrocortisona-topica",
@@ -210,10 +226,12 @@
   "ped": "Utilizável por períodos curtos e na menor quantidade eficaz (maior risco de efeitos sistémicos); 2–3×/dia.",
   "gr": "Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão.",
   "tags": "corticoide-topico",
-  "fonte": "Ficha técnica Dermosa Hidrocortisona 10 mg/g pomada (AEMPS/CIMA, Espanha, nreg 21428), de 18-10-2017, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Dermosa Hidrocortisona 10 mg/g pomada (AEMPS/CIMA, Espanha, nreg 21428), de 18-10-2017, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/21428/FT_21428.html",
   "al": "Decidir entre manter a amamentação ou o tratamento, ponderando os benefícios; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "metilprednisolona-aceponato",
@@ -234,10 +252,12 @@
   "ped": "≥4 meses (contraindicada <4 meses); duração mínima, em geral ≤4 semanas.",
   "gr": "Avaliar cuidadosamente o benefício/risco; evitar no 1.º trimestre e evitar áreas extensas, uso prolongado e oclusão.",
   "tags": "corticoide-topico",
-  "fonte": "Ficha técnica Adventan 1 mg/g crema (AEMPS/CIMA, Espanha, nreg 60137), de 09-03-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Adventan 1 mg/g crema (AEMPS/CIMA, Espanha, nreg 60137), de 09-03-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60137/FT_60137.html",
   "al": "Desconhece-se a excreção no leite humano; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "betametasona-topica",
@@ -258,10 +278,12 @@
   "ped": "Contraindicada <1 ano; Diproderm 0,05% creme não indicado <12 anos. Curta duração.",
   "gr": "Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão (também em mulheres que planeiam engravidar).",
   "tags": "corticoide-topico",
-  "fonte": "Ficha técnica Diproderm 0,5 mg/g crema (AEMPS/CIMA, Espanha, nreg 53193), de 25-03-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Diproderm 0,5 mg/g crema (AEMPS/CIMA, Espanha, nreg 53193), de 25-03-2021, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53193/FT_53193.html",
   "al": "Decidir entre manter a amamentação ou o tratamento; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "clobetasol",
@@ -282,10 +304,12 @@
   "ped": "Contraindicado <1 ano; evitar em crianças.",
   "gr": "Não recomendado, salvo se claramente necessário; nesse caso, evitar uso extenso (grandes quantidades ou períodos prolongados).",
   "tags": "corticoide-topico",
-  "fonte": "Ficha técnica Clovate 0,5 mg/g crema (AEMPS/CIMA, Espanha, nreg 55746), de 26-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Clovate 0,5 mg/g crema (AEMPS/CIMA, Espanha, nreg 55746), de 26-12-2023, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55746/FT_55746.html",
   "al": "Segurança não estabelecida; não utilizar na amamentação, salvo se claramente necessário.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "calcipotriol-betametasona",
@@ -306,10 +330,12 @@
   "ped": "Não recomendado <18 anos.",
   "gr": "Evitar.",
   "tags": "corticoide-topico, antipsoriatico",
-  "fonte": "Ficha técnica Daivobet 50 microgramos/0,5 mg/g pomada (AEMPS/CIMA, Espanha, nreg 64543), de 15-02-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Daivobet 50 microgramos/0,5 mg/g pomada (AEMPS/CIMA, Espanha, nreg 64543), de 15-02-2019, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64543/FT_64543.html",
   "al": "A betametasona é excretada no leite (risco de efeito adverso no lactente improvável com doses terapêuticas); sem dados sobre o calcipotriol; precaução e não aplicar nas mamas.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "isotretinoina",
@@ -336,10 +362,12 @@
   "ped": "Não indicada no acne pré-pubertário nem recomendada <12 anos; ≥12 anos (após a puberdade) com a dose de adulto.",
   "gr": "Contraindicada (teratogénico major).",
   "tags": "retinoide",
-  "fonte": "Ficha técnica Dercutane 10 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 65333), de 13-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Dercutane 10 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 65333), de 13-05-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65333/FT_65333.html",
   "al": "Contraindicada (muito lipofílica; passa para o leite materno).",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "adapaleno-peroxido-benzoilo",
@@ -360,10 +388,12 @@
   "ped": "Epiduo 0,1%/2,5%: a partir dos 9 anos. Epiduo Forte 0,3%/2,5%: a partir dos 12 anos (consultado nreg 81359).",
   "gr": "Contraindicado (interromper o tratamento se ocorrer gravidez); contraindicado também em mulheres que planeiam engravidar.",
   "tags": "retinoide",
-  "fonte": "Ficha técnica Epiduo 1 mg/g + 25 mg/g gel (e Epiduo Forte 3 mg/g + 25 mg/g gel, nreg 81359) (AEMPS/CIMA, Espanha, nreg 69445), de 15-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Epiduo 1 mg/g + 25 mg/g gel (e Epiduo Forte 3 mg/g + 25 mg/g gel, nreg 81359) (AEMPS/CIMA, Espanha, nreg 69445), de 15-03-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/69445/FT_69445.html",
   "al": "Pode ser utilizado (exposição sistémica insignificante); evitar a aplicação no peito.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "metronidazol-topico",
@@ -384,10 +414,12 @@
   "ped": "Segurança e eficácia não estabelecidas; não recomendado.",
   "gr": "Usar só se estritamente necessário (sem experiência no uso do gel na gravidez; o metronidazol atravessa a placenta).",
   "tags": "nitroimidazol",
-  "fonte": "Ficha técnica Rozex 7,5 mg/g gel (AEMPS/CIMA, Espanha, nreg 60536), de 14-07-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Rozex 7,5 mg/g gel (AEMPS/CIMA, Espanha, nreg 60536), de 14-07-2021, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60536/FT_60536.html",
   "al": "Níveis sanguíneos muito inferiores aos da via oral; ponderar a importância do fármaco para a mãe e decidir entre interromper a amamentação ou o tratamento.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tacrolimus-topico",
@@ -408,9 +440,11 @@
   "ped": "≥2 anos: 0,03%.",
   "gr": "Não utilizar, salvo se claramente necessário (toxicidade reprodutiva com administração sistémica em animais; sem dados adequados em grávidas).",
   "tags": "imunomodulador-topico",
-  "fonte": "RCM Protopic (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Protopic (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/protopic-epar-product-information_pt.pdf",
   "al": "O tacrolímus é excretado no leite; não se recomenda a amamentação durante o tratamento.",
-  "vias": "tópica"
+  "vias": "tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

@@ -44,10 +44,12 @@
   "ped": "Não usar em crianças <28 kg (cerca de 9–10 anos); dose máxima 5 mg Fe²⁺/kg/dia. Formulações líquidas: 3–6 mg/kg/dia de ferro elementar (não consta do RCM consultado; confirmar).",
   "gr": "Pode ser usado se clinicamente necessário (dados bibliográficos >1000 gravidezes no 2.º/3.º trimestre sem malformações nem toxicidade fetal/neonatal); indicado na anemia ferropénica da gravidez.",
   "tags": "ferro, catioes",
-  "fonte": "Ficha técnica Tardyferon 80 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 52994), de 28-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Tardyferon 80 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 52994), de 28-03-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/52994/FT_52994.html",
   "al": "Passam quantidades baixas de ferro para o leite; sem efeitos previstos no lactente; pode ser usado.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "carboximaltose-ferrica",
@@ -74,10 +76,12 @@
   "ped": "≥1 ano: máx. 15 mg/kg e 750 mg por administração (máx. cumulativo 750 mg/semana; nova dose ≥7 dias depois). <1 ano: não recomendado.",
   "gr": "Dados escassos: não usar na gravidez salvo necessidade clara; limitar ao 2.º e 3.º trimestres se o benefício superar o risco (no 1.º trimestre preferir ferro oral). Bradicardia fetal transitória possível: monitorizar o feto. Em animais o ferro atravessa a placenta e pode afetar o esqueleto fetal.",
   "tags": "ferro",
-  "fonte": "Ficha técnica Ferinject 50 mg/mL (AEMPS/CIMA, Espanha, nreg 69771), de 06-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Ferinject 50 mg/mL (AEMPS/CIMA, Espanha, nreg 69771), de 06-08-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/69771/FT_69771.html",
   "al": "Passagem para o leite insignificante (≤1%); risco para o lactente improvável.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "ferro-sacarose",
@@ -104,10 +108,12 @@
   "ped": "Não recomendado (utilização em crianças não adequadamente estudada).",
   "gr": "Sem dados no 1.º trimestre; 303 gravidezes no 2.º/3.º trimestre sem problemas de segurança. Não usar salvo necessidade clara; limitar ao 2.º e 3.º trimestres se benefício>risco (no 1.º trimestre, ferro oral). Bradicardia fetal possível: monitorizar o feto.",
   "tags": "ferro",
-  "fonte": "Ficha técnica Venofer 20 mg/mL (AEMPS/CIMA, Espanha, nreg 64000), de 07-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Venofer 20 mg/mL (AEMPS/CIMA, Espanha, nreg 64000), de 07-02-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64000/FT_64000.html",
   "al": "Não se pode excluir exposição do lactente; num estudo (100 mg a 10 lactantes) o ferro no leite não aumentou; avaliar benefício/risco.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acido-folico",
@@ -134,10 +140,12 @@
   "ped": "Anemia: 1–5 mg/dia conforme idade.",
   "gr": "Pode ser usado com segurança na gravidez (ver posologia).",
   "tags": "vitamina, antianemico",
-  "fonte": "Ficha técnica Acfol 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 11265), de 11-11-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Acfol 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 11265), de 11-11-2022, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/11265/FT_11265.html",
   "al": "Excreta-se no leite materno; pode ser usado durante a amamentação.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "cianocobalamina",
@@ -164,10 +172,12 @@
   "ped": "Injetável indicado só em adultos; comprimidos: não usar em crianças e adolescentes (segurança e eficácia não estabelecidas).",
   "gr": "Pode ser administrada se necessário (ingestão diária recomendada 4 µg). Comprimidos: preferível evitar doses elevadas salvo indicação para dose alta.",
   "tags": "vitamina, antianemico",
-  "fonte": "Ficha técnica Optovite B12 1.000 µg solução injetável (AEMPS/CIMA, Espanha, nreg 48877), de 27-11-2026, e Becaren 1.000 µg comprimidos (nreg 90044), de 31-10-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Optovite B12 1.000 µg solução injetável (AEMPS/CIMA, Espanha, nreg 48877), de 27-11-2026, e Becaren 1.000 µg comprimidos (nreg 90044), de 31-10-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48877/FT_48877.html",
   "al": "Excreta-se no leite materno; compatível com a amamentação.",
-  "vias": "PO, IM"
+  "vias": "PO, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "epoetina-alfa",
@@ -194,10 +204,12 @@
   "ped": "Hemodiálise (1–18 anos): alvo de Hb 9,5–11 g/dL; início 50 UI/kg IV 3×/semana, ajustes de 25 UI/kg. Segurança e eficácia não estabelecidas na DRC antes da diálise, em quimioterapia, pré-doação autóloga e cirurgia ortopédica.",
   "gr": "Dados limitados ou inexistentes; toxicidade reprodutiva em animais: usar só se o benefício superar o risco. Não recomendada em grávidas em pré-doação autóloga.",
   "tags": "eritropoietico",
-  "fonte": "RCM Binocrit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Binocrit (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/binocrit-epar-product-information_pt.pdf",
   "al": "Desconhece-se se é excretada no leite humano; usar com precaução; decidir entre interromper a amamentação ou o tratamento. Não recomendada em cirúrgicas a amamentar em pré-doação autóloga.",
-  "vias": "IV, SC"
+  "vias": "IV, SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "darbepoetina-alfa",
@@ -218,10 +230,12 @@
   "ped": "DRC ≥1 ano: 0,45 µg/kg SC ou IV 1×/semana (ou 0,75 µg/kg SC de 2 em 2 semanas em não dialisados); <6 anos podem precisar de doses de manutenção maiores. <1 ano: sem ensaios aleatorizados. Quimioterapia: sem indicação pediátrica.",
   "gr": "Sem estudos adequados em grávidas (animais sem efeitos diretos prejudiciais); precaução na prescrição.",
   "tags": "eritropoietico",
-  "fonte": "RCM Aranesp (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Aranesp (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aranesp-epar-product-information_pt.pdf",
   "al": "Desconhece-se se é excretada no leite humano; decidir entre interromper a amamentação ou o tratamento.",
-  "vias": "IV, SC"
+  "vias": "IV, SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "filgrastim",
@@ -242,10 +256,12 @@
   "ped": "Quimioterapia e neutropenia congénita grave: mesmas doses por kg que no adulto (5 µg/kg/dia na quimioterapia; 12 µg/kg/dia na neutropenia congénita grave). Não administrar doses <0,3 mL com a seringa pré-cheia.",
   "gr": "Não recomendado na gravidez (toxicidade reprodutiva em animais; passagem placentária descrita; dados limitados ou inexistentes).",
   "tags": "fator-crescimento-hematopoietico",
-  "fonte": "RCM Zarzio (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Zarzio (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zarzio-epar-product-information_pt.pdf",
   "al": "Desconhece-se se é excretado no leite humano; decidir entre interromper a amamentação ou o tratamento.",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "heparina-sodica",
@@ -287,10 +303,12 @@
   "ped": "≥28 dias: bólus 80 UI/kg, depois 18 UI/kg/h, ajustando para aPTT 1,5–2,5× controlo. <3 anos: dose diária máx. <9 mL de solução injetável/kg/dia (álcool benzílico). Prematuros e recém-nascidos: contraindicado.",
   "gr": "Não atravessa a placenta, mas o uso na gravidez associou-se a efeitos adversos (morte perinatal, prematuridade; categoria C). Usar com precaução e vigilância, sobretudo no último trimestre, suspendendo 1–2 dias antes do parto (hemorragia feto-materna). Profilaxia: 5000 UI SC cada 8–12 h (até 10 000 UI cada 12 h no 3.º trimestre).",
   "tags": "anticoagulante, heparina",
-  "fonte": "Ficha técnica Heparina Sódica Rovi 5.000 UI/mL solução injetável (AEMPS/CIMA, Espanha, nreg 58693), de 16-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Heparina Sódica Rovi 5.000 UI/mL solução injetável (AEMPS/CIMA, Espanha, nreg 58693), de 16-10-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58693/FT_58693.html",
   "al": "Não se excreta no leite materno; usar com precaução (casos de osteoporose grave e alterações vertebrais em lactantes tratadas).",
-  "vias": "IV, SC"
+  "vias": "IV, SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tinzaparina",
@@ -327,10 +345,12 @@
   "ped": "Segurança e eficácia não estabelecidas em <18 anos; sem recomendação posológica.",
   "gr": "Pode ser usada em todos os trimestres se clinicamente indicado (>2200 gravidezes sem malformações nem toxicidade fetal/neonatal; não atravessa a placenta), sob supervisão de especialista. Não recomendada em grávidas com válvulas cardíacas protésicas (falência terapêutica). Epidural: ≥24 h após dose de tratamento; ≥12 h após dose profilática.",
   "tags": "anticoagulante, heparina",
-  "fonte": "Ficha técnica Innohep 14.000 UI anti-Xa/0,7 mL (AEMPS/CIMA, Espanha, nreg 77154) e Innohep 3.500 UI anti-Xa/0,35 mL (nreg 77339), ambas de 13-02-2025, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Innohep 14.000 UI anti-Xa/0,7 mL (AEMPS/CIMA, Espanha, nreg 77154) e Innohep 3.500 UI anti-Xa/0,35 mL (nreg 77339), ambas de 13-02-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77154/FT_77154.html",
   "al": "Desconhece-se se é excretada no leite materno (mínima em animais); decidir entre interromper a amamentação ou o tratamento.",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "fondaparinux",
@@ -367,10 +387,12 @@
   "ped": "Não recomendado em crianças <17 anos (dados insuficientes).",
   "gr": "Dados insuficientes: não usar na gravidez salvo necessidade clara.",
   "tags": "anticoagulante",
-  "fonte": "RCM Arixtra (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Arixtra (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/arixtra-epar-product-information_pt.pdf",
   "al": "Excretado no leite de rata (desconhecido no humano); não se recomenda a amamentação durante o tratamento (absorção oral na criança improvável).",
-  "vias": "SC"
+  "vias": "SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acenocumarol",
@@ -427,10 +449,12 @@
   "ped": "Uso especializado.",
   "gr": "Contraindicado (malformações congénitas); mulheres em idade fértil: contraceção eficaz. Substituir por HBPM.",
   "tags": "anticoagulante, avk, varfarina",
-  "fonte": "Ficha técnica Sintrom 4 mg comprimidos (AEMPS/CIMA, Espanha, nreg 25670), de 13-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Sintrom 4 mg comprimidos (AEMPS/CIMA, Espanha, nreg 25670), de 13-06-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/25670/FT_25670.html",
   "al": "Passa para o leite em pequenas quantidades, sem efeitos esperados no lactente; vigiar o INR materno; recomenda-se vitamina K1 1 mg/semana ao lactente a título preventivo.",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dabigatrano",
@@ -482,10 +506,12 @@
   "ped": "TEV, 8–<18 anos, cápsulas inteiras, após ≥5 dias de anticoagulante parentérico; 12/12 h, por peso e idade: 11–<13 kg: 75 mg; 13–<21 kg: 110 mg; 21–<31 kg: 150 mg; 31–<41 kg: 185 mg; 41–<51 kg: 220 mg; 51–<61 kg: 260 mg; ≥61 kg: 300 mg (limites de idade por escalão na tabela do RCM). TFGe <50 mL/min/1,73 m²: contraindicado.",
   "gr": "Não utilizar, exceto se claramente necessário (dados limitados; toxicidade reprodutiva em animais).",
   "tags": "anticoagulante, doac",
-  "fonte": "RCM Pradaxa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 08-01-2018). Não validada por revisor clínico.",
+  "fonte": "RCM Pradaxa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 08-01-2018).",
   "al": "Interromper a amamentação durante o tratamento (sem dados no recém-nascido).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/pradaxa-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "edoxabano",
@@ -532,10 +558,12 @@
   "ped": "Não recomendado (<18 anos; eficácia não estabelecida no TEV).",
   "gr": "Contraindicado.",
   "tags": "anticoagulante, doac",
-  "fonte": "RCM Lixiana (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 24-02-2020). Não validada por revisor clínico.",
+  "fonte": "RCM Lixiana (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 24-02-2020).",
   "al": "Contraindicado (excretado no leite em animais); decidir entre interromper a amamentação ou a terapêutica.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lixiana-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "ticagrelor",
@@ -587,10 +615,12 @@
   "ped": "Não estabelecido.",
   "gr": "Não recomendado.",
   "tags": "antiagregante",
-  "fonte": "RCM Brilique (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 17-07-2015). Não validada por revisor clínico.",
+  "fonte": "RCM Brilique (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 17-07-2015).",
   "al": "Excretado no leite em animais; decidir entre interromper a amamentação ou a terapêutica.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "prasugrel",
@@ -622,10 +652,12 @@
   "ped": "Segurança e eficácia não estabelecidas (<18 anos).",
   "gr": "Usar só se necessário.",
   "tags": "antiagregante",
-  "fonte": "RCM Efient (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 13-11-2013). Não validada por revisor clínico.",
+  "fonte": "RCM Efient (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 13-11-2013).",
   "al": "Não recomendado durante a amamentação (excreção no leite em animais).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/efient-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "alteplase",
@@ -662,10 +694,12 @@
   "ped": "AVC isquémico agudo: contraindicado em <16 anos (adolescentes ≥16: ver 4.4). Experiência limitada em crianças e adolescentes nas restantes indicações.",
   "gr": "Dados limitados (em animais, imaturidade fetal/embriotoxicidade com doses superiores às humanas; não teratogénica). Em doença aguda com risco de vida, avaliar benefício/risco.",
   "tags": "fibrinolitico",
-  "fonte": "Ficha técnica Actilyse (pó e solvente para solução injetável e para perfusão) (AEMPS/CIMA, Espanha, nreg 59494), de 01-06-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Actilyse (pó e solvente para solução injetável e para perfusão) (AEMPS/CIMA, Espanha, nreg 59494), de 01-06-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59494/FT_59494.html",
   "al": "Desconhece-se se é excretada no leite; precaução; ponderar interromper a amamentação nas primeiras 24 h após o uso.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tenecteplase",
@@ -697,10 +731,12 @@
   "ped": "Não recomendado.",
   "gr": "Dados limitados; avaliar benefício/risco (em animais, hemorragia e, com doses repetidas, aborto e reabsorção fetal; não considerado teratogénico).",
   "tags": "fibrinolitico",
-  "fonte": "RCM Metalyse (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Metalyse (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/metalyse-epar-product-information_pt.pdf",
   "al": "Desconhece-se se é excretado no leite humano; ter cuidado e decidir sobre a descontinuação da amamentação nas primeiras 24 h após a administração.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "acido-tranexamico",
@@ -727,10 +763,12 @@
   "ped": "Crianças >1 ano: ≈20 mg/kg/dia (dados limitados); cirurgia cardíaca pediátrica: posologia não estabelecida. Trauma: 15 mg/kg, máx. 1 g (não consta do RCM; confirmar).",
   "gr": "Atravessa a placenta; dados não conclusivos sobre risco: usar só após avaliação rigorosa de risco fetal/benefício materno; mulheres em idade fértil: contraceção eficaz. Usado na hemorragia pós-parto (não consta do RCM; confirmar).",
   "tags": "antifibrinolitico",
-  "fonte": "Ficha técnica Amchafibrin 500 mg solução injetável (AEMPS/CIMA, Espanha, nreg 53939), de 30-07-2026, e Amchafibrin 500 mg comprimidos (nreg 88279), de 16-06-2026, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Amchafibrin 500 mg solução injetável (AEMPS/CIMA, Espanha, nreg 53939), de 30-07-2026, e Amchafibrin 500 mg comprimidos (nreg 88279), de 16-06-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53939/FT_53939.html",
   "al": "Passa para o leite (≈1/100 da concentração materna); injetável: amamentação não recomendada; comprimidos: efeito antifibrinolítico no lactente improvável, mas recomenda-se precaução.",
-  "vias": "PO, IV, tópica"
+  "vias": "PO, IV, tópica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "fitomenadiona",
@@ -757,10 +795,12 @@
   "ped": "Prevenção da doença hemorrágica do recém-nascido: ≥36 semanas: 1 mg IM ao nascer ou 2 mg oral ao nascer, 2 mg aos 4–7 dias e 2 mg ao 1.º mês (3.ª dose omissível se aleitamento artificial exclusivo); risco especial ou <36 semanas com ≥2,5 kg: 1 mg IM/IV ao nascer; <2,5 kg: 0,4 mg/kg IM/IV (não exceder). Tratamento: 1 mg IV inicialmente. Usar a apresentação pediátrica (2 mg/0,2 mL) e confirmar a dose (erros de 10×). Crianças >1 ano: ≈1/10 da dose IV do adulto (0,3 mg/kg: não consta do RCM; confirmar).",
   "gr": "Pode ser administrada na gravidez se necessária, nas doses recomendadas. Não se recomenda como profilaxia da doença hemorrágica do recém-nascido no fim da gestação (atravessa mal a placenta).",
   "tags": "vitamina, antidoto",
-  "fonte": "Ficha técnica Konakion 10 mg/mL e Konakion 2 mg/0,2 mL pediátrico (AEMPS/CIMA, Espanha, nreg 27262), de 06-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Konakion 10 mg/mL e Konakion 2 mg/0,2 mL pediátrico (AEMPS/CIMA, Espanha, nreg 27262), de 06-10-2023, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/27262/FT_27262.html",
   "al": "Só uma pequena fração passa para o leite; a doses terapêuticas sem risco para o recém-nascido; não recomendada como profilaxia da doença hemorrágica do recém-nascido.",
-  "vias": "PO, IV"
+  "vias": "PO, IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "complexo-protrombinico",
@@ -787,10 +827,12 @@
   "ped": "Sem dados na população pediátrica.",
   "gr": "Segurança não estabelecida: usar só se claramente indicado.",
   "tags": "hemostatico, antidoto",
-  "fonte": "Ficha técnica Octaplex 1000 UI pó e solvente para solução para perfusão (AEMPS/CIMA, Espanha, nreg 80417), de 02-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Octaplex 1000 UI pó e solvente para solução para perfusão (AEMPS/CIMA, Espanha, nreg 80417), de 02-12-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/80417/FT_80417.html",
   "al": "Segurança não estabelecida: usar só se claramente indicado.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "idarucizumab",
@@ -817,9 +859,11 @@
   "ped": "Não estabelecido.",
   "gr": "Sem dados; pode ser usado se o benefício clínico esperado superar o risco.",
   "tags": "antidoto",
-  "fonte": "RCM Praxbind (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Praxbind (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/praxbind-epar-product-information_pt.pdf",
   "al": "Desconhece-se se é excretado no leite humano.",
-  "vias": "IV"
+  "vias": "IV",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

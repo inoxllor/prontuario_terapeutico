@@ -24,10 +24,12 @@
   "ped": "Titular ao alvo de SpO₂.",
   "gr": "Utilizável se necessário (normobárica: indicações vitais, doente crítica ou hipoxemia); hiperbárica com precaução, permissível em indicações vitais (p. ex., intoxicação por CO).",
   "tags": "gas-medicinal",
-  "fonte": "Ficha técnica Oxígeno medicinal Air Liquide 200 bar gás comprimido medicinal em garrafa (AEMPS/CIMA, Espanha, nreg 66972), de 05-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Oxígeno medicinal Air Liquide 200 bar gás comprimido medicinal em garrafa (AEMPS/CIMA, Espanha, nreg 66972), de 05-09-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Pode ser usado durante a amamentação sem risco para o lactente.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66972/FT_66972.html",
-  "vias": "inalatória"
+  "vias": "inalatória",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "oxigenio-protoxido-azoto",
@@ -64,9 +66,11 @@
   "ped": "Utilizável em crianças cooperantes (habitualmente ≥1 mês, conforme RCM).",
   "gr": "Pode ser usado se clinicamente necessário (sem toxicidade malformativa em >1000 gestações expostas no 1.º trimestre); usado no trabalho de parto, com vigilância do recém-nascido.",
   "tags": "gas-medicinal, analgesico",
-  "fonte": "Ficha técnica Kalinox 50%/50% gás comprimido medicinal (AEMPS/CIMA, Espanha, nreg 67701), de 26-06-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Kalinox 50%/50% gás comprimido medicinal (AEMPS/CIMA, Espanha, nreg 67701), de 26-06-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Sem necessidade de interromper a amamentação após administração de curta duração.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/67701/FT_67701.html",
-  "vias": "inalatória"
+  "vias": "inalatória",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

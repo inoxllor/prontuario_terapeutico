@@ -25,3 +25,9 @@ Sem fonte (sem correções): ampicilina, flucloxacilina, tinidazol, artemeter-lu
 
 ## PR
 19, 21, 22, 23, 24, 25, 26 e o PR final (grupos 11–20 e fichas base do grupo 1).
+
+## Validação pelo RG (12-12-2026)
+
+O RG validou os grupos 14, 19 e 20 um a um e depois todos os grupos, escolhendo "Todas exceto as 12 sem fonte". Resultado: 447 fichas com `validada: "2026-12-12"` e `revisor: "RG"`; a frase "Não validada por revisor clínico" saiu da `fonte`: o estado é mostrado a partir dos campos, para que uma cópia editada pelo utilizador não herde a declaração de validação.
+
+Ficam não validadas as 12 fichas sem RCM como fonte: ampicilina, flucloxacilina, tinidazol, artemeter-lumefantrina, tiocolquicosido, sucralfato, propiltiouracilo, nimesulida, clemastina, gluconato-de-calcio, anticorpos-antidigoxina, vacina-encefalite-carraca. Os códigos ATC e as interações estruturadas (`int`, Fase 3) não fazem parte desta validação.

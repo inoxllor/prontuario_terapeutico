@@ -24,10 +24,12 @@
   "ped": "Td (Diftavax): ≥7 anos. Tdpa (Boostrix): ≥4 anos. Em menores: vacinas combinadas pediátricas conforme PNV (não consta do RCM; confirmar).",
   "gr": "Td: pode ser administrada no 2.º e 3.º trimestres (experiência sem efeitos nocivos). Tdpa (Boostrix): recomendada em cada gravidez, segundo recomendações oficiais (2.º ou 3.º trimestre); não se espera dano fetal.",
   "tags": "vacina, vacina-inativada",
-  "fonte": "Fichas técnicas Diftavax (AEMPS/CIMA, Espanha, nreg 61025), de 13-12-2024, e Boostrix (nreg 63684), de 21-09-2023, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Diftavax (AEMPS/CIMA, Espanha, nreg 61025), de 13-12-2024, e Boostrix (nreg 63684), de 21-09-2023, consultadas em 11-12-2026. Confirmar no RCM português.",
   "al": "Td: a amamentação não é contraindicação. Tdpa: sem risco esperado para o lactente (antigénios inativados); avaliar benefício-risco.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61025/FT_61025.html",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-gripe",
@@ -54,10 +56,12 @@
   "ped": "≥6 meses: 0,5 ml (vacina inativada Influvac); <6 meses: segurança e eficácia não estabelecidas. Vacina viva nasal: 2–17 anos (não consta do RCM; confirmar).",
   "gr": "Recomendada em qualquer trimestre (inativada).",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Ficha técnica Influvac suspensão injetável em seringa pré-cheia (AEMPS/CIMA, Espanha, nreg 89673), de 14-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Influvac suspensão injetável em seringa pré-cheia (AEMPS/CIMA, Espanha, nreg 89673), de 14-08-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Pode ser utilizada durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/89673/FT_89673.html",
-  "vias": "IM, nasal"
+  "vias": "IM, nasal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-pneumococica",
@@ -84,10 +88,12 @@
   "ped": "Lactentes 6 semanas–15 meses: 3 doses (1.ª às 6 semanas–2 meses, intervalo ≥4 semanas) + reforço aos 11–15 meses. Não vacinados: 7–<12 meses: 2 doses (≥4 semanas) + 3.ª no 2.º ano; 12–<24 meses: 2 doses (≥8 semanas); 2–<5 anos: 1 dose; 5–<18 anos: 1 dose. Esquema nacional conforme PNV.",
   "gr": "Considerar apenas se os benefícios superarem os riscos (sem dados em grávidas; sem efeitos nefastos em animais).",
   "tags": "vacina, vacina-inativada",
-  "fonte": "RCM Prevenar 20 (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Prevenar 20 (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Desconhece-se se é excretada no leite; ponderar o benefício da amamentação e a necessidade clínica da mãe.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prevenar-20-epar-product-information_pt.pdf",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-hepatite-a",
@@ -114,10 +120,12 @@
   "ped": "Havrix 720 Junior (0,5 ml): 1–15 anos (e até 18 anos se necessário); 1 dose + reforço aos 6–12 meses (até 5 anos). <1 ano: segurança e eficácia não estabelecidas.",
   "gr": "Pode ser considerada se necessário (dados moderados em grávidas sem malformações nem toxicidade fetal/neonatal).",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Ficha técnica Havrix 1440 Adulto (AEMPS/CIMA, Espanha, nreg 61250), de 28-03-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Havrix 1440 Adulto (AEMPS/CIMA, Espanha, nreg 61250), de 28-03-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Desconhece-se se é excretada no leite; risco considerado insignificante; usar só se claramente necessário.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61250/FT_61250.html",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-hepatite-b",
@@ -144,10 +152,12 @@
   "ped": "Desde o nascimento até 15 anos: HBVAXPRO 5 µg/0,5 ml (Engerix-B Junior 10 µg), 3 doses aos 0, 1, 6 meses (ou 0, 1, 2 + 12 meses). PNV: ao nascer, 2 e 6 meses (não consta do RCM; confirmar). Recém-nascido de mãe portadora: imunoglobulina anti-VHB em ≤24 h e 1.ª dose da vacina em ≤7 dias (podem dar-se em simultâneo, em locais diferentes); doses seguintes conforme esquema nacional.",
   "gr": "Usar só se o potencial benefício justificar o risco para o feto (sem dados clínicos).",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "RCM HBVAXPRO (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento; Ficha técnica Engerix-B 20 µg/1 ml (AEMPS/CIMA, Espanha, nreg 60653), de 13-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "RCM HBVAXPRO (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento; Ficha técnica Engerix-B 20 µg/1 ml (AEMPS/CIMA, Espanha, nreg 60653), de 13-09-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Sem dados clínicos sobre o uso na amamentação.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/hbvaxpro-epar-product-information_pt.pdf",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-febre-tifoide",
@@ -174,10 +184,12 @@
   "ped": "Injetável ≥2 anos (mesma dose que adultos; resposta pode ser inadequada <2 anos); oral ≥5 anos (mesma posologia).",
   "gr": "Injetável: só se realmente necessário, após avaliação benefício-risco. Oral: não administrar, exceto se absolutamente necessário (risco elevado de infeção).",
   "tags": "vacina, medicina-viajante",
-  "fonte": "Fichas técnicas Typhim Vi (AEMPS/CIMA, Espanha, nreg 61509), de 10-12-2026, e Vivotif (nreg 83589), de 15-01-2024, consultadas em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Fichas técnicas Typhim Vi (AEMPS/CIMA, Espanha, nreg 61509), de 10-12-2026, e Vivotif (nreg 83589), de 15-01-2024, consultadas em 11-12-2026. Confirmar no RCM português.",
   "al": "Injetável: precaução. Oral: S. Typhi Ty21a não é absorvida; só se absolutamente necessário.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61509/FT_61509.html",
-  "vias": "PO, IM"
+  "vias": "PO, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-febre-amarela",
@@ -209,9 +221,11 @@
   "ped": "≥9 meses (6–9 meses só se risco elevado inevitável).",
   "gr": "Vacina viva atenuada: não administrar na gravidez, salvo se claramente necessário (viagem inadiável para zona de alto risco), após avaliação benefício-risco; dados limitados sem efeitos adversos.",
   "tags": "vacina, vacina-viva, medicina-viajante",
-  "fonte": "Ficha técnica Stamaril (AEMPS/CIMA, Espanha, nreg 65098), de 13-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Stamaril (AEMPS/CIMA, Espanha, nreg 65098), de 13-12-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65098/FT_65098.html",
-  "vias": "IM, SC"
+  "vias": "IM, SC",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-raiva",
@@ -243,10 +257,12 @@
   "ped": "Mesmo esquema.",
   "gr": "Pós-exposição: pode ser administrada em grávidas. Pré-exposição: se o benefício potencial exceder o risco para o feto.",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Ficha técnica Rabipur (AEMPS/CIMA, Espanha, nreg 80926), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Rabipur (AEMPS/CIMA, Espanha, nreg 80926), de 27-04-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Pós-exposição: pode ser administrada em lactantes. Pré-exposição: se o benefício potencial exceder o risco para o lactente (sem risco identificado).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/80926/FT_80926.html",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-colera",
@@ -267,10 +283,12 @@
   "ped": "2–<6 anos: 3 doses (intervalo ≥1 semana; reiniciar se >6 semanas), reforço em 6 meses; usar metade da solução tampão (≈75 ml). <2 anos: não recomendado.",
   "gr": "Pode ser administrada após análise cuidadosa benefício-risco (sem ensaio clínico específico; 196 grávidas expostas sem efeito prejudicial).",
   "tags": "vacina, medicina-viajante",
-  "fonte": "RCM Dukoral (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Dukoral (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Pode ser administrada após análise cuidadosa benefício-risco.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/dukoral-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-encefalite-japonesa",
@@ -297,10 +315,12 @@
   "ped": "2 meses–<3 anos: 2 doses de 0,25 ml (dias 0 e 28); 3–17 anos: 2 doses de 0,5 ml (dias 0 e 28). Reforço 12–24 meses depois (0,25 ml aos 14 meses–3 anos; 0,5 ml aos 3–18 anos). <2 meses: segurança e eficácia não estabelecidas.",
   "gr": "Evitar na gravidez, como medida de precaução (dados limitados).",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "RCM Ixiaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Ixiaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Evitar durante o aleitamento, como medida de precaução (exposição sistémica da mulher insignificante).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ixiaro-epar-product-information_pt.pdf",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-encefalite-carraca",
@@ -355,10 +375,12 @@
   "ped": "Segurança e eficácia em crianças e adolescentes não estabelecidas; sem dados.",
   "gr": "Sem dados em grávidas (estudos em animais sem efeitos nefastos); preferível evitar, por precaução.",
   "tags": "vacina, vacina-inativada",
-  "fonte": "RCM Shingrix (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Shingrix (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Efeito nos lactentes não estudado; desconhece-se se é excretada no leite humano.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/shingrix-epar-product-information_pt.pdf",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-vsr",
@@ -379,10 +401,12 @@
   "ped": "Segurança e eficácia em <18 anos não estabelecidas. Lactentes: proteção com anticorpo monoclonal (nirsevimab) ou, por via materna, Abrysvo (24–36 semanas).",
   "gr": "Abrysvo: indicada às 24–36 semanas (>4000 expostas sem malformações nem toxicidade fetal/neonatal; não estudada <24 semanas). Arexvy: não recomendado na gravidez (aumento de nascimentos prematuros com vacina experimental sem adjuvante em estudo).",
   "tags": "vacina, vacina-inativada",
-  "fonte": "RCM Abrysvo e RCM Arexvy (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos. Não validada por revisor clínico.",
+  "fonte": "RCM Abrysvo e RCM Arexvy (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos.",
   "al": "Abrysvo: desconhece-se se é excretado no leite; sem efeitos adversos observados em lactentes de vacinadas. Arexvy: não recomendado em mulheres a amamentar.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/abrysvo-epar-product-information_pt.pdf",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "vacina-meningococica-acwy",
@@ -409,10 +433,12 @@
   "ped": "Nimenrix: 6 semanas–<6 meses: 2 doses com 2 meses de intervalo; <12 meses: reforço aos 12 meses (≥2 meses após a última dose); ≥6 meses: 1 dose. MenQuadfi: ≥6 semanas: 2 doses (≥2 meses) + reforço no 2.º ano de vida; ≥12 meses: 1 dose.",
   "gr": "Administrar só quando claramente necessário (experiência limitada; sem efeitos nefastos em animais).",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "RCM Nimenrix e RCM MenQuadfi (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos. Não validada por revisor clínico.",
+  "fonte": "RCM Nimenrix e RCM MenQuadfi (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos.",
   "al": "Desconhece-se se é excretada no leite; administrar só se os benefícios superarem os riscos.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/nimenrix-epar-product-information_pt.pdf",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "imunoglobulina-antitetanica",
@@ -439,10 +465,12 @@
   "ped": "Mesma dose.",
   "gr": "Segurança não demonstrada em ensaios controlados; administrar com precaução (a experiência com imunoglobulinas indica ausência de efeitos prejudiciais esperados no feto ou recém-nascido).",
   "tags": "imunoglobulina",
-  "fonte": "Ficha técnica Gamma Anti-Tétanos Grifols 250 UI (AEMPS/CIMA, Espanha, nreg 63857), de 26-09-2017, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Gamma Anti-Tétanos Grifols 250 UI (AEMPS/CIMA, Espanha, nreg 63857), de 26-09-2017, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Administrar com precaução (sem efeitos prejudiciais esperados com imunoglobulinas).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63857/FT_63857.html",
-  "vias": "IM"
+  "vias": "IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "imunoglobulina-anti-d",
@@ -469,9 +497,11 @@
   "ped": "Transfusão incompatível: 0–18 anos, mesma dose por volume transfundido que no adulto; dose determinada com especialista em transfusão. Indicação obstétrica: não aplicável.",
   "gr": "Utilizada durante a gravidez; sem efeitos adversos em 432 recém-nascidos de mulheres tratadas antes do parto.",
   "tags": "imunoglobulina",
-  "fonte": "Ficha técnica Rhophylac 300 microgramos/2 ml (AEMPS/CIMA, Espanha, nreg 69377), de 08-08-2019, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Rhophylac 300 microgramos/2 ml (AEMPS/CIMA, Espanha, nreg 69377), de 08-08-2019, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Pode ser usada na amamentação (as imunoglobulinas passam para o leite; sem reações adversas notificadas em lactentes).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/69377/FT_69377.html",
-  "vias": "IV, IM"
+  "vias": "IV, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]

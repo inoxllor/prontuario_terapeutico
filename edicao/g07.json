@@ -18,10 +18,12 @@
   "ped": "Adolescentes com mais de 12 anos: mesma posologia do adulto. Sem dados em menores de 12 anos.",
   "gr": "Pode ser utilizado na gravidez, sob supervisão de profissional de saúde. Nas últimas 4–6 semanas, inserir o comprimido diretamente com o dedo, sem aplicador.",
   "tags": "antifungico",
-  "fonte": "Ficha técnica Gine-Canesten 500 mg comprimido vaginal (AEMPS/CIMA, Espanha, nreg 56755), de 16-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. | Ficha técnica Gine-Canesten 100 mg comprimidos vaginales (AEMPS/CIMA, Espanha, nreg 52624), de 16-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Gine-Canesten 500 mg comprimido vaginal (AEMPS/CIMA, Espanha, nreg 56755), de 16-12-2024, consultada em 11-12-2026. Confirmar no RCM português. | Ficha técnica Gine-Canesten 100 mg comprimidos vaginales (AEMPS/CIMA, Espanha, nreg 52624), de 16-12-2024, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Pode ser utilizado na amamentação (absorção sistémica mínima).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/56755/FT_56755.html",
-  "vias": "PO, tópica, vaginal"
+  "vias": "PO, tópica, vaginal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "metronidazol-vaginal",
@@ -48,10 +50,12 @@
   "ped": "Não aplicável.",
   "gr": "Atravessa a placenta e não há dados suficientes de segurança: avaliar cuidadosamente o risco/benefício.",
   "tags": "nitroimidazol",
-  "fonte": "Ficha técnica Flagyl 500 mg comprimidos vaginales (AEMPS/CIMA, Espanha, nreg 34985), de 01-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Flagyl 500 mg comprimidos vaginales (AEMPS/CIMA, Espanha, nreg 34985), de 01-08-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Excretado no leite materno: evitar a administração desnecessária durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/34985/FT_34985.html",
-  "vias": "vaginal"
+  "vias": "vaginal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "estriol-vaginal",
@@ -72,10 +76,12 @@
   "ped": "Não aplicável.",
   "gr": "Não indicado na gravidez; se ocorrer gravidez, suspender de imediato.",
   "tags": "estrogenio",
-  "fonte": "Ficha técnica Blissel 50 microgramos/g gel vaginal (AEMPS/CIMA, Espanha, nreg 72726), de 09-05-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Blissel 50 microgramos/g gel vaginal (AEMPS/CIMA, Espanha, nreg 72726), de 09-05-2022, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Não indicado na amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/72726/FT_72726.html",
-  "vias": "tópica, vaginal"
+  "vias": "tópica, vaginal",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "metilergometrina",
@@ -112,10 +118,12 @@
   "ped": "Não aplicável.",
   "gr": "Indicação pós-parto; contraindicado na gravidez.",
   "tags": "ocitocico, ergotamina",
-  "fonte": "Ficha técnica Methergin 0,2 mg/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 25658), de 31-08-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Methergin 0,2 mg/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 25658), de 31-08-2023, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Não recomendado: passa para o leite (intoxicação em lactentes) e pode reduzir a secreção láctea. Não amamentar durante o tratamento até 12 h após a última dose; desprezar o leite produzido nesse período.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/25658/FT_25658.html",
-  "vias": "PO, IV, IM"
+  "vias": "PO, IV, IM",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tansulosina",
@@ -152,9 +160,11 @@
   "ped": "Sem indicação em menores de 18 anos (segurança e eficácia não estabelecidas).",
   "gr": "Não indicado em mulheres (uso exclusivo em homens).",
   "tags": "bloqueador-alfa",
-  "fonte": "Ficha técnica Omnic 0,4 mg cápsulas de liberación modificada (AEMPS/CIMA, Espanha, nreg 61426), de 29-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Omnic 0,4 mg cápsulas de liberación modificada (AEMPS/CIMA, Espanha, nreg 61426), de 29-07-2022, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61426/FT_61426.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "silodosina",
@@ -191,10 +201,12 @@
   "ped": "Sem utilização relevante na população pediátrica (HBP).",
   "gr": "Não aplicável (uso exclusivo em homens).",
   "tags": "bloqueador-alfa",
-  "fonte": "RCM Urorec (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Urorec (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Não aplicável (uso exclusivo em homens).",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/urorec-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "alfuzosina",
@@ -231,9 +243,11 @@
   "ped": "Eficácia não demonstrada em crianças dos 2 aos 16 anos: não indicada.",
   "gr": "Não aplicável (uso exclusivo em homens).",
   "tags": "bloqueador-alfa",
-  "fonte": "Ficha técnica Unibenestan 10 mg comprimidos de liberación prolongada (AEMPS/CIMA, Espanha, nreg 63605), de 25-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Unibenestan 10 mg comprimidos de liberación prolongada (AEMPS/CIMA, Espanha, nreg 63605), de 25-05-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63605/FT_63605.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "finasterida",
@@ -254,10 +268,12 @@
   "ped": "Contraindicada.",
   "gr": "Contraindicada (malformações dos genitais externos em fetos masculinos).",
   "tags": "inibidor-5-alfa-redutase",
-  "fonte": "Ficha técnica Proscar 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 59830), de 02-10-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico. | Ficha técnica Propecia 1 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 62441), de 15-04-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Proscar 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 59830), de 02-10-2024, consultada em 11-12-2026. Confirmar no RCM português. | Ficha técnica Propecia 1 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 62441), de 15-04-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Desconhece-se se é excretada no leite humano; não indicada em mulheres.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59830/FT_59830.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "dutasterida",
@@ -284,10 +300,12 @@
   "ped": "Contraindicada.",
   "gr": "Contraindicada em mulheres (inibe o desenvolvimento dos genitais externos de fetos masculinos). Se a parceira estiver ou puder estar grávida, usar preservativo para evitar a exposição ao sémen.",
   "tags": "inibidor-5-alfa-redutase",
-  "fonte": "Ficha técnica Avidart 0,5 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 65178), de 25-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Avidart 0,5 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 65178), de 25-05-2026, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Desconhece-se se é excretada no leite materno; contraindicada em mulheres.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65178/FT_65178.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "solifenacina",
@@ -319,10 +337,12 @@
   "ped": "Segurança e eficácia não estabelecidas: não deve ser utilizada em crianças.",
   "gr": "Sem dados clínicos em grávidas; estudos em animais sem efeitos nocivos diretos. Prescrever com precaução.",
   "tags": "anticolinergico, antimuscarinico-urinario",
-  "fonte": "Ficha técnica Vesicare 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 66258), de 22-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Vesicare 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 66258), de 22-07-2022, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Evitar durante a amamentação (sem dados em humanos; excretada no leite em ratinhos com atraso de desenvolvimento das crias).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66258/FT_66258.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "oxibutinina",
@@ -354,10 +374,12 @@
   "ped": "≥5 anos: 10 mg/dia, em tomas espaçadas pelo menos 4 h. <5 anos: segurança e eficácia não estabelecidas.",
   "gr": "Evitar.",
   "tags": "anticolinergico, antimuscarinico-urinario",
-  "fonte": "Ficha técnica Ditropan 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 57185), de 31-10-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Ditropan 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 57185), de 31-10-2023, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Excretada em pequena quantidade no leite: uso não recomendado durante a amamentação.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57185/FT_57185.html",
-  "vias": "PO, transdérmica"
+  "vias": "PO, transdérmica",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "mirabegrom",
@@ -394,10 +416,12 @@
   "ped": "HND, 3 a <18 anos: iniciar com 25 mg 1×/dia com alimentos (comprimidos se ≥35 kg; granulado para suspensão oral se <35 kg); se necessário, subir a 50 mg após 4–8 semanas. BH sem HND: segurança e eficácia não estabelecidas em <18 anos.",
   "gr": "Não recomendado na gravidez nem em mulheres com potencial para engravidar sem contraceção (toxicidade reprodutiva em animais).",
   "tags": "agonista-beta3",
-  "fonte": "RCM Betmiga (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Betmiga (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Não deve ser utilizado durante a amamentação.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/betmiga-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "sildenafil",
@@ -439,10 +463,12 @@
   "ped": "Disfunção erétil: não indicado em menores de 18 anos. HAP ≥1 ano: 10–20 mg 3×/dia por peso (RCM de Revatio; confirmar).",
   "gr": "Não indicado em mulheres; sem estudos adequados em grávidas ou a amamentar (estudos em ratos e coelhos sem efeitos adversos relevantes). HAP: uso especializado.",
   "tags": "inibidor-pde5, medicina-viajante",
-  "fonte": "RCM Viagra (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Viagra (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Não indicado em mulheres; sem estudos adequados em amamentação.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/viagra-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "tadalafil",
@@ -484,10 +510,12 @@
   "ped": "Sem utilização relevante na disfunção erétil em menores de 18 anos. HAP ≥6 meses: uso especializado (não consta do RCM Cialis; confirmar).",
   "gr": "Preferível evitar na gravidez (dados muito limitados); não indicado em mulheres.",
   "tags": "inibidor-pde5",
-  "fonte": "RCM Cialis (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
+  "fonte": "RCM Cialis (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "al": "Excretado no leite em animais; não deve ser utilizado durante a amamentação.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/cialis-epar-product-information_pt.pdf",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  },
  {
   "id": "citrato-de-potassio",
@@ -524,8 +552,10 @@
   "ped": "Uso especializado.",
   "gr": "Administrar sob estrito controlo médico.",
   "tags": "potassio, alcalinizante-urinario",
-  "fonte": "Ficha técnica Acalka 1080 mg comprimidos de liberación prolongada (AEMPS/CIMA, Espanha, nreg 60014), de 03-06-2016, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "fonte": "Ficha técnica Acalka 1080 mg comprimidos de liberación prolongada (AEMPS/CIMA, Espanha, nreg 60014), de 03-06-2016, consultada em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60014/FT_60014.html",
-  "vias": "PO"
+  "vias": "PO",
+  "validada": "2026-12-12",
+  "revisor": "RG"
  }
 ]
