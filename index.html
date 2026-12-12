@@ -419,7 +419,10 @@ function renal(){const a=num(RV.age),w=num(RV.wt),h=num(RV.ht),F=RV.sex==="F";le
  if(r.bsa)r.egfrAbs=r.egfr*r.bsa/1.73;
  const e=r.egfr;r.st=e>=90?"G1":e>=60?"G2":e>=45?"G3a":e>=30?"G3b":e>=15?"G4":"G5";return r}
 function bands(ir){const segs=String(ir||"").split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map(s=>s.trim()).filter(Boolean);const mTFG=/\b(TFG|eGFR)\b/i.test(ir);
- return segs.map(t=>{let m,lo=null,hi=null;if(m=t.match(/(\d+)\s*[–-]\s*(\d+)/)){lo=+m[1];hi=+m[2]+0.999}else if(m=t.match(/≤\s*(\d+)/)){lo=0;hi=+m[1]+0.999}else if(m=t.match(/<\s*(\d+)/)){lo=0;hi=+m[1]-0.001}else if(m=t.match(/[≥]\s*(\d+)/)){lo=+m[1];hi=1e9}else if(m=t.match(/>\s*(\d+)/)){lo=+m[1]+0.001;hi=1e9}return {t,lo,hi,tfg:/\b(TFG|eGFR)\b/i.test(t)||mTFG}})}
+ return segs.map(t=>{const [lo,hi]=bandLim(t);return {t,lo,hi,tfg:/\b(TFG|eGFR)\b/i.test(t)||mTFG}})}
+/* Limites da condição renal: usa a 1.ª expressão que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). */
+const BAND_P=[[/(\d+)\s*[–-]\s*(\d+)/,m=>[+m[1],+m[2]+0.999]],[/≤\s*(\d+)/,m=>[0,+m[1]+0.999]],[/<\s*(\d+)/,m=>[0,+m[1]-0.001]],[/≥\s*(\d+)/,m=>[+m[1],1e9]],[/>\s*(\d+)/,m=>[+m[1]+0.001,1e9]]];
+function bandLim(t){let best=null;for(const [re,f] of BAND_P){const m=t.match(re);if(m&&(!best||m.index<best.i))best={i:m.index,v:f(m)}}return best?best.v:[null,null]}
 function renderRenal(){const o=$("#cout");if(!o)return;const r=renal();const d=M[openId];
  if(!r){o.innerHTML=`<p class="msg">Preencha idade, peso e creatinina.</p>`;markIR(null);return}
  o.innerHTML=`<div class="big"><div><span>ClCr (Cockcroft-Gault)</span><b>${f0(r.cg)}</b><small>mL/min · ${esc(r.why)}, ${f1(r.used)} kg</small></div><div><span>TFGe (CKD-EPI 2021)</span><b>${f0(r.egfr)}</b><small>mL/min/1,73 m² · estádio ${r.st}</small></div>${r.egfrAbs?`<div><span>TFGe absoluta</span><b>${f0(r.egfrAbs)}</b><small>mL/min · SC ${f1(r.bsa)} m²</small></div>`:""}</div>

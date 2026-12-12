@@ -92,17 +92,30 @@ export interface Escalao {
   usaTfg: boolean;
 }
 
+type Limites = [number | null, number | null];
+const PADROES_LIMITE: [RegExp, (m: RegExpMatchArray) => Limites][] = [
+  [/(\d+)\s*[–-]\s*(\d+)/, (m) => [+m[1]!, +m[2]! + 0.999]],
+  [/≤\s*(\d+)/, (m) => [0, +m[1]! + 0.999]],
+  [/<\s*(\d+)/, (m) => [0, +m[1]! - 0.001]],
+  [/≥\s*(\d+)/, (m) => [+m[1]!, 1e9]],
+  [/>\s*(\d+)/, (m) => [+m[1]! + 0.001, 1e9]],
+];
+/** Limites da condição renal: a 1.ª expressão que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). Igual a `bandLim` da v1. */
+function limites(t: string): Limites {
+  let melhor: { i: number; v: Limites } | null = null;
+  for (const [re, f] of PADROES_LIMITE) {
+    const m = t.match(re);
+    if (m && (!melhor || m.index! < melhor.i)) melhor = { i: m.index!, v: f(m) };
+  }
+  return melhor ? melhor.v : [null, null];
+}
+
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */
 export function escaloes(ir: string | undefined): Escalao[] {
   const txt = String(ir ?? "");
   const tudoTfg = /\b(TFG|eGFR)\b/i.test(txt);
   return txt.split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map((s) => s.trim()).filter(Boolean).map((t) => {
-    let m: RegExpMatchArray | null, min: number | null = null, max: number | null = null;
-    if ((m = t.match(/(\d+)\s*[–-]\s*(\d+)/))) { min = +m[1]!; max = +m[2]! + 0.999; }
-    else if ((m = t.match(/≤\s*(\d+)/))) { min = 0; max = +m[1]! + 0.999; }
-    else if ((m = t.match(/<\s*(\d+)/))) { min = 0; max = +m[1]! - 0.001; }
-    else if ((m = t.match(/≥\s*(\d+)/))) { min = +m[1]!; max = 1e9; }
-    else if ((m = t.match(/>\s*(\d+)/))) { min = +m[1]! + 0.001; max = 1e9; }
+    const [min, max] = limites(t);
     return { texto: t, min, max, usaTfg: /\b(TFG|eGFR)\b/i.test(t) || tudoTfg };
   });
 }

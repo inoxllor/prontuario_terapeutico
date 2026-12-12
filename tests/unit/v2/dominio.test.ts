@@ -77,6 +77,12 @@ describe("escalões de ajuste renal", () => {
     expect(l.map((e) => [e.min, e.max])).toEqual([[30, 49.999], [0, 29.999], [50, 1e9]]);
     expect(l.every((e) => !e.usaTfg)).toBe(true);
   });
+  it("usa os limites da condição renal e não o intervalo de administração (famotidina)", () => {
+    const [e] = escaloes(porId("famotidina").ir);
+    expect([e!.min, e!.max]).toEqual([0, 49.999]);
+    const r = calcularRenal({ idade: 80, sexo: "M", peso: 60, creatinina: 2.0, unidade: "mg" })!;
+    expect(escalaoAplicavel(escaloes(porId("famotidina").ir), r)?.escalao.texto).toContain("<50");
+  });
 });
 
 describe("interações (paridade com a v1)", () => {
