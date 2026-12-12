@@ -8,7 +8,7 @@
  *  - Tipos de letra do Google: cópia local, atualizada em segundo plano.
  * Não guarda nem envia dados do utilizador (fichas próprias e calculadora ficam no localStorage da página).
  */
-const VERSAO = "2026-12-10.3";
+const VERSAO = "2026-12-12.1";
 const NUCLEO = "prontuario-nucleo-" + VERSAO;
 const DADOS = "prontuario-dados";
 const FONTES = "prontuario-fontes";
@@ -17,7 +17,7 @@ const PACOTES = [
   "edicao/g01.json", "edicao/g02.json", "edicao/g03.json", "edicao/g04.json", "edicao/g05.json",
   "edicao/g06.json", "edicao/g07.json", "edicao/g08.json", "edicao/g09.json", "edicao/g10.json",
   "edicao/g11.json", "edicao/g12.json", "edicao/g13.json", "edicao/g14.json", "edicao/g15.json",
-  "edicao/g16.json", "edicao/g17.json", "edicao/g18.json", "edicao/g19.json", "edicao/g20.json",
+  "edicao/g16.json", "edicao/g17.json", "edicao/g18.json", "edicao/g19.json", "edicao/g20.json", "edicao/g21.json",
   "farmacos.json",
 ];
 const ESPERA_REDE_MS = 6000;

@@ -169,6 +169,13 @@ test("ficha validada mostra quem validou e quando", async ({ page }) => {
   await abrirFicha(page, "oxigenio");
   await expect(page.locator("article.mono .meta")).toContainText("Validada pelo RG em 12-12-2026");
 });
+test("grupo 21 Plantas medicinais: aparece no índice e as fichas abrem como não validadas", async ({ page }) => {
+  await abrir(page);
+  await expect(page.locator('#idx button[data-g="21"]')).toContainText("Plantas medicinais");
+  await abrirFicha(page, "hipericao");
+  await expect(page.locator("article.mono .grp")).toContainText("21 Plantas medicinais");
+  await expect(page.locator("article.mono .meta")).not.toContainText("Validada pelo");
+});
 test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ page }) => {
   await abrir(page);
   await abrirFicha(page, "metformina");

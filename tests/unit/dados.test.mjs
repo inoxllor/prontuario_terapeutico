@@ -31,8 +31,8 @@ describe("validarFicha", () => {
   it("rejeita id com maiúsculas, espaços ou acentos", () => {
     for (const id of ["Amoxicilina", "acido valproico", "ácido", "", 3]) expect(validarFicha({ ...valida(), id }, PT).erros.join()).toMatch(/id inválido/);
   });
-  it("rejeita grupo fora de 1–20", () => {
-    for (const grupo of [0, 21, "1", 1.5]) expect(validarFicha({ ...valida(), grupo }, PT).erros.join()).toMatch(/grupo inválido/);
+  it("rejeita grupo fora de 1–21", () => {
+    for (const grupo of [0, 22, "1", 1.5]) expect(validarFicha({ ...valida(), grupo }, PT).erros.join()).toMatch(/grupo inválido/);
   });
   it("rejeita subgrupo inexistente ou de outro grupo", () => {
     expect(validarFicha({ ...valida(), cod: "1.99.9" }, PT).erros.join()).toMatch(/inexistente/);

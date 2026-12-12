@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Novo grupo 21 **Plantas medicinais** (D21), fora da classificação do Prontuário, com as 3 primeiras fichas a partir das monografias da UE do HMPC/EMA: hipericão, valeriana e ginkgo (não validadas). O hipericão entra no verificador como indutor enzimático (contraindicações da monografia) e serotoninérgico; o ginkgo com anticoagulantes, antiagregantes, dabigatrano, nifedipina e efavirenz. ATC da OMS em `atc.json`. Relatório em `docs/revisoes/2026-12-12-plantas-lote1.md`.
+
 - Lighthouse CI em cada pull request (telemóvel, sobre o site montado): acessibilidade, desempenho, boas práticas e SEO, só informativo, nunca bloqueia o merge. Primeira medição local: v2 desempenho 58 (deslocamento de layout CLS 0,87), acessibilidade 100, boas práticas 100, SEO 90; v1 desempenho 88.
 
 - Fichas novas, lote 1 (9 DCI do Prontuário 11.ª ed. que não tinham ficha): cefotaxima, aztreonam, eritromicina, rifaximina, dalteparina, nadroparina, tirofibano, glibenclamida, colquicina. Texto a partir das fichas técnicas da AEMPS/CIMA (fonte e data em cada ficha), não validadas pelo RG; ATC da OMS em `atc.json`. Relatório em `docs/revisoes/2026-12-12-fichas-novas-lote1.md`. O total de fichas esperado pelos testes passa a estar num só sítio (`tests/total-fichas.mjs`).

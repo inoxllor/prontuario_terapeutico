@@ -69,6 +69,14 @@ test("v2: ficha validada mostra quem validou e quando", async ({ page }) => {
   await expect(page.getByTestId("estado-validacao")).toContainText("validada pelo RG em 12-12-2026");
 });
 
+test("v2: ficha do grupo 21 (plantas medicinais) não aparece como validada", async ({ page }) => {
+  await abrir(page);
+  await page.goto("./#/ficha/hipericao");
+  await expect(page.getByRole("heading", { level: 2 })).toContainText("Hipericão");
+  await expect(page.getByText("Plantas medicinais").first()).toBeVisible();
+  await expect(page.getByTestId("estado-validacao")).not.toContainText("validada pelo");
+});
+
 test("v2: posologia indica as vias de administração", async ({ page }) => {
   await semVias(page);
   await abrir(page);
