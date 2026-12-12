@@ -1426,11 +1426,11 @@
   "ea": "Mais frequentes com aprepitant do que com o esquema padrão: soluços, ↑ ALT, dispepsia, obstipação, cefaleias, ↓ apetite (quimioterapia altamente emetogénica); fadiga (moderadamente emetogénica).",
   "ci": "Hipersensibilidade ao aprepitant ou aos excipientes. Coadministração com pimozida, terfenadina, astemizol ou cisaprida.",
   "prec": "IH moderada (dados limitados) e grave (sem dados): precaução. Precaução com substratos orais do CYP3A4 de margem estreita (ciclosporina, tacrolímus, sirolímus, everolímus, alfentanilo, alcaloides da cravagem, fentanilo, quinidina); especial prudência com irinotecano. Varfarina: vigiar INR durante e até 14 dias após cada ciclo. Contraceção hormonal menos eficaz: usar método não hormonal durante e até 2 meses após a última dose. Contém sacarose.",
-  "intx": "Substrato, inibidor moderado e indutor do CYP3A4; indutor do CYP2C9. Durante o tratamento pode ↑ até cerca de 3× a exposição a substratos orais do CYP3A4 (pimozida, terfenadina, astemizol, cisaprida contraindicados). Dexametasona oral: reduzir a dose cerca de 50%. Após o tratamento, indução transitória do CYP2C9, CYP3A4 e glucuronidação: ↓ efeito da varfarina (vigiar INR 14 dias) e dos contracetivos hormonais (até 28 dias). Indutores fortes (rifampicina, fenitoína, carbamazepina, fenobarbital) e hipericão: ↓ aprepitant, evitar. Inibidores do CYP3A4 (ex. cetoconazol) ↑ aprepitant. Sem interação com digoxina (gp-P).",
+  "intx": "Substrato, inibidor moderado e indutor do CYP3A4; indutor do CYP2C9. Durante o tratamento pode ↑ até cerca de 3× a exposição a substratos orais do CYP3A4 (pimozida, terfenadina, astemizol, cisaprida contraindicados). Dexametasona oral: reduzir a dose habitual cerca de 50% (as doses do esquema da posologia já têm em conta a interação). Após o tratamento, indução transitória do CYP2C9, CYP3A4 e glucuronidação: ↓ efeito da varfarina (vigiar INR 14 dias) e dos contracetivos hormonais (até 28 dias). Indutores fortes (rifampicina, fenitoína, carbamazepina, fenobarbital) e hipericão: ↓ aprepitant, evitar. Inibidores do CYP3A4 (ex. cetoconazol) ↑ aprepitant. Sem interação com digoxina (gp-P).",
   "int": [
    [
     "dexametasona",
-    "↑ exposição à dexametasona: reduzir a dose oral cerca de 50%",
+    "↑ exposição à dexametasona oral (cerca de 2×): reduzir a dose habitual cerca de 50% (o esquema antiemético da posologia já vem reduzido); não se aplica à via oftálmica",
     2
    ],
    [
@@ -1469,7 +1469,7 @@
     2
    ]
   ],
-  "pos": "Quimioterapia altamente emetogénica: aprepitant 125 mg PO 1 h antes da quimioterapia no dia 1 e 80 mg de manhã nos dias 2 e 3; dexametasona 12 mg PO no dia 1 e 8 mg nos dias 2–4; antagonista 5-HT3 no dia 1.\nQuimioterapia moderadamente emetogénica: aprepitant 125 mg PO no dia 1 e 80 mg nos dias 2 e 3; dexametasona 12 mg PO no dia 1; antagonista 5-HT3 no dia 1.",
+  "pos": "Quimioterapia altamente emetogénica: aprepitant 125 mg PO 1 h antes da quimioterapia no dia 1 e 80 mg de manhã nos dias 2 e 3; dexametasona 12 mg PO no dia 1 e 8 mg nos dias 2–4 (doses já reduzidas pela interação); antagonista 5-HT3 no dia 1.\nQuimioterapia moderadamente emetogénica: aprepitant 125 mg PO no dia 1 e 80 mg nos dias 2 e 3; dexametasona 12 mg PO no dia 1 (dose já reduzida pela interação); antagonista 5-HT3 no dia 1.",
   "ir": "Sem ajuste (incluindo hemodiálise).",
   "ih": "IH ligeira: sem ajuste; moderada (dados limitados) e grave (sem dados): precaução.",
   "ped": "12–17 anos: 125 mg PO no dia 1 e 80 mg nos dias 2 e 3, com antagonista 5-HT3; se corticosteroide, 50% da dose habitual. <12 anos: cápsulas não estudadas (existe pó para suspensão oral a partir dos 6 meses).",
@@ -2081,7 +2081,7 @@
   "pos": "Adultos: iniciar 25–50 mg/dia PO e aumentar até 75–150 mg/dia em 3 tomas; não exceder 300 mg/dia salvo casos particulares.\nIdosos (≥65 anos): iniciar com cerca de metade da dose do adulto e aumentar gradualmente.",
   "ir": "Sem indicação específica no RCM.",
   "ih": "Sem ajuste específico; risco de lesão hepática e icterícia colestática (precaução).",
-  "ped": "Contraindicado <1 ano. 1–5 anos: 1 mg/kg/dia; >5 anos: 1/3 a metade da dose do adulto, segundo o peso.",
+  "ped": "Contraindicado <1 ano. Comprimidos contraindicados <6 anos (risco de asfixia); solução oral <6 anos só em circunstâncias excecionais numa unidade especializada. 1–5 anos: 1 mg/kg/dia; >5 anos: 1/3 a metade da dose do adulto, segundo o peso.",
   "gr": "Toxicidade reprodutiva no animal; não se pode excluir risco de malformações nem de perturbações do neurodesenvolvimento. Não recomendado na gravidez nem em mulheres férteis sem contraceção, salvo benefício superior ao risco. Exposição no 3.º trimestre: alterações respiratórias, bradicardia, hipotonia, sintomas extrapiramidais ou de abstinência e sinais atropínicos no recém-nascido.",
   "al": "Contraindicado durante a amamentação.",
   "tags": "antipsicotico, qt, sedativo, anticolinergico",
