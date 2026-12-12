@@ -6,11 +6,11 @@
   "cod": "19.1.1",
   "marcas": "Omnipaque",
   "apres": "sol. inj. 240, 300, 350 mg I/mL",
-  "ind": "Meio de contraste iodado não iónico para TC, angiografia, urografia e outros exames radiológicos.",
+  "ind": "Uso diagnóstico. Adultos: angiografia (incl. subtração digital, angiocardiografia, arteriografia), urografia, flebografia, TC com contraste; mielografia e TC das cisternas basais (subaracnoideu); artrografia, herniografia, histerossalpingografia, CPRE, sialografia e estudos do trato GI; determinação da TFG; mamografia com contraste. Crianças: angiocardiografia, urografia, TC, estudos GI e TFG.",
   "ea": "Náuseas, calor, reações alérgicas/anafilactoides (imediatas ou tardias); lesão renal associada ao contraste (risco baixo, maior com TFG <30); tirotoxicose induzida por iodo; extravasão.",
   "ci": "Hipertiroidismo manifesto não tratado; reação grave prévia a contraste iodado (relativo).",
-  "prec": "Avaliar TFG (risco se <30 mL/min/1,73 m² ou lesão renal aguda): hidratação IV. Metformina: suspender no dia do exame se TFG <30 ou contraste intra-arterial, retomar após 48 h com função renal estável. Antecedentes de reação moderada/grave: considerar pré-medicação ou alternativa.",
-  "intx": "Metformina (acidose láctica se lesão renal); interleucina-2 (reações tardias); interfere com estudos tiroideus e iodo radioativo durante semanas.",
+  "prec": "Avaliar TFG (risco se <30 mL/min/1,73 m² ou lesão renal aguda): hidratação IV antes e depois. Metformina: medir a creatinina; TFGe ≥60: continuar; TFGe 30–59: contraste IV com TFGe ≥45, continuar; via intra-arterial ou IV com TFGe 30–44: suspender 48 h antes e retomar 48 h depois se a função renal estável; TFGe <30 (ou doença hepática/hipoxia): metformina contraindicada e evitar contraste. Regime de suspender no dia do exame se TFG <30 ou contraste intra-arterial e retomar após 48 h (não consta do RCM; confirmar). Reação moderada/grave prévia, asma ou alergia: considerar pré-medicação ou alternativa. Risco de tirotoxicose em hipertiroidismo latente, bócio nodular e autonomia funcional.",
+  "intx": "Metformina: acidose láctica se lesão renal. Interleucina-2 e interferão <2 semanas antes: reações tardias. Neurolépticos e antidepressivos tricíclicos: ↓ limiar convulsivo. Bloqueadores β: ↓ limiar de hipersensibilidade e ↑ dose necessária de β-agonistas; bloqueadores β, vasoativos, IECA e ARA: ↓ compensação cardiovascular. Interfere com testes da função tiroideia e com a fixação de iodo radioativo durante semanas; interfere com análises de bilirrubina, proteínas e iões (não analisar no dia do exame).",
   "int": [
    [
     "metformina",
@@ -29,7 +29,10 @@
   "ped": "Conforme protocolo por peso.",
   "gr": "Usar se indicado; avaliar função tiroideia do recém-nascido.",
   "tags": "contraste",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Omnipaque 300 mg iodo/ml solução injetável (AEMPS/CIMA, Espanha, nreg 62018), de 03-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "A amamentação pode continuar normalmente (≈0,5% da dose ajustada ao peso excretada no leite às 24 h).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62018/FT_62018.html",
+  "vias": "IV"
  },
  {
   "id": "gadobutrol",
@@ -38,19 +41,22 @@
   "cod": "19.2",
   "marcas": "Gadovist",
   "apres": "sol. inj. 1 mmol/mL",
-  "ind": "Meio de contraste para ressonância magnética (SNC, corpo, angio-RM).",
-  "ea": "Cefaleia, náuseas, reações alérgicas (raras); fibrose sistémica nefrogénica (risco muito baixo com agentes macrocíclicos); deposição cerebral de gadolínio (significado incerto).",
+  "ind": "Uso diagnóstico, em adultos e crianças de todas as idades (incl. recém-nascidos de termo): realce de contraste em RM craniana e espinal; RM hepática ou renal em lesões focais (benignas vs malignas); angio-RM com contraste; RM de corpo inteiro. Só quando a informação diagnóstica é imprescindível e não obtível por RM sem contraste.",
+  "ea": "Cefaleia, náuseas, tonturas; reações anafilactoides graves (incl. paragem respiratória e choque), SDRA/edema pulmonar e paragem cardíaca; reações tardias (horas a dias); fibrose sistémica nefrogénica (risco muito baixo com agentes macrocíclicos); deposição cerebral de gadolínio (significado incerto) (não consta do RCM; confirmar).",
   "ci": "Hipersensibilidade.",
-  "prec": "TFG <30 ou diálise: usar só se necessário e com a dose mínima; programar diálise após exame em doentes dialisados.",
+  "prec": "Não utilizar por via intratecal (casos graves, potencialmente mortais, com reações neurológicas). Avaliar a função renal antes (fibrose sistémica nefrogénica descrita com agentes de gadolínio em TFG <30); TFG <30 ou diálise: usar só se necessário e com a dose mínima; programar diálise após o exame em doentes dialisados (não consta do RCM; confirmar). Maior risco de hipersensibilidade com reação prévia, asma ou alergias (reações tardias possíveis). Neonatos até 4 semanas e lactentes até 1 ano: avaliação cuidadosa; idosos ≥65 anos: avaliar função renal; limiar convulsivo baixo: precaução.",
   "intx": "Sem interações relevantes.",
   "int": [],
-  "pos": "0,1 mL/kg (0,1 mmol/kg) IV.",
-  "ir": "TFG <30: dose mínima, evitar repetição em 7 dias.",
+  "pos": "0,1 mL/kg (0,1 mmol/kg) IV em bólus (SNC e corpo inteiro); SNC: dose adicional até 0,2 mL/kg nos 30 min seguintes se persistir suspeita de lesão. Angio-RM: 1 campo de visão 7,5 mL (<75 kg) ou 10 mL (≥75 kg); >1 campo 15 mL (<75 kg) ou 20 mL (≥75 kg). Manter o doente em observação ≥30 min após a injeção.",
+  "ir": "TFG ≥30: sem ajuste. TFG <30 (e período perioperatório de transplante hepático): só após avaliação cuidadosa do benefício/risco, se a informação for imprescindível e não obtível por RM sem contraste; dose máx. 0,1 mmol/kg, uma só dose por exame, sem repetir antes de 7 dias.",
   "ih": "Sem ajuste.",
   "ped": "≥0 anos (termo): 0,1 mL/kg.",
   "gr": "Evitar salvo necessidade.",
   "tags": "contraste",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Gadovist 1 mmol/ml solução injetável em frasco (AEMPS/CIMA, Espanha, nreg 63535), de 15-10-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excreção no leite em quantidades muito pequenas; sem efeitos previstos no lactente; continuar ou interromper a amamentação nas 24 h após a administração, a critério do médico e da mãe.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63535/FT_63535.html",
+  "vias": "IV"
  },
  {
   "id": "ureia-13c",
@@ -59,10 +65,10 @@
   "cod": "19.4",
   "marcas": "Helikit; TAU-KIT; UBT (vários)",
   "apres": "comp./pó p/ sol. oral 75 mg, 100 mg (kit de teste respiratório)",
-  "ind": "Diagnóstico de infeção por Helicobacter pylori e confirmação da erradicação (teste respiratório da ureia).",
-  "ea": "Raros.",
+  "ind": "Diagnóstico in vivo de infeção gastroduodenal por Helicobacter pylori (adultos e adolescentes com possível úlcera gastroduodenal) e confirmação da erradicação.",
+  "ea": "Nenhuma conhecida.",
   "ci": "Infeção gástrica atual conhecida ou suspeita de gastrite atrófica (falsos resultados).",
-  "prec": "Suspender IBP 2 semanas e antibióticos e bismuto 4 semanas antes (falsos negativos). Jejum de 6 h. Confirmação de erradicação ≥4 semanas após o tratamento.",
+  "prec": "Jejum de 6 h (de preferência desde a noite anterior); administrar antes 200 mL de sumo de laranja 100% ou 1 g de ácido cítrico em 200 mL de água. Suspender antibióticos sistémicos ≥4 semanas e antissecretores ácidos (IBP) ≥2 semanas antes (falsos negativos); bismuto 4 semanas (não consta do RCM; confirmar). Confirmação de erradicação ≥4 semanas após o tratamento. Se vómitos, repetir só no dia seguinte em jejum. Um resultado positivo isolado indica tratamento de erradicação; ponderar endoscopia; dados insuficientes após gastrectomia; na gastrite atrófica podem ocorrer falsos positivos.",
   "intx": "IBP, antibióticos e bismuto (falsos negativos).",
   "int": [
    [
@@ -74,9 +80,12 @@
   "pos": "1 dose oral conforme kit, com recolha de ar expirado antes e 30 min depois.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "≥3 anos (conforme kit).",
+  "ped": "3–11 anos: apresentação pediátrica (45 mg); ≥12 anos: 75 mg.",
   "gr": "Utilizável.",
   "tags": "diagnostico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Helicobacter Test INFAI 75 mg pó para solução oral (AEMPS/CIMA, Espanha, nreg 97045001), data da FT não indicada no CIMA (medicamento não comercializado em Espanha), consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não se prevê dano na amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/97045001/FT_97045001.html",
+  "vias": "PO"
  }
 ]

@@ -15,6 +15,9 @@ async function abrir(page, { renal } = {}) {
   return erros;
 }
 
+// Todas as fichas da base já têm vias validadas: o caso deduzido usa uma ficha editada pelo utilizador sem o campo vias.
+const FICHA_SEM_VIAS = { "metoclopramida": { dci: "Metoclopramida", grupo: 6, apres: "Comprimidos 10 mg", pos: "Adultos: 10 mg PO até 3 vezes/dia.", intx: "Sem interações clinicamente relevantes descritas.", int: [] } };
+const semVias = (page) => page.addInitScript((v) => localStorage.setItem("prontuario-local", JSON.stringify(v)), FICHA_SEM_VIAS);
 async function abrirFicha(page, id) {
   await page.goto("v1/#consultar");
   await page.locator(`button.card[data-id="${id}"]`).click();
@@ -155,8 +158,15 @@ test("calculadora renal: sem escalão correspondente não afirma que não há aj
 });
 
 test("posologia indica as vias de administração (deduzidas e marcadas como não validadas)", async ({ page }) => {
+  await semVias(page);
+  await abrir(page);
+  await abrirFicha(page, "metoclopramida");
+  await expect(page.locator("#vias")).toContainText("PO");
+  await expect(page.locator("#vias")).toContainText("não validadas");
+});
+test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ page }) => {
   await abrir(page);
   await abrirFicha(page, "metformina");
   await expect(page.locator("#vias")).toContainText("PO");
-  await expect(page.locator("#vias")).toContainText("não validadas");
+  await expect(page.locator("#vias")).not.toContainText("não validadas");
 });

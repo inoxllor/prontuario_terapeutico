@@ -6,11 +6,11 @@
   "cod": "14.1.1",
   "marcas": "Nasex; Vibrocil (confirmar); Bisolspray (confirmar)",
   "apres": "sol. nasal 0,05%; 0,025% (pediátrica)",
-  "ind": "Congestão nasal aguda (rinite, sinusite); preparação para procedimentos nasais; epistaxe (adjuvante vasoconstritor).",
-  "ea": "Ardor, espirros, secura; rinite medicamentosa (rebound) com uso >5–7 dias; hipertensão, taquicardia (absorção sistémica).",
-  "ci": "Rinite seca; após cirurgia transesfenoidal; glaucoma de ângulo fechado; IMAO.",
-  "prec": "Máx. 5–7 dias. Precaução em HTA, doença coronária, hipertiroidismo.",
-  "intx": "IMAO (crise hipertensiva); tricíclicos.",
+  "ind": "Alívio local e temporário da congestão nasal (adultos e crianças ≥6 anos). Sinusite, preparação de procedimentos nasais e epistaxe (adjuvante vasoconstritor) (não consta do RCM; confirmar).",
+  "ea": "Secura e irritação da mucosa nasal, picada, espirros; congestão de rebote e rinite medicamentosa com uso prolongado; ansiedade, sedação, irritabilidade, insónia, alucinações, tremores; taquicardia, palpitações, hipertensão, bradicardia reflexa; cefaleia, náuseas, exantema, alteração visual.",
+  "ci": "Hipersensibilidade à oximetazolina, a outros descongestionantes adrenérgicos ou aos excipientes; reação intensa a simpaticomiméticos (insónia, tonturas); IMAO ou toma nas 2 semanas anteriores; glaucoma de ângulo fechado; hipofisectomia transesfenoidal ou cirurgia com exposição da dura-máter; rinite seca (inflamação do vestíbulo nasal com crostas); doença coronária aguda ou asma cardíaca; crianças <6 anos.",
+  "prec": "Reavaliar se sem melhoria em 3 dias (RCM consultado); duração máx. 5–7 dias (não consta do RCM; confirmar). Avaliação clínica prévia em doenças cardiovasculares, HTA, diabetes, doença da tiroide ou hipertrofia benigna da próstata. Uso prolongado: congestão de rebote e rinite medicamentosa. Evitar à noite (insónia). Maior sensibilidade em >65 anos; crianças mais suscetíveis à absorção sistémica (depressão do SNC).",
+  "intx": "IMAO (crise hipertensiva; espaçar 2 semanas); antidepressivos tricíclicos, maprotilina e metildopa: ↑ tensão arterial; fenotiazinas e broncodilatadores adrenérgicos: não usar (espaçar 2 semanas).",
   "int": [
    [
     "imao",
@@ -22,9 +22,12 @@
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "1–6 anos: 0,025%; <1 ano: evitar.",
-  "gr": "Evitar.",
+  "gr": "Não utilizar (risco fetal não excluído).",
   "tags": "simpaticomimetico, descongestionante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Respibien 0,5 mg/ml solução para pulverização nasal (AEMPS/CIMA, Espanha, nreg 51889), de 07-08-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Não recomendado (excreção no leite desconhecida; risco para o lactente não excluído).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/51889/FT_51889.html",
+  "vias": "nasal"
  },
  {
   "id": "azelastina-nasal",
@@ -33,11 +36,11 @@
   "cod": "14.1.3",
   "marcas": "Allergodil; Dymista (com fluticasona)",
   "apres": "sol. nasal 0,1% (0,14 mg/dose); associação com fluticasona 137/50 µg",
-  "ind": "Rinite alérgica sazonal e perene; rinite vasomotora.",
-  "ea": "Disgeusia (sabor amargo), irritação nasal, epistaxe, sonolência ligeira.",
+  "ind": "Azelastina: tratamento sintomático da rinite alérgica sazonal e exacerbações agudas da rinite alérgica perene. Dymista (com fluticasona): rinite alérgica sazonal moderada a grave e rinite perene quando a monoterapia com anti-histamínico ou corticoide intranasal é insuficiente. Rinite vasomotora (não consta do RCM; confirmar).",
+  "ea": "Disgeusia (sabor amargo por técnica incorreta, com a cabeça demasiado inclinada para trás; pode causar náuseas), irritação nasal (ardor, prurido, espirros), epistaxe; sonolência ligeira (não consta do RCM; confirmar).",
   "ci": "Hipersensibilidade.",
   "prec": "Inclinar a cabeça para a frente para reduzir sabor amargo.",
-  "intx": "Depressores do SNC e álcool.",
+  "intx": "Sem estudos de interação (azelastina isolada). Depressores do SNC e álcool (não consta do RCM; confirmar). Dymista: ritonavir e outros inibidores potentes do CYP3A4 ↑ fluticasona (↓ cortisol sérico).",
   "int": [
    [
     "sedativo",
@@ -48,10 +51,13 @@
   "pos": "1 pulverização por narina 2×/dia. Dymista: 1 pulverização por narina 2×/dia.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
-  "ped": "≥6 anos.",
-  "gr": "Evitar no 1.º trimestre.",
+  "ped": "Azelastina: ≥6 anos, dose do adulto; Dymista: ≥12 anos (não recomendado <12 anos).",
+  "gr": "Usar com precaução (exposição sistémica mínima); Dymista: só se o benefício justificar o risco para o feto. Evitar no 1.º trimestre (não consta do RCM; confirmar).",
   "tags": "anti-histaminico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Afluon 1 mg/ml solução para pulverização nasal (AEMPS/CIMA, Espanha, nreg 59791), de 06-03-2025; Ficha técnica Dymista suspensão para pulverização nasal (AEMPS/CIMA, Espanha, nreg 76618), de 19-04-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Usar com precaução (azelastina); Dymista: só se o benefício justificar o risco para o recém-nascido.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59791/FT_59791.html",
+  "vias": "nasal"
  },
  {
   "id": "mupirocina",
@@ -60,18 +66,21 @@
   "cod": "14.1.5",
   "marcas": "Bactroban; Bactroban Nasal",
   "apres": "pomada 2%; pomada nasal 2%",
-  "ind": "Erradicação do Staphylococcus aureus (incluindo MRSA) nasal; impétigo e infeções cutâneas superficiais.",
-  "ea": "Ardor, prurido local.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Limitar a 10 dias (resistência). A pomada cutânea contém polietilenoglicol: evitar em queimaduras extensas com IR.",
-  "intx": "Sem interações relevantes.",
+  "ind": "Pomada nasal: eliminação de estafilococos, incl. S. aureus resistente à meticilina (MRSA), em portadores nasais. Pomada cutânea: tratamento superficial de infeções cutâneas por microrganismos sensíveis (impétigo, foliculite, furunculose, ectima; dermatite atópica, eczematosa ou de contacto sobreinfetadas e lesões traumáticas infetadas de extensão limitada).",
+  "ea": "Ardor local (frequente); prurido, eritema, picada e secura no local e sensibilização cutânea (pouco frequentes); reações alérgicas sistémicas incl. anafilaxia, exantema generalizado, urticária e angioedema (muito raras); pomada nasal: reações da mucosa nasal.",
+  "ci": "Hipersensibilidade. Pomada cutânea: não usar por via oftálmica nem intranasal (usar a formulação nasal), com cânulas ou no local de inserção de cateter venoso central.",
+  "prec": "Limitar a 10 dias (pomada cutânea; resistência). Suspender se sensibilização ou irritação local grave. Uso prolongado: sobrecrescimento de microrganismos não sensíveis; considerar colite pseudomembranosa se diarreia. A pomada cutânea contém polietilenoglicol (absorvido por feridas e pele lesada, excreção renal): evitar em queimaduras extensas com IR. Evitar o contacto com os olhos.",
+  "intx": "Sem interações identificadas; não se recomenda o uso simultâneo com outras preparações cutâneas.",
   "int": [],
-  "pos": "Descolonização nasal: aplicar em cada narina 2–3×/dia durante 5 dias.\nPele: 3×/dia até 10 dias.",
-  "ir": "Sem ajuste (precaução com pomada cutânea em áreas extensas).",
+  "pos": "Descolonização nasal: pequena quantidade (≈30 mg) em cada narina 2–3×/dia; erradicação habitual em 5–7 dias.\nPele: 2–3×/dia, máx. 10 dias; reconsiderar diagnóstico e tratamento se sem melhoria aos 5 dias.",
+  "ir": "Pomada cutânea: precaução em IR, sobretudo moderada a grave e áreas extensas (absorção de polietilenoglicol por pele lesada); pomada nasal: sem ajuste (não consta do RCM; confirmar).",
   "ih": "Sem ajuste.",
   "ped": "Igual ao adulto.",
-  "gr": "Utilizável.",
+  "gr": "Usar só se o benefício superar o risco (sem experiência clínica; estudos em animais sem toxicidade reprodutiva).",
   "tags": "antibacteriano-topico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Bactroban 20 mg/g pomada (AEMPS/CIMA, Espanha, nreg 58868), de 06-02-2023; Ficha técnica Bactroban nasal 20 mg/g pomada nasal (AEMPS/CIMA, Espanha, nreg 59531), de 07-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem informação sobre excreção no leite; ponderar benefício/risco; em fissuras do mamilo, lavar bem o peito antes da amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58868/FT_58868.html",
+  "vias": "nasal, tópica"
  }
 ]

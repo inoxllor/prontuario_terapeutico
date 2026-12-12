@@ -6,11 +6,11 @@
   "cod": "20.4",
   "marcas": "Vários fornecedores (gás medicinal comprimido e líquido; concentradores)",
   "apres": "gás em garrafa; oxigénio líquido; concentradores",
-  "ind": "Hipoxemia aguda; intoxicação por monóxido de carbono; pneumotórax (absorção); cefaleia em salvas; oxigenoterapia de longa duração na insuficiência respiratória crónica (PaO₂ ≤55 mmHg ou ≤59 com cor pulmonale/policitemia); doença de descompressão.",
-  "ea": "Hipercapnia e acidose respiratória em doentes com retenção crónica de CO₂ (DPOC); toxicidade pulmonar (FiO₂ alta prolongada); secura das mucosas; risco de incêndio.",
-  "ci": "Fumar ou chamas próximas. Intoxicação por paraquat e bleomicina (relativo; agrava lesão pulmonar).",
-  "prec": "Titular para SpO₂ alvo 94–98% (88–92% em risco de hipercapnia). Evitar hiperóxia no EAM e AVC não hipoxémicos.",
-  "intx": "Bleomicina e amiodarona (↑ toxicidade pulmonar); paraquat.",
+  "ind": "Hipoxia de etiologia diversa (oxigenoterapia normobárica ou hiperbárica); alimentação de ventiladores em anestesia/reanimação; veículo de medicamentos para nebulização; fase aguda da cefaleia em salvas. Intoxicação por monóxido de carbono, pneumotórax (absorção), oxigenoterapia de longa duração na insuficiência respiratória crónica (PaO₂ ≤55 mmHg ou ≤59 com cor pulmonale/policitemia) e doença de descompressão (não consta do RCM; confirmar).",
+  "ea": "Hipercapnia e acidose respiratória (retenção crónica de CO₂); toxicidade pulmonar com FiO₂ elevada e prolongada (traqueobronquite e tosse após ~4 h a 95%; atelectasias; edema intersticial e fibrose após ~18 h a 100%), mais precoce na hiperbárica; sensibilidade à hiperóxia sobretudo pulmões, cérebro e olhos; secura das mucosas; risco de incêndio.",
+  "ci": "Normobárica: nenhuma contraindicação. Hiperbárica: pneumotórax não tratado ou não drenado. Fumar e chamas próximas: risco de incêndio (precaução). Paraquat e bleomicina: precaução (agravam a lesão pulmonar).",
+  "prec": "Titular para SpO₂ alvo 94–98% (88–92% em risco de hipercapnia) (não consta do RCM; confirmar). Evitar hiperóxia no EAM e AVC não hipoxémicos (não consta do RCM; confirmar). Concentrações altas pelo menor tempo possível, com monitorização de SpO₂/PaO₂. Precaução em risco de insuficiência respiratória hipercápnica (DPOC, fibrose quística, obesidade mórbida, doenças da parede torácica ou neuromusculares, depressores respiratórios) e em lesão pulmonar por bleomicina. Risco de incêndio: proibido fumar e afastar chamas, óleos, gorduras e cremas.",
+  "intx": "Bleomicina, amiodarona, nitrofurantoína e paraquat: ↑ toxicidade pulmonar do oxigénio (evitar oxigénio sem hipoxemia). Óxido nítrico: formação de NO₂ irritante.",
   "int": [
    [
     "amiodarona",
@@ -18,13 +18,16 @@
     1
    ]
   ],
-  "pos": "Titular débito/dispositivo ao alvo de SpO₂. Monóxido de carbono: FiO₂ 100% (máscara com reservatório 15 L/min) ou câmara hiperbárica conforme critérios. Cefaleia em salvas: 100% a 12–15 L/min durante 15–20 min.",
+  "pos": "Objetivo (RCM): PaO₂ >60 mmHg ou SpO₂ ≥90%. Titular débito/dispositivo ao alvo. Insuficiência respiratória crónica: 0,5–2 L/min; aguda: 0,5–15 L/min, conforme gasometria. Monóxido de carbono: FiO₂ 100% (máscara com reservatório 15 L/min) ou câmara hiperbárica conforme critérios (não consta do RCM; confirmar). Cefaleia em salvas: máscara sem reinalação, 7–15 L/min durante 15 min ou até cessar a dor (habitualmente 7–12 L/min); suspender se sem efeito em 15–20 min. Hiperbárica: sessões de 90 min a 2 h a 2–3 atm, 2–4×/dia.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Titular ao alvo de SpO₂.",
-  "gr": "Utilizável.",
+  "gr": "Utilizável se necessário (normobárica: indicações vitais, doente crítica ou hipoxemia); hiperbárica com precaução, permissível em indicações vitais (p. ex., intoxicação por CO).",
   "tags": "gas-medicinal",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Oxígeno medicinal Air Liquide 200 bar gás comprimido medicinal em garrafa (AEMPS/CIMA, Espanha, nreg 66972), de 05-09-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Pode ser usado durante a amamentação sem risco para o lactente.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66972/FT_66972.html",
+  "vias": "inalatória"
  },
  {
   "id": "oxigenio-protoxido-azoto",
@@ -33,11 +36,11 @@
   "cod": "20.4",
   "marcas": "Entonox; Kalinox",
   "apres": "gás medicinal em garrafa (mistura equimolar)",
-  "ind": "Analgesia de curta duração para procedimentos dolorosos (punções, pensos, reduções, sutura), trabalho de parto, transporte de doentes com dor.",
-  "ea": "Tonturas, náuseas, euforia, parestesias; com uso prolongado ou repetido: défice de vitamina B12 (neuropatia, mielopatia, anemia megaloblástica).",
-  "ci": "Pneumotórax, embolia gasosa, oclusão intestinal, cirurgia ocular recente com gás intraocular, traumatismo craniano com alteração da consciência, hipertensão intracraniana; défice de B12 não tratado.",
-  "prec": "Autoadministração com válvula a pedido. Ventilação da sala. Limitar exposição repetida (avaliar B12).",
-  "intx": "Sedativos e opioides (potenciação); metotrexato (↑ toxicidade, inativação da B12).",
+  "ind": "Analgesia geral em intervenções dolorosas de curta duração (punções, pensos, reduções, sutura; odontologia). Trabalho de parto e transporte de doentes com dor (não consta do RCM; confirmar).",
+  "ea": "Náuseas, vómitos (frequentes); parestesias, sedação excessiva, tonturas, euforia, agitação, alucinações; adição; dor de ouvido e rutura do tímpano; depressão respiratória; com uso prolongado ou repetido: défice de B12 (neuropatia, mielopatia, degenerescência subaguda da medula, anemia megaloblástica, pancitopenia).",
+  "ci": "Alteração do estado de consciência que impeça a colaboração; necessidade de ventilação com oxigénio puro; situações com ar retido cuja expansão seja perigosa: lesões da cabeça, pneumotórax, bula enfisematosa, embolia gasosa, doença de descompressão, imersão recente, encefalografia gasosa, distensão gasosa abdominal (oclusão intestinal), traumatismo maxilofacial na zona da máscara, cirurgia do ouvido médio/interno e seios perinasais, ar injetado no espaço epidural; injeção intraocular recente de gás (SF₆, C₃F₈, C₂F₆) enquanto persistir bolha ou 3 meses após. Hipertensão intracraniana; défice de B12 não tratado (não consta do RCM; confirmar).",
+  "prec": "Autoadministração com válvula a pedido, em local ventilado (N₂O ambiente <25 ppm) com fonte de oxigénio, aspiração e ventilação manual. Limitar exposição repetida; avaliar B12 em risco de défice. Risco de adição: precaução em abuso de substâncias e exposição ocupacional. Opioides e benzodiazepinas: ↑ sedação, dessaturação, vómitos e hipotensão (vigilância por anestesista).",
+  "intx": "Sedativos, opioides, benzodiazepinas e outros psicotrópicos: potenciação do efeito hipnótico. Medicamentos que interferem com a vitamina B12/folatos (p. ex., metotrexato): ↑ inativação da B12. Gás intraocular (SF₆, C₃F₈, C₂F₆): contraindicado (perda grave da visão).",
   "int": [
    [
     "opioide",
@@ -55,12 +58,15 @@
     2
    ]
   ],
-  "pos": "Inalação autoadministrada iniciada 3 min antes do procedimento e mantida durante; duração máx. habitual 60 min contínuos.",
+  "pos": "Inalação autoadministrada (preferencial) por máscara com válvula, após 3 min de indução e mantida durante o procedimento; vigilância clínica contínua por pessoa dedicada; interromper se perda de contacto verbal; duração máx. 60 min seguidos e ≤15 dias consecutivos em uso diário repetido.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Utilizável em crianças cooperantes (habitualmente ≥1 mês, conforme RCM).",
-  "gr": "Usado no trabalho de parto.",
+  "gr": "Pode ser usado se clinicamente necessário (sem toxicidade malformativa em >1000 gestações expostas no 1.º trimestre); usado no trabalho de parto, com vigilância do recém-nascido.",
   "tags": "gas-medicinal, analgesico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Kalinox 50%/50% gás comprimido medicinal (AEMPS/CIMA, Espanha, nreg 67701), de 26-06-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Sem necessidade de interromper a amamentação após administração de curta duração.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67701/FT_67701.html",
+  "vias": "inalatória"
  }
 ]

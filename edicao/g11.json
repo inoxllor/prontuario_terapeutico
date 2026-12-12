@@ -6,11 +6,11 @@
   "cod": "11.3.2.3",
   "marcas": "Kalium Durules (confirmar); Kaleorid (confirmar); genéricos",
   "apres": "comp. LP 600 mg (8 mEq), 750 mg (10 mEq), 1 g (13,4 mEq)",
-  "ind": "Prevenção e tratamento da hipocaliemia (diuréticos, perdas GI, corticoides).",
+  "ind": "Prevenção e tratamento da hipocaliemia (diuréticos, corticoides, laxantes, perdas digestivas por diarreia ou vómitos, perdas renais); hiperaldosteronismo com função renal normal; intoxicação digitálica; paralisia periódica familiar hipocaliémica; cuidados pós-operatórios.",
   "ea": "Náuseas, vómitos, dor abdominal, diarreia; úlcera ou estenose esofágica e intestinal (formas sólidas); hipercaliemia.",
   "ci": "Hipercaliemia; IR grave; doença de Addison não tratada; obstrução GI ou atraso do trânsito esofágico.",
-  "prec": "Engolir inteiro com bastante água, de pé, durante a refeição. Vigiar potássio, sobretudo com IECA/ARA, poupadores de K⁺ ou IR. Corrigir hipomagnesiemia.",
-  "intx": "IECA, ARA, poupadores de K⁺, trimetoprim, AINE, heparina: hipercaliemia. Anticolinérgicos: lesão esofágica (atraso do trânsito).",
+  "prec": "Engolir inteiro com bastante água, de pé, durante a refeição. Vigiar potássio, sobretudo com IECA/ARA, poupadores de K⁺ ou IR; avaliar a função renal antes de iniciar e fazer ECG periódicos (suspender se ↑ onda T, ↓ ST, desaparecimento da onda P ou ↑ QT). Precaução em idosos, cardiopatas e história de úlcera péptica. Corrigir hipomagnesiemia (não consta do RCM; confirmar).",
+  "intx": "IECA, ARA, poupadores de K⁺, AINE, bloqueadores β, ciclosporina, heparina e outros fármacos com potássio: hiperpotassemia. Trimetoprim: hiperpotassemia (não consta do RCM; confirmar). Laxantes estimulantes, corticoides, ACTH, anfotericina B, aminoglicosídeos, penicilinas, polimixina B: ↑ eliminação de potássio. Digitálicos: a hipocaliemia ↑ toxicidade da digoxina (não suspender bruscamente). Sais de cálcio parenterais: arritmias. Insulina e bicarbonato: entrada de K⁺ nas células. Quinidina: potenciação do efeito antiarrítmico. Vitamina B12: ↓ absorção. Antimuscarínicos/anticolinérgicos: atraso do esvaziamento gástrico (lesão esofágica e GI). Resinas permutadoras de sódio: ↓ potássio sérico. Evitar sal dietético com potássio.",
   "int": [
    [
     "k-poupador",
@@ -39,12 +39,15 @@
    ]
   ],
   "pos": "Prevenção: 20–40 mEq/dia. Tratamento: 40–100 mEq/dia em 2–4 tomas (≤20–25 mEq por toma), ajustando ao potássio sérico.",
-  "ir": "Evitar ou usar com vigilância apertada; contraindicado em IR grave.",
+  "ir": "ClCr 30–90: vigiar o potássio plasmático e ajustar a dose; <30: contraindicado.",
   "ih": "Sem ajuste.",
   "ped": "1–3 mEq/kg/dia em tomas divididas.",
-  "gr": "Utilizável.",
+  "gr": "Usar com precaução (trânsito GI pode estar retardado); evitar doses elevadas salvo estritamente necessário e monitorizar a caliemia.",
   "tags": "potassio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Potasion 600 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 59805), de 04-07-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Compatível com doses normais (concentração baixa de potássio no leite); doses elevadas não recomendadas salvo estritamente necessário.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59805/FT_59805.html",
+  "vias": "PO"
  },
  {
   "id": "carbonato-de-calcio",
@@ -53,11 +56,11 @@
   "cod": "11.3.2.1.1",
   "marcas": "Calcitab; associações com colecalciferol (Calcitab D, Ideos, Osteocare); genéricos",
   "apres": "comp. 500 mg, 1000 mg, 1250 mg (500 mg de cálcio elementar); comp. mastigáveis/efervescentes com vitamina D",
-  "ind": "Suplemento de cálcio (dieta insuficiente, osteoporose, gravidez); quelante de fósforo na DRC; antiácido.",
-  "ea": "Obstipação, flatulência; hipercalcemia e síndrome leite-álcali (doses altas com IR); litíase.",
+  "ind": "Prevenção e tratamento da deficiência de cálcio; adjuvante no tratamento da osteoporose; quelante de fosfato na hiperfosfatemia (DRC). Suplemento na gravidez e antiácido (não consta do RCM; confirmar).",
+  "ea": "Hipercalcemia e hipercalciúria (pouco frequentes); síndrome leite-álcali (muito rara, em sobredosagem); obstipação, flatulência, náuseas, dor abdominal e diarreia (raras); dispepsia; prurido, exantema e urticária (muito raras). Litíase (não consta do RCM; confirmar).",
   "ci": "Hipercalcemia; hipercalciúria grave; litíase cálcica; imobilização prolongada com hipercalciúria.",
-  "prec": "Absorção melhor com as refeições (carbonato precisa de ácido). Preferir cálcio da dieta; suplemento só para completar 1000–1200 mg/dia.",
-  "intx": "Reduz absorção de levotiroxina, quinolonas, tetraciclinas, bifosfonatos, ferro, dolutegravir (separar 2–4 h). Tiazidas (hipercalcemia). Digoxina.",
+  "prec": "Absorção melhor com as refeições (carbonato precisa de ácido). Preferir cálcio da dieta; suplemento só para completar 1000–1200 mg/dia (não consta do RCM; confirmar). Na IR, só com a hiperfosfatemia controlada; precaução com antecedentes de litíase renal. Doses elevadas, sobretudo com vitamina D ou leite: risco de hipercalcemia e síndrome leite-álcali (vigiar cálcio sérico e função renal). Vigiar o cálcio com glicosídeos cardíacos ou diuréticos.",
+  "intx": "Tiazidas: ↓ excreção urinária de cálcio (hipercalcemia; vigiar calcemia). Glicosídeos cardíacos (digoxina): a hipercalcemia ↑ toxicidade (ECG e calcemia). Tetraciclinas: tomar ≥2 h antes ou 4–6 h depois do cálcio. Bifosfonatos: tomar ≥1 h antes. Levotiroxina: separar ≥4 h. Quinolonas: tomar 2 h antes ou 6 h depois. Ferro, zinco e ranelato de estrôncio: ≥2 h de intervalo. Dolutegravir: separar 2–4 h (não consta do RCM; confirmar).",
   "int": [
    [
     "levotiroxina",
@@ -88,10 +91,13 @@
   "pos": "Suplemento: 500–1000 mg/dia de cálcio elementar em 1–2 tomas às refeições.\nQuelante de fósforo: 1–2 comprimidos com cada refeição (máx. 1500 mg/dia de cálcio elementar).",
   "ir": "Vigiar cálcio e fósforo; risco de hipercalcemia.",
   "ih": "Sem ajuste.",
-  "ped": "Conforme necessidades diárias.",
-  "gr": "Utilizável (prevenção de pré-eclâmpsia em dietas pobres em cálcio).",
+  "ped": "Deficiência de cálcio: 500–1000 mg/dia.",
+  "gr": "Utilizável; ingestão total de cálcio ≤2500 mg/dia (a hipercalcemia permanente associa-se a efeitos adversos no feto). Prevenção de pré-eclâmpsia em dietas pobres em cálcio (não consta do RCM; confirmar).",
   "tags": "calcio, catioes",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Mastical 500 mg comprimidos mastigáveis (AEMPS/CIMA, Espanha, nreg 58828), de 13-04-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Compatível: o cálcio passa para o leite, mas em doses terapêuticas não se preveem efeitos no lactente.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/58828/FT_58828.html",
+  "vias": "PO"
  },
  {
   "id": "magnesio-oral",
@@ -101,10 +107,10 @@
   "marcas": "Mag 2; Magnesona (confirmar); genéricos",
   "apres": "sol. oral pidolato de magnésio 1,5 g (≈130 mg Mg); comp. e saquetas várias",
   "ind": "Hipomagnesiemia ligeira ou défice crónico (IBP, diuréticos, má absorção, alcoolismo); cãibras (eficácia limitada).",
-  "ea": "Diarreia (dose-dependente), dor abdominal; hipermagnesiemia na IR.",
+  "ea": "Diarreia aquosa (dose-dependente, sobretudo com doses altas), vómitos, dor abdominal; hipermagnesiemia na IR grave (sonolência, diplopia, tonturas, fraqueza muscular, hipotensão).",
   "ci": "IR grave (ClCr <30).",
-  "prec": "Hipomagnesiemia grave ou sintomática: via IV. Corrigir Mg antes de repor K⁺ e Ca²⁺ refratários.",
-  "intx": "Reduz absorção de quinolonas, tetraciclinas, bifosfonatos, levotiroxina (separar 2–4 h).",
+  "prec": "Hipomagnesiemia grave ou sintomática: via IV. Corrigir Mg antes de repor K⁺ e Ca²⁺ refratários. Evitar uso contínuo; em tratamento prolongado vigiar magnésio e cálcio (hipermagnesemia, hipercalcemia). Tomar com alimentos (em jejum pode causar diarreia). Reavaliar se os sintomas persistirem >7 dias.",
+  "intx": "Tetraciclinas e quinolonas: ↓ absorção por quelação; separar ≥2 h. Bifosfonatos: ↓ absorção; separar ≥2 h. Cálcio e alimentos ricos em cálcio: consumo excessivo e prolongado pode causar hipercalcemia. Levotiroxina: separar 2–4 h (não consta do RCM; confirmar).",
   "int": [
    [
     "quinolona",
@@ -131,9 +137,12 @@
   "ir": "ClCr <30: contraindicado.",
   "ih": "Sem ajuste.",
   "ped": "5–10 mg/kg/dia de Mg elementar.",
-  "gr": "Utilizável.",
+  "gr": "Preferir a correção nutricional; usar apenas se necessário (risco de toxicidade com doses altas).",
   "tags": "magnesio, catioes",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Magnesioboi 48,62 mg comprimidos (AEMPS/CIMA, Espanha, nreg 54347), de 30-06-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Magnésio excretado no leite; em doses terapêuticas não se esperam efeitos no lactente.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54347/FT_54347.html",
+  "vias": "PO"
  },
  {
   "id": "tiamina",
@@ -142,19 +151,22 @@
   "cod": "11.3.1.2",
   "marcas": "Benerva; vitamina B1 (vários)",
   "apres": "comp. 100, 300 mg; sol. inj. 100 mg/mL (disponibilidade variável)",
-  "ind": "Prevenção e tratamento da encefalopatia de Wernicke (alcoolismo, desnutrição, hiperemese, pós-cirurgia bariátrica); beribéri; prevenção da síndrome de realimentação.",
-  "ea": "Raros; reações anafilactoides com via IV (muito raras).",
+  "ind": "Prevenção e tratamento do défice de vitamina B1 por aumento das necessidades, ingestão ou absorção reduzidas (alcoolismo, infeção prolongada, doença intestinal, ingestão elevada de hidratos de carbono, desnutrição); beribéri; encefalopatia de Wernicke e síndrome de Korsakoff. Hiperemese, pós-cirurgia bariátrica e prevenção da síndrome de realimentação (não consta do RCM; confirmar).",
+  "ea": "Reações alérgicas e anafiláticas, sobretudo por via parentérica (erupção, prurido, urticária, angioedema, dispneia, choque anafilático); dor no local da injeção IV rápida; náuseas, vómitos, diarreia e dor abdominal; dermatite de contacto em sensibilizados.",
   "ci": "Hipersensibilidade.",
-  "prec": "Em doentes de risco administrar tiamina antes ou com a glicose (a glicose pode precipitar Wernicke).",
-  "intx": "Sem interações relevantes.",
+  "prec": "Preferir a via oral sempre que possível: o risco de hipersensibilidade aumenta com administrações IV/IM repetidas; injeção IV lenta. Em doentes de risco administrar tiamina antes ou com a glicose (a glicose pode precipitar Wernicke) (não consta do RCM; confirmar). Pode interferir com análises (ácido úrico por fototungstato, urobilinogénio, teofilina).",
+  "intx": "5-fluorouracilo, capecitabina e tegafur: inibem a atividade da tiamina. Bloqueadores neuromusculares: efeito possivelmente aumentado.",
   "int": [],
   "pos": "Wernicke suspeito/confirmado: 500 mg IV 3×/dia durante 2–3 dias, depois 250 mg/dia IV 3–5 dias, depois oral.\nPrevenção em alcoólicos de risco: 100–300 mg/dia IV/IM, depois 100–300 mg/dia oral.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Défice: 10–25 mg/dia IV/IM (uso especializado).",
-  "gr": "Utilizável (hiperemese gravídica).",
+  "gr": "Dados limitados; o RCM não recomenda na gravidez nem em mulheres em idade fértil sem contraceção eficaz. Na hiperemese gravídica e no défice documentado, ponderar benefício-risco (não consta do RCM; confirmar).",
   "tags": "vitamina",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Benerva 300 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 34041), de 22-07-2024; Ficha técnica Benerva 100 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 17464), de 04-07-2018, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Excretada no leite; o RCM não recomenda durante a amamentação (informação insuficiente).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/17464/FT_17464.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "sais-de-rehidratacao-oral",
@@ -166,15 +178,18 @@
   "ind": "Prevenção e tratamento da desidratação por diarreia aguda e vómitos (crianças e adultos, incluindo diarreia do viajante).",
   "ea": "Vómitos se ingestão rápida; hipernatremia se mal preparado.",
   "ci": "Obstrução intestinal, íleo; desidratação grave com choque (via IV); vómitos incoercíveis.",
-  "prec": "Reconstituir com o volume exato de água (fervida/potável). Não adicionar açúcar.",
+  "prec": "Reconstituir com o volume exato de água (fervida/potável). Não adicionar açúcar. Limitar leite de vaca (150 mL cada 4 h) e manter o aleitamento materno; retomar a alimentação normal após corrigido o défice. Atender ao conteúdo em glucose, sódio e potássio por saqueta (20 g, 1,15 g e 0,84 g no produto do RCM consultado). Se vómitos, interromper 10 min e retomar em menores quantidades, mais frequentes.",
   "intx": "Sem interações relevantes.",
   "int": [],
-  "pos": "Adultos: 200–400 mL após cada dejeção líquida; desidratação ligeira a moderada: 50–100 mL/kg em 4 h.",
+  "pos": "Adultos: 200–400 mL após cada dejeção líquida, sem dose máxima diária, enquanto durar a diarreia; desidratação ligeira a moderada: 50–100 mL/kg em 4 h (não consta do RCM; confirmar).",
   "ir": "Precaução em IR grave (potássio).",
   "ih": "Sem ajuste.",
   "ped": "Desidratação ligeira a moderada: 50–100 mL/kg em 3–4 h; após cada dejeção: 10 mL/kg.",
   "gr": "Utilizável.",
   "tags": "medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Ficha técnica Suero ral hiposódico (AEMPS/CIMA, Espanha, nreg 59877), de 24-01-2017, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
+  "al": "Compatível com a amamentação.",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59877/FT_59877.html",
+  "vias": "PO"
  }
 ]

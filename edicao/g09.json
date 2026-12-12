@@ -51,7 +51,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Voltaren 50 mg comprimidos gastrorresistentes (AEMPS/CIMA, Espanha, nreg 55005), de 03-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não administrar durante a amamentação (passa para o leite em pequenas quantidades).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55005/FT_55005.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55005/FT_55005.html",
+  "vias": "PO, IM, tópica, retal"
  },
  {
   "id": "naproxeno",
@@ -100,7 +101,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Naprosyn 500 mg comprimidos (AEMPS/CIMA, Espanha, nreg 56267), de 27-02-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não se recomenda (naproxeno no leite, cerca de 1% da concentração plasmática).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56267/FT_56267.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56267/FT_56267.html",
+  "vias": "PO"
  },
  {
   "id": "cetoprofeno",
@@ -144,7 +146,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Fastum 50 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 54445), de 19-12-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado (eliminado no leite materno).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54445/FT_54445.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/54445/FT_54445.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "dexcetoprofeno",
@@ -188,7 +191,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Enantyum 25 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60928), de 29-10-2025, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60928/FT_60928.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60928/FT_60928.html",
+  "vias": "PO, IV, IM"
  },
  {
   "id": "aceclofenac",
@@ -232,7 +236,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Airtal 100 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 59024), de 21-02-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não administrar durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59024/FT_59024.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59024/FT_59024.html",
+  "vias": "PO"
  },
  {
   "id": "etoricoxib",
@@ -271,7 +276,8 @@
   "tags": "aine, coxibe",
   "fonte": "Ficha técnica Arcoxia 60 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 64928), de 31-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado (4.3); não se recomenda amamentar.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64928/FT_64928.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64928/FT_64928.html",
+  "vias": "PO"
  },
  {
   "id": "celecoxib",
@@ -315,7 +321,8 @@
   "tags": "aine, coxibe, sulfonamida",
   "fonte": "Ficha técnica Celebrex 200 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63073), de 14-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63073/FT_63073.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63073/FT_63073.html",
+  "vias": "PO"
  },
  {
   "id": "meloxicam",
@@ -359,7 +366,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Movalis 15 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61076), de 19-07-2023, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não se recomenda (os AINE passam para o leite materno).",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61076/FT_61076.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61076/FT_61076.html",
+  "vias": "PO"
  },
  {
   "id": "indometacina",
@@ -403,7 +411,8 @@
   "tags": "aine",
   "fonte": "Ficha técnica Inacid 25 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 40537), de 19-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicada.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/40537/FT_40537.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/40537/FT_40537.html",
+  "vias": "PO, retal"
  },
  {
   "id": "nimesulida",
@@ -440,7 +449,8 @@
   "ped": "Contraindicada <12 anos.",
   "gr": "Contraindicada no 3.º trimestre; evitar.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever."
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "vias": "PO"
  },
  {
   "id": "metotrexato",
@@ -489,7 +499,8 @@
   "tags": "metotrexato, imunossupressor",
   "fonte": "Ficha técnica Metotrexato Semanal Wyeth 2,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 85482), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/85482/FT_85482.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/85482/FT_85482.html",
+  "vias": "PO, SC"
  },
  {
   "id": "leflunomida",
@@ -528,7 +539,8 @@
   "tags": "imunossupressor",
   "fonte": "RCM Arava (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Contraindicada (leflunomida e metabolitos excretam-se no leite em animais).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/arava-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/arava-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "febuxostate",
@@ -562,7 +574,8 @@
   "tags": "hipouricemiante",
   "fonte": "RCM Adenuric (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Não deve ser utilizado (excreção no leite em animais; risco para o lactente não excluído).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/adenuric-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/adenuric-epar-product-information_pt.pdf",
+  "vias": "PO"
  },
  {
   "id": "acido-alendronico",
@@ -596,7 +609,8 @@
   "tags": "bifosfonato",
   "fonte": "Ficha técnica Fosamax Semanal 70 mg comprimidos (AEMPS/CIMA, Espanha, nreg 63955), de 20-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Não deve ser utilizado durante a amamentação.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63955/FT_63955.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63955/FT_63955.html",
+  "vias": "PO"
  },
  {
   "id": "risedronato",
@@ -625,7 +639,8 @@
   "tags": "bifosfonato",
   "fonte": "Ficha técnica Actonel Semanal 35 mg comprimidos revestidos (AEMPS/CIMA, Espanha, nreg 65167), de 04-11-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Contraindicado.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65167/FT_65167.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65167/FT_65167.html",
+  "vias": "PO"
  },
  {
   "id": "acido-zoledronico",
@@ -659,7 +674,8 @@
   "tags": "bifosfonato",
   "fonte": "RCM Aclasta e RCM Zometa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Contraindicado.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aclasta-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/aclasta-epar-product-information_pt.pdf",
+  "vias": "IV"
  },
  {
   "id": "denosumab",
@@ -682,7 +698,8 @@
   "tags": "antirreabsortivo",
   "fonte": "RCM Prolia e RCM Xgeva (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Desconhece-se se é excretado no leite; decidir entre suspender a amamentação ou o tratamento, ponderando benefício para o lactente e para a mulher.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prolia-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/prolia-epar-product-information_pt.pdf",
+  "vias": "SC"
  },
  {
   "id": "colecalciferol",
@@ -716,7 +733,8 @@
   "tags": "vitamina-d",
   "fonte": "Ficha técnica Colecalciferol Normon 10.000 UI/mL gotas orais em solução (AEMPS/CIMA, Espanha, nreg 89368), de 20-02-2024, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "Pode ser utilizado se necessário; ter em conta a vitamina D que o lactente recebe do leite materno ao prescrever-lhe suplemento. Não substitui a suplementação do recém-nascido.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89368/FT_89368.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/89368/FT_89368.html",
+  "vias": "PO"
  },
  {
   "id": "calcitriol",
@@ -750,7 +768,8 @@
   "tags": "vitamina-d",
   "fonte": "Ficha técnica Rocaltrol 0,25 µg cápsulas moles (AEMPS/CIMA, Espanha, nreg 55973), de 02-09-2021, consultada em 11-12-2026. Confirmar no RCM português. Não validada por revisor clínico.",
   "al": "O calcitriol exógeno passa presumivelmente para o leite; vigiar a calcemia da mãe e do lactente.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55973/FT_55973.html"
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55973/FT_55973.html",
+  "vias": "PO"
  },
  {
   "id": "teriparatida",
@@ -779,6 +798,7 @@
   "tags": "anabolico-osseo",
   "fonte": "RCM Forsteo (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Não validada por revisor clínico.",
   "al": "Contraindicada.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forsteo-epar-product-information_pt.pdf"
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forsteo-epar-product-information_pt.pdf",
+  "vias": "SC"
  }
 ]
