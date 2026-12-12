@@ -13,6 +13,8 @@ Cada ficha é um objeto plano. Fonte de verdade: `scripts/lib/dados.mjs` (valida
 | `sub` | texto | não | nome livre do subgrupo (usado quando não há `cod`) |
 | `marcas`, `apres` | texto | sim | nomes comerciais; apresentações |
 | `vias` | texto | não | vias de administração separadas por vírgula, do vocabulário: PO, SL, IV, IM, SC, inalatória, nasal, tópica, oftálmica, auricular, retal, vaginal, transdérmica. Sem o campo, a interface deduz as vias do texto de `apres` e `pos` e marca-as como não validadas. |
+| `validada` | data AAAA-MM-DD | não | data em que o revisor clínico validou a ficha base contra o RCM indicado em `fonte` (tarefa 2.4). Só com `revisor`. Uma ficha editada pelo utilizador nunca é validada. |
+| `revisor` | texto | não | quem validou (ex. "RG"). |
 | `ind`, `ea`, `ci`, `prec` | texto | sim | indicações; reações adversas; contraindicações; precauções |
 | `intx` | texto | não | interações em texto livre |
 | `int` | lista | sim | `[["alvo DCI/id ou classe(s) separadas por vírgula", "efeito", gravidade]]`, gravidade 3 = evitar, 2 = ajustar/vigiar, 1 = menor |

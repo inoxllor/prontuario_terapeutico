@@ -164,6 +164,11 @@ test("posologia indica as vias de administração (deduzidas e marcadas como nã
   await expect(page.locator("#vias")).toContainText("PO");
   await expect(page.locator("#vias")).toContainText("não validadas");
 });
+test("ficha validada mostra quem validou e quando", async ({ page }) => {
+  await abrir(page);
+  await abrirFicha(page, "oxigenio");
+  await expect(page.locator("article.mono .meta")).toContainText("Validada pelo RG em 12-12-2026");
+});
 test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ page }) => {
   await abrir(page);
   await abrirFicha(page, "metformina");

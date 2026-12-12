@@ -58,7 +58,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 2.2 | "Informação não disponível ou não validada." em campos vazios | ✅ v2 · ✅ v1 | Nenhum campo vazio aparece em branco |
 | 2.2b | Preencher o campo `vias` das 459 fichas a partir do relatório de vias deduzidas, revisto pelo RG | ⛔ revisão clínica | Aviso "sem vias" = 0 |
 | 2.3 | Códigos ATC a partir de fonte oficial, com fonte e data | ✅ dados (459/459, não validados) · ⛔ revisão das escolhas pelo RG (`docs/revisoes/atc-2026-12-11.md`) | Cada código com proveniência |
-| 2.4 | Fluxo de validação: estado por ficha, revisor, data | ⛔ validação clínica | Só o RG (ou revisor) marca "validada" |
+| 2.4 | Fluxo de validação: estado por ficha, revisor, data | ✅ 12-12-2026 (campos `validada` + `revisor`) | Só o RG (ou revisor) marca "validada" |
 | 2.5 | Importador da base de dados do Infarmed (ficheiro cedido) com revisão antes de alterar texto clínico | ⏳ depende do ficheiro | Diferenças mostradas antes de aplicar |
 
 ## Fase 3 — Verificador de interações

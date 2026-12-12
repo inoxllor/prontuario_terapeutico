@@ -10,7 +10,7 @@ import vm from "node:vm";
 /** Campos de texto que todas as fichas da edição base devem ter (podem estar vazios). */
 export const CAMPOS_TEXTO = ["dci", "marcas", "apres", "ind", "ea", "ci", "prec", "pos", "ir", "ih", "ped", "gr", "tags"];
 /** Campos de texto opcionais. */
-export const CAMPOS_OPCIONAIS = ["cod", "sub", "intx", "vias", "al", "fonte", "rcm", "notas", "atualizado"];
+export const CAMPOS_OPCIONAIS = ["cod", "sub", "intx", "vias", "al", "fonte", "rcm", "notas", "atualizado", "validada", "revisor"];
 /** Vocabulário das vias de administração (igual a app/src/domain/vias.ts). */
 export const VIAS = ["PO", "SL", "IV", "IM", "SC", "inalatória", "nasal", "tópica", "oftálmica", "auricular", "retal", "vaginal", "transdérmica"];
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -46,6 +46,10 @@ export function validarFicha(f, PT) {
     else if (typeof f[k] !== "string") erros.push(`campo ${k} não é texto`);
   }
   for (const k of CAMPOS_OPCIONAIS) if (k in f && typeof f[k] !== "string") erros.push(`campo ${k} não é texto`);
+  if ("validada" in f || "revisor" in f) {
+    if (!/^\d{4}-\d\d-\d\d$/.test(String(f.validada ?? ""))) erros.push("validada tem de ser uma data AAAA-MM-DD");
+    if (!String(f.revisor ?? "").trim()) erros.push("validada sem revisor");
+  }
   if (f.cod) {
     if (!PT.subs[f.cod]) erros.push(`subgrupo inexistente na classificação PT: ${f.cod}`);
     else if (String(f.cod).split(".")[0] !== String(f.grupo)) erros.push(`subgrupo ${f.cod} não pertence ao grupo ${f.grupo}`);

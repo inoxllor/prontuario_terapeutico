@@ -33,6 +33,10 @@ export interface FichaV1 {
   rcm?: string;
   notas?: string;
   atualizado?: string;
+  /** data (AAAA-MM-DD) em que o revisor clínico validou a ficha base; só nas fichas base (tarefa 2.4) */
+  validada?: string;
+  /** quem validou (por exemplo "RG") */
+  revisor?: string;
 }
 
 export interface Classificacao {

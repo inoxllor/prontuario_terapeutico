@@ -63,6 +63,12 @@ test("v2: ficha mostra o código ATC com fonte, data e estado não validado", as
   await expect(atc.getByRole("link", { name: "N02BE01" })).toHaveAttribute("href", /atcddd\.fhi\.no/);
 });
 
+test("v2: ficha validada mostra quem validou e quando", async ({ page }) => {
+  await abrir(page);
+  await page.goto("./#/ficha/oxigenio");
+  await expect(page.getByTestId("estado-validacao")).toContainText("validada pelo RG em 12-12-2026");
+});
+
 test("v2: posologia indica as vias de administração", async ({ page }) => {
   await semVias(page);
   await abrir(page);
