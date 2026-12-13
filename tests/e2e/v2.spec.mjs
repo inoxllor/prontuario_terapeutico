@@ -181,10 +181,13 @@ test("v2: duplicação terapêutica (3.2)", async ({ page }) => {
   await expect(page.getByTestId("duplicacoes")).toContainText("Ibuprofeno + Naproxeno: mesmo subgrupo químico ATC (M01AE); mesma classe (aine)");
 });
 
-test("v2: os 12 temas e a escolha partilhada com a v1", async ({ page }) => {
+test("v2: os 12 temas e a escolha partilhada com a v1", async ({ page, isMobile }) => {
   await abrir(page);
-  await expect(page.getByLabel("Tema de cores").locator("option")).toHaveCount(12);
-  await page.getByLabel("Tema de cores").selectOption("oceano");
+  // No telemóvel o seletor de tema está no menu «Mais» (proposta A).
+  if (isMobile) await page.getByTestId("nav-inferior").getByRole("button", { name: "Mais" }).click();
+  const tema = page.getByLabel("Tema de cores").filter({ visible: true });
+  await expect(tema.locator("option")).toHaveCount(12);
+  await tema.selectOption("oceano");
   await expect(page.locator("html")).toHaveAttribute("data-tema", "oceano");
   await page.goto("v1/");
   await expect(page.locator("#thm")).toHaveValue("oceano");

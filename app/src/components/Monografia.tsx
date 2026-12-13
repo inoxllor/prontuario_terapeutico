@@ -1,6 +1,6 @@
 import { useId, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
-import { CartoesPosologia, Posologia } from "./Posologia";
+import { Posologia, ResumoPosologia } from "./Posologia";
 import { useFuncaoRenal } from "./CalculadoraRenal";
 import { validadaEm } from "../domain/esquema";
 import { dataPT } from "../domain/datas";
@@ -103,17 +103,17 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
 
   return (
     <article aria-labelledby={`${base}-titulo`}>
-      <a href="#/" className="text-sm text-acc underline">← Voltar à lista</a>
-      <p className="mt-3 text-sm text-mut"><b className="text-acc">{d.grupo}</b> {c.grupos[String(d.grupo)]}{sub && <> › {codigo && <b className="text-acc">{codigo}</b>} {sub}</>}</p>
+      {/* Topo compacto (proposta A, escolhida pelo RG a 13-12-2026): caminho, nome, marcas e apresentações, ações. */}
+      <p className="text-sm text-mut"><a href="#/" className="text-acc underline">← Lista</a>
+        <span aria-hidden="true"> · </span><span title={c.grupos[String(d.grupo)]}><b className="text-acc">{d.grupo}</b><span className={codigo ? "hidden md:inline" : undefined}> {c.grupos[String(d.grupo)]}</span></span>{sub && <> › {codigo && <b className="text-acc">{codigo}</b>} {sub}</>}</p>
       {d.grupo === 22 && (
         <p role="note" className="mt-3 rounded-lg border-l-4 border-current bg-aviso text-aviso-ink px-3 py-2 text-sm font-semibold" data-testid="aviso-sem-aim">
           Sem AIM em Portugal/UE: não é um medicamento autorizado. Informação de investigação e toxicologia; doses só de protocolos de ensaio.
         </p>
       )}
-      <h2 id={`${base}-titulo`} className="text-3xl font-semibold mt-1">{d.dci}</h2>
-      {d.marcas && <p className="text-mut mt-1">{d.marcas}</p>}
-      {d.apres && <p className="text-mut text-sm">{d.apres}</p>}
-      <div className="flex gap-2 mt-3 overflow-x-auto md:flex-wrap -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
+      <h2 id={`${base}-titulo`} className="text-[26px] md:text-[32px] leading-tight font-bold mt-1">{d.dci}</h2>
+      {(d.marcas || d.apres) && <p className="text-mut mt-1">{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</p>}
+      <div className="flex gap-2 mt-3 overflow-x-auto md:flex-wrap md:items-center -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
         <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
@@ -122,36 +122,35 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
         {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
       </div>
-      <p className="mt-3 flex flex-wrap items-center gap-2 text-sm">
-        <span role="note" className="rounded-full bg-aviso text-aviso-ink px-3 py-1" data-testid="estado-validacao">
-          {d.origem === "base" && validadaEm(d) ? <>✓ <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)} · confirmar no RCM em vigor</>
+      <p className="mt-2 flex flex-wrap items-center gap-2 text-sm">
+        <span role="note" className={`rounded-full px-3 py-0.5 ${d.origem === "base" && validadaEm(d) ? "bg-g3" : "bg-aviso text-aviso-ink"}`} data-testid="estado-validacao">
+          {d.origem === "base" && validadaEm(d) ? <>✓ <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)}<span className="hidden md:inline"> · confirmar no RCM em vigor</span></>
             : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor · confirmar no RCM</>
             : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada</>}
         </span>
-        {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-1" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
+        {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-0.5" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
-      {/* Posologia primeiro e sempre visível (maquete aprovada pelo RG, 12-12-2026). */}
-      <section aria-labelledby={`${base}-pos`} data-testid="posologia" className="mt-5 rounded-2xl border border-line bg-g3 p-4 md:p-6 shadow-sm">
-        <h3 id={`${base}-pos`} className="text-lg font-bold tracking-wide uppercase"><span aria-hidden="true">💊 </span>Posologia</h3>
-        <p className="text-sm text-mut mb-3">Texto da ficha, sem alterações. Confirmar sempre no RCM em vigor antes de prescrever.</p>
-        <CartoesPosologia ficha={d} estado={renal} />
-        <details className="mt-4 rounded-xl border border-line bg-bg" data-testid="posologia-completa">
+      {/* Posologia primeiro e sempre visível: tabela indicação/dose e cartões renal, hepático, gravidez e pediatria. */}
+      <section aria-labelledby={`${base}-pos`} data-testid="posologia" className="mt-4 rounded-xl border border-line bg-bg p-3 md:px-6 md:py-5 shadow-sm">
+        <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
+        <ResumoPosologia ficha={d} estado={renal} />
+        <details className="mt-4 rounded-xl border border-line" data-testid="posologia-completa">
           <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
         </details>
       </section>
-      <div className="grid gap-5 mt-5 md:grid-cols-[65fr_35fr]">
-        <div className="flex flex-col gap-5 min-w-0">
+      <div className="grid gap-4 mt-4 md:grid-cols-[65fr_35fr]">
+        <div className="flex flex-col gap-4 min-w-0">
           <Secao id="ind" titulo="Indicações" icone="🎯"><Texto v={d.ind} /></Secao>
           <Secao id="int" titulo="Interações clinicamente relevantes" icone="🔄" tom="bg-g2">{interacoes}</Secao>
         </div>
-        <div className="flex flex-col gap-5 min-w-0">
+        <div className="flex flex-col gap-4 min-w-0">
           <Secao id="ci" titulo="Contraindicações" icone="⚠"><Texto v={d.ci} /></Secao>
           <Secao id="ea" titulo="Reações adversas" fechada><Texto v={d.ea} /></Secao>
           <Secao id="prec" titulo="Precauções" fechada><Texto v={d.prec} /></Secao>
         </div>
       </div>
-      <div className="grid gap-5 mt-5 md:grid-cols-2">
+      <div className="grid gap-4 mt-4 md:grid-cols-2">
         <Secao id="pop" titulo="Gravidez e aleitamento" fechada><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></Secao>
         <Secao id="fonte" titulo="Fonte e histórico" fechada><Atc id={d.id} dados={atc} /><div className="mt-3">{fonte}</div></Secao>
       </div>

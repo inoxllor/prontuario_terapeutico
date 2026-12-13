@@ -44,11 +44,13 @@
 html { font-size: 16px; }
 body { @apply bg-bg text-ink font-sans antialiased; line-height: 1.6; }
 .max-w-6xl, #conteudo { max-width: 1400px; }
-header h1.text-2xl { font-size: 32px; }
 #conteudo { padding-top: 1.25rem; }
-#conteudo h2 { font-size: 24px; line-height: 1.3; }
-#conteudo h3 { font-size: 20px; line-height: 1.35; }
-#conteudo h4 { font-size: 18px; line-height: 1.4; }
+/* Tamanhos por omissão dos títulos (H2 24 / H3 20 / H4 18); na camada base para as classes de cada componente prevalecerem. */
+@layer base {
+  #conteudo h2 { font-size: 24px; line-height: 1.3; }
+  #conteudo h3 { font-size: 20px; line-height: 1.35; }
+  #conteudo h4 { font-size: 18px; line-height: 1.4; }
+}
 :focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
 input:not([type="checkbox"]):not([type="radio"]), select, textarea {
   min-height: 44px;
@@ -65,23 +67,8 @@ header :focus-visible { outline-color: #ffffff; }
 textarea { line-height: 1.55; }
 #conteudo label { color: var(--ink); font-weight: 500; }
 #conteudo label small { font-weight: 400; }
-[data-secao], [data-testid="posologia"], [data-testid="cartoes-posologia"] > div {
-  transition: box-shadow 180ms ease, border-color 180ms ease;
-}
-[data-testid="posologia"] { border-radius: 12px; }
-[data-secao]:hover, [data-testid="posologia"]:hover, [data-testid="cartoes-posologia"] > div:hover {
-  border-color: color-mix(in srgb, var(--acc) 28%, var(--line));
-  box-shadow: 0 8px 24px rgb(17 24 39 / 7%);
-}
-[data-testid="cartoes-posologia"] > div {
-  padding: 1rem 1.125rem;
-  line-height: 1.55;
-}
-[data-testid="cartoes-posologia"] > div:nth-child(n+3):nth-child(-n+5) {
-  background-color: var(--soft);
-  border-color: color-mix(in srgb, var(--acc) 20%, var(--line));
-}
-article > .grid { margin-top: 1.5rem; }
+[data-secao] { transition: box-shadow 180ms ease, border-color 180ms ease; }
+[data-secao]:hover { border-color: color-mix(in srgb, var(--acc) 28%, var(--line)); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* Etiquetas de gravidade/categoria, iguais às da v1. */

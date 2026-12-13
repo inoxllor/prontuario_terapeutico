@@ -5,7 +5,8 @@ import { Pesquisa } from "./services/pesquisa";
 import { alternarFavorito, lerFavoritos, lerHistorico, limparHistorico, registarHistorico } from "./services/preferencias";
 import { codigoDe, listaPT } from "./domain/classificacao";
 import { useRota } from "./hooks/useRota";
-import { TEMAS, useTema } from "./hooks/useTema";
+import { useTema } from "./hooks/useTema";
+import { SeletorTema } from "./components/SeletorTema";
 import type { FichaApp } from "./types/medicamento";
 import { EstadoDados } from "./components/EstadoDados";
 import { BarraPesquisa } from "./components/BarraPesquisa";
@@ -68,21 +69,17 @@ export function App() {
     <>
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-bg focus:p-2">Saltar para o conteúdo</a>
       <header className="bg-nav text-white">
-        <div className="max-w-6xl mx-auto px-4 py-3 md:pb-0 md:pt-4 flex flex-wrap items-center gap-3">
-          <h1 className="text-2xl font-semibold mr-auto"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
-          <label className="text-sm flex items-center gap-2"><span className="sr-only sm:not-sr-only">Tema</span>
-            <select value={tema} onChange={(e) => setTema(e.target.value)} aria-label="Tema de cores" className="rounded-lg bg-nav border border-white/30 px-2 py-1 text-white">
-              <option value="auto">◐ Automático</option>
-              <optgroup label="Claros">{TEMAS.claros.map(([v, n]) => <option key={v} value={v}>☀ {n}</option>)}</optgroup>
-              <optgroup label="Escuros">{TEMAS.escuros.map(([v, n]) => <option key={v} value={v}>☾ {n}</option>)}</optgroup>
-            </select>
-          </label>
+        <div className="max-w-6xl mx-auto px-4 py-2.5 md:pb-0 md:pt-3 flex flex-wrap md:flex-nowrap items-center gap-x-4 gap-y-2">
+          <h1 className="text-xl md:text-[22px] font-bold whitespace-nowrap"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
           {pesquisa && <BarraPesquisa valor={consulta} mudar={(v) => { setConsulta(v); if (p !== "consultar") location.hash = "#/"; }} sugerir={(q) => pesquisa.sugerir(q)} abrir={(id) => { location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />}
-          <NavegacaoTopo pagina={p} interacoes={mistura.length} />
+          <label className="hidden md:flex text-sm items-center gap-2 shrink-0"><span className="sr-only lg:not-sr-only text-white/80">Tema</span>
+            <SeletorTema tema={tema} setTema={setTema} className="rounded-lg bg-nav border border-white/30 px-2 py-1 text-white" />
+          </label>
         </div>
+        <div className="max-w-6xl mx-auto px-4"><NavegacaoTopo pagina={p} interacoes={mistura.length} /></div>
       </header>
       <AvisoClinico fichas={fichas} />
-      {carga && <div className="max-w-6xl mx-auto"><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
+      {carga && <div className={`max-w-6xl mx-auto ${p !== "consultar" && carga.estado === "rede" ? "sr-only" : ""}`}><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
       <main id="conteudo" className="max-w-6xl mx-auto px-4 py-6 pb-24 md:pb-6">
         {erro && <p role="alert" className="rounded-lg bg-aviso p-3">Não foi possível carregar os dados: {erro}</p>}
         {!carga && !erro && <p className="text-mut">A carregar as fichas…</p>}
@@ -107,7 +104,7 @@ export function App() {
       <footer className="max-w-6xl mx-auto px-4 pb-24 md:pb-10 text-xs text-mut">
         Não é uma publicação oficial do Infarmed. <a href="v1/" className="underline">Versão anterior (v1)</a>
       </footer>
-      <NavegacaoInferior pagina={p} interacoes={mistura.length} />
+      <NavegacaoInferior pagina={p} interacoes={mistura.length} tema={<SeletorTema tema={tema} setTema={setTema} className="w-full rounded-lg border border-line bg-bg px-2 py-2 text-ink" />} />
     </>
   );
 }
