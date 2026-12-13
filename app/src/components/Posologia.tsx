@@ -113,7 +113,8 @@ function dividirCartao(l?: LinhaPosologia): LinhaPosologia | undefined {
   if (!m || m[1]!.split("(").length !== m[1]!.split(")").length) return l;
   return { rotulo: m[1]!.trim(), texto: m[2]!.trim() };
 }
-const tamanho = (t: string) => (t.length <= 40 ? "text-2xl font-bold" : t.length <= 90 ? "text-xl font-bold" : "text-base font-semibold");
+// Tamanho estável: um fragmento curto (ex. «doses divididas») não deve parecer um título. Texto longo fica em peso normal para ler bem.
+const tamanho = (t: string) => (t.length <= 60 ? "text-lg font-bold" : t.length <= 140 ? "text-base font-semibold" : "text-[15px] font-medium");
 
 function Cartao({ titulo, sub, valor, nota, tom = "bg-bg", teste, extra = "border border-line" }: { titulo: string; sub?: string | null; valor?: string; nota?: ReactNode; tom?: string; teste?: string; extra?: string }) {
   return (

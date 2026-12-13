@@ -4,6 +4,10 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Correções (revisão do CodeRabbit nos PR 37 e 38): o escalão renal já não lê a idade nem outros números antes de «ClCr/TFG» como limite (oseltamivir «≥13 anos: ClCr 31–60», teicoplanina, azul de metileno), na v1 e na v2, com testes; contraste do texto secundário no tema claro (`--mut` #5B6472, ≥5:1 também sobre `--soft`); foco visível no cabeçalho; rótulo «Tema» volta a ser legível no contraste claro; etiqueta de gravidade alta legível nos temas escuros. Texto das fichas inalterado.
+- Fonte Inter servida localmente (`@fontsource-variable/inter`), também sem rede; antes caía para a fonte do sistema.
+- Cartões da posologia com tamanho de letra estável (fragmentos curtos já não aparecem como títulos). Removido `scripts/relatorio-vias.mjs` (todas as fichas têm `vias` validadas desde o PR 27).
+
 - Fichas novas, lote 2 (não validadas, a partir da FT espanhola do CIMA): terbutalina, aprepitant, clorazepato dipotássico, cloropromazina e amissulprida. ATC da OMS em `atc.json`. Relatório em `docs/revisoes/2026-12-12-fichas-novas-lote2.md`. Total de fichas: 485.
 
 - Novo grupo 22 **Em investigação: psicadélicos** (D23), fora da classificação do Prontuário, com 8 fichas não validadas: psilocibina, MDMA, LSD, ibogaína, ayahuasca/DMT, 5-MeO-DMT, mescalina e 2C-B/NBOMe (toxicologia). Cada ficha mostra o aviso "Sem AIM em Portugal/UE"; doses só de protocolos de ensaio; foco em intoxicação, QT e interações (IMAO, serotoninérgicos, lítio, CYP2D6). Fontes: ensaios publicados e reguladores, MAPS como complemento. Relatório em `docs/revisoes/2026-12-12-psicadelicos-lote1.md`. Total de fichas: 480.
