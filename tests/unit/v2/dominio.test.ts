@@ -92,6 +92,8 @@ describe("escalões de ajuste renal", () => {
   it("um segmento que começa pelo limite mantém esse limite (paracetamol: «<10: … (ClCr >50: 4 h)»)", () => {
     const l = escaloes("<10: intervalo mínimo de 8 h (ClCr >50: 4 h)");
     expect([l[0]!.min, l[0]!.max]).toEqual([0, 9.999]);
+    const [p] = escaloes("IR <10: intervalo mínimo de 8 h (ClCr >50: 4 h)");
+    expect([p!.min, p!.max]).toEqual([0, 9.999]);
   });
 });
 

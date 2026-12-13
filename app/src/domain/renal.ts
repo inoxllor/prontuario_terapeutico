@@ -110,9 +110,10 @@ function primeiroLimite(t: string): Limites {
   return melhor ? melhor.v : [null, null];
 }
 const NOME_RENAL = /ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR|clearance/i;
-/** Se o segmento não começa por um limite e nomeia ClCr/TFG, o limite é o que vem depois do nome (ex. "adultos e ≥13 anos: ClCr 31–60" → 31–60, não ≥13). Igual a `bandLim` da v1. */
+/** Se o segmento não começa por um limite e nomeia ClCr/TFG fora de parênteses, o limite é o que vem depois do nome (ex. "adultos e ≥13 anos: ClCr 31–60" → 31–60, não ≥13). Igual a `bandLim` da v1. */
 function limites(t: string): Limites {
-  const k = t.search(NOME_RENAL);
+  // ClCr/TFG entre parênteses é um aparte («IR <10: … (ClCr >50: 4 h)»), não a condição do segmento.
+  const k = t.replace(/\([^)]*\)/g, (m) => " ".repeat(m.length)).search(NOME_RENAL);
   if (k > 0 && !/^[<≤≥>\d]/.test(t)) {
     const v = primeiroLimite(t.slice(k));
     if (v[0] !== null) return v;

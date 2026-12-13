@@ -6,7 +6,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 - Correções (revisão do CodeRabbit nos PR 37 e 38): o escalão renal já não lê a idade nem outros números antes de «ClCr/TFG» como limite (oseltamivir «≥13 anos: ClCr 31–60», teicoplanina, azul de metileno), na v1 e na v2, com testes; contraste do texto secundário no tema claro (`--mut` #5B6472, ≥5:1 também sobre `--soft`); foco visível no cabeçalho; rótulo «Tema» volta a ser legível no contraste claro; etiqueta de gravidade alta legível nos temas escuros. Texto das fichas inalterado.
 - Fonte Inter servida localmente (`@fontsource-variable/inter`), também sem rede; antes caía para a fonte do sistema.
-- Cartões da posologia com tamanho de letra estável (fragmentos curtos já não aparecem como títulos). Removido `scripts/relatorio-vias.mjs` (todas as fichas têm `vias` validadas desde o PR 27).
+- Cartões da posologia com tamanho de letra estável (fragmentos curtos já não aparecem como títulos). Removido `scripts/relatorio-vias.mjs` (desde o PR 27 todas as fichas têm o campo `vias` preenchido; a revisão clínica das vias continua a ser registada ficha a ficha).
 
 - Fichas novas, lote 2 (não validadas, a partir da FT espanhola do CIMA): terbutalina, aprepitant, clorazepato dipotássico, cloropromazina e amissulprida. ATC da OMS em `atc.json`. Relatório em `docs/revisoes/2026-12-12-fichas-novas-lote2.md`. Total de fichas: 485.
 
