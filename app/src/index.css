@@ -6,7 +6,7 @@
    Cada tema define as mesmas variáveis; contraste do texto ≥ 4,5:1 (WCAG AA). O cabeçalho é sempre escuro (--nav). */
 :root, :root[data-tema="light"] {
   color-scheme: light;
-  --bg: #F7F9FC; --ink: #111827; --mut: #6B7280; --line: #E2E8F0; --soft: #EEF3F8;
+  --bg: #F7F9FC; --ink: #111827; --mut: #5B6472; --line: #E2E8F0; --soft: #EEF3F8;
   --acc: #1E3A5F; --nav: #1E3A5F; --g1: #FFF4D6; --g2: #FDE8E7; --g3: #EAF1F8; --onacc: #ffffff;
 }
 :root[data-tema="dark"] {
@@ -38,60 +38,44 @@
   --color-g3: var(--g3);
   --color-aviso: var(--g1);
   --color-aviso-ink: var(--ink);
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-sans: "Inter Variable", "Inter", system-ui, sans-serif;
 }
 
 html { font-size: 16px; }
 body { @apply bg-bg text-ink font-sans antialiased; line-height: 1.6; }
 .max-w-6xl, #conteudo { max-width: 1400px; }
-header h1.text-2xl { font-size: 32px; }
-#conteudo { padding-top: 2rem; }
-#conteudo h2 { font-size: 24px; line-height: 1.3; }
-#conteudo h3 { font-size: 20px; line-height: 1.35; }
-#conteudo h4 { font-size: 18px; line-height: 1.4; }
+#conteudo { padding-top: 1.25rem; }
+/* Tamanhos por omissão dos títulos (H2 24 / H3 20 / H4 18); na camada base para as classes de cada componente prevalecerem. */
+@layer base {
+  #conteudo h2 { font-size: 24px; line-height: 1.3; }
+  #conteudo h3 { font-size: 20px; line-height: 1.35; }
+  #conteudo h4 { font-size: 18px; line-height: 1.4; }
+}
 :focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
 input:not([type="checkbox"]):not([type="radio"]), select, textarea {
   min-height: 44px;
   border-radius: 8px;
   transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
 }
-input:not([type="checkbox"]):not([type="radio"]):focus, select:focus, textarea:focus {
+#conteudo :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea):focus-visible {
   outline: none;
   border-color: var(--acc);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--acc) 18%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--acc) 35%, transparent);
 }
+/* No cabeçalho (sempre escuro) o foco fica branco: --acc pode ser igual a --nav. */
+header :focus-visible { outline-color: #ffffff; }
 textarea { line-height: 1.55; }
-label { color: var(--ink); font-weight: 500; }
-label small { font-weight: 400; }
-[data-secao], [data-testid="posologia"], [data-testid="cartoes-posologia"] > div {
-  transition: box-shadow 180ms ease, border-color 180ms ease, transform 180ms ease;
-}
-[data-testid="posologia"] { border-radius: 12px; }
-[data-secao]:hover, [data-testid="posologia"]:hover, [data-testid="cartoes-posologia"] > div:hover {
-  border-color: color-mix(in srgb, var(--acc) 28%, var(--line));
-  box-shadow: 0 8px 24px rgb(17 24 39 / 7%);
-  transform: translateY(-1px);
-}
-[data-testid="cartoes-posologia"] > div {
-  padding: 1rem 1.125rem;
-  line-height: 1.55;
-}
-[data-testid="cartoes-posologia"] > div:nth-child(3),
-[data-testid="cartoes-posologia"] > div:nth-child(4),
-[data-testid="cartoes-posologia"] > div:nth-child(5) {
-  background-color: var(--soft);
-}
-[data-testid="cartoes-posologia"] > div:nth-child(3),
-[data-testid="cartoes-posologia"] > div:nth-child(4),
-[data-testid="cartoes-posologia"] > div:nth-child(5) {
-  border-color: color-mix(in srgb, var(--acc) 20%, var(--line));
-}
-article > .grid { margin-top: 1.5rem; }
+#conteudo label { color: var(--ink); font-weight: 500; }
+#conteudo label small { font-weight: 400; }
+[data-secao] { transition: box-shadow 180ms ease, border-color 180ms ease; }
+[data-secao]:hover { border-color: color-mix(in srgb, var(--acc) 28%, var(--line)); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* Etiquetas de gravidade/categoria, iguais às da v1. */
 .sev { @apply text-xs font-semibold rounded-full px-2.5 py-0.5 whitespace-nowrap; }
-.sev.s3 { background: var(--g2); color: #b42318; }
+.sev.s3 { background: var(--g2); color: var(--ink); }
+/* Vermelho só no tema claro (5,6:1 sobre --g2); nos outros temas fica --ink para manter ≥4,5:1. */
+:root:not([data-tema]) .sev.s3, :root[data-tema="light"] .sev.s3 { color: #b42318; }
 .sev.s2 { background: var(--g1); }
 .sev.s1 { background: var(--soft); color: var(--mut); }
 .sev.ok { background: var(--g3); }

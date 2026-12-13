@@ -9,7 +9,7 @@ export function AvisoClinico({ fichas }: { fichas: FichaApp[] }) {
       <p className="max-w-6xl mx-auto px-4 py-2 text-sm leading-snug">
         <b><span aria-hidden="true">⚠ </span>Apoio à prescrição: não substitui o RCM.</b>{" "}
         {fichas.length > 0 && <>{validadas} de {fichas.length} fichas validadas pelo revisor. </>}
-        Confirmar sempre no RCM em vigor antes de prescrever.
+        <span className="hidden sm:inline print:inline">Confirmar sempre no RCM em vigor antes de prescrever.</span>
       </p>
     </div>
   );

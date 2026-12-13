@@ -100,14 +100,28 @@ const PADROES_LIMITE: [RegExp, (m: RegExpMatchArray) => Limites][] = [
   [/≥\s*(\d+)/, (m) => [+m[1]!, 1e9]],
   [/>\s*(\d+)/, (m) => [+m[1]! + 0.001, 1e9]],
 ];
-/** Limites da condição renal: a 1.ª expressão que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). Igual a `bandLim` da v1. */
-function limites(t: string): Limites {
+/** 1.ª expressão de limite que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). Igual a `bandLim` da v1. */
+function primeiroLimite(t: string): Limites {
   let melhor: { i: number; v: Limites } | null = null;
   for (const [re, f] of PADROES_LIMITE) {
     const m = t.match(re);
     if (m && (!melhor || m.index! < melhor.i)) melhor = { i: m.index!, v: f(m) };
   }
   return melhor ? melhor.v : [null, null];
+}
+const NOME_RENAL = /ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR|clearance/i;
+/** Se o segmento não começa por um limite e nomeia ClCr/TFG fora de parênteses, o limite é o que vem depois do nome (ex. "adultos e ≥13 anos: ClCr 31–60" → 31–60, não ≥13). Igual a `bandLim` da v1. */
+function limites(t: string): Limites {
+  // ClCr/TFG entre parênteses é um aparte («IR <10: … (ClCr >50: 4 h)»), não a condição do segmento.
+  const fora = t.replace(/\([^)]*\)/g, (m) => " ".repeat(m.length)).search(NOME_RENAL);
+  // Dentro de parênteses só conta no cabeçalho, antes do 1.º «:» («adultos e ≥13 anos (ClCr 31–60): …»).
+  const dentro = t.search(NOME_RENAL);
+  const k = fora >= 0 ? fora : dentro >= 0 && t.indexOf(":") > dentro ? dentro : -1;
+  if (k > 0 && !/^[<≤≥>\d]/.test(t)) {
+    const v = primeiroLimite(t.slice(k));
+    if (v[0] !== null) return v;
+  }
+  return primeiroLimite(t);
 }
 
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */

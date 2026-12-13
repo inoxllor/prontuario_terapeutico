@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Rota } from "../hooks/useRota";
 
 interface Seccao { href: string; nome: string; icone: string; ativa: (p: Rota["pagina"]) => boolean; principal: boolean }
@@ -29,7 +29,7 @@ export function NavegacaoTopo({ pagina, interacoes }: { pagina: Rota["pagina"]; 
 }
 
 /** Barra fixa em baixo no telemóvel: quatro secções principais e "Mais" para as restantes. */
-export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina"]; interacoes: number }) {
+export function NavegacaoInferior({ pagina, interacoes, tema }: { pagina: Rota["pagina"]; interacoes: number; tema?: ReactNode }) {
   const [aberto, setAberto] = useState(false);
   const raiz = useRef<HTMLElement>(null);
   const botao = useRef<HTMLButtonElement>(null);
@@ -59,7 +59,7 @@ export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina
       </div>
       {/* Depois do botão no DOM: Tab a partir de «Mais» entra no menu (fica visualmente por cima da barra). */}
       {aberto && (
-        <ul id="menu-mais" className="absolute bottom-full right-2 mb-2 w-56 rounded-xl border border-line bg-bg shadow-lg py-1">
+        <ul id="menu-mais" className="absolute bottom-full right-2 mb-2 w-64 rounded-xl border border-line bg-bg shadow-lg py-1">
           {outras.map((s) => (
             <li key={s.href}>
               <a href={s.href} className={`min-h-12 flex items-center gap-3 px-4 no-underline ${s.ativa(pagina) ? "text-acc font-semibold" : "text-ink"}`} aria-current={s.ativa(pagina) ? "page" : undefined}>
@@ -67,6 +67,7 @@ export function NavegacaoInferior({ pagina, interacoes }: { pagina: Rota["pagina
               </a>
             </li>
           ))}
+          {tema && <li className="border-t border-line mt-1 px-4 pt-2 pb-2"><label className="block text-sm text-mut mb-1">Tema{tema}</label></li>}
         </ul>
       )}
     </nav>

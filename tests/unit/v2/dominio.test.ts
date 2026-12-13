@@ -83,6 +83,20 @@ describe("escalões de ajuste renal", () => {
     const r = calcularRenal({ idade: 80, sexo: "M", peso: 60, creatinina: 2.0, unidade: "mg" })!;
     expect(escalaoAplicavel(escaloes(porId("famotidina").ir), r)?.escalao.texto).toContain("<50");
   });
+  it("não lê a idade como limite renal (oseltamivir: «adultos e ≥13 anos: ClCr 31–60»)", () => {
+    const [e] = escaloes(porId("oseltamivir").ir);
+    expect([e!.min, e!.max]).toEqual([31, 60.999]);
+    const r = calcularRenal({ idade: 80, sexo: "M", peso: 60, creatinina: 2.0, unidade: "mg" })!;
+    expect(escalaoAplicavel(escaloes(porId("oseltamivir").ir), r)?.escalao.texto).toContain("11–30");
+  });
+  it("um segmento que começa pelo limite mantém esse limite (paracetamol: «<10: … (ClCr >50: 4 h)»)", () => {
+    const l = escaloes("<10: intervalo mínimo de 8 h (ClCr >50: 4 h)");
+    expect([l[0]!.min, l[0]!.max]).toEqual([0, 9.999]);
+    const [p] = escaloes("IR <10: intervalo mínimo de 8 h (ClCr >50: 4 h)");
+    expect([p!.min, p!.max]).toEqual([0, 9.999]);
+    const [h] = escaloes("adultos e ≥13 anos (ClCr 31–60): dose A; ClCr 11–30: dose B");
+    expect([h!.min, h!.max]).toEqual([31, 60.999]);
+  });
 });
 
 describe("interações (paridade com a v1)", () => {
