@@ -94,6 +94,8 @@ describe("escalões de ajuste renal", () => {
     expect([l[0]!.min, l[0]!.max]).toEqual([0, 9.999]);
     const [p] = escaloes("IR <10: intervalo mínimo de 8 h (ClCr >50: 4 h)");
     expect([p!.min, p!.max]).toEqual([0, 9.999]);
+    const [h] = escaloes("adultos e ≥13 anos (ClCr 31–60): dose A; ClCr 11–30: dose B");
+    expect([h!.min, h!.max]).toEqual([31, 60.999]);
   });
 });
 
