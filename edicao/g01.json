@@ -1624,7 +1624,7 @@
 "pos": "Faringoamigdalite estreptocócica: 500 mg 12/12 h, 10 dias.\nEscarlatina: 500 mg 12/12 h, 10 dias.\nEctima, furúnculo, impetigo: 125–500 mg 6/6 h, 10 dias.\nErisipela: 250–500 mg 6/6 h, 5 dias.\nErisipeloide: 500 mg 6/6 h, 7–10 dias.\nAbcesso dentário com celulite disseminada: 1000 mg (dose inicial) e depois 500 mg 4/4 a 6/6 h, 3–7 dias.",
 "ir": "IR importante: pode ser necessário reduzir a dose (o RCM não define escalões).",
 "ih": "Sem recomendações específicas no RCM.",
-"ped": "≥1 ano. Faringoamigdalite e escarlatina: <27 kg 250 mg 12/12 h; ≥27 kg 500 mg 12/12 h, 10 dias. Ectima, furúnculo, impetigo, erisipela, celulite, abcesso dentário: 25–50 mg/kg/dia repartidos 6/6 h (máx. 3 g/dia), 5–10 dias conforme a indicação.",
+"ped": "≥1 ano. Faringoamigdalite e escarlatina: <27 kg 250 mg 12/12 h; ≥27 kg 500 mg 12/12 h, 10 dias. Ectima, furúnculo, impetigo: 25–50 mg/kg/dia repartidos 6/6 h (máx. 3 g/dia), 10 dias. Erisipela, celulite: mesma dose, 5 dias. Abcesso dentário com celulite disseminada: mesma dose, 5–7 dias.",
 "gr": "Dados em 300–1000 grávidas sem malformações nem toxicidade fetal/neonatal; pode considerar-se se necessário.",
 "al": "Excretada no leite com efeito esperado no lactente: decidir entre suspender a amamentação ou o tratamento.",
 "tags": "penicilina, betalactamico",
@@ -1697,7 +1697,7 @@
 ]
 ],
 "pos": "Adultos e adolescentes: 2 g IV 4/4 a 6/6 h (máx. 12 g/dia). IV lenta (3–5 min) ou perfusão contínua.",
-"ir": "Dose de carga 2 g; depois: ClCr 30–50: 2 g 8/8 a 12/12 h; ClCr 10–29: 2 g 12/12 a 24/24 h. Hemodiálise: 2 g após cada sessão e depois manutenção conforme a tabela. Dados muito limitados: extrema precaução.",
+"ir": "Dose de carga 2 g; depois: ClCr 30–50: 2 g 8/8 a 12/12 h; ClCr 10–29: 2 g 12/12 a 24/24 h. <10: a FT não define a manutenção. Hemodiálise: 2 g após cada sessão (carga); a manutenção segue a tabela acima, que não tem escalão abaixo de ClCr 10. Dados muito limitados: extrema precaução.",
 "ih": "Sem recomendações específicas no RCM.",
 "ped": "<11 anos: dados insuficientes para recomendar posologia.",
 "gr": "Sem efeitos teratogénicos em animais nem malformações/toxicidade neonatal nos dados clínicos; usar só se clinicamente necessário.",
@@ -1747,7 +1747,7 @@
 "ind": "Infeções por microrganismos sensíveis: uretrite não gonocócica não complicada; traqueobronquite aguda por Mycoplasma pneumoniae; tracoma; sífilis, actinomicose ou carbúnculo em doentes alérgicos à penicilina.",
 "ea": "Frequentes: trombocitopenia, neutropenia, eosinofilia; urticária, angioedema. Raras: anemia hemolítica; anafilaxia, púrpura, pericardite, exacerbação de lúpus, síndrome semelhante a lúpus, infiltrados pulmonares eosinofílicos, doença do soro, vasculite. Desconhecida: leucopenia, pancitopenia, agranulocitose; sobrecrescimento de microrganismos não sensíveis; colite por C. difficile; fotossensibilidade; hipertensão intracraniana; descoloração dentária (crianças).",
 "ci": "Hipersensibilidade à minociclina ou aos excipientes. Insuficiência hepática grave. Insuficiência renal grave. Gravidez e amamentação. Crianças <8 anos. Metoxiflurano (toxicidade renal fatal).",
-"prec": "Hipersensibilidade e resistência cruzadas entre tetraciclinas. Efeito antianabólico: ↑ ureia; na IR pode causar azotemia, hiperfosfatemia, acidose e acumulação (toxicidade hepática): reduzir a dose e doseamentos séricos se o tratamento continuar. Fotossensibilidade: evitar sol/UV, usar proteção solar; suspender se eritema. Colite por C. difficile (anticolinérgicos e antiperistálticos podem agravar). Idosos: iniciar com a dose mais baixa. Crianças 8–12 anos: ver 4.4 do RCM (descoloração dentária). Mulheres em idade fértil: contraceção (possível ↓ eficácia dos contracetivos orais).",
+"prec": "Hipersensibilidade e resistência cruzadas entre tetraciclinas. Efeito antianabólico: ↑ ureia; na IR pode causar azotemia, hiperfosfatemia, acidose e acumulação (toxicidade hepática): reduzir a dose e doseamentos séricos se o tratamento continuar. Fotossensibilidade: evitar sol/UV, usar proteção solar; suspender se eritema. Colite por C. difficile (anticolinérgicos e antiperistálticos podem agravar). Idosos: iniciar com a dose mais baixa. Crianças 8–12 anos: uso justificado só sem alternativa (descoloração dentária permanente, hipoplasia do esmalte). Mulheres em idade fértil: contraceção (possível ↓ eficácia dos contracetivos orais).",
 "intx": "Antiácidos e sais de ferro: quelação, ↓ absorção (evitar). Carvão ativado e resinas: ↓ absorção. Anticoagulantes orais: ↑ tempo de protrombina, pode ser preciso ↓ dose. Betalactâmicos: possível antagonismo (evitar). Metoxiflurano: toxicidade renal fatal (contraindicado). Contracetivos orais: possível ↓ eficácia. Carbamazepina: ↓ níveis de minociclina. Antagonistas H2: ↓ biodisponibilidade. Isotretinoína: evitar antes, durante e após (hipertensão intracraniana).",
 "int": [
 [
@@ -1756,7 +1756,7 @@
 2
 ],
 [
-"ferro",
+"sulfato-ferroso",
 "↓ absorção de ambos (quelação)",
 2
 ],
@@ -1784,7 +1784,7 @@
 "pos": "Dose habitual: 200 mg no 1.º dia (1 toma ou 100 mg 12/12 h), depois 100 mg 1 vez/dia; infeções graves: 100 mg 12/12 h. Manter 24–48 h após desaparecerem sintomas e febre.\nUretrite não gonocócica: 100 mg 12/12 h, 7 dias.\nCápsulas inteiras, com um copo de água.",
 "ir": "Precaução e supervisão; pode ser preciso ↓ dose diária ou alargar o intervalo; máx. 200 mg/24 h. IR grave: contraindicada.",
 "ih": "Precaução e supervisão estreita; contraindicada na IH grave.",
-"ped": "<8 anos: contraindicada. 8–12 anos: 4 mg/kg no 1.º dia, depois 2 mg/kg/dia em toma única. >12 anos: como adultos.",
+"ped": "<8 anos: contraindicada. 8–12 anos: só se os outros fármacos não estiverem disponíveis, não forem eficazes ou estiverem contraindicados (descoloração dentária); 4 mg/kg no 1.º dia, depois 2 mg/kg/dia em toma única. >12 anos: como adultos.",
 "gr": "Contraindicada (afeta o desenvolvimento dentário e ósseo do feto).",
 "al": "Contraindicada (excretada no leite; efeitos nos dentes do lactente).",
 "tags": "tetraciclina",
@@ -1854,7 +1854,7 @@
 "pos": "Adultos: 300 mg/dia (150 mg 12/12 h ou 300 mg 1 vez/dia), de preferência antes das refeições. Se intolerância GI com 300 mg, passar a 150 mg 12/12 h.",
 "ir": "Sem ajuste.",
 "ih": "IH grave: reduzir para metade (150 mg 1 vez/dia); comprimidos de 300 mg contraindicados. IH ligeira a moderada: precaução.",
-"ped": "Comprimidos não adequados em <4 anos (não usar). Doses pediátricas por peso: ver RCM 4.2.",
+"ped": "Comprimidos não adequados em <4 anos (não usar). Crianças: limitar a 5–8 mg/kg/dia, no máximo 10 dias (FT, 4.4).",
 "gr": "Sem teratogenicidade em animais; segurança fetal não estabelecida no ser humano: avaliar risco/benefício.",
 "al": "Pequenas quantidades no leite: suspender a amamentação ou o tratamento, conforme necessário.",
 "tags": "macrolido, qt",
@@ -1873,7 +1873,7 @@
 "ea": "Frequentes: cefaleia, tonturas, náuseas. Pouco/raras/muito raras: candidíase vaginal; leucopenia, neutropenia, eosinofilia, trombocitopenia, anemia hemolítica (défice de G6PD); hipersensibilidade (anafilaxia, angioedema, urticária, nefrite intersticial, vasculite); alterações do humor, insónia, depressão, ansiedade, confusão, reações psicóticas; sonolência, vertigem, convulsões, neuropatia periférica; tendinite e rotura de tendões; fotossensibilidade; reações graves, incapacitantes e possivelmente irreversíveis (musculoesqueléticas, nervosas, psiquiátricas, sensoriais); prolongamento do QT.",
 "ci": "Hipersensibilidade à norfloxacina, a outra quinolona ou aos excipientes. Tizanidina. Antecedentes de tendinite e/ou rotura de tendão com fluoroquinolonas. Gravidez, amamentação e crianças e adolescentes em crescimento.",
 "prec": "Evitar se reação grave prévia a quinolonas/fluoroquinolonas; só sem alternativa. Reações adversas graves, incapacitantes, prolongadas e possivelmente irreversíveis: suspender aos primeiros sinais. Não usar para infeção urinária se houver suspeita de infeção sistémica (baixa biodisponibilidade sistémica). Precauções de classe: tendinopatia, neuropatia, QT longo, convulsões, miastenia, disglicemia, fotossensibilidade, défice de G6PD (ver RCM 4.4).",
-"intx": "Inibe o CYP1A2. Tizanidina: contraindicada (hipotensão e sedação). Fármacos que prolongam o QT: precaução. Nitrofurantoína: antagonismo in vitro (evitar). Probenecida: ↓ excreção urinária. Teofilina: ↑ níveis (vigiar e ajustar). Cafeína: ↓ depuração (evitar). Ciclosporina: ↑ níveis (vigiar). Varfarina: ↑ efeito anticoagulante (vigiar). Fenbufeno e outros AINE: convulsões.",
+"intx": "Antiácidos (Mg, Al), sucralfato, multivitamínicos, ferro, zinco, cálcio e didanosina: ↓ absorção; não tomar nas 2 h após a norfloxacina. Inibe o CYP1A2. Tizanidina: contraindicada (hipotensão e sedação). Fármacos que prolongam o QT: precaução. Nitrofurantoína: antagonismo in vitro (evitar). Probenecida: ↓ excreção urinária. Teofilina: ↑ níveis (vigiar e ajustar). Cafeína: ↓ depuração (evitar). Ciclosporina: ↑ níveis (vigiar). Varfarina: ↑ efeito anticoagulante (vigiar). Fenbufeno e outros AINE: convulsões.",
 "int": [
 [
 "tizanidina",
@@ -1886,7 +1886,7 @@
 2
 ],
 [
-"calcineurina",
+"ciclosporina",
 "↑ níveis de ciclosporina; vigiar",
 2
 ],
@@ -1904,9 +1904,14 @@
 "qt",
 "↑ risco de prolongamento do QT",
 2
+],
+[
+"antiacido",
+"↓ absorção da norfloxacina; tomar o antiácido 2 h depois",
+2
 ]
 ],
-"pos": "Cistite aguda não complicada (mulher): 400 mg 12/12 h, 3 dias.\nInfeção urinária: 400 mg 12/12 h, 7–10 dias.\nInfeção urinária complicada: 400 mg 12/12 h, habitualmente 2–3 semanas.\nNão partir os comprimidos.",
+"pos": "Cistite aguda não complicada (mulher): 400 mg 12/12 h, 3 dias.\nInfeção urinária: 400 mg 12/12 h, 7–10 dias.\nInfeção urinária complicada: 400 mg 12/12 h, habitualmente 2–3 semanas.\nNão partir os comprimidos; tomar com um copo de água 1 h antes ou 2 h depois das refeições ou de leite; antiácidos, ferro, zinco e sucralfato só 2 h depois.",
 "ir": "ClCr ≤30 (por 1,73 m²): 400 mg 1 vez/dia.",
 "ih": "Sem recomendações específicas no RCM.",
 "ped": "Contraindicada em crianças e adolescentes em crescimento.",

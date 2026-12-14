@@ -17,13 +17,13 @@ Todas escritas a partir da ficha técnica espanhola (AEMPS/CIMA), secções 4.1�
 ## Regras seguidas
 
 - Marcas e apresentações ficam "(confirmar no Infomed)" / "(confirmar apresentações em Portugal)".
-- `int` só com alvos do vocabulário de etiquetas (`qt`, `contracetivo`, `antiacido`, `ferro`, `varfarina`, `aminoglicosideo`, `diuretico-ansa`, `calcineurina`) ou DCI citadas no 4.5 que têm ficha (metotrexato, ácido valproico, isotretinoína, carbamazepina, teofilina, tizanidina, nitrofurantoína, levodopa, metilergometrina). Probenecida, cafeína, metoxiflurano, cisaprida, pimozida e terfenadina ficam só no texto (`intx`) porque não têm ficha.
+- `int` só com alvos do vocabulário de etiquetas (`qt`, `contracetivo`, `antiacido`, `varfarina`, `aminoglicosideo`, `diuretico-ansa`, `calcineurina`) ou DCI citadas no 4.5 que têm ficha (metotrexato, ácido valproico, isotretinoína, carbamazepina, teofilina, tizanidina, nitrofurantoína, levodopa, metilergometrina). Probenecida, cafeína, metoxiflurano, cisaprida, pimozida e terfenadina ficam só no texto (`intx`) porque não têm ficha.
 - Sem `validada`/`revisor`.
 
 ## Pontos para o RG conferir
 
 - Fenoximetilpenicilina: FT espanhola de saquetas; confirmar as apresentações portuguesas (comprimidos?).
 - Cefoxitina: a FT espanhola restringe a indicação (prescrição após consulta de infecciologia) e tem dados de dose muito limitados.
-- Minociclina: o alvo `ferro` (etiqueta) também liga ao ferro IV (carboximaltose, sacarose), onde a quelação oral não se aplica.
-- Roxitromicina: o RCM espanhol não dá doses pediátricas por peso nesta FT (só a restrição <4 anos); remete-se para o RCM.
+- Minociclina: a interação com o ferro usa o id `sulfato-ferroso` (a etiqueta `ferro` ligava também ao ferro IV, onde a quelação oral não se aplica).
+- Roxitromicina: limite pediátrico 5–8 mg/kg/dia, máx. 10 dias, está no 4.4 da FT (não no 4.2).
 - Espiramicina: a FT espanhola dá a dose em comprimidos (1,5 MUI cada); confirmar a dose em MUI/mg no RCM português.
