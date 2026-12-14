@@ -6320,6 +6320,86 @@
    "ema": [],
    "concordaEma": null,
    "nota": "Sem código ATC da OMS (substância sem AIM; pesquisa no índice ATC/DDD da OMS sem resultados a 12-12-2026)."
+  },
+  "fenoximetilpenicilina": {
+   "codigos": [
+    "J01CE02"
+   ],
+   "nomes": [
+    "phenoxymethylpenicillin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "pivmecilinam": {
+   "codigos": [
+    "J01CA08"
+   ],
+   "nomes": [
+    "pivmecillinam"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cefoxitina": {
+   "codigos": [
+    "J01DC01"
+   ],
+   "nomes": [
+    "cefoxitin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "cefditoreno": {
+   "codigos": [
+    "J01DD16"
+   ],
+   "nomes": [
+    "cefditoren"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "minociclina": {
+   "codigos": [
+    "J01AA08"
+   ],
+   "nomes": [
+    "minocycline"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "espiramicina": {
+   "codigos": [
+    "J01FA02"
+   ],
+   "nomes": [
+    "spiramycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "roxitromicina": {
+   "codigos": [
+    "J01FA06"
+   ],
+   "nomes": [
+    "roxithromycin"
+   ],
+   "ema": [],
+   "concordaEma": null
+  },
+  "norfloxacina": {
+   "codigos": [
+    "J01MA06"
+   ],
+   "nomes": [
+    "norfloxacin"
+   ],
+   "ema": [],
+   "concordaEma": null
   }
  }
 }
