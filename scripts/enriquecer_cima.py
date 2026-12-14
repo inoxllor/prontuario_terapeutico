@@ -5,9 +5,8 @@ NUNCA preenche campos clínicos da ficha. Guarda o link da ficha técnica (FT) e
 --secoes, o texto das secções 4.x da FT espanhola para o redator ler (fonte provisória:
 confirmar sempre no RCM português). Mantém revisao_clinica: pendente.
 
-Entrada (uma das duas):
-  --reconciliacao docs/revisoes/AAAA-MM-DD-reconciliacao.json   (saída de scripts/reconciliar.mjs)
-  --inventario lista.json                                       ([{dci, codigo, grupo}, ...])
+Entrada: --inventario lista.json ([{dci, codigo, grupo, id_sugerido}, ...]), gerada por
+  node scripts/reconciliar.mjs --inventario lista.json [--grupo N]
 
 Pesquisa por princípio ativo (practiv1), com a grafia espanhola da DCI; o parâmetro
 `nombre` da API procura no nome do medicamento e falha nas marcas (ex.: cefaclor → Ceclor).
@@ -66,9 +65,11 @@ def componentes(dci: str) -> int:
 
 def get_json(session: requests.Session, url: str, params: dict) -> dict | list | None:
     r = session.get(url, params=params, timeout=30)
-    if r.status_code == 204 or not r.content:
+    if r.status_code == 204:
         return None
-    r.raise_for_status()
+    r.raise_for_status()  # um 503 sem corpo é erro, não «sem resultados»
+    if not r.content:
+        return None
     return r.json()
 
 
@@ -100,14 +101,45 @@ SISTEMICAS = ("ORAL", "INTRAVENOSA", "INTRAMUSCULAR", "SUBCUTÁNEA", "INHALATORI
               "PERFUSIÓN", "PARENTERAL", "RECTAL", "TRANSDÉRMICA", "BUCAL")
 
 
-def vias_ok(it: dict, grupo: int | None) -> bool:
+# Subgrupos com via própria (prefixo mais longo ganha).
+VIAS_COD = {"14.1": ("NASAL",), "14.2": ("ÓTICA",), "7.1": ("VAGINAL",)}
+
+
+def vias_esperadas(grupo: int | None, codigo: str = "") -> tuple[str, ...]:
+    for pref in sorted(VIAS_COD, key=len, reverse=True):
+        if codigo == pref or codigo.startswith(pref + "."):
+            return VIAS_COD[pref]
+    return VIAS_GRUPO.get(grupo, SISTEMICAS) if grupo is not None else ()
+
+
+def vias_ok(it: dict, grupo: int | None, codigo: str = "") -> bool:
     vias = " ".join((v.get("nombre") or "") for v in it.get("viasAdministracion") or []).upper()
-    if not vias or grupo is None:
+    esperadas = vias_esperadas(grupo, codigo)
+    if not vias or not esperadas:
         return True
-    return any(v in vias for v in VIAS_GRUPO.get(grupo, SISTEMICAS))
+    return any(v in vias for v in esperadas)
 
 
-def escolher(resultados: list[dict], dci: str, termo: str, grupo: int | None = None) -> dict | None:
+def nucleo(termo: str) -> str:
+    return re.sub(r"\s+", " ", SAIS.sub(" ", sem_acentos(termo))).strip()
+
+
+def mesmos_componentes(dci: str, vtm: str) -> bool:
+    """Cada componente da DCI corresponde a um componente diferente do VTM (sem depender da ordem)."""
+    pedidos = [nucleo(para_es(c)[0]) for c in re.split(r"\s\+\s", dci) if c.strip()]
+    tem = [nucleo(c) for c in re.split(r"\s*(?:\+|,|/|\by\b)\s*", vtm) if c.strip()]
+    if len(pedidos) != len(tem):
+        return False
+    livres = list(tem)
+    for p in pedidos:
+        m = next((v for v in livres if v == p or p.startswith(v + " ") or v.startswith(p + " ")), None)
+        if m is None:
+            return False
+        livres.remove(m)
+    return True
+
+
+def escolher(resultados: list[dict], dci: str, termo: str, grupo: int | None = None, codigo: str = "") -> dict | None:
     n = componentes(dci)
     alvo = sem_acentos(termo)
     # Sal/forma pedida na DCI (ex.: procaínica): tem de aparecer no nome ou na dose do medicamento,
@@ -116,15 +148,12 @@ def escolher(resultados: list[dict], dci: str, termo: str, grupo: int | None = N
     melhor, pontos = None, -1
     for it in resultados:
         vtm = sem_acentos(((it.get("vtm") or {}).get("nombre")) or "")
-        nvtm = len([p for p in re.split(r"\s*(?:\+|,|\by\b)\s*", vtm) if p.strip()]) if vtm else 0
-        # Filtros obrigatórios: mesmo princípio ativo (evita cloroquina → hidroxicloroquina),
-        # mesmo número de componentes (evita piperacilina → piperacilina/tazobactam) e via
-        # compatível com o grupo (evita um colírio ou um creme para uma ficha sistémica).
-        if n == 1 and vtm and not (vtm == alvo or alvo.startswith(vtm + " ") or vtm.startswith(alvo + " ")):
+        # Filtros obrigatórios: mesmos princípios ativos (evita cloroquina → hidroxicloroquina e
+        # piperacilina → piperacilina/tazobactam; sem VTM não há como confirmar) e via compatível
+        # com o grupo/subgrupo (evita um colírio ou um creme para uma ficha sistémica).
+        if not vtm or not mesmos_componentes(dci, vtm):
             continue
-        if vtm and nvtm != n:
-            continue
-        if not vias_ok(it, grupo):
+        if not vias_ok(it, grupo, codigo):
             continue
         texto = sem_acentos((it.get("nombre") or "") + " " + (it.get("dosis") or ""))
         if any(x not in texto for x in sais):
@@ -155,8 +184,13 @@ def limpar(h: str) -> str:
 def secoes(session: requests.Session, nreg: str, intervalo: float) -> dict:
     out = {}
     for s in SECOES:
-        d = get_json(session, f"{BASE}/docSegmentado/contenido/1", {"nregistro": nreg, "seccion": s})
-        time.sleep(intervalo)
+        try:
+            d = get_json(session, f"{BASE}/docSegmentado/contenido/1", {"nregistro": nreg, "seccion": s})
+        except (requests.RequestException, ValueError) as e:
+            out.setdefault("_erros", []).append(f"{s}: {str(e)[:120]}")  # conserva as secções já obtidas
+            continue
+        finally:
+            time.sleep(intervalo)
         if isinstance(d, list) and d:
             out[s] = limpar(" ".join(x.get("contenido") or "" for x in d))
         elif isinstance(d, dict) and d.get("contenido"):
@@ -166,7 +200,8 @@ def secoes(session: requests.Session, nreg: str, intervalo: float) -> dict:
 
 def enriquecer(row: dict, session: requests.Session, intervalo: float, com_secoes: bool) -> dict:
     dci = row.get("dci") or ""
-    out = dict(row)
+    # Começar sem os dados CIMA de uma execução anterior (o JSON de saída pode voltar a entrar).
+    out = {k: v for k, v in row.items() if not k.startswith("cima_") and k not in ("erro", "rcm_provisorio", "fonte_provisoria")}
     out.update(cima_nregistros=[], fonte_provisoria="", rcm_provisorio="", cima_nome_escolhido="",
                cima_lab="", cima_termo="", estado_fonte="sem_cima", revisao_clinica="pendente")
     try:
@@ -174,7 +209,7 @@ def enriquecer(row: dict, session: requests.Session, intervalo: float, com_secoe
         out["cima_resultados"] = len(res)
         out["cima_termo"] = termo
         g = row.get("grupo")
-        it = escolher(res, dci, termo, int(g) if str(g).isdigit() else None)
+        it = escolher(res, dci, termo, int(g) if str(g).isdigit() else None, str(row.get("codigo") or ""))
         if not it:
             return out
         nreg = str(it.get("nregistro") or "")
@@ -194,24 +229,16 @@ def enriquecer(row: dict, session: requests.Session, intervalo: float, com_secoe
             estado_fonte="fonte_provisoria_cima",
         )
         if com_secoes and nreg:
-            out["cima_secoes"] = secoes(session, nreg, intervalo)
+            sec = secoes(session, nreg, intervalo)
+            if sec.get("_erros"):
+                out["erro"] = "cima secções: " + "; ".join(sec.pop("_erros"))
+            out["cima_secoes"] = sec
     except (requests.RequestException, ValueError, KeyError) as e:
         out["erro"] = f"cima: {str(e)[:200]}"
     return out
 
 
 def ler_entrada(args: argparse.Namespace) -> list[dict]:
-    if args.reconciliacao:
-        rec = json.loads(Path(args.reconciliacao).read_text(encoding="utf-8"))
-        linhas = []
-        for g, v in sorted(rec["emFalta"].items(), key=lambda x: int(x[0])):
-            if args.grupo and int(g) not in args.grupo:
-                continue
-            tipos = ["simples"] + (["associacoes"] if args.associacoes else [])
-            for t in tipos:
-                for p in v[t]:
-                    linhas.append({"dci": p["dci"], "codigo": p["cod"], "grupo": int(g)})
-        return linhas
     inv = json.loads(Path(args.inventario).read_text(encoding="utf-8"))
     if not isinstance(inv, list):
         raise ValueError("--inventario deve ser lista JSON")
@@ -239,15 +266,13 @@ def run(args: argparse.Namespace) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Enriquece DCI em falta com fonte provisória CIMA")
-    ap.add_argument("--reconciliacao", help="JSON de scripts/reconciliar.mjs --json")
-    ap.add_argument("--inventario", help="lista [{dci, codigo, grupo}]")
+    ap.add_argument("--inventario", required=True, help="lista de scripts/reconciliar.mjs --inventario")
     ap.add_argument("--grupo", type=int, action="append", help="só estes grupos (repetível)")
-    ap.add_argument("--associacoes", action="store_true", help="incluir associações (com «+»)")
     ap.add_argument("--secoes", action="store_true", help="descarregar texto das secções 4.1–4.9 da FT")
     ap.add_argument("--limite", type=int, default=0)
     ap.add_argument("--saida", default="resultados/inventario_enriquecido.json")
     ap.add_argument("--intervalo", type=float, default=0.35)
     a = ap.parse_args()
-    if not (a.reconciliacao or a.inventario):
-        ap.error("indicar --reconciliacao ou --inventario")
+    if a.intervalo < 0:
+        ap.error("--intervalo não pode ser negativo")
     run(a)

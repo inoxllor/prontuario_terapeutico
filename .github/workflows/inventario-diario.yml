@@ -51,29 +51,25 @@ jobs:
           node-version: "20"
 
       - name: 1. Reconciliação com o PT (DCI em falta por grupo)
+        env:
+          GRUPO: ${{ github.event.inputs.grupo }}
         run: |
           mkdir -p resultados
-          node scripts/reconciliar.mjs --json resultados/reconciliacao.json > resultados/reconciliacao.md
-          python - <<'PY'
-          import json
-          rec = json.load(open("resultados/reconciliacao.json"))
-          linhas = [{"dci": p["dci"], "codigo": p["cod"], "grupo": int(g)}
-                    for g, v in rec["emFalta"].items() for t in ("simples", "associacoes") for p in v[t]]
-          json.dump(linhas, open("resultados/inventario_pendentes.json", "w"), ensure_ascii=False, indent=1)
-          print(len(linhas), "DCI em falta")
-          PY
+          node scripts/reconciliar.mjs \
+            --json resultados/reconciliacao.json \
+            --inventario resultados/inventario_pendentes.json \
+            ${GRUPO:+--grupo "$GRUPO"} \
+            > resultados/reconciliacao.md
 
       - name: 2. Enriquecer com CIMA (fonte provisória)
         if: ${{ github.event.inputs.consultar_cima != 'false' }}
         env:
-          GRUPO: ${{ github.event.inputs.grupo }}
           SECOES: ${{ github.event.inputs.secoes }}
         run: |
           python scripts/enriquecer_cima.py \
             --inventario resultados/inventario_pendentes.json \
             --saida resultados/inventario_enriquecido.json \
             --intervalo 0.35 \
-            ${GRUPO:+--grupo "$GRUPO"} \
             $([ "$SECOES" = "true" ] && echo --secoes)
 
       - name: Usar inventário simples se CIMA foi saltado

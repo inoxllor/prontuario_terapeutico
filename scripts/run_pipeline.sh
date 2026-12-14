@@ -28,16 +28,10 @@ done
 mkdir -p "$SAIDA"
 
 echo "==> 1/4 Reconciliação com o PT (DCI em falta por grupo)"
-node scripts/reconciliar.mjs --json "$SAIDA/reconciliacao.json" > "$SAIDA/reconciliacao.md"
-python - "$SAIDA" <<'PY'
-import json, sys
-s = sys.argv[1]
-rec = json.load(open(f"{s}/reconciliacao.json"))
-linhas = [{"dci": p["dci"], "codigo": p["cod"], "grupo": int(g)}
-          for g, v in rec["emFalta"].items() for t in ("simples", "associacoes") for p in v[t]]
-json.dump(linhas, open(f"{s}/inventario_pendentes.json", "w"), ensure_ascii=False, indent=1)
-print(len(linhas), "DCI em falta")
-PY
+node scripts/reconciliar.mjs \
+  --json "$SAIDA/reconciliacao.json" \
+  --inventario "$SAIDA/inventario_pendentes.json" \
+  > "$SAIDA/reconciliacao.md"
 
 if [[ "$COM_CIMA" -eq 1 ]]; then
   echo "==> 2/4 Enriquecer com CIMA (fonte provisória)"
