@@ -1,0 +1,4839 @@
+{
+ "data": "2026-12-14",
+ "idsRepetidos": [],
+ "dciRepetidas": [
+  [
+   "moxifloxacina",
+   "moxifloxacina-oftalmica"
+  ],
+  [
+   "metronidazol",
+   "metronidazol-vaginal",
+   "metronidazol-topico"
+  ],
+  [
+   "aciclovir",
+   "aciclovir-oftalmico"
+  ],
+  [
+   "budesonida-inalada",
+   "budesonida-oral"
+  ],
+  [
+   "clotrimazol-vaginal",
+   "clotrimazol-topico"
+  ],
+  [
+   "hidrocortisona",
+   "hidrocortisona-topica"
+  ],
+  [
+   "dexametasona",
+   "dexametasona-oftalmica"
+  ],
+  [
+   "cloreto-de-potassio-oral",
+   "cloreto-de-potassio-iv"
+  ],
+  [
+   "tacrolimus-topico",
+   "tacrolimus"
+  ]
+ ],
+ "variantes": [],
+ "emFalta": {
+  "1": {
+   "simples": [
+    {
+     "cod": "1.1.1.1",
+     "dci": "Benzilpenicilina potássica"
+    },
+    {
+     "cod": "1.1.1.1",
+     "dci": "Benzilpenicilina procaínica"
+    },
+    {
+     "cod": "1.1.1.1",
+     "dci": "Fenoximetilpenicilina"
+    },
+    {
+     "cod": "1.1.1.4",
+     "dci": "Piperacilina"
+    },
+    {
+     "cod": "1.1.1.5",
+     "dci": "Pivmecilinam"
+    },
+    {
+     "cod": "1.1.2.1",
+     "dci": "Cefatrizina"
+    },
+    {
+     "cod": "1.1.2.1",
+     "dci": "Cefradina"
+    },
+    {
+     "cod": "1.1.2.2",
+     "dci": "Cefaclor"
+    },
+    {
+     "cod": "1.1.2.2",
+     "dci": "Cefeprozil"
+    },
+    {
+     "cod": "1.1.2.2",
+     "dci": "Cefonicida"
+    },
+    {
+     "cod": "1.1.2.2",
+     "dci": "Cefoxitina"
+    },
+    {
+     "cod": "1.1.2.3",
+     "dci": "Cefditoreno"
+    },
+    {
+     "cod": "1.1.2.3",
+     "dci": "Cefetamet"
+    },
+    {
+     "cod": "1.1.2.3",
+     "dci": "Cefodizima sódica"
+    },
+    {
+     "cod": "1.1.6",
+     "dci": "Minociclina"
+    },
+    {
+     "cod": "1.1.7",
+     "dci": "Neomicina"
+    },
+    {
+     "cod": "1.1.7",
+     "dci": "Netilmicina"
+    },
+    {
+     "cod": "1.1.8",
+     "dci": "Espiramicina"
+    },
+    {
+     "cod": "1.1.8",
+     "dci": "Roxitromicina"
+    },
+    {
+     "cod": "1.1.8",
+     "dci": "Telitromicina"
+    },
+    {
+     "cod": "1.1.10",
+     "dci": "Lomefloxacina"
+    },
+    {
+     "cod": "1.1.10",
+     "dci": "Norfloxacina"
+    },
+    {
+     "cod": "1.1.10",
+     "dci": "Ofloxacina"
+    },
+    {
+     "cod": "1.1.10",
+     "dci": "Prulifloxacina"
+    },
+    {
+     "cod": "1.1.11",
+     "dci": "Ácido fusídico"
+    },
+    {
+     "cod": "1.1.11",
+     "dci": "Bacitracina"
+    },
+    {
+     "cod": "1.1.11",
+     "dci": "Colistimetato de sódio"
+    },
+    {
+     "cod": "1.1.11",
+     "dci": "Lincomicina"
+    },
+    {
+     "cod": "1.1.12",
+     "dci": "Ácido para-aminossalicílico"
+    },
+    {
+     "cod": "1.1.12",
+     "dci": "Estreptomicina"
+    },
+    {
+     "cod": "1.1.12",
+     "dci": "Rifamicina"
+    },
+    {
+     "cod": "1.1.13",
+     "dci": "Dapsona"
+    },
+    {
+     "cod": "1.2",
+     "dci": "Cetoconazol"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Atazanavir"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Fosamprenavir"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Indinavir"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Nelfinavir"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Ritonavir"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Saquinavir"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Tipranavir"
+    },
+    {
+     "cod": "1.3.1.2",
+     "dci": "Efavirenz"
+    },
+    {
+     "cod": "1.3.1.2",
+     "dci": "Nevirapina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Abacavir"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Adefovir"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Didanosina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Emtricitabina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Entecavir"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Estavudina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Lamivudina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Tenofovir"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Zidovudina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Enfuvirtida"
+    },
+    {
+     "cod": "1.3.2",
+     "dci": "Brivudina"
+    },
+    {
+     "cod": "1.3.2",
+     "dci": "Lamivudina"
+    },
+    {
+     "cod": "1.3.2",
+     "dci": "Ribavirina"
+    },
+    {
+     "cod": "1.3.2",
+     "dci": "Zanamivir"
+    },
+    {
+     "cod": "1.4.1",
+     "dci": "Flubendazol"
+    },
+    {
+     "cod": "1.4.1",
+     "dci": "Piperazina"
+    },
+    {
+     "cod": "1.4.1",
+     "dci": "Pirantel"
+    },
+    {
+     "cod": "1.4.2",
+     "dci": "Cloroquina"
+    },
+    {
+     "cod": "1.4.2",
+     "dci": "Halofantrina"
+    },
+    {
+     "cod": "1.4.2",
+     "dci": "Mefloquina"
+    },
+    {
+     "cod": "1.4.3",
+     "dci": "Secnidazol"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "1.1.1.1",
+     "dci": "Benzilpenicilina benzatínica + benzilpenicilina potássica + benzilpenicilina procaínica"
+    },
+    {
+     "cod": "1.1.7",
+     "dci": "Bacitracina + neomicina"
+    },
+    {
+     "cod": "1.1.12",
+     "dci": "Isoniazida + pirazinamida + rifampicina"
+    },
+    {
+     "cod": "1.3.1.1",
+     "dci": "Lopinavir + ritonavir"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Abacavir + lamivudina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Abacavir + lamivudina + zidovudina"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Emtricitabina + tenofovir"
+    },
+    {
+     "cod": "1.3.1.3",
+     "dci": "Lamivudina + zidovudina"
+    },
+    {
+     "cod": "1.4.2",
+     "dci": "Artesunato + mefloquina"
+    }
+   ]
+  },
+  "2": {
+   "simples": [
+    {
+     "cod": "2.2",
+     "dci": "Mepivacaína"
+    },
+    {
+     "cod": "2.3.2",
+     "dci": "Toxina botulínica a"
+    },
+    {
+     "cod": "2.4",
+     "dci": "Brometo de distigmina"
+    },
+    {
+     "cod": "2.5.1",
+     "dci": "Tri-hexifenidilo"
+    },
+    {
+     "cod": "2.5.2",
+     "dci": "Bromocriptina"
+    },
+    {
+     "cod": "2.5.2",
+     "dci": "Mesilato de di-hidroergocriptina"
+    },
+    {
+     "cod": "2.5.2",
+     "dci": "Piribedil"
+    },
+    {
+     "cod": "2.5.2",
+     "dci": "Selegilina"
+    },
+    {
+     "cod": "2.5.2",
+     "dci": "Entacapona"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Piracetam"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Primidona"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Rufinamida"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Tiagabina"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Valproato semisódico"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Vigabatrina"
+    },
+    {
+     "cod": "2.6",
+     "dci": "Zonisamida"
+    },
+    {
+     "cod": "2.7",
+     "dci": "Flunarizina"
+    },
+    {
+     "cod": "2.7",
+     "dci": "Palonossetrom"
+    },
+    {
+     "cod": "2.7",
+     "dci": "Tropissetrom"
+    },
+    {
+     "cod": "2.8",
+     "dci": "Atomoxetina"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Doxilamina"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Bromazepam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Brotizolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Cetazolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Clobazam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Clorodiazepóxido"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Cloxazolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Estazolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Flurazepam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Halazepam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Loflazepato de etilo"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Loprazolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Mexazolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Oxazepam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Prazepam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Temazepam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Triazolam"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Buspirona"
+    },
+    {
+     "cod": "2.9.1",
+     "dci": "Valeriana"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Ciamemazina"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Flufenazina"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Flupentixol"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Levomepromazina"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Melperona"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Paliperidona"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Pimozida"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Sertindol"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Sulpirida"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Ziprasidona"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Zotepina"
+    },
+    {
+     "cod": "2.9.2",
+     "dci": "Zuclopentixol"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Clomipramina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Dosulepina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Imipramina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Maprotilina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Mianserina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Nortriptilina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Reboxetina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Trimipramina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Moclobemida"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Pirlindol"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Fluvoxamina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Milnaciprano"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Agomelatina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Hipericão"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Oxitriptano"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Tianeptina"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Acetilsalicilato de lisina"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Ácido acetilsalicílico"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Clonixina"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Flupirtina"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Almotriptano"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Eletriptano"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Frovatriptano"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Naratriptano"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Oxitriptano"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Zolmitriptano"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Mesilato de di-hidroergotamina"
+    },
+    {
+     "cod": "2.12",
+     "dci": "Hidromorfona"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Galantamina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Aspartato de arginina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Citicolina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Ginkgo biloba"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Ginseng"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Hidrolisado cerebral de porco"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Idebenona"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Piracetam"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Piritinol"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Sulbutiamina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Vinburnina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Vinpocetina"
+    },
+    {
+     "cod": "2.13.3",
+     "dci": "Dissulfiram"
+    },
+    {
+     "cod": "2.13.3",
+     "dci": "Vareniclina"
+    },
+    {
+     "cod": "2.13.4",
+     "dci": "Modafinil"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "2.2",
+     "dci": "Articaína + adrenalina"
+    },
+    {
+     "cod": "2.2",
+     "dci": "Lidocaína + adrenalina"
+    },
+    {
+     "cod": "2.2",
+     "dci": "Mepivacaína + adrenalina"
+    },
+    {
+     "cod": "2.3.1",
+     "dci": "Paracetamol + tiocolquicosido"
+    },
+    {
+     "cod": "2.5.2",
+     "dci": "Levodopa + carbidopa + entacapona"
+    },
+    {
+     "cod": "2.7",
+     "dci": "Doxilamina + dicloverina + piridoxina"
+    },
+    {
+     "cod": "2.9.3",
+     "dci": "Amitriptilina + perfenazina"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Ácido acetilsalicílico + ácido"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Ácido acetilsalicílico + cafeína"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Ácido acetilsalicílico + codeína + cafeína"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Ácido acetilsalicílico + paracetamol + ácido ascórbico"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Clorofeniramina + paracetamol"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + ácido ascórbico"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + bromofeniramina"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + cafeína"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + clorofenamina + fenilefrina"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + codeína"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + mepiramina + cafeína"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + propifenazona + cafeína"
+    },
+    {
+     "cod": "2.10",
+     "dci": "Paracetamol + pseudoefedrina"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Ergotamina + paracetamol + beladona (alcalóides) + cafeína"
+    },
+    {
+     "cod": "2.11",
+     "dci": "Paracetamol + codeína + buclizina"
+    },
+    {
+     "cod": "2.12",
+     "dci": "Tramadol + paracetamol"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Aceglumato de deanol + heptaminol"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Deanol + ácido ascórbico + para-aminobenzoato de magnésio"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Deanol + glicerofosfato de magnésio + hesperidina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Deanol + gluco-heptonato de cálcio + lisina"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Deanol + heptaminol"
+    },
+    {
+     "cod": "2.13.1",
+     "dci": "Piracetam + vincamina"
+    },
+    {
+     "cod": "2.13.3",
+     "dci": "Buprenorfina + naloxona"
+    }
+   ]
+  },
+  "3": {
+   "simples": [
+    {
+     "cod": "3.1.2",
+     "dci": "Ubidecarenona"
+    },
+    {
+     "cod": "3.3",
+     "dci": "Etilefrina"
+    },
+    {
+     "cod": "3.4.1.1",
+     "dci": "Metolazona"
+    },
+    {
+     "cod": "3.4.1.1",
+     "dci": "Xipamida"
+    },
+    {
+     "cod": "3.4.2",
+     "dci": "Aliscireno"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Benazepril"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Cilazapril"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Fosinopril"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Imidapril"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Quinapril"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Trandolapril"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Zofenopril"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Eprosartan"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Isradipina"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Lacidipina"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Nilvadipina"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Nitrendipina"
+    },
+    {
+     "cod": "3.4.4.2.1",
+     "dci": "Acebutolol"
+    },
+    {
+     "cod": "3.4.4.2.2",
+     "dci": "Tertatolol"
+    },
+    {
+     "cod": "3.4.4.3",
+     "dci": "Moxonidina"
+    },
+    {
+     "cod": "3.4.4.3",
+     "dci": "Rilmenidina"
+    },
+    {
+     "cod": "3.5.1",
+     "dci": "Nicorandilo"
+    },
+    {
+     "cod": "3.5.2",
+     "dci": "Codergocrina"
+    },
+    {
+     "cod": "3.5.2",
+     "dci": "Ginkgo biloba"
+    },
+    {
+     "cod": "3.5.2",
+     "dci": "Mesilato de di-hidroergocristina"
+    },
+    {
+     "cod": "3.5.2",
+     "dci": "Naftidrofurilo"
+    },
+    {
+     "cod": "3.5.2",
+     "dci": "Nicergolina"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Aminaftona"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Bioflavonóides"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Centela"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Cromocarbo dietilamina"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Dobesilato de cálcio"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Escina"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Hidrosmina"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Oxerrutinas"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Vaccinium myrtillus"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Fluvastatina"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Lovastatina"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Pitavastatina"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Bezafibrato"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Ciprofibrato"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Etofibrato"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Ácido nicotínico"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Colestiramina"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Ésteres etílicos 90 do ácido"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "3.4.1.6",
+     "dci": "Altizida + espironolactona"
+    },
+    {
+     "cod": "3.4.1.6",
+     "dci": "Hidroclorotiazida + amilorida"
+    },
+    {
+     "cod": "3.4.1.6",
+     "dci": "Hidroclorotiazida + espironolactona"
+    },
+    {
+     "cod": "3.4.1.6",
+     "dci": "Hidroclorotiazida + triamtereno"
+    },
+    {
+     "cod": "3.4.2",
+     "dci": "Aliscireno + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Benazepril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Captopril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Cilazapril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Enalapril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Enalapril + lercanidipina"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Fosinopril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Lisinopril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Perindopril + amlodipina"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Perindopril + indapamida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Quinapril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.1",
+     "dci": "Ramipril + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Amlodipina + olmesartan"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Amlodipina + valsartan"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Candesartan + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Eprosartan + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Irbesartan + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Losartan + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Olmesartan medoxomilo + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Telmisartan + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.2.2",
+     "dci": "Valsartan + hidroclorotiazida"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Amlodipina + olmesartan"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Amlodipina + valsartan"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Enalapril + lercanidipina"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Felodipina + ramipril"
+    },
+    {
+     "cod": "3.4.3",
+     "dci": "Perindopril + amlodipina"
+    },
+    {
+     "cod": "3.4.4.2.1",
+     "dci": "Atenolol + clorotalidona"
+    },
+    {
+     "cod": "3.4.4.2.1",
+     "dci": "Bisoprolol + hidroclorotiazida"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Escina + salicilato de dietilamina"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Hesperidina + ruscus"
+    },
+    {
+     "cod": "3.6",
+     "dci": "Troxerrutina + “heparinóide”"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Ácido nicotínico + laropiprant"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Multivitaminas + ácido"
+    },
+    {
+     "cod": "3.7",
+     "dci": "Sinvastatina + ezetimiba"
+    }
+   ]
+  },
+  "4": {
+   "simples": [
+    {
+     "cod": "4.1.1",
+     "dci": "Complexo hidróxido"
+    },
+    {
+     "cod": "4.1.1",
+     "dci": "Gluconato ferroso"
+    },
+    {
+     "cod": "4.1.1",
+     "dci": "Proteínosuccinilato de ferro"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Cobamamida"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Folinato de cálcio"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Hidroxocobalamina"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Levofolinato de cálcio"
+    },
+    {
+     "cod": "4.1.3",
+     "dci": "Nandrolona"
+    },
+    {
+     "cod": "4.1.3",
+     "dci": "Piridoxina"
+    },
+    {
+     "cod": "4.2",
+     "dci": "Epoetina beta"
+    },
+    {
+     "cod": "4.2",
+     "dci": "Lenograstim"
+    },
+    {
+     "cod": "4.2",
+     "dci": "Molgramostim"
+    },
+    {
+     "cod": "4.3.1.1",
+     "dci": "Parnaparina sódica"
+    },
+    {
+     "cod": "4.3.1.1",
+     "dci": "Reviparina sódica"
+    },
+    {
+     "cod": "4.3.1.3",
+     "dci": "\"heparinóide\""
+    },
+    {
+     "cod": "4.3.1.3",
+     "dci": "Mesoglicano sódico"
+    },
+    {
+     "cod": "4.3.1.3",
+     "dci": "Polisulfato sódico de pentosano"
+    },
+    {
+     "cod": "4.3.1.3",
+     "dci": "Sulodexida"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Acetilsalicilato de lisina"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Dipiridamol"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Eptifibatido"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Iloprost"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Indobufeno"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Ticlopidina"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Triflusal"
+    },
+    {
+     "cod": "4.3.2",
+     "dci": "Estreptoquinase"
+    },
+    {
+     "cod": "4.3.2",
+     "dci": "Reteplase"
+    },
+    {
+     "cod": "4.3.2",
+     "dci": "Uroquinase"
+    },
+    {
+     "cod": "4.4.1",
+     "dci": "Ácido aminocapróico"
+    },
+    {
+     "cod": "4.4.1",
+     "dci": "Aprotinina"
+    },
+    {
+     "cod": "4.4.2",
+     "dci": "Factor viii da coagulação humana"
+    },
+    {
+     "cod": "4.4.2",
+     "dci": "Hemocoagulase"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "4.1.1",
+     "dci": "Ácido fólico + complexo"
+    },
+    {
+     "cod": "4.1.1",
+     "dci": "Ácido fólico + ferro"
+    },
+    {
+     "cod": "4.1.1",
+     "dci": "Sulfato ferroso + ácido fólico"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Ácido fólico + cianocobalamina"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Cianocobalamina + sais minerais"
+    },
+    {
+     "cod": "4.1.2",
+     "dci": "Vitaminas do complexo b + folinato de cálcio"
+    },
+    {
+     "cod": "4.3.1.4",
+     "dci": "Ácido acetilsalicílico + dipiridamol"
+    }
+   ]
+  },
+  "5": {
+   "simples": [
+    {
+     "cod": "5.1.1",
+     "dci": "Indacaterol"
+    },
+    {
+     "cod": "5.1.1",
+     "dci": "Procaterol"
+    },
+    {
+     "cod": "5.1.3.1",
+     "dci": "Fluticasona"
+    },
+    {
+     "cod": "5.1.3.2",
+     "dci": "Zafirlucaste"
+    },
+    {
+     "cod": "5.1.4",
+     "dci": "Diprofilina"
+    },
+    {
+     "cod": "5.1.5",
+     "dci": "Ácido cromoglícico"
+    },
+    {
+     "cod": "5.1.5",
+     "dci": "Cetotifeno"
+    },
+    {
+     "cod": "5.2.1",
+     "dci": "Butamirato"
+    },
+    {
+     "cod": "5.2.1",
+     "dci": "Dropropizina"
+    },
+    {
+     "cod": "5.2.1",
+     "dci": "Oxolamina"
+    },
+    {
+     "cod": "5.2.2",
+     "dci": "Bromexina"
+    },
+    {
+     "cod": "5.2.2",
+     "dci": "Fenspirida"
+    },
+    {
+     "cod": "5.2.2",
+     "dci": "Guaifenesina"
+    },
+    {
+     "cod": "5.2.2",
+     "dci": "Sobrerol"
+    },
+    {
+     "cod": "5.2.3",
+     "dci": "Erisimo officinalis"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "5.1.1",
+     "dci": "Ambroxol + clenbuterol"
+    },
+    {
+     "cod": "5.1.1",
+     "dci": "Brometo de ipratrópio + fenoterol"
+    },
+    {
+     "cod": "5.1.1",
+     "dci": "Brometo de ipratrópio + salbutamol"
+    },
+    {
+     "cod": "5.1.1",
+     "dci": "Guaifenesina + salbutamol"
+    },
+    {
+     "cod": "5.1.2",
+     "dci": "Brometo de ipratrópio + fenoterol"
+    },
+    {
+     "cod": "5.1.2",
+     "dci": "Brometo de ipratrópio + salbutamol"
+    },
+    {
+     "cod": "5.2.1",
+     "dci": "Codeína + feniltoloxamina"
+    },
+    {
+     "cod": "5.2.1",
+     "dci": "Dextrometorfano + efedrina"
+    },
+    {
+     "cod": "5.2.1",
+     "dci": "Difenidramina + levomentol"
+    },
+    {
+     "cod": "5.2.2",
+     "dci": "Ambroxol + clenbuterol"
+    },
+    {
+     "cod": "5.2.2",
+     "dci": "Carbocisteína + sobrerol"
+    },
+    {
+     "cod": "5.2.3",
+     "dci": "Cânfora + eucaliptol"
+    },
+    {
+     "cod": "5.2.3",
+     "dci": "Cânfora + eucaliptol + mentol"
+    },
+    {
+     "cod": "5.2.3",
+     "dci": "Óleo essencial de eucalipto + cânfora + mentol + óleo"
+    }
+   ]
+  },
+  "6": {
+   "simples": [
+    {
+     "cod": "6.1.1",
+     "dci": "Benzidamina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Benzocaína"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Brometo de domifeno"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloreto de cetilpiridínio"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloreto de zinco"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloro-hexidina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Diclofenac"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Fluoreto de sódio"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Flurbiprofeno"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Fusafungina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Hexetidina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Iodeto de tibezónio"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Iodopovidona"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Lidocaína"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Miconazol"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Salicilato de colina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Tirotricina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Triamcinolona"
+    },
+    {
+     "cod": "6.1.2",
+     "dci": "Pilocarpina"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Bicarbonato de sódio"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Carbonato de di-hidróxido"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Fosfato de alumínio"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Hidróxido de alumínio"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Hidróxido de magnésio"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Magaldrato"
+    },
+    {
+     "cod": "6.2.2.2",
+     "dci": "Cimetidina"
+    },
+    {
+     "cod": "6.2.2.2",
+     "dci": "Ranitidina"
+    },
+    {
+     "cod": "6.2.2.3",
+     "dci": "Rabeprazol"
+    },
+    {
+     "cod": "6.3.1",
+     "dci": "Cisaprida"
+    },
+    {
+     "cod": "6.3.1",
+     "dci": "Cleboprida"
+    },
+    {
+     "cod": "6.3.2.1.1",
+     "dci": "Parafina líquida"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Glicerol"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Picossulfato de sódio"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Sene"
+    },
+    {
+     "cod": "6.3.2.1.3",
+     "dci": "Plantago afra"
+    },
+    {
+     "cod": "6.3.2.1.4",
+     "dci": "Lactitol"
+    },
+    {
+     "cod": "6.3.2.2.1",
+     "dci": "Óleo essencial de hortelã"
+    },
+    {
+     "cod": "6.3.2.2.3",
+     "dci": "Simeticone"
+    },
+    {
+     "cod": "6.4",
+     "dci": "Brometo de pinavério"
+    },
+    {
+     "cod": "6.4",
+     "dci": "Propinoxato"
+    },
+    {
+     "cod": "6.4",
+     "dci": "Tiropramida"
+    },
+    {
+     "cod": "6.4",
+     "dci": "Trimebutina"
+    },
+    {
+     "cod": "6.5",
+     "dci": "Orlistato"
+    },
+    {
+     "cod": "6.6",
+     "dci": "Lactobacillus acidophilus"
+    },
+    {
+     "cod": "6.6",
+     "dci": "Lactobacillus casei"
+    },
+    {
+     "cod": "6.6",
+     "dci": "Tilactase"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Cinchocaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Nitroglicerina"
+    },
+    {
+     "cod": "6.8",
+     "dci": "Hidrocortisona"
+    },
+    {
+     "cod": "6.9.1",
+     "dci": "Ácido dimecrótico"
+    },
+    {
+     "cod": "6.9.1",
+     "dci": "Galium molugo"
+    },
+    {
+     "cod": "6.9.1",
+     "dci": "Silimarina"
+    },
+    {
+     "cod": "6.9.1",
+     "dci": "Trepibutona"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "6.1.1",
+     "dci": "Álcool diclorobenzílico + amilmetacresol"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Benzidamina + benzocaína"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Benzocaína + cloreto de cetilpiridínio"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Benzocaína + cloreto de dequalínio"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloreto de dequalínio + benzocaína + tripsina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloreto de dequalínio + cinchocaína"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloreto de zinco + mentol + salicilato de metilo"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Cloro-hexidina + clorobutanol"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Dectaflúor + fluoreto de sódio + olaflúor"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Fluoreto de sódio + fluorofosfato de sódio"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Tetracaína + cloro-hexidina"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Tirotricina + benzocaína"
+    },
+    {
+     "cod": "6.1.1",
+     "dci": "Tirotricina + cloreto de cetilpiridínio + oxibuprocaína"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Carbonato de cálcio + carbonato de magnésio"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Carbonato de di-hidróxido de alumínio e sódio + dimeticone"
+    },
+    {
+     "cod": "6.2.1",
+     "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone"
+    },
+    {
+     "cod": "6.2.2.5",
+     "dci": "Alginato de sódio + bicarbonato de sódio + carbonato de cálcio"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Ácido cítrico + óxido de magnésio + picossulfato de sódio"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Beladona + fenolftaleína e"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Bisacodilo + sene"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Cascara + sene e outras"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Citrato de sódio + laurilsulfoacetato de sódio"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Docusato de sódio + sorbitol"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Gelatina + glicerol"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Maçã reineta + manitol + sene"
+    },
+    {
+     "cod": "6.3.2.1.2",
+     "dci": "Senosido a + senosido b"
+    },
+    {
+     "cod": "6.3.2.1.3",
+     "dci": "Bassorina + amieiro negro"
+    },
+    {
+     "cod": "6.3.2.1.3",
+     "dci": "Cassia angustifolia (fruto) + ispagula (mucilagem) + plantago ovata (sementes)"
+    },
+    {
+     "cod": "6.3.2.1.3",
+     "dci": "Ispagula (tegumento) + ispagula (semente)"
+    },
+    {
+     "cod": "6.3.2.1.4",
+     "dci": "Fosfato dissódico + fosfato"
+    },
+    {
+     "cod": "6.3.2.2.1",
+     "dci": "Loperamida + simeticone"
+    },
+    {
+     "cod": "6.3.2.2.3",
+     "dci": "Loperamida + simeticone"
+    },
+    {
+     "cod": "6.3.2.2.3",
+     "dci": "Pancreatina + dimeticone"
+    },
+    {
+     "cod": "6.4",
+     "dci": "Butilescopolamina + paracetamol"
+    },
+    {
+     "cod": "6.4",
+     "dci": "Clorodiazepóxido + brometo"
+    },
+    {
+     "cod": "6.6",
+     "dci": "Amilase + bromoprida + lipase + pepsina + simeticone"
+    },
+    {
+     "cod": "6.6",
+     "dci": "Pancreatina + dimeticone"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Acetonido de fluocinolona + lidocaína + subgalhato de bismuto"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Células vivas de levedura + óleo de fígado de tubarão"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Dobesilato de cálcio + lidocaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Fluocortolona + lidocaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Hidrocortisona + fenilefrina + lidocaína + tetracaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Óxido de zinco + dióxido de titânio + tetracaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Policresaleno + cinchocaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Prednisolona + cinchocaína"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Prednisolona + “heparinóide”"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Ruscogenina + trimebutina"
+    },
+    {
+     "cod": "6.7",
+     "dci": "Tribenosido + lidocaína"
+    },
+    {
+     "cod": "6.9.1",
+     "dci": "Glucoronamida + ácido"
+    }
+   ]
+  },
+  "7": {
+   "simples": [
+    {
+     "cod": "7.1.1",
+     "dci": "Estradiol"
+    },
+    {
+     "cod": "7.1.1",
+     "dci": "Progesterona"
+    },
+    {
+     "cod": "7.1.1",
+     "dci": "Promestrieno"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Clindamicina"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Cloreto de dequalínio"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Econazol"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Fenticonazol"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Iodopovidona"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Isoconazol"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Sertaconazol"
+    },
+    {
+     "cod": "7.1.2",
+     "dci": "Tioconazol"
+    },
+    {
+     "cod": "7.1.3",
+     "dci": "Bacillus doederlein"
+    },
+    {
+     "cod": "7.1.3",
+     "dci": "Benzidamina"
+    },
+    {
+     "cod": "7.1.3",
+     "dci": "Policresuleno"
+    },
+    {
+     "cod": "7.2.3",
+     "dci": "Isoxsuprina"
+    },
+    {
+     "cod": "7.2.3",
+     "dci": "Salbutamol"
+    },
+    {
+     "cod": "7.4",
+     "dci": "Dapoxetina"
+    },
+    {
+     "cod": "7.4.2.1",
+     "dci": "Doxazosina"
+    },
+    {
+     "cod": "7.4.2.1",
+     "dci": "Mepartricina"
+    },
+    {
+     "cod": "7.4.2.1",
+     "dci": "Serenoa repens"
+    },
+    {
+     "cod": "7.4.2.1",
+     "dci": "Terazosina"
+    },
+    {
+     "cod": "7.4.2.2",
+     "dci": "Cloreto de tróspio"
+    },
+    {
+     "cod": "7.4.2.2",
+     "dci": "Darifenacina"
+    },
+    {
+     "cod": "7.4.2.2",
+     "dci": "Flavoxato"
+    },
+    {
+     "cod": "7.4.2.2",
+     "dci": "Propiverina"
+    },
+    {
+     "cod": "7.4.2.2",
+     "dci": "Tolterrodina"
+    },
+    {
+     "cod": "7.4.3",
+     "dci": "Alprostadilo"
+    },
+    {
+     "cod": "7.4.3",
+     "dci": "Ioimbina"
+    },
+    {
+     "cod": "7.4.3",
+     "dci": "Vardenafil"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "7.1.2",
+     "dci": "Nifuratel + nistatina"
+    },
+    {
+     "cod": "7.1.3",
+     "dci": "Cloroquinaldol + promestrieno"
+    },
+    {
+     "cod": "7.1.3",
+     "dci": "Estriol + lactobacillus"
+    },
+    {
+     "cod": "7.4.1",
+     "dci": "Ácido cítrico + citrato de potássio + citrato de sódio"
+    },
+    {
+     "cod": "7.4.2.1",
+     "dci": "Dutasterida + tansulosina"
+    },
+    {
+     "cod": "7.4.2.1",
+     "dci": "Pygeum africanum + sabal serulata"
+    }
+   ]
+  },
+  "8": {
+   "simples": [
+    {
+     "cod": "8.1.1",
+     "dci": "Prolactina"
+    },
+    {
+     "cod": "8.1.1",
+     "dci": "Somatropina"
+    },
+    {
+     "cod": "8.1.1",
+     "dci": "Tetracosactido"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Bromocriptina"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Cetrorrelix"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Danazol"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Ganirrelix"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Lanreotida"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Pegvisomant"
+    },
+    {
+     "cod": "8.1.3",
+     "dci": "Somatostatina"
+    },
+    {
+     "cod": "8.2.2",
+     "dci": "Betametasona"
+    },
+    {
+     "cod": "8.2.2",
+     "dci": "Deflazacorte"
+    },
+    {
+     "cod": "8.3",
+     "dci": "Carbimazol"
+    },
+    {
+     "cod": "8.3",
+     "dci": "Teriparatida"
+    },
+    {
+     "cod": "8.4.1.1",
+     "dci": "Insulina glulisina"
+    },
+    {
+     "cod": "8.4.1.3",
+     "dci": "Insulina detemir"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Glipizida"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Nateglinida"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Saxagliptina"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Vildagliptina"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Acarbose"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Tibolona"
+    },
+    {
+     "cod": "8.5.1.3",
+     "dci": "Didrogesterona"
+    },
+    {
+     "cod": "8.5.1.3",
+     "dci": "Etonogestrel"
+    },
+    {
+     "cod": "8.5.1.3",
+     "dci": "Medroxiprogesterona"
+    },
+    {
+     "cod": "8.5.1.3",
+     "dci": "Nomegestrol"
+    },
+    {
+     "cod": "8.5.1.3",
+     "dci": "Noretisterona"
+    },
+    {
+     "cod": "8.5.1.3",
+     "dci": "Promegestona"
+    },
+    {
+     "cod": "8.5.2",
+     "dci": "Mesterolona"
+    },
+    {
+     "cod": "8.5.2",
+     "dci": "Nandrolona"
+    },
+    {
+     "cod": "8.6",
+     "dci": "Folitropina alfa"
+    },
+    {
+     "cod": "8.6",
+     "dci": "Folitropina beta"
+    },
+    {
+     "cod": "8.6",
+     "dci": "Gonadotropina coriónica"
+    },
+    {
+     "cod": "8.6",
+     "dci": "Lutropina alfa"
+    },
+    {
+     "cod": "8.6",
+     "dci": "Menotropina"
+    },
+    {
+     "cod": "8.7",
+     "dci": "Clomifeno"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "8.2.2",
+     "dci": "Metilprednisolona + lidocaína"
+    },
+    {
+     "cod": "8.4.1.2",
+     "dci": "Insulina humana + insulina"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Glibenclamida + metformina"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Glimepirida + pioglitazona"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Metformina + pioglitazona"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Metformina + sitagliptina"
+    },
+    {
+     "cod": "8.4.2",
+     "dci": "Metformina + vildagliptina"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Ciproterona + valerato de estradiol"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Didrogesterona + estradiol"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Dienogest + valerato de estradiol"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Drospirenona + estradiol"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Estradiol + gestodeno"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Estradiol + levonorgestrel"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Estradiol + noretisterona"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Medroxiprogesterona + valerato de estradiol"
+    },
+    {
+     "cod": "8.5.1.1",
+     "dci": "Norgestrel + valerato de estradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Ciproterona + etinilestradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Cloromadinona + etinilestradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Desogestrel + etinilestradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Dienogest + etinilestradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Dienogest + valerato de estradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Drospirenona + etinilestradiol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Estradiol + nomegestrol"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Etinilestradiol + etonogestrel"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Etinilestradiol + gestodeno"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Etinilestradiol + levonorgestrel"
+    },
+    {
+     "cod": "8.5.1.2",
+     "dci": "Etinilestradiol + norelgestromina"
+    },
+    {
+     "cod": "8.6",
+     "dci": "Folitropina alfa + lutropina alfa"
+    }
+   ]
+  },
+  "9": {
+   "simples": [
+    {
+     "cod": "9.1.1",
+     "dci": "Ácido mefenâmico"
+    },
+    {
+     "cod": "9.1.1",
+     "dci": "Ácido niflúmico"
+    },
+    {
+     "cod": "9.1.1",
+     "dci": "Etofenamato"
+    },
+    {
+     "cod": "9.1.2",
+     "dci": "Bendazac"
+    },
+    {
+     "cod": "9.1.3",
+     "dci": "Dexibuprofeno"
+    },
+    {
+     "cod": "9.1.3",
+     "dci": "Flurbiprofeno"
+    },
+    {
+     "cod": "9.1.5",
+     "dci": "Acemetacina"
+    },
+    {
+     "cod": "9.1.5",
+     "dci": "Etodolac"
+    },
+    {
+     "cod": "9.1.5",
+     "dci": "Proglumetacina"
+    },
+    {
+     "cod": "9.1.6",
+     "dci": "Lornoxicam"
+    },
+    {
+     "cod": "9.1.6",
+     "dci": "Piroxicam"
+    },
+    {
+     "cod": "9.1.6",
+     "dci": "Tenoxicam"
+    },
+    {
+     "cod": "9.1.8",
+     "dci": "Nabumetona"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Benzidamina"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Capsaícina"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Etofenamato"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Flurbiprofeno"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Picetoprofeno"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Piroxicam"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Proglumetacina"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Salicilato de dietilamina"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Salicilato de metilo"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Symphytum officinale"
+    },
+    {
+     "cod": "9.2",
+     "dci": "Aurotiomalato de sódio"
+    },
+    {
+     "cod": "9.4",
+     "dci": "Ácido hialurónico"
+    },
+    {
+     "cod": "9.4",
+     "dci": "Condroitina"
+    },
+    {
+     "cod": "9.4",
+     "dci": "Diacereína"
+    },
+    {
+     "cod": "9.4",
+     "dci": "Glucosamina"
+    },
+    {
+     "cod": "9.5",
+     "dci": "Amilase"
+    },
+    {
+     "cod": "9.5",
+     "dci": "Bromelaína"
+    },
+    {
+     "cod": "9.5",
+     "dci": "Serrapeptase"
+    },
+    {
+     "cod": "9.6.1",
+     "dci": "Calcitonina de salmão"
+    },
+    {
+     "cod": "9.6.2",
+     "dci": "Ácido ibandrónico"
+    },
+    {
+     "cod": "9.6.3",
+     "dci": "Alfacalcidol"
+    },
+    {
+     "cod": "9.6.3",
+     "dci": "Calcifediol"
+    },
+    {
+     "cod": "9.6.3",
+     "dci": "Paricalcitol"
+    },
+    {
+     "cod": "9.6.4",
+     "dci": "Raloxifeno"
+    },
+    {
+     "cod": "9.6.4",
+     "dci": "Ranelato de estrôncio"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "9.1.2",
+     "dci": "Diclofenac + misoprostol"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Ácido flufenâmico + ácido"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Ácido flufenâmico + “heparinóide”"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Ácido salicílico + “heparinóide”"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Ácido salicílico + mentol + nicotinato de benzilo"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Ácido salicílico + salicilato de metilo + capsaícina + mentol"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Heparina sódica + salicilato"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Nicoboxil + nonivamida"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Salicilato de dietilamina + mirtecaína"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Salicilato de glicol + mentol"
+    },
+    {
+     "cod": "9.1.10",
+     "dci": "Salicilato de metilo + mentol"
+    },
+    {
+     "cod": "9.5",
+     "dci": "Quimotripsina + tripsina"
+    },
+    {
+     "cod": "9.6.2",
+     "dci": "Ácido alendrónico + colecalciferol"
+    },
+    {
+     "cod": "9.6.3",
+     "dci": "Carbonato de cólcio + colecalciferol"
+    }
+   ]
+  },
+  "10": {
+   "simples": [
+    {
+     "cod": "10.1.1",
+     "dci": "Cinarizina"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Clorofenoxamina"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Di-hexazina"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Difenidramina"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Dimetindeno"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Doxilamina"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Mequitazina"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Oxatomida"
+    },
+    {
+     "cod": "10.1.1",
+     "dci": "Prometazina"
+    },
+    {
+     "cod": "10.1.2",
+     "dci": "Fexofenadina"
+    },
+    {
+     "cod": "10.1.2",
+     "dci": "Mizolastina"
+    },
+    {
+     "cod": "10.2",
+     "dci": "Beclometasona"
+    },
+    {
+     "cod": "10.2",
+     "dci": "Budesonida"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "10.1.1",
+     "dci": "Pseudoefedrina + triprolidina"
+    },
+    {
+     "cod": "10.1.2",
+     "dci": "Loratadina + pseudoefedrina"
+    }
+   ]
+  },
+  "11": {
+   "simples": [
+    {
+     "cod": "11.1.1.2",
+     "dci": "Aminoácidos"
+    },
+    {
+     "cod": "11.1.1.2",
+     "dci": "Citrulina"
+    },
+    {
+     "cod": "11.1.1.2",
+     "dci": "Levocarnitina"
+    },
+    {
+     "cod": "11.2.1.2",
+     "dci": "Glucose"
+    },
+    {
+     "cod": "11.3.1.1",
+     "dci": "Alfacalcidol"
+    },
+    {
+     "cod": "11.3.1.1",
+     "dci": "Calcifediol"
+    },
+    {
+     "cod": "11.3.1.1",
+     "dci": "Calcitriol"
+    },
+    {
+     "cod": "11.3.1.1",
+     "dci": "Colecalciferol"
+    },
+    {
+     "cod": "11.3.1.1",
+     "dci": "Alfatocoferol"
+    },
+    {
+     "cod": "11.3.1.2",
+     "dci": "Cocarboxilase"
+    },
+    {
+     "cod": "11.3.1.2",
+     "dci": "Pangamato de cálcio"
+    },
+    {
+     "cod": "11.3.1.2",
+     "dci": "Ácido ascórbico"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Multivitaminas"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Vitaminas do complexo b"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Acetato de cálcio"
+    },
+    {
+     "cod": "11.3.2.1.2",
+     "dci": "Aspartato de magnésio"
+    },
+    {
+     "cod": "11.3.2.1.2",
+     "dci": "Cloreto de magnésio"
+    },
+    {
+     "cod": "11.3.2.1.2",
+     "dci": "Pidolato de magnésio"
+    },
+    {
+     "cod": "11.3.2.2",
+     "dci": "Fluoreto de sódio"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "11.3.1.2",
+     "dci": "Fitina + glutamina + tiamina"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Alfatocoferol + piridoxina + retinol"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Cianocobalamina + piridoxina + tiamina"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Cobamamida + cocarboxilase + piridoxina + riboflavina"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Vitaminas do complexo b + ácido"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Vitaminas do complexo b + biotina"
+    },
+    {
+     "cod": "11.3.1.3",
+     "dci": "Vitaminas do complexo b + glutamina"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Acetato de cálcio + carbonato"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Carbonato de cálcio + colecalciferol"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Carbonato de cálcio + lactogluconato de cálcio"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Fosfato tricálcico + colecalciferol"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol"
+    },
+    {
+     "cod": "11.3.2.1.1",
+     "dci": "Hidrogenofosfato de cálcio + colecalciferol"
+    },
+    {
+     "cod": "11.3.2.1.2",
+     "dci": "Acetato de cálcio + carbonato"
+    },
+    {
+     "cod": "11.3.2.1.2",
+     "dci": "Aspartato de magnésio + aspartato de potássio"
+    },
+    {
+     "cod": "11.3.2.4",
+     "dci": "Bicarbonato de sódio + cloreto"
+    },
+    {
+     "cod": "11.3.2.4",
+     "dci": "Electrólitos + glucose"
+    },
+    {
+     "cod": "11.3.3",
+     "dci": "Multivitaminas + sais minerais"
+    },
+    {
+     "cod": "11.3.3",
+     "dci": "Vitaminas do complexo b + cálcio"
+    }
+   ]
+  },
+  "12": {
+   "simples": [
+    {
+     "cod": "12.2.1",
+     "dci": "Cloreto de cálcio"
+    },
+    {
+     "cod": "12.2.3",
+     "dci": "Cloreto de magnésio"
+    },
+    {
+     "cod": "12.2.8",
+     "dci": "Electrólitos"
+    },
+    {
+     "cod": "12.7.2",
+     "dci": "Polistireno sulfonato de sódio"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "12.2.8",
+     "dci": "Electrólitos + glucose"
+    },
+    {
+     "cod": "12.2.8",
+     "dci": "Glucose + cloreto de sódio"
+    }
+   ]
+  },
+  "13": {
+   "simples": [
+    {
+     "cod": "13.1.1",
+     "dci": "Cetrimida"
+    },
+    {
+     "cod": "13.1.1",
+     "dci": "Cloreto de benzalcónio"
+    },
+    {
+     "cod": "13.1.1",
+     "dci": "Peróxido de hidrogénio"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Nitrofural"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Retapamulina"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Sulfadiazina prata"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Amorolfina"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Bifonazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Ciclopirox"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Econazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Fenticonazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Miconazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Omoconazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Piritiona zinco"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Sertaconazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Sulfureto de selénio"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Terbinafina"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Tioconazol"
+    },
+    {
+     "cod": "13.1.3",
+     "dci": "Tolnaftato"
+    },
+    {
+     "cod": "13.1.4",
+     "dci": "Aciclovir"
+    },
+    {
+     "cod": "13.1.4",
+     "dci": "Penciclovir"
+    },
+    {
+     "cod": "13.1.4",
+     "dci": "Tromantadina"
+    },
+    {
+     "cod": "13.1.5",
+     "dci": "Benzoato de benzilo"
+    },
+    {
+     "cod": "13.1.5",
+     "dci": "Crotamiton"
+    },
+    {
+     "cod": "13.1.5",
+     "dci": "Fenotrina"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Óleo de soja"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Alcatrão mineral"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Calcipotriol"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Calcitriol"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Ditranol"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Tacalcitol"
+    },
+    {
+     "cod": "13.3.2",
+     "dci": "Acitretina"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Ácido azelaico"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Adapaleno"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Clindamicina"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Eritromicina"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Peróxido de benzoílo"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Tretinoína"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Acetonido de fluocinolona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Butirato de hidrocortisona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Clobetasona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Desonida"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Dexametasona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Difluocortolona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Fluticasona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Mometasona"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Probutato de hidrocortisona"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Centela"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Dexpantenol"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Óxido de zinco"
+    },
+    {
+     "cod": "13.8",
+     "dci": "Diclofenac"
+    },
+    {
+     "cod": "13.8",
+     "dci": "Hidroquinona"
+    },
+    {
+     "cod": "13.8.1",
+     "dci": "Colagenase"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Clemastina"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Clorofenoxamina"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Dimetindeno"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Prometazina"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Lidocaína"
+    },
+    {
+     "cod": "13.8.3",
+     "dci": "Ácido salicílico"
+    },
+    {
+     "cod": "13.8.4",
+     "dci": "Finasterida"
+    },
+    {
+     "cod": "13.8.4",
+     "dci": "Minoxidil"
+    },
+    {
+     "cod": "13.8.5",
+     "dci": "Pimecrolímus"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "13.1.1",
+     "dci": "Álcool isopropílico + álcool"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Bacitracina + neomicina"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Bacitracina + polimixina b"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Bacitracina + retinol"
+    },
+    {
+     "cod": "13.1.2",
+     "dci": "Clioquinol + ácido salicílico"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Ácido láctico + lecitina de soja"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Ácido salicílico + salicilato"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Ictiol + óleo de soja"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Óxido de zinco + ácido bórico"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Óxido de zinco + amido"
+    },
+    {
+     "cod": "13.2.1",
+     "dci": "Ureia + ácido láctico"
+    },
+    {
+     "cod": "13.2.3",
+     "dci": "Ácido bórico + ácido salicílico + óxido de zinco e outras"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Betametasona + ácido salicílico"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Betametasona + calcipotriol"
+    },
+    {
+     "cod": "13.3.1",
+     "dci": "Triamcinolona + ácido"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Clindamicina + peróxido de benzoílo"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Eritromicina + acetato de zinco"
+    },
+    {
+     "cod": "13.4.2.1",
+     "dci": "Eritromicina + isotretinoína"
+    },
+    {
+     "cod": "13.4.2.2",
+     "dci": "Ciproterona + etinilestradiol"
+    },
+    {
+     "cod": "13.5",
+     "dci": "Dexametasona + clorofenamina"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Acetonido de fluocinolona + neomicina"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Betametasona + ácido fusídico"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Betametasona + clioquinol"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Betametasona + clotrimazol"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Betametasona + gentamicina"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Desonida + neomicina"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Dexametasona + clioquinol"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Dexametasona + clotrimazol"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Dexametasona + neomicina"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Difluocortolona + cloroquinaldol"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Difluocortolona + isoconazol"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Econazol + triamcinolona"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Hidrocortisona + ácido"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Hidrocortisona + natamicina"
+    },
+    {
+     "cod": "13.6",
+     "dci": "Miconazol + hidrocortisona"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Benzocaína + foliculina + retinol"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Dexpantenol + cloro-hexidina"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Fenoxietanol + triticum"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Óxido de zinco + óleo"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Óxido de zinco + talco"
+    },
+    {
+     "cod": "13.7",
+     "dci": "Retinol + colecalciferol"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Lidocaína + prilocaína"
+    },
+    {
+     "cod": "13.8.2",
+     "dci": "Difenidramina + calamina + cânfora"
+    },
+    {
+     "cod": "13.8.3",
+     "dci": "Ácido salicílico + ácido"
+    },
+    {
+     "cod": "13.8.3",
+     "dci": "Ácido salicílico + fluorouracilo"
+    },
+    {
+     "cod": "13.8.6",
+     "dci": "Cistina + piridoxina"
+    },
+    {
+     "cod": "13.8.6",
+     "dci": "Cistina + retinol"
+    }
+   ]
+  },
+  "14": {
+   "simples": [
+    {
+     "cod": "14.1.1",
+     "dci": "Fenilefrina"
+    },
+    {
+     "cod": "14.1.1",
+     "dci": "Tramazolina"
+    },
+    {
+     "cod": "14.1.1",
+     "dci": "Xilometazolina"
+    },
+    {
+     "cod": "14.1.2",
+     "dci": "Beclometasona"
+    },
+    {
+     "cod": "14.1.2",
+     "dci": "Budesonida"
+    },
+    {
+     "cod": "14.1.2",
+     "dci": "Fluticasona"
+    },
+    {
+     "cod": "14.1.2",
+     "dci": "Furoato de fluticasona"
+    },
+    {
+     "cod": "14.1.2",
+     "dci": "Mometasona"
+    },
+    {
+     "cod": "14.1.3",
+     "dci": "Levocabastina"
+    },
+    {
+     "cod": "14.1.4",
+     "dci": "Ácido cromoglícico"
+    },
+    {
+     "cod": "14.1.4",
+     "dci": "Cetotifeno"
+    },
+    {
+     "cod": "14.2",
+     "dci": "Dexametasona"
+    },
+    {
+     "cod": "14.2",
+     "dci": "Ofloxacina"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "14.1.1",
+     "dci": "Cânfora + mentol"
+    },
+    {
+     "cod": "14.1.1",
+     "dci": "Dimetindeno + fenilefrina"
+    },
+    {
+     "cod": "14.1.1",
+     "dci": "Lisozima + tonzilamina + isobenzidrina"
+    },
+    {
+     "cod": "14.1.1",
+     "dci": "Óleo essencial de tomilho + tintura de benjoim + tintura"
+    },
+    {
+     "cod": "14.2",
+     "dci": "Acetonido de fluocinolona + neomicina + polimixina b"
+    },
+    {
+     "cod": "14.2",
+     "dci": "Clorobutanol + para-"
+    },
+    {
+     "cod": "14.2",
+     "dci": "Dexametasona + neomicina"
+    },
+    {
+     "cod": "14.2",
+     "dci": "Dexametasona + neomicina + polimixina b"
+    }
+   ]
+  },
+  "15": {
+   "simples": [
+    {
+     "cod": "15.1.1",
+     "dci": "Ácido fusídico"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Azitromicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Ciprofloxacina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Gentamicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Levofloxacina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Norfloxacina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Ofloxacina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Oxitetraciclina"
+    },
+    {
+     "cod": "15.1.2",
+     "dci": "Clotrimazol"
+    },
+    {
+     "cod": "15.1.3",
+     "dci": "Ganciclovir"
+    },
+    {
+     "cod": "15.2.1",
+     "dci": "Fluorometolona"
+    },
+    {
+     "cod": "15.2.1",
+     "dci": "Prednisolona"
+    },
+    {
+     "cod": "15.2.1",
+     "dci": "Rimexolona"
+    },
+    {
+     "cod": "15.2.2",
+     "dci": "Bendazac"
+    },
+    {
+     "cod": "15.2.2",
+     "dci": "Cetorolac"
+    },
+    {
+     "cod": "15.2.2",
+     "dci": "Diclofenac"
+    },
+    {
+     "cod": "15.2.2",
+     "dci": "Flurbiprofeno"
+    },
+    {
+     "cod": "15.2.2",
+     "dci": "Indometacina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Ácido cromoglícico"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Ácido espaglúmico"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Azelastina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Emedastina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Epinastina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Fenilefrina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Levocabastina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Nedocromil"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Oximetazolina"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Tetrizolina"
+    },
+    {
+     "cod": "15.3.1",
+     "dci": "Fenilefrina"
+    },
+    {
+     "cod": "15.3.2",
+     "dci": "Atropina"
+    },
+    {
+     "cod": "15.3.2",
+     "dci": "Ciclopentolato"
+    },
+    {
+     "cod": "15.4.2",
+     "dci": "Apraclonidina"
+    },
+    {
+     "cod": "15.4.2",
+     "dci": "Clonidina"
+    },
+    {
+     "cod": "15.4.3",
+     "dci": "Betaxolol"
+    },
+    {
+     "cod": "15.4.3",
+     "dci": "Carteolol"
+    },
+    {
+     "cod": "15.4.3",
+     "dci": "Levobunolol"
+    },
+    {
+     "cod": "15.4.4",
+     "dci": "Bimatoprost"
+    },
+    {
+     "cod": "15.4.4",
+     "dci": "Tafluprost"
+    },
+    {
+     "cod": "15.4.5",
+     "dci": "Acetazolamida"
+    },
+    {
+     "cod": "15.4.5",
+     "dci": "Brinzolamida"
+    },
+    {
+     "cod": "15.6.1",
+     "dci": "Acetilcisteína"
+    },
+    {
+     "cod": "15.6.1",
+     "dci": "Álcool polivinílico"
+    },
+    {
+     "cod": "15.6.1",
+     "dci": "Carbómero"
+    },
+    {
+     "cod": "15.6.1",
+     "dci": "Hipromelose"
+    },
+    {
+     "cod": "15.6.1",
+     "dci": "Povidona"
+    },
+    {
+     "cod": "15.6.3",
+     "dci": "Água de hamamelis"
+    },
+    {
+     "cod": "15.6.3",
+     "dci": "Pirenoxina"
+    },
+    {
+     "cod": "15.6.3",
+     "dci": "Retinol"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "15.1.1",
+     "dci": "Dexametasona + framicetina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Dexametasona + gentamicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Dexametasona + gentamicina + tetrizolina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Dexametasona + neomicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Dexametasona + tobramicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Fluorometolona + neomicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Neomicina + polimixina b"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Prednisolona + cloranfenicol"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Prednisolona + neomicina"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Prednisolona + neomicina + polimixina b"
+    },
+    {
+     "cod": "15.1.1",
+     "dci": "Prednisolona + neomicina + sulfacetamida"
+    },
+    {
+     "cod": "15.2.3",
+     "dci": "Antazolina + nafazolina"
+    },
+    {
+     "cod": "15.4.5",
+     "dci": "Bimatoprost + timolol"
+    },
+    {
+     "cod": "15.4.5",
+     "dci": "Brimonidina + timolol"
+    },
+    {
+     "cod": "15.4.5",
+     "dci": "Latanoprost + timolol"
+    },
+    {
+     "cod": "15.4.5",
+     "dci": "Timolol + dorzolamida"
+    },
+    {
+     "cod": "15.6.2",
+     "dci": "Fluoresceína + oxibuprocaína"
+    }
+   ]
+  },
+  "16": {
+   "simples": [
+    {
+     "cod": "16.1.1",
+     "dci": "Bussulfano"
+    },
+    {
+     "cod": "16.1.1",
+     "dci": "Ciclofosfamida"
+    },
+    {
+     "cod": "16.1.1",
+     "dci": "Estramustina"
+    },
+    {
+     "cod": "16.1.3",
+     "dci": "Fluorouracilo"
+    },
+    {
+     "cod": "16.1.3",
+     "dci": "Metotrexato"
+    },
+    {
+     "cod": "16.1.5",
+     "dci": "Etoposido"
+    },
+    {
+     "cod": "16.1.5",
+     "dci": "Teniposido"
+    },
+    {
+     "cod": "16.1.8",
+     "dci": "Lapatinib"
+    },
+    {
+     "cod": "16.2.1.3",
+     "dci": "Medroxiprogesterona"
+    },
+    {
+     "cod": "16.2.1.3",
+     "dci": "Megestrol"
+    },
+    {
+     "cod": "16.2.1.3",
+     "dci": "Buserrelina"
+    },
+    {
+     "cod": "16.2.1.3",
+     "dci": "Triptorrelina"
+    },
+    {
+     "cod": "16.2.2.2",
+     "dci": "Ciproterona"
+    },
+    {
+     "cod": "16.2.2.2",
+     "dci": "Flutamida"
+    },
+    {
+     "cod": "16.2.2.2",
+     "dci": "Nilutamida"
+    },
+    {
+     "cod": "16.2.2.3",
+     "dci": "Exemestano"
+    },
+    {
+     "cod": "16.2.2.5",
+     "dci": "Degarrelix"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Acetato de glatirâmero"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Ácido micofenólico"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Everolímus"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Glicofosfopeptical"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Golimumab"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Interferão alfa-2a"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Interferão alfa-2b"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Interferão beta-1a"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Interferão beta-1b"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Interferão gama-1b"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Leflunomida"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Peginterferão alfa-2a"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Peginterferão alfa-2b"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Sirolímus"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Acetilcisteína"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Desferroxamina"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Flumazenilo"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Folinato de cálcio"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Levofolinato de cálcio"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Mesna"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Naloxona"
+    },
+    {
+     "cod": "16.3",
+     "dci": "Penicilamina"
+    }
+   ],
+   "associacoes": [
+    {
+     "cod": "16.1.3",
+     "dci": "Tegafur + uramustina"
+    }
+   ]
+  },
+  "18": {
+   "simples": [
+    {
+     "cod": "18.1",
+     "dci": "Vacina adsorvida pneumocócica"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina contra a difteria,"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina contra o haemophilus"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina contra o meningococo"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina contra o papilomavírus"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina inactivada contra a"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina inactivada contra a raiva"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina pneumocócica poliosídica"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina viva contra o rotavírus"
+    },
+    {
+     "cod": "18.1",
+     "dci": "Vacina viva contra o sarampo"
+    },
+    {
+     "cod": "18.2",
+     "dci": "Lisado de colibacilos"
+    },
+    {
+     "cod": "18.2",
+     "dci": "Lisado de escherichia coli"
+    },
+    {
+     "cod": "18.2",
+     "dci": "Lisados polibacterianos"
+    },
+    {
+     "cod": "18.3",
+     "dci": "Imunoglobulina humana contra"
+    }
+   ],
+   "associacoes": []
+  },
+  "19": {
+   "simples": [],
+   "associacoes": []
+  },
+  "20": {
+   "simples": [
+    {
+     "cod": "20.9",
+     "dci": "Phleum pratense"
+    }
+   ],
+   "associacoes": []
+  }
+ },
+ "foraPT": [
+  "apixabano",
+  "empagliflozina",
+  "naloxona",
+  "cefepima",
+  "meropenem",
+  "ivermectina",
+  "artemeter-lumefantrina",
+  "propofol",
+  "cetamina",
+  "etomidato",
+  "rocuronio",
+  "suxametonio",
+  "oxicodona",
+  "tapentadol",
+  "metadona",
+  "adenosina",
+  "noradrenalina",
+  "dobutamina",
+  "hidroclorotiazida",
+  "torasemida",
+  "acetazolamida",
+  "manitol",
+  "sacubitril-valsartan",
+  "labetalol",
+  "doxazosina",
+  "urapidil",
+  "hidralazina",
+  "ranolazina",
+  "evolocumab",
+  "alirocumab",
+  "acido-bempedoico",
+  "omega-3",
+  "ferro-sacarose",
+  "darbepoetina-alfa",
+  "edoxabano",
+  "prasugrel",
+  "acido-tranexamico",
+  "complexo-protrombinico",
+  "idarucizumab",
+  "umeclidinio-vilanterol",
+  "roflumilaste",
+  "plantago-ovata",
+  "mirabegrom",
+  "vibegrom",
+  "fludrocortisona",
+  "linagliptina",
+  "dapagliflozina",
+  "semaglutido",
+  "dulaglutido",
+  "liraglutido",
+  "tirzepatida",
+  "terlipressina",
+  "insulina-degludec",
+  "etinilestradiol-levonorgestrel",
+  "febuxostate",
+  "denosumab",
+  "bilastina",
+  "mometasona-nasal",
+  "magnesio-oral",
+  "tiamina",
+  "sais-de-rehidratacao-oral",
+  "lactato-de-ringer",
+  "bicarbonato-de-sodio",
+  "gluconato-de-calcio",
+  "sulfato-de-magnesio",
+  "fosfato-de-potassio",
+  "albumina-humana",
+  "ciclossilicato-de-zirconio",
+  "patiromero",
+  "sulfadiazina-de-prata",
+  "calcipotriol-betametasona",
+  "tacrolimus",
+  "hidroxiureia",
+  "capecitabina",
+  "flumazenilo",
+  "carvao-ativado",
+  "atropina",
+  "hidroxocobalamina",
+  "emulsao-lipidica",
+  "sugamadex",
+  "protamina",
+  "desferroxamina",
+  "anticorpos-antidigoxina",
+  "azul-de-metileno",
+  "dantroleno",
+  "vacina-td",
+  "vacina-pneumococica",
+  "vacina-febre-tifoide",
+  "vacina-febre-amarela",
+  "vacina-raiva",
+  "vacina-herpes-zoster",
+  "vacina-vsr",
+  "vacina-meningococica-acwy",
+  "ioexol",
+  "gadobutrol",
+  "oxigenio",
+  "oxigenio-protoxido-azoto"
+ ],
+ "externa": {
+  "nova": [
+   "ofloxacina",
+   "cefoxitina",
+   "benzilpenicilina-benzatinica-+-benzilpenicilina-potassica-+-benzilpenicilina-procainica",
+   "benzilpenicilina-potassica",
+   "benzilpenicilina-procainica",
+   "fenoximetilpenicilina",
+   "piperacilina",
+   "pivmecilinam",
+   "cefatrizina",
+   "cefradina",
+   "cefaclor",
+   "cefeprozil",
+   "cefonicida",
+   "cefditoreno",
+   "cefetamet",
+   "cefodizima-sodica",
+   "minociclina",
+   "bacitracina-+-neomicina",
+   "neomicina",
+   "netilmicina",
+   "espiramicina",
+   "roxitromicina",
+   "telitromicina",
+   "lomefloxacina",
+   "norfloxacina",
+   "prulifloxacina",
+   "bacitracina",
+   "colistimetato-de-sodio",
+   "lincomicina",
+   "acido-para-aminossalicilico",
+   "estreptomicina",
+   "isoniazida-+-pirazinamida-+-rifampicina",
+   "rifamicina",
+   "dapsona",
+   "atazanavir",
+   "fosamprenavir",
+   "indinavir",
+   "lopinavir-+-ritonavir",
+   "nelfinavir",
+   "ritonavir",
+   "saquinavir",
+   "tipranavir",
+   "efavirenz",
+   "nevirapina",
+   "abacavir",
+   "abacavir-+-lamivudina",
+   "abacavir-+-lamivudina-+-zidovudina",
+   "adefovir",
+   "didanosina",
+   "emtricitabina",
+   "emtricitabina-+-tenofovir",
+   "entecavir",
+   "estavudina",
+   "lamivudina",
+   "lamivudina-+-zidovudina",
+   "tenofovir",
+   "zidovudina",
+   "enfuvirtida",
+   "brivudina",
+   "ribavirina",
+   "zanamivir",
+   "flubendazol",
+   "piperazina",
+   "pirantel",
+   "artesunato-+-mefloquina",
+   "cloroquina",
+   "halofantrina",
+   "mefloquina",
+   "secnidazol",
+   "articaina-+-adrenalina",
+   "lidocaina-+-adrenalina",
+   "mepivacaina",
+   "mepivacaina-+-adrenalina",
+   "toxina-botulinica-a",
+   "brometo-de-distigmina",
+   "tri-hexifenidilo",
+   "levodopa-+-carbidopa-+-entacapona",
+   "bromocriptina",
+   "mesilato-de-di-hidroergocriptina",
+   "piribedil",
+   "selegilina",
+   "entacapona",
+   "piracetam",
+   "primidona",
+   "rufinamida",
+   "tiagabina",
+   "valproato-semisodico",
+   "vigabatrina",
+   "zonisamida",
+   "doxilamina-+-dicloverina-+-piridoxina",
+   "flunarizina",
+   "palonossetrom",
+   "tropissetrom",
+   "atomoxetina",
+   "doxilamina",
+   "bromazepam",
+   "brotizolam",
+   "cetazolam",
+   "clobazam",
+   "clorodiazepoxido",
+   "cloxazolam",
+   "estazolam",
+   "flurazepam",
+   "halazepam",
+   "loflazepato-de-etilo",
+   "loprazolam",
+   "mexazolam",
+   "oxazepam",
+   "prazepam",
+   "temazepam",
+   "triazolam",
+   "buspirona",
+   "ciamemazina",
+   "flufenazina",
+   "flupentixol",
+   "levomepromazina",
+   "melperona",
+   "paliperidona",
+   "pimozida",
+   "sertindol",
+   "sulpirida",
+   "ziprasidona",
+   "zotepina",
+   "zuclopentixol",
+   "amitriptilina-+-perfenazina",
+   "clomipramina",
+   "dosulepina",
+   "imipramina",
+   "maprotilina",
+   "mianserina",
+   "nortriptilina",
+   "reboxetina",
+   "trimipramina",
+   "moclobemida",
+   "pirlindol",
+   "fluvoxamina",
+   "milnaciprano",
+   "agomelatina",
+   "oxitriptano",
+   "tianeptina",
+   "acetilsalicilato-de-lisina",
+   "acido-acetilsalicilico-+-acido",
+   "acido-acetilsalicilico-+-cafeina",
+   "acido-acetilsalicilico-+-codeina-+-cafeina",
+   "clonixina",
+   "flupirtina",
+   "almotriptano",
+   "eletriptano",
+   "frovatriptano",
+   "naratriptano",
+   "zolmitriptano",
+   "mesilato-de-di-hidroergotamina",
+   "hidromorfona",
+   "galantamina",
+   "aceglumato-de-deanol-+-heptaminol",
+   "aspartato-de-arginina",
+   "citicolina",
+   "deanol-+-acido-ascorbico-+-para-aminobenzoato-de-magnesio",
+   "deanol-+-glicerofosfato-de-magnesio-+-hesperidina",
+   "deanol-+-gluco-heptonato-de-calcio-+-lisina",
+   "deanol-+-heptaminol",
+   "ginseng",
+   "hidrolisado-cerebral-de-porco",
+   "idebenona",
+   "piracetam-+-vincamina",
+   "piritinol",
+   "sulbutiamina",
+   "vinburnina",
+   "vinpocetina",
+   "buprenorfina-+-naloxona",
+   "dissulfiram",
+   "vareniclina",
+   "modafinil",
+   "ubidecarenona",
+   "etilefrina",
+   "metolazona",
+   "xipamida",
+   "altizida-+-espironolactona",
+   "hidroclorotiazida-+-amilorida",
+   "hidroclorotiazida-+-espironolactona",
+   "hidroclorotiazida-+-triamtereno",
+   "aliscireno",
+   "aliscireno-+-hidroclorotiazida",
+   "benazepril",
+   "benazepril-+-hidroclorotiazida",
+   "captopril-+-hidroclorotiazida",
+   "cilazapril",
+   "cilazapril-+-hidroclorotiazida",
+   "enalapril-+-hidroclorotiazida",
+   "enalapril-+-lercanidipina",
+   "fosinopril",
+   "fosinopril-+-hidroclorotiazida",
+   "imidapril",
+   "lisinopril-+-hidroclorotiazida",
+   "perindopril-+-amlodipina",
+   "perindopril-+-indapamida",
+   "quinapril",
+   "quinapril-+-hidroclorotiazida",
+   "ramipril-+-hidroclorotiazida",
+   "trandolapril",
+   "zofenopril",
+   "amlodipina-+-olmesartan",
+   "amlodipina-+-valsartan",
+   "candesartan-+-hidroclorotiazida",
+   "eprosartan",
+   "eprosartan-+-hidroclorotiazida",
+   "irbesartan-+-hidroclorotiazida",
+   "losartan-+-hidroclorotiazida",
+   "olmesartan-medoxomilo-+-hidroclorotiazida",
+   "telmisartan-+-hidroclorotiazida",
+   "valsartan-+-hidroclorotiazida",
+   "felodipina-+-ramipril",
+   "isradipina",
+   "lacidipina",
+   "nilvadipina",
+   "nitrendipina",
+   "acebutolol",
+   "atenolol-+-clorotalidona",
+   "bisoprolol-+-hidroclorotiazida",
+   "tertatolol",
+   "moxonidina",
+   "rilmenidina",
+   "nicorandilo",
+   "codergocrina",
+   "mesilato-de-di-hidroergocristina",
+   "naftidrofurilo",
+   "nicergolina",
+   "aminaftona",
+   "bioflavonoides",
+   "centela",
+   "cromocarbo-dietilamina",
+   "dobesilato-de-calcio",
+   "escina",
+   "escina-+-salicilato-de-dietilamina",
+   "hesperidina-+-ruscus",
+   "hidrosmina",
+   "oxerrutinas",
+   "troxerrutina-+-heparinoide",
+   "vaccinium-myrtillus",
+   "fluvastatina",
+   "lovastatina",
+   "pitavastatina",
+   "bezafibrato",
+   "ciprofibrato",
+   "etofibrato",
+   "acido-nicotinico",
+   "acido-nicotinico-+-laropiprant",
+   "colestiramina",
+   "esteres-etilicos-90-do-acido",
+   "multivitaminas-+-acido",
+   "sinvastatina-+-ezetimiba",
+   "acido-folico-+-complexo",
+   "acido-folico-+-ferro",
+   "complexo-hidroxido",
+   "gluconato-ferroso",
+   "proteinosuccinilato-de-ferro",
+   "sulfato-ferroso-+-acido-folico",
+   "acido-folico-+-cianocobalamina",
+   "cianocobalamina-+-sais-minerais",
+   "cobamamida",
+   "folinato-de-calcio",
+   "levofolinato-de-calcio",
+   "vitaminas-do-complexo-b-+-folinato-de-calcio",
+   "nandrolona",
+   "piridoxina",
+   "epoetina-beta",
+   "lenograstim",
+   "molgramostim",
+   "parnaparina-sodica",
+   "reviparina-sodica",
+   "heparinoide",
+   "mesoglicano-sodico",
+   "polisulfato-sodico-de-pentosano",
+   "sulodexida",
+   "acetilsalicilato-de-lisina",
+   "acido-acetilsalicilico-+-dipiridamol",
+   "dipiridamol",
+   "eptifibatido",
+   "iloprost",
+   "indobufeno",
+   "ticlopidina",
+   "triflusal",
+   "estreptoquinase",
+   "reteplase",
+   "uroquinase",
+   "acido-aminocaproico",
+   "aprotinina",
+   "factor-viii-da-coagulacao-humana",
+   "hemocoagulase",
+   "ambroxol-+-clenbuterol",
+   "brometo-de-ipratropio-+-fenoterol",
+   "brometo-de-ipratropio-+-salbutamol",
+   "guaifenesina-+-salbutamol",
+   "indacaterol",
+   "procaterol",
+   "zafirlucaste",
+   "diprofilina",
+   "acido-cromoglicico",
+   "butamirato",
+   "codeina-+-feniltoloxamina",
+   "dextrometorfano-+-efedrina",
+   "difenidramina-+-levomentol",
+   "dropropizina",
+   "oxolamina",
+   "bromexina",
+   "carbocisteina-+-sobrerol",
+   "fenspirida",
+   "guaifenesina",
+   "sobrerol",
+   "canfora-+-eucaliptol",
+   "canfora-+-eucaliptol-+-mentol",
+   "erisimo-officinalis",
+   "oleo-essencial-de-eucalipto-+-canfora-+-mentol-+-oleo",
+   "alcool-diclorobenzilico-+-amilmetacresol",
+   "benzidamina",
+   "benzidamina-+-benzocaina",
+   "benzocaina",
+   "benzocaina-+-cloreto-de-cetilpiridinio",
+   "benzocaina-+-cloreto-de-dequalinio",
+   "brometo-de-domifeno",
+   "cloreto-de-cetilpiridinio",
+   "cloreto-de-dequalinio-+-benzocaina-+-tripsina",
+   "cloreto-de-dequalinio-+-cinchocaina",
+   "cloreto-de-zinco",
+   "cloreto-de-zinco-+-mentol-+-salicilato-de-metilo",
+   "cloro-hexidina-+-clorobutanol",
+   "dectafluor-+-fluoreto-de-sodio-+-olafluor",
+   "fluoreto-de-sodio",
+   "fluoreto-de-sodio-+-fluorofosfato-de-sodio",
+   "flurbiprofeno",
+   "fusafungina",
+   "hexetidina",
+   "iodeto-de-tibezonio",
+   "miconazol",
+   "salicilato-de-colina",
+   "tetracaina-+-cloro-hexidina",
+   "tirotricina",
+   "tirotricina-+-benzocaina",
+   "tirotricina-+-cloreto-de-cetilpiridinio-+-oxibuprocaina",
+   "triamcinolona",
+   "pilocarpina",
+   "carbonato-de-calcio-+-carbonato-de-magnesio",
+   "carbonato-de-di-hidroxido",
+   "carbonato-de-di-hidroxido-de-aluminio-e-sodio-+-dimeticone",
+   "fosfato-de-aluminio",
+   "hidroxido-de-aluminio",
+   "hidroxido-de-aluminio-+-hidroxido-de-magnesio-+-dimeticone",
+   "hidroxido-de-magnesio",
+   "magaldrato",
+   "cimetidina",
+   "ranitidina",
+   "rabeprazol",
+   "alginato-de-sodio-+-bicarbonato-de-sodio-+-carbonato-de-calcio",
+   "cisaprida",
+   "cleboprida",
+   "parafina-liquida",
+   "acido-citrico-+-oxido-de-magnesio-+-picossulfato-de-sodio",
+   "beladona-+-fenolftaleina-e",
+   "bisacodilo-+-sene",
+   "cascara-+-sene-e-outras",
+   "citrato-de-sodio-+-laurilsulfoacetato-de-sodio",
+   "docusato-de-sodio-+-sorbitol",
+   "gelatina-+-glicerol",
+   "glicerol",
+   "maca-reineta-+-manitol-+-sene",
+   "picossulfato-de-sodio",
+   "sene",
+   "senosido-a-+-senosido-b",
+   "bassorina-+-amieiro-negro",
+   "cassia-angustifolia-fruto-+-ispagula-mucilagem-+-plantago-ovata-sementes",
+   "ispagula-tegumento-+-ispagula-semente",
+   "plantago-afra",
+   "fosfato-dissodico-+-fosfato",
+   "lactitol",
+   "loperamida-+-simeticone",
+   "oleo-essencial-de-hortela",
+   "pancreatina-+-dimeticone",
+   "simeticone",
+   "brometo-de-pinaverio",
+   "butilescopolamina-+-paracetamol",
+   "clorodiazepoxido-+-brometo",
+   "propinoxato",
+   "tiropramida",
+   "trimebutina",
+   "orlistato",
+   "amilase-+-bromoprida-+-lipase-+-pepsina-+-simeticone",
+   "lactobacillus-acidophilus",
+   "lactobacillus-casei",
+   "tilactase",
+   "acetonido-de-fluocinolona-+-lidocaina-+-subgalhato-de-bismuto",
+   "celulas-vivas-de-levedura-+-oleo-de-figado-de-tubarao",
+   "cinchocaina",
+   "dobesilato-de-calcio-+-lidocaina",
+   "fluocortolona-+-lidocaina",
+   "hidrocortisona-+-fenilefrina-+-lidocaina-+-tetracaina",
+   "oxido-de-zinco-+-dioxido-de-titanio-+-tetracaina",
+   "policresaleno-+-cinchocaina",
+   "prednisolona-+-cinchocaina",
+   "prednisolona-+-heparinoide",
+   "ruscogenina-+-trimebutina",
+   "tribenosido-+-lidocaina",
+   "acido-dimecrotico",
+   "galium-molugo",
+   "glucoronamida-+-acido",
+   "silimarina",
+   "trepibutona",
+   "promestrieno",
+   "cloreto-de-dequalinio",
+   "econazol",
+   "fenticonazol",
+   "isoconazol",
+   "nifuratel-+-nistatina",
+   "sertaconazol",
+   "tioconazol",
+   "bacillus-doederlein",
+   "benzidamina",
+   "cloroquinaldol-+-promestrieno",
+   "estriol-+-lactobacillus",
+   "policresuleno",
+   "isoxsuprina",
+   "dapoxetina",
+   "acido-citrico-+-citrato-de-potassio-+-citrato-de-sodio",
+   "dutasterida-+-tansulosina",
+   "mepartricina",
+   "pygeum-africanum-+-sabal-serulata",
+   "serenoa-repens",
+   "terazosina",
+   "cloreto-de-trospio",
+   "darifenacina",
+   "flavoxato",
+   "propiverina",
+   "tolterrodina",
+   "alprostadilo",
+   "ioimbina",
+   "vardenafil",
+   "prolactina",
+   "somatropina",
+   "tetracosactido",
+   "bromocriptina",
+   "cetrorrelix",
+   "danazol",
+   "ganirrelix",
+   "lanreotida",
+   "pegvisomant",
+   "somatostatina",
+   "deflazacorte",
+   "metilprednisolona-+-lidocaina",
+   "carbimazol",
+   "insulina-glulisina",
+   "insulina-humana-+-insulina",
+   "insulina-detemir",
+   "glipizida",
+   "glimepirida-+-pioglitazona",
+   "nateglinida",
+   "saxagliptina",
+   "vildagliptina",
+   "acarbose",
+   "ciproterona-+-valerato-de-estradiol",
+   "didrogesterona-+-estradiol",
+   "dienogest-+-valerato-de-estradiol",
+   "drospirenona-+-estradiol",
+   "estradiol-+-gestodeno",
+   "estradiol-+-levonorgestrel",
+   "estradiol-+-noretisterona",
+   "medroxiprogesterona-+-valerato-de-estradiol",
+   "norgestrel-+-valerato-de-estradiol",
+   "tibolona",
+   "ciproterona-+-etinilestradiol",
+   "cloromadinona-+-etinilestradiol",
+   "desogestrel-+-etinilestradiol",
+   "dienogest-+-etinilestradiol",
+   "drospirenona-+-etinilestradiol",
+   "estradiol-+-nomegestrol",
+   "etinilestradiol-+-etonogestrel",
+   "etinilestradiol-+-gestodeno",
+   "etinilestradiol-+-levonorgestrel",
+   "etinilestradiol-+-norelgestromina",
+   "didrogesterona",
+   "etonogestrel",
+   "medroxiprogesterona",
+   "nomegestrol",
+   "noretisterona",
+   "promegestona",
+   "mesterolona",
+   "nandrolona",
+   "folitropina-alfa",
+   "folitropina-alfa-+-lutropina-alfa",
+   "folitropina-beta",
+   "gonadotropina-corionica",
+   "lutropina-alfa",
+   "menotropina",
+   "clomifeno",
+   "acido-mefenamico",
+   "acido-niflumico",
+   "etofenamato",
+   "bendazac",
+   "diclofenac-+-misoprostol",
+   "flurbiprofeno",
+   "acemetacina",
+   "etodolac",
+   "proglumetacina",
+   "lornoxicam",
+   "piroxicam",
+   "tenoxicam",
+   "nabumetona",
+   "acido-flufenamico-+-acido",
+   "acido-flufenamico-+-heparinoide",
+   "acido-salicilico-+-heparinoide",
+   "acido-salicilico-+-mentol-+-nicotinato-de-benzilo",
+   "acido-salicilico-+-salicilato-de-metilo-+-capsaicina-+-mentol",
+   "benzidamina",
+   "capsaicina",
+   "heparina-sodica-+-salicilato",
+   "nicoboxil-+-nonivamida",
+   "picetoprofeno",
+   "salicilato-de-dietilamina",
+   "salicilato-de-dietilamina-+-mirtecaina",
+   "salicilato-de-glicol-+-mentol",
+   "salicilato-de-metilo",
+   "salicilato-de-metilo-+-mentol",
+   "symphytum-officinale",
+   "aurotiomalato-de-sodio",
+   "acido-hialuronico",
+   "condroitina",
+   "diacereina",
+   "glucosamina",
+   "amilase",
+   "bromelaina",
+   "quimotripsina-+-tripsina",
+   "serrapeptase",
+   "calcitonina-de-salmao",
+   "acido-alendronico-+-colecalciferol",
+   "acido-ibandronico",
+   "alfacalcidol",
+   "calcifediol",
+   "carbonato-de-colcio-+-colecalciferol",
+   "paricalcitol",
+   "raloxifeno",
+   "ranelato-de-estroncio",
+   "clorofenoxamina",
+   "di-hexazina",
+   "difenidramina",
+   "dimetindeno",
+   "doxilamina",
+   "mequitazina",
+   "oxatomida",
+   "prometazina",
+   "pseudoefedrina-+-triprolidina",
+   "fexofenadina",
+   "loratadina-+-pseudoefedrina",
+   "mizolastina",
+   "aminoacidos",
+   "citrulina",
+   "levocarnitina",
+   "alfacalcidol",
+   "calcifediol",
+   "alfatocoferol",
+   "cocarboxilase",
+   "fitina-+-glutamina-+-tiamina",
+   "pangamato-de-calcio",
+   "acido-ascorbico",
+   "alfatocoferol-+-piridoxina-+-retinol",
+   "cianocobalamina-+-piridoxina-+-tiamina",
+   "cobamamida-+-cocarboxilase-+-piridoxina-+-riboflavina",
+   "multivitaminas",
+   "vitaminas-do-complexo-b",
+   "vitaminas-do-complexo-b-+-acido",
+   "vitaminas-do-complexo-b-+-biotina",
+   "vitaminas-do-complexo-b-+-glutamina",
+   "acetato-de-calcio",
+   "acetato-de-calcio-+-carbonato",
+   "carbonato-de-calcio-+-colecalciferol",
+   "carbonato-de-calcio-+-lactogluconato-de-calcio",
+   "fosfato-tricalcico-+-colecalciferol",
+   "gluconato-de-calcio-+-hidrogenofosfato-de-calcio-+-colecalciferol",
+   "hidrogenofosfato-de-calcio-+-colecalciferol",
+   "aspartato-de-magnesio",
+   "aspartato-de-magnesio-+-aspartato-de-potassio",
+   "cloreto-de-magnesio",
+   "pidolato-de-magnesio",
+   "fluoreto-de-sodio",
+   "bicarbonato-de-sodio-+-cloreto",
+   "electrolitos-+-glucose",
+   "multivitaminas-+-sais-minerais",
+   "vitaminas-do-complexo-b-+-calcio",
+   "cloreto-de-calcio",
+   "cloreto-de-magnesio",
+   "electrolitos",
+   "electrolitos-+-glucose",
+   "glucose-+-cloreto-de-sodio",
+   "polistireno-sulfonato-de-sodio",
+   "alcool-isopropilico-+-alcool",
+   "cetrimida",
+   "cloreto-de-benzalconio",
+   "peroxido-de-hidrogenio",
+   "bacitracina-+-neomicina",
+   "bacitracina-+-polimixina-b",
+   "bacitracina-+-retinol",
+   "clioquinol-+-acido-salicilico",
+   "nitrofural",
+   "retapamulina",
+   "sulfadiazina-prata",
+   "amorolfina",
+   "bifonazol",
+   "ciclopirox",
+   "econazol",
+   "fenticonazol",
+   "miconazol",
+   "omoconazol",
+   "piritiona-zinco",
+   "sertaconazol",
+   "sulfureto-de-selenio",
+   "tioconazol",
+   "tolnaftato",
+   "penciclovir",
+   "tromantadina",
+   "benzoato-de-benzilo",
+   "crotamiton",
+   "fenotrina",
+   "acido-lactico-+-lecitina-de-soja",
+   "acido-salicilico-+-salicilato",
+   "ictiol-+-oleo-de-soja",
+   "oleo-de-soja",
+   "oxido-de-zinco-+-acido-borico",
+   "oxido-de-zinco-+-amido",
+   "ureia-+-acido-lactico",
+   "acido-borico-+-acido-salicilico-+-oxido-de-zinco-e-outras",
+   "alcatrao-mineral",
+   "betametasona-+-acido-salicilico",
+   "betametasona-+-calcipotriol",
+   "calcipotriol",
+   "ditranol",
+   "tacalcitol",
+   "triamcinolona-+-acido",
+   "acitretina",
+   "acido-azelaico",
+   "adapaleno",
+   "clindamicina-+-peroxido-de-benzoilo",
+   "eritromicina-+-acetato-de-zinco",
+   "eritromicina-+-isotretinoina",
+   "peroxido-de-benzoilo",
+   "tretinoina",
+   "ciproterona-+-etinilestradiol",
+   "acetonido-de-fluocinolona",
+   "butirato-de-hidrocortisona",
+   "clobetasona",
+   "desonida",
+   "dexametasona-+-clorofenamina",
+   "difluocortolona",
+   "probutato-de-hidrocortisona",
+   "acetonido-de-fluocinolona-+-neomicina",
+   "betametasona-+-acido-fusidico",
+   "betametasona-+-clioquinol",
+   "betametasona-+-clotrimazol",
+   "betametasona-+-gentamicina",
+   "desonida-+-neomicina",
+   "dexametasona-+-clioquinol",
+   "dexametasona-+-clotrimazol",
+   "dexametasona-+-neomicina",
+   "difluocortolona-+-cloroquinaldol",
+   "difluocortolona-+-isoconazol",
+   "econazol-+-triamcinolona",
+   "hidrocortisona-+-acido",
+   "hidrocortisona-+-natamicina",
+   "miconazol-+-hidrocortisona",
+   "benzocaina-+-foliculina-+-retinol",
+   "centela",
+   "dexpantenol",
+   "dexpantenol-+-cloro-hexidina",
+   "fenoxietanol-+-triticum",
+   "oxido-de-zinco",
+   "oxido-de-zinco-+-oleo",
+   "oxido-de-zinco-+-talco",
+   "retinol-+-colecalciferol",
+   "hidroquinona",
+   "colagenase",
+   "clorofenoxamina",
+   "dimetindeno",
+   "prometazina",
+   "lidocaina-+-prilocaina",
+   "difenidramina-+-calamina-+-canfora",
+   "acido-salicilico",
+   "acido-salicilico-+-acido",
+   "acido-salicilico-+-fluorouracilo",
+   "minoxidil",
+   "pimecrolimus",
+   "cistina-+-piridoxina",
+   "cistina-+-retinol",
+   "canfora-+-mentol",
+   "dimetindeno-+-fenilefrina",
+   "fenilefrina",
+   "lisozima-+-tonzilamina-+-isobenzidrina",
+   "oleo-essencial-de-tomilho-+-tintura-de-benjoim-+-tintura",
+   "tramazolina",
+   "xilometazolina",
+   "furoato-de-fluticasona",
+   "levocabastina",
+   "acido-cromoglicico",
+   "acetonido-de-fluocinolona-+-neomicina-+-polimixina-b",
+   "clorobutanol-+-para",
+   "dexametasona-+-neomicina",
+   "dexametasona-+-neomicina-+-polimixina-b",
+   "ofloxacina",
+   "dexametasona-+-framicetina",
+   "dexametasona-+-gentamicina",
+   "dexametasona-+-gentamicina-+-tetrizolina",
+   "dexametasona-+-neomicina",
+   "dexametasona-+-tobramicina",
+   "fluorometolona-+-neomicina",
+   "neomicina-+-polimixina-b",
+   "norfloxacina",
+   "ofloxacina",
+   "oxitetraciclina",
+   "prednisolona-+-cloranfenicol",
+   "prednisolona-+-neomicina",
+   "prednisolona-+-neomicina-+-polimixina-b",
+   "prednisolona-+-neomicina-+-sulfacetamida",
+   "ganciclovir",
+   "fluorometolona",
+   "rimexolona",
+   "bendazac",
+   "cetorolac",
+   "flurbiprofeno",
+   "acido-cromoglicico",
+   "acido-espaglumico",
+   "antazolina-+-nafazolina",
+   "emedastina",
+   "epinastina",
+   "fenilefrina",
+   "levocabastina",
+   "nedocromil",
+   "tetrizolina",
+   "ciclopentolato",
+   "apraclonidina",
+   "betaxolol",
+   "carteolol",
+   "levobunolol",
+   "bimatoprost",
+   "tafluprost",
+   "bimatoprost-+-timolol",
+   "brimonidina-+-timolol",
+   "brinzolamida",
+   "latanoprost-+-timolol",
+   "timolol-+-dorzolamida",
+   "alcool-polivinilico",
+   "carbomero",
+   "hipromelose",
+   "povidona",
+   "fluoresceina-+-oxibuprocaina",
+   "agua-de-hamamelis",
+   "pirenoxina",
+   "retinol",
+   "bussulfano",
+   "ciclofosfamida",
+   "estramustina",
+   "fluorouracilo",
+   "tegafur-+-uramustina",
+   "etoposido",
+   "teniposido",
+   "lapatinib",
+   "medroxiprogesterona",
+   "megestrol",
+   "buserrelina",
+   "triptorrelina",
+   "ciproterona",
+   "flutamida",
+   "nilutamida",
+   "exemestano",
+   "degarrelix",
+   "acetato-de-glatiramero",
+   "acido-micofenolico",
+   "everolimus",
+   "glicofosfopeptical",
+   "golimumab",
+   "interferao-alfa-2a",
+   "interferao-alfa-2b",
+   "interferao-beta-1a",
+   "interferao-beta-1b",
+   "interferao-gama-1b",
+   "peginterferao-alfa-2a",
+   "peginterferao-alfa-2b",
+   "sirolimus",
+   "folinato-de-calcio",
+   "levofolinato-de-calcio",
+   "mesna",
+   "penicilamina",
+   "vacina-adsorvida-pneumococica",
+   "vacina-contra-a-difteria",
+   "vacina-contra-o-haemophilus",
+   "vacina-contra-o-meningococo",
+   "vacina-contra-o-papilomavirus",
+   "vacina-inactivada-contra-a",
+   "vacina-inactivada-contra-a-raiva",
+   "vacina-pneumococica-poliosidica",
+   "vacina-viva-contra-o-rotavirus",
+   "vacina-viva-contra-o-sarampo",
+   "lisado-de-colibacilos",
+   "lisado-de-escherichia-coli",
+   "lisados-polibacterianos",
+   "imunoglobulina-humana-contra"
+  ],
+  "dciExiste": [
+   "amoxicilina-acido-clavulanico",
+   "atovaquona-+-proguanilo",
+   "paracetamol-+-tiocolquicosido",
+   "metamizol-magnesico",
+   "enoxaparina-sodica",
+   "beclometasona",
+   "budesonida",
+   "alginato-de-sodio-+-bicarbonato",
+   "macrogol-e-outras-associacoes",
+   "budesonida",
+   "estriol",
+   "clotrimazol",
+   "levotiroxina-sodica",
+   "dexibuprofeno",
+   "fluticasona",
+   "cloreto-de-potassio",
+   "cloreto-de-potassio",
+   "acido-fusidico",
+   "cetoconazol",
+   "clotrimazol",
+   "betametasona",
+   "azelastina",
+   "cloranfenicol",
+   "tobramicina",
+   "cetotifeno",
+   "timolol",
+   "vacina-contra-a-colera",
+   "vacina-contra-a-encefalite",
+   "vacina-contra-a-hepatite-a-e",
+   "imunoglobulina-humana"
+  ],
+  "outroGrupo": [
+   "acido-fusidico",
+   "cetoconazol",
+   "ginkgo-biloba",
+   "ginkgo-biloba",
+   "fluticasona",
+   "cetotifeno",
+   "betametasona",
+   "beclometasona",
+   "budesonida",
+   "fluticasona",
+   "mometasona",
+   "beclometasona",
+   "budesonida",
+   "fluticasona",
+   "mometasona",
+   "cetotifeno",
+   "acido-fusidico",
+   "clotrimazol",
+   "azelastina"
+  ],
+  "idExiste": [
+   "azitromicina",
+   "claritromicina",
+   "doxiciclina",
+   "ciprofloxacina",
+   "fosfomicina",
+   "fluconazol",
+   "valaciclovir",
+   "levetiracetam",
+   "lorazepam",
+   "valeriana",
+   "haloperidol",
+   "sertralina",
+   "hipericao",
+   "acido-acetilsalicilico",
+   "tramadol",
+   "digoxina",
+   "amiodarona",
+   "furosemida",
+   "espironolactona",
+   "ramipril",
+   "amlodipina",
+   "bisoprolol",
+   "atorvastatina",
+   "rosuvastatina",
+   "rivaroxabano",
+   "varfarina",
+   "acido-acetilsalicilico",
+   "clopidogrel",
+   "salbutamol",
+   "pantoprazol",
+   "metoclopramida",
+   "salbutamol",
+   "prednisolona",
+   "insulina-humana",
+   "insulina-isofanica",
+   "insulina-glargina",
+   "metformina",
+   "levonorgestrel",
+   "alopurinol",
+   "cetirizina",
+   "adrenalina",
+   "azitromicina",
+   "ciprofloxacina",
+   "prednisolona",
+   "carmelose",
+   "naloxona"
+  ],
+  "repetida": [
+   "acido-acetilsalicilico-+-paracetamol-+-acido-ascorbico",
+   "clorofeniramina-+-paracetamol",
+   "paracetamol",
+   "paracetamol-+-acido-ascorbico",
+   "paracetamol-+-bromofeniramina",
+   "paracetamol-+-cafeina",
+   "paracetamol-+-clorofenamina-+-fenilefrina",
+   "paracetamol-+-codeina",
+   "paracetamol-+-mepiramina-+-cafeina",
+   "paracetamol-+-propifenazona-+-cafeina",
+   "paracetamol-+-pseudoefedrina",
+   "oxitriptano-2",
+   "ergotamina-+-paracetamol-+-beladona-alcaloides-+-cafeina",
+   "paracetamol-+-codeina-+-buclizina",
+   "tramadol-+-paracetamol",
+   "piracetam-2",
+   "amlodipina-+-olmesartan-2",
+   "amlodipina-+-valsartan-2",
+   "enalapril-+-lercanidipina-2",
+   "perindopril-+-amlodipina-2",
+   "amlodipina-2",
+   "brometo-de-ipratropio-+-fenoterol-2",
+   "brometo-de-ipratropio-+-salbutamol-2",
+   "ambroxol-+-clenbuterol-2",
+   "loperamida-+-simeticone-2",
+   "pancreatina-+-dimeticone-2",
+   "insulina-humana-2",
+   "glibenclamida-+-metformina",
+   "metformina-+-pioglitazona",
+   "metformina-+-sitagliptina",
+   "metformina-+-vildagliptina",
+   "dienogest-+-valerato-de-estradiol-2",
+   "ibuprofeno",
+   "etofenamato-2",
+   "flurbiprofeno-2",
+   "ibuprofeno-2",
+   "piroxicam-2",
+   "proglumetacina-2",
+   "acetato-de-calcio-+-carbonato-2",
+   "fenilefrina-2"
+  ],
+  "foraPT": []
+ }
+}
