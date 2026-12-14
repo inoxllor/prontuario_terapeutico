@@ -1,0 +1,7 @@
+# Gerado pelo pipeline do bot (não versionar em massa por defeito)
+resultados/inventario_pendentes.csv
+resultados/rcm_pdfs/
+resultados/aprovados_processados/
+__pycache__/
+*.pyc
+.venv/

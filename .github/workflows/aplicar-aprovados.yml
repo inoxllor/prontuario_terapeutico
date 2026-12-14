@@ -1,0 +1,102 @@
+# Corre quando um PR com aprovados.json é merged em main.
+# Aplica as fichas aprovadas a edicao/ ou farmacos.json e corre a validação.
+
+name: Aplicar fichas aprovadas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "aprovados.json"
+      - "resultados/aprovados.json"
+      - "resultados/fichas_pendentes/**"
+  workflow_dispatch:
+    inputs:
+      aprovados_path:
+        description: "Caminho para aprovados.json"
+        required: false
+        default: "aprovados.json"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-bot.txt
+
+      - name: Localizar aprovados.json
+        id: find
+        run: |
+          if [ -f "aprovados.json" ]; then
+            echo "path=aprovados.json" >> "$GITHUB_OUTPUT"
+          elif [ -f "resultados/aprovados.json" ]; then
+            echo "path=resultados/aprovados.json" >> "$GITHUB_OUTPUT"
+          elif [ -n "${{ github.event.inputs.aprovados_path }}" ] && [ -f "${{ github.event.inputs.aprovados_path }}" ]; then
+            echo "path=${{ github.event.inputs.aprovados_path }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "path=" >> "$GITHUB_OUTPUT"
+            echo "Nenhum aprovados.json encontrado — a saltar aplicação."
+          fi
+
+      - name: Aplicar fichas aprovadas
+        if: steps.find.outputs.path != ''
+        run: |
+          python scripts/aplicar_aprovados.py \
+            --aprovados "${{ steps.find.outputs.path }}" \
+            --fichas-dir resultados/fichas_pendentes \
+            --edicao-dir edicao \
+            --farmacos farmacos.json \
+            --relatorio resultados/aplicacao_aprovados.json
+
+      - name: Setup Node (validação do repo)
+        if: steps.find.outputs.path != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Validar dados (npm run validar)
+        if: steps.find.outputs.path != ''
+        run: |
+          if [ -f package.json ]; then
+            npm ci
+            npm run validar
+          else
+            echo "package.json não encontrado — validação saltada"
+          fi
+
+      - name: Commit alterações nos dados
+        if: steps.find.outputs.path != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add edicao/ farmacos.json resultados/aplicacao_aprovados.json || true
+          if [ -f "${{ steps.find.outputs.path }}" ]; then
+            mkdir -p resultados/aprovados_processados
+            STAMP=$(date -u +%Y%m%dT%H%M%SZ)
+            mv "${{ steps.find.outputs.path }}" "resultados/aprovados_processados/aprovados_${STAMP}.json"
+            git add resultados/aprovados_processados/
+          fi
+          if git diff --staged --quiet; then
+            echo "Sem alterações a commitar."
+          else
+            git commit -m "chore(bot): aplicar fichas aprovadas $(date -u +%Y-%m-%d)"
+            git push
+          fi
