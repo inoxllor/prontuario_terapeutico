@@ -1596,5 +1596,330 @@
 "gr": "Evitar no 1.º trimestre se houver alternativa.",
 "tags": "qt",
 "vias": "PO"
+},
+{
+"id": "fenoximetilpenicilina",
+"dci": "Fenoximetilpenicilina",
+"grupo": 1,
+"cod": "1.1.1.1",
+"marcas": "Genéricos (confirmar no Infomed)",
+"apres": "cápsulas 250 e 500 mg; pó para solução oral 250 mg (saquetas) (confirmar apresentações em Portugal)",
+"ind": "Adultos e crianças ≥1 ano: faringoamigdalite estreptocócica aguda (grupo A); infeções bacterianas agudas da pele e estruturas (escarlatina, ectima, furúnculo, impetigo, erisipela, erisipeloide, celulite na criança); abcessos dentários com celulite disseminada.",
+"ea": "Frequentes: náuseas, vómitos, dor abdominal, diarreia; urticária, exantema, prurido. Pouco frequentes: úlceras orais, colite pseudomembranosa. Raras: angioedema, edema da laringe, anafilaxia (incluindo fatal), dermatite exfoliativa, nefropatia. Muito raras: leucopenia/neutropenia, trombocitopenia, agranulocitose, anemia hemolítica, hepatite, icterícia colestática, nefrite intersticial, neuropatia. Frequência desconhecida: doença do soro, vasculite, convulsões, parestesias, prolongamento do tempo de hemorragia. Sobrecrescimento fúngico oral e genital.",
+"ci": "Hipersensibilidade à fenoximetilpenicilina, a outros betalactâmicos ou aos excipientes.",
+"prec": "Confirmar antes ausência de hipersensibilidade a penicilinas, cefalosporinas ou outros betalactâmicos. IR importante: pode ser necessário reduzir a dose. Diarreia/colite por C. difficile: vigiar. Saquetas: contêm potássio (IR, dieta pobre em potássio), aspartamo (fenilcetonúria) e sacarose (intolerância hereditária à frutose, diabetes).",
+"intx": "Metotrexato: ↓ excreção, ↑ toxicidade. Contracetivos orais: possível ↓ eficácia. Probenecida ou sulfinpirazona: ↓ excreção renal da fenoximetilpenicilina (↑ e prolonga níveis); associação não recomendada.",
+"int": [
+[
+"metotrexato",
+"↑ toxicidade do metotrexato (↓ excreção)",
+2
+],
+[
+"contracetivo",
+"possível ↓ eficácia contracetiva",
+1
+]
+],
+"pos": "Faringoamigdalite estreptocócica: 500 mg 12/12 h, 10 dias.\nEscarlatina: 500 mg 12/12 h, 10 dias.\nEctima, furúnculo, impetigo: 125–500 mg 6/6 h, 10 dias.\nErisipela: 250–500 mg 6/6 h, 5 dias.\nErisipeloide: 500 mg 6/6 h, 7–10 dias.\nAbcesso dentário com celulite disseminada: 1000 mg (dose inicial) e depois 500 mg 4/4 a 6/6 h, 3–7 dias.",
+"ir": "IR importante: pode ser necessário reduzir a dose (o RCM não define escalões).",
+"ih": "Sem recomendações específicas no RCM.",
+"ped": "≥1 ano. Faringoamigdalite e escarlatina: <27 kg 250 mg 12/12 h; ≥27 kg 500 mg 12/12 h, 10 dias. Ectima, furúnculo, impetigo: 25–50 mg/kg/dia repartidos 6/6 h (máx. 3 g/dia), 10 dias. Erisipela, celulite: mesma dose, 5 dias. Abcesso dentário com celulite disseminada: mesma dose, 5–7 dias.",
+"gr": "Dados em 300–1000 grávidas sem malformações nem toxicidade fetal/neonatal; pode considerar-se se necessário.",
+"al": "Excretada no leite com efeito esperado no lactente: decidir entre suspender a amamentação ou o tratamento.",
+"tags": "penicilina, betalactamico",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/56749/FT_56749.html",
+"fonte": "Ficha técnica Penilevel 250 mg polvo para solución oral (AEMPS/CIMA, Espanha, nreg 56749), de 29-07-2026, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "pivmecilinam",
+"dci": "Pivmecilinam",
+"grupo": 1,
+"cod": "1.1.1.5",
+"marcas": "Selexid (confirmar no Infomed)",
+"apres": "comprimidos revestidos 400 mg (confirmar apresentações em Portugal)",
+"ind": "Cistite aguda não complicada por bactérias sensíveis ao mecilinam, em adultos.",
+"ea": "Frequentes: náuseas, diarreia, candidíase vulvovaginal. Pouco frequentes: vómitos, dor abdominal, dispepsia, úlcera esofágica, esofagite, ulceração oral; colite por C. difficile; trombocitopenia; reação anafilática; ↓ carnitina; cefaleia, tonturas, vertigem; alteração da função hepática; exantema, urticária, prurido. Frequência desconhecida: choque anafilático, angioedema, reações cutâneas graves (DRESS, SJS, NET).",
+"ci": "Hipersensibilidade ao pivmecilinam, a penicilinas ou a cefalosporinas ou aos excipientes. Qualquer perturbação que agrave o trânsito esofágico. Défice grave de carnitina de causa genética (défice do transportador de carnitina, acidúria metilmalónica, acidemia propiónica).",
+"prec": "Reações cutâneas graves (DRESS, SJS, NET): informar o doente e suspender de imediato. Colite por C. difficile. Porfiria: não usar (crises agudas). Tratamentos prolongados ou repetidos: risco de depleção de carnitina (dores musculares, fadiga, confusão). Tomar com pelo menos meio copo de líquido (úlcera esofágica). Toma pouco antes do parto: falso positivo de acidemia isovalérica no rastreio neonatal.",
+"intx": "Ácido valproico/valproato e outros fármacos que libertam ácido piválico: evitar (↑ depleção de carnitina). Probenecida: ↑ níveis de mecilinam. Metotrexato: ↓ depuração. Bacteriostáticos (eritromicina, tetraciclinas): podem alterar a ação bactericida.",
+"int": [
+[
+"acido-valproico",
+"↑ risco de depleção de carnitina; evitar",
+2
+],
+[
+"metotrexato",
+"↓ depuração do metotrexato",
+2
+]
+],
+"pos": "Cistite aguda não complicada: 400 mg 3 vezes/dia, 3 dias. Pode tomar-se com alimentos.",
+"ir": "Sem ajuste (acumulação improvável à dose recomendada).",
+"ih": "Sem ajuste.",
+"ped": "Não usar em <18 anos (segurança e eficácia não estabelecidas).",
+"gr": "Mais de 1000 gravidezes sem malformações nem toxicidade fetal/neonatal; pode usar-se se clinicamente indicado. Toma pouco antes do parto: falso positivo de acidemia isovalérica no rastreio neonatal.",
+"al": "Excretado no leite, sem efeitos esperados no lactente à dose terapêutica: pode usar-se.",
+"tags": "penicilina, betalactamico",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/81499/FT_81499.html",
+"fonte": "Ficha técnica Selexid 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 81499), de 01-03-2024, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "cefoxitina",
+"dci": "Cefoxitina",
+"grupo": 1,
+"cod": "1.1.2.2",
+"marcas": "Genéricos (confirmar no Infomed)",
+"apres": "pó para solução injetável/para perfusão 1 g e 2 g (confirmar apresentações em Portugal)",
+"ind": "Adultos e adolescentes, após consulta de especialista em doenças infecciosas, quando há (suspeita de) agente sensível ou os antibacterianos habituais não são adequados: infeções urinárias complicadas, pielonefrite. Pode ser útil em infeções intra-abdominais e algumas ginecológicas. Não indicada na meningite bacteriana.",
+"ea": "Frequência desconhecida: anafilaxia; eosinofilia, leucopenia, neutropenia/agranulocitose, anemia (incl. hemolítica), trombocitopenia, falência medular; tromboflebite no local IV; náuseas, vómitos, diarreia, colite pseudomembranosa; encefalopatia (confusão, alteração da consciência, convulsões, movimentos anormais), sobretudo com sobredosagem ou IR; ↑ transaminases.",
+"ci": "Hipersensibilidade à cefoxitina, a outra cefalosporina ou aos excipientes. Antecedentes de hipersensibilidade grave (ex.: anafilaxia) a outro betalactâmico (penicilinas, monobactamos, carbapenemes).",
+"prec": "Reações de hipersensibilidade graves, por vezes fatais: suspender de imediato; precaução se hipersensibilidade ligeira/moderada a outros betalactâmicos. Colite por C. difficile (antiperistálticos contraindicados). Uso prolongado: sobreinfeção. Encefalopatia com betalactâmicos, sobretudo em sobredosagem ou IR. Ajustar à ClCr na IR. Vigiar função renal com aminoglicosídeos ou diuréticos (furosemida, ácido etacrínico). Dados clínicos de dose muito limitados: seguir as normas terapêuticas.",
+"intx": "Anticoagulantes orais: possível ↑ do INR durante antibioterapia (algumas cefalosporinas); vigiar o INR. Aminoglicosídeos e diuréticos de ansa: vigiar a função renal.",
+"int": [
+[
+"varfarina",
+"possível ↑ INR; vigiar",
+1
+],
+[
+"aminoglicosideo",
+"↑ nefrotoxicidade (vigiar função renal)",
+2
+],
+[
+"diuretico-ansa",
+"↑ nefrotoxicidade (vigiar função renal)",
+1
+]
+],
+"pos": "Adultos e adolescentes: 2 g IV 4/4 a 6/6 h (máx. 12 g/dia). IV lenta (3–5 min) ou perfusão contínua.",
+"ir": "Dose de carga 2 g; depois: ClCr 30–50: 2 g 8/8 a 12/12 h; ClCr 10–29: 2 g 12/12 a 24/24 h. <10: a FT não define a manutenção. Hemodiálise: 2 g após cada sessão (carga); a manutenção segue a tabela acima, que não tem escalão abaixo de ClCr 10. Dados muito limitados: extrema precaução.",
+"ih": "Sem recomendações específicas no RCM.",
+"ped": "<11 anos: dados insuficientes para recomendar posologia.",
+"gr": "Sem efeitos teratogénicos em animais nem malformações/toxicidade neonatal nos dados clínicos; usar só se clinicamente necessário.",
+"al": "Excretada no leite: interromper a amamentação durante o tratamento (risco de reação alérgica no lactente).",
+"tags": "cefalosporina, betalactamico",
+"vias": "IV",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/84251/FT_84251.html",
+"fonte": "Ficha técnica Cefoxitina LDP Laboratorios Torlan 1 g polvo para solución inyectable y para perfusión (AEMPS/CIMA, Espanha, nreg 84251), de 10-06-2019, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "cefditoreno",
+"dci": "Cefditoreno",
+"grupo": 1,
+"cod": "1.1.2.3",
+"marcas": "Meiact (confirmar no Infomed)",
+"apres": "comprimidos revestidos 200 mg e 400 mg (confirmar apresentações em Portugal)",
+"ind": "Faringoamigdalite aguda; sinusite maxilar aguda; exacerbação aguda de bronquite crónica; pneumonia adquirida na comunidade ligeira a moderada; infeções não complicadas da pele e tecidos moles (celulite, feridas infetadas, abcessos, foliculite, impetigo, furunculose).",
+"ea": "Muito frequentes: diarreia (>10%, mais com 400 mg). Frequentes: náuseas, dor abdominal, dispepsia, cefaleia, candidíase vaginal. Pouco frequentes: vómitos, obstipação, flatulência, candidíase oral, exantema, prurido, urticária, trombocitose, leucopenia, ↑ ALT, tonturas, insónia, sonolência. Raras: eosinofilia, neutropenia, trombocitopenia, anemia hemolítica; colite pseudomembranosa; arritmias; ↓ carnitina sérica. Desconhecida: agranulocitose, pneumonia eosinofílica/intersticial.",
+"ci": "Hipersensibilidade ao cefditoreno, a outra cefalosporina ou aos excipientes; hipersensibilidade à caseína (contém caseinato de sódio). Alergia recente e/ou reação grave à penicilina ou outro betalactâmico. Défice primário de carnitina (pró-fármaco que liberta pivalato).",
+"prec": "Precaução se hipersensibilidade prévia a penicilinas ou outros betalactâmicos. Diarreia associada a antibióticos e colite pseudomembranosa: suspender se diarreia grave ou com sangue; precaução em antecedentes de colite. IR moderada a grave: reduzir a dose (risco de convulsões). Tratamentos prolongados: risco de ↓ carnitina. Toma pouco antes do parto: falso positivo de acidemia isovalérica no rastreio neonatal.",
+"intx": "Antiácidos (Mg/Al): ↓ absorção; separar 2 h. Antagonistas H2 (famotidina IV): ↓ exposição; associação não recomendada. Probenecida: ↑ exposição (AUC +122%). Contracetivos orais (etinilestradiol): sem interação.",
+"int": [
+[
+"antiacido",
+"↓ absorção do cefditoreno; separar 2 h",
+1
+]
+],
+"pos": "Adultos e >12 anos, com as refeições.\nFaringoamigdalite aguda: 200 mg 12/12 h, 10 dias.\nSinusite maxilar aguda: 200 mg 12/12 h, 10 dias.\nExacerbação aguda de bronquite crónica: 200 mg 12/12 h, 5 dias.\nPneumonia da comunidade ligeira: 200 mg 12/12 h, 14 dias.\nPneumonia da comunidade moderada: 400 mg 12/12 h, 14 dias.\nPele e tecidos moles não complicadas: 200 mg 12/12 h, 10 dias.",
+"ir": "ClCr 30–50: máx. 200 mg 12/12 h; <30: 200 mg 1 vez/dia. IR ligeira: sem ajuste. Diálise: dose não determinada.",
+"ih": "Child-Pugh A–B: sem ajuste. Child-Pugh C: sem dados para recomendar dose.",
+"ped": "Não recomendado em <12 anos (experiência limitada).",
+"gr": "Sem efeitos nocivos em animais; dados insuficientes na grávida. Toma pouco antes do parto: falso positivo de acidemia isovalérica no rastreio neonatal.",
+"al": "Dados insuficientes sobre a passagem para o leite: não recomendado durante a amamentação.",
+"tags": "cefalosporina, betalactamico",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/65943/FT_65943.html",
+"fonte": "Ficha técnica Meiact 200 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 65943), de 17-04-2026, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "minociclina",
+"dci": "Minociclina",
+"grupo": 1,
+"cod": "1.1.6",
+"marcas": "Minocin (confirmar no Infomed)",
+"apres": "cápsulas 100 mg (confirmar apresentações em Portugal)",
+"ind": "Infeções por microrganismos sensíveis: uretrite não gonocócica não complicada; traqueobronquite aguda por Mycoplasma pneumoniae; tracoma; sífilis, actinomicose ou carbúnculo em doentes alérgicos à penicilina.",
+"ea": "Frequentes: trombocitopenia, neutropenia, eosinofilia; urticária, angioedema. Raras: anemia hemolítica; anafilaxia, púrpura, pericardite, exacerbação de lúpus, síndrome semelhante a lúpus, infiltrados pulmonares eosinofílicos, doença do soro, vasculite. Desconhecida: leucopenia, pancitopenia, agranulocitose; sobrecrescimento de microrganismos não sensíveis; colite por C. difficile; fotossensibilidade; hipertensão intracraniana; descoloração dentária (crianças).",
+"ci": "Hipersensibilidade à minociclina ou aos excipientes. Insuficiência hepática grave. Insuficiência renal grave. Gravidez e amamentação. Crianças <8 anos. Metoxiflurano (toxicidade renal fatal).",
+"prec": "Hipersensibilidade e resistência cruzadas entre tetraciclinas. Efeito antianabólico: ↑ ureia; na IR pode causar azotemia, hiperfosfatemia, acidose e acumulação (toxicidade hepática): reduzir a dose e doseamentos séricos se o tratamento continuar. Fotossensibilidade: evitar sol/UV, usar proteção solar; suspender se eritema. Colite por C. difficile (anticolinérgicos e antiperistálticos podem agravar). Idosos: iniciar com a dose mais baixa. Crianças 8–12 anos: uso justificado só sem alternativa (descoloração dentária permanente, hipoplasia do esmalte). Mulheres em idade fértil: contraceção (possível ↓ eficácia dos contracetivos orais).",
+"intx": "Antiácidos e sais de ferro: quelação, ↓ absorção (evitar). Carvão ativado e resinas: ↓ absorção. Anticoagulantes orais: ↑ tempo de protrombina, pode ser preciso ↓ dose. Betalactâmicos: possível antagonismo (evitar). Metoxiflurano: toxicidade renal fatal (contraindicado). Contracetivos orais: possível ↓ eficácia. Carbamazepina: ↓ níveis de minociclina. Antagonistas H2: ↓ biodisponibilidade. Isotretinoína: evitar antes, durante e após (hipertensão intracraniana).",
+"int": [
+[
+"antiacido",
+"↓ absorção da minociclina (quelação)",
+2
+],
+[
+"sulfato-ferroso",
+"↓ absorção de ambos (quelação)",
+2
+],
+[
+"varfarina",
+"↑ tempo de protrombina; pode ser preciso ↓ dose",
+2
+],
+[
+"isotretinoina",
+"risco de hipertensão intracraniana; evitar",
+3
+],
+[
+"carbamazepina",
+"↓ níveis de minociclina",
+1
+],
+[
+"contracetivo",
+"possível ↓ eficácia contracetiva",
+1
+]
+],
+"pos": "Dose habitual: 200 mg no 1.º dia (1 toma ou 100 mg 12/12 h), depois 100 mg 1 vez/dia; infeções graves: 100 mg 12/12 h. Manter 24–48 h após desaparecerem sintomas e febre.\nUretrite não gonocócica: 100 mg 12/12 h, 7 dias.\nCápsulas inteiras, com um copo de água.",
+"ir": "Precaução e supervisão; pode ser preciso ↓ dose diária ou alargar o intervalo; máx. 200 mg/24 h. IR grave: contraindicada.",
+"ih": "Precaução e supervisão estreita; contraindicada na IH grave.",
+"ped": "<8 anos: contraindicada. 8–12 anos: só se os outros fármacos não estiverem disponíveis, não forem eficazes ou estiverem contraindicados (descoloração dentária); 4 mg/kg no 1.º dia, depois 2 mg/kg/dia em toma única. >12 anos: como adultos.",
+"gr": "Contraindicada (afeta o desenvolvimento dentário e ósseo do feto).",
+"al": "Contraindicada (excretada no leite; efeitos nos dentes do lactente).",
+"tags": "tetraciclina",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/51179/FT_51179.html",
+"fonte": "Ficha técnica Minocin 100 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 51179), de 21-10-2025, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "espiramicina",
+"dci": "Espiramicina",
+"grupo": 1,
+"cod": "1.1.8",
+"marcas": "Rovamycine (confirmar no Infomed)",
+"apres": "comprimidos revestidos 1,5 MUI (confirmar apresentações em Portugal)",
+"ind": "Faringoamigdalite; otite; sinusite; infeções da cavidade oral; gonococias; toxoplasmose.",
+"ea": "Muito frequentes: parestesias transitórias ocasionais. Frequentes: disgeusia transitória; dor abdominal, náuseas, vómitos, diarreia, colite pseudomembranosa. Desconhecida: hemólise aguda (défice de G6PD), leucopenia, neutropenia; choque anafilático, vasculite (incl. púrpura de Henoch-Schönlein); arritmia ventricular, taquicardia ventricular, torsade de pointes; reações cutâneas graves (SJS, NET, PEGA).",
+"ci": "Hipersensibilidade à espiramicina ou aos excipientes.",
+"prec": "Prolongamento do QT: precaução se desequilíbrio eletrolítico (hipocaliemia, hipomagnesiemia), QT longo congénito, doença cardíaca, fármacos que prolongam o QT; idosos, recém-nascidos e mulheres mais sensíveis. Reações cutâneas graves (SJS, NET, PEGA): suspender. Recém-nascidos: não recomendado (QT); se usada, vigiar com ECG.",
+"intx": "Levodopa (com carbidopa): ↓ absorção da carbidopa e ↓ levodopa; vigiar e ajustar. Fármacos que prolongam o QT (antiarrítmicos IA e III, antidepressivos tricíclicos, alguns antipsicóticos e anti-infecciosos), hidroxicloroquina e cloroquina: precaução.",
+"int": [
+[
+"qt",
+"↑ risco de prolongamento do QT",
+2
+],
+[
+"levodopa",
+"↓ níveis de levodopa (↓ absorção da carbidopa)",
+1
+]
+],
+"pos": "Adultos: 4 comprimidos (6 MUI)/dia repartidos em 2–3 tomas; se necessário, até 8–10 comprimidos/dia.",
+"ir": "Sem ajuste (eliminação urinária muito pequena).",
+"ih": "Sem recomendações específicas no RCM.",
+"ped": "1–4 comprimidos/dia repartidos em 2–3 tomas. Recém-nascidos: não recomendado (risco de QT longo); se usado, monitorização com ECG.",
+"gr": "Segurança não estudada em ensaios controlados; sem efeitos no feto descritos até à data: avaliar risco/benefício.",
+"al": "Excretada no leite: não recomendada durante a amamentação.",
+"tags": "macrolido, qt",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/49735/FT_49735.html",
+"fonte": "Ficha técnica Rovamycine 1,5 millones de UI comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 49735), de 05-05-2025, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "roxitromicina",
+"dci": "Roxitromicina",
+"grupo": 1,
+"cod": "1.1.8",
+"marcas": "Genéricos (confirmar no Infomed)",
+"apres": "comprimidos revestidos 150 mg e 300 mg (confirmar apresentações em Portugal)",
+"ind": "Adultos e crianças ≥4 anos: infeções respiratórias superiores (amigdalite, faringite, rinofaringite, sinusite) e inferiores (bronquite aguda, exacerbação de bronquite crónica, pneumonias bacterianas e atípicas); infeções da pele e tecidos moles; outras por microrganismos sensíveis (ver RCM 4.1).",
+"ea": "Frequentes: náuseas, vómitos, dispepsia, diarreia; tonturas, cefaleia; exantema. Pouco frequentes: eosinofilia, urticária. Desconhecida: sobreinfeção, colite por C. difficile; agranulocitose, neutropenia, trombocitopenia; choque anafilático; alucinações, confusão; parestesias, alteração do paladar e do olfato; alteração visual; broncospasmo; diarreia hemorrágica, pancreatite; hepatite colestática; reações cutâneas graves (SJS, NET, PEGA); prolongamento do QT e arritmias.",
+"ci": "Hipersensibilidade aos macrólidos ou aos excipientes. Alcaloides vasoconstritores da cravagem do centeno (ergotamina, di-hidroergotamina). Substratos do CYP3A4 de margem estreita (astemizol, cisaprida, pimozida, terfenadina). Comprimidos de 300 mg na IH grave.",
+"prec": "Ergotismo (vasoconstrição grave, necrose) com alcaloides da cravagem: confirmar sempre que não estão a ser tomados. Reações cutâneas ampolhosas graves (SJS, NET, PEGA): suspender. IH grave: não recomendada; se necessária, vigiar provas hepáticas e reduzir a dose; precaução na IH ligeira a moderada. Prolongamento do QT: precaução com fármacos que prolongam o QT.",
+"intx": "Alcaloides da cravagem do centeno: contraindicado (ergotismo). Inibidor fraco do CYP3A4: astemizol, cisaprida, pimozida, terfenadina contraindicados/não recomendados (arritmias). Fármacos que prolongam o QT (antiarrítmicos IA e III, etc.): precaução. Ver RCM 4.5 para as restantes.",
+"int": [
+[
+"metilergometrina",
+"ergotismo (vasoconstrição grave); contraindicado",
+3
+],
+[
+"qt",
+"↑ risco de prolongamento do QT",
+2
+]
+],
+"pos": "Adultos: 300 mg/dia (150 mg 12/12 h ou 300 mg 1 vez/dia), de preferência antes das refeições. Se intolerância GI com 300 mg, passar a 150 mg 12/12 h.",
+"ir": "Sem ajuste.",
+"ih": "IH grave: reduzir para metade (150 mg 1 vez/dia); comprimidos de 300 mg contraindicados. IH ligeira a moderada: precaução.",
+"ped": "Comprimidos não adequados em <4 anos (não usar). Crianças: limitar a 5–8 mg/kg/dia, no máximo 10 dias (FT, 4.4).",
+"gr": "Sem teratogenicidade em animais; segurança fetal não estabelecida no ser humano: avaliar risco/benefício.",
+"al": "Pequenas quantidades no leite: suspender a amamentação ou o tratamento, conforme necessário.",
+"tags": "macrolido, qt",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/64803/FT_64803.html",
+"fonte": "Ficha técnica Roxitromicina Sandoz 150 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 64803), de 21-12-2021, consultada em 14-12-2026. Confirmar no RCM português."
+},
+{
+"id": "norfloxacina",
+"dci": "Norfloxacina",
+"grupo": 1,
+"cod": "1.1.10",
+"marcas": "Genéricos (confirmar no Infomed)",
+"apres": "comprimidos revestidos 400 mg (confirmar apresentações em Portugal)",
+"ind": "Adultos, bactérias aeróbias sensíveis: cistite aguda não complicada (só quando não for apropriado outro antibacteriano habitual); prostatite bacteriana; orquiepididimite e uretrite (incluindo gonocócica sensível); infeções urinárias complicadas (exceto pielonefrite complicada); cistite aguda complicada.",
+"ea": "Frequentes: cefaleia, tonturas, náuseas. Pouco/raras/muito raras: candidíase vaginal; leucopenia, neutropenia, eosinofilia, trombocitopenia, anemia hemolítica (défice de G6PD); hipersensibilidade (anafilaxia, angioedema, urticária, nefrite intersticial, vasculite); alterações do humor, insónia, depressão, ansiedade, confusão, reações psicóticas; sonolência, vertigem, convulsões, neuropatia periférica; tendinite e rotura de tendões; fotossensibilidade; reações graves, incapacitantes e possivelmente irreversíveis (musculoesqueléticas, nervosas, psiquiátricas, sensoriais); prolongamento do QT.",
+"ci": "Hipersensibilidade à norfloxacina, a outra quinolona ou aos excipientes. Tizanidina. Antecedentes de tendinite e/ou rotura de tendão com fluoroquinolonas. Gravidez, amamentação e crianças e adolescentes em crescimento.",
+"prec": "Evitar se reação grave prévia a quinolonas/fluoroquinolonas; só sem alternativa. Reações adversas graves, incapacitantes, prolongadas e possivelmente irreversíveis: suspender aos primeiros sinais. Não usar para infeção urinária se houver suspeita de infeção sistémica (baixa biodisponibilidade sistémica). Precauções de classe: tendinopatia, neuropatia, QT longo, convulsões, miastenia, disglicemia, fotossensibilidade, défice de G6PD (ver RCM 4.4).",
+"intx": "Antiácidos (Mg, Al), sucralfato, multivitamínicos, ferro, zinco, cálcio e didanosina: ↓ absorção; tomar a norfloxacina 2 h antes ou pelo menos 4 h depois destes produtos. Inibe o CYP1A2. Tizanidina: contraindicada (hipotensão e sedação). Fármacos que prolongam o QT: precaução. Nitrofurantoína: antagonismo in vitro (evitar). Probenecida: ↓ excreção urinária. Teofilina: ↑ níveis (vigiar e ajustar). Cafeína: ↓ depuração (evitar). Ciclosporina: ↑ níveis (vigiar). Varfarina: ↑ efeito anticoagulante (vigiar). Fenbufeno e outros AINE: convulsões.",
+"int": [
+[
+"tizanidina",
+"↑ tizanidina: hipotensão e sedação; contraindicado",
+3
+],
+[
+"teofilina",
+"↑ níveis de teofilina; vigiar e ajustar",
+2
+],
+[
+"ciclosporina",
+"↑ níveis de ciclosporina; vigiar",
+2
+],
+[
+"varfarina",
+"↑ efeito anticoagulante; vigiar INR",
+2
+],
+[
+"nitrofurantoina",
+"antagonismo in vitro; evitar",
+1
+],
+[
+"qt",
+"↑ risco de prolongamento do QT",
+2
+],
+[
+"antiacido",
+"↓ absorção da norfloxacina; tomar o antiácido 2 h depois",
+2
+]
+],
+"pos": "Cistite aguda não complicada (mulher): 400 mg 12/12 h, 3 dias.\nInfeção urinária: 400 mg 12/12 h, 7–10 dias.\nInfeção urinária complicada: 400 mg 12/12 h, habitualmente 2–3 semanas.\nNão partir os comprimidos; tomar com um copo de água 1 h antes ou 2 h depois das refeições ou de leite; antiácidos, ferro, zinco e sucralfato só 2 h depois (ou norfloxacina pelo menos 4 h após estes).",
+"ir": "ClCr ≤30 (por 1,73 m²): 400 mg 1 vez/dia.",
+"ih": "Sem recomendações específicas no RCM.",
+"ped": "Contraindicada em crianças e adolescentes em crescimento.",
+"gr": "Contraindicada (experiência insuficiente; possível lesão da cartilagem em animais imaturos; atravessa a placenta).",
+"al": "Contraindicada, ou suspender a amamentação.",
+"tags": "quinolona, fluoroquinolona, qt",
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/68627/FT_68627.html",
+"fonte": "Ficha técnica Norfloxacino Cinfa 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 68627), de 28-05-2025, consultada em 14-12-2026. Confirmar no RCM português."
 }
 ]

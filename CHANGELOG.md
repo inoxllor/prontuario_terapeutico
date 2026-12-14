@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Fichas novas, grupo 1, lote 1 (não validadas, FT espanhola do CIMA via bot): fenoximetilpenicilina, pivmecilinam, cefoxitina, cefditoreno, minociclina, espiramicina, roxitromicina e norfloxacina; total 492. Relatório em `docs/revisoes/2026-12-14-fichas-novas-g1-lote1.md`.
 - Colquicina revista com o RCM português (Colchicine IP 1 mg, importação paralela n.º 5903844): posologia, IR/IH, pediatria, contraindicações, precauções, reações adversas, gravidez e aleitamento alinhados com o RCM; pericardite e esquema de dose baixa mantidos e marcados «não consta do RCM português»; interações acrescentadas (`inibidor-pgp`, amiodarona, ticagrelor; azitromicina passa a grave). A ficha deixa de estar validada (mudou a fonte). Relatório e pontos para o RG em `docs/revisoes/2026-12-14-rcm-colquicina-pt.md`.
 
 - Reconciliação das fichas com a lista do PT 11.ª ed.: novo `scripts/reconciliar.mjs` (duplicações, DCI em falta por grupo, fichas fora do PT, comparação com uma lista externa) e relatório `docs/revisoes/2026-12-14-reconciliacao.md`. Duplicado `colquicina` (lote 1) retirado; fica `colchicina` (validada) com a DCI «Colquicina (colchicina)», sem outras alterações; total 484 fichas.
