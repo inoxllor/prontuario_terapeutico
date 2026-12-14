@@ -4726,10 +4726,14 @@
   "outroGrupo": [
    "acido-fusidico",
    "cetoconazol",
+   "valeriana",
+   "hipericao",
+   "acido-acetilsalicilico",
    "ginkgo-biloba",
    "ginkgo-biloba",
    "fluticasona",
    "cetotifeno",
+   "salbutamol",
    "betametasona",
    "beclometasona",
    "budesonida",
@@ -4741,8 +4745,12 @@
    "mometasona",
    "cetotifeno",
    "acido-fusidico",
+   "azitromicina",
+   "ciprofloxacina",
    "clotrimazol",
-   "azelastina"
+   "prednisolona",
+   "azelastina",
+   "naloxona"
   ],
   "idExiste": [
    "azitromicina",
@@ -4754,11 +4762,8 @@
    "valaciclovir",
    "levetiracetam",
    "lorazepam",
-   "valeriana",
    "haloperidol",
    "sertralina",
-   "hipericao",
-   "acido-acetilsalicilico",
    "tramadol",
    "digoxina",
    "amiodarona",
@@ -4776,7 +4781,6 @@
    "salbutamol",
    "pantoprazol",
    "metoclopramida",
-   "salbutamol",
    "prednisolona",
    "insulina-humana",
    "insulina-isofanica",
@@ -4786,12 +4790,9 @@
    "alopurinol",
    "cetirizina",
    "adrenalina",
-   "azitromicina",
-   "ciprofloxacina",
-   "prednisolona",
-   "carmelose",
-   "naloxona"
+   "carmelose"
   ],
+  "idOcupado": [],
   "repetida": [
    "acido-acetilsalicilico-+-paracetamol-+-acido-ascorbico",
    "clorofeniramina-+-paracetamol",

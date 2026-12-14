@@ -4,8 +4,10 @@
  * Deteta: ids repetidos, DCI repetidas (exatas e por variante de sal), DCI do PT sem ficha por grupo,
  * fichas fora da lista do PT e, opcionalmente, reconcilia uma lista externa de "fármacos em falta".
  *
- * Uso: node scripts/reconciliar.mjs [--externa docs/revisoes/farmacos_missing_completos_grupos_1_18.json] [--json saida.json]
+ * Uso: node scripts/reconciliar.mjs [--externa lista.json] [--json saida.json] [--inventario pendentes.json [--grupo N]]
  * Escreve o relatório em Markdown no stdout. Não altera fichas.
+ * --inventario grava a lista de DCI em falta [{dci, codigo, grupo, id_sugerido}] para scripts/enriquecer_cima.py,
+ * com um id_sugerido único (não colide com fichas existentes nem com outra entrada da lista).
  * A regra de correspondência é a mesma do index.html (nd/near/covered).
  */
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -15,7 +17,13 @@ import { extrairPT, extrairBase } from "./lib/dados.mjs";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
-const opt = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : null; };
+const opt = (n) => {
+  const i = args.indexOf(n);
+  if (i < 0) return null;
+  const v = args[i + 1];
+  if (!v || v.startsWith("--")) { console.error(`${n}: falta o valor`); process.exit(2); }
+  return v;
+};
 
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const nd = (s) => norm(String(s).replace(/\(.*?\)/g, "")).replace(/\s+/g, " ").trim();
@@ -73,16 +81,18 @@ const fExt = opt("--externa");
 if (fExt) {
   const L = JSON.parse(readFileSync(resolve(raiz, fExt), "utf8"));
   const vistos = new Map();
-  ext = { total: L.length, idExiste: [], dciExiste: [], outroGrupo: [], repetidaNaLista: [], foraPT: [], nova: [] };
+  ext = { total: L.length, idExiste: [], idOcupado: [], dciExiste: [], outroGrupo: [], repetidaNaLista: [], foraPT: [], nova: [] };
   for (const e of L) {
     const k = nd(e.dci), g = String(e.grupo);
     const chave = g + "|" + k;
     if (vistos.has(chave)) { ext.repetidaNaLista.push(e); continue; }
     vistos.set(chave, e);
-    if (porId.has(e.id)) ext.idExiste.push(e);
+    const mesmoId = porId.get(e.id);
+    if (mesmoId && String(mesmoId.grupo) === g && near(k, nd(mesmoId.dci))) ext.idExiste.push(e);
     else if (ativas.some((d) => String(d.grupo) === g && near(k, nd(d.dci)))) ext.dciExiste.push(e);
     else if (ativas.some((d) => near(k, nd(d.dci)))) ext.outroGrupo.push(e);
     else if (!PTL.some((p) => p.g === g && near(p.k, k))) ext.foraPT.push(e);
+    else if (mesmoId) ext.idOcupado.push(e);
     else ext.nova.push(e);
   }
 }
@@ -105,13 +115,15 @@ out.push("", `### 1.3 Variantes de sal/forma da mesma DCI (${variantes.length})`
 for (const l of variantes) out.push(`- ${l.map(L).join(" · ")}`);
 
 out.push("", "## 2. Cobertura do PT por grupo", "");
-out.push("| Grupo | DCI no PT | Com ficha | Em falta (simples) | Em falta (associações) |", "|---|---|---|---|---|");
-let tf = 0, ta = 0;
+out.push("«Noutro grupo» = DCI simples do PT sem ficha neste grupo mas com ficha noutro (arrumação ou formulação diferente, não necessariamente uma falta).", "");
+out.push("| Grupo | DCI no PT | Com ficha | Em falta (simples) | dos quais noutro grupo | Em falta (associações) |", "|---|---|---|---|---|---|");
+let tf = 0, ta = 0, to = 0;
 for (const g of Object.keys(grupos).sort((a, b) => a - b)) {
-  const G = grupos[g]; tf += G.falta.length; ta += G.assoc.length;
-  out.push(`| ${g} | ${G.total} | ${G.cob} | ${G.falta.length} | ${G.assoc.length} |`);
+  const G = grupos[g]; const o = G.falta.filter((p) => outroGrupo(p).length).length;
+  tf += G.falta.length; ta += G.assoc.length; to += o;
+  out.push(`| ${g} | ${G.total} | ${G.cob} | ${G.falta.length} | ${o} | ${G.assoc.length} |`);
 }
-out.push(`| **Total** | ${PTL.length} | ${PTL.length - tf - ta} | ${tf} | ${ta} |`, "");
+out.push(`| **Total** | ${PTL.length} | ${PTL.length - tf - ta} | ${tf} | ${to} | ${ta} |`, "");
 out.push("### 2.1 DCI simples em falta, por grupo e subgrupo", "");
 for (const g of Object.keys(grupos).sort((a, b) => a - b)) {
   const G = grupos[g];
@@ -130,17 +142,37 @@ if (codInvalido.length) { out.push("", `### Códigos de subgrupo inexistentes no
 if (ext) {
   out.push("", `## 4. Lista externa \`${fExt}\` (${ext.total} entradas)`, "");
   out.push("| Classificação | N.º |", "|---|---|");
-  out.push(`| Id já existe no site | ${ext.idExiste.length} |`, `| DCI já coberta no mesmo grupo (id diferente) | ${ext.dciExiste.length} |`);
+  out.push(`| Id já existe no site (mesma DCI e grupo) | ${ext.idExiste.length} |`, `| Nova, mas o id já é usado por outra ficha | ${ext.idOcupado.length} |`, `| DCI já coberta no mesmo grupo (id diferente) | ${ext.dciExiste.length} |`);
   out.push(`| DCI existe noutro grupo | ${ext.outroGrupo.length} |`, `| Repetida dentro da lista | ${ext.repetidaNaLista.length} |`);
   out.push(`| Fora da lista do PT do grupo | ${ext.foraPT.length} |`, `| **Realmente nova** | **${ext.nova.length}** |`, "");
   const sec = (t, l) => { out.push(`<details><summary>${t} (${l.length})</summary>`, ""); for (const e of l) out.push(`- ${e.dci} (\`${e.id}\`, g${e.grupo} ${e.cod || ""})`); out.push("", "</details>", ""); };
   sec("DCI já coberta no mesmo grupo", ext.dciExiste);
   sec("DCI existe noutro grupo", ext.outroGrupo);
   sec("Repetida dentro da lista", ext.repetidaNaLista);
+  sec("Nova, mas o id já é usado por outra ficha", ext.idOcupado);
   sec("Fora da lista do PT do grupo", ext.foraPT);
   sec("Realmente nova", ext.nova);
 }
 process.stdout.write(out.join("\n") + "\n");
+
+const fInv = opt("--inventario");
+if (fInv) {
+  const gSel = opt("--grupo");
+  const slug = (t) => norm(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const usados = new Set(porId.keys());
+  const linhas = [];
+  for (const p of PTL) {
+    if (gSel && p.g !== String(gSel)) continue;
+    if (coberta(p)) continue;
+    let id = slug(p.n);
+    if (usados.has(id)) id = `${id}-g${p.g}`;
+    if (usados.has(id)) id = `${slug(p.n)}-${p.c.replace(/\./g, "-")}`;
+    usados.add(id);
+    linhas.push({ dci: p.n, codigo: p.c, grupo: +p.g, id_sugerido: id });
+  }
+  writeFileSync(resolve(raiz, fInv), JSON.stringify(linhas, null, 1) + "\n", "utf8");
+  console.error(`${linhas.length} DCI em falta → ${fInv}`);
+}
 
 const fJson = opt("--json");
 if (fJson) {
@@ -152,6 +184,6 @@ if (fJson) {
     variantes: variantes.map((l) => l.map((f) => f.id)),
     emFalta: Object.fromEntries(Object.entries(grupos).map(([g, G]) => [g, { simples: G.falta.map(s), associacoes: G.assoc.map(s) }])),
     foraPT: foraPT.map((f) => f.id),
-    externa: ext && { nova: ext.nova.map((e) => e.id), dciExiste: ext.dciExiste.map((e) => e.id), outroGrupo: ext.outroGrupo.map((e) => e.id), idExiste: ext.idExiste.map((e) => e.id), repetida: ext.repetidaNaLista.map((e) => e.id), foraPT: ext.foraPT.map((e) => e.id) },
+    externa: ext && { nova: ext.nova.map((e) => e.id), dciExiste: ext.dciExiste.map((e) => e.id), outroGrupo: ext.outroGrupo.map((e) => e.id), idExiste: ext.idExiste.map((e) => e.id), idOcupado: ext.idOcupado.map((e) => e.id), repetida: ext.repetidaNaLista.map((e) => e.id), foraPT: ext.foraPT.map((e) => e.id) },
   }, null, 1) + "\n");
 }
