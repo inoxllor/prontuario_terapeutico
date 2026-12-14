@@ -7,11 +7,12 @@ Gerado por `node scripts/reconciliar.mjs --externa docs/revisoes/farmacos_missin
 
 ## Leitura (escrita à mão, não gerada)
 
-- **Duplicado real corrigido neste PR:** `colchicina` (index.html, validada pelo RG) e `colquicina` (edicao/g09.json, lote 1) eram o mesmo fármaco com grafias diferentes. Fica `colchicina` com a DCI «Colquicina (colchicina)», para bater com o PT, e com as 10 interações estruturadas da ficha do lote 1; `colquicina` sai (também do atc.json). Total: 484 fichas.
+- **Duplicado real corrigido neste PR:** `colchicina` (index.html, validada pelo RG) e `colquicina` (edicao/g09.json, lote 1, não validada) eram o mesmo fármaco com grafias diferentes. Fica `colchicina`, sem alterações de conteúdo, só com a DCI «Colquicina (colchicina)» para bater com o PT; `colquicina` sai (também do atc.json). Total: 484 fichas.
+- **Para o RG decidir (não aplicado):** a ficha removida tinha (a) o limite da crise de gota «máximo 6 mg por tratamento; esperar ≥ 72 h antes de novo tratamento» (FT Colchicina Seid, nreg 78947, 4.2, segundo o CodeRabbit), que falta na posologia da ficha validada; (b) interações estruturadas com claritromicina, eritromicina, ciclosporina, verapamilo, diltiazem, azitromicina, fibrato e digoxina, que a ficha validada só tem pela etiqueta `cyp3a4-forte` e `estatina`. Confirmar no RCM português (4.2, 4.3, 4.5) antes de acrescentar.
 - **As 9 «mesma DCI» da secção 1.2 não são duplicações:** são formulações diferentes (oftálmica, tópica, vaginal, IV/oral) em grupos diferentes. Ficam.
-- **Faltas reais:** 618 DCI simples e 291 associações do PT 11.ª ed. sem ficha (secção 2). Muitas já não têm AIM (o PT é de 2012).
-- **Lista `farmacos_missing_completos_grupos_1_18.json` (935):** 46 já existem com o mesmo id, 30 com outro id no mesmo grupo, 19 noutro grupo e 40 repetidas dentro da lista. Restam 800 que são novas. Não usar diretamente: usar a secção 2 (ou o `.json` deste relatório).
-- **Secção 3 (97 fichas fora da lista do PT):** quase todas são fármacos posteriores a 2012 (DOAC, iSGLT2, GLP-1, vacinas recentes…) ou nomes diferentes do PT (ex.: «Sulfadiazina de prata» / «Sulfadiazina prata»; «Calcipotriol + betametasona» / «Betametasona + calcipotriol»). Os antídotos do grupo 17 (naloxona, flumazenilo, desferroxamina) estão no PT em 16.3: é uma diferença de arrumação, não uma falta.
+- **Faltas:** 618 DCI simples e 291 associações do PT 11.ª ed. sem ficha no grupo do PT (secção 2). Destas 618, 70 têm ficha noutro grupo (arrumação ou formulação diferente: ex. naloxona, flumazenilo e desferroxamina estão no grupo 17 e o PT põe-nas em 16.3), por isso as faltas reais de DCI simples são ~548. Muitas já não têm AIM (o PT é de 2012).
+- **Lista `farmacos_missing_completos_grupos_1_18.json` (935):** 38 já existem com o mesmo id, 30 com outro id no mesmo grupo, 27 noutro grupo e 40 repetidas dentro da lista. Restam 800 que são novas. Não usar diretamente: usar a secção 2 (ou o `.json` deste relatório).
+- **Secção 3 (fichas fora da lista do PT):** quase todas são fármacos posteriores a 2012 (DOAC, iSGLT2, GLP-1, vacinas recentes…) ou nomes diferentes do PT (ex.: «Sulfadiazina de prata» / «Sulfadiazina prata»; «Calcipotriol + betametasona» / «Betametasona + calcipotriol»).
 
 ## 1. Duplicações
 
@@ -39,28 +40,30 @@ Podem ser legítimas (ex.: formulações diferentes); confirmar caso a caso.
 
 ## 2. Cobertura do PT por grupo
 
-| Grupo | DCI no PT | Com ficha | Em falta (simples) | Em falta (associações) |
-|---|---|---|---|---|
-| 1 | 124 | 52 | 63 | 9 |
-| 2 | 199 | 75 | 94 | 30 |
-| 3 | 141 | 58 | 45 | 38 |
-| 4 | 62 | 23 | 32 | 7 |
-| 5 | 51 | 22 | 15 | 14 |
-| 6 | 127 | 25 | 53 | 49 |
-| 7 | 50 | 15 | 29 | 6 |
-| 8 | 95 | 31 | 36 | 28 |
-| 9 | 80 | 28 | 38 | 14 |
-| 10 | 25 | 10 | 13 | 2 |
-| 11 | 40 | 2 | 19 | 19 |
-| 12 | 11 | 5 | 4 | 2 |
-| 13 | 125 | 16 | 62 | 47 |
-| 14 | 24 | 3 | 13 | 8 |
-| 15 | 79 | 14 | 48 | 17 |
-| 16 | 52 | 12 | 39 | 1 |
-| 18 | 21 | 7 | 14 | 0 |
-| 19 | 1 | 1 | 0 | 0 |
-| 20 | 1 | 0 | 1 | 0 |
-| **Total** | 1308 | 399 | 618 | 291 |
+«Noutro grupo» = DCI simples do PT sem ficha neste grupo mas com ficha noutro (arrumação ou formulação diferente, não necessariamente uma falta).
+
+| Grupo | DCI no PT | Com ficha | Em falta (simples) | dos quais noutro grupo | Em falta (associações) |
+|---|---|---|---|---|---|
+| 1 | 124 | 52 | 63 | 2 | 9 |
+| 2 | 199 | 75 | 94 | 4 | 30 |
+| 3 | 141 | 58 | 45 | 1 | 38 |
+| 4 | 62 | 23 | 32 | 1 | 7 |
+| 5 | 51 | 22 | 15 | 2 | 14 |
+| 6 | 127 | 25 | 53 | 7 | 49 |
+| 7 | 50 | 15 | 29 | 6 | 6 |
+| 8 | 95 | 31 | 36 | 2 | 28 |
+| 9 | 80 | 28 | 38 | 0 | 14 |
+| 10 | 25 | 10 | 13 | 3 | 2 |
+| 11 | 40 | 2 | 19 | 3 | 19 |
+| 12 | 11 | 5 | 4 | 0 | 2 |
+| 13 | 125 | 16 | 62 | 12 | 47 |
+| 14 | 24 | 3 | 13 | 6 | 8 |
+| 15 | 79 | 14 | 48 | 15 | 17 |
+| 16 | 52 | 12 | 39 | 6 | 1 |
+| 18 | 21 | 7 | 14 | 0 | 0 |
+| 19 | 1 | 1 | 0 | 0 | 0 |
+| 20 | 1 | 0 | 1 | 0 | 0 |
+| **Total** | 1308 | 399 | 618 | 70 | 291 |
 
 ### 2.1 DCI simples em falta, por grupo e subgrupo
 
@@ -878,9 +881,10 @@ DCI com outro nome no PT, grupo diferente ou fora da 11.ª ed.
 
 | Classificação | N.º |
 |---|---|
-| Id já existe no site | 46 |
+| Id já existe no site (mesma DCI e grupo) | 38 |
+| Nova, mas o id já é usado por outra ficha | 0 |
 | DCI já coberta no mesmo grupo (id diferente) | 30 |
-| DCI existe noutro grupo | 19 |
+| DCI existe noutro grupo | 27 |
 | Repetida dentro da lista | 40 |
 | Fora da lista do PT do grupo | 0 |
 | **Realmente nova** | **800** |
@@ -920,14 +924,18 @@ DCI com outro nome no PT, grupo diferente ou fora da 11.ª ed.
 
 </details>
 
-<details><summary>DCI existe noutro grupo (19)</summary>
+<details><summary>DCI existe noutro grupo (27)</summary>
 
 - Ácido fusídico (`acido-fusidico`, g1 1.1.11)
 - Cetoconazol (`cetoconazol`, g1 1.2)
+- Valeriana (`valeriana`, g2 2.9.1)
+- Hipericão (`hipericao`, g2 2.9.3)
+- Ácido acetilsalicílico (`acido-acetilsalicilico`, g2 2.10)
 - Ginkgo biloba (`ginkgo-biloba`, g2 2.13.1)
 - Ginkgo biloba (`ginkgo-biloba`, g3 3.5.2)
 - Fluticasona (`fluticasona`, g5 5.1.3.1)
 - Cetotifeno (`cetotifeno`, g5 5.1.5)
+- Salbutamol (`salbutamol`, g7 7.2.3)
 - Betametasona (`betametasona`, g8 8.2.2)
 - Beclometasona (`beclometasona`, g10 10.2)
 - Budesonida (`budesonida`, g10 10.2)
@@ -939,8 +947,12 @@ DCI com outro nome no PT, grupo diferente ou fora da 11.ª ed.
 - Mometasona (`mometasona`, g14 14.1.2)
 - Cetotifeno (`cetotifeno`, g14 14.1.4)
 - Ácido fusídico (`acido-fusidico`, g15 15.1.1)
+- Azitromicina (`azitromicina`, g15 15.1.1)
+- Ciprofloxacina (`ciprofloxacina`, g15 15.1.1)
 - Clotrimazol (`clotrimazol`, g15 15.1.2)
+- Prednisolona (`prednisolona`, g15 15.2.1)
 - Azelastina (`azelastina`, g15 15.2.3)
+- Naloxona (`naloxona`, g16 16.3)
 
 </details>
 
@@ -986,6 +998,11 @@ DCI com outro nome no PT, grupo diferente ou fora da 11.ª ed.
 - Proglumetacina (`proglumetacina-2`, g9 9.1.10)
 - Acetato de cálcio + carbonato (`acetato-de-calcio-+-carbonato-2`, g11 11.3.2.1.2)
 - Fenilefrina (`fenilefrina-2`, g15 15.3.1)
+
+</details>
+
+<details><summary>Nova, mas o id já é usado por outra ficha (0)</summary>
+
 
 </details>
 
