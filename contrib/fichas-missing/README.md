@@ -1,31 +1,38 @@
-# Fichas em falta — contribuição automática (CIMA)
+# Fichas em falta — contribuição (CIMA + prioridades RCM)
 
-Este diretório contém fichas geradas automaticamente para as DCIs da 11.ª edição do Prontuário (dez. 2012) que ainda não tinham monografia no projeto.
+Branch gerado automaticamente para as DCIs da 11.ª edição do Prontuário (dez. 2012) ainda sem monografia.
 
-## Ficheiros
+## Estado desta branch
 
-| Ficheiro | Descrição |
-|----------|-----------|
-| `farmacos_com_ft_cima.json` | Fichas com link para Ficha Técnica na CIMA (AEMPS) — as mais úteis para começar |
-| `farmacos_completos_grupos_1_18.json` | Conjunto completo (grupos 1–18), incluindo placeholders |
-| `validacao_rcm_PRIORIDADE_ALTA.json` | Lista prioritária para validar no Infomed |
-| `validacao_rcm_prioridades_grupos_1_18.json` | Todas as DCIs com prioridade alta/média/baixa |
+Os ficheiros JSON completos (~1,5 MB no total) foram gerados na sessão de trabalho e estão disponíveis para download nos artefactos da conversa / para commit manual:
 
-## Avisos importantes
+| Ficheiro | Conteúdo |
+|----------|----------|
+| `farmacos_com_ft_cima.json` | ~173 fichas com link FT CIMA |
+| `farmacos_completos_grupos_1_18.json` | 936 fichas estruturadas (grupos 1–18) |
+| `validacao_rcm_PRIORIDADE_ALTA.json` | ~198 DCIs prioritárias para validar no Infomed |
+| `validacao_rcm_prioridades_grupos_1_18.json` | Todas as 936 com prioridade alta/média/baixa |
+| `alta_links_cima.json` | 143 DCIs prioritárias com URL da FT CIMA |
 
-- **NÃO VALIDADAS** clinicamente para uso em Portugal.
-- A fonte oficial de referência do projeto continua a ser o **RCM no Infomed (Infarmed)**.
-- A CIMA (Espanha) foi usada como apoio; o texto clínico de muitas fichas é genérico de classe ou placeholder.
-- Muitas DCIs da lista de 2012 já não têm AIM ativa em Portugal.
-- Antes de importar para `farmacos.json` ou `edicao/`, confirmar no Infomed e preencher/rever o conteúdo.
+## Avisos
 
-## Como importar (teste local)
+- **NÃO VALIDADAS** para uso clínico em Portugal.
+- Fonte oficial: **RCM no Infomed (Infarmed)**.
+- CIMA = apoio (AEMPS, Espanha).
+- Muitas DCIs de 2012 já não têm AIM em Portugal.
 
-1. No site: separador **Dados** → importar JSON
-2. Ou copiar entradas selecionadas para `farmacos.json` e fazer commit após revisão
+## Como integrar
 
-## Próximos passos sugeridos
+1. Validar no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/) as prioritárias.
+2. Preencher monografias a partir do RCM PT.
+3. Importar no site (Dados) ou copiar para `farmacos.json` / `edicao/gNN.json` só após revisão.
 
-1. Validar no Infomed as ~198 DCIs de prioridade alta
-2. Preencher monografias a partir do RCM português
-3. Integrar apenas fichas revistas em `edicao/gNN.json` ou `farmacos.json`
+## CIMA — exemplos de links já obtidos
+
+- Piperacilina — https://cima.aemps.es/cima/dochtml/ft/71287/FT_71287.html
+- Cefoxitina — https://cima.aemps.es/cima/dochtml/ft/84251/FT_84251.html
+- Amoxicilina + ácido clavulânico — https://cima.aemps.es/cima/dochtml/ft/50239/FT_50239.html
+- Doxiciclina — https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html
+- Azitromicina, Claritromicina, Ciprofloxacina, Fluconazol, Fosfomicina, Valaciclovir, Metformina, Ibuprofeno, etc.
+
+Total aproximado com FT CIMA nesta geração: **~173 fichas**.
