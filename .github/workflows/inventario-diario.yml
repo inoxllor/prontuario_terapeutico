@@ -10,6 +10,15 @@ on:
         required: false
         default: "true"
         type: boolean
+      grupo:
+        description: "Só este grupo do PT (vazio = todos)"
+        required: false
+        default: ""
+      secoes:
+        description: "Descarregar o texto das secções 4.1–4.9 da FT (para redigir fichas)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -36,22 +45,36 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements-bot.txt
 
-      - name: 1. Inventário de pendentes
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 1. Reconciliação com o PT (DCI em falta por grupo)
         run: |
           mkdir -p resultados
-          python scripts/automacao.py \
-            --catalogo edicao/ \
-            --existentes farmacos.json \
-            --saida resultados \
-            --intervalo 0.35
+          node scripts/reconciliar.mjs --json resultados/reconciliacao.json > resultados/reconciliacao.md
+          python - <<'PY'
+          import json
+          rec = json.load(open("resultados/reconciliacao.json"))
+          linhas = [{"dci": p["dci"], "codigo": p["cod"], "grupo": int(g)}
+                    for g, v in rec["emFalta"].items() for t in ("simples", "associacoes") for p in v[t]]
+          json.dump(linhas, open("resultados/inventario_pendentes.json", "w"), ensure_ascii=False, indent=1)
+          print(len(linhas), "DCI em falta")
+          PY
 
       - name: 2. Enriquecer com CIMA (fonte provisória)
         if: ${{ github.event.inputs.consultar_cima != 'false' }}
+        env:
+          GRUPO: ${{ github.event.inputs.grupo }}
+          SECOES: ${{ github.event.inputs.secoes }}
         run: |
           python scripts/enriquecer_cima.py \
             --inventario resultados/inventario_pendentes.json \
             --saida resultados/inventario_enriquecido.json \
-            --intervalo 0.35
+            --intervalo 0.35 \
+            ${GRUPO:+--grupo "$GRUPO"} \
+            $([ "$SECOES" = "true" ] && echo --secoes)
 
       - name: Usar inventário simples se CIMA foi saltado
         if: ${{ github.event.inputs.consultar_cima == 'false' }}
@@ -74,10 +97,10 @@ jobs:
         with:
           name: inventario-completo-${{ github.run_id }}
           path: |
+            resultados/reconciliacao.md
+            resultados/reconciliacao.json
             resultados/inventario_pendentes.json
             resultados/inventario_enriquecido.json
-            resultados/inventario_pendentes.csv
-            resultados/resumo.json
             resultados/fichas_pendentes/
             resultados/checklist/
           retention-days: 30

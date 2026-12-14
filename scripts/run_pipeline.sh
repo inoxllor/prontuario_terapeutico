@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pipeline local: inventário → CIMA provisória → templates → checklist
+# Pipeline local: reconciliação com o PT → CIMA provisória → templates → checklist
 # Uso (na raiz do repositório):
 #   bash scripts/run_pipeline.sh
 #   bash scripts/run_pipeline.sh --sem-cima
@@ -27,12 +27,17 @@ done
 
 mkdir -p "$SAIDA"
 
-echo "==> 1/4 Inventário de pendentes"
-python scripts/automacao.py \
-  --catalogo edicao/ \
-  --existentes farmacos.json \
-  --saida "$SAIDA" \
-  --intervalo "$INTERVALO"
+echo "==> 1/4 Reconciliação com o PT (DCI em falta por grupo)"
+node scripts/reconciliar.mjs --json "$SAIDA/reconciliacao.json" > "$SAIDA/reconciliacao.md"
+python - "$SAIDA" <<'PY'
+import json, sys
+s = sys.argv[1]
+rec = json.load(open(f"{s}/reconciliacao.json"))
+linhas = [{"dci": p["dci"], "codigo": p["cod"], "grupo": int(g)}
+          for g, v in rec["emFalta"].items() for t in ("simples", "associacoes") for p in v[t]]
+json.dump(linhas, open(f"{s}/inventario_pendentes.json", "w"), ensure_ascii=False, indent=1)
+print(len(linhas), "DCI em falta")
+PY
 
 if [[ "$COM_CIMA" -eq 1 ]]; then
   echo "==> 2/4 Enriquecer com CIMA (fonte provisória)"
