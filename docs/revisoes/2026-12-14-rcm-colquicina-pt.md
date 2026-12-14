@@ -35,3 +35,12 @@ Saem por não constarem do 4.3 português: úlcera gástrica; discrasias sanguí
 - **MINOR — outras AIM:** produto de importação paralela; confirmar se Colchicina Tolife (ou outra AIM nacional) tem RCM diferente no Infomed.
 
 Ficha **não validada** até revisão do RG.
+
+## Decisões do RG (14-12-2026)
+
+1. Crise de gota: o esquema de dose baixa (FT espanhola, «não consta do RCM português») aparece primeiro; o esquema do RCM PT a seguir, com o aviso de acumulação acima de 2 mg/dia e de letalidade a cerca de 10 mg.
+2. Antidiarreicos: não transpor; fica «Diarreia: reduzir ou interromper».
+3. CYP3A4: em `int` só inibidores da gp-P nomeados e inibidores fortes do CYP3A4; os substratos do 4.5 não entram.
+4. Gravidez: «Contraindicada (RCM 4.3)» à cabeça, seguida do resumo do 4.6.
+
+Com estas decisões a ficha fica validada pelo RG em 14-12-2026 (`validada`/`revisor`).
