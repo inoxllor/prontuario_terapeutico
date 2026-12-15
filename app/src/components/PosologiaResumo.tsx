@@ -18,7 +18,7 @@ export function PosologiaResumo({
   if (!temDadosPosologia) {
     return (
       <section
-        className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4 md:p-5 text-slate-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-100"
+        className="mt-4 rounded-xl border border-line bg-g1 p-4 md:p-5 text-ink"
         aria-label="Posologia não disponível"
         data-testid="posologia-indisponivel"
         role="note"
