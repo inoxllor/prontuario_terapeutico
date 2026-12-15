@@ -2,10 +2,11 @@
 /**
  * Métricas de conteúdo clínico — evita deriva entre UI, docs e dados.
  * Uso: node scripts/metricas.mjs
- * Não altera dados. Ligação a RCM estrangeiro (CIMA/EMA/DOI) não conta como RCM português.
+ * Não altera dados. A classificação de jurisdição é partilhada com a aplicação.
  */
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { classificarHostRcm, hostnameHttps } from "../app/src/domain/rcm-host.mjs";
 
 const edicao = "edicao";
 const files = readdirSync(edicao).filter((f) => /^g\d+\.json$/.test(f)).sort();
@@ -17,19 +18,14 @@ for (const f of files) {
   for (const x of arr) {
     total++;
     if (x.validada && x.revisor) revisaoInterna++;
-    const r = typeof x.rcm === "string" ? x.rcm : "";
-    if (!/^https:\/\//i.test(r)) {
-      semRcm++;
-      continue;
-    }
-    if (/infarmed\.pt|infomed/i.test(r)) rcmPt++;
-    else if (/ema\.europa\.eu/i.test(r)) rcmEma++;
-    else if (/cima\.aemps\.es|aemps\.es/i.test(r)) rcmEs++;
+    const host = hostnameHttps(typeof x.rcm === "string" ? x.rcm : "");
+    const jurisdicao = classificarHostRcm(host);
+    if (jurisdicao === "ausente") semRcm++;
+    else if (jurisdicao === "PT") rcmPt++;
+    else if (jurisdicao === "EMA") rcmEma++;
+    else if (jurisdicao === "ES") rcmEs++;
     else rcmOutra++;
-    try {
-      const h = new URL(r).host;
-      hosts.set(h, (hosts.get(h) || 0) + 1);
-    } catch { /* ignore */ }
+    if (host) hosts.set(host, (hosts.get(host) || 0) + 1);
   }
 }
 
@@ -44,7 +40,8 @@ const out = {
   },
   notas: [
     "«revisaoInterna» = campos validada+revisor; NÃO é validação contra o RCM português.",
-    "Só portuguesInfomed conta como ligação ao RCM português.",
+    "Só hosts HTTPS do domínio infarmed.pt contam como ligação ao RCM português.",
+    "A classificação de hosts é partilhada com app/src/domain/rcm.ts.",
     "O total publicado na app pode incluir grupos suplementares além de edicao/ (ver tests/total-fichas.mjs).",
   ],
 };
