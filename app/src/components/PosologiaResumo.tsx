@@ -13,6 +13,29 @@ export function PosologiaResumo({
   ficha: FichaV1;
   estado: FuncaoRenal;
 }) {
+  const temDadosPosologia = [ficha.pos, ficha.ir, ficha.ih, ficha.ped].some((valor) => Boolean(valor?.trim()));
+
+  if (!temDadosPosologia) {
+    return (
+      <section
+        className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4 md:p-5 text-slate-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-100"
+        aria-label="Posologia não disponível"
+        data-testid="posologia-indisponivel"
+        role="note"
+      >
+        <h4 className="font-bold text-base">Posologia não disponível nesta ficha</h4>
+        <p className="mt-1 text-sm leading-relaxed">
+          Não existem dados de posologia registados para adultos, insuficiência renal, insuficiência hepática ou pediatria.
+          Não é possível indicar uma dose com base nesta ficha.
+        </p>
+        <p className="mt-2 text-sm font-medium">
+          Consulte o RCM em vigor e os protocolos locais antes de prescrever.
+          {ficha.rcm && <> <a href={ficha.rcm} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Abrir RCM ↗</a></>}
+        </p>
+      </section>
+    );
+  }
+
   return (
     <section
       className="mt-4 rounded-xl border border-line bg-bg p-3 md:p-5 shadow-sm"
