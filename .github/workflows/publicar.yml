@@ -1,6 +1,6 @@
 name: Publicar no GitHub Pages
 
-# Publica a v1 (raiz) e a v2 (/v2/) depois de os testes passarem.
+# Compila e publica só depois de validação, testes unitários, E2E e auditoria.
 # Requer: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 on:
   push:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   compilar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,14 +27,30 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run validar
-      - run: npm test
+      - name: Validar estrutura das fichas
+        run: npm run validar
+      - name: Testes unitários (Vitest)
+        run: npm test
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Testes de interface (Playwright)
+        run: npm run test:e2e
+        env:
+          CI: "true"
+      - name: Auditoria de dependências
+        run: npm audit --audit-level=high
       - run: npm run build
       - run: node scripts/montar-site.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report-publicar
+          path: playwright-report/
+          retention-days: 7
 
   publicar:
     needs: compilar
