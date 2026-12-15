@@ -100,6 +100,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
     </>
   );
   const sub = (codigo && c.subs[codigo]) || d.sub;
+  const temDadosPosologia = [d.pos, d.ir, d.ih, d.ped].some((valor) => Boolean(valor?.trim()));
   const acao = "min-h-11 rounded-lg border border-line px-3 text-sm flex items-center no-underline text-ink";
 
   return (
@@ -142,10 +143,10 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 pt-card p-3 md:px-6 md:py-5">
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
         <PosologiaResumo ficha={d} estado={renal} />
-        <details id="posologia-completa" className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
+        {temDadosPosologia && <details id="posologia-completa" className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
           <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
-        </details>
+        </details>}
       </section>
       <div className="grid gap-4 mt-4 md:grid-cols-[65fr_35fr]">
         <div className="flex flex-col gap-4 min-w-0">
