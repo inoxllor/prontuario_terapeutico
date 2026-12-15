@@ -19,6 +19,28 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Verificar sintaxe do gerador
+        run: node --check scripts/enriquecer-monografia.mjs
+      - name: Smoke test do gerador e dos nomes alternativos
+        run: |
+          node scripts/enriquecer-monografia.mjs --dci "Amoxicilina" --nome-internacional "Amoxicillin" --sinonimo-api "Amoxycillin" --atc "J01CA04" --grupo 1 --out "$RUNNER_TEMP/amoxicilina.rascunho.json"
+          node --input-type=module -e '
+            import assert from "node:assert/strict";
+            import { readFileSync } from "node:fs";
+            const ficha = JSON.parse(readFileSync(process.env.RUNNER_TEMP + "/amoxicilina.rascunho.json", "utf8"));
+            const fontes = JSON.parse(readFileSync(process.env.RUNNER_TEMP + "/amoxicilina.rascunho.sources.json", "utf8"));
+            assert.equal(ficha.dci, "Amoxicilina");
+            assert.equal(ficha.id, "amoxicilina");
+            assert.equal(ficha.grupo, 1);
+            assert.equal(ficha.validada, undefined);
+            assert.deepEqual(fontes.input.termosPesquisaApi, ["Amoxicilina", "Amoxicillin", "Amoxycillin"]);
+            assert.equal(fontes.input.identityRule.includes("DCI portuguesa"), true);
+            assert.equal(fontes.safety.clinicalApproval, false);
+            assert.equal(fontes.safety.clinicalTextAutoImported, false);
+            assert.ok(Array.isArray(fontes.rxnav.attempts));
+            assert.ok(Array.isArray(fontes.openfda.attempts));
+            console.log("Smoke test estrutural concluído; resultados externos registados no sidecar.");
+          '
       - name: Validar estrutura das fichas
         run: npm run validar
       - name: Verificação TypeScript
