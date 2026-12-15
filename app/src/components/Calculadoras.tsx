@@ -23,8 +23,8 @@ const LISTA = [
 function Cartao({ escala, titulo, children }: { escala?: Escala; titulo: string; children: ReactNode }) {
   const id = escala?.id ?? "renal";
   return (
-    <section id={`calc-${id}`} aria-labelledby={`t-${id}`} className="rounded-xl border border-line p-4 scroll-mt-4" data-testid={`calc-${id}`}>
-      <h3 id={`t-${id}`} className="text-lg font-semibold mb-3">{titulo}</h3>
+    <section id={`calc-${id}`} aria-labelledby={`t-${id}`} className="pt-card p-4 md:p-5 scroll-mt-4" data-testid={`calc-${id}`}>
+      <h3 id={`t-${id}`} className="text-lg font-semibold tracking-tight mb-4">{titulo}</h3>
       {children}
       {escala && (
         <details className="mt-3 text-sm">
@@ -45,7 +45,7 @@ function Numero({ label, valor, mudar, nome }: { label: string; valor: string; m
   return <label className="text-sm">{label}<input className={campo} inputMode="decimal" name={nome} value={valor} onChange={(e) => mudar(e.target.value)} /></label>;
 }
 function Resultado({ children, vazio }: { children: ReactNode; vazio?: boolean }) {
-  return <div className="mt-3 rounded-lg bg-soft p-3" aria-live="polite" data-testid="resultado">{vazio ? <p className="text-mut text-sm">Preencha os campos obrigatórios.</p> : children}</div>;
+  return <div className="pt-card-muted mt-4 p-3 md:p-4" aria-live="polite" data-testid="resultado">{vazio ? <p className="text-mut text-sm">Preencha os campos obrigatórios.</p> : children}</div>;
 }
 const Criterios = ({ itens }: { itens: string[] }) => itens.length ? <ul className="text-sm mt-1 list-disc pl-5">{itens.map((c) => <li key={c}>{c}</li>)}</ul> : null;
 
