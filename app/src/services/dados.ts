@@ -16,7 +16,8 @@ export interface ResultadoCarga {
   falhas: string[];
   /** data ISO mais antiga entre as cópias locais usadas (estado "cache") */
   copiaDe: string | null;
-  /** data ISO em que os dados foram obtidos do servidor (estado "rede") */
+  /** Momento ISO em que esta sessão consultou o servidor (estado "rede").
+   *  Não é a data de revisão/publicação do conteúdo clínico — essa está em classificacao.revisaoBase. */
   obtidoEm: string | null;
   /** códigos ATC (atc.json); null se o ficheiro não carregou — a ficha mostra "não disponível" */
   atc: DadosAtc | null;
@@ -116,5 +117,6 @@ export async function carregarDados(): Promise<ResultadoCarga> {
   const deCache = pacotes.filter((p) => !p.falha && p.origem === "cache");
   const estado: EstadoDados = falhas.length ? "incompleto" : deCache.length ? "cache" : "rede";
   const copiaDe = deCache.map((p) => p.obtido).filter((d): d is string => !!d).sort()[0] ?? null;
+  // obtidoEm = hora da consulta HTTP nesta sessão; não confundir com revisão do conteúdo
   return { fichas: [...porId.values()], classificacao, estado, falhas, copiaDe, obtidoEm: estado === "rede" ? new Date().toISOString() : null, atc };
 }

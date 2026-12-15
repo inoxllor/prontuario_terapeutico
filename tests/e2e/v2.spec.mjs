@@ -12,9 +12,22 @@ async function abrir(page, { renal, rota = "" } = {}) {
   await expect(page.getByRole("status")).toContainText(`${TOTAL_FICHAS} fármacos`);
   return erros;
 }
-// Todas as fichas da base já têm vias validadas: o caso deduzido usa uma ficha editada pelo utilizador sem o campo vias.
-const FICHA_SEM_VIAS = { "metoclopramida": { dci: "Metoclopramida", grupo: 6, apres: "Comprimidos 10 mg", pos: "Adultos: 10 mg PO até 3 vezes/dia.", intx: "Sem interações clinicamente relevantes descritas.", int: [] } };
-const semVias = (page) => page.addInitScript((v) => localStorage.setItem("prontuario-local", JSON.stringify(v)), FICHA_SEM_VIAS);
+// Substitui localmente a ficha de metoclopramida para testar vias deduzidas
+// sem alterar os dados publicados. A chave partilhada pela v1/v2 é prontuario-local.
+async function semVias(page, pos = "") {
+  await page.addInitScript((textoPos) => {
+    const f = {
+      id: "metoclopramida",
+      dci: "Metoclopramida",
+      grupo: 6,
+      int: [],
+      ...(textoPos ? { pos: textoPos } : {}),
+    };
+    const locais = JSON.parse(localStorage.getItem("prontuario-local") || "{}");
+    locais[f.id] = f;
+    localStorage.setItem("prontuario-local", JSON.stringify(locais));
+  }, pos);
+}
 const abrirPosologia = async (page, id) => {
   await page.goto(`./#/ficha/${id}`);
   await page.getByTestId("posologia-completa").locator("summary").click();
@@ -91,7 +104,7 @@ test("v2: ficha do grupo 22 (psicadélicos) mostra o aviso sem AIM e não aparec
 });
 
 test("v2: posologia indica as vias de administração", async ({ page }) => {
-  await semVias(page);
+  await semVias(page, "10 mg PO; IV; IM");
   await abrir(page);
   await abrirPosologia(page, "metoclopramida");
   await expect(page.getByTestId("vias")).toContainText("PO");
@@ -151,7 +164,7 @@ test("v2: cartão renal sem escalão correspondente não mostra a dose de outro 
 test("v2: cartões da posologia sem texto na ficha mostram o aviso obrigatório", async ({ page }) => {
   await semVias(page);
   await abrir(page, { rota: "#/ficha/metoclopramida" });
-  await expect(page.getByTestId("cartao-adultos")).toContainText("10 mg PO até 3 vezes/dia.");
+  await expect(page.getByTestId("cartao-adultos").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
   await expect(page.getByTestId("cartao-ir").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
 });
 
@@ -399,8 +412,10 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
   const erros = await abrir(page);
   const aviso = page.getByTestId("aviso-clinico");
   await expect(aviso).toBeVisible();
-  await expect(aviso).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas validadas pelo revisor`));
-  await expect(page.locator('a[data-id] [data-estado="validada"]').first()).toBeVisible();
+  await expect(page.getByTestId("aviso-rcm")).toContainText("Nenhuma ficha está validada contra o RCM português em vigor.");
+  await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas têm revisão interna`));
+  await expect(page.locator('a[data-id] [data-estado="revisao-interna"]').first()).toBeVisible();
+  await expect(page.locator('a[data-id] [data-estado="nao-validada"]').first()).toBeVisible();
   await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_FICHAS);
   if (isMobile) {
     const barra = page.getByTestId("nav-inferior");

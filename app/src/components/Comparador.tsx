@@ -26,7 +26,12 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
     const n = norm(campo?.value ?? texto).trim();
     if (!n) return;
     const f = fichas.find((d) => norm(d.dci) === n) ?? fichas.find((d) => norm(d.dci).startsWith(n));
-    if (f && !sel.some((s) => s.id === f.id)) ir([...sel.map((s) => s.id), f.id]);
+    // O hash é atualizado sincronamente, antes do próximo render do React. Ler a seleção
+    // diretamente do endereço evita perder um item quando se submetem várias adições seguidas.
+    const query = location.hash.includes("?") ? location.hash.slice(location.hash.indexOf("?") + 1) : "";
+    const idsAtuais = new URLSearchParams(query).get("ids") ?? ids;
+    const selecionados = lerSelecao(idsAtuais, (id) => porId.has(id));
+    if (f && !selecionados.includes(f.id)) ir([...selecionados, f.id]);
     setTexto("");
   };
   const atcDe = (f: FichaApp) => (f.origem === "novo" ? [] : atc?.fichas[f.id]?.codigos ?? []);
