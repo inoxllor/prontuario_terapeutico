@@ -414,7 +414,8 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
   await expect(aviso).toBeVisible();
   await expect(page.getByTestId("aviso-rcm")).toContainText("Nenhuma ficha está validada contra o RCM português em vigor.");
   await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas têm revisão interna`));
-  await expect(page.locator('a[data-id] [data-estado="validada"]').first()).toBeVisible();
+  await expect(page.locator('a[data-id] [data-estado="revisao-interna"]').first()).toBeVisible();
+  await expect(page.locator('a[data-id] [data-estado="nao-validada"]').first()).toBeVisible();
   await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_FICHAS);
   if (isMobile) {
     const barra = page.getByTestId("nav-inferior");
