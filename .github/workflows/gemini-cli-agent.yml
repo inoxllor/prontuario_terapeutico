@@ -1,0 +1,128 @@
+name: Gemini CLI Code Agent
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+# Garante que não correm duas execuções em simultâneo na mesma Issue ou PR
+concurrency:
+  group: gemini-agent-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  gemini-agent:
+    # Blindagem contra loops com CodeRabbit e outros bots
+    if: |
+      github.event.comment.user.type != 'Bot' &&
+      !endsWith(github.event.comment.user.login, '[bot]') &&
+      startsWith(github.event.comment.body, '@gemini') &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Configure Git user
+        run: |
+          git config user.name "gemini-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Prepare target branch (Issue vs Pull Request)
+        id: branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IS_PR: ${{ github.event.issue.pull_request != null }}
+        run: |
+          if [ "$IS_PR" = "true" ]; then
+            PR_BRANCH=$(gh pr view ${{ github.event.issue.number }} --json headRefName -q .headRefName)
+            git fetch origin "$PR_BRANCH"
+            git checkout "$PR_BRANCH"
+            echo "name=$PR_BRANCH" >> $GITHUB_OUTPUT
+            echo "is_pr=true" >> $GITHUB_OUTPUT
+          else
+            NEW_BRANCH="gemini/issue-${{ github.event.issue.number }}-${{ github.run_id }}"
+            git checkout -b "$NEW_BRANCH"
+            echo "name=$NEW_BRANCH" >> $GITHUB_OUTPUT
+            echo "is_pr=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Run Gemini CLI
+        uses: google-github-actions/run-gemini-cli@v0
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        with:
+          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
+          prompt: |
+            És um engenheiro de software sénior a trabalhar neste repositório.
+            Contexto (#${{ github.event.issue.number }}): ${{ github.event.issue.title }}
+            Instrução do utilizador: ${{ github.event.comment.body }}
+
+            Regras de execução obrigatórias:
+            1. Lê os ficheiros relevantes do projeto (e o ficheiro GEMINI.md na raiz, se existir) antes de fazer alterações.
+            2. Aplica as alterações de código necessárias mantendo a tipagem estrita e os padrões existentes no projeto.
+            3. Executa os testes automatizados (ex: `npm test -- --run` ou `npx vitest run`) e corrige qualquer falha introduzida.
+            4. Executa o build (`npm run build`) e garante que termina com código de saída 0.
+            5. Não deixes ficheiros temporários por limpar. No final, apresenta um resumo conciso das alterações efetuadas.
+
+      - name: Verify tests and build before commit
+        id: verify
+        run: |
+          echo "A executar testes e build de validação..."
+          (npm test -- --run 2>/dev/null || npm test) > validation.log 2>&1
+          npm run build >> validation.log 2>&1
+
+      - name: Report validation failure if tests or build fail
+        if: failure() && steps.verify.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ERROR_TAIL=$(tail -n 40 validation.log)
+          gh issue comment ${{ github.event.issue.number }} --body "❌ **O Gemini concluiu as edições, mas a validação de testes ou build falhou.** Nenhum commit foi efetuado.
+
+          \`\`\`text
+          ${ERROR_TAIL}
+          \`\`\`"
+
+      - name: Commit, Push and Open/Update PR
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH_NAME: ${{ steps.branch.outputs.name }}
+          IS_PR: ${{ steps.branch.outputs.is_pr }}
+        run: |
+          rm -f validation.log
+          if [[ -n $(git status --porcelain) ]]; then
+            git add -A
+            git commit -m "feat(gemini): alterações para #${{ github.event.issue.number }}"
+            git push origin "$BRANCH_NAME"
+
+            if [ "$IS_PR" = "false" ]; then
+              gh pr create \
+                --title "Gemini: ${{ github.event.issue.title }}" \
+                --body "Alterações geradas automaticamente em resposta à issue #${{ github.event.issue.number }}. Testes e build validados com sucesso." \
+                --base ${{ github.event.repository.default_branch }} \
+                --head "$BRANCH_NAME"
+            else
+              gh issue comment ${{ github.event.issue.number }} --body "✅ Alterações aplicadas e validadas (testes + build) na branch \`$BRANCH_NAME\`."
+            fi
+          else
+            gh issue comment ${{ github.event.issue.number }} --body "ℹ️ O Gemini analisou o pedido, mas não houve alterações nos ficheiros do repositório."
+          fi
