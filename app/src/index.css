@@ -85,3 +85,73 @@ textarea { line-height: 1.55; }
   header nav, [data-testid="nav-inferior"], a[href="#conteudo"] { display: none !important; }
   [data-testid="aviso-clinico"] { background: none !important; }
 }
+
+
+/* --------------------------------------------------------------------------
+   Sistema de design global — fundações partilhadas por todas as áreas.
+   Os temas existentes continuam a ser a única fonte de cor.
+   -------------------------------------------------------------------------- */
+:root {
+  --pt-radius-sm: 0.5rem;
+  --pt-radius-md: 0.75rem;
+  --pt-radius-lg: 1rem;
+  --pt-shadow-card: 0 1px 2px rgb(15 23 42 / 0.05), 0 8px 24px rgb(15 23 42 / 0.04);
+  --pt-shadow-focus: 0 0 0 3px color-mix(in srgb, var(--acc) 28%, transparent);
+  --pt-content-width: 1400px;
+  --pt-space-section: clamp(1rem, 2.5vw, 1.5rem);
+}
+@theme inline {
+  --radius-pt-sm: var(--pt-radius-sm);
+  --radius-pt-md: var(--pt-radius-md);
+  --radius-pt-lg: var(--pt-radius-lg);
+}
+html { scroll-padding-top: 1.5rem; }
+body { min-width: 320px; }
+#conteudo { width: 100%; }
+#conteudo :is(h1, h2, h3, h4) {
+  color: var(--ink);
+  text-wrap: balance;
+  letter-spacing: -0.02em;
+}
+#conteudo :is(p, li) { text-wrap: pretty; }
+#conteudo a:not([class*="text-"]) { text-underline-offset: 0.18em; }
+#conteudo :is(button, [role="button"], summary) { -webkit-tap-highlight-color: transparent; }
+#conteudo :is(button, [role="button"]) { transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease; }
+#conteudo :is(button, [role="button"]):active { transform: translateY(1px); }
+#conteudo :is(input, select, textarea) {
+  max-width: 100%;
+  border-color: var(--line);
+  background-color: var(--bg);
+  color: var(--ink);
+}
+#conteudo :is(input, select, textarea)::placeholder { color: var(--mut); opacity: 0.85; }
+#conteudo :is(input, select, textarea):disabled { cursor: not-allowed; opacity: 0.65; }
+#conteudo table { border-color: var(--line); }
+#conteudo th { color: var(--ink); font-weight: 650; }
+#conteudo td, #conteudo th { border-color: var(--line); }
+#conteudo details > summary { border-radius: var(--pt-radius-md); }
+#conteudo details[open] > summary { color: var(--acc); }
+#conteudo :is(.rounded-lg, .rounded-xl, .rounded-2xl) { scroll-margin-block: 1rem; }
+@layer components {
+  .pt-page-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .75rem; margin-bottom: 1.25rem; }
+  .pt-page-heading > :first-child { min-width: 0; }
+  .pt-eyebrow { color: var(--mut); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .pt-card { border: 1px solid var(--line); border-radius: var(--pt-radius-lg); background: var(--bg); box-shadow: var(--pt-shadow-card); }
+  .pt-card-muted { border: 1px solid var(--line); border-radius: var(--pt-radius-md); background: var(--soft); }
+  .pt-section-heading { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; }
+  .pt-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
+  .pt-muted { color: var(--mut); }
+  .pt-focus-ring:focus-visible { outline: none; box-shadow: var(--pt-shadow-focus); }
+}
+@media (min-width: 768px) {
+  #conteudo { padding-top: 1.5rem; }
+}
+@media (max-width: 640px) {
+  #conteudo { overflow-wrap: anywhere; }
+  #conteudo :is(table) { display: block; max-width: 100%; overflow-x: auto; }
+  #conteudo :is(button, [role="button"]) { min-height: 2.75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #conteudo :is(button, [role="button"]) { transition: none; }
+  #conteudo :is(button, [role="button"]):active { transform: none; }
+}
