@@ -74,9 +74,9 @@ function Painel({
 }) {
   const estilos = {
     normal: "border-line bg-bg",
-    alerta: "border-amber-300 bg-g1/70",
-    via: "border-violet-200 bg-g3/70",
-    resumo: "border-emerald-300 bg-emerald-50 dark:bg-emerald-950/30",
+    alerta: "border-line bg-g1",
+    via: "border-line bg-g3",
+    resumo: "border-line bg-g3",
   };
   return (
     <section className={`rounded-xl border p-4 ${estilos[tom]}`} data-testid={teste}>
