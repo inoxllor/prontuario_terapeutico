@@ -11,10 +11,12 @@ import { dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const USAGE = `Uso:
-  node scripts/enriquecer-monografia.mjs --dci "substância" --atc "N02BE01" --grupo 2 [--sub "Subgrupo"] [--cod "2.3.1"] [--out "rascunho.json"]
+  node scripts/enriquecer-monografia.mjs --dci "substância PT" --atc "N02BE01" --grupo 2 [--nome-internacional "international name"] [--sinonimo-api "synonym"] [--sub "Subgrupo"] [--cod "2.3.1"] [--out "rascunho.json"]
 
 Opções:
-  --dci       DCI fornecida (obrigatória)
+  --dci       DCI portuguesa; identificador da ficha (obrigatória)
+  --nome-internacional  Nome internacional para pesquisa em APIs (opcional)
+  --sinonimo-api        Sinónimo adicional para pesquisa; pode repetir-se
   --atc       Código ATC a investigar (obrigatório; não é assumido como validado)
   --grupo     Grupo português 1..22 (obrigatório; não inferido do ATC)
   --sub       Designação do subgrupo português (opcional)
@@ -32,7 +34,10 @@ function parseArgs(argv) {
     if (key === "--help") return { help: true };
     if (!key.startsWith("--") || !argv[i + 1] || argv[i + 1].startsWith("--"))
       throw new Error(`Argumento inválido ou sem valor: ${key}`);
-    out[key.slice(2)] = argv[++i];
+    const name = key.slice(2);
+    const value = argv[++i];
+    if (name === "sinonimo-api") (out[name] ??= []).push(value);
+    else out[name] = value;
   }
   return out;
 }
@@ -106,21 +111,43 @@ async function main() {
   if (args.cod && !/^\d+(?:\.\d+){1,5}$/.test(args.cod))
     throw new Error("--cod deve ter formato numérico hierárquico, por exemplo 3.4.2.1.");
 
-  const encoded = encodeURIComponent(dci);
+  // A DCI portuguesa é sempre a identidade local da ficha. Os nomes abaixo
+  // são exclusivamente chaves de pesquisa nas bases externas.
+  const apiNames = [...new Set([
+    dci,
+    text(args["nome-internacional"]).trim(),
+    ...(args["sinonimo-api"] ?? []).flatMap(value => value.split(";").map(x => x.trim())),
+  ].filter(Boolean))];
   const cimaUrl = query("https://cima.aemps.es/cima/rest/medicamentos", { atc });
-  const rxUrl = query("https://rxnav.nlm.nih.gov/REST/drugs.json", { name: dci });
-  const fdaUrl = query("https://api.fda.gov/drug/label.json", {
-    search: `openfda.generic_name:"${dci.replace(/["\\]/g, "")}"`,
-    limit: "5",
-  });
 
-  const [cima, rxnav, openfda] = await Promise.all([
+  const [cima, rxnavAttempts, openfdaAttempts] = await Promise.all([
     getJson(cimaUrl, "CIMA"),
-    getJson(rxUrl, "RxNav"),
-    getJson(fdaUrl, "openFDA"),
+    Promise.all(apiNames.map(async name => {
+      const url = query("https://rxnav.nlm.nih.gov/REST/drugs.json", { name });
+      const result = await getJson(url, "RxNav");
+      return { searchName: name, ...result, candidates: result.status === "ok" ? pickRxCuis(result.data) : [] };
+    })),
+    Promise.all(apiNames.map(async name => {
+      const safeName = name.replace(/["\\\\]/g, "");
+      const url = query("https://api.fda.gov/drug/label.json", {
+        search: `openfda.generic_name:"${safeName}"`, limit: "5",
+      });
+      const result = await getJson(url, "openFDA");
+      return { searchName: name, ...result, labels: result.status === "ok" ? pickOpenFda(result.data) : [] };
+    })),
   ]);
 
-  const rxcuis = rxnav.status === "ok" ? pickRxCuis(rxnav.data) : [];
+  const rxcuis = [...new Map(rxnavAttempts.flatMap(x => x.candidates).map(x => [x.rxcui, x])).values()];
+  const rxnav = {
+    status: rxcuis.length ? "matches_found" : "no_matches_or_unavailable",
+    searchNames: apiNames, attempts: rxnavAttempts, candidates: rxcuis,
+  };
+  const openfda = {
+    status: openfdaAttempts.some(x => x.labels.length) ? "matches_found" : "no_matches_or_unavailable",
+    searchNames: apiNames, attempts: openfdaAttempts,
+    labels: openfdaAttempts.flatMap(x => x.labels.map(label => ({ searchName: x.searchName, ...label }))),
+  };
+
   const rxclass = [];
   for (const item of rxcuis.slice(0, 5)) {
     const result = await getJson(
@@ -163,7 +190,7 @@ async function main() {
 
   const sources = {
     generatedAt: now,
-    input: { dci, atc, grupo, sub: ficha.sub, cod: ficha.cod ?? null },
+    input: {\n      dci, atc, grupo, sub: ficha.sub, cod: ficha.cod ?? null,\n      nomeInternacional: text(args["nome-internacional"]).trim() || null,\n      sinonimosApi: args["sinonimo-api"] ?? [],\n      termosPesquisaApi: apiNames,\n      identityRule: "dci é a DCI portuguesa e mantém-se como identificador da ficha; nomes alternativos servem apenas para pesquisa externa.",\n    },
     safety: {
       clinicalTextAutoImported: false,
       translationPerformed: false,
@@ -191,7 +218,7 @@ async function main() {
   console.log(`Rascunho estrutural: ${output}`);
   console.log(`Proveniência:       ${sidecar}`);
   console.log("Estado: não validado clinicamente; não importar sem revisão.");
-  console.log(`APIs: CIMA=${cima.status}; RxNav=${rxnav.status}; openFDA=${openfda.status}`);
+  console.log(`APIs: CIMA=${cima.status}; RxNav=${rxnav.status}; openFDA=${openfda.status}`);\n  console.log(`Termos de pesquisa externos: ${apiNames.join(" | ")}`);
 }
 
 main().catch(error => { console.error(error.message); process.exitCode = 1; });
