@@ -199,7 +199,7 @@ async function main() {
     },
     cima: { ...cima, matches: cima.status === "ok" ? pickCima(cima.data) : [] },
     rxnav: { ...rxnav, candidates: rxcuis, atcClasses: rxclass },
-    openfda: { ...openfda, labels: openfda.status === "ok" ? pickOpenFda(openfda.data) : [] },
+    openfda,
     reviewChecklist: [
       "Confirmar DCI e código ATC no índice ATC/DDD da OMS e classificação portuguesa.",
       "Confirmar AIM, marcas, apresentações e RCM em vigor no Infomed/EMA.",
