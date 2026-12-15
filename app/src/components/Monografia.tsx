@@ -46,7 +46,7 @@ const td = "px-2 py-2 border-b border-line align-top";
 /** Secção recolhível da monografia; as principais abrem já expandidas. */
 function Secao({ id, titulo, icone, tom = "bg-bg", fechada, children }: { id: string; titulo: string; icone?: string; tom?: string; fechada?: boolean; children: ReactNode }) {
   return (
-    <details open={!fechada} className={`group rounded-xl border border-line ${tom} shadow-sm`} data-secao={id}>
+    <details id={`sec-${id}`} open={!fechada} className={`group scroll-mt-24 rounded-xl border border-line ${tom} shadow-sm`} data-secao={id}>
       <summary className="cursor-pointer min-h-12 flex items-center justify-between gap-2 px-4 list-none [&::-webkit-details-marker]:hidden">
         <h3 className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</h3>
         <span aria-hidden="true" className="text-mut transition-transform group-open:rotate-90">▸</span>
@@ -131,7 +131,14 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-0.5" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
       {/* Posologia primeiro e sempre visível: tabela indicação/dose e cartões renal, hepático, gravidez e pediatria. */}
-      <section aria-labelledby={`${base}-pos`} data-testid="posologia" className="mt-4 rounded-xl border border-line bg-bg p-3 md:px-6 md:py-5 shadow-sm">
+      <nav aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
+        <ul className="flex w-max gap-2 text-sm">
+          {[["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]].map(([id, label]) => (
+            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className="inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2">{label}</a></li>
+          ))}
+        </ul>
+      </nav>
+      <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 rounded-xl border border-line bg-bg p-3 md:px-6 md:py-5 shadow-sm">
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
         <ResumoPosologia ficha={d} estado={renal} />
         <details className="mt-4 rounded-xl border border-line" data-testid="posologia-completa">
