@@ -38,9 +38,9 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
   const celula = (v: string | null) => v ? <span className="whitespace-pre-line">{v}</span> : <span className="text-mut italic" data-vazio="true">{NAO_DISPONIVEL}</span>;
 
   return (
-    <section aria-labelledby="t-comparar">
-      <h2 id="t-comparar" className="text-2xl font-semibold mb-3">Comparar medicamentos</h2>
-      <form onSubmit={juntar} className="flex gap-2 flex-wrap">
+    <section aria-labelledby="t-comparar" className="min-w-0">
+      <div className="pt-page-heading"><div><p className="pt-eyebrow">Análise lado a lado</p><h2 id="t-comparar" className="text-2xl font-semibold">Comparar medicamentos</h2></div></div>
+      <form onSubmit={juntar} className="pt-card p-3 flex gap-2 flex-wrap">
         <label className="sr-only" htmlFor="cmp-in">Fármaco a comparar</label>
         <input id="cmp-in" list="cmp-dl" value={texto} onChange={(e) => setTexto(e.target.value)} disabled={sel.length >= MAX_COMPARAR}
           placeholder={sel.length >= MAX_COMPARAR ? `Máximo de ${MAX_COMPARAR} fármacos` : "Escreva um fármaco e prima Enter"}
@@ -56,7 +56,7 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
 
       {sel.length < 2 ? <p className="text-mut mt-4">Junte 2 ou 3 fármacos. Também pode usar o botão "Comparar" numa ficha.</p> : (
         <>
-          <div className="mt-4 rounded-lg border border-line p-3 text-sm" data-testid="cmp-alertas">
+          <div className="pt-card mt-4 p-4 text-sm" data-testid="cmp-alertas">
             <p className="font-semibold">Entre estes fármacos</p>
             {alertas.length === 0 && dup.length === 0 && <p>Sem interações registadas nem duplicações pelas regras usadas.</p>}
             {alertas.length > 0 && <ul className="mt-1">{alertas.map((a, n) => <li key={n}><b>{GRAV[a.gravidade]}</b>: {a.a.dci} + {a.b.dci}: {a.consequencia.valor ?? NAO_DISPONIVEL}</li>)}</ul>}
