@@ -20,4 +20,6 @@ Projeto: Prontuário Terapêutico (fichas de medicamentos do mercado português 
 ## Código
 - App v2 em `app/` (React 19, TypeScript strict, Vite, Tailwind). Lógica clínica em `app/src/domain/` com testes em `tests/unit/v2/`.
 - A v1 (`index.html`) e a v2 têm de dar os mesmos resultados (teste de paridade).
-- Testes: `npm run validar`, `npx vitest run`, e2e com Playwright.
+- Comandos comuns: `npm run validar`, `npx tsc --noEmit`, `npm test -- --run`, `npm run build`, `npm run test:e2e`.
+- Não alteres texto clínico sem citar a secção do RCM em vigor.
+- Não faças commit nem PR se qualquer gate falhar.

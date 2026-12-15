@@ -2,6 +2,8 @@
 # Configuração do CodeRabbit (revisão automática de PRs). Ver docs/DECISOES.md, D20.
 language: "pt-PT"
 tone_instructions: "Escreve em português de Portugal, de forma objetiva. Projeto de apoio à prescrição: a segurança clínica vem primeiro."
+chat:
+  auto_reply: false
 reviews:
   profile: "chill"
   high_level_summary: true
@@ -31,5 +33,7 @@ knowledge_base:
   code_guidelines:
     enabled: true
     filePatterns:
+      - "CLAUDE.md"
+      - "GEMINI.md"
       - ".gemini/styleguide.md"
       - "CLINICAL_SAFETY.md"

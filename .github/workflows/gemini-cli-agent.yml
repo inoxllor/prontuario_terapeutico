@@ -23,6 +23,7 @@ jobs:
       startsWith(github.event.comment.body, '@gemini') &&
       contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -53,6 +54,10 @@ jobs:
         run: |
           if [ "$IS_PR" = "true" ]; then
             PR_BRANCH=$(gh pr view ${{ github.event.issue.number }} --json headRefName -q .headRefName)
+            if [ "$PR_BRANCH" = "${{ github.event.repository.default_branch }}" ] || [ "$PR_BRANCH" = "main" ] || [ "$PR_BRANCH" = "master" ]; then
+              echo "O Gemini recusou editar diretamente uma branch protegida." >&2
+              exit 1
+            fi
             git fetch origin "$PR_BRANCH"
             git checkout "$PR_BRANCH"
             echo "name=$PR_BRANCH" >> $GITHUB_OUTPUT
@@ -78,16 +83,21 @@ jobs:
             Regras de execução obrigatórias:
             1. Lê os ficheiros relevantes do projeto (e o ficheiro GEMINI.md na raiz, se existir) antes de fazer alterações.
             2. Aplica as alterações de código necessárias mantendo a tipagem estrita e os padrões existentes no projeto.
-            3. Executa os testes automatizados (ex: `npm test -- --run` ou `npx vitest run`) e corrige qualquer falha introduzida.
-            4. Executa o build (`npm run build`) e garante que termina com código de saída 0.
+            3. Executa `npm run validar`, `npx tsc --noEmit`, `npm test -- --run`, `npm run build` e `npm run test:e2e`.
+            4. Corrige qualquer falha introduzida e não faças commit se algum gate falhar.
             5. Não deixes ficheiros temporários por limpar. No final, apresenta um resumo conciso das alterações efetuadas.
 
-      - name: Verify tests and build before commit
+      - name: Verify all gates before commit
         id: verify
         run: |
-          echo "A executar testes e build de validação..."
-          (npm test -- --run 2>/dev/null || npm test) > validation.log 2>&1
-          npm run build >> validation.log 2>&1
+          set -euo pipefail
+          echo "A executar gates de validação..." | tee validation.log
+          npm run validar 2>&1 | tee -a validation.log
+          npx tsc --noEmit 2>&1 | tee -a validation.log
+          npm test -- --run 2>&1 | tee -a validation.log
+          npm run build 2>&1 | tee -a validation.log
+          npx playwright install --with-deps chromium 2>&1 | tee -a validation.log
+          npm run test:e2e 2>&1 | tee -a validation.log
 
       - name: Report validation failure if tests or build fail
         if: failure() && steps.verify.outcome == 'failure'
