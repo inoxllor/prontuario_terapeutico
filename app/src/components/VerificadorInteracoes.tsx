@@ -42,9 +42,9 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
   };
 
   return (
-    <section aria-labelledby="titulo-int">
-      <h2 id="titulo-int" className="text-2xl font-semibold mb-3">Verificar interações</h2>
-      <form onSubmit={juntar} className="flex gap-2 flex-wrap">
+    <section aria-labelledby="titulo-int" className="space-y-4">
+      <div className="pt-page-heading"><div><p className="pt-eyebrow">Segurança terapêutica</p><h2 id="titulo-int" className="text-2xl font-semibold">Verificar interações</h2></div></div>
+      <form onSubmit={juntar} className="pt-card p-4 flex gap-2 flex-wrap items-end">
         <label className="sr-only" htmlFor="int-in">Fármaco</label>
         <input id="int-in" list="int-dl" value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="Escreva um fármaco e prima Enter"
           className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
@@ -56,14 +56,14 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
           <li key={f.id}><button type="button" onClick={() => setIds(ids.filter((i) => i !== f.id))} className="min-h-11 rounded-full border border-line bg-soft px-3" aria-label={`Retirar ${f.dci}`}>{f.dci} ✕</button></li>
         ))}
       </ul>
-      <div className="mt-4" data-testid="resultado-int" aria-live="polite">
+      <div className="pt-card p-4 mt-4" data-testid="resultado-int" aria-live="polite">
         {selecionadas.length < 2 ? <p className="text-mut">Junte pelo menos dois fármacos.</p> : (
           <>
-            <h3 className="font-semibold">Interações registadas</h3>
+            <h3 className="pt-section-heading font-semibold">Interações registadas</h3>
             {alertas.length === 0
               ? <p className="font-medium">Sem interações registadas entre estes fármacos.</p>
               : <ul className="divide-y divide-line">{alertas.map((a, n) => <Alerta key={n} a={a} />)}</ul>}
-            <h3 className="font-semibold mt-4">Possível duplicação terapêutica</h3>
+            <h3 className="pt-section-heading font-semibold mt-4">Possível duplicação terapêutica</h3>
             <div data-testid="duplicacoes">
               {dup.length === 0
                 ? <p className="text-sm">Sem duplicações pelas regras usadas (mesma substância, mesmo subgrupo químico ATC ou mesma classe).</p>
