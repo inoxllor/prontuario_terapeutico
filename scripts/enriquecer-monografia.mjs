@@ -224,7 +224,8 @@ async function main() {
   console.log(`Rascunho estrutural: ${output}`);
   console.log(`Proveniência:       ${sidecar}`);
   console.log("Estado: não validado clinicamente; não importar sem revisão.");
-  console.log(`APIs: CIMA=${cima.status}; RxNav=${rxnav.status}; openFDA=${openfda.status}`);\n  console.log(`Termos de pesquisa externos: ${apiNames.join(" | ")}`);
+  console.log(`APIs: CIMA=${cima.status}; RxNav=${rxnav.status}; openFDA=${openfda.status}`);
+  console.log(`Termos de pesquisa externos: ${apiNames.join(" | ")}`);
 }
 
 main().catch(error => { console.error(error.message); process.exitCode = 1; });
