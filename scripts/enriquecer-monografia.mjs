@@ -190,7 +190,13 @@ async function main() {
 
   const sources = {
     generatedAt: now,
-    input: {\n      dci, atc, grupo, sub: ficha.sub, cod: ficha.cod ?? null,\n      nomeInternacional: text(args["nome-internacional"]).trim() || null,\n      sinonimosApi: args["sinonimo-api"] ?? [],\n      termosPesquisaApi: apiNames,\n      identityRule: "dci é a DCI portuguesa e mantém-se como identificador da ficha; nomes alternativos servem apenas para pesquisa externa.",\n    },
+    input: {
+      dci, atc, grupo, sub: ficha.sub, cod: ficha.cod ?? null,
+      nomeInternacional: text(args["nome-internacional"]).trim() || null,
+      sinonimosApi: args["sinonimo-api"] ?? [],
+      termosPesquisaApi: apiNames,
+      identityRule: "dci é a DCI portuguesa e mantém-se como identificador da ficha; nomes alternativos servem apenas para pesquisa externa.",
+    },
     safety: {
       clinicalTextAutoImported: false,
       translationPerformed: false,
