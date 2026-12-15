@@ -25,25 +25,25 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
   };
   const botao = "min-h-11 rounded-lg border border-line px-4";
   return (
-    <section className="max-w-3xl" aria-labelledby="titulo-dados">
-      <h2 id="titulo-dados" className="text-2xl font-semibold mb-2">Dados e exportação</h2>
+    <section className="max-w-4xl space-y-4" aria-labelledby="titulo-dados">
+      <div className="pt-page-heading"><div><p className="pt-eyebrow">Gestão local</p><h2 id="titulo-dados" className="text-2xl font-semibold mb-2">Dados e exportação</h2></div></div>
       <p className="text-mut mb-4">{fichas.length} fármacos · {minhas.length} acrescentados ou editados neste navegador.</p>
-      <h3 className="font-semibold mt-4 mb-1">Exportar</h3>
+      <section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Exportar</h3>
       <p className="text-sm text-mut mb-2">Os fármacos que acrescentou ou editou, em JSON, para guardar ou partilhar. Para os tornar permanentes para todos: colar em <code>farmacos.json</code> no repositório.</p>
       <div className="flex flex-wrap gap-2"><button type="button" onClick={copiar} className={botao}>Copiar JSON</button><button type="button" onClick={descarregar} className={botao}>Descarregar ficheiro</button></div>
-      <h3 className="font-semibold mt-6 mb-1">Importar</h3>
+      </section><section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Importar</h3>
       <p className="text-sm text-mut mb-2">Cole um JSON exportado (lista de fármacos). Fármacos com o mesmo identificador são substituídos. Os dados são validados: ligações que não sejam https:// e interações mal formadas são descartadas.</p>
       <label className="sr-only" htmlFor="imp">JSON a importar</label>
       <textarea id="imp" value={texto} onChange={(e) => setTexto(e.target.value)} className="w-full min-h-36 rounded-lg border border-line bg-bg p-3 font-mono text-sm" />
       <button type="button" onClick={fazerImportacao} className="mt-2 min-h-11 rounded-lg bg-acc text-onacc px-5 font-medium">Importar</button>
       {msg && <p role="status" className="mt-2 text-sm" data-testid="msg-dados">{msg}</p>}
-      <h3 className="font-semibold mt-6 mb-1">Sobre esta edição</h3>
+      </section><section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Sobre esta edição</h3>
       <p className="text-sm">O Prontuário Terapêutico online do Infarmed foi descontinuado. Esta aplicação segue a sua organização (classificação do Despacho n.º 4742/2014) e não é uma publicação oficial. A referência para preencher e confirmar cada ficha é o RCM em vigor.</p>
       <p className="text-sm mt-2 flex flex-wrap gap-3">
         <a className="text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Infomed (RCM e folhetos) ↗</a>
         <a className="text-acc underline" href="https://extranet.infarmed.pt/fnm-fo/" target="_blank" rel="noopener noreferrer">Formulário Nacional de Medicamentos ↗</a>
         <a className="text-acc underline" href="https://www.infarmed.pt/web/infarmed/gestao-da-disponibilidade-do-medicamento" target="_blank" rel="noopener noreferrer">Disponibilidade do medicamento ↗</a>
       </p>
-    </section>
+    </section></section>
   );
 }
