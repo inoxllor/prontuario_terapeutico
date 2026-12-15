@@ -23,15 +23,15 @@ export function Indices({ tipo, fichas, classificacao: c, codigo }: Props) {
   };
 
   return (
-    <section aria-labelledby="titulo-ix">
-      <h2 id="titulo-ix" className="text-2xl font-semibold mb-3">Índices</h2>
-      <nav aria-label="Tipo de índice" className="flex flex-wrap gap-2 mb-3">
+    <section aria-labelledby="titulo-ix" className="min-w-0">
+      <div className="pt-page-heading"><div><p className="pt-eyebrow">Explorar informação</p><h2 id="titulo-ix" className="text-2xl font-semibold">Índices</h2></div></div>
+      <nav aria-label="Tipo de índice" className="pt-toolbar border-b border-line pb-3 mb-4">
         {TIPOS.map(([t, nome]) => (
           <a key={t} href={`#/indices/${t}`} onClick={() => setCat("")} aria-current={t === tipo ? "page" : undefined}
             className={`min-h-11 flex items-center rounded-lg border border-line px-4 no-underline text-ink ${t === tipo ? "bg-soft font-semibold" : ""}`}>{nome}</a>
         ))}
       </nav>
-      <div className="flex flex-wrap gap-2 mb-3">
+      <div className="pt-card p-3 grid sm:grid-cols-[minmax(0,1fr)_auto] gap-3 mb-4">
         <label className="sr-only" htmlFor="ix-q">Filtrar</label>
         <input id="ix-q" type="search" value={consulta} onChange={(e) => setConsulta(e.target.value)} placeholder="Filtrar por fármaco, subgrupo ou texto…" className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
         <label className="sr-only" htmlFor="ix-g">Grupo</label>
