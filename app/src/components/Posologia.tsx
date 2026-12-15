@@ -66,7 +66,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
       {!ir?.trim() ? vazio : (
         <>
           {comIntervalo.length > 0 && (
-            <p className="rounded-lg bg-soft px-3 text-sm flex flex-wrap items-center gap-x-2">
+            <p className="pt-card-muted px-3 py-2 text-sm flex flex-wrap items-center gap-x-2">
               {r
                 ? <span>Doente: <b>ClCr {f0(r.cg)} mL/min</b> · <b>TFGe {f0(r.tfge)}</b> <span className="text-mut">(da calculadora)</span></span>
                 : <span className="text-mut">Preencha a calculadora para destacar o escalão do doente.</span>}
@@ -115,7 +115,7 @@ function dividirCartao(l?: LinhaPosologia): LinhaPosologia | undefined {
 }
 function Mini({ titulo, children, tom = "bg-bg", teste, nota }: { titulo: string; children: ReactNode; tom?: string; teste?: string; nota?: ReactNode }) {
   return (
-    <div className={`rounded-xl border border-line ${tom} px-4 py-3 text-[15px] leading-normal`} data-testid={teste}>
+    <div className={`pt-card-muted px-4 py-3 text-[15px] leading-normal ${tom}`} data-testid={teste}>
       <p className="text-xs font-bold uppercase tracking-wide text-mut mb-0.5">{titulo}</p>
       {children}
       {nota && <p className="text-[13px] text-mut mt-1">{nota}</p>}
