@@ -21,8 +21,12 @@ jobs:
       - run: npm ci
       - name: Validar estrutura das fichas
         run: npm run validar
+      - name: Verificação TypeScript
+        run: npx tsc --noEmit
       - name: Testes unitários (Vitest)
-        run: npm test
+        run: npm test -- --run
+      - name: Build
+        run: npm run build
       - name: Instalar Chromium
         run: npx playwright install --with-deps chromium
       - name: Testes de interface (Playwright, desktop e telemóvel)
