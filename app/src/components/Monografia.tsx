@@ -1,6 +1,7 @@
 import { useId, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
-import { Posologia, ResumoPosologia } from "./Posologia";
+import { Posologia } from "./Posologia";
+import { PosologiaResumo } from "./PosologiaResumo";
 import { useFuncaoRenal } from "./CalculadoraRenal";
 import { validadaEm } from "../domain/esquema";
 import { dataPT } from "../domain/datas";
@@ -140,8 +141,8 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       </nav>
       <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 rounded-xl border border-line bg-bg p-3 md:px-6 md:py-5 shadow-sm">
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
-        <ResumoPosologia ficha={d} estado={renal} />
-        <details className="mt-4 rounded-xl border border-line" data-testid="posologia-completa">
+        <PosologiaResumo ficha={d} estado={renal} />
+        <details id="posologia-completa" className="mt-4 rounded-xl border border-line" data-testid="posologia-completa">
           <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
         </details>
