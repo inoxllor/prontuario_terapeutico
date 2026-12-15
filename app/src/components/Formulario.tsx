@@ -36,10 +36,10 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
   );
 
   return (
-    <form onSubmit={enviar} className="max-w-3xl" aria-labelledby="titulo-form">
-      <h2 id="titulo-form" className="text-2xl font-semibold mb-1">{ficha ? `Editar: ${ficha.dci}` : "Adicionar fármaco"}</h2>
+    <form onSubmit={enviar} className="max-w-4xl space-y-4" aria-labelledby="titulo-form">
+      <div className="pt-page-heading"><div><p className="pt-eyebrow">{ficha ? "Edição de medicamento" : "Biblioteca terapêutica"}</p><h2 id="titulo-form" className="text-2xl font-semibold mb-1">{ficha ? `Editar: ${ficha.dci}` : "Adicionar fármaco"}</h2></div></div>
       <p className="text-sm text-mut mb-4">Preencher a partir do RCM em vigor (Infomed). Fica guardado só neste navegador; para partilhar, use Dados → Exportar.</p>
-      <div className="grid sm:grid-cols-2 gap-3">
+      <div className="pt-card p-4 md:p-6 grid sm:grid-cols-2 gap-4">
         <label className="block">DCI<input name="dci" required value={v.dci ?? ""} onChange={set("dci")} className={campo} /></label>
         <label className="block">Grupo<select name="grupo" value={v.grupo} onChange={set("grupo")} className={campo}>{Object.entries(c.grupos).map(([g, n]) => <option key={g} value={g}>{g}. {n}</option>)}</select></label>
         <label className="block">Subgrupo (código PT)<select name="cod" value={v.cod ?? ""} onChange={set("cod")} className={campo}><option value="">—</option>{subs.map((s) => <option key={s} value={s}>{s} {c.subs[s]}</option>)}</select></label>
@@ -65,7 +65,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
         {txt("notas", "Notas")}
       </div>
       {erro && <p role="alert" className="mt-3 rounded-lg bg-g2 text-acc px-3 py-2">{erro}</p>}
-      <div className="flex gap-2 mt-4">
+      <div className="pt-toolbar mt-4">
         <button type="submit" className="min-h-11 rounded-lg bg-acc text-onacc px-5 font-medium">Guardar fármaco</button>
         <a href={ficha ? `#/ficha/${encodeURIComponent(ficha.id)}` : "#/"} className="min-h-11 flex items-center rounded-lg border border-line px-5 no-underline text-ink">Cancelar</a>
       </div>
