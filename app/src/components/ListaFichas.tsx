@@ -23,8 +23,8 @@ export function ListaFichas({ fichas, classificacao: c, codigo, agruparPorGrupo 
             <a href={`#/ficha/${encodeURIComponent(d.id)}`} data-id={d.id} className="block py-3 px-2 -mx-2 rounded-lg hover:bg-soft no-underline text-ink">
               <b className="text-base">{d.dci}</b>
               {d.origem !== "base" ? <span className="ml-2 sev s2">{d.origem === "novo" ? "novo" : "editado"}</span>
-                : validadaEm(d) ? <span className="ml-2 sev ok" data-estado="validada">validada</span>
-                : <span className="ml-2 sev s1" data-estado="nao-validada">não validada</span>}
+                : validadaEm(d) ? <span className="ml-2 sev ok" data-estado="revisao-interna" title="Revisão interna — não equivale a validação no RCM português">revisão interna</span>
+                : <span className="ml-2 sev s1" data-estado="nao-validada" title="Sem revisão interna e não validada contra o RCM">sem revisão</span>}
               <span className="block text-sm text-mut">
                 {cod && <span className="font-bold text-acc mr-1">{cod}</span>}
                 {(cod && c.subs[cod]) || d.sub || c.grupos[String(d.grupo)]}
