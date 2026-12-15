@@ -47,7 +47,7 @@ const td = "px-2 py-2 border-b border-line align-top";
 /** Secção recolhível da monografia; as principais abrem já expandidas. */
 function Secao({ id, titulo, icone, tom = "bg-bg", fechada, children }: { id: string; titulo: string; icone?: string; tom?: string; fechada?: boolean; children: ReactNode }) {
   return (
-    <details id={`sec-${id}`} open={!fechada} className={`group scroll-mt-24 rounded-xl border border-line ${tom} shadow-sm`} data-secao={id}>
+    <details id={`sec-${id}`} open={!fechada} className={`group scroll-mt-24 pt-card ${tom} overflow-hidden`} data-secao={id}>
       <summary className="cursor-pointer min-h-12 flex items-center justify-between gap-2 px-4 list-none [&::-webkit-details-marker]:hidden">
         <h3 className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</h3>
         <span aria-hidden="true" className="text-mut transition-transform group-open:rotate-90">▸</span>
@@ -103,9 +103,9 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   const acao = "min-h-11 rounded-lg border border-line px-3 text-sm flex items-center no-underline text-ink";
 
   return (
-    <article aria-labelledby={`${base}-titulo`}>
+    <article aria-labelledby={`${base}-titulo`} className="space-y-4">
       {/* Topo compacto (proposta A, escolhida pelo RG a 13-12-2026): caminho, nome, marcas e apresentações, ações. */}
-      <p className="text-sm text-mut"><a href="#/" className="text-acc underline">← Lista</a>
+      <p className="pt-eyebrow"><a href="#/" className="text-acc underline">← Lista</a>
         <span aria-hidden="true"> · </span><span title={c.grupos[String(d.grupo)]}><b className="text-acc">{d.grupo}</b><span className={codigo ? "hidden md:inline" : undefined}> {c.grupos[String(d.grupo)]}</span></span>{sub && <> › {codigo && <b className="text-acc">{codigo}</b>} {sub}</>}</p>
       {d.grupo === 22 && (
         <p role="note" className="mt-3 rounded-lg border-l-4 border-current bg-aviso text-aviso-ink px-3 py-2 text-sm font-semibold" data-testid="aviso-sem-aim">
@@ -114,7 +114,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       )}
       <h2 id={`${base}-titulo`} className="text-[26px] md:text-[32px] leading-tight font-bold mt-1">{d.dci}</h2>
       {(d.marcas || d.apres) && <p className="text-mut mt-1">{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</p>}
-      <div className="flex gap-2 mt-3 overflow-x-auto md:flex-wrap md:items-center -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
+      <div className="pt-toolbar overflow-x-auto md:flex-wrap md:items-center -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
         <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
@@ -139,10 +139,10 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
           ))}
         </ul>
       </nav>
-      <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 rounded-xl border border-line bg-bg p-3 md:px-6 md:py-5 shadow-sm">
+      <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 pt-card p-3 md:px-6 md:py-5">
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
         <PosologiaResumo ficha={d} estado={renal} />
-        <details id="posologia-completa" className="mt-4 rounded-xl border border-line" data-testid="posologia-completa">
+        <details id="posologia-completa" className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
           <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
         </details>
