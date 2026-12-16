@@ -60,7 +60,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
       <div className="pt-card p-4 md:p-6 space-y-5">
         <fieldset className="grid sm:grid-cols-2 gap-4">
           <legend className="sm:col-span-2 font-semibold text-base">Identificação do medicamento</legend>
-        <label className="block">DCI <span className="text-sm text-mut">(obrigatório)</span><input ref={dciRef} id="dci" name="dci" required aria-required="true" aria-describedby="dci-ajuda" aria-invalid={campoErro === "dci" && !!erro} value={v.dci ?? ""} onChange={(e) => { set("dci")(e); if (campoErro === "dci") setErro(""); }} className={campo} /><small id="dci-ajuda" className="text-mut">Denominação comum internacional; campo obrigatório.</small></label>
+        <label className="block">DCI <span className="text-sm text-mut">(obrigatório)</span><input ref={dciRef} id="dci" name="dci" required aria-required="true" aria-describedby={campoErro === "dci" && erro ? "dci-ajuda form-erro" : "dci-ajuda"} aria-invalid={campoErro === "dci" && !!erro} value={v.dci ?? ""} onChange={(e) => { set("dci")(e); if (campoErro === "dci") setErro(""); }} className={campo} /><small id="dci-ajuda" className="text-mut">Denominação comum internacional; campo obrigatório.</small></label>
         <label className="block">Grupo<select name="grupo" value={v.grupo} onChange={set("grupo")} className={campo}>{Object.entries(c.grupos).map(([g, n]) => <option key={g} value={g}>{g}. {n}</option>)}</select></label>
         <label className="block">Subgrupo (código PT)<select name="cod" value={v.cod ?? ""} onChange={set("cod")} className={campo}><option value="">—</option>{subs.map((s) => <option key={s} value={s}>{s} {c.subs[s]}</option>)}</select></label>
         <label className="block">Subgrupo (texto livre)<input name="sub" value={v.sub ?? ""} onChange={set("sub")} className={campo} /></label>
@@ -75,7 +75,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
         {txt("ci", "3. Contraindicações")}
         {txt("prec", "3. Precauções")}
         {txt("intx", "4. Interações (texto livre)")}
-        <label className="block sm:col-span-2">4. Interações estruturadas <small id="int-ajuda" className="text-mut">(uma por linha: alvo | efeito | gravidade 1–3; preencher este campo ou o texto livre acima)</small><textarea ref={intRef} id="int" name="int" aria-describedby="int-ajuda" aria-invalid={campoErro === "int" && !!erro} value={int} onChange={(e) => { setInt(e.target.value); if (campoErro === "int") setErro(""); }} className={`${campo} min-h-20 font-mono text-sm`} placeholder="varfarina | ↑ risco hemorrágico | 3" /></label>
+        <label className="block sm:col-span-2">4. Interações estruturadas <small id="int-ajuda" className="text-mut">(uma por linha: alvo | efeito | gravidade 1–3; preencher este campo ou o texto livre acima)</small><textarea ref={intRef} id="int" name="int" aria-describedby={campoErro === "int" && erro ? "int-ajuda form-erro" : "int-ajuda"} aria-invalid={campoErro === "int" && !!erro} value={int} onChange={(e) => { setInt(e.target.value); if (campoErro === "int") setErro(""); }} className={`${campo} min-h-20 font-mono text-sm`} placeholder="varfarina | ↑ risco hemorrágico | 3" /></label>
         {txt("pos", "5. Posologia no adulto")}
         {txt("ir", "5. Posologia na insuficiência renal", "(ex.: ClCr 30–49: …; <30: …)")}
         {txt("ih", "5. Posologia na insuficiência hepática")}
@@ -84,7 +84,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
         {txt("al", "Aleitamento", "(RCM, secção 4.6)")}
         <label className="block">Classes do fármaco <small className="text-mut">(para cruzar interações)</small><input name="tags" value={v.tags ?? ""} onChange={set("tags")} className={campo} placeholder="ex.: aine, qt" /></label>
         <label className="block">Fonte e data de revisão<input name="fonte" value={v.fonte ?? ""} onChange={set("fonte")} className={campo} placeholder="ex.: RCM Infomed, rev. 03/2026" /></label>
-        <label className="block sm:col-span-2">Ligação ao RCM <small className="text-mut">(https://…)</small><input ref={rcmRef} id="rcm" name="rcm" type="url" aria-invalid={campoErro === "rcm" && !!erro} value={v.rcm ?? ""} onChange={(e) => { set("rcm")(e); if (campoErro === "rcm") setErro(""); }} className={campo} /></label>
+        <label className="block sm:col-span-2">Ligação ao RCM <small className="text-mut">(https://…)</small><input ref={rcmRef} id="rcm" name="rcm" type="url" aria-describedby={campoErro === "rcm" && erro ? "form-erro" : undefined} aria-invalid={campoErro === "rcm" && !!erro} value={v.rcm ?? ""} onChange={(e) => { set("rcm")(e); if (campoErro === "rcm") setErro(""); }} className={campo} /></label>
         {txt("notas", "Notas")}
         </fieldset>
       </div>
