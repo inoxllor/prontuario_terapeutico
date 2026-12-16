@@ -101,3 +101,61 @@ Os candidatos têm texto de posologia, mas as fontes/notas apontam para CIMA/AEM
 - A lista PT usada é a 11.ª edição (2012); não prova a situação regulatória atual.
 - CIMA/AEMPS ou EMA não devem ser descritos como RCM português quando não o são.
 - Esta auditoria não criou, corrigiu nem validou doses.
+
+
+## Política operacional atualizada — posologia de trabalho em todas as fichas
+
+**Objetivo editorial:** todas as monografias ativas devem ter uma posologia de trabalho inicial sempre que seja possível obter uma fonte documental credível, mesmo que o RCM português não esteja disponível. A ausência de RCM PT deixa de bloquear a criação de uma posologia provisória; obriga, isso sim, a identificar claramente a origem e o estado de validação.
+
+### Hierarquia de fontes
+
+1. **RCM português em vigor**, correspondente à apresentação, concentração, via e titular relevantes.
+2. **CIMA/AEMPS (Espanha)**, para a apresentação correspondente ou equivalente, quando não se encontre RCM PT aplicável.
+3. **Documentação regulamentar oficial de outras jurisdições**: EMA, HPRA, MHRA, ANSM, BfArM, Swissmedic e autoridades equivalentes; preferir SmPC/RCM oficial atualizado.
+4. **Fontes clínicas institucionais credíveis**, quando não exista documentação regulamentar utilizável: formulários nacionais/hospitalares reconhecidos, guidelines de sociedades científicas e protocolos institucionais publicados. Usar apenas para a indicação, população, via e contexto que a fonte efetivamente cobre.
+
+Não usar como fonte principal páginas comerciais, agregadores sem proveniência, fóruns, respostas de IA ou textos copiados sem documento primário rastreável.
+
+### Estados da posologia de trabalho
+
+| Estado | Significado | Apresentação na ficha |
+|---|---|---|
+| `PT_RCM` | Posologia conferida no RCM português aplicável | Fonte PT identificada; pode seguir para validação clínica |
+| `CIMA_PROVISORIA` | Posologia transcrita/adaptada de CIMA/AEMPS por falta de RCM PT acessível | «Base de trabalho — fonte CIMA; confirmar no RCM português» |
+| `REGULADOR_ESTRANGEIRO_PROVISORIA` | Fonte oficial de outro regulador | Identificar país, documento e data; confirmar diferenças nacionais |
+| `FONTE_CLINICA_PROVISORIA` | Fonte institucional/guideline credível, sem RCM aplicável encontrado | Identificar guideline, versão, indicação e população |
+| `SEM_FONTE_CREDIVEL` | Pesquisa documental não encontrou fonte suficiente | Não inventar dose; apresentar lacuna explicitamente e manter tarefa aberta |
+
+O estado de validação clínica pelo revisor é independente do nível da fonte. Uma ficha pode ter uma posologia provisória completa e continuar **não validada**. Não herdar nem atribuir validação clínica apenas por ter sido copiada de um regulador.
+
+### Regras obrigatórias ao transcrever/adaptar
+
+- Confirmar que substância, sal, concentração, forma farmacêutica e via correspondem. Não extrapolar automaticamente entre oral, IV, IM, libertação imediata/prolongada, formulações pediátricas ou apresentações de depósito.
+- Separar posologia por indicação quando os esquemas diferem; não reduzir vários regimes a uma dose genérica.
+- Registar doses iniciais, manutenção, dose máxima, duração, intervalo e critérios de suspensão quando a fonte os especificar.
+- Registar ajustes renal/hepático e diálise apenas quando a fonte os suportar; não inferir «sem ajuste» a partir de ausência de referência.
+- Registar limites etários/peso e doses pediátricas apenas quando a fonte cobrir a população. Se não houver dados, escrever «sem dados na fonte consultada» — não extrapolar a dose de adulto.
+- Distinguir gravidez, amamentação, profilaxia, dose de carga, dose única e regimes de erradicação quando aplicável.
+- Para associações, confirmar a dose de cada componente e a proporção da apresentação.
+- Se fontes credíveis divergirem, não fazer média nem escolher silenciosamente: documentar a divergência e privilegiar a fonte regulatória mais próxima da jurisdição/apresentação; deixar a decisão assinalada para revisão clínica.
+- Conservar fielmente unidades e escalões; qualquer conversão deve ser verificável e documentada.
+
+### Proveniência mínima por posologia
+
+Cada ficha deve indicar, junto da posologia ou no campo de fonte:
+- entidade reguladora/instituição e país;
+- nome exato do medicamento/apresentação e titular, quando disponível;
+- URL direta para o documento primário;
+- versão/data do documento e data de consulta;
+- secção/página (por exemplo, RCM/SmPC 4.2);
+- indicações, vias e populações efetivamente cobertas;
+- estado acima e nota explícita de que é provisória quando não for RCM PT.
+
+### Fila de trabalho para cobertura total
+
+1. **Fichas existentes:** auditar cada ID e cada bloco de posologia (adulto, renal, hepático, pediatria). Campo preenchido sem fonte rastreável também entra em revisão; a auditoria não pode limitar-se a campos vazios.
+2. **12 fichas sem fonte no lote de dezembro:** procurar primeiro CIMA/AEMPS; depois outros reguladores oficiais; depois fontes clínicas institucionais. Se nada credível existir, marcar `SEM_FONTE_CREDIVEL`.
+3. **Fichas novas em falta:** reconciliar os candidatos com a base atual e confirmar relevância/AIM; criar monografia apenas após identificar uma fonte e a apresentação/indicação correspondente.
+4. **Controlo de qualidade:** validar automaticamente que cada ficha tem posologia ou um estado explícito de ausência de fonte; que todas as doses provisórias têm URL e data; e que nenhuma provisória é apresentada como RCM português/validada.
+
+**Critério de conclusão:** cobertura de 100% das fichas com (a) posologia de trabalho documentada e respetivo nível de fonte, ou (b) estado explícito `SEM_FONTE_CREDIVEL` com pesquisa efetuada e lacuna identificada. Não é aceitável preencher a percentagem com doses inventadas ou sem fonte verificável.
