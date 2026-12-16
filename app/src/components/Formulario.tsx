@@ -89,7 +89,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
         </fieldset>
       </div>
       {erro && <p ref={erroRef} id="form-erro" tabIndex={-1} role="alert" className="mt-3 rounded-lg border-l-4 border-current bg-g2 text-acc px-3 py-2">{erro}</p>}
-      {confirmarEdicao && <div role="alert" className="rounded-lg border-l-4 border-current bg-aviso text-aviso-ink p-3" data-testid="confirmar-edicao">
+      {confirmarEdicao && <div role="status" aria-live="polite" className="rounded-lg border-l-4 border-current bg-aviso text-aviso-ink p-3" data-testid="confirmar-edicao">
         <p className="font-semibold">Está prestes a substituir a informação desta ficha.</p>
         <p className="text-sm mt-1">As alterações serão guardadas neste navegador e a versão anterior deixará de ser a versão ativa. Confirme apenas depois de rever os campos.</p>
         <div className="flex flex-wrap gap-2 mt-3">
