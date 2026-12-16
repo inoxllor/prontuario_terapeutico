@@ -1,5 +1,6 @@
 import type { FichaV1 } from "../types/medicamento";
 import type { FuncaoRenal } from "./CalculadoraRenal";
+import { viasDe } from "../domain/vias";
 import { ResumoPosologia } from "./Posologia";
 
 /**
@@ -16,6 +17,7 @@ export function PosologiaResumo({
   const temDadosPosologia = [ficha.pos, ficha.ir, ficha.ih, ficha.ped].some((valor) => Boolean(valor?.trim()));
 
   if (!temDadosPosologia) {
+    const vias = viasDe(ficha);
     return (
       <section
         className="mt-4 rounded-xl border border-line bg-g1 p-4 md:p-5 text-ink"
@@ -23,6 +25,13 @@ export function PosologiaResumo({
         data-testid="posologia-indisponivel"
         role="note"
       >
+        {vias.vias.length > 0 && (
+          <div className="mb-3 flex flex-wrap items-center gap-1.5" data-testid="vias">
+            <h4 className="font-semibold mr-1">Vias</h4>
+            {vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>)}
+            {vias.deduzidas && <span className="text-xs text-mut">não validadas</span>}
+          </div>
+        )}
         <h4 className="font-bold text-base">Posologia não disponível nesta ficha</h4>
         <p className="mt-1 text-sm leading-relaxed">
           Não existem dados de posologia registados para adultos, insuficiência renal, insuficiência hepática ou pediatria.
