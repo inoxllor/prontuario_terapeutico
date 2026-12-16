@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { Classificacao, FichaApp } from "../types/medicamento";
 import { CAMPOS, escreverInteracoes, guardarFicha, type Valores } from "../services/locais";
 import { VIAS } from "../domain/vias";
@@ -24,11 +24,23 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
   });
   const [int, setInt] = useState(ficha ? escreverInteracoes(ficha.int) : "");
   const [erro, setErro] = useState("");
+  const [campoErro, setCampoErro] = useState<"dci" | "rcm" | "int" | "geral">("geral");
+  const dciRef = useRef<HTMLInputElement>(null);
+  const rcmRef = useRef<HTMLInputElement>(null);
+  const intRef = useRef<HTMLTextAreaElement>(null);
+  const erroRef = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    if (!erro) return;
+    (campoErro === "dci" ? dciRef : campoErro === "rcm" ? rcmRef : campoErro === "int" ? intRef : erroRef).current?.focus();
+  }, [erro, campoErro]);
   const set = (k: keyof Valores) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setV((o) => ({ ...o, [k]: e.target.value }));
   const enviar = (e: FormEvent) => {
     e.preventDefault();
     const r = guardarFicha(v, int, ficha?.id ?? null, existentes);
-    if ("erro" in r) setErro(r.erro); else aoGuardar(r.id);
+    if ("erro" in r) {
+      setErro(r.erro);
+      setCampoErro(r.erro.startsWith("Falta a DCI") ? "dci" : r.erro.startsWith("A ligação") ? "rcm" : r.erro.startsWith("Falta preencher as Interações") ? "int" : "geral");
+    } else aoGuardar(r.id);
   };
   const subs = Object.keys(c.subs).filter((k) => k.split(".")[0] === v.grupo);
   const txt = (k: keyof Valores, rotulo: string, ajuda = "") => (
@@ -52,7 +64,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
         {txt("ci", "3. Contraindicações")}
         {txt("prec", "3. Precauções")}
         {txt("intx", "4. Interações (texto livre)")}
-        <label className="block sm:col-span-2">4. Interações estruturadas <small className="text-mut">(uma por linha: alvo | efeito | gravidade 1–3)</small><textarea name="int" value={int} onChange={(e) => setInt(e.target.value)} className={`${campo} min-h-20 font-mono text-sm`} placeholder="varfarina | ↑ risco hemorrágico | 3" /></label>
+        <label className="block sm:col-span-2">4. Interações estruturadas <small id="int-ajuda" className="text-mut">(uma por linha: alvo | efeito | gravidade 1–3; preencher este campo ou o texto livre acima)</small><textarea ref={intRef} id="int" name="int" aria-describedby="int-ajuda" aria-invalid={campoErro === "int" && !!erro} value={int} onChange={(e) => { setInt(e.target.value); if (campoErro === "int") setErro(""); }} className={`${campo} min-h-20 font-mono text-sm`} placeholder="varfarina | ↑ risco hemorrágico | 3" /></label>
         {txt("pos", "5. Posologia no adulto")}
         {txt("ir", "5. Posologia na insuficiência renal", "(ex.: ClCr 30–49: …; <30: …)")}
         {txt("ih", "5. Posologia na insuficiência hepática")}
@@ -61,7 +73,7 @@ export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGua
         {txt("al", "Aleitamento", "(RCM, secção 4.6)")}
         <label className="block">Classes do fármaco <small className="text-mut">(para cruzar interações)</small><input name="tags" value={v.tags ?? ""} onChange={set("tags")} className={campo} placeholder="ex.: aine, qt" /></label>
         <label className="block">Fonte e data de revisão<input name="fonte" value={v.fonte ?? ""} onChange={set("fonte")} className={campo} placeholder="ex.: RCM Infomed, rev. 03/2026" /></label>
-        <label className="block sm:col-span-2">Ligação ao RCM <small className="text-mut">(https://…)</small><input name="rcm" type="url" value={v.rcm ?? ""} onChange={set("rcm")} className={campo} /></label>
+        <label className="block sm:col-span-2">Ligação ao RCM <small className="text-mut">(https://…)</small><input ref={rcmRef} id="rcm" name="rcm" type="url" aria-invalid={campoErro === "rcm" && !!erro} value={v.rcm ?? ""} onChange={(e) => { set("rcm")(e); if (campoErro === "rcm") setErro(""); }} className={campo} /></label>
         {txt("notas", "Notas")}
       </div>
       {erro && <p role="alert" className="mt-3 rounded-lg bg-g2 text-acc px-3 py-2">{erro}</p>}
