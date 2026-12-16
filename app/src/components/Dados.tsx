@@ -67,9 +67,24 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
       </section><section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Importar</h3>
       <p className="text-sm text-mut mb-2">Cole um JSON exportado (lista de fármacos). Fármacos com o mesmo identificador são substituídos. Os dados são validados: ligações que não sejam https:// e interações mal formadas são descartadas.</p>
       <label className="sr-only" htmlFor="imp">JSON a importar</label>
-      <textarea id="imp" value={texto} onChange={(e) => setTexto(e.target.value)} className="w-full min-h-36 rounded-lg border border-line bg-bg p-3 font-mono text-sm" />
-      <button type="button" onClick={fazerImportacao} className="mt-2 min-h-11 rounded-lg bg-acc text-onacc px-5 font-medium">Importar</button>
-      {msg && <p role="status" className="mt-2 text-sm" data-testid="msg-dados">{msg}</p>}
+      <textarea id="imp" aria-describedby="imp-ajuda" value={texto} onChange={(e) => { setTexto(e.target.value); setPrevisao(null); setMsg(""); }} className="w-full min-h-36 rounded-lg border border-line bg-bg p-3 font-mono text-sm" />
+      <p id="imp-ajuda" className="text-xs text-mut mt-1">A pré-visualização não altera os dados guardados. Só a confirmação aplica a importação.</p>
+      <button type="button" onClick={previsualizar} disabled={!texto.trim()} className="mt-2 min-h-11 rounded-lg border border-line px-5 font-medium disabled:opacity-50">Pré-visualizar importação</button>
+      {previsao && <div className="mt-3 rounded-lg border border-line bg-soft p-3" data-testid="previsao-importacao">
+        <h4 className="font-semibold">Pré-visualização — {previsao.total} entrada(s)</h4>
+        <ul className="mt-1 list-disc pl-5 text-sm">
+          <li>{previsao.validos} entrada(s) reconhecida(s)</li>
+          <li>{previsao.invalidos} entrada(s) inválida(s) que serão ignoradas</li>
+          <li>{previsao.substituicoes} ficha(s) existente(s) que serão substituídas</li>
+          <li>{previsao.repetidos} duplicado(s) dentro do próprio ficheiro</li>
+        </ul>
+        <p className="text-sm mt-2">A substituição só ocorre após confirmação. Faça uma exportação de segurança se precisar de preservar a versão anterior.</p>
+        <div className="flex flex-wrap gap-2 mt-3">
+          <button type="button" onClick={confirmarImportacao} disabled={previsao.validos === 0} className="min-h-11 rounded-lg bg-acc text-onacc px-4 font-medium disabled:opacity-50">Confirmar importação e substituições</button>
+          <button type="button" onClick={() => setPrevisao(null)} className="min-h-11 rounded-lg border border-line px-4">Cancelar</button>
+        </div>
+      </div>}
+      {msg && <p role="status" aria-live="polite" className="mt-2 text-sm" data-testid="msg-dados">{msg}</p>}
       </section><section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Sobre esta edição</h3>
       <p className="text-sm">O Prontuário Terapêutico online do Infarmed foi descontinuado. Esta aplicação segue a sua organização (classificação do Despacho n.º 4742/2014) e não é uma publicação oficial. A referência para preencher e confirmar cada ficha é o RCM em vigor.</p>
       <p className="text-sm mt-2 flex flex-wrap gap-3">
