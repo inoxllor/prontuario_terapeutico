@@ -12,7 +12,7 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
     test(`acessibilidade v2: ${nome} (tema ${tema})`, async ({ page }) => {
       await page.addInitScript((t) => localStorage.setItem("prontuario-tema", t), tema);
       await page.goto("./" + rota);
-      await expect(page.getByRole("status")).toContainText("fármacos");
+      await expect(page.locator("[data-estado]")).toContainText("fármacos");
       const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
       const resumo = r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}× — ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`);
       expect(resumo).toEqual([]);
@@ -24,7 +24,7 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
       localStorage.setItem("prontuario-renal", JSON.stringify({ age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" }));
     }, tema);
     await page.goto("./#/ficha/gentamicina");
-    await expect(page.getByRole("status")).toContainText("fármacos");
+    await expect(page.locator("[data-estado]")).toContainText("fármacos");
     await page.getByTestId("posologia-completa").locator("summary").click();
     await expect(page.locator("[data-ativo]")).toBeVisible();
     const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
@@ -48,7 +48,7 @@ for (const tema of TEMAS_COMPLETOS) {
     test(`WCAG 2.2 AA: ${nome} no tema ${tema}`, async ({ page }) => {
       await page.addInitScript((t) => localStorage.setItem("prontuario-tema", t), tema);
       await page.goto("./" + rota);
-      await expect(page.getByRole("status")).toContainText("fármacos");
+      await expect(page.locator("[data-estado]")).toContainText("fármacos");
       const resultado = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
       expect(resultado.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}×`)).toEqual([]);
     });
@@ -64,7 +64,9 @@ test("contraste dos tokens de texto, botões e limites nos doze temas", async ({
     const resultado = await page.evaluate(() => {
       const css = getComputedStyle(document.documentElement);
       const cor = (nome) => css.getPropertyValue(nome).trim();
-      const rgb = (s) => s.match(/[\\d.]+/g).slice(0, 3).map(Number);
+      const rgb = (s) => s.startsWith("#")
+        ? [0, 2, 4].map((i) => parseInt(s.slice(i + 1, i + 3), 16))
+        : s.match(/[\\d.]+/g).slice(0, 3).map(Number);
       const lum = (s) => rgb(s).map((v) => { const x = v / 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }).reduce((a, v, i) => a + v * [.2126, .7152, .0722][i], 0);
       const cr = (a, b) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x); return (hi + .05) / (lo + .05); };
       const bg = cor("--bg"), ink = cor("--ink"), mut = cor("--mut"), acc = cor("--acc"), onacc = cor("--onacc"), line = cor("--line"), soft = cor("--soft");
