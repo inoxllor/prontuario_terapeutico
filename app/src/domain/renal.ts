@@ -49,7 +49,7 @@ export function calcularRenal(d: DadosRenais): ResultadoRenal | null {
   const { idade: a, peso: w, altura: h } = d;
   const F = d.sexo === "F";
   const scrReal = d.unidade === "umol" ? d.creatinina / UMOL_POR_MG : d.creatinina;
-  if (!(a > 0 && w > 0 && scrReal > 0)) return null;
+  if (!(a >= 18 && a <= 120 && w > 0 && scrReal > 0 && Number.isFinite(a) && Number.isFinite(w) && Number.isFinite(scrReal))) return null;
   const scr = d.arredondar && scrReal < 1 ? 1 : scrReal;
   const cgCom = (peso: number) => ((140 - a) * peso) / (72 * scr) * (F ? 0.85 : 1);
 
@@ -127,10 +127,10 @@ function limites(t: string): Limites {
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */
 export function escaloes(ir: string | undefined): Escalao[] {
   const txt = String(ir ?? "");
-  const tudoTfg = /\b(TFG|eGFR)\b/i.test(txt);
+  const tudoTfg = /\b(TFGe?|eGFR)\b/i.test(txt);
   return txt.split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map((s) => s.trim()).filter(Boolean).map((t) => {
     const [min, max] = limites(t);
-    return { texto: t, min, max, usaTfg: /\b(TFG|eGFR)\b/i.test(t) || tudoTfg };
+    return { texto: t, min, max, usaTfg: /\b(TFGe?|eGFR)\b/i.test(t) || tudoTfg };
   });
 }
 
