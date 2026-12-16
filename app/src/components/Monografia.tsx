@@ -1,4 +1,4 @@
-import { useId, useState, type ReactNode } from "react";
+import { useEffect, useId, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
 import { Posologia } from "./Posologia";
 import { PosologiaResumo } from "./PosologiaResumo";
@@ -72,6 +72,19 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   const [copiado, setCopiado] = useState(false);
   const base = useId();
   const renal = useFuncaoRenal();
+
+  // A navegação por âncora não abre automaticamente um <details> fechado.
+  useEffect(() => {
+    const abrirDestino = () => {
+      const id = window.location.hash.slice(1);
+      if (!id) return;
+      const destino = document.getElementById(id);
+      if (destino instanceof HTMLDetailsElement) destino.open = true;
+    };
+    abrirDestino();
+    window.addEventListener("hashchange", abrirDestino);
+    return () => window.removeEventListener("hashchange", abrirDestino);
+  }, [d.id]);
   const interacoes = (
     <>
       {d.int.length > 0 && (
@@ -136,7 +149,10 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <nav aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
         <ul className="flex w-max gap-2 text-sm">
           {[["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]].map(([id, label]) => (
-            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
+            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} onClick={() => {
+              const destino = document.getElementById(id === "posologia" ? "sec-posologia" : `sec-${id}`);
+              if (destino instanceof HTMLDetailsElement) destino.open = true;
+            }} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
           ))}
         </ul>
       </nav>
