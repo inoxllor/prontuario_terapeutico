@@ -306,6 +306,8 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.getByRole("link", { name: "Editar" }).click();
   await page.fill('textarea[name="ind"]', "Indicação de teste.");
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
+  await expect(page.getByTestId("confirmar-edicao")).toContainText("substituir a informação desta ficha");
+  await page.getByRole("button", { name: "Confirmar gravação" }).click();
   await expect(page.locator('details[data-secao="ind"]')).toContainText("Indicação de teste.");
   await page.locator('details[data-secao="fonte"] summary').click();
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
@@ -443,4 +445,33 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
     for (const n of ["Índices", "Comparar", "Adicionar", "Dados"]) await expect(page.locator("header").getByRole("link", { name: n })).toBeVisible();
   }
   expect(erros).toEqual([]);
+});
+
+test("v2: formulário anuncia e foca o campo de interações em falta", async ({ page }) => {
+  await abrir(page, { rota: "#/novo" });
+  await page.fill('input[name="dci"]', "Ficha sem interações");
+  await page.getByRole("button", { name: "Guardar fármaco" }).click();
+  await expect(page.getByRole("alert")).toContainText("Falta preencher as Interações");
+  await expect(page.locator("#int")).toBeFocused();
+  await expect(page.locator("#int")).toHaveAttribute("aria-invalid", "true");
+  await page.fill("#intx", "Sem interações clinicamente relevantes descritas.");
+  await page.getByRole("button", { name: "Guardar fármaco" }).click();
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("Ficha sem interações");
+});
+
+test("v2: layout reflow e capturas de auditoria nos seis breakpoints pedidos", async ({ page }, testInfo) => {
+  const larguras = [320, 375, 390, 768, 1024, 1440];
+  for (const largura of larguras) {
+    await page.setViewportSize({ width: largura, height: 900 });
+    await page.goto("./");
+    await expect(page.getByRole("status")).toContainText("fármacos");
+    const overflowHome = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflowHome, `scroll horizontal na página inicial a ${largura}px`).toBe(false);
+    await page.screenshot({ path: `test-results/visual/${testInfo.project.name}-inicio-${largura}.png`, fullPage: true });
+    await page.goto("./#/ficha/metformina");
+    await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
+    const overflowFicha = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflowFicha, `scroll horizontal na monografia a ${largura}px`).toBe(false);
+    await page.screenshot({ path: `test-results/visual/${testInfo.project.name}-monografia-${largura}.png`, fullPage: true });
+  }
 });
