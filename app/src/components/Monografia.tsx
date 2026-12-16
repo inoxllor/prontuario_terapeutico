@@ -44,10 +44,10 @@ const SEV = { 3: "s3", 2: "s2", 1: "s1" } as const;
 const th = "text-left text-xs font-semibold uppercase tracking-wide text-mut px-2 py-1.5 border-b border-line";
 const td = "px-2 py-2 border-b border-line align-top";
 
-/** Secção recolhível da monografia; as principais abrem já expandidas. */
-function Secao({ id, titulo, icone, tom = "bg-bg", fechada, children }: { id: string; titulo: string; icone?: string; tom?: string; fechada?: boolean; children: ReactNode }) {
+/** Secção recolhível da monografia; todas as secções abrem expandidas por defeito. */
+function Secao({ id, titulo, icone, tom = "bg-bg", children }: { id: string; titulo: string; icone?: string; tom?: string; children: ReactNode }) {
   return (
-    <details id={`sec-${id}`} open={!fechada} className={`group scroll-mt-24 pt-card ${tom} overflow-hidden`} data-secao={id}>
+    <details id={`sec-${id}`} open className={`group scroll-mt-24 pt-card ${tom} overflow-hidden`} data-secao={id}>
       <summary className="cursor-pointer min-h-12 flex items-center justify-between gap-2 px-4 list-none [&::-webkit-details-marker]:hidden">
         <h3 className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</h3>
         <span aria-hidden="true" className="text-mut transition-transform group-open:rotate-90">▸</span>
@@ -159,7 +159,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 pt-card p-3 md:px-6 md:py-5">
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
         <PosologiaResumo ficha={d} estado={renal} />
-        {temDadosPosologia && <details id="posologia-completa" className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
+        {temDadosPosologia && <details id="posologia-completa" open className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
           <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
         </details>}
@@ -171,13 +171,13 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         </div>
         <div className="flex flex-col gap-4 min-w-0">
           <Secao id="ci" titulo="Contraindicações" icone="⚠"><Texto v={d.ci} /></Secao>
-          <Secao id="ea" titulo="Reações adversas" fechada><Texto v={d.ea} /></Secao>
-          <Secao id="prec" titulo="Precauções" fechada><Texto v={d.prec} /></Secao>
+          <Secao id="ea" titulo="Reações adversas"><Texto v={d.ea} /></Secao>
+          <Secao id="prec" titulo="Precauções"><Texto v={d.prec} /></Secao>
         </div>
       </div>
       <div className="grid gap-4 mt-4 md:grid-cols-2">
-        <Secao id="pop" titulo="Gravidez e aleitamento" fechada><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></Secao>
-        <Secao id="fonte" titulo="Fonte e histórico" fechada><Atc id={d.id} dados={atc} /><div className="mt-3">{fonte}</div></Secao>
+        <Secao id="pop" titulo="Gravidez e aleitamento"><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></Secao>
+        <Secao id="fonte" titulo="Fonte e histórico"><Atc id={d.id} dados={atc} /><div className="mt-3">{fonte}</div></Secao>
       </div>
     </article>
   );
