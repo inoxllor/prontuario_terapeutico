@@ -97,7 +97,7 @@ export function App() {
       </header>
       <AvisoClinico fichas={fichas} />
       {carga && <div className={`max-w-6xl mx-auto ${p !== "consultar" && carga.estado === "rede" ? "sr-only" : ""}`}><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
-      <main id="conteudo" className="max-w-6xl mx-auto px-4 py-6 pb-24 md:pb-6">
+      <main id="conteudo" tabIndex={-1} className="max-w-6xl mx-auto px-4 py-6 pb-24 md:pb-6">
         {erro && <p role="alert" className="rounded-lg bg-aviso p-3">Não foi possível carregar os dados: {erro}</p>}
         {!carga && !erro && <p className="text-mut">A carregar as fichas…</p>}
         {carga && p === "consultar" && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
