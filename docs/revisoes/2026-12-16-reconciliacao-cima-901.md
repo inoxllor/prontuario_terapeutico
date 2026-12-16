@@ -20,17 +20,6 @@ O manifesto integral por DCI, grupo, código, registo CIMA, nome de medicamento,
 
 ## Fichas criadas nesta PR (primeiro lote): neomicina e ofloxacina
 
-Foi criada a monografia `neomicina` em `edicao/g01.json`, usando a FT CIMA/AEMPS da **Neomicina Salvat 500 mg comprimidos**, registo 45462, com documento datado de 07/08/2026.
-
-- Âmbito da fonte: comprimidos orais de 500 mg; não extrapolado a outras formas.
-- Indicações e posologia: apenas descontaminação intestinal pré-operatória e hiperamonemia/encefalopatia hepática em adultos, conforme secção 4.2.
-- População pediátrica: a FT consultada recomenda não utilizar abaixo dos 18 anos.
-- Insuficiência renal: a FT não fornece pauta numérica; a ficha não inventa ajuste.
-- Estado: fonte regulamentar estrangeira provisória; revisão clínica e confirmação do RCM português/Infomed pendentes.
-- A ficha não afirma que esta apresentação tenha AIM ou comercialização em Portugal.
-
-Fonte primária: https://cima.aemps.es/cima/dochtml/ft/45462/FT_45462.html
-
 ### Neomicina
 Foi criada a monografia `neomicina` em `edicao/g01.json`, usando a FT CIMA/AEMPS da **Neomicina Salvat 500 mg comprimidos**, registo 45462, com documento datado de 07/08/2026.
 
@@ -56,6 +45,6 @@ Fonte primária: https://cima.aemps.es/cima/dochtml/ft/59653/FT_59653.html
 
 ## Limites e próximos passos
 
-Esta PR **não importa 295 monografias incompletas nem cria 580 fichas sem fonte**. Para cada correspondência CIMA é ainda necessário ler as secções 4.1–4.9, verificar apresentação, concentração, forma, via, indicação e população e redigir a ficha com proveniência. As 26 correspondências revogadas devem ser substituídas por uma fonte vigente ou ficar em revisão. As 580 sem correspondência exigem pesquisa por sinónimos/associações e, depois, fontes regulatórias alternativas.
+Esta PR **não importa automaticamente as restantes 319 correspondências CIMA nem cria 580 fichas sem fonte**. Para cada correspondência CIMA é ainda necessário ler as secções 4.1–4.9, verificar apresentação, concentração, forma, via, indicação e população e redigir a ficha com proveniência. As 26 correspondências revogadas devem ser substituídas por uma fonte vigente ou ficar em revisão. As 580 sem correspondência exigem pesquisa por sinónimos/associações e, depois, fontes regulatórias alternativas.
 
 A API CIMA é um serviço REST público da AEMPS que disponibiliza pesquisa de medicamentos e documentos técnicos; a documentação oficial descreve os parâmetros de princípio ativo e o acesso às secções/documentos da ficha técnica. Isto permite localizar fontes, mas não substitui a validação de cada monografia.
