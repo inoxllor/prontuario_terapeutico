@@ -326,8 +326,12 @@ test("v2: importação valida os dados e não executa HTML", async ({ page }) =>
   page.on("dialog", (d) => { dialogo = true; d.dismiss(); });
   await abrir(page, { rota: "#/dados" });
   await page.fill("#imp", JSON.stringify([{ id: "teste-xss", dci: "<img src=x onerror=alert(1)>Teste XSS", grupo: 1, rcm: "javascript:alert(3)", int: [["a", "b", 9]] }]));
-  await page.getByRole("button", { name: "Importar" }).click();
-  await expect(page.getByTestId("msg-dados")).toContainText("1 fármaco(s) importado(s)");
+  const antes = await page.evaluate(() => localStorage.getItem("prontuario-local"));
+  await page.getByRole("button", { name: "Pré-visualizar importação" }).click();
+  await expect(page.getByTestId("previsao-importacao")).toContainText("1 entrada(s) reconhecida(s)");
+  expect(await page.evaluate(() => localStorage.getItem("prontuario-local"))).toBe(antes);
+  await page.getByRole("button", { name: "Confirmar importação e substituições" }).click();
+  await expect(page.getByTestId("msg-dados")).toContainText("1 fármaco(s) importado(s).");
   await page.goto("./#/ficha/teste-xss");
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("<img src=x onerror=alert(1)>Teste XSS");
   await expect(page.locator("main img")).toHaveCount(0);
@@ -474,4 +478,24 @@ test("v2: layout reflow e capturas de auditoria nos seis breakpoints pedidos", a
     expect(overflowFicha, `scroll horizontal na monografia a ${largura}px`).toBe(false);
     await page.screenshot({ path: `test-results/visual/${testInfo.project.name}-monografia-${largura}.png`, fullPage: true });
   }
+});
+
+test("v2: link de salto funciona por teclado", async ({ page }) => {
+  await page.goto("./");
+  await page.keyboard.press("Tab");
+  const salto = page.getByRole("link", { name: "Saltar para o conteúdo principal" });
+  await expect(salto).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#conteudo")).toBeFocused();
+});
+
+test("v2: verificador anuncia fármaco não encontrado e adição por teclado", async ({ page }) => {
+  await abrir(page, { rota: "#/interacoes" });
+  await page.fill("#int-in", "Fármaco inexistente");
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("status").filter({ hasText: "Não foi encontrado" })).toBeVisible();
+  await page.fill("#int-in", "Ibuprofeno");
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("button", { name: "Retirar Ibuprofeno" })).toBeVisible();
+  await expect(page.getByRole("status").filter({ hasText: "Ibuprofeno adicionado" })).toBeVisible();
 });
