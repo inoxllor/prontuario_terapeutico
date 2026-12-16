@@ -155,3 +155,179 @@ body { min-width: 320px; }
   #conteudo :is(button, [role="button"]) { transition: none; }
   #conteudo :is(button, [role="button"]):active { transform: none; }
 }
+
+
+/* --------------------------------------------------------------------------
+   Redesign visual das fichas — hierarquia, superfícies e navegação.
+   Regras limitadas à monografia; conteúdo e comportamento clínico inalterados.
+   -------------------------------------------------------------------------- */
+@layer components {
+  /* A ficha passa a ter uma coluna editorial clara e ritmo vertical consistente. */
+  #conteudo article[aria-labelledby] {
+    --ficha-surface: color-mix(in srgb, var(--bg) 88%, var(--soft));
+    --ficha-raised: color-mix(in srgb, var(--bg) 94%, white);
+    --ficha-accent-wash: color-mix(in srgb, var(--acc) 8%, var(--bg));
+    gap: 1.15rem;
+  }
+  #conteudo article[aria-labelledby] > h2 {
+    margin-top: .2rem;
+    margin-bottom: .15rem;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.05;
+    letter-spacing: -.045em;
+    font-weight: 800;
+  }
+  #conteudo article[aria-labelledby] > p:first-child {
+    margin-bottom: .15rem;
+    font-size: .72rem;
+    letter-spacing: .075em;
+  }
+  #conteudo article[aria-labelledby] > p:nth-of-type(2) {
+    font-size: .95rem;
+    line-height: 1.45;
+  }
+
+  /* Ações com hierarquia de botão, sem transformar todas no mesmo botão primário. */
+  #conteudo article[aria-labelledby] > .pt-toolbar {
+    gap: .55rem;
+    padding: .65rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--ficha-surface);
+  }
+  #conteudo article[aria-labelledby] > .pt-toolbar > a,
+  #conteudo article[aria-labelledby] > .pt-toolbar > button {
+    min-height: 2.65rem;
+    border-radius: .7rem;
+    border-color: color-mix(in srgb, var(--acc) 18%, var(--line));
+    background: var(--bg);
+    box-shadow: 0 1px 2px rgb(15 23 42 / .04);
+    font-weight: 600;
+    transition: transform 150ms ease, border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
+  }
+  #conteudo article[aria-labelledby] > .pt-toolbar > :first-child {
+    border-color: color-mix(in srgb, var(--acc) 35%, var(--line));
+    background: var(--ficha-accent-wash);
+    color: var(--acc);
+  }
+  #conteudo article[aria-labelledby] > .pt-toolbar > a:hover,
+  #conteudo article[aria-labelledby] > .pt-toolbar > button:hover {
+    border-color: var(--acc);
+    box-shadow: 0 3px 10px color-mix(in srgb, var(--acc) 12%, transparent);
+    transform: translateY(-1px);
+  }
+
+  /* Navegação interna como faixa de separadores, em vez de uma fila de pills soltas. */
+  #conteudo article[aria-labelledby] > nav[aria-label="Navegar na ficha"] {
+    margin-top: .25rem;
+    padding: .45rem;
+    border: 1px solid var(--line);
+    border-radius: .9rem;
+    background: var(--ficha-surface);
+    scrollbar-width: thin;
+  }
+  #conteudo article[aria-labelledby] > nav[aria-label="Navegar na ficha"] ul {
+    width: max-content;
+    min-width: 100%;
+    gap: .2rem;
+  }
+  #conteudo article[aria-labelledby] > nav[aria-label="Navegar na ficha"] a {
+    min-height: 2.55rem;
+    padding-inline: .9rem;
+    border: 1px solid transparent;
+    border-radius: .6rem;
+    background: transparent;
+    color: var(--mut);
+    font-weight: 600;
+    transition: color 150ms ease, background 150ms ease, border-color 150ms ease;
+  }
+  #conteudo article[aria-labelledby] > nav[aria-label="Navegar na ficha"] a[href="#sec-posologia"] {
+    background: var(--acc);
+    color: var(--onacc);
+    box-shadow: 0 2px 6px color-mix(in srgb, var(--acc) 22%, transparent);
+  }
+  #conteudo article[aria-labelledby] > nav[aria-label="Navegar na ficha"] a:not([href="#sec-posologia"]):hover {
+    color: var(--ink);
+    background: var(--bg);
+    border-color: var(--line);
+  }
+
+  /* Posologia: superfície principal, com acento lateral e título de maior presença. */
+  #conteudo article[aria-labelledby] > section[data-testid="posologia"] {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(1rem, 2.5vw, 1.65rem);
+    border: 1px solid color-mix(in srgb, var(--acc) 28%, var(--line));
+    border-radius: 1.15rem;
+    background: linear-gradient(135deg, var(--ficha-accent-wash), var(--bg) 46%);
+    box-shadow: 0 5px 22px color-mix(in srgb, var(--acc) 7%, transparent), 0 1px 2px rgb(15 23 42 / .05);
+  }
+  #conteudo article[aria-labelledby] > section[data-testid="posologia"]::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 4px;
+    background: var(--acc);
+  }
+  #conteudo article[aria-labelledby] > section[data-testid="posologia"] > h3 {
+    margin-bottom: 1.15rem;
+    font-size: clamp(1.45rem, 2.4vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: -.035em;
+  }
+  #conteudo article[aria-labelledby] [data-testid="cartoes-posologia"] > [data-testid="cartao-adultos"] {
+    padding: clamp(.85rem, 2vw, 1.2rem);
+    border: 1px solid var(--line);
+    border-radius: .9rem;
+    background: var(--bg);
+    box-shadow: 0 2px 8px rgb(15 23 42 / .035);
+  }
+  #conteudo article[aria-labelledby] [data-testid="cartoes-posologia"] > [data-testid="cartao-adultos"] table tr:first-child {
+    background: var(--ficha-accent-wash);
+  }
+  #conteudo article[aria-labelledby] [data-testid^="cartao-"]:not([data-testid="cartao-adultos"]) {
+    border-radius: .85rem;
+    border-color: var(--line);
+    background: var(--ficha-surface);
+    padding: 1rem;
+  }
+  #conteudo article[aria-labelledby] [data-testid^="cartao-"] > p:first-child {
+    letter-spacing: .09em;
+    font-size: .68rem;
+  }
+
+  /* As restantes secções deixam de competir com o bloco principal. */
+  #conteudo article[aria-labelledby] details[data-secao] {
+    border-color: var(--line);
+    border-radius: .95rem;
+    background: var(--bg);
+    box-shadow: 0 2px 9px rgb(15 23 42 / .035);
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+  #conteudo article[aria-labelledby] details[data-secao]:hover {
+    border-color: color-mix(in srgb, var(--acc) 32%, var(--line));
+    box-shadow: 0 4px 14px rgb(15 23 42 / .055);
+  }
+  #conteudo article[aria-labelledby] details[data-secao] > summary {
+    min-height: 3.35rem;
+    padding-inline: 1.1rem;
+  }
+  #conteudo article[aria-labelledby] details[data-secao] > summary h3 {
+    font-size: .98rem;
+    font-weight: 700;
+    letter-spacing: -.01em;
+  }
+  #conteudo article[aria-labelledby] details[data-secao][open] > summary {
+    border-bottom: 1px solid var(--line);
+    background: var(--ficha-surface);
+  }
+}
+@media (max-width: 640px) {
+  #conteudo article[aria-labelledby] > .pt-toolbar {
+    margin-inline: -.25rem;
+    padding: .5rem;
+  }
+  #conteudo article[aria-labelledby] > section[data-testid="posologia"] {
+    margin-inline: -.15rem;
+  }
+}

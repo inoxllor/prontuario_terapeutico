@@ -100,6 +100,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
     </>
   );
   const sub = (codigo && c.subs[codigo]) || d.sub;
+  const temDadosPosologia = [d.pos, d.ir, d.ih, d.ped].some((valor) => Boolean(valor?.trim()));
   const acao = "min-h-11 rounded-lg border border-line px-3 text-sm flex items-center no-underline text-ink";
 
   return (
@@ -135,17 +136,17 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <nav aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
         <ul className="flex w-max gap-2 text-sm">
           {[["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]].map(([id, label]) => (
-            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className="inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2">{label}</a></li>
+            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
           ))}
         </ul>
       </nav>
       <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 pt-card p-3 md:px-6 md:py-5">
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
         <PosologiaResumo ficha={d} estado={renal} />
-        <details id="posologia-completa" className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
+        {temDadosPosologia && <details id="posologia-completa" className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
           <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
-        </details>
+        </details>}
       </section>
       <div className="grid gap-4 mt-4 md:grid-cols-[65fr_35fr]">
         <div className="flex flex-col gap-4 min-w-0">

@@ -161,10 +161,21 @@ test("v2: cartão renal sem escalão correspondente não mostra a dose de outro 
   await expect(page.getByTestId("cartao-ir")).not.toContainText("Escalão do doente");
 });
 
-test("v2: cartões da posologia sem texto na ficha mostram o aviso obrigatório", async ({ page }) => {
+test("v2: ficha sem dados de posologia mostra aviso e esconde tabelas completas", async ({ page }) => {
   await semVias(page);
   await abrir(page, { rota: "#/ficha/metoclopramida" });
-  await expect(page.getByTestId("cartao-adultos").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
+  await expect(page.getByTestId("posologia-indisponivel")).toBeVisible();
+  await expect(page.getByTestId("posologia-indisponivel")).toContainText("Não é possível indicar uma dose");
+  await expect(page.getByTestId("posologia-completa")).toHaveCount(0);
+  await expect(page.getByTestId("cartao-adultos")).toHaveCount(0);
+});
+
+test("v2: cartões da posologia com campo vazio mostram o aviso obrigatório", async ({ page }) => {
+  // Ficha real com posologia parcial: clemastina tem secções vazias noutros campos;
+  // metformina tem pos e IR — usar ficha local só com pos para cartões parciais.
+  await semVias(page, "10 mg PO até 3 vezes/dia.");
+  await abrir(page, { rota: "#/ficha/metoclopramida" });
+  await expect(page.getByTestId("cartao-adultos")).toContainText("10 mg PO");
   await expect(page.getByTestId("cartao-ir").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
 });
 
