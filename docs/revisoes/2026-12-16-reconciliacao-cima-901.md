@@ -18,7 +18,7 @@ A seleção é automatizada por princípio ativo/VTM e compatibilidade de via. O
 
 O manifesto integral por DCI, grupo, código, registo CIMA, nome de medicamento, URL da ficha técnica, data do documento e estado de revogação está em [inventario-cima-901.json](./2026-12-16-inventario-cima-901.json).
 
-## Primeira ficha criada nesta PR: neomicina
+## Fichas criadas nesta PR (primeiro lote): neomicina e ofloxacina
 
 Foi criada a monografia `neomicina` em `edicao/g01.json`, usando a FT CIMA/AEMPS da **Neomicina Salvat 500 mg comprimidos**, registo 45462, com documento datado de 07/08/2026.
 
@@ -30,6 +30,29 @@ Foi criada a monografia `neomicina` em `edicao/g01.json`, usando a FT CIMA/AEMPS
 - A ficha não afirma que esta apresentação tenha AIM ou comercialização em Portugal.
 
 Fonte primária: https://cima.aemps.es/cima/dochtml/ft/45462/FT_45462.html
+
+### Neomicina
+Foi criada a monografia `neomicina` em `edicao/g01.json`, usando a FT CIMA/AEMPS da **Neomicina Salvat 500 mg comprimidos**, registo 45462, com documento datado de 07/08/2026.
+
+- Âmbito: comprimidos orais de 500 mg; não extrapolado a outras formas.
+- Indicações/posologia: descontaminação intestinal pré-operatória e hiperamonemia/encefalopatia hepática em adultos, conforme secção 4.2.
+- Pediatria: a FT recomenda não utilizar abaixo dos 18 anos.
+- Insuficiência renal: sem pauta numérica na FT; não foi inventado ajuste.
+- Estado: fonte regulamentar estrangeira provisória; revisão clínica e confirmação do RCM português/Infomed pendentes.
+- Não se afirma AIM/comercialização em Portugal.
+
+Fonte primária: https://cima.aemps.es/cima/dochtml/ft/45462/FT_45462.html
+
+### Ofloxacina
+Foi criada a monografia `ofloxacina` em `edicao/g01.json`, usando a FT CIMA/AEMPS **OFLOVIR 200 mg comprimidos**, registo 59653, com documento datado de 20/06/2025.
+
+- Âmbito: comprimidos orais de 200 mg; não extrapolado a formas oftálmicas ou outras apresentações.
+- Posologia separada por indicação e duração, conforme secção 4.2; inclui ajuste renal numérico e limite na insuficiência hepática grave.
+- Mantidas as restrições de utilização da FT: adultos, indicações limitadas e utilização apenas quando outras opções antibacterianas recomendadas não sejam apropriadas em determinadas infeções.
+- Estado: fonte regulamentar estrangeira provisória; revisão clínica e confirmação do RCM português/Infomed pendentes.
+- Não se afirma AIM/comercialização em Portugal.
+
+Fonte primária: https://cima.aemps.es/cima/dochtml/ft/59653/FT_59653.html
 
 ## Limites e próximos passos
 
