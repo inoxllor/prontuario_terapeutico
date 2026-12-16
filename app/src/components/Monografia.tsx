@@ -136,7 +136,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       <nav aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
         <ul className="flex w-max gap-2 text-sm">
           {[["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]].map(([id, label]) => (
-            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2">{label}</a></li>
+            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
           ))}
         </ul>
       </nav>
