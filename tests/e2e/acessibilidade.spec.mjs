@@ -58,8 +58,9 @@ for (const tema of TEMAS_COMPLETOS) {
 test("contraste dos tokens de texto, botões e limites nos doze temas", async ({ page }) => {
   const temas = ["auto", "light", "dark", "papel", "menta", "ceu", "contraste-claro", "grafite", "meia-noite", "oceano", "ambar", "contraste-escuro"];
   for (const tema of temas) {
-    await page.addInitScript((t) => localStorage.setItem("prontuario-tema", t), tema);
     await page.goto("./");
+    await page.evaluate((t) => localStorage.setItem("prontuario-tema", t), tema);
+    await page.reload();
     const resultado = await page.evaluate(() => {
       const css = getComputedStyle(document.documentElement);
       const cor = (nome) => css.getPropertyValue(nome).trim();
