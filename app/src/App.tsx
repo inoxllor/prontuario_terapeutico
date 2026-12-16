@@ -65,6 +65,23 @@ export function App() {
   const p = rota.pagina;
   const recarregarLocais = () => setVersaoLocais((n) => n + 1);
 
+  // O título do documento acompanha a rota para orientar utilizadores de leitores de ecrã e separadores.
+  useEffect(() => {
+    const titulos: Record<string, string> = {
+      consultar: "Consultar medicamentos",
+      ficha: ficha ? `${ficha.dci} — Monografia` : "Ficha não encontrada",
+      indices: "Índices terapêuticos",
+      interacoes: "Verificador de interações",
+      favoritos: "Favoritos e histórico",
+      novo: "Adicionar medicamento",
+      editar: ficha ? `Editar ${ficha.dci}` : "Editar ficha",
+      comparar: "Comparar medicamentos",
+      calculadoras: "Calculadoras clínicas",
+      dados: "Dados e cópias de segurança",
+    };
+    document.title = `${titulos[p] ?? "Consultar medicamentos"} | Prontuário Clínico`;
+  }, [p, ficha?.id, ficha?.dci]);
+
   return (
     <>
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-bg focus:p-2">Saltar para o conteúdo</a>
