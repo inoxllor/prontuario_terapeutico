@@ -52,10 +52,12 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
         <label className="sr-only" htmlFor="int-in">Fármaco</label>
         <input id="int-in" list="int-dl" required aria-required="true" aria-describedby="int-ajuda" autoComplete="off" value={texto} onChange={(e) => { setTexto(e.target.value); setEstado(""); }} placeholder="Escreva um fármaco e prima Enter"
           className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
-        <datalist id="int-dl">{fichas.map((f) => <option key={f.id} value={f.dci} />)}</datalist>\n        <small id="int-ajuda" className="basis-full text-sm text-mut">Campo obrigatório. Pode escrever a DCI e premir Enter ou selecionar uma sugestão.</small>
+        <datalist id="int-dl">{fichas.map((f) => <option key={f.id} value={f.dci} />)}</datalist>
+        <small id="int-ajuda" className="basis-full text-sm text-mut">Campo obrigatório. Pode escrever a DCI e premir Enter ou selecionar uma sugestão.</small>
         <button className="min-h-11 rounded-lg bg-acc text-onacc px-4 font-medium">Juntar</button>
       </form>
-      <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">{estado}</p>\n      <ul className="flex flex-wrap gap-2 mt-3" aria-label="Fármacos selecionados">
+      <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">{estado}</p>
+      <ul className="flex flex-wrap gap-2 mt-3" aria-label="Fármacos selecionados">
         {selecionadas.map((f) => (
           <li key={f.id}><button type="button" onClick={() => setIds(ids.filter((i) => i !== f.id))} className="min-h-11 rounded-full border border-line bg-soft px-3" aria-label={`Retirar ${f.dci}`}>{f.dci} ✕</button></li>
         ))}
@@ -69,7 +71,7 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
           <>
             <h3 className="pt-section-heading font-semibold">Interações registadas</h3>
             {alertas.length === 0
-              ? <p className="font-medium">Sem interações registadas entre estes fármacos.</p><p className="text-sm mt-1">Isto significa apenas que não há registos na base consultada; não demonstra ausência de risco clínico.</p>
+              ? <><p className="font-medium">Sem interações registadas entre estes fármacos.</p><p className="text-sm mt-1">Isto significa apenas que não há registos na base consultada; não demonstra ausência de risco clínico.</p></>
               : <ul className="divide-y divide-line">{alertas.map((a, n) => <Alerta key={n} a={a} />)}</ul>}
             <h3 className="pt-section-heading font-semibold mt-4">Possível duplicação terapêutica</h3>
             <div data-testid="duplicacoes">
