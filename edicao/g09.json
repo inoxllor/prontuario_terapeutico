@@ -439,7 +439,7 @@
   "cod": "9.1.7",
   "marcas": "Nimed; genéricos",
   "apres": "comp. 100 mg; saquetas 100 mg",
-  "ind": "Dor aguda; dismenorreia primária (2.ª linha, por hepatotoxicidade).",
+  "ind": "Dor aguda e dismenorreia primária; utilizar apenas como tratamento de 2.ª linha.",
   "ea": "Hepatotoxicidade (incluindo insuficiência hepática fulminante); toxicidade GI; lesão renal.",
   "ci": "Hepatotoxicidade prévia; doença hepática; consumo de álcool; associação com outros hepatotóxicos; febre e sintomas gripais; como outros AINE.",
   "prec": "Duração máxima 15 dias. Suspender se sintomas de lesão hepática.",
@@ -461,13 +461,13 @@
     2
    ]
   ],
-  "pos": "100 mg 2×/dia após as refeições, máx. 15 dias.",
+  "pos": "100 mg 2×/dia após as refeições. Utilizar a dose eficaz mínima durante o menor período possível; máximo 15 dias por ciclo de tratamento.",
   "ir": "ClCr <30: contraindicada.",
   "ih": "Contraindicada.",
   "ped": "Contraindicada <12 anos.",
   "gr": "Contraindicada no 3.º trimestre; evitar.",
   "tags": "aine",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "fonte": "EMA, texto harmonizado do Anexo III do procedimento do artigo 107 para nimesulida sistémica, secções 4.1–4.4 (inclui 2.ª linha, posologia, duração máxima e restrições hepáticas/renais); consultado em 16-12-2026: https://www.ema.europa.eu/es/documents/referral/nimesulide-article-107-procedures-annex-iii_es.pdf. Fonte regulamentar europeia, não RCM português específico; posologia provisória até confirmação no RCM PT em vigor.",
   "vias": "PO"
  },
  {
