@@ -51,7 +51,7 @@ export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: Func
         <label className="flex items-center gap-2 col-span-2 sm:col-span-1"><input type="checkbox" checked={!!v.r1} onChange={set("r1")} /> Arredondar Cr &lt;1,0 para 1,0 mg/dL</label>
       </div>
       <div className="mt-4" data-testid="resultado-renal" aria-live="polite">
-        {!r ? <p className="text-mut text-sm">Preencha idade, peso e creatinina.</p> : (
+        {!r ? <p className="text-mut text-sm">Introduza valores válidos. Esta calculadora utiliza equações para adultos (18–120 anos); não se destina a crianças, gravidez ou lesão renal aguda.</p> : (
           <>
             <dl className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <div className="rounded-lg bg-soft p-3"><dt className="text-sm text-mut">ClCr (Cockcroft-Gault)</dt><dd className="text-2xl font-bold" data-testid="cg">{f0(r.cg)}</dd><dd className="text-xs text-mut">mL/min · {r.motivoPeso}, {f1(r.pesoUsado)} kg</dd></div>
