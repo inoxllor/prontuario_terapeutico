@@ -103,6 +103,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   const fonte = (
     <>
       <Bloco titulo="Fonte documental" v={d.fonte} />
+      <p className="text-sm text-mut mb-4">Última atualização desta ficha: {d.atualizado ? dataPT(d.atualizado) : "data não registada"}. Estado de validação indicado no cabeçalho; revisão interna não substitui confirmação no RCM em vigor.</p>
       <div className="mb-4"><h4 className="font-semibold mb-1">RCM</h4>{d.rcm ? <a href={d.rcm} target="_blank" rel="noopener noreferrer" className="text-acc underline">RCM deste medicamento ↗</a> : <Texto />}</div>
       {d.notas && <Bloco titulo="Notas" v={d.notas} />}
       <HistoricoAlteracoes id={d.id} />
