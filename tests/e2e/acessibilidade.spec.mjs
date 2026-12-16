@@ -40,3 +40,17 @@ test("título do documento acompanha a rota", async ({ page }) => {
   await page.goto("./#/interacoes");
   await expect(page).toHaveTitle("Verificador de interações | Prontuário Clínico");
 });
+
+const TEMAS_COMPLETOS = ["auto", "light", "dark", "papel", "menta", "ceu", "contraste-claro", "grafite", "meia-noite", "oceano", "ambar", "contraste-escuro"];
+const ROTAS_CRITICAS = [["lista", ""], ["monografia", "#/ficha/metformina"], ["interacoes", "#/interacoes"], ["formulario", "#/novo"], ["importacao", "#/dados"]];
+for (const tema of TEMAS_COMPLETOS) {
+  for (const [nome, rota] of ROTAS_CRITICAS) {
+    test(`WCAG 2.2 AA: ${nome} no tema ${tema}`, async ({ page }) => {
+      await page.addInitScript((t) => localStorage.setItem("prontuario-tema", t), tema);
+      await page.goto("./" + rota);
+      await expect(page.getByRole("status")).toContainText("fármacos");
+      const resultado = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+      expect(resultado.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}×`)).toEqual([]);
+    });
+  }
+}
