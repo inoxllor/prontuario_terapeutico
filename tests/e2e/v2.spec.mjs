@@ -28,9 +28,13 @@ async function semVias(page, pos = "") {
     localStorage.setItem("prontuario-local", JSON.stringify(locais));
   }, pos);
 }
+async function abrirCaixa(locator) {
+  const aberta = await locator.evaluate((el) => el.open);
+  if (!aberta) await locator.locator("summary").click();
+}
 const abrirPosologia = async (page, id) => {
   await page.goto(`./#/ficha/${id}`);
-  await page.getByTestId("posologia-completa").locator("summary").click();
+  await abrirCaixa(page.getByTestId("posologia-completa"));
 };
 
 test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async ({ page }) => {
@@ -50,10 +54,12 @@ test("v2: pesquisa e abre monografia com secções e estado de validação", asy
   // Ordem de consulta: Posologia primeiro, depois Indicações, Interações, Contraindicações, Reações adversas, Precauções.
   const titulos = await page.locator("article h3").allTextContents();
   expect(titulos.slice(0, 6).map((t) => t.replace(/^\W+\s/u, ""))).toEqual(["Posologia", "Indicações", "Interações clinicamente relevantes", "Contraindicações", "Reações adversas", "Precauções"]);
-  // secções secundárias recolhidas, abrem com o teclado
+  // todas as secções começam abertas; continuam recolhíveis e reabrem com o teclado
   const ea = page.locator('details[data-secao="ea"]');
-  await expect(ea).not.toHaveAttribute("open", "");
+  await expect(ea).toHaveAttribute("open", "");
   await ea.locator("summary").focus();
+  await page.keyboard.press("Enter");
+  await expect(ea).not.toHaveAttribute("open", "");
   await page.keyboard.press("Enter");
   await expect(ea).toHaveAttribute("open", "");
 });
@@ -61,14 +67,14 @@ test("v2: pesquisa e abre monografia com secções e estado de validação", asy
 test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
   await abrir(page, { rota: "#/ficha/clemastina" });
   const sec = page.locator('details[data-secao="pop"]');
-  await sec.locator("summary").click();
+  await abrirCaixa(sec);
   await expect(sec.locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
 });
 
 test("v2: ficha mostra o código ATC com fonte, data e estado não validado", async ({ page }) => {
   await abrir(page);
   await page.goto("./#/ficha/paracetamol");
-  await page.locator('details[data-secao="fonte"] summary').click();
+  await abrirCaixa(page.locator('details[data-secao="fonte"]'));
   const atc = page.getByTestId("atc");
   await expect(atc).toContainText("N02BE01");
   await expect(atc).toContainText("OMS");
@@ -149,7 +155,7 @@ test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rá
   await expect(page.getByTestId("cartao-ir")).toContainText("48/48 h");
   await expect(page.getByTestId("cartao-ir")).toContainText("Escalão do doente");
   // tabelas completas e calculadora continuam disponíveis
-  await page.getByTestId("posologia-completa").locator("summary").click();
+  await abrirCaixa(page.getByTestId("posologia-completa"));
   await expect(page.locator("[data-ativo]")).toBeVisible();
   // ficha sem texto num campo mostra o aviso obrigatório no cartão, sem inventar valores
 });
