@@ -49,6 +49,8 @@ jobs:
         run: npm test -- --run
       - name: Build
         run: npm run build
+      - name: Validar HTML do documento de entrada
+        run: npx --yes html-validate@10 app/index.html
       - name: Instalar Chromium
         run: npx playwright install --with-deps chromium
       - name: Testes de interface (Playwright, desktop e telemóvel)
