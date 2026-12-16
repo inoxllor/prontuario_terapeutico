@@ -70,8 +70,8 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
       <textarea id="imp" aria-describedby="imp-ajuda" value={texto} onChange={(e) => { setTexto(e.target.value); setPrevisao(null); setMsg(""); }} className="w-full min-h-36 rounded-lg border border-line bg-bg p-3 font-mono text-sm" />
       <p id="imp-ajuda" className="text-xs text-mut mt-1">A pré-visualização não altera os dados guardados. Só a confirmação aplica a importação.</p>
       <button type="button" onClick={previsualizar} disabled={!texto.trim()} className="mt-2 min-h-11 rounded-lg border border-line px-5 font-medium disabled:opacity-50">Pré-visualizar importação</button>
-      {previsao && <div className="mt-3 rounded-lg border border-line bg-soft p-3" data-testid="previsao-importacao">
-        <h4 className="font-semibold">Pré-visualização — {previsao.total} entrada(s)</h4>
+      {previsao && <div role="status" aria-live="polite" aria-labelledby="titulo-previsao" className="mt-3 rounded-lg border border-line bg-soft p-3" data-testid="previsao-importacao">
+        <h4 id="titulo-previsao" className="font-semibold">Pré-visualização — {previsao.total} entrada(s)</h4>
         <ul className="mt-1 list-disc pl-5 text-sm">
           <li>{previsao.validos} entrada(s) reconhecida(s)</li>
           <li>{previsao.invalidos} entrada(s) inválida(s) que serão ignoradas</li>
