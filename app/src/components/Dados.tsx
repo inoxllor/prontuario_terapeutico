@@ -1,11 +1,14 @@
 import { useState } from "react";
 import type { FichaApp } from "../types/medicamento";
 import { importar, paraExportar } from "../services/locais";
+import { normalizarFicha } from "../services/dados";
+import { slug } from "../domain/texto";
 
 /** Exportação e importação das fichas do utilizador (JSON, mesmo formato da v1 e do farmacos.json). */
 export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: () => void }) {
   const [texto, setTexto] = useState("");
   const [msg, setMsg] = useState("");
+  const [previsao, setPrevisao] = useState<{ texto: string; total: number; validos: number; invalidos: number; substituicoes: number; repetidos: number } | null>(null);
   const minhas = paraExportar(fichas);
   const json = JSON.stringify(minhas, null, 1);
   const copiar = async () => {
@@ -19,9 +22,39 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
     a.click();
     URL.revokeObjectURL(a.href);
   };
-  const fazerImportacao = () => {
-    try { const n = importar(texto); setMsg(`${n} fármaco(s) importado(s).`); aoImportar(); }
-    catch (e) { setMsg(`JSON inválido: ${e instanceof Error ? e.message : String(e)}`); }
+  const previsualizar = () => {
+    try {
+      const lista: unknown = JSON.parse(texto);
+      if (!Array.isArray(lista)) throw new Error("O ficheiro deve conter uma lista JSON de fármacos.");
+      const existentes = new Set(fichas.filter((f) => f.origem !== "base").map((f) => f.id));
+      const vistos = new Set<string>();
+      let validos = 0, invalidos = 0, substituicoes = 0, repetidos = 0;
+      for (const item of lista) {
+        const f = normalizarFicha(item);
+        if (!f) { invalidos++; continue; }
+        validos++;
+        const id = slug(f.id) || slug(f.dci);
+        if (vistos.has(id)) repetidos++;
+        else if (existentes.has(id)) substituicoes++;
+        vistos.add(id);
+      }
+      setPrevisao({ texto, total: lista.length, validos, invalidos, substituicoes, repetidos });
+      setMsg("");
+    } catch (e) {
+      setPrevisao(null);
+      setMsg(`Não foi possível pré-visualizar a importação: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  };
+  const confirmarImportacao = () => {
+    if (!previsao || previsao.texto !== texto) return;
+    try {
+      const n = importar(previsao.texto);
+      setMsg(`Importação concluída: ${n} fármaco(s) importado(s). ${previsao.invalidos} entrada(s) inválida(s) ignorada(s); ${previsao.substituicoes + previsao.repetidos} substituição(ões) confirmada(s).`);
+      setPrevisao(null);
+      aoImportar();
+    } catch (e) {
+      setMsg(`Importação não efetuada: ${e instanceof Error ? e.message : String(e)}`);
+    }
   };
   const botao = "min-h-11 rounded-lg border border-line px-4";
   return (
