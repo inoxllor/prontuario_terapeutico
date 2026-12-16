@@ -6408,5 +6408,12 @@
    "concordaEma": null,
    "nota": "Classificação para a apresentação oral intestinal consultada; outras vias podem ter códigos ATC diferentes."
   }
+  ,"ofloxacina": {
+   "codigos": ["J01MA01"],
+   "nomes": ["ofloxacin"],
+   "ema": [],
+   "concordaEma": null,
+   "nota": "Classificação WHO para a apresentação oral sistémica consultada."
+  }
  }
 }
