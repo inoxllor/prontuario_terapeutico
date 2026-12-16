@@ -1,0 +1,41 @@
+diff --git a/app/src/components/Monografia.tsx b/app/src/components/Monografia.tsx
+index f18ee72..ad92a4a 100644
+--- a/app/src/components/Monografia.tsx
++++ b/app/src/components/Monografia.tsx
+@@ -136,7 +136,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito,
+       <nav aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
+         <ul className="flex w-max gap-2 text-sm">
+           {[["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]].map(([id, label]) => (
+-            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className="inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2">{label}</a></li>
++            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2">{label}</a></li>
+           ))}
+         </ul>
+       </nav>
+diff --git a/tests/e2e/v2.spec.mjs b/tests/e2e/v2.spec.mjs
+index 68b0783..3435383 100644
+--- a/tests/e2e/v2.spec.mjs
++++ b/tests/e2e/v2.spec.mjs
+@@ -161,10 +161,21 @@ test("v2: cartão renal sem escalão correspondente não mostra a dose de outro
+   await expect(page.getByTestId("cartao-ir")).not.toContainText("Escalão do doente");
+ });
+ 
+-test("v2: cartões da posologia sem texto na ficha mostram o aviso obrigatório", async ({ page }) => {
++test("v2: ficha sem dados de posologia mostra aviso e esconde tabelas completas", async ({ page }) => {
+   await semVias(page);
+   await abrir(page, { rota: "#/ficha/metoclopramida" });
+-  await expect(page.getByTestId("cartao-adultos").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
++  await expect(page.getByTestId("posologia-indisponivel")).toBeVisible();
++  await expect(page.getByTestId("posologia-indisponivel")).toContainText("Não é possível indicar uma dose");
++  await expect(page.getByTestId("posologia-completa")).toHaveCount(0);
++  await expect(page.getByTestId("cartao-adultos")).toHaveCount(0);
++});
++
++test("v2: cartões da posologia com campo vazio mostram o aviso obrigatório", async ({ page }) => {
++  // Ficha real com posologia parcial: clemastina tem secções vazias noutros campos;
++  // metformina tem pos e IR — usar ficha local só com pos para cartões parciais.
++  await semVias(page, "10 mg PO até 3 vezes/dia.");
++  await abrir(page, { rota: "#/ficha/metoclopramida" });
++  await expect(page.getByTestId("cartao-adultos")).toContainText("10 mg PO");
+   await expect(page.getByTestId("cartao-ir").locator('[data-vazio="true"]')).toHaveText("Informação não disponível ou não validada.");
+ });
+ 
