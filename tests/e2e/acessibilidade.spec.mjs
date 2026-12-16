@@ -13,7 +13,7 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
       await page.addInitScript((t) => localStorage.setItem("prontuario-tema", t), tema);
       await page.goto("./" + rota);
       await expect(page.getByRole("status")).toContainText("fármacos");
-      const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+      const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
       const resumo = r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}× — ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`);
       expect(resumo).toEqual([]);
     });
@@ -27,7 +27,16 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
     await expect(page.getByRole("status")).toContainText("fármacos");
     await page.getByTestId("posologia-completa").locator("summary").click();
     await expect(page.locator("[data-ativo]")).toBeVisible();
-    const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+    const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
     expect(r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}× — ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);
   });
 }
+
+test("título do documento acompanha a rota", async ({ page }) => {
+  await page.goto("./");
+  await expect(page).toHaveTitle("Consultar medicamentos | Prontuário Clínico");
+  await page.goto("./#/ficha/metformina");
+  await expect(page).toHaveTitle("Metformina — Monografia | Prontuário Clínico");
+  await page.goto("./#/interacoes");
+  await expect(page).toHaveTitle("Verificador de interações | Prontuário Clínico");
+});
