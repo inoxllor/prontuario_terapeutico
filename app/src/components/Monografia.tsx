@@ -49,7 +49,7 @@ function Secao({ id, titulo, icone, tom = "bg-bg", fechada, children }: { id: st
   return (
     <details id={`sec-${id}`} open={!fechada} className={`group scroll-mt-24 pt-card ${tom} overflow-hidden`} data-secao={id}>
       <summary className="cursor-pointer min-h-12 flex items-center justify-between gap-2 px-4 list-none [&::-webkit-details-marker]:hidden">
-        <h3 className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</h3>
+        <span role="heading" aria-level={3} className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</span>
         <span aria-hidden="true" className="text-mut transition-transform group-open:rotate-90">▸</span>
       </summary>
       <div className="px-4 pb-4">{children}</div>
@@ -134,7 +134,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
         <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
         <a href={`#/comparar?ids=${encodeURIComponent(d.id)}`} className={acao}>Comparar</a>
-        <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button>
+        <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button><span className="sr-only" role="status" aria-live="polite">{copiado ? "DCI copiada para a área de transferência." : ""}</span>
         <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
         {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
       </div>
