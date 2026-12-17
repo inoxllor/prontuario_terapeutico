@@ -11,6 +11,23 @@ Este ficheiro é o ponto de entrada para qualquer sessão Claude que trabalhe ne
 - Não guardar segredos, tokens, dados de doentes ou credenciais no repositório, issues, logs ou commits.
 - Antes de alterar, ler este ficheiro e os documentos relevantes. Verificar sempre o estado atual do GitHub; este contexto pode ficar desatualizado.
 
+## Poupança de créditos (prioritário)
+O responsável paga uma subscrição limitada. O Claude fica para o raciocínio clínico, a arquitetura e as decisões; o trabalho mecânico vai primeiro para ferramentas gratuitas, e o Claude só assume quando estas não chegam ou esgotaram a quota.
+
+Ordem de trabalho:
+1. **Scripts e CI (custo zero):** validação de JSON, ids repetidos, campos obrigatórios e formato do ajuste renal estão em `scripts/validar-dados.mjs` e `scripts/lib/dados.mjs`, corridos pelo `testes.yml` junto com `tsc --noEmit`, vitest e Playwright. Uma verificação repetitiva nova entra nesses scripts, não fica a ser feita à mão pelo Claude.
+2. **Dados da CIMA por bot:** pesquisa, escolha da FT e descarga das secções 4.x fazem-se com `scripts/reconciliar.mjs --inventario` → `scripts/enriquecer_cima.py --secoes` (ou o workflow `inventario-diario.yml`). O Claude não consulta a API ficha a ficha nem copia texto que o bot já guardou; trabalha sobre o JSON gerado. Assim o catálogo cresce para além das fichas iniciais da v1 sem gastar créditos na recolha.
+3. **Revisão de PRs:** o CodeRabbit revê primeiro (grátis). O Claude só trata os comentários dele e o que exigir juízo clínico.
+4. **Rascunhos e pesquisa simples:** preferir outro modelo gratuito (por exemplo Gemini, ver `GEMINI.md`) ou o próprio bot; o Claude revê o resultado em vez de o escrever de raiz.
+5. **Claude:** decisões clínicas, conflitos entre fontes, arquitetura e revisão final.
+
+Regras de sessão:
+- Modelo: `.claude/settings.json` usa `opusplan` (Opus para planear, Sonnet para executar). Mudar para Opus só em raciocínio clínico difícil ou arquitetura; tarefas de rotina ficam no Sonnet.
+- Sem subagentes em paralelo, salvo pedido explícito do responsável. Agentes de revisão usam Sonnet ou Haiku (ver `.claude/agents/`).
+- Ler só o necessário: no `index.html` usar `rg -n` e ler a janela à volta (`const PT` é uma linha enorme, `const B` tem uma ficha por linha); em `edicao/*.json` e `atc.json` localizar pelo `id`.
+- Depois de uma falha de testes, voltar a correr só os testes que falharam; não repetir uma bateria que passou sem alterações entretanto.
+- Lotes grandes num só PR em vez de muitos PRs pequenos: cada ronda de revisão custa créditos.
+
 ## Objetivo do produto
 Prontuário clínico de medicamentos para prática clínica em Portugal:
 - Site: https://inoxllor.github.io/prontuario_terapeutico/
