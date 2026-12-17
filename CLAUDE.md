@@ -34,6 +34,7 @@ Regras de sessão:
 Automação gratuita já ligada (D26):
 - `gemini-traducao.yml` (diário e manual): o Gemini traduz e resume as fichas `rascunho-cima` e abre PR marcado `traducao-automatica`; o Claude só revê onde o CodeRabbit ou o RG assinalarem dúvida.
 - `coderabbit-pedir-revisao.yml`: escreve `@coderabbitai review` em cada PR novo (o CodeRabbit deixou de rever sozinho repositórios com menos de 10 estrelas).
+- `pr-agent.yml`: segundo revisor grátis (PR-Agent da Qodo com Gemini) em cada PR; comandos `/review`, `/ask`, `/improve` nos comentários.
 - `gemini-coderabbit.yml`: o Gemini CLI aplica as correções não clínicas pedidas pelo CodeRabbit; as clínicas ficam para o Claude/RG.
 - `cima-alteracoes.yml` (semanal): issue com as fichas cuja FT mudou na CIMA; `ema-novidades.yml` (mensal): novidades da EMA.
 - Nada clínico fica validado sem o RG.
