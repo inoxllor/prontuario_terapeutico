@@ -2795,5 +2795,70 @@
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/98058001/FT_98058001.html",
 "fonte": "Ficha técnica COMBIVIR 150 MG/300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 98058001), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+"id": "mefloquina",
+"dci": "Mefloquina",
+"grupo": 1,
+"cod": "1.4.2",
+"marcas": "Mephaquin Lactab",
+"apres": "comp. revestido 250 mg de mefloquina base (275 mg de cloridrato), ranhurado em cruz; embalagens de 4, 6 e 8 comprimidos",
+"ind": "Malária: profilaxia (sobretudo viajantes para regiões de risco elevado de P. falciparum resistente a outros antipalúdicos); tratamento por via oral (sobretudo P. falciparum resistente; também P. vivax ou infeção mista); tratamento de emergência (stand-by) em automedicação quando não há médico acessível nas 24 h seguintes.",
+"ea": "Muito frequentes: sonhos anormais, insónia. Frequentes: ansiedade, depressão, tonturas, cefaleias, vertigens, distúrbios visuais, náuseas, vómitos, diarreia, dor abdominal, prurido. Frequência desconhecida (graves): reações psiquiátricas (alucinações, psicose, paranoia, ideação/tentativa de suicídio, suicídio), convulsões, neuropatia periférica, encefalopatia, neuropatia ótica e alterações da retina, acufeno e surdez (por vezes prolongados), bloqueio AV e outras alterações da condução, pneumonite, agranulocitose, anemia aplástica, hepatite, pancreatite, síndrome de Stevens-Johnson, insuficiência renal aguda. As reações neuropsiquiátricas (depressão, tonturas, vertigens, perda de equilíbrio) podem persistir meses após a suspensão.",
+"ci": "Hipersensibilidade à mefloquina ou a substâncias relacionadas (quinina, quinidina). Profilaxia em doentes com depressão ativa ou história de depressão, perturbação de ansiedade generalizada, psicose, esquizofrenia ou outra doença psiquiátrica, tentativas/pensamentos suicidas ou comportamentos autoagressivos, ou história de convulsões de qualquer origem. Halofantrina durante a profilaxia/tratamento ou até 15 semanas após a última dose (QTc potencialmente fatal). História de febre da água negra. Insuficiência hepática grave.",
+"prec": "Sintomas psiquiátricos (insónia, pesadelos, ansiedade aguda, depressão, agitação, confusão) podem anteceder reações graves: na profilaxia, suspender e substituir por outro antipalúdico; podem surgir ou persistir após a suspensão. Epilepsia: usar só no tratamento (não em stand-by) e por motivos de força maior. Suspender se neuropatia (dor, ardor, formigueiro, dormência, fraqueza). Alterações oculares, dispneia/tosse seca/febre (pneumonite) ou palpitações/arritmia: avaliação médica. Insuficiência hepática: eliminação prolongada. Insuficiência renal: precaução (dados limitados). Uso >1 ano: avaliar função hepática e exame oftalmológico periodicamente. Mulheres em idade fértil: contraceção eficaz durante o uso e até 3 meses após a última dose. Considerar hipoglicemia na hipoglicemia hiperinsulinémica congénita. Contém lactose. Resistência de P. falciparum sobretudo no Sudeste Asiático. Precaução na condução, pilotagem, máquinas e mergulho (tonturas, alterações neuropsiquiátricas, mesmo após a suspensão).",
+"intx": "Halofantrina: contraindicada até 15 semanas após a última dose (QTc). Cetoconazol: ↑ mefloquina, risco de QTc também até 15 semanas após a última dose. Quinina, quinidina, cloroquina: alterações do ECG; após quinina IV esperar ≥12 h antes da mefloquina. Outros fármacos que alteram a condução (antiarrítmicos, bloqueadores beta, bloqueadores dos canais de cálcio, anti-histamínicos H1, tricíclicos, fenotiazinas): pode prolongar o QTc. Anticonvulsivantes (ácido valproico, carbamazepina, fenobarbital, fenitoína): ↓ níveis, perda de controlo das convulsões; monitorizar níveis e ajustar dose. Fármacos que baixam o limiar convulsivo (tricíclicos, ISRS, bupropiona, antipsicóticos, tramadol, cloroquina, alguns antibióticos): ↑ risco de convulsões. Indutores (rifampicina, carbamazepina, fenitoína, efavirenz) ou inibidores do CYP3A4: alteram a concentração de mefloquina; vigiar. Vacina oral viva contra a febre tifoide: completar ≥3 dias antes da 1.ª dose. Anticoagulantes e antidiabéticos: avaliar o efeito antes da partida.",
+"int": [
+[
+"halofantrina",
+"prolongamento do QTc potencialmente fatal; contraindicada até 15 semanas após a última dose de mefloquina",
+3
+],
+[
+"cetoconazol",
+"↑ mefloquina; risco de prolongamento do QTc até 15 semanas após a última dose",
+2
+],
+[
+"quinina, quinidina",
+"alterações do ECG; após quinina esperar ≥12 h antes da mefloquina",
+2
+],
+[
+"qt",
+"pode prolongar o QTc",
+2
+],
+[
+"antiepileptico",
+"↓ níveis do anticonvulsivante, perda de controlo das convulsões; monitorizar níveis e ajustar dose",
+2
+],
+[
+"antidepressivo-triciclico, isrs, antipsicotico, tramadol, bupropiona, cloroquina",
+"↓ limiar convulsivo: ↑ risco de convulsões",
+2
+],
+[
+"indutor-forte, cyp3a4-forte",
+"alteram a concentração de mefloquina (consequências desconhecidas); vigiar",
+2
+],
+[
+"vacina-viva",
+"vacina oral viva contra a febre tifoide: possível atenuação da imunização; completar ≥3 dias antes da 1.ª dose",
+2
+]
+],
+"pos": "Profilaxia: 5 mg/kg 1×/semana, no mesmo dia; >45 kg: 1 comp. (250 mg)/semana. Iniciar 10 dias antes da partida (1.ª dose 10 dias e 2.ª dose 3 dias antes) e manter até 4 semanas após sair da zona endémica.\nProfilaxia de última hora (sem 10 dias de antecedência): dose de carga = dose semanal em 3 dias consecutivos, depois dose semanal; mais efeitos adversos.\nTratamento: dose total 20–25 mg/kg, que pode ser dividida em 2–3 tomas com 6–8 h de intervalo; 45–60 kg: 5 comp. (3+2); >60 kg: 6 comp. (3+2+1); sem experiência acima de 6 comp. Semi-imunes: pode bastar dose mais baixa. Vómito <30 min após a toma: repetir a dose completa; 30–60 min: metade da dose. Sem melhoria em 48–72 h: mudar de fármaco. P. vivax: considerar primaquina para prevenir recaídas. Malária grave: pode seguir-se a ≥2–3 dias de quinina IV, com ≥12 h após a última dose de quinina.\nStand-by (emergência): 15 mg/kg (>45 kg: 3 comp.); se continuar sem assistência médica, 2.ª toma 6–8 h depois (>45 kg: 2 comp.) e, se >60 kg, mais 1 comp. 6–8 h depois; consultar médico logo que possível.\nAdministração: após uma refeição, com bastante líquido, sem mastigar; pode partir-se e dissolver em água ou leite.",
+"ir": "Sem ajuste definido no RCM; precaução no compromisso renal (dados limitados).",
+"ih": "Eliminação prolongada (mais reações adversas). Contraindicada na insuficiência hepática grave.",
+"ped": "Profilaxia (5 mg/kg/semana): 5–10 kg ⅛ comp.; 15–20 kg ¼; 20–30 kg ½; 30–45 kg ¾ (dose exata <10 kg preparada pelo farmacêutico). Tratamento (20–25 mg/kg no total): 5–10 kg ½–1 comp.; 15–20 kg 1–2; 20–30 kg 2–3 (2 ou 2+1); 30–45 kg 3–4 (2+1 ou 2+2). Experiência limitada <3 meses ou <5 kg; dose pediátrica extrapolada da do adulto.",
+"gr": "Teratogénica em animais, sem efeito embriotóxico ou teratogénico na larga experiência clínica em profilaxia. Desaconselhar viagem a zonas endémicas a grávidas ou a quem deseje engravidar; a profilaxia pode ser considerada em qualquer trimestre, estritamente nas indicações. Tratamento na gravidez limitado à malária aguda não complicada quando a quinina está contraindicada ou há P. falciparum resistente à quinina. Gravidez não planeada sob profilaxia não é indicação para interrupção. Contraceção até 3 meses após a última dose.",
+"al": "Passa em pequenas quantidades para o leite; evitar durante a amamentação, por precaução (consultar normas locais e internacionais).",
+"tags": "medicina-viajante",
+"vias": "PO",
+"notas": "Transcrito do RCM: as tabelas por peso saltam de 5–10 kg para 15–20 kg (10–15 kg não indicado) e a tabela de tratamento chama «dose semanal» à dose total do tratamento. Confirmar com o RG.",
+"fonte": "RCM Mephaquin Lactab 250 mg comprimido revestido (Teva Pharma; Infarmed, AIM n.º 2905982, 2906089 e 4506481), aprovado em 21-09-2024; documento enviado pelo RG em 17-12-2026. Não validada por revisor clínico."
 }
 ]
