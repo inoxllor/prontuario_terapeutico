@@ -48,7 +48,7 @@ jobs:
         run: |
           ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz) --limite $LIMITE --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
-          python3 scripts/traduzir_rascunhos_gemini.py $ARGS
+          python3 -u scripts/traduzir_rascunhos_gemini.py $ARGS
       - name: Validar
         run: |
           npm run validar

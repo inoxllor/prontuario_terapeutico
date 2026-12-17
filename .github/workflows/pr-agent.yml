@@ -20,11 +20,15 @@ jobs:
       pull-requests: write
     steps:
       - uses: the-pr-agent/pr-agent@main
+        # Quota/sobrecarga do Gemini não deve pôr o PR a vermelho.
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GOOGLE_AI_STUDIO.GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CONFIG.MODEL: ${{ vars.PR_AGENT_MODEL || 'gemini/gemini-flash-latest' }}
-          CONFIG.FALLBACK_MODELS: '[]'
+          CONFIG.FALLBACK_MODELS: '["gemini/gemini-flash-lite-latest"]'
+          CONFIG.REASONING_EFFORT: "low"
+          CONFIG.AI_TIMEOUT: "300"
           CONFIG.RESPONSE_LANGUAGE: "pt-PT"
           GITHUB_ACTION_CONFIG.AUTO_REVIEW: "true"
           GITHUB_ACTION_CONFIG.AUTO_DESCRIBE: "false"

@@ -62,13 +62,18 @@ def chamar_gemini(prompt: str, chave: str, modelo: str) -> dict:
     for tent in range(4):
         req = urllib.request.Request(url, data=corpo, headers={"content-type": "application/json", "x-goog-api-key": chave})
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            print(f"  pedido ao {modelo} (tentativa {tent + 1})", flush=True)
+            with urllib.request.urlopen(req, timeout=180) as r:
                 d = json.load(r)
             txt = d["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(txt)
         except urllib.error.HTTPError as e:
-            if e.code == 429 and tent < 3:  # quota por minuto: esperar; quota diária: parar
+            if e.code in (429, 500, 503) and tent < 3:  # quota por minuto ou sobrecarga: esperar
                 time.sleep(30 * (tent + 1))
+                continue
+            raise
+        except TimeoutError:
+            if tent < 3:
                 continue
             raise
     raise RuntimeError("Gemini sem resposta")
@@ -91,6 +96,7 @@ def main() -> None:
     if not chave:
         raise SystemExit("GEMINI_API_KEY em falta")
     modelo = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
+    reserva = os.environ.get("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest")
     secoes: dict = {}
     for caminho in a.secoes:
         with gzip.open(RAIZ / caminho, "rt", encoding="utf-8") as fh:
@@ -115,11 +121,19 @@ def main() -> None:
                                    campos="\n".join(f"- {c}: (secção {sec}) {o}" for c, (sec, o) in CAMPOS.items()),
                                    chaves=", ".join(CAMPOS), texto=fonte_txt)
             try:
-                r = chamar_gemini(prompt, chave, modelo)
+                try:
+                    r = chamar_gemini(prompt, chave, modelo)
+                except Exception:  # noqa: BLE001 — modelo principal sobrecarregado: tentar o de reserva
+                    if not reserva:
+                        raise
+                    print(f"  a usar o modelo de reserva {reserva}", flush=True)
+                    r = chamar_gemini(prompt, chave, reserva)
                 if not all(isinstance(r.get(c), str) and r[c].strip() for c in CAMPOS):
                     raise ValueError("resposta sem todos os campos")
             except Exception as e:  # noqa: BLE001
-                falhas.append({"id": f["id"], "erro": str(e)[:200]})
+                detalhe = e.read().decode(errors="replace")[:300] if isinstance(e, urllib.error.HTTPError) else ""
+                falhas.append({"id": f["id"], "erro": (str(e) + " " + detalhe)[:400]})
+                print(f"falhou: {f['id']}: {e} {detalhe}", flush=True)
                 if "429" in str(e):
                     break
                 time.sleep(a.intervalo)
