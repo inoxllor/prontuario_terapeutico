@@ -45,7 +45,7 @@ jobs:
           GRUPO: ${{ github.event.inputs.grupo }}
           LIMITE: ${{ github.event.inputs.limite || '20' }}
         run: |
-          ARGS="--secoes docs/revisoes/cima/2026-12-17-secoes-rascunhos.json.gz --limite $LIMITE --relatorio /tmp/traducao.json"
+          ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz) --limite $LIMITE --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
           python3 scripts/traduzir_rascunhos_gemini.py $ARGS
       - name: Validar
