@@ -49,6 +49,12 @@
    "autor": "registo inicial do projeto",
    "hash": "571a2a42a284f313"
   },
+  "acemetacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "ced32ef102563472"
+  },
   "acenocumarol": {
    "versao": 1,
    "em": "2026-12-17",
@@ -211,6 +217,12 @@
    "autor": "registo inicial do projeto",
    "hash": "6633820959061607"
   },
+  "acido-citrico-citrato-de-potassio-citrato-de-sodio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "bcc071b09c0d578b"
+  },
   "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio": {
    "versao": 1,
    "em": "2026-12-17",
@@ -252,6 +264,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "77a23f7ed0e68336"
+  },
+  "acido-hialuronico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "5c22b453e6a39beb"
   },
   "acido-ibandronico": {
    "versao": 2,
@@ -367,6 +385,12 @@
    "autor": "registo inicial do projeto",
    "hash": "623f1185f2c42583"
   },
+  "alcatrao-mineral": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "6d83f5fc3b885b5c"
+  },
   "alcool-diclorobenzilico-amilmetacresol": {
    "versao": 1,
    "em": "2026-12-17",
@@ -384,6 +408,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "3921a6329250d7b6"
+  },
+  "alfatocoferol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "5c1dc8c0af949440"
   },
   "alfuzosina": {
    "versao": 1,
@@ -439,6 +469,12 @@
    "autor": "registo inicial do projeto",
    "hash": "9b3aa9e69b3cc771"
   },
+  "alprostadilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "7c095bdcb4abb8cb"
+  },
   "alteplase": {
    "versao": 1,
    "em": "2026-12-17",
@@ -481,11 +517,23 @@
    "autor": "registo inicial do projeto",
    "hash": "5fdf05870cd44445"
   },
+  "amilase": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "e59cbc0ae9459e7d"
+  },
   "aminaftona": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "96e8dcd652bb5ae0"
+  },
+  "aminoacidos": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "46856703ceb1a90a"
   },
   "aminofilina": {
    "versao": 1,
@@ -613,6 +661,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "891669f06545ab12"
   },
+  "aspartato-de-magnesio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "28909278e49ffa56"
+  },
   "atazanavir": {
    "versao": 2,
    "em": "2026-12-17",
@@ -709,6 +763,24 @@
    "autor": "registo inicial do projeto",
    "hash": "51ca47f114eed15f"
   },
+  "bacillus-doederlein": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "c9aeac6eac0d7af9"
+  },
+  "bacitracina-polimixina-b": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "c2f98139fe4aa92f"
+  },
+  "bacitracina-retinol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "6e31cd1fdfbcf916"
+  },
   "baclofeno": {
    "versao": 1,
    "em": "2026-12-17",
@@ -757,6 +829,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "0337138548599d52"
   },
+  "benzidamina-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d97f796ac82f2fe9"
+  },
   "benzilpenicilina-benzatinica": {
    "versao": 1,
    "em": "2026-12-17",
@@ -780,6 +858,12 @@
    "em": "2026-12-17",
    "autor": "Claude (pedido do RG)",
    "hash": "0ef6e552a1ed1787"
+  },
+  "benzoato-de-benzilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "566f14b8de0e6f23"
   },
   "benzocaina": {
    "versao": 1,
@@ -1081,6 +1165,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "f8b802adfa0d3d8b"
   },
+  "butirato-de-hidrocortisona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "86e0981d571af458"
+  },
   "cabergolina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1212,6 +1302,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "401baf0a00ff6904"
+  },
+  "carbonato-de-calcio-lactogluconato-de-calcio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "c99dd19bb1f54744"
   },
   "carbonato-de-di-hidroxido-de-aluminio-e-sodio-dimeticone": {
    "versao": 1,
@@ -1351,6 +1447,12 @@
    "autor": "registo inicial do projeto",
    "hash": "4dc1a2b503f5bd14"
   },
+  "cetoconazol-cushing": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "45ab08a401ac9102"
+  },
   "cetoconazol-topico": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1362,6 +1464,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "277ca53785f7500b"
+  },
+  "cetorolac": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "90a8944926081f4d"
   },
   "cetotifeno": {
    "versao": 1,
@@ -1603,6 +1711,12 @@
    "autor": "registo inicial do projeto",
    "hash": "9d1f468b8a860d5b"
   },
+  "clonidina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "201ed3c61c9a3deb"
+  },
   "clonixina": {
    "versao": 2,
    "em": "2026-12-17",
@@ -1633,6 +1747,18 @@
    "autor": "bot reconciliacao-integral",
    "hash": "603d24883c55a7a2"
   },
+  "cloreto-de-dequalinio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "ce383fff1826b191"
+  },
+  "cloreto-de-magnesio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "4e6465ee995a9f9d"
+  },
   "cloreto-de-potassio-iv": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1651,11 +1777,29 @@
    "autor": "registo inicial do projeto",
    "hash": "db746e0a5a18e4e3"
   },
+  "cloreto-de-trospio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "01ead4be0db8be1f"
+  },
+  "clorofenoxamina-g13": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "ae1656ba4f002497"
+  },
   "clorohexidina": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "e223541bb84dec2d"
+  },
+  "cloromadinona-etinilestradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "04616e3cb0c81208"
   },
   "cloropromazina": {
    "versao": 1,
@@ -1674,6 +1818,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "b2b3f662b257fcd7"
+  },
+  "clotrimazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "be2fbb0e7c1e9e91"
   },
   "clotrimazol-topico": {
    "versao": 1,
@@ -1711,6 +1861,12 @@
    "autor": "registo inicial do projeto",
    "hash": "6647699976b152ca"
   },
+  "colagenase": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "2f79dbad9dd098e2"
+  },
   "colchicina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1746,6 +1902,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "61687b5db669aba2"
+  },
+  "condroitina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "89ae868a37aff8c5"
   },
   "cotrimoxazol": {
    "versao": 1,
@@ -1867,11 +2029,53 @@
    "autor": "bot reconciliacao-integral",
    "hash": "7bf944bc8386e657"
   },
+  "desonida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "a724eb9192ee8f17"
+  },
+  "desonida-neomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "acb3f3e0ad3add8d"
+  },
   "dexametasona": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "e0406fd1db5beada"
+  },
+  "dexametasona-clioquinol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "33f78557b0bf3605"
+  },
+  "dexametasona-clorofenamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "87640d9be40ba0e4"
+  },
+  "dexametasona-clotrimazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "ea2736bf522e6bb1"
+  },
+  "dexametasona-g13": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "b6044fbecaa16a57"
+  },
+  "dexametasona-g14": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "1166acbf0b8a95a5"
   },
   "dexametasona-gentamicina": {
    "versao": 2,
@@ -1884,6 +2088,24 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "fdeb524460dad75a"
+  },
+  "dexametasona-neomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "cfe1215ba3ef7d2f"
+  },
+  "dexametasona-neomicina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "da683925665a686d"
+  },
+  "dexametasona-netilmicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "00cc3f7456e52226"
   },
   "dexametasona-oftalmica": {
    "versao": 1,
@@ -1909,11 +2131,29 @@
    "autor": "bot reconciliacao-integral",
    "hash": "74d2cec4a4bb709f"
   },
+  "dexpantenol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "c9f21f31d2ca4ccd"
+  },
+  "dexpantenol-cloro-hexidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "408cb5dbfc832698"
+  },
   "dextrometorfano": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "0f7516328e24f37b"
+  },
+  "di-hexazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "7c9ee10090868beb"
   },
   "diacereina": {
    "versao": 1,
@@ -1975,6 +2215,30 @@
    "autor": "bot reconciliacao-integral",
    "hash": "dc63445a01dc98bf"
   },
+  "dienogest-valerato-de-estradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "a4310e0b5f07788e"
+  },
+  "dienogest-valerato-de-estradiol-g8": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "7bf03234db87f1ed"
+  },
+  "difenidramina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "8456d247e11c6496"
+  },
+  "difluocortolona-isoconazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "1959f01ee3d5656c"
+  },
   "digoxina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1992,6 +2256,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "4fead023dab95665"
+  },
+  "dimetindeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "8c166054292aa533"
   },
   "dimetindeno-g13": {
    "versao": 2,
@@ -2149,6 +2419,24 @@
    "autor": "registo inicial do projeto",
    "hash": "54c175a6a01a3672"
   },
+  "econazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "297955fcfe205156"
+  },
+  "econazol-g13": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "02676e280633726e"
+  },
+  "econazol-triamcinolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "6eea28189225527c"
+  },
   "edoxabano": {
    "versao": 1,
    "em": "2026-12-17",
@@ -2160,6 +2448,24 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "e2ada8000fef3aa5"
+  },
+  "electrolitos": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "26b9789566f3806f"
+  },
+  "electrolitos-glucose": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "35b0826c22b11c03"
+  },
+  "electrolitos-glucose-g12": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d6e29c5b93a01ed7"
   },
   "eletriptano": {
    "versao": 2,
@@ -2436,6 +2742,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "cd7fdc212e448692"
+  },
+  "etodolac": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "0b7eb3a917161631"
   },
   "etomidato": {
    "versao": 1,
@@ -2725,6 +3037,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "d3af5913d1f35837"
   },
+  "flurbiprofeno-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "4949ebd8f8677298"
+  },
   "flurbiprofeno-g9": {
    "versao": 2,
    "em": "2026-12-17",
@@ -2850,6 +3168,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "128510c1cf651473"
+  },
+  "furoato-de-fluticasona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "32afa6f67c222a18"
   },
   "furosemida": {
    "versao": 1,
@@ -3102,6 +3426,18 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "a6a487c9f176f669"
+  },
+  "hidrocortisona-acido-fusidico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "6e854e7d1e923068"
+  },
+  "hidrocortisona-bacitracina-neomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d1e2de4d73a6a423"
   },
   "hidrocortisona-g6": {
    "versao": 2,
@@ -3361,6 +3697,12 @@
    "autor": "registo inicial do projeto",
    "hash": "76ae723b07ebc58e"
   },
+  "iodopovidona-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "ae94823e42cf89fd"
+  },
   "ioexol": {
    "versao": 1,
    "em": "2026-12-17",
@@ -3378,6 +3720,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "fbb4652fd7fbc551"
+  },
+  "isoconazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "9632a8703a074f82"
   },
   "isoniazida": {
    "versao": 1,
@@ -3571,6 +3919,12 @@
    "autor": "registo inicial do projeto",
    "hash": "9b05559a95333cab"
   },
+  "levocarnitina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "301af182fcd3416b"
+  },
   "levocetirizina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -3606,6 +3960,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "ce828e23990fefb0"
+  },
+  "levofloxacina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d2ea0c84699ffd96"
   },
   "levomepromazina": {
    "versao": 2,
@@ -3678,6 +4038,18 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "45d62597f60a2546"
+  },
+  "lisado-de-escherichia-coli": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "78b5c5b9b5c2c760"
+  },
+  "lisados-polibacterianos": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "9a1907ce8e7ede11"
   },
   "lisinopril": {
    "versao": 1,
@@ -4213,6 +4585,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "c62369772ab2d0a3"
   },
+  "multivitaminas": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "4acee2e205e93bb8"
+  },
   "mupirocina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4255,6 +4633,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "d97494669d12278f"
   },
+  "nandrolona-g8": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "4c5b1e1a022df1fb"
+  },
   "naproxeno": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4291,6 +4675,12 @@
    "autor": "registo inicial do projeto",
    "hash": "bffbb861d46e5325"
   },
+  "netilmicina-oftalmica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "1e0ff12fafd3e973"
+  },
   "nevirapina": {
    "versao": 2,
    "em": "2026-12-17",
@@ -4314,6 +4704,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "badaba1314393f61"
+  },
+  "nilutamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "78ca132082d3a4e2"
   },
   "nimesulida": {
    "versao": 1,
@@ -4411,6 +4807,12 @@
    "autor": "registo inicial do projeto",
    "hash": "69d50a4cc52148f9"
   },
+  "ofloxacina-g14": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "0228dc903f52ef99"
+  },
   "ofloxacina-g15": {
    "versao": 2,
    "em": "2026-12-17",
@@ -4501,6 +4903,12 @@
    "autor": "registo inicial do projeto",
    "hash": "4a91f01f052bb595"
   },
+  "oxido-de-zinco": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f5b638ea4233545d"
+  },
   "oxigenio": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4518,6 +4926,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "66b27a2de7074ebc"
+  },
+  "oximetazolina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f32795c0fc8077f2"
   },
   "oxitetraciclina": {
    "versao": 2,
@@ -4711,6 +5125,12 @@
    "autor": "registo inicial do projeto",
    "hash": "1e4488cbf79e069b"
   },
+  "peroxido-de-benzoilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "2be5c35f7ac217b8"
+  },
   "peroxido-de-hidrogenio": {
    "versao": 2,
    "em": "2026-12-17",
@@ -4813,6 +5233,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "23511832a6e71ff9"
   },
+  "piritiona-zinco": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "71324eb6ec96019d"
+  },
   "pirlindol": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4867,6 +5293,12 @@
    "autor": "registo inicial do projeto",
    "hash": "f2ac2924a589f277"
   },
+  "polistireno-sulfonato-de-sodio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "9126c90d1bb87849"
+  },
   "povidona": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4915,6 +5347,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "b9a948e42ed8735b"
   },
+  "prednisolona-neomicina-sulfacetamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "69cdfb913a11456d"
+  },
   "pregabalina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4944,6 +5382,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "1f23d2f6c811c69c"
+  },
+  "prometazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "37c5d7a72879e0da"
   },
   "prometazina-g13": {
    "versao": 1,
@@ -4998,6 +5442,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "d5c7ce036fd0cffa"
+  },
+  "pseudoefedrina-triprolidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "242e85b6b288213f"
   },
   "psilocibina": {
    "versao": 1,
@@ -5082,6 +5532,12 @@
    "em": "2026-12-17",
    "autor": "bot (rascunho automático)",
    "hash": "bc5eca1e8454ab68"
+  },
+  "retinol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "1f3c65a13ace0bae"
   },
   "ribavirina": {
    "versao": 1,
@@ -5406,6 +5862,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "097fc5d4a2b1df1f"
+  },
+  "sulfadiazina-prata": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f8fdbb717f0fd8e8"
   },
   "sulfassalazina": {
    "versao": 1,
@@ -5797,6 +6259,12 @@
    "autor": "registo inicial do projeto",
    "hash": "9204f8b1fb888a49"
   },
+  "trepibutona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "5e8fea0cf9efe7ce"
+  },
   "tretinoina": {
    "versao": 2,
    "em": "2026-12-17",
@@ -5947,6 +6415,12 @@
    "autor": "registo inicial do projeto",
    "hash": "4e8b92ff5a901cb1"
   },
+  "vacina-inactivada-contra-a-raiva": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "09a96ccf2310125a"
+  },
   "vacina-meningococica-acwy": {
    "versao": 1,
    "em": "2026-12-17",
@@ -5958,6 +6432,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "6c09cc0f055c2033"
+  },
+  "vacina-pneumococica-poliosidica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "2e229299da5a95c0"
   },
   "vacina-raiva": {
    "versao": 1,
@@ -6078,6 +6558,12 @@
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
    "hash": "a9980aaaf5da437d"
+  },
+  "vitaminas-do-complexo-b-biotina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "Claude (pedido do RG)",
+   "hash": "6040f87d23bf63eb"
   },
   "vitaminas-do-complexo-b-folinato-de-calcio": {
    "versao": 1,

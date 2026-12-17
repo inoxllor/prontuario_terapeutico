@@ -8,13 +8,13 @@ Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, 
 
 | | n.º |
 |---|---|
-| Fichas | 1024 |
-| Com medicamento comercializado (mesma substância e via) | 873 |
-| Sem correspondência no Infomed | 151 |
-| Marcas preenchidas nesta execução | 436 |
-| Apresentações preenchidas nesta execução | 449 |
+| Fichas | 1106 |
+| Com medicamento comercializado (mesma substância e via) | 950 |
+| Sem correspondência no Infomed | 156 |
+| Marcas preenchidas nesta execução | 78 |
+| Apresentações preenchidas nesta execução | 84 |
 | Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 157 |
-| Substâncias comercializadas em Portugal sem ficha | 858 |
+| Substâncias comercializadas em Portugal sem ficha | 799 |
 | DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |
 
 ## Fichas validadas com marcas por rever
@@ -211,6 +211,7 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Cloroquina (cloroquina, 1.4.2)
 - Secnidazol (secnidazol, 1.4.3)
 - Abacavir + lamivudina + zidovudina (abacavir-lamivudina-zidovudina, 1.3.1.3)
+- Benzilpenicilina procaínica (benzilpenicilina-procainica, 1.1.1.1)
 - Rocurónio (rocuronio, 2.3.2)
 - Suxametónio (suxametonio, 2.3.2)
 - Sertindol (sertindol, 2.9.2)
@@ -275,6 +276,7 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Lutropina alfa (lutropina-alfa, 8.6)
 - Tetracosactido (tetracosactido, 8.1.1)
 - Cetrorrelix (cetrorrelix, 8.1.3)
+- Cetoconazol (síndrome de Cushing) (cetoconazol-cushing, 8.2) — há 5 linha(s) noutra via
 - Lornoxicam (lornoxicam, 9.1.6)
 - Nabumetona (nabumetona, 9.1.8)
 - Diacereína (diacereina, 9.4)
@@ -296,6 +298,7 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Prometazina (prometazina-g13, 13.8.2) — há 1 linha(s) noutra via
 - Hidrocortisona + ácido (hidrocortisona-acido, 13.6)
 - Ácido salicílico + ácido (acido-salicilico-acido, 13.8.3)
+- Hidrocortisona + bacitracina + neomicina (hidrocortisona-bacitracina-neomicina, 13.6)
 - Fenilefrina (fenilefrina, 14.1.1) — há 6 linha(s) noutra via
 - Levocabastina (levocabastina, 14.1.3)
 - Norfloxacina (norfloxacina-g15, 15.1.1) — há 2 linha(s) noutra via
@@ -306,6 +309,8 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Fluoresceína + oxibuprocaína (fluoresceina-oxibuprocaina, 15.6.2)
 - Ácido fusídico (acido-fusidico-g15, 15.1.1) — há 7 linha(s) noutra via
 - Nedocromil (nedocromil, 15.2.3)
+- Netilmicina (netilmicina-oftalmica, 15.1.1)
+- Dexametasona + netilmicina (dexametasona-netilmicina, 15.1.1)
 - Goserrelina (goserrelina, 16.2.1.3) — há 4 linha(s) noutra via
 - Estramustina (estramustina, 16.1.1)
 - Flutamida (flutamida, 16.2.2.2)
@@ -404,7 +409,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **4.1.1** Compostos de ferro: Ácido fólico + Complexo hidróxido férrico-polimaltose; Complexo hidróxido férrico-polimaltose; Derisomaltose férrica; Óxido férrico sacarosado
 - **4.2** Factores estimulantes da hematopoiese: Luspatercept; Metoxipolietilenoglicol-epoetina beta; Pegfilgrastim; Roxadustate
 - **4.3** Anticoagulantes e antitrombóticos: Caplacizumab
-- **4.3.1.3** Antiagregantes plaquetários: Alprostadilo; Cilostazol; Epoprostenol; Eptifibatida; Selexipag; Treprostinilo
+- **4.3.1.3** Antiagregantes plaquetários: Cilostazol; Epoprostenol; Eptifibatida; Selexipag; Treprostinilo
 - **4.3.1.4** Outros anticoagulantes: Bivalirudina; Heparinóide
 - **4.3.2** Fibrinolíticos (ou trombolíticos): Antitrombina III
 - **4.4** Anti-hemorrágicos: Avatrombopag; Catridecacog; Eltrombopag; Romiplostim
@@ -430,15 +435,12 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **6.4** Antiespasmódicos: Clorodiazepóxido + Brometo de clidínio
 - **6.7** Anti-hemorroidários: Óxido de zinco + Tetracaína
 - **6.9** Medicamentos que atuam no fígado e vias biliares: Maralixibat; Seladelpar
-- **6.9.1** Coleréticos e colagogos: Trepibutona
-- **7.1.2** Anti-infeciosos: Bacillus doederlein; Cloreto de dequalínio; Isoconazol
 - **7.1.3** Outros medicamentos tópicos vaginais: Estriol + Lactobacillus acidophilus; Prasterona
 - **7.2** Medicamentos que atuam no útero: Cimicifuga racemosa (rizoma); Mifepristona
 - **7.2.2** Prostaglandinas: Dinoprostona; Sulprostona
 - **7.2.3** Simpaticomiméticos: Atosibano
-- **7.4.1** Acidificantes e alcalinizantes urinários: Ácido cítrico + Citrato de potássio + Citrato de sódio
 - **7.4.2.1** Medicamentos usados na retenção urinária: Solifenacina + Tansulosina
-- **7.4.2.2** Medicamentos usados na incontinência urinária: Cloreto de tróspio; Fesoterodina
+- **7.4.2.2** Medicamentos usados na incontinência urinária: Fesoterodina
 - **7.4.3** Medicamentos usados na disfunção eréctil: Avanafil
 - **8.1** Hormonas hipotalâmicas e hipofisárias, seus análogos e antagonistas: Tirotropina
 - **8.1.1** Lobo anterior da hipófise: Mecassermina; Somapacitano; Somatrogon
@@ -447,36 +449,27 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **8.3** Hormonas da tiróide e antitiroideus: Iodeto de potássio
 - **8.4.2** Outros antidiabéticos: Alogliptina; Canagliflozina; Dapagliflozina + Metformina; Empagliflozina + Linagliptina; Empagliflozina + Metformina; Ertugliflozina; Metformina + Alogliptina; Metformina + Canagliflozina; Metformina + Linagliptina; Pioglitazona + Alogliptina; Saxagliptina + Dapagliflozina
 - **8.5.1.1** Tratamento de substituição: Estradiol + Progesterona; Ospemifeno
-- **8.5.1.2** Anticoncecionais: Cloromadinona + Etinilestradiol; Dienogest + Valerato de estradiol; Drospirenona + Estetrol; Etinilestradiol + Etonogestrel; Ulipristal
+- **8.5.1.2** Anticoncecionais: Drospirenona + Estetrol; Etinilestradiol + Etonogestrel; Ulipristal
 - **8.5.1.3** Progestagénios: Dienogest; Drospirenona
 - **8.5.1.3.1** Medicamentos para o tratamento da endometriose: Relugolix + Estradiol + Noretisterona
 - **8.6** Estimulantes da ovulação e gonadotropinas: Corifolitropina alfa
 - **9.1.3** Derivados do ácido propiónico: Ibuprofeno + Fenilefrina; Naproxeno + Esomeprazol
-- **9.1.5** Derivados do indol e do indeno: Acemetacina; Etodolac
 - **9.1.9** Inibidores selectivos da Cox 2: Parecoxib
 - **9.1.10** Anti-inflamatórios não esteróides para uso tópico: Ácido salicílico + Mentol + Nicotinato de benzilo; Ácido salicílico + Salicilato de metilo + Capsaícina + Mentol; Etofenamato; Picetoprofeno; Salicilato de dietilamina; Salicilato de dietilamina + Mirtecaína; Salicilato de metilo; Salicilato de metilo + Levomentol; Symphytum officinale
-- **9.4** Medicamentos para tratamento da artrose: Ácido hialurónico; Condroitina
-- **9.5** Enzimas anti-inflamatórias: Amilase
 - **9.6** Medicamentos que atuam no osso e no metabolismo do cálcio: Cinacalcet
 - **9.6.2** Bifosfonatos: Ácido clodrónico; Ácido ibandrónico + Colecalciferol; Pamidronato de sódio
 - **9.6.4** Hormonas e análogos: Abaloparatida
 - **9.6.5** Outros: Burosumab; Etelcalcetido; Lexidronamato de samário (153Sm); Romosozumab
-- **10.1.1** Anti-histamínicos H1 sedativos: Dexclorofeniramina; Di-hexazina; Difenidramina; Difenidramina + Levomentol; Pseudoefedrina + Triprolidina
-- **11.1.1.2** Modulares: Aminoácidos; Levocarnitina
+- **10.1.1** Anti-histamínicos H1 sedativos: Dexclorofeniramina; Difenidramina + Levomentol
 - **11.2.1.1** Aminoácidos: Alanina-Glutamina; Aminoácidos + Electrólitos
 - **11.2.1.3** Lípidos: Lípidos
 - **11.2.1.4** Misturas de macronutrientes: Aminoácidos + Electrólitos + Glucose + Lípidos; Aminoácidos + Glucose + Lípidos
-- **11.2.2.1** Suplementos minerais: Electrólitos; Glicerofosfato de sódio
-- **11.2.2.2** Suplementos vitamínicos lipossolúveis: Multivitaminas
+- **11.2.2.1** Suplementos minerais: Glicerofosfato de sódio
 - **11.2.2.3** Suplementos vitamínicos hidrossolúveis: Multivitaminas + Ácido fólico
 - **11.3.1** Vitaminas: Tocofersolano
-- **11.3.1.1** Vitaminas lipossolúveis: Alfatocoferol; Retinol
 - **11.3.1.2** Vitaminas hidrossolúveis: Benfotiamina
-- **11.3.1.3** Associações de vitaminas: Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol; Vitaminas do complexo B + Biotina
+- **11.3.1.3** Associações de vitaminas: Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol
 - **11.3.2** Sais minerais: Selenito de sódio
-- **11.3.2.1.1** Cálcio: Carbonato de cálcio + Lactogluconato de cálcio
-- **11.3.2.1.2** Magnésio: Aspartato de magnésio; Cloreto de magnésio
-- **11.3.2.4** Associação de sais para re-hidratação oral: Electrólitos + Glucose
 - **11.3.3** Associações de vitaminas com sais minerais: Ácido fólico + Cianocobalamina + Iodo
 - **11.4.1** Aminoácidos e derivados: Ácido carglúmico; Betaína; Mercaptamina; Metreleptina
 - **11.4.2** Enzimas: Agalsidase alfa; Agalsidase beta; Alglucosidase alfa; Avalglucosidase alfa; Cipaglucosidase alfa; Elosulfase alfa; Galsulfase; Idursulfase; Imiglucerase; Laronidase; Pegunigalsidase alfa; Sebelipase alfa; Velaglucerase alfa; Vestronidase alfa
@@ -488,30 +481,23 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **12.5** Soluções para hemofiltração: Citrato de sódio + Cloreto de sódio
 - **12.6** Substitutos do plasma e das frações proteicas do plasma: Berotralstate; Gelatina + Cloreto de sódio + Hidróxido de sódio; Plasma humano
 - **12.7.1** Fixadores de fósforo: Oxihidróxido sucroférrico
-- **12.7.2** Resinas permutadoras de catiões: Polistireno sulfonato de sódio
 - **13.1.1** Antissépticos e desinfetantes: Álcool isopropílico + Álcool propílico + Etilsulfato de mecetrónio; Álcool isopropílico + Etanol; Cloro-hexidina + Álcool isopropílico; Octenidina + Fenoxietanol
-- **13.1.2** Antibacterianos: Bacitracina + Polimixina B; Bacitracina + Retinol
-- **13.1.3** Antifúngicos: Econazol; Piritiona zinco
 - **13.1.4** Antivíricos: Aciclovir + Hidrocortisona
-- **13.1.5** Antiparasitários: Benzoato de benzilo
 - **13.2.1** Emolientes: Óxido de zinco + Ácido salicílico
-- **13.3.1** De aplicação tópica: Alcatrão mineral
 - **13.3.2** De ação sistémica: Acitretina
-- **13.4.2.1** De aplicação tópica: Clascoterona; Clindamicina + Tretinoína; Peróxido de benzoílo; Trifaroteno
-- **13.5** Corticosteróides de aplicação tópica: Acetonido de fluocinolona; Butirato de hidrocortisona; Desonida; Dexametasona + Clorofenamina
-- **13.6** Associações de antibacterianos, antifúngicos e corticosteróides: Acetonido de fluocinolona + Neomicina; Desonida + Neomicina; Dexametasona + Clioquinol; Dexametasona + Clotrimazol; Dexametasona + Neomicina; Difluocortolona + Isoconazol; Econazol + Triamcinolona; Hidrocortisona + Ácido fusídico
-- **13.7** Adjuvantes da cicatrização: Dexpantenol; Dexpantenol + Cloro-hexidina; Óxido de zinco; Trolamina
-- **13.8.1** Preparações enzimáticas e produtos aparentados: Colagenase
-- **13.8.2** Anestésicos locais e antipruriginosos: Clorofenoxamina
+- **13.4.2.1** De aplicação tópica: Clascoterona; Clindamicina + Tretinoína; Trifaroteno
+- **13.5** Corticosteróides de aplicação tópica: Acetonido de fluocinolona
+- **13.6** Associações de antibacterianos, antifúngicos e corticosteróides: Acetonido de fluocinolona + Neomicina
+- **13.7** Adjuvantes da cicatrização: Trolamina
 - **13.8.3** Preparações para verrugas, calos e condilomas: Ácido salicílico + Ácido láctico
 - **13.8.5** Imunomoduladores de uso tópico: Efluornitina
 - **13.8.6** Produtos para as unhas: Cistina + Piridoxina
 - **14.1.1** Descongestionantes: Ácido acetilsalicílico + Pseudoefedrina; Cânfora + Mentol; Dimetindeno + Fenilefrina; Óleo essencial de Tomilho + Tintura de Benjoim + Tintura de Eucalipto; Xilometazolina + Brometo de ipratrópio; Xilometazolina + Dexpantenol
-- **14.1.2** Corticosteróides: Azelastina + Fluticasona; Furoato de fluticasona
+- **14.1.2** Corticosteróides: Azelastina + Fluticasona
 - **14.2** Produtos para aplicação no ouvido: Acetonido de fluocinolona + Ciprofloxacina; Acetonido de fluocinolona + Neomicina + Polimixina B; Clorobutanol + Para-diclorobenzeno + Benzocaína; Dexametasona + Ciprofloxacina; Dexametasona + Ofloxacina
-- **15.1.1** Antibacterianos: Dexametasona + Levofloxacina; Prednisolona + Neomicina + Sulfacetamida
+- **15.1.1** Antibacterianos: Dexametasona + Levofloxacina
 - **15.2.1** Corticosteróides: Loteprednol
-- **15.2.2** Anti-inflamatórios não esteróides: Bromofenac; Cetorolac; Nepafenac
+- **15.2.2** Anti-inflamatórios não esteróides: Bromofenac; Nepafenac
 - **15.2.3** Outros anti-inflamatórios, descongestionantes e antialérgicos: Cromoglicato de sódio
 - **15.3** Midriáticos e cicloplégicos: Fenilefrina + Tropicamida; Tropicamida + Fenilefrina + Lidocaína
 - **15.4.3** Bloqueadores beta: Tafluprost + Timolol
@@ -532,11 +518,10 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **16.1.9** Outros citotóxicos: Ácido 5-aminolevulínico; Alpelisib; Aminolevulinato de metilo; Axicabtagene ciloleucel; Belzutifano; Bexaroteno; Bortezomib; Brexucabtagene autoleucel; Capivasertib; Carfilzomib; Ciltacabtagene autoleucel; Dicloreto de rádio (223Ra); Eribulina; Erlotinib; Idelalisib; Inavolisib; Ivosidenib; Ixazomib; Lutécio (177Lu) vipivotido tetraxetano; Mitotano; Niraparib; Niraparib + Abiraterona; Olaparib; Oxodotreótido de lutécio (177Lu); Pegaspargase; Sorafenib; Sotorasib; Talazoparib; Tisagenlecleucel; Trióxido de arsénio; Venetoclax; Vismodegib; Vorasidenib
 - **16.2.2** Anti-hormonas: Abiraterona
 - **16.2.2.1** Antiestrogénios: Fulvestrant
-- **16.2.2.2** Antiandrogénios: Apalutamida; Darolutamida; Enzalutamida; Nilutamida; Relugolix
+- **16.2.2.2** Antiandrogénios: Apalutamida; Darolutamida; Enzalutamida; Relugolix
 - **16.3** Imunomoduladores: Abatacept; Abrocitinib; Alemtuzumab; Amivantamab; Anacinra; Anagrelida; Anifrolumab; Atezolizumab; Avelumab; Bacilo Calmette-Guérin; Baricitinib; Basiliximab; Belantamab mafodotina; Belimumab; Bevacizumab; Blinatumomab; Brentuximab vedotina; Brodalumab; Canacinumab; Cemiplimab; Certolizumab pegol; Cetuximab; Crovalimab; Daratumumab; Datopotamab deruxtecano; Dostarlimab; Dupilumab; Durvalumab; Eculizumab; Efgartigimod alfa; Elranatamab; Enfortumab vedotina; Epcoritamab; Etrasimod; Filgotinib; Fingolimod; Fumarato de dimetilo; Gemtuzumab ozogamicina; Glofitamab; Guselcumab; Icatibant; Imunoglobulina antilinfócitos (coelho); Inotuzumab ozogamicina; Ipilimumab; Isatuximab; Ixecizumab; Lanadelumab; Lebricizumab; Lenalidomida; Loncastuximab tesirina; Miricizumab; Mirvetuximab soravtansina; Mogamulizumab; Mosunetuzumab; Natalizumab; Nivolumab; Obinutuzumab; Ocrelizumab; Ofatumumab; Ozanimod; Panitumumab; Pegcetacoplan; Peginterferão alfa-2a; Peginterferão beta-1a; Pembrolizumab; Pertuzumab; Pertuzumab + Trastuzumab; Pirfenidona; Plerixafor; Polatuzumab vedotina; Pomalidomida; Ponesimod; Ramucirumab; Ravulizumab; Risancizumab; Ritlecitinib; Rituximab; Ropeginterferão alfa-2b; Sacituzumab govitecano; Secucinumab; Serplulimab; Siltuximab; Siponimod; Spesolimab; Tafasitamab; Talidomida; Talquetamab; Tasonermina; Tebentafusp; Teclistamab; Teriflunomida; Tildracizumab; Tislelizumab; Tocilizumab; Tofacitinib; Trastuzumab; Trastuzumab deruxtecano; Trastuzumab emtansina; Tremelimumab; Ublituximab; Upadacitinib; Ustecinumab; Vedolizumab; Zolbetuximab
 - **17** Medicamentos usados no tratamento de intoxicações: Andexanet alfa; Cloreto de metiltionina; Deferasirox; Deferriprona; Dexrazoxano; Glucarpidase; Glucoronamida + Ácido ascórbico + Cafeína; Levofolinato de cálcio; Levofolinato dissódico; Rasburicase; Silibinina
-- **18.1** Vacinas (simples e conjugadas): Vacina adsorvida pneumocócica poliosídica conjugada; Vacina contra a COVID-19 (recombinante, adjuvada); Vacina contra a difteria e o tétano; Vacina contra a difteria, o tétano e a tosse convulsa; Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite; Vacina contra a difteria, o tétano, a tosse convulsa, a poliomielite e o haemophilus tipo b; Vacina contra a difteria,o tétano,a tosse convulsa,a hepatite B,a poliomielite e o haemophilus tipo b; Vacina contra a poliomielite; Vacina contra a tuberculose (BCG); Vacina contra a zona (Herpes zoster); Vacina contra o haemophilus tipo b; Vacina contra o meningococo; Vacina contra o papilomavírus humano (tipos 6, 11, 16 ,18, 31, 33, 45, 52, 58); Vacina contra o sarampo, a papeira e a rubéola; Vacina contra o vírus Chikungunya (vivo, atenuado); Vacina inactivada contra a encefalite provocada por picada de carraça; Vacina inactivada contra a raiva; Vacina pneumocócica poliosídica; Vacina pneumocócica polissacárida conjugada (21-valente); Vacina viva contra a dengue; Vacina viva contra a febre amarela; Vacina viva contra a varicela; Vacina viva contra o rotavírus
-- **18.2** Lisados bacterianos: Lisado de Escherichia coli; Lisados polibacterianos
+- **18.1** Vacinas (simples e conjugadas): Vacina adsorvida pneumocócica poliosídica conjugada; Vacina contra a COVID-19 (recombinante, adjuvada); Vacina contra a difteria e o tétano; Vacina contra a difteria, o tétano e a tosse convulsa; Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite; Vacina contra a difteria, o tétano, a tosse convulsa, a poliomielite e o haemophilus tipo b; Vacina contra a difteria,o tétano,a tosse convulsa,a hepatite B,a poliomielite e o haemophilus tipo b; Vacina contra a poliomielite; Vacina contra a tuberculose (BCG); Vacina contra a zona (Herpes zoster); Vacina contra o haemophilus tipo b; Vacina contra o meningococo; Vacina contra o papilomavírus humano (tipos 6, 11, 16 ,18, 31, 33, 45, 52, 58); Vacina contra o sarampo, a papeira e a rubéola; Vacina contra o vírus Chikungunya (vivo, atenuado); Vacina inactivada contra a encefalite provocada por picada de carraça; Vacina pneumocócica polissacárida conjugada (21-valente); Vacina viva contra a dengue; Vacina viva contra a febre amarela; Vacina viva contra a varicela; Vacina viva contra o rotavírus
 - **18.3** Imunoglobulinas: Imunoglobulina humana contra a hepatite B; Imunoglobulina humana contra o antigénio D; Imunoglobulina humana contra o citomegalovírus; Imunoglobulina humana contra o tétano; Imunoglobulina humana normal; Nirsevimab
 - **19.1.1** Produtos iodados: Ésteres de ácidos gordos iodados; Io-hexol; Iobitridol; Iodixanol; Iomeprol; Iopamidol; Iopromida; Ioversol
 - **19.1.2** Produtos baritados: Sulfato de bário
