@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Consultar lote do catálogo em CIMA, RxNav e openFDA
@@ -27,7 +27,7 @@ jobs:
           GITHUB_RUN_NUMBER: ${{ github.run_number }}
           OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
         run: node scripts/consultar-fontes-publicas-catalogo.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: fontes-publicas-catalogo-${{ github.run_number }}
           path: resultados/fontes/catalogo-publico.json

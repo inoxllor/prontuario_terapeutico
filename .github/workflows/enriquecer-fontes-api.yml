@@ -32,8 +32,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Consultar fontes e criar rascunho
@@ -58,7 +58,7 @@ jobs:
             if [ -n "$synonym" ]; then args+=(--sinonimo-api "$synonym"); fi
           done
           node scripts/enriquecer-monografia.mjs "${args[@]}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: rascunho-fontes-${{ github.run_id }}
           path: resultados/fontes/
