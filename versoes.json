@@ -14,16 +14,16 @@
    "hash": "b33112d02251552b"
   },
   "abacavir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6276968501e975c6"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6b7df09686417510"
   },
   "abacavir-lamivudina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "26608883ad8ee2c8"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b225577f90736b6e"
   },
   "abacavir-lamivudina-zidovudina": {
    "versao": 1,
@@ -38,10 +38,10 @@
    "hash": "bd5637b350253e9d"
   },
   "acarbose": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "2c1088b698d9d0b7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "09a237db1515ba8a"
   },
   "aceclofenac": {
    "versao": 1,
@@ -74,10 +74,10 @@
    "hash": "0bb6ddd9da352881"
   },
   "acetato-de-glatiramero": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "45246581cd1210f1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "802269679ec98af4"
   },
   "acetazolamida": {
    "versao": 1,
@@ -92,10 +92,10 @@
    "hash": "02726dc3b6d3e7db"
   },
   "acetilcisteina-g16": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "fbab2c1c0f410506"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a2af1e351a1220c2"
   },
   "acetilsalicilato-de-lisina": {
    "versao": 1,
@@ -109,6 +109,12 @@
    "autor": "registo inicial do projeto",
    "hash": "14c166285af3e0fe"
   },
+  "acetonido-de-fluocinolona-lidocaina-subgalhato-de-bismuto": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "2ad96607368ca037"
+  },
   "aciclovir": {
    "versao": 1,
    "em": "2026-12-17",
@@ -116,10 +122,10 @@
    "hash": "163c5452f42ee8ed"
   },
   "aciclovir-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "b85056a329363928"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0d7c1427d2b46f1b"
   },
   "aciclovir-oftalmico": {
    "versao": 1,
@@ -140,10 +146,10 @@
    "hash": "7522e065f0a5a74d"
   },
   "acido-acetilsalicilico-cafeina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "1a98f5571bdcd6af"
+   "hash": "e0a5fd3cc7248611"
   },
   "acido-acetilsalicilico-codeina-cafeina": {
    "versao": 1,
@@ -158,16 +164,16 @@
    "hash": "1bd1a7e31cf95796"
   },
   "acido-acetilsalicilico-g2": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "4e547bcc33f07d06"
+   "autor": "bot reconciliacao-integral",
+   "hash": "feb9b8eeea96c0f4"
   },
   "acido-acetilsalicilico-paracetamol-acido-ascorbico": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "ade381c3091612a2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9a6ffaf2280c8f90"
   },
   "acido-alendronico": {
    "versao": 1,
@@ -176,10 +182,16 @@
    "hash": "93ea2f25dd37874c"
   },
   "acido-alendronico-colecalciferol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "2c480336725ac099"
+  },
+  "acido-aminocaproico": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "f7adc99dc0d0f8bf"
+   "autor": "bot reconciliacao-integral",
+   "hash": "2c236e37d35f5dfe"
   },
   "acido-ascorbico": {
    "versao": 1,
@@ -188,10 +200,10 @@
    "hash": "352a8b7832812e1d"
   },
   "acido-azelaico": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "5c912fd616b008b1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "17cbf63224b5a679"
   },
   "acido-bempedoico": {
    "versao": 1,
@@ -199,11 +211,17 @@
    "autor": "registo inicial do projeto",
    "hash": "6633820959061607"
   },
-  "acido-espaglumico": {
+  "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "3f12be77064ed38c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "dd161241737e0547"
+  },
+  "acido-espaglumico": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "fb5e433fb072ff27"
   },
   "acido-folico": {
    "versao": 1,
@@ -212,10 +230,16 @@
    "hash": "a43f05c028331972"
   },
   "acido-folico-cianocobalamina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "d92746bf769f4f8e"
+  },
+  "acido-folico-ferro": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c783c03f9751127c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "58900f42a9bcd892"
   },
   "acido-fusidico-g15": {
    "versao": 1,
@@ -230,16 +254,16 @@
    "hash": "77a23f7ed0e68336"
   },
   "acido-ibandronico": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "55f1080f6e2ad083"
+   "autor": "bot reconciliacao-integral",
+   "hash": "09374b584ba8530c"
   },
   "acido-micofenolico": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "1d1104f981b7c16a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f755fd7291ad3882"
   },
   "acido-niflumico": {
    "versao": 1,
@@ -248,10 +272,10 @@
    "hash": "374f420f11b02c1c"
   },
   "acido-salicilico": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "3003d75614d81a28"
+   "autor": "bot reconciliacao-integral",
+   "hash": "37cb7f167fee7c55"
   },
   "acido-salicilico-acido": {
    "versao": 1,
@@ -260,10 +284,10 @@
    "hash": "c3a3745c730d24b0"
   },
   "acido-salicilico-fluorouracilo": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "a25dfab9303b423d"
+   "hash": "aa220406419c720c"
   },
   "acido-tranexamico": {
    "versao": 1,
@@ -296,10 +320,10 @@
    "hash": "03472e7c82b67a7a"
   },
   "adapaleno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "0b5ab1b249a75592"
+   "autor": "bot reconciliacao-integral",
+   "hash": "386e1ed23e6e61da"
   },
   "adapaleno-peroxido-benzoilo": {
    "versao": 1,
@@ -326,10 +350,10 @@
    "hash": "5c268cb878419db1"
   },
   "agomelatina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "bc7044876d324762"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4f2bcabe81fd88b0"
   },
   "albendazol": {
    "versao": 1,
@@ -343,17 +367,23 @@
    "autor": "registo inicial do projeto",
    "hash": "623f1185f2c42583"
   },
-  "alfacalcidol": {
+  "alcool-diclorobenzilico-amilmetacresol": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f00d280539f70cc1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d1aa111bea032857"
+  },
+  "alfacalcidol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "e8e27d351fb9b08b"
   },
   "alfacalcidol-g11": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0ef710c2af6b57bd"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3921a6329250d7b6"
   },
   "alfuzosina": {
    "versao": 1,
@@ -368,10 +398,10 @@
    "hash": "036537b7e680dd89"
   },
   "alginato-de-sodio-bicarbonato-de-sodio-carbonato-de-calcio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "4d5ce57a7e173f72"
+   "hash": "36fa9ddc6768dbee"
   },
   "alirocumab": {
    "versao": 1,
@@ -392,10 +422,10 @@
    "hash": "e84fc427b2252d23"
   },
   "almotriptano": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "7211f875af684cce"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a33b6b99e93bce95"
   },
   "alopurinol": {
    "versao": 1,
@@ -433,11 +463,29 @@
    "autor": "registo inicial do projeto",
    "hash": "713a470a621be8e0"
   },
+  "ambroxol-clenbuterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "ebd84c22cc65c08e"
+  },
+  "ambroxol-clenbuterol-g5": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "a7eb454f996cb2fc"
+  },
   "amicacina": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "5fdf05870cd44445"
+  },
+  "aminaftona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "96e8dcd652bb5ae0"
   },
   "aminofilina": {
    "versao": 1,
@@ -470,22 +518,22 @@
    "hash": "238cd7fef889d142"
   },
   "amlodipina-valsartan": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "a54ca3b02ea5a25c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "439367582de5389b"
   },
   "amlodipina-valsartan-g3": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "a233fe107e9f617d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6ce226e6bfcac013"
   },
   "amorolfina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "1f44b7d65858b55f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "32028abf05c4171f"
   },
   "amoxicilina": {
    "versao": 1,
@@ -512,10 +560,10 @@
    "hash": "d978c655343243f1"
   },
   "antazolina-nafazolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d31128ff4749e483"
+   "autor": "bot reconciliacao-integral",
+   "hash": "467a04602acb9b71"
   },
   "anticorpos-antidigoxina": {
    "versao": 1,
@@ -530,10 +578,10 @@
    "hash": "0454426dfc34ee97"
   },
   "apraclonidina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "7ef2d6ce4e60fa79"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7a2d1401ded06e45"
   },
   "aprepitant": {
    "versao": 1,
@@ -553,17 +601,23 @@
    "autor": "registo inicial do projeto",
    "hash": "68814b30b2edd52b"
   },
-  "aspartato-de-arginina": {
+  "articaina-adrenalina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8d903f797e121bb4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ce25e519d54c02e1"
+  },
+  "aspartato-de-arginina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "891669f06545ab12"
   },
   "atazanavir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c5f1c17ea2ab0c1e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3a6c39a91c784736"
   },
   "atenolol": {
    "versao": 1,
@@ -572,16 +626,16 @@
    "hash": "cd976f449cf57f26"
   },
   "atenolol-clorotalidona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "6b43f5f512b868a0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8b10ec3d13a6f07f"
   },
   "atomoxetina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "403b75c05a2ed24d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "18510c3127415e68"
   },
   "atorvastatina": {
    "versao": 1,
@@ -602,10 +656,10 @@
    "hash": "376fe98d4c574b0c"
   },
   "atropina-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f498e93993baa0c2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "75f48c2c7fc23a0d"
   },
   "ayahuasca-dmt": {
    "versao": 1,
@@ -620,10 +674,10 @@
    "hash": "e31f533bbaa40a5b"
   },
   "azelastina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "99a6039d17519cb1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8e8b3b59ff8f0cea"
   },
   "azelastina-nasal": {
    "versao": 1,
@@ -638,10 +692,10 @@
    "hash": "d8a2414fe3d8d252"
   },
   "azitromicina-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "7f07ffc6bbdb37ec"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c072ad9e021e17a9"
   },
   "aztreonam": {
    "versao": 1,
@@ -662,10 +716,10 @@
    "hash": "3c47afaf70305b88"
   },
   "beclometasona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3f33724e6bae5a36"
+   "autor": "bot reconciliacao-integral",
+   "hash": "abfdfcd08a869ec5"
   },
   "beclometasona-formoterol": {
    "versao": 1,
@@ -674,10 +728,10 @@
    "hash": "2d8201266da4558d"
   },
   "beclometasona-g14": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ba439e0370c9c3a5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "07766b2bf39f045a"
   },
   "beclometasona-inalada": {
    "versao": 1,
@@ -697,11 +751,29 @@
    "autor": "registo inicial do projeto",
    "hash": "403c1dc4dd558d04"
   },
+  "benzidamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "0337138548599d52"
+  },
   "benzilpenicilina-benzatinica": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "d67e550109fc9e8e"
+  },
+  "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "163557eb6f33fcc7"
+  },
+  "benzilpenicilina-potassica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "5cf5c8ca44a2581d"
   },
   "benzocaina": {
    "versao": 1,
@@ -716,40 +788,40 @@
    "hash": "41269abf7c007caf"
   },
   "betametasona": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "852cdc38a2bcd329"
-  },
-  "betametasona-acido-fusidico": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "e9720b27ff83484f"
-  },
-  "betametasona-acido-salicilico": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "424f0300f90b91ed"
-  },
-  "betametasona-calcipotriol": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "a9e356fd158ff708"
-  },
-  "betametasona-clotrimazol": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "65d3257ac70d4610"
-  },
-  "betametasona-gentamicina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "8746bdeca92fc300"
+   "hash": "d039c02a00c6e27f"
+  },
+  "betametasona-acido-fusidico": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "a626ef08142d5f21"
+  },
+  "betametasona-acido-salicilico": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "a878851676576fa2"
+  },
+  "betametasona-calcipotriol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "866682c5475a19f1"
+  },
+  "betametasona-clotrimazol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "f0e5f2d5a7a91234"
+  },
+  "betametasona-gentamicina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "df167e3eb40c8efb"
   },
   "betametasona-topica": {
    "versao": 1,
@@ -758,16 +830,16 @@
    "hash": "4da25fb5040e0e02"
   },
   "betaxolol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c1b23286ab3da7ec"
+   "autor": "bot reconciliacao-integral",
+   "hash": "dd751db3f314add3"
   },
   "bezafibrato": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "825e700e880996c3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ebfafc6b4b1fd0a0"
   },
   "bicalutamida": {
    "versao": 1,
@@ -782,16 +854,16 @@
    "hash": "63ff5c0f8a64f5ef"
   },
   "bicarbonato-de-sodio-g6": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "d4908bd88ea01870"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6fc57eed3227542c"
   },
   "bifonazol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "9888c4855dec40d5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f1e5ae07ca2adada"
   },
   "bilastina": {
    "versao": 1,
@@ -800,16 +872,22 @@
    "hash": "349ded6055e7e309"
   },
   "bimatoprost": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "019af85896599a58"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d7d7a8444b16b9a6"
   },
   "bimatoprost-timolol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "ba6ffc0210edca7a"
+  },
+  "bioflavonoides": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "63c1eab2a4c70356"
+   "autor": "bot reconciliacao-integral",
+   "hash": "63583e41a19faf2c"
   },
   "biperideno": {
    "versao": 1,
@@ -830,10 +908,10 @@
    "hash": "57d888fbbb962fd0"
   },
   "bisoprolol-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e3ed49c6fe7b8767"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d049e1a961ac927f"
   },
   "brimonidina": {
    "versao": 1,
@@ -842,28 +920,28 @@
    "hash": "632c3365c50bc6b9"
   },
   "brimonidina-timolol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "57bf0292c839b522"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e6e90ce360f9570b"
   },
   "brinzolamida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "87d831eddf1635c0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5e3af74d9da3e855"
   },
   "brivudina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "69a7295ef562c8d3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "49e34f50a50446f7"
   },
   "bromazepam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "d3bf58e157474304"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a06f22e5ad30c87b"
   },
   "brometo-de-ipratropio": {
    "versao": 1,
@@ -872,16 +950,16 @@
    "hash": "04e8d969e3c0798f"
   },
   "brometo-de-ipratropio-salbutamol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "7fe8f6b7d149b305"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0286369131ab4400"
   },
   "brometo-de-ipratropio-salbutamol-g5": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "f4265bd401059c50"
+   "autor": "bot reconciliacao-integral",
+   "hash": "26cd281583626135"
   },
   "brometo-de-otilonio": {
    "versao": 1,
@@ -889,35 +967,47 @@
    "autor": "registo inicial do projeto",
    "hash": "4d450e9ad73d1ac7"
   },
+  "brometo-de-pinaverio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "efd85397c490575e"
+  },
   "brometo-de-tiotropio": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "33afde9801ea360c"
   },
-  "bromocriptina": {
+  "bromexina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f5b57a5ab9b71000"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f0e60e623d3a424b"
+  },
+  "bromocriptina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "d4973cc652fea765"
   },
   "bromocriptina-g8": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b2f6cd9498a9560d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3a158aae69a527ca"
   },
   "brotizolam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "9a42ce4c73b99a99"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3ace0c978ff0f750"
   },
   "budesonida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1a7f78aaaced5f21"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9110b1cb68eee930"
   },
   "budesonida-formoterol": {
    "versao": 1,
@@ -926,10 +1016,10 @@
    "hash": "d844307de78e4c99"
   },
   "budesonida-g14": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1232ace2b40b0ac7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a2c7776a797b4162"
   },
   "budesonida-inalada": {
    "versao": 1,
@@ -950,10 +1040,10 @@
    "hash": "5eb6c200d05117d5"
   },
   "buprenorfina-naloxona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "56db596f554184c0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9b647cced9e50a39"
   },
   "bupropiom": {
    "versao": 1,
@@ -961,11 +1051,17 @@
    "autor": "registo inicial do projeto",
    "hash": "47c812adc5efc782"
   },
-  "bussulfano": {
+  "buspirona": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2a4e62cb7408014d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7200abd3d241a459"
+  },
+  "bussulfano": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "bb9b343cfdc8bd64"
   },
   "butilescopolamina": {
    "versao": 1,
@@ -974,10 +1070,10 @@
    "hash": "2125b4ff5b06440f"
   },
   "butilescopolamina-paracetamol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "58aeb41f035df90a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f8b802adfa0d3d8b"
   },
   "cabergolina": {
    "versao": 1,
@@ -986,16 +1082,16 @@
    "hash": "098c4357f28c2e22"
   },
   "calcifediol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f0b5b40cb39f7191"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8938c9960f28a184"
   },
   "calcifediol-g11": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "800ee4fea43bb1f4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f49e2eb947bde316"
   },
   "calcipotriol": {
    "versao": 1,
@@ -1022,16 +1118,16 @@
    "hash": "feccd60a29aae3cb"
   },
   "calcitriol-g11": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "bd5a2fa7a470621d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "233380230ee06f7c"
   },
   "calcitriol-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "ad23261bf544d464"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3b0b8a61a91f6b77"
   },
   "candesartan": {
    "versao": 1,
@@ -1040,10 +1136,10 @@
    "hash": "365ede6bcbb42a74"
   },
   "candesartan-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6815e1656461e189"
+   "autor": "bot reconciliacao-integral",
+   "hash": "041ead95b611bf5a"
   },
   "capecitabina": {
    "versao": 1,
@@ -1058,10 +1154,10 @@
    "hash": "bebe61db24ae536e"
   },
   "captopril-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2cc70b826c28c26e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bd883a3e92ae988f"
   },
   "carbamazepina": {
    "versao": 1,
@@ -1082,16 +1178,16 @@
    "hash": "380a7be87a94053a"
   },
   "carbocisteina-sobrerol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "a9a11125423d14ef"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4b2f51e31fa66bb2"
   },
   "carbomero": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ffc58f0f4d00fa40"
+   "autor": "bot reconciliacao-integral",
+   "hash": "2fab90213213580e"
   },
   "carbonato-de-calcio": {
    "versao": 1,
@@ -1099,11 +1195,23 @@
    "autor": "registo inicial do projeto",
    "hash": "0928a2a3c3036279"
   },
-  "carbonato-de-calcio-colecalciferol": {
+  "carbonato-de-calcio-carbonato-de-magnesio": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "cf0bfe68299670df"
+   "autor": "bot reconciliacao-integral",
+   "hash": "fc6b34db49a0cae6"
+  },
+  "carbonato-de-calcio-colecalciferol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "401baf0a00ff6904"
+  },
+  "carbonato-de-di-hidroxido-de-aluminio-e-sodio-dimeticone": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "77486999dcfd055f"
   },
   "carboximaltose-ferrica": {
    "versao": 1,
@@ -1118,10 +1226,10 @@
    "hash": "d9cbee00897f6ccd"
   },
   "carteolol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "93b2645998f30f01"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7ec07515d7ea228c"
   },
   "carvao-ativado": {
    "versao": 1,
@@ -1135,11 +1243,17 @@
    "autor": "registo inicial do projeto",
    "hash": "62963785519f4fe3"
   },
-  "cefaclor": {
+  "cassia-angustifolia-fruto-ispagula-mucilagem-plantago-ovata-sementes": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d49d54651306be80"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f7a04bb27c296152"
+  },
+  "cefaclor": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "6abdb84147bb7c2f"
   },
   "cefadroxil": {
    "versao": 1,
@@ -1166,16 +1280,22 @@
    "hash": "15c33114c6267f5c"
   },
   "cefotaxima": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3e992fe924c26089"
+   "autor": "bot reconciliacao-integral",
+   "hash": "26e0e5f86035c547"
   },
   "cefoxitina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "32c375abfea84d91"
+  },
+  "cefradina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ddda76eef5549866"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b233c915460aee3d"
   },
   "ceftazidima": {
    "versao": 1,
@@ -1201,11 +1321,23 @@
    "autor": "registo inicial do projeto",
    "hash": "7e3d2f4e32497583"
   },
+  "celulas-vivas-de-levedura-oleo-de-figado-de-tubarao": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "0b02e26c334462f4"
+  },
   "cetamina": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "3c78545b93fe81b8"
+  },
+  "cetazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "982a8e4b2cd15c19"
   },
   "cetirizina": {
    "versao": 1,
@@ -1225,6 +1357,12 @@
    "autor": "registo inicial do projeto",
    "hash": "277ca53785f7500b"
   },
+  "cetotifeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "47568bb5f6da9cf0"
+  },
   "cetotifeno-oftalmico": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1237,6 +1375,12 @@
    "autor": "bot (rascunho automático)",
    "hash": "d2f0b44a871c2cab"
   },
+  "ciamemazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "61cf71e41b0caabd"
+  },
   "cianocobalamina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1244,10 +1388,10 @@
    "hash": "5fb82f0b762d778d"
   },
   "cianocobalamina-piridoxina-tiamina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1b46b8ce2a06ab83"
+   "autor": "bot reconciliacao-integral",
+   "hash": "fb58a635c8463abd"
   },
   "ciclobenzaprina": {
    "versao": 1,
@@ -1256,22 +1400,22 @@
    "hash": "e8b7bfe8b2d5c79f"
   },
   "ciclofosfamida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "45f974eea647d74c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f881a063437cdf97"
   },
   "ciclopentolato": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "11fb2c73e7b4e899"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8b0abe79915b7c89"
   },
   "ciclopirox": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "e2bb28d7b9b7e4d5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a5bf5c9352acd5b3"
   },
   "ciclosporina": {
    "versao": 1,
@@ -1292,10 +1436,10 @@
    "hash": "4862c9bbb1b49fe7"
   },
   "cilazapril-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3e5eaf7d50e3a73f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f7bbae0758a7d090"
   },
   "cinarizina": {
    "versao": 1,
@@ -1304,10 +1448,16 @@
    "hash": "4eb43639a304fa6e"
   },
   "cinarizina-g10": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "4a974fed43558262"
+  },
+  "cinchocaina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ed886f52e6f87635"
+   "autor": "bot reconciliacao-integral",
+   "hash": "11f41df7ef62dd2b"
   },
   "ciprofloxacina": {
    "versao": 1,
@@ -1316,22 +1466,22 @@
    "hash": "d80c70be2e34516d"
   },
   "ciprofloxacina-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e27109cd9d19ad43"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4da3b5dce5726400"
   },
   "ciproterona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "04660f284363de02"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4ea0eef7329fc0a5"
   },
   "ciproterona-etinilestradiol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2564970ead6e446c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5a74ffdf7395679a"
   },
   "citalopram": {
    "versao": 1,
@@ -1340,10 +1490,10 @@
    "hash": "efe69c2e69add7f2"
   },
   "citicolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c7f3936f3a2c8c3f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bbac7b5501a55a5f"
   },
   "citrato-de-potassio": {
    "versao": 1,
@@ -1351,11 +1501,17 @@
    "autor": "registo inicial do projeto",
    "hash": "a6bab5cfe10c533a"
   },
-  "citrulina": {
+  "citrato-de-sodio-laurilsulfoacetato-de-sodio": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a8a969cc69983b8f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8946475d4962a952"
+  },
+  "citrulina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "eebd2ef51a3c6891"
   },
   "claritromicina": {
    "versao": 1,
@@ -1364,10 +1520,10 @@
    "hash": "86e0ca084dbf4ccd"
   },
   "cleboprida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "82c42efd09c28e4e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "cc3ed213f2f06a1a"
   },
   "clemastina": {
    "versao": 1,
@@ -1382,28 +1538,28 @@
    "hash": "6c25815b44d53c07"
   },
   "clindamicina-g13": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "37a606f23550f1a1"
-  },
-  "clindamicina-g7": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "aa0f1d6a5be15125"
-  },
-  "clindamicina-peroxido-de-benzoilo": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "8a4b01ce8ddb343f"
+   "hash": "3a4bef1c2eb6cdab"
+  },
+  "clindamicina-g7": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "3dd2447201d98449"
+  },
+  "clindamicina-peroxido-de-benzoilo": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "dff487810d907931"
   },
   "clobazam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2fe47d2423234170"
+   "autor": "bot reconciliacao-integral",
+   "hash": "92684384f61f84e9"
   },
   "clobetasol": {
    "versao": 1,
@@ -1418,16 +1574,16 @@
    "hash": "121ae82770e53441"
   },
   "clomifeno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f7a0888f58d56c25"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e0afc3d850b8e7fc"
   },
   "clomipramina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "fa7419d7880df330"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6bcda23f6fe98aec"
   },
   "clonazepam": {
    "versao": 1,
@@ -1442,10 +1598,10 @@
    "hash": "9d1f468b8a860d5b"
   },
   "clonixina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "ce416015fa250c50"
+   "autor": "bot reconciliacao-integral",
+   "hash": "470998ad923ae64a"
   },
   "clopidogrel": {
    "versao": 1,
@@ -1466,10 +1622,10 @@
    "hash": "798780179dad1732"
   },
   "cloreto-de-calcio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "ae4ca2a840f2fa51"
+   "autor": "bot reconciliacao-integral",
+   "hash": "603d24883c55a7a2"
   },
   "cloreto-de-potassio-iv": {
    "versao": 1,
@@ -1525,11 +1681,23 @@
    "autor": "registo inicial do projeto",
    "hash": "515879f1fbcd4dba"
   },
+  "cloxazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "a318fb20e508f4d6"
+  },
   "clozapina": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "d4c0c5b12f779383"
+  },
+  "cobamamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "32332b5fd1290e36"
   },
   "codeina": {
    "versao": 1,
@@ -1550,22 +1718,22 @@
    "hash": "75d6dbd412bcc8fb"
   },
   "colecalciferol-g11": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a61452fb0032731f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c168db2910e149ae"
   },
   "colestiramina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2e9b3afa23dca5ee"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9d6cd46d3f01f27a"
   },
   "colistimetato-de-sodio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "759d3b9875729d8a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "2f8234dc142d9c24"
   },
   "complexo-protrombinico": {
    "versao": 1,
@@ -1610,10 +1778,10 @@
    "hash": "0e2a5acbf73af713"
   },
   "dapoxetina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2b25abf8af530439"
+   "autor": "bot reconciliacao-integral",
+   "hash": "97dff38429732803"
   },
   "dapsona": {
    "versao": 1,
@@ -1634,10 +1802,10 @@
    "hash": "d03b9290ba43c052"
   },
   "darifenacina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "fbef8b9036fec9f3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "152a3a2cf0d5f3e2"
   },
   "deanol-heptaminol": {
    "versao": 1,
@@ -1646,16 +1814,16 @@
    "hash": "f2dd788076e6e9d2"
   },
   "deflazacorte": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "235787c9f67a892a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d8ff9a676a30769a"
   },
   "degarrelix": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "af830f0f4d83fac8"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f2a6858a7bf5db31"
   },
   "denosumab": {
    "versao": 1,
@@ -1688,10 +1856,10 @@
    "hash": "f650e5c14da7e3b9"
   },
   "desogestrel-etinilestradiol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "621b36041e7bfa11"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7bf944bc8386e657"
   },
   "dexametasona": {
    "versao": 1,
@@ -1700,10 +1868,10 @@
    "hash": "e0406fd1db5beada"
   },
   "dexametasona-gentamicina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "780ee5e2c86851c2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "dd2718d4f035b7dc"
   },
   "dexametasona-gentamicina-tetrizolina": {
    "versao": 1,
@@ -1718,10 +1886,10 @@
    "hash": "9ae78296a5c74a56"
   },
   "dexametasona-tobramicina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6dacf8c4c24438a5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8ce8bd65fdcac5c8"
   },
   "dexcetoprofeno": {
    "versao": 1,
@@ -1730,10 +1898,10 @@
    "hash": "8c871732574c2eb9"
   },
   "dexibuprofeno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "89863d6bff8f405c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "74d2cec4a4bb709f"
   },
   "dextrometorfano": {
    "versao": 1,
@@ -1760,46 +1928,46 @@
    "hash": "ef275fd1387547e3"
   },
   "diclofenac-g13": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "9171463cc30041c8"
-  },
-  "diclofenac-g15": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "1808961a5981608f"
-  },
-  "diclofenac-g6": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "e4d552395e448847"
+   "hash": "b872973dd03a41bc"
+  },
+  "diclofenac-g15": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "41b4b0c519700b75"
+  },
+  "diclofenac-g6": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "7ced17a4928af1ff"
   },
   "diclofenac-misoprostol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "081b90ef82164e6b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bc636d5f2236b6c9"
   },
   "didrogesterona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "db4c23e1679d1bd2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3df73eb20334e08e"
   },
   "didrogesterona-estradiol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a428105ff2f29ad5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4691208c2802e9e4"
   },
   "dienogest-etinilestradiol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d91c441015fceede"
+   "autor": "bot reconciliacao-integral",
+   "hash": "dc63445a01dc98bf"
   },
   "digoxina": {
    "versao": 1,
@@ -1820,10 +1988,10 @@
    "hash": "4fead023dab95665"
   },
   "dimetindeno-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "db21d067b797bb3a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "11323fbb7704832b"
   },
   "dinitrato-de-isossorbida": {
    "versao": 1,
@@ -1838,22 +2006,28 @@
    "hash": "12820fa7a8b7c3b9"
   },
   "dipiridamol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "cf0fff822b5f9c27"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b6acce1ddf30b60c"
   },
   "dissulfiram": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d8629b191fb6460d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "500ab1b93759a0e6"
   },
   "dobesilato-de-calcio": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "0a311b887c149fb2"
+  },
+  "dobesilato-de-calcio-lidocaina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "75ed40c36b40f021"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5e1bfbfc8904a5a6"
   },
   "dobutamina": {
    "versao": 1,
@@ -1879,6 +2053,12 @@
    "autor": "registo inicial do projeto",
    "hash": "c8e7184723023f38"
   },
+  "dosulepina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "b59e33c0db4b9eee"
+  },
   "doxazosina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1886,10 +2066,10 @@
    "hash": "b6f74425971837ba"
   },
   "doxazosina-g7": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ad1a679bbd6ec73f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "2c2de15236cced41"
   },
   "doxiciclina": {
    "versao": 1,
@@ -1898,28 +2078,40 @@
    "hash": "179786b7196227ec"
   },
   "doxilamina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "cf710326ee9c9d13"
+  },
+  "doxilamina-dicloverina-piridoxina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e7e505867aff899e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "223c3a663118a16d"
   },
   "doxilamina-g10": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "507a6bb8aa560ad7"
+  },
+  "dropropizina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "eb2586161e66b042"
+   "autor": "bot reconciliacao-integral",
+   "hash": "359092d388fcf87e"
   },
   "drospirenona-estradiol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "37c94c06926ea880"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6db435fae129bf94"
   },
   "drospirenona-etinilestradiol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2bd0d0da7c06cc22"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d14582c01602b3fc"
   },
   "dulaglutido": {
    "versao": 1,
@@ -1940,10 +2132,10 @@
    "hash": "706e99cc8fb43ac7"
   },
   "dutasterida-tansulosina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "5e4092e9e73e9b46"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4c7ab1bf93d1c49c"
   },
   "ebastina": {
    "versao": 1,
@@ -1958,22 +2150,22 @@
    "hash": "fc31251144a50fe8"
   },
   "efavirenz": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3880d957c29e8ac7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e2ada8000fef3aa5"
   },
   "eletriptano": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "f4edb80ef88b1349"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8e7dc931275c2369"
   },
   "emedastina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "85ba6bc270272adf"
+   "autor": "bot reconciliacao-integral",
+   "hash": "99be567205e14e2c"
   },
   "empagliflozina": {
    "versao": 1,
@@ -1982,16 +2174,16 @@
    "hash": "d8612d140d2e26f5"
   },
   "emtricitabina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a6315bf5725006cb"
+   "autor": "bot reconciliacao-integral",
+   "hash": "096750e5ef3802a3"
   },
   "emtricitabina-tenofovir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "188bceb28d70f15b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "29abe3d162655d06"
   },
   "emulsao-lipidica": {
    "versao": 1,
@@ -2006,22 +2198,22 @@
    "hash": "8d475d5cce70cc94"
   },
   "enalapril-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "612646ddededa142"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7460cf021de3452c"
   },
   "enalapril-lercanidipina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "7ca2c71f9e91f2e2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "721d648c2b941bf1"
   },
   "enalapril-lercanidipina-g3": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "9a1cfe95f15146ec"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9512107d247ce617"
   },
   "enfuvirtida": {
    "versao": 1,
@@ -2036,16 +2228,16 @@
    "hash": "a22bdcb6c54d43fc"
   },
   "entacapona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d12c272907076bea"
+   "autor": "bot reconciliacao-integral",
+   "hash": "75e9c8d1c9864234"
   },
   "entecavir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5037d2e6b5ebac1a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d0b1706e20985ace"
   },
   "epinastina": {
    "versao": 1,
@@ -2066,16 +2258,16 @@
    "hash": "bc2261eaf08f50cf"
   },
   "epoetina-beta": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "79bfca8dcca46b8f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e9319b1b869c779f"
   },
   "eprosartan": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b6079ed8c7ee724a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "da98a293816423bf"
   },
   "eprosartan-hidroclorotiazida": {
    "versao": 1,
@@ -2089,6 +2281,12 @@
    "autor": "bot (rascunho automático)",
    "hash": "9ecf76a5dafdb699"
   },
+  "ergotamina-paracetamol-beladona-alcaloides-cafeina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "c9f393168fcf03c5"
+  },
   "eritromicina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -2096,10 +2294,10 @@
    "hash": "a89e18f39eba7547"
   },
   "eritromicina-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "296f9a9ade76814f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "df8ba47dff5a2e52"
   },
   "ertapenem": {
    "versao": 1,
@@ -2132,16 +2330,22 @@
    "hash": "b1f9c9332c09e01a"
   },
   "espiramicina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5fb573d371a49bd5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8cf25700987ff3d5"
   },
   "espironolactona": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "130518acb5d49bc5"
+  },
+  "estazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "a79642a50da6b290"
   },
   "estradiol": {
    "versao": 1,
@@ -2150,28 +2354,28 @@
    "hash": "f38562c56d12eba6"
   },
   "estradiol-g7": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a64ab4d8e627ff4b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bdab3fb4a3f5d291"
   },
   "estradiol-levonorgestrel": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8977d07c15cfb0c0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b26e7c9ffceb69a3"
   },
   "estradiol-nomegestrol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d90a39c8e2d634b9"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7405b1338ca5d9f5"
   },
   "estradiol-noretisterona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1e255fbf4424b7e5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0daa56fb2fe5355e"
   },
   "estramustina": {
    "versao": 1,
@@ -2204,10 +2408,10 @@
    "hash": "d111db34b5852a8d"
   },
   "etinilestradiol-gestodeno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d7e5023e00a7f3de"
+   "autor": "bot reconciliacao-integral",
+   "hash": "881d9d9ae097e2ed"
   },
   "etinilestradiol-levonorgestrel": {
    "versao": 1,
@@ -2216,16 +2420,16 @@
    "hash": "1936131d5402b0ea"
   },
   "etinilestradiol-levonorgestrel-g8": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6726c1fb56d7952f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7e6537554da2e3d7"
   },
   "etinilestradiol-norelgestromina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "975a695e1a176818"
+   "autor": "bot reconciliacao-integral",
+   "hash": "cd7fdc212e448692"
   },
   "etomidato": {
    "versao": 1,
@@ -2240,10 +2444,10 @@
    "hash": "46828ea0d3ef6eb2"
   },
   "etoposido": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8c582b0677886237"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e0f08f17d8c79d07"
   },
   "etoricoxib": {
    "versao": 1,
@@ -2252,10 +2456,10 @@
    "hash": "bce64ee8402e34f0"
   },
   "everolimus": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e0152899edf90aab"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b7f42e150f17047f"
   },
   "evolocumab": {
    "versao": 1,
@@ -2264,16 +2468,22 @@
    "hash": "8a0ff42f6f8ae223"
   },
   "exemestano": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1da358db53e53c24"
+   "autor": "bot reconciliacao-integral",
+   "hash": "eb277c8c4fc7537c"
   },
   "ezetimiba": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "bb375296aa8116e6"
+  },
+  "factor-viii-da-coagulacao-humana": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "50d166f411483e3a"
   },
   "famotidina": {
    "versao": 1,
@@ -2294,10 +2504,10 @@
    "hash": "51990c908d56a9eb"
   },
   "felodipina-ramipril": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "e783cfc54a30b4ea"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b0991e67605c1bb5"
   },
   "fenilefrina": {
    "versao": 1,
@@ -2306,16 +2516,16 @@
    "hash": "c405141b82262d8c"
   },
   "fenilefrina-15-3-1": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a2c9ecd8ff60aa74"
+   "autor": "bot reconciliacao-integral",
+   "hash": "933abc952c23b0af"
   },
   "fenilefrina-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b3d6bd15676844a1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4f0bef103d878afa"
   },
   "fenitoina": {
    "versao": 1,
@@ -2348,16 +2558,16 @@
    "hash": "3d246b8d3f135d48"
   },
   "fenticonazol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "85707280c052c082"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7ec33a246045ca75"
   },
   "fenticonazol-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "2568548dd593bbb1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "14c4e260061a7f19"
   },
   "ferro-sacarose": {
    "versao": 1,
@@ -2366,10 +2576,10 @@
    "hash": "d190ce041b637a4c"
   },
   "fexofenadina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "fa246d3a1c770143"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e84e2b13e3aae46a"
   },
   "filgrastim": {
    "versao": 1,
@@ -2384,10 +2594,10 @@
    "hash": "e984b210b4113a6a"
   },
   "finasterida-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "59855a380cfb13ba"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5aeaa8c765956050"
   },
   "fitomenadiona": {
    "versao": 1,
@@ -2396,16 +2606,22 @@
    "hash": "3c2ecc491794cfd1"
   },
   "flavoxato": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3e38094a5217ceee"
+   "autor": "bot reconciliacao-integral",
+   "hash": "aae1836135e2dbf2"
   },
   "flecainida": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "3f7ca7ae97ebb07f"
+  },
+  "flubendazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "1068d20b7fb69790"
   },
   "flucloxacilina": {
    "versao": 1,
@@ -2432,16 +2648,22 @@
    "hash": "e96247d38663b357"
   },
   "flumazenilo-g16": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "9376f78770b7e564"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a4a394262639fba8"
   },
   "flunarizina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "c6fae704c7a698db"
+  },
+  "fluocortolona-lidocaina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "91357c9960995b3f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "2b5284c86a6827de"
   },
   "fluoresceina-oxibuprocaina": {
    "versao": 1,
@@ -2449,17 +2671,23 @@
    "autor": "registo inicial do projeto",
    "hash": "8ac65c9ed5480fb8"
   },
-  "fluorometolona": {
+  "fluoreto-de-sodio": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0f26b751ee21cee4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "24798cc6153de84b"
+  },
+  "fluorometolona": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "59e69cdf6f4c67f3"
   },
   "fluorouracilo": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ca48ccf1880647e1"
+   "autor": "bot reconciliacao-integral",
+   "hash": "44e9bf568c2cf931"
   },
   "fluoxetina": {
    "versao": 1,
@@ -2467,29 +2695,35 @@
    "autor": "registo inicial do projeto",
    "hash": "da892ce10dce5f70"
   },
-  "flurazepam": {
+  "flupentixol": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2dabae7d1d234558"
+   "autor": "bot reconciliacao-integral",
+   "hash": "94d6f088f350ff4c"
+  },
+  "flurazepam": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "d781bc8b1b6e9313"
   },
   "flurbiprofeno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6b56a5c2908daafc"
+   "autor": "bot reconciliacao-integral",
+   "hash": "880d775d0ca7213d"
   },
   "flurbiprofeno-9-1-10": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "70324ecf3005e296"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d3af5913d1f35837"
   },
   "flurbiprofeno-g9": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1b92501d6990b891"
+   "autor": "bot reconciliacao-integral",
+   "hash": "fd3768f42b771f44"
   },
   "flutamida": {
    "versao": 1,
@@ -2498,22 +2732,22 @@
    "hash": "aeb16c72ef32fe81"
   },
   "fluticasona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "623f6b0de24a7253"
+   "autor": "bot reconciliacao-integral",
+   "hash": "afad2da31552a790"
   },
   "fluticasona-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "9505b91ca993ae94"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ff8cd336bd41580f"
   },
   "fluticasona-g14": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e1b62df207508dd2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "98b3604988bd92d5"
   },
   "fluticasona-nasal": {
    "versao": 1,
@@ -2528,34 +2762,40 @@
    "hash": "7c2324214bd272b9"
   },
   "fluvastatina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3b158301844e5082"
+   "autor": "bot reconciliacao-integral",
+   "hash": "10999cc4c8f673c6"
   },
   "fluvoxamina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "59950089de38cfc3"
+  },
+  "folinato-de-calcio": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "62951c3d4447e60c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "22b059f9cc035e61"
   },
   "folitropina-alfa": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5b895b43bb136ec7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5cdeb6b4b21bd763"
   },
   "folitropina-alfa-lutropina-alfa": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1c23edf36e582dba"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0f4daaa67f7cc4fe"
   },
   "folitropina-beta": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "811f04ae02444285"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c6e05e70661b03e7"
   },
   "fondaparinux": {
    "versao": 1,
@@ -2588,22 +2828,22 @@
    "hash": "ebfcf7e11cdf1d2e"
   },
   "fosinopril": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1b33ce7f87c230e6"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4b21e72f3ed32b6e"
   },
   "fosinopril-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "93c3298ebf6caa48"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6b3c35c750bc7383"
   },
   "frovatriptano": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "f5f76a4401822c1e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "128510c1cf651473"
   },
   "furosemida": {
    "versao": 1,
@@ -2624,22 +2864,22 @@
    "hash": "e83d73eca384a314"
   },
   "galantamina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "4101824335d544d7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "125bca33e60a389d"
   },
   "ganciclovir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "284d1894b1203247"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9fbb37ed64596158"
   },
   "ganirrelix": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "847f815291c530d4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "78f0d54f8c7f81bb"
   },
   "gemfibrozil": {
    "versao": 1,
@@ -2654,10 +2894,10 @@
    "hash": "ac91f7aeced98749"
   },
   "gentamicina-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b094f23ee8ed80b9"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4e54e9b1f2fded3e"
   },
   "ginkgo": {
    "versao": 1,
@@ -2666,16 +2906,16 @@
    "hash": "080173388b453b8b"
   },
   "ginkgo-biloba": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "9340fd720989053e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4db5b01d5791e30b"
   },
   "ginkgo-biloba-g3": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "638cde5ab8325294"
+   "autor": "bot reconciliacao-integral",
+   "hash": "21594987f6df7a9a"
   },
   "ginseng": {
    "versao": 1,
@@ -2690,16 +2930,16 @@
    "hash": "9c6887639de55478"
   },
   "glibenclamida-metformina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "58eb2a0bad9cc0aa"
+   "autor": "bot reconciliacao-integral",
+   "hash": "aab1e8f561540626"
   },
   "glicerol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "432cb22e37f2b8ad"
+   "autor": "bot reconciliacao-integral",
+   "hash": "271c6ae56280e401"
   },
   "gliclazida": {
    "versao": 1,
@@ -2714,10 +2954,10 @@
    "hash": "3f4afe9a180c42b0"
   },
   "glimepirida-pioglitazona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0c8473ecd51ebfb4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b92ebe4f33bc1c02"
   },
   "glipizida": {
    "versao": 1,
@@ -2737,11 +2977,17 @@
    "autor": "registo inicial do projeto",
    "hash": "292a3f8f83940016"
   },
-  "glucosamina": {
+  "gluconato-ferroso": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e9dc2dbb8a73dedc"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b572f1b469b3237f"
+  },
+  "glucosamina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "e0e03eff8f354fd1"
   },
   "glucose": {
    "versao": 1,
@@ -2750,28 +2996,28 @@
    "hash": "df16e5baaea22ec6"
   },
   "glucose-cloreto-de-sodio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "fb556d16503106c4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bad64cad2fe9852f"
   },
   "glucose-g11": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "739814a5feb0c997"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9cca8c023f9cf85d"
   },
   "golimumab": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "df7b8f04193f1633"
+   "autor": "bot reconciliacao-integral",
+   "hash": "79a18486594b3e83"
   },
   "gonadotropina-corionica": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2a6294d3b40b29b4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "57f3fb4933d137e3"
   },
   "goserrelina": {
    "versao": 1,
@@ -2780,10 +3026,10 @@
    "hash": "4e7eee8526d50615"
   },
   "guaifenesina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b0c75dd154eb2b93"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7faf0b849aeddd6a"
   },
   "guaifenesina-salbutamol": {
    "versao": 1,
@@ -2803,6 +3049,12 @@
    "autor": "registo inicial do projeto",
    "hash": "4632e3d89f1bdc72"
   },
+  "hexetidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "bf9df9b7f593a77e"
+  },
   "hidralazina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -2816,16 +3068,22 @@
    "hash": "594114141baa9e1b"
   },
   "hidroclorotiazida-amilorida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5e567a6984ac75f5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "668c75a1a3b7600f"
   },
   "hidroclorotiazida-espironolactona": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "fca9da6a965bf5fe"
+  },
+  "hidroclorotiazida-triamtereno": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "6adafc34c756dcac"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d23fc6327b6a852e"
   },
   "hidrocortisona": {
    "versao": 1,
@@ -2840,10 +3098,10 @@
    "hash": "a6a487c9f176f669"
   },
   "hidrocortisona-g6": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3a6ac7a606921242"
+   "autor": "bot reconciliacao-integral",
+   "hash": "fecd4c6639cc8d52"
   },
   "hidrocortisona-topica": {
    "versao": 1,
@@ -2852,28 +3110,40 @@
    "hash": "f3bad8a18f54bcea"
   },
   "hidromorfona": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "24c0ed56400ff365"
-  },
-  "hidroquinona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "d599591c0cec578b"
+   "hash": "051bfa6f248a86e5"
+  },
+  "hidroquinona": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "b6f5b18620e8f0ea"
   },
   "hidrosmina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "671467f9ee4b2540"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4f747919aa74fbdc"
   },
   "hidroxicloroquina": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "e3217e2e97a4717e"
+  },
+  "hidroxido-de-aluminio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "ea4da703d9fba7e9"
+  },
+  "hidroxido-de-magnesio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "8c555ddb8dd7d03c"
   },
   "hidroxiureia": {
    "versao": 1,
@@ -2906,10 +3176,10 @@
    "hash": "8d9a9f136bfebce2"
   },
   "hipromelose": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "de866b0e11b4460e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0a28dc919495f526"
   },
   "ibogaina": {
    "versao": 1,
@@ -2930,22 +3200,22 @@
    "hash": "ced3e62eed58b0b1"
   },
   "idebenona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6f6cc0cb4247345e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6265a5f94925b32f"
   },
   "iloprost": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "bd23e8f0768c98a0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "553155f432e49d2c"
   },
   "imidapril": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ccc714e992011a6e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0da0bf7e6253864e"
   },
   "imipenem-cilastatina": {
    "versao": 1,
@@ -2954,10 +3224,10 @@
    "hash": "1f99c41b30558130"
   },
   "imipramina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "cc75fbf268514357"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ff4c9d46810bc854"
   },
   "imiquimod": {
    "versao": 1,
@@ -2978,16 +3248,22 @@
    "hash": "758c318e8f7ed1ad"
   },
   "indacaterol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e01b77922264fad5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "285f555bc32cbb11"
   },
   "indapamida": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "7ef9f5cdc645b1fb"
+  },
+  "indobufeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "0441fb67888bf4bd"
   },
   "indometacina": {
    "versao": 1,
@@ -3014,10 +3290,10 @@
    "hash": "8ad2dbb4e8f1df82"
   },
   "insulina-detemir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d3bf55b0ed462659"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c77da8669febef03"
   },
   "insulina-glargina": {
    "versao": 1,
@@ -3026,10 +3302,10 @@
    "hash": "7f9173fb4fc22ea0"
   },
   "insulina-glulisina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "475411020fe38e52"
+   "autor": "bot reconciliacao-integral",
+   "hash": "014cececb56f508a"
   },
   "insulina-humana": {
    "versao": 1,
@@ -3056,16 +3332,16 @@
    "hash": "19410f98b2578c81"
   },
   "interferao-beta-1a": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "972c8fa98adfa61f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "91b66267b4928ac6"
   },
   "interferao-beta-1b": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "9b3ffa295bb551d7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f8886ee4a61d2796"
   },
   "interferao-gama-1b": {
    "versao": 1,
@@ -3092,10 +3368,10 @@
    "hash": "0d16eb2fa1e07c4f"
   },
   "irbesartan-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "36aa52aefa166110"
+   "autor": "bot reconciliacao-integral",
+   "hash": "fbb4652fd7fbc551"
   },
   "isoniazida": {
    "versao": 1,
@@ -3104,10 +3380,10 @@
    "hash": "81eded7ef0c885a8"
   },
   "isoniazida-pirazinamida-rifampicina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ee749b1a462391e2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6c4bd4cd804ebda3"
   },
   "isotretinoina": {
    "versao": 1,
@@ -3140,10 +3416,10 @@
    "hash": "4f0c3331cb1f1ecd"
   },
   "lacidipina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8a1d4e1c726bf9f0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "51a78b0fbadc6f1c"
   },
   "lacosamida": {
    "versao": 1,
@@ -3158,16 +3434,22 @@
    "hash": "ca639c7d8af81830"
   },
   "lactitol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "50f865b3f2f747d0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "fe1b4bfc3907ee64"
   },
   "lactobacillus-acidophilus": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "60e055adba74a9f8"
+  },
+  "lactobacillus-casei": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2d8af7ef9c41afcb"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7ea3a9c59925078a"
   },
   "lactulose": {
    "versao": 1,
@@ -3176,22 +3458,22 @@
    "hash": "f12c9b0e01e92627"
   },
   "lamivudina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "663ee1d0ec835d2c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c6c1eb332b30eee2"
   },
   "lamivudina-g1": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1a945b5e656eb7c6"
+   "autor": "bot reconciliacao-integral",
+   "hash": "56bb6a5aeed84d60"
   },
   "lamivudina-zidovudina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "adbc9734baf2beb3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "091bfc0533d40710"
   },
   "lamotrigina": {
    "versao": 1,
@@ -3200,10 +3482,10 @@
    "hash": "e288b6b83f50616a"
   },
   "lanreotida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b62104254d535dca"
+   "autor": "bot reconciliacao-integral",
+   "hash": "01b0de5bc3b4ee5c"
   },
   "lansoprazol": {
    "versao": 1,
@@ -3212,10 +3494,10 @@
    "hash": "22bc777cd7b79073"
   },
   "lapatinib": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0f33af509aff72d7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "84f3e4a9cad923fb"
   },
   "latanoprost": {
    "versao": 1,
@@ -3224,10 +3506,10 @@
    "hash": "b15548d8244aa6d5"
   },
   "latanoprost-timolol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "78a216dd4d713999"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6b926badb72e81bd"
   },
   "leflunomida": {
    "versao": 1,
@@ -3236,10 +3518,10 @@
    "hash": "e30fae3f18aba6c6"
   },
   "leflunomida-g16": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5b31f2f3d1e31a41"
+   "autor": "bot reconciliacao-integral",
+   "hash": "410604a653655fb2"
   },
   "lenograstim": {
    "versao": 1,
@@ -3302,10 +3584,10 @@
    "hash": "132de8caf7f358db"
   },
   "levodopa-carbidopa-entacapona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d46eb7544afa15a4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "dd7de95160c16b52"
   },
   "levodropropizina": {
    "versao": 1,
@@ -3320,10 +3602,10 @@
    "hash": "ce828e23990fefb0"
   },
   "levomepromazina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d4366fec3fee5b0b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "81652817c5513c6a"
   },
   "levonorgestrel": {
    "versao": 1,
@@ -3344,28 +3626,28 @@
    "hash": "9dc8992996670953"
   },
   "lidocaina-adrenalina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "b5a04129ffc8a17e"
-  },
-  "lidocaina-g13": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ee1410cc03523226"
-  },
-  "lidocaina-g6": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "167271ee9fea7d1d"
-  },
-  "lidocaina-prilocaina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
    "autor": "bot reconciliacao-integral",
-   "hash": "805e7613ce300747"
+   "hash": "d8094d510d0c613e"
+  },
+  "lidocaina-g13": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "cf22892d1e8bb7bc"
+  },
+  "lidocaina-g6": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "707b4818a2bd645d"
+  },
+  "lidocaina-prilocaina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "1210c082e30509bc"
   },
   "linagliptina": {
    "versao": 1,
@@ -3398,16 +3680,22 @@
    "hash": "424c53dafff87bf4"
   },
   "lisinopril-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "523783e63f974144"
+   "autor": "bot reconciliacao-integral",
+   "hash": "80854c90031517ab"
   },
   "litio": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "8a05cad7d936169e"
+  },
+  "loflazepato-de-etilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "4ff2415a751657a2"
   },
   "loperamida": {
    "versao": 1,
@@ -3416,28 +3704,28 @@
    "hash": "29a6bf3a81791b82"
   },
   "loperamida-simeticone": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "33aa5514ed5a43fc"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e61aa039d9ffa71f"
   },
   "loperamida-simeticone-g6": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8edd54c02a24054f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "84437cef83b021e6"
   },
   "lopinavir-ritonavir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3da0aaddc8d5b5b5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "db97badc76b52bd9"
   },
   "loprazolam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "78ee152a72a8a7f5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3180cdbb3339eedc"
   },
   "loratadina": {
    "versao": 1,
@@ -3446,10 +3734,10 @@
    "hash": "b183e98d200f5a27"
   },
   "loratadina-pseudoefedrina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "746a19ff1e2e804e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "172b00cf2b1c1a2e"
   },
   "lorazepam": {
    "versao": 1,
@@ -3470,16 +3758,16 @@
    "hash": "1d097ce397fd1a35"
   },
   "losartan-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "fa61d95bb19682db"
+   "autor": "bot reconciliacao-integral",
+   "hash": "dcb11f23f2006d71"
   },
   "lovastatina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a13f0b48ac77bca2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "da9c432127917b8b"
   },
   "lsd": {
    "versao": 1,
@@ -3500,10 +3788,10 @@
    "hash": "f2f04e2d37d78b96"
   },
   "magaldrato": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "58ce03e45584597a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8d596a826119e043"
   },
   "magnesio-oral": {
    "versao": 1,
@@ -3542,16 +3830,16 @@
    "hash": "3fce5fe9232d4b00"
   },
   "medroxiprogesterona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "51a725cf1daacda2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bea1a4ec5f31e2e8"
   },
   "medroxiprogesterona-g16": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "fc778de68a342663"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4165912b13808f22"
   },
   "mefloquina": {
    "versao": 1,
@@ -3560,10 +3848,10 @@
    "hash": "18dd7428d113dd89"
   },
   "megestrol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d7f006b495a62eb6"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d82bafdf8e58e975"
   },
   "melatonina": {
    "versao": 1,
@@ -3577,6 +3865,12 @@
    "autor": "registo inicial do projeto",
    "hash": "493505118135f437"
   },
+  "melperona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "101b235f08723cc8"
+  },
   "memantina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -3584,22 +3878,22 @@
    "hash": "c18be24af0bdf73a"
   },
   "menotropina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "52f2372446185cd6"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e973e991e2260023"
   },
   "mepivacaina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2b75e8a9a4832007"
+   "autor": "bot reconciliacao-integral",
+   "hash": "de369a7486efa0fc"
   },
   "mepivacaina-adrenalina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "44658bb799c3947a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "65c9153e0a4a248b"
   },
   "meropenem": {
    "versao": 1,
@@ -3620,10 +3914,10 @@
    "hash": "caa5a3c7f0f6dc27"
   },
   "mesna": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c2cff4a38bbf77ee"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b9324141ee673ba4"
   },
   "messalazina": {
    "versao": 1,
@@ -3632,10 +3926,10 @@
    "hash": "dc2408d3fe8cc22c"
   },
   "mesterolona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "62680c998b1cef04"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5f2161612a55133f"
   },
   "metadona": {
    "versao": 1,
@@ -3656,22 +3950,22 @@
    "hash": "c32a70bade736e27"
   },
   "metformina-pioglitazona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f50e11d8640fe4fc"
+   "autor": "bot reconciliacao-integral",
+   "hash": "01b0918981af9282"
   },
   "metformina-sitagliptina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "663510f1e367fb53"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4d722701c05720cc"
   },
   "metformina-vildagliptina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "4eeac15062f0d171"
+   "autor": "bot reconciliacao-integral",
+   "hash": "1ac49fb5c0631af4"
   },
   "metildigoxina": {
    "versao": 1,
@@ -3710,16 +4004,22 @@
    "hash": "cb2be0dabd1aa76b"
   },
   "metilprednisolona-lidocaina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "066c580ef9b18638"
+   "autor": "bot reconciliacao-integral",
+   "hash": "90ff21b5a021b8ae"
   },
   "metoclopramida": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "3e36fd3d54a14508"
+  },
+  "metolazona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "3d50b2deeedb81bd"
   },
   "metoprolol": {
    "versao": 1,
@@ -3734,10 +4034,10 @@
    "hash": "80ec7b374b803d2f"
   },
   "metotrexato-g16": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "89e9eef02f201f29"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a44f427716c7816d"
   },
   "metronidazol": {
    "versao": 1,
@@ -3757,11 +4057,17 @@
    "autor": "registo inicial do projeto",
    "hash": "cbdae45d74d46700"
   },
-  "mianserina": {
+  "mexazolam": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b060c27357f045e3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "15ec06bb36417e87"
+  },
+  "mianserina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "8b08680737baa619"
   },
   "micofenolato-de-mofetil": {
    "versao": 1,
@@ -3776,16 +4082,16 @@
    "hash": "b59f180e6484634d"
   },
   "miconazol-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "6c5545c8c9228351"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0c6b65e25428c238"
   },
   "miconazol-hidrocortisona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "1543e28d41747a61"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e113da5c09f624ab"
   },
   "midazolam": {
    "versao": 1,
@@ -3800,16 +4106,16 @@
    "hash": "1d6ed2e758561a2b"
   },
   "minociclina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ea4b1f3a1d716e43"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7034b761de380301"
   },
   "minoxidil": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "823fc36fa8a0743e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bf75253d68033f4b"
   },
   "mirabegrom": {
    "versao": 1,
@@ -3836,28 +4142,28 @@
    "hash": "b743968b3bb5a25d"
   },
   "moclobemida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "7bc439f69f29fa1e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e30865508ca6eef9"
   },
   "modafinil": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "88022fa5f84d9fb2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "0cdb203fccc43102"
   },
   "mometasona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "9245a79555a9e98c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4975378bac3ec308"
   },
   "mometasona-g14": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c74f636abe800639"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4b8fbed0a40969d8"
   },
   "mometasona-nasal": {
    "versao": 1,
@@ -3896,10 +4202,10 @@
    "hash": "4577cdea2b076c12"
   },
   "moxonidina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e5ec40124b194c24"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c62369772ab2d0a3"
   },
   "mupirocina": {
    "versao": 1,
@@ -3926,16 +4232,22 @@
    "hash": "6b3f4b4eb9127193"
   },
   "naloxona-g16": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5c92d690fcf695ed"
+   "autor": "bot reconciliacao-integral",
+   "hash": "35dd89d20e798e05"
   },
   "naltrexona": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "25f1f412f1f35f4d"
+  },
+  "nandrolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "d97494669d12278f"
   },
   "naproxeno": {
    "versao": 1,
@@ -3944,10 +4256,10 @@
    "hash": "853facbff3a9e324"
   },
   "naratriptano": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "bc20ce725e7ecfb6"
+   "autor": "bot reconciliacao-integral",
+   "hash": "09ef9a3ef038b568"
   },
   "nateglinida": {
    "versao": 1,
@@ -3974,16 +4286,16 @@
    "hash": "bffbb861d46e5325"
   },
   "nevirapina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d46e4a35e9f9a47d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bf389c6aed093a7a"
   },
   "nicergolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "493aa3860d1081bf"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6b0187ebafc6213d"
   },
   "nicotina": {
    "versao": 1,
@@ -4016,10 +4328,10 @@
    "hash": "2c58867270e85703"
   },
   "nitrendipina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "c07684c07c38fe14"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e047e11005f35487"
   },
   "nitrofural": {
    "versao": 1,
@@ -4040,10 +4352,10 @@
    "hash": "75caee23d0407375"
   },
   "nitroglicerina-g6": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ac8ce75245bd6e5a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d283f1b1b70035d2"
   },
   "noradrenalina": {
    "versao": 1,
@@ -4058,10 +4370,10 @@
    "hash": "ee574d95c5d08d3c"
   },
   "norfloxacina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c27719bc82753917"
+   "autor": "bot reconciliacao-integral",
+   "hash": "34e0f94a2e9cd211"
   },
   "norfloxacina-g15": {
    "versao": 1,
@@ -4070,10 +4382,10 @@
    "hash": "6a7d6a9b8d14f8cd"
   },
   "nortriptilina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b1a63d815e3224af"
+   "autor": "bot reconciliacao-integral",
+   "hash": "73caebe64d3e96b7"
   },
   "ocitocina": {
    "versao": 1,
@@ -4094,10 +4406,10 @@
    "hash": "69d50a4cc52148f9"
   },
   "ofloxacina-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5b85c1746664077c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b84c8193d28d9408"
   },
   "olanzapina": {
    "versao": 1,
@@ -4112,10 +4424,10 @@
    "hash": "6b2f890e40c73dbf"
   },
   "olmesartan-medoxomilo-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "344c29ad87210a52"
+   "autor": "bot reconciliacao-integral",
+   "hash": "df3277b0a6558421"
   },
   "olopatadina": {
    "versao": 1,
@@ -4142,16 +4454,22 @@
    "hash": "e19e0de733bdef4c"
   },
   "orlistato": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "0ec3f93711535d0f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "25803b9809a1fcbf"
   },
   "oseltamivir": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "3240e1499cc84a44"
+  },
+  "oxazepam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "359043b3441d6849"
   },
   "oxcarbazepina": {
    "versao": 1,
@@ -4196,28 +4514,58 @@
    "hash": "66b27a2de7074ebc"
   },
   "oxitetraciclina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "b6cc02be1f751f0d"
+  },
+  "oxitriptano": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "57cd2b3bb08bdd52"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e543d7ddce4b208a"
+  },
+  "oxitriptano-g2": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "55be601d7919664b"
+  },
+  "oxolamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "e643fba83427690e"
   },
   "paliperidona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "51af01693b7f2a83"
+   "autor": "bot reconciliacao-integral",
+   "hash": "248063dee66a72ab"
   },
   "palonossetrom": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "f1c56daa382489e5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7e09364a3cd63908"
   },
   "pancreatina": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "0602a70fcb8275d9"
+  },
+  "pancreatina-dimeticone": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "fc7b5565c344754b"
+  },
+  "pancreatina-dimeticone-g6": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "cdc5fb474547476c"
   },
   "pantoprazol": {
    "versao": 1,
@@ -4238,46 +4586,52 @@
    "hash": "6b8e469b3e3b0a2b"
   },
   "paracetamol-cafeina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "3559251940d047ce"
+  },
+  "paracetamol-clorofenamina-fenilefrina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "dc4b34ca7d2eb5cc"
+   "autor": "bot reconciliacao-integral",
+   "hash": "00ebd6365c94c007"
   },
   "paracetamol-codeina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0b24cf3aaa912e18"
+   "autor": "bot reconciliacao-integral",
+   "hash": "110e0491d1c181e4"
   },
   "paracetamol-propifenazona-cafeina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d874b45309bf6de4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c40f2578d692eb50"
   },
   "paracetamol-pseudoefedrina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a56712146605f85e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "35c8fc27842117bd"
   },
   "paracetamol-tiocolquicosido": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "49843c900a791300"
+   "autor": "bot reconciliacao-integral",
+   "hash": "80fbbde7b3ac035e"
   },
   "parafina-liquida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5c10e049bbadd47b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a06b8207c125a06b"
   },
   "paricalcitol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "933511c943fd84e2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e6621b2dab3ab3c6"
   },
   "paroxetina": {
    "versao": 1,
@@ -4298,22 +4652,22 @@
    "hash": "98a1e161e005e54c"
   },
   "pegvisomant": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0fe9bc15904630c2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4badf54446d8186f"
   },
   "penciclovir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "757ba2b210f428f8"
+   "autor": "bot reconciliacao-integral",
+   "hash": "1b21f906c104cd4b"
   },
   "penicilamina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "974e944d50f4000e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e93ff4dbf3c17f92"
   },
   "pentoxifilina": {
    "versao": 1,
@@ -4328,22 +4682,22 @@
    "hash": "b4ba4c57a000af84"
   },
   "perindopril-amlodipina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "f70efab35d3f691d"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4a18f99d479bbcfb"
   },
   "perindopril-amlodipina-g3": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "3399304db9418c23"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6ce284da2b5dff58"
   },
   "perindopril-indapamida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "37cf7219bbae5d84"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d5b355553878c364"
   },
   "permetrina": {
    "versao": 1,
@@ -4352,10 +4706,10 @@
    "hash": "1e4488cbf79e069b"
   },
   "peroxido-de-hidrogenio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "e844ac880cbcf132"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b53610a9db93a520"
   },
   "phleum-pratense": {
    "versao": 1,
@@ -4364,34 +4718,34 @@
    "hash": "b742e682a1998108"
   },
   "picossulfato-de-sodio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1640c407e8b6eef5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "eb5781fe26b70275"
   },
   "pidolato-de-magnesio": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "a3cd2e08680e421e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9e73f26b0af24c92"
   },
   "pilocarpina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f4cb135d354d7a09"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b55e1eebd2c113f3"
   },
   "pimecrolimus": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "493714705d79d9b3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f3e4e677ce8f6a86"
   },
   "pimozida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3670abe92898ce07"
+   "autor": "bot reconciliacao-integral",
+   "hash": "961a5df1c58ae144"
   },
   "pioglitazona": {
    "versao": 1,
@@ -4406,22 +4760,22 @@
    "hash": "52f683b5f4c6138d"
   },
   "piracetam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "528462cd0e5914d8"
+   "autor": "bot reconciliacao-integral",
+   "hash": "10e7e6f11ca992fa"
   },
   "piracetam-g2": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b8d974e94fe36e06"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4557fd2aff8dd591"
   },
   "piracetam-vincamina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "03c9dfb4c32d628f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3c723017ada9c915"
   },
   "pirantel": {
    "versao": 1,
@@ -4435,6 +4789,12 @@
    "autor": "registo inicial do projeto",
    "hash": "6871df0d6127ebb4"
   },
+  "piribedil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "5883a50b56f3133b"
+  },
   "piridostigmina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4442,40 +4802,58 @@
    "hash": "98ad17cef0dfbc28"
   },
   "piridoxina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "23511832a6e71ff9"
+  },
+  "pirlindol": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b270febfb9589222"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f72791785dbdab0b"
   },
   "piroxicam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "51999fe5951a4202"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b3b2c7fad1aa7061"
   },
   "piroxicam-g9": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e0e584b6d25ced33"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ed2ef713d726d23b"
   },
   "pitavastatina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ac35d7712b08d2ab"
+   "autor": "bot reconciliacao-integral",
+   "hash": "7e394f37b3d1aa21"
   },
   "pivmecilinam": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "b3a566caf58a1cdc"
+  },
+  "plantago-afra": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3d66c81818c6f945"
+   "autor": "bot reconciliacao-integral",
+   "hash": "6a5f3dc78210e83b"
   },
   "plantago-ovata": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "46c32fbb457003bb"
+  },
+  "policresaleno-cinchocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "193c028a39d614a2"
   },
   "poliestireno-sulfonato-de-calcio": {
    "versao": 1,
@@ -4513,17 +4891,23 @@
    "autor": "registo inicial do projeto",
    "hash": "2d55b1ef5efed876"
   },
-  "prednisolona-cloranfenicol": {
+  "prednisolona-cinchocaina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "a5da15182a7fb9ed"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c5777894af1340af"
+  },
+  "prednisolona-cloranfenicol": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "787b2a629dc6b71d"
   },
   "prednisolona-g15": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c1491d19f70dbd57"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b9a948e42ed8735b"
   },
   "pregabalina": {
    "versao": 1,
@@ -4532,10 +4916,10 @@
    "hash": "0d54627f05627e72"
   },
   "primidona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "96bd4e6ec7014dd2"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e17797598154eafa"
   },
   "progesterona": {
    "versao": 1,
@@ -4544,16 +4928,16 @@
    "hash": "0b5de46125cbba30"
   },
   "progesterona-g7": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e191b86a153adc6f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b363a337b485d6e1"
   },
   "promestrieno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3b90a8ec0fbb8542"
+   "autor": "bot reconciliacao-integral",
+   "hash": "1f23d2f6c811c69c"
   },
   "prometazina-g13": {
    "versao": 1,
@@ -4574,10 +4958,10 @@
    "hash": "a281c4036986924b"
   },
   "propiverina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "91bab8a2bcd7f660"
+   "autor": "bot reconciliacao-integral",
+   "hash": "340dbf8fb520f74f"
   },
   "propofol": {
    "versao": 1,
@@ -4598,10 +4982,16 @@
    "hash": "626189e90f6a067f"
   },
   "proteinosuccinilato-de-ferro": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "6bcb29c987e3887d"
+  },
+  "prulifloxacina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "e8295a5f7503b627"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d5c7ce036fd0cffa"
   },
   "psilocibina": {
    "versao": 1,
@@ -4628,10 +5018,10 @@
    "hash": "a9f970cb89568fc7"
   },
   "rabeprazol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "55e75585d4a50da3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "953f09c12b3c3d4a"
   },
   "racecadotril": {
    "versao": 1,
@@ -4640,10 +5030,10 @@
    "hash": "59643f08bd0f59a1"
   },
   "raloxifeno": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ce7ff383c58f3312"
+   "autor": "bot reconciliacao-integral",
+   "hash": "bf55a42c612981e1"
   },
   "ramipril": {
    "versao": 1,
@@ -4652,10 +5042,10 @@
    "hash": "26a1c90d65f8cf95"
   },
   "ramipril-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "92dbc725780568b4"
+   "autor": "bot reconciliacao-integral",
+   "hash": "485b5b22fdf19aaf"
   },
   "ranitidina": {
    "versao": 1,
@@ -4706,10 +5096,16 @@
    "hash": "df70cf45f41c8d3b"
   },
   "rifaximina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "b4d7473e3ed8b7b5"
+  },
+  "rilmenidina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "1f79afdc54527574"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9298f4800df42c84"
   },
   "risedronato": {
    "versao": 1,
@@ -4724,10 +5120,10 @@
    "hash": "2123648cbae2306d"
   },
   "ritonavir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ef3255ae331d6bed"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4fcd90fc79cc6a56"
   },
   "rivaroxabano": {
    "versao": 1,
@@ -4778,10 +5174,10 @@
    "hash": "c0dbe3921fabd5ff"
   },
   "rufinamida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "727231d07e0161c5"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b06d7bc66caea37a"
   },
   "rupatadina": {
    "versao": 1,
@@ -4790,10 +5186,10 @@
    "hash": "ffd29edde64eb44e"
   },
   "ruscogenina-trimebutina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "81b8c8994d65d8fb"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ce2a118249ba2ea6"
   },
   "saccharomyces-boulardii": {
    "versao": 1,
@@ -4820,10 +5216,10 @@
    "hash": "f5f2d0c32e48cfb0"
   },
   "salbutamol-g7": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "702f525ea278b556"
+   "autor": "bot reconciliacao-integral",
+   "hash": "30531046f7d9f28e"
   },
   "salmeterol": {
    "versao": 1,
@@ -4838,10 +5234,10 @@
    "hash": "db20637e35fc5393"
   },
   "saxagliptina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "21df083b08e91257"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3362ae910a3d9314"
   },
   "secnidazol": {
    "versao": 1,
@@ -4850,10 +5246,10 @@
    "hash": "406989b8be77472f"
   },
   "selegilina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d2446cca1101572c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "44fd04565d06f188"
   },
   "semaglutido": {
    "versao": 1,
@@ -4861,23 +5257,29 @@
    "autor": "registo inicial do projeto",
    "hash": "a264ad682b9cbf9d"
   },
-  "serenoa-repens": {
+  "senosido-a-senosido-b": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ae041050ad0937f0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e70990069f8de7f8"
+  },
+  "serenoa-repens": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "b7939f9f45d87418"
   },
   "sertaconazol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f9b7ca8948231a6b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "436d7fa75a11c272"
   },
   "sertaconazol-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8db1c710e177e758"
+   "autor": "bot reconciliacao-integral",
+   "hash": "48cc7e843b08ce48"
   },
   "sertindol": {
    "versao": 1,
@@ -4903,6 +5305,12 @@
    "autor": "registo inicial do projeto",
    "hash": "03959e68f5ef58ac"
   },
+  "silimarina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "979b0560bdc5456b"
+  },
   "silodosina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4910,10 +5318,10 @@
    "hash": "37b23b21f5ab64c2"
   },
   "simeticone": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8df4c9d24dab5c19"
+   "autor": "bot reconciliacao-integral",
+   "hash": "54295091086c9624"
   },
   "sinvastatina": {
    "versao": 1,
@@ -4922,16 +5330,16 @@
    "hash": "d11f7b77f40a6634"
   },
   "sinvastatina-ezetimiba": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "b0a9cdc42d53bdae"
+   "autor": "bot reconciliacao-integral",
+   "hash": "15bbccf6f1b6f159"
   },
   "sirolimus": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "dce9f09aa04b27b7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "213a2b02e3d81f78"
   },
   "sitagliptina": {
    "versao": 1,
@@ -4958,10 +5366,10 @@
    "hash": "9efb49d1d9472f53"
   },
   "somatropina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "54f963814596507b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "aa08789e5bd63657"
   },
   "sotalol": {
    "versao": 1,
@@ -4982,10 +5390,10 @@
    "hash": "0954199263bb750b"
   },
   "sulbutiamina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e9223567a566178a"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ede82b5dd2f961c1"
   },
   "sulfadiazina-de-prata": {
    "versao": 1,
@@ -5012,22 +5420,22 @@
    "hash": "83d80e2e00c0ac1a"
   },
   "sulfato-ferroso-acido-folico": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "19a6a5cb37fe08ac"
+   "autor": "bot reconciliacao-integral",
+   "hash": "9f96f2c7c3df7ed3"
   },
   "sulodexida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c0d1153da06f7e8e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b35b3089d3e6b15f"
   },
   "sulpirida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "4f4c816ec4de6f28"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f2f7fb1eaacd62b5"
   },
   "sumatriptano": {
    "versao": 1,
@@ -5066,10 +5474,10 @@
    "hash": "22002c68d7513324"
   },
   "tafluprost": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2edfc93252fc8878"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5c676c9d525fe4fc"
   },
   "tamoxifeno": {
    "versao": 1,
@@ -5102,10 +5510,16 @@
    "hash": "2e0b910f197985ea"
   },
   "telmisartan-hidroclorotiazida": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "d6ffdf655726126e"
+  },
+  "temazepam": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "173dfb0c2e64ab35"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e010ceea872a436b"
   },
   "tenecteplase": {
    "versao": 1,
@@ -5114,16 +5528,16 @@
    "hash": "569e752d3146b87d"
   },
   "tenofovir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "124c8b65116bd11e"
+   "autor": "bot reconciliacao-integral",
+   "hash": "115d373a1a23a24a"
   },
   "tenoxicam": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "09a128e9869a6fbd"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e63c5bf44bc5621f"
   },
   "teofilina": {
    "versao": 1,
@@ -5144,10 +5558,10 @@
    "hash": "0878993bf561ba0f"
   },
   "terbinafina-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "8101e4f9a8ce18ae"
+   "autor": "bot reconciliacao-integral",
+   "hash": "456d8810a5aa3856"
   },
   "terbutalina": {
    "versao": 1,
@@ -5162,10 +5576,10 @@
    "hash": "4bbc5a0adff7cfad"
   },
   "teriparatida-g8": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "9697a231a0d0f9bd"
+   "autor": "bot reconciliacao-integral",
+   "hash": "935e4ee59ac28115"
   },
   "terlipressina": {
    "versao": 1,
@@ -5179,6 +5593,12 @@
    "autor": "registo inicial do projeto",
    "hash": "a4998760d7d05361"
   },
+  "tetracaina-cloro-hexidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "f45aae9ac6df7a61"
+  },
   "tetracosactido": {
    "versao": 1,
    "em": "2026-12-17",
@@ -5186,16 +5606,16 @@
    "hash": "b49a2b73f21ae56e"
   },
   "tetrizolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "64d58cc420d3d742"
+   "autor": "bot reconciliacao-integral",
+   "hash": "12732ac08d4e66a2"
   },
   "tiagabina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "78ab8a6d0e31a66b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "87934de8eadb5967"
   },
   "tiamazol": {
    "versao": 1,
@@ -5210,10 +5630,10 @@
    "hash": "03b928159aeeb55f"
   },
   "tianeptina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "77433e728d2af9d3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8f805c7db6634cd9"
   },
   "tiaprida": {
    "versao": 1,
@@ -5222,10 +5642,10 @@
    "hash": "b14c6e20dde1618c"
   },
   "tibolona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "24b77af49c1ed0b8"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3a5474f21e944e57"
   },
   "ticagrelor": {
    "versao": 1,
@@ -5234,16 +5654,16 @@
    "hash": "eb81876aac96323a"
   },
   "ticlopidina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "46a3d1f8594517b0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "4503372d75536ad9"
   },
   "timolol-dorzolamida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "4a3898198723ade3"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b00ec8443f3414c9"
   },
   "timolol-oftalmico": {
    "versao": 1,
@@ -5270,10 +5690,10 @@
    "hash": "139577b5c1907f2a"
   },
   "tioconazol-g13": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "5e1502f9a3b16509"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d4d19df1ee9d4548"
   },
   "tipranavir": {
    "versao": 1,
@@ -5286,6 +5706,18 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "d25c1626a33f4a73"
+  },
+  "tirotricina-benzocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "7fee7aa470a0d8c8"
+  },
+  "tirotricina-cloreto-de-cetilpiridinio-oxibuprocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "19a53b388b8f6761"
   },
   "tirzepatida": {
    "versao": 1,
@@ -5324,10 +5756,10 @@
    "hash": "f6018f952ea18770"
   },
   "toxina-botulinica-a": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "d7de1323729a79d0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3b56731bf28998c3"
   },
   "tramadol": {
    "versao": 1,
@@ -5336,22 +5768,22 @@
    "hash": "d89defef36971650"
   },
   "tramadol-paracetamol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "91df07961466d630"
+   "autor": "bot reconciliacao-integral",
+   "hash": "e5ba9431cdeacfee"
   },
   "tramazolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "2f4c3f458aed4c0c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5d65fd35f2ea6baf"
   },
   "trandolapril": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "66b39b34afc0f5db"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8bc5d68245891eff"
   },
   "trazodona": {
    "versao": 1,
@@ -5360,10 +5792,16 @@
    "hash": "9204f8b1fb888a49"
   },
   "tretinoina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "9b504de12663f0fd"
+  },
+  "tri-hexifenidilo": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "3eed46a100930ebb"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b06b36dddd9d5813"
   },
   "triamcinolona": {
    "versao": 1,
@@ -5372,22 +5810,28 @@
    "hash": "9098d303eada9dab"
   },
   "triazolam": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "e1377f1cd9c0d3fe"
+  },
+  "tribenosido-lidocaina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "bfdb2b179ff9c642"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5596de9ee75417f2"
   },
   "triflusal": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "071dc8a37d3c2191"
+   "autor": "bot reconciliacao-integral",
+   "hash": "f595a51cd95e1547"
   },
   "trimebutina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "cb2cde6df2257d3f"
+   "autor": "bot reconciliacao-integral",
+   "hash": "5bae3cfdcda5a2cc"
   },
   "trimetazidina": {
    "versao": 1,
@@ -5402,16 +5846,22 @@
    "hash": "d2c288bed6972e2a"
   },
   "triptorrelina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "0ba5a0aad40c5779"
+   "autor": "bot reconciliacao-integral",
+   "hash": "eacf54fd86682370"
   },
   "tropicamida": {
    "versao": 1,
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "405f7e154822cec4"
+  },
+  "ubidecarenona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "dad70216bff34ba9"
   },
   "umeclidinio-vilanterol": {
    "versao": 1,
@@ -5430,6 +5880,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "813257925feb964f"
+  },
+  "vaccinium-myrtillus": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "0b5c81087e682988"
   },
   "vacina-colera": {
    "versao": 1,
@@ -5528,10 +5984,16 @@
    "hash": "846cf59ab591d027"
   },
   "valeriana-g2": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "c5c5936b5e646f66"
+  },
+  "valproato-semisodico": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e876a843c23df3f0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "325b8fa14360202b"
   },
   "valsartan": {
    "versao": 1,
@@ -5540,10 +6002,10 @@
    "hash": "7d5c681963b62864"
   },
   "valsartan-hidroclorotiazida": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "594b0d55b5805ffd"
+   "autor": "bot reconciliacao-integral",
+   "hash": "3f83c58c608c48ed"
   },
   "vancomicina": {
    "versao": 1,
@@ -5552,16 +6014,16 @@
    "hash": "fffec9276f06aadc"
   },
   "vardenafil": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "2db86b95d33d76cb"
+   "autor": "bot reconciliacao-integral",
+   "hash": "36b42ba4d969ffad"
   },
   "vareniclina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ea1661da98613118"
+   "autor": "bot reconciliacao-integral",
+   "hash": "64d9ee55a7daf043"
   },
   "varfarina": {
    "versao": 1,
@@ -5588,16 +6050,16 @@
    "hash": "12ed1cb21f679934"
   },
   "vigabatrina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b5232fb02aff9e71"
+   "autor": "bot reconciliacao-integral",
+   "hash": "c7a28dfc739704fb"
   },
   "vildagliptina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "6eaf4eac78eb2c2c"
+   "autor": "bot reconciliacao-integral",
+   "hash": "1896a13f4d0eca0a"
   },
   "vinburnina": {
    "versao": 1,
@@ -5606,16 +6068,22 @@
    "hash": "b9f8177b85057c05"
   },
   "vinpocetina": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "a9980aaaf5da437d"
+  },
+  "vitaminas-do-complexo-b-folinato-de-calcio": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e1705c7ac980f2e9"
+   "autor": "bot reconciliacao-integral",
+   "hash": "2e8f6425a9679ced"
   },
   "xilometazolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a56631f100a3ea40"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a58c8b2972e22fd5"
   },
   "xipamida": {
    "versao": 1,
@@ -5624,34 +6092,34 @@
    "hash": "21eab82715737040"
   },
   "zanamivir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8690859e2d4f6295"
+   "autor": "bot reconciliacao-integral",
+   "hash": "ddd53b37281a4f1d"
   },
   "zidovudina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "785dc9698025f4ca"
+   "autor": "bot reconciliacao-integral",
+   "hash": "d672655a09eb5b10"
   },
   "ziprasidona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "adb75f95689a4fc0"
+   "autor": "bot reconciliacao-integral",
+   "hash": "a45a5e8214ff0b20"
   },
   "zofenopril": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "74ba502dbc083341"
+   "autor": "bot reconciliacao-integral",
+   "hash": "459101407dc17914"
   },
   "zolmitriptano": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "bot (rascunho automático)",
-   "hash": "d4eacce24515f190"
+   "autor": "bot reconciliacao-integral",
+   "hash": "b5727a800e194d7f"
   },
   "zolpidem": {
    "versao": 1,
@@ -5660,16 +6128,22 @@
    "hash": "ab0ba0a600f45b7f"
   },
   "zonisamida": {
+   "versao": 2,
+   "em": "2026-12-17",
+   "autor": "bot reconciliacao-integral",
+   "hash": "e4a59f00ec2155d0"
+  },
+  "zotepina": {
    "versao": 1,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "157ea35ec8eb682b"
+   "autor": "bot reconciliacao-integral",
+   "hash": "8b4b31cc9cdf7899"
   },
   "zuclopentixol": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8de7b79f75648ff7"
+   "autor": "bot reconciliacao-integral",
+   "hash": "04fc3e43555b0e7d"
   }
  }
 }
