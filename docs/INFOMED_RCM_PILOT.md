@@ -84,3 +84,12 @@ Expand the controlled pilot to five medicines with different pharmaceutical form
 
 The pilot workflow is being expanded to five DCI queries: paracetamol, ibuprofeno, amoxicilina, omeprazol and metformina. For each query it will download only the first matching RCM, validate the PDF, extract sections and store the result in a short-lived Actions artifact. This tests the same pipeline against different products before catalog-wide scheduling.
 
+
+
+## Sincronização semanal (17 December 2026, D31)
+
+The pilot is superseded by `scripts/infomed/` (the pilot workflow no longer runs on a schedule):
+
+- `catalogo.py` — one advanced search per pharmacotherapeutic subgroup (~380), using the page's own Excel export (`lista_infomed.xlsx`) instead of paging the table: substance/DCI, name, form, strength, holder, generic flag, AIM and marketing status. Default filters: authorised and marketed. Requests spaced ≥2.5 s; a fresh session every 12 searches (the JSF session slows down otherwise); resumable progress file.
+- `sincronizar.mjs` — matches fiches to catalogue rows by **same substance set and salt** (salt-free only as a fallback), a **route** compatible with the fiche (`vias`, or the subgroup for local-use groups) and the **same subgroup** when available. This fixes the pilot's first-result choice (paracetamol → Afebryl, a combination). Writes `marcas`/`apres` only on non-validated fiches still marked «confirmar», tagged «[Infomed, date; não validado]»; validated fiches are reported, never changed.
+- `rcm.py` — for draft fiches (and PT DCIs without a fiche), searches the chosen product by name and DCI, confirms form and strength on the results row, downloads that row's RCM and extracts sections 4.1–4.9 (`pdftotext -layout`) into `docs/revisoes/infomed/secoes-infomed.json.gz`. The Gemini job summarises them (no translation). No clinical text is written by these scripts.

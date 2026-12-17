@@ -11,8 +11,7 @@ on:
       - 'docs/INFOMED_RCM_PILOT.md'
       - '.github/workflows/infomed-probe.yml'
   workflow_dispatch:
-  schedule:
-    - cron: "23 5 * * 1"
+# Sem agendamento: a sincronização semanal faz-se em reconciliacao-integral.yml (scripts/infomed/, D31).
 permissions:
   contents: read
 jobs:

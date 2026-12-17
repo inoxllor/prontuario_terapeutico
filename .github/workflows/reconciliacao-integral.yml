@@ -6,8 +6,11 @@ name: Reconciliação integral e cobertura
 #  2. CIMA: pesquisa, escolha da FT e secções 4.x → fichas rascunho-cima
 #  3. associações cujos componentes já têm ficha com a mesma via → rascunho-componentes
 #  4. EMA: RCM em português dos medicamentos centralizados → rascunho-ema
-#  5. triagem do que falta (motivo de cada DCI) e relatório de cobertura por grupo
-# O Infomed não é consultado (robots.txt): o relatório assinala o que só ele resolve.
+#  5. Infomed (acesso automático autorizado pelo Infarmed, D31): catálogo por subgrupo, fichas
+#     novas a partir do RCM português (rascunho-infomed), marcas e apresentações das fichas não
+#     validadas («Infomed, data; não validado») e RCM português das fichas-rascunho
+#  6. triagem do que falta (motivo de cada DCI) e relatório de cobertura por grupo
+# Se o Infomed falhar, os outros passos seguem e o relatório usa o último catálogo guardado.
 on:
   schedule:
     - cron: "0 3 * * 1"
@@ -25,7 +28,7 @@ concurrency:
 jobs:
   reconciliar:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -56,7 +59,23 @@ jobs:
           node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
           python3 -u scripts/ema/rcm_pt.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx --data "$(date +%d-%m-%Y)" \
             --secoes-saida "docs/revisoes/ema/$(date +%Y-%m-%d)-secoes-ema.json.gz" --relatorio /tmp/ema.json --aplicar
-      - name: 5. Triagem e relatório de cobertura
+      - name: 5. Infomed (catálogo, fichas novas, marcas, apresentações e RCM português)
+        continue-on-error: true
+        run: |
+          CAT=docs/infomed/catalogo.json.gz; SEC=docs/revisoes/infomed/secoes-infomed.json.gz
+          python3 -u -W ignore scripts/infomed/catalogo.py --saida $CAT --progresso /tmp/infomed-prog.jsonl --intervalo 3 \
+            || echo "::warning::Catálogo do Infomed incompleto; uso o último guardado."
+          test -f $CAT || exit 0
+          node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
+          node scripts/infomed/sincronizar.mjs --catalogo $CAT --inventario /tmp/inv.json --md /tmp/sinc.md --json /tmp/sinc.json
+          python3 -u -W ignore scripts/infomed/rcm.py --novas --sinc /tmp/sinc.json --catalogo $CAT --saida $SEC \
+            --max 80 --aplicar --relatorio /tmp/infomed-novas.json
+          node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
+          node scripts/infomed/sincronizar.mjs --catalogo $CAT --inventario /tmp/inv.json --aplicar \
+            --md docs/infomed/sincronizacao.md --json docs/infomed/sincronizacao.json | tee /tmp/sinc-resumo.json
+          python3 -u -W ignore scripts/infomed/rcm.py --sinc docs/infomed/sincronizacao.json --catalogo $CAT --saida $SEC \
+            --max 40 --aplicar --relatorio /tmp/infomed-rcm.json
+      - name: 6. Triagem e relatório de cobertura
         run: |
           node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
           python3 -u scripts/triagem_sem_cima.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx \
@@ -72,12 +91,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -z "$(git status --porcelain edicao docs/cobertura)" ]; then echo "Nada novo."; exit 0; fi
+          if [ -z "$(git status --porcelain edicao docs/cobertura docs/infomed)" ]; then echo "Nada novo."; exit 0; fi
           RAMO="bot/reconciliacao-${{ github.run_id }}"
           git config user.name "reconciliacao-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
-          git add edicao atc.json versoes.json tests/total-fichas.mjs docs/cobertura docs/revisoes/cima docs/revisoes/ema
+          git add edicao atc.json versoes.json tests/total-fichas.mjs docs/cobertura docs/revisoes/cima docs/revisoes/ema docs/infomed docs/revisoes/infomed
           git commit -m "data(cobertura): reconciliação integral $(date +%Y-%m-%d)"
           git push origin "$RAMO"
           python3 - > /tmp/corpo.md <<'PY'
@@ -87,6 +106,16 @@ jobs:
           print(f"Reconciliação integral automática. **Cobertura {c['cobertura']}** ({c['cobertas']} de {c['relevantes']} DCI relevantes têm ficha). Cobertura não é validação: nada aqui fica validado.\n")
           print(f"- Fichas novas: CIMA {len(r['novas'])}, associações por componentes {len(a['novas'])}, EMA {len(e['novas'])}.")
           print(f"- Sem ficha: {c['semFicha']} ({c['aConfirmarInfomed']} só com o Infomed/RCM português).")
+          import os
+          ler = lambda p: json.load(open(p)) if os.path.exists(p) else None
+          n, rc, si = ler('/tmp/infomed-novas.json'), ler('/tmp/infomed-rcm.json'), ler('/tmp/sinc-resumo.json')
+          if si:
+              print(f"- Infomed: {len(n['novas']) if n else 0} fichas novas a partir do RCM português (`rascunho-infomed`); "
+                    f"marcas preenchidas em {si['aplicadas']['marcas']} e apresentações em {si['aplicadas']['apres']} fichas não validadas; "
+                    f"RCM português guardado para {len(rc['rcm']) if rc else 0} fichas-rascunho. Fichas validadas com marcas por rever: "
+                    f"{si['validadasComMarcasNovas']}. Relatório: `docs/infomed/sincronizacao.md`.")
+          else:
+              print("- Infomed: sem catálogo nesta execução (ver o registo do passo 5).")
           print("- Relatório por grupo e campos por confirmar: `docs/cobertura/cobertura.md`; motivos: `docs/cobertura/triagem.md`.")
           print("\nA validação completa é iniciada automaticamente no workflow `testes.yml` para este ramo.")
           PY

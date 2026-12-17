@@ -42,7 +42,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           LIMITE: ${{ github.event.inputs.limite || '30' }}
         run: |
-          python3 -u scripts/propor_interacoes_gemini.py --secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz 2>/dev/null) \
+          python3 -u scripts/propor_interacoes_gemini.py --secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz docs/revisoes/infomed/*.json.gz 2>/dev/null) \
             --limite "$LIMITE" --relatorio /tmp/interacoes.json
       - name: Versões e validação
         run: |

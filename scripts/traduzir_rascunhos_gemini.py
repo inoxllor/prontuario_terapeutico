@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Traduz e resume, com o Gemini, o texto espanhol das FT para as fichas-rascunho.
 
-Só toca em fichas com a etiqueta `rascunho-cima` ou `rascunho-ema`, sem `validada`,
-cujo campo `pos` ainda é o texto-padrão («Rascunho: consultar a FT/o RCM…»). O texto
-de origem vem dos ficheiros gerados por scripts/gerar_rascunhos_cima.py (FT espanhola)
-ou scripts/ema/rcm_pt.py (RCM da EMA em português; aí só resume).
+Só toca em fichas com a etiqueta `rascunho-cima`, `rascunho-ema`, `rascunho-componentes` ou `rascunho-infomed`,
+sem `validada`, cujo campo `pos` ainda é o texto-padrão («Rascunho: consultar a FT/o RCM…»).
+O texto de origem vem dos ficheiros gerados por scripts/gerar_rascunhos_cima.py (FT espanhola),
+scripts/ema/rcm_pt.py (RCM da EMA em português) ou scripts/infomed/rcm.py (RCM português do
+Infomed, que prevalece sobre os outros); nos RCM em português só resume.
 
 O resultado é tradução automática: a etiqueta passa a `traducao-automatica`
 e a `fonte` diz que o texto não foi revisto. Nunca preenche `validada`,
@@ -83,12 +84,14 @@ def chamar_gemini(prompt: str, chave: str, modelo: str) -> dict:
 ORIGENS = {
     "cima": ("da ficha técnica espanhola (AEMPS/CIMA)", "traduz e resume", "a partir da FT espanhola", "rascunho-cima"),
     "ema": ("do RCM europeu em português (EMA)", "resume", "a partir do RCM da EMA", "rascunho-ema"),
+    "infomed": ("do RCM português (Infomed)", "resume", "a partir do RCM português (Infomed)", None),
 }
+RASCUNHOS = ("rascunho-cima", "rascunho-ema", "rascunho-componentes", "rascunho-infomed")
 
 
 def e_rascunho(f: dict) -> bool:
     tags = f.get("tags") or ""
-    return (("rascunho-cima" in tags or "rascunho-ema" in tags) and "traducao-automatica" not in tags
+    return (any(t in tags for t in RASCUNHOS) and "traducao-automatica" not in tags
             and not f.get("validada") and re.search(r"Rascunho: consultar (a FT|o RCM)", f.get("pos") or "") is not None)
 
 
@@ -106,7 +109,8 @@ def main() -> None:
     modelo = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
     reserva = os.environ.get("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest")
     secoes: dict = {}
-    for caminho in a.secoes:
+    # O RCM português (Infomed) prevalece sobre a FT espanhola e o RCM da EMA: lido em último lugar.
+    for caminho in sorted(a.secoes, key=lambda c: "infomed" in c):
         with gzip.open(RAIZ / caminho, "rt", encoding="utf-8") as fh:
             secoes.update(json.load(fh))
     hoje = date.today().strftime("%d-%m-%Y")
@@ -126,6 +130,7 @@ def main() -> None:
             s = secoes[f["id"]]
             fonte_txt = "\n\n".join(f"[{n}]\n{s['secoes'].get(n, '')[:12000]}" for n in ("4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.8"))
             origem, acao, de_onde, etiqueta = ORIGENS[s.get("origem", "cima")]
+            etiqueta = etiqueta or next(t for t in RASCUNHOS if t in (f.get("tags") or ""))
             prompt = PROMPT.format(nome=s.get("nome") or f["dci"], origem=origem, acao=acao,
                                    campos="\n".join(f"- {c}: (secção {sec}) {o}" for c, (sec, o) in CAMPOS.items()),
                                    chaves=", ".join(CAMPOS), texto=fonte_txt)
