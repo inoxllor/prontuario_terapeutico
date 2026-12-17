@@ -15,7 +15,7 @@ on:
       limite:
         description: "N.º máximo de fichas nesta execução"
         required: false
-        default: "20"
+        default: "40"
 
 permissions:
   contents: write
@@ -44,7 +44,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GRUPO: ${{ github.event.inputs.grupo }}
-          LIMITE: ${{ github.event.inputs.limite || '20' }}
+          LIMITE: ${{ github.event.inputs.limite || '40' }}
         run: |
           ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz) --limite $LIMITE --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
