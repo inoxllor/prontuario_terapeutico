@@ -484,30 +484,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Ácido acetilsalicílico + ácido",
-  "grupo": 2,
-  "codigo": "2.10",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Ácido acetilsalicílico + cafeína",
-  "grupo": 2,
-  "codigo": "2.10",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Ácido acetilsalicílico + codeína + cafeína",
-  "grupo": 2,
-  "codigo": "2.10",
-  "associacao": true,
-  "componentes_com_ficha": "2/3",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Clorofeniramina + paracetamol",
   "grupo": 2,
   "codigo": "2.10",
@@ -658,14 +634,6 @@
   "associacao": true,
   "componentes_com_ficha": "1/2",
   "categoria": "componentes-parcial"
- },
- {
-  "dci": "Aliscireno + hidroclorotiazida",
-  "grupo": 3,
-  "codigo": "3.4.2",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
  },
  {
   "dci": "Amlodipina + olmesartan",
@@ -1345,15 +1313,6 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Diclofenac",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "DICLOFENACO"
- },
- {
   "dci": "Fluoreto de sódio",
   "grupo": 6,
   "codigo": "6.1.1",
@@ -1507,14 +1466,6 @@
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Alginato de sódio + bicarbonato de sódio + carbonato de cálcio",
-  "grupo": 6,
-  "codigo": "6.2.2.5",
-  "associacao": true,
-  "componentes_com_ficha": "2/3",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Cisaprida",
@@ -2558,14 +2509,6 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Acetato de cálcio + carbonato",
-  "grupo": 11,
-  "codigo": "11.3.2.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Carbonato de cálcio + lactogluconato de cálcio",
   "grupo": 11,
   "codigo": "11.3.2.1.1",
@@ -2593,14 +2536,6 @@
   "dci": "Hidrogenofosfato de cálcio + colecalciferol",
   "grupo": 11,
   "codigo": "11.3.2.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Acetato de cálcio + carbonato",
-  "grupo": 11,
-  "codigo": "11.3.2.1.2",
   "associacao": true,
   "componentes_com_ficha": "1/2",
   "categoria": "componentes-parcial"
@@ -2947,14 +2882,6 @@
   "cima": "ACITRETINA"
  },
  {
-  "dci": "Clindamicina + peróxido de benzoílo",
-  "grupo": 13,
-  "codigo": "13.4.2.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Eritromicina + acetato de zinco",
   "grupo": 13,
   "codigo": "13.4.2.1",
@@ -3065,14 +2992,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Betametasona + gentamicina",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
- },
- {
   "dci": "Desonida + neomicina",
   "grupo": 13,
   "codigo": "13.6",
@@ -3122,14 +3041,6 @@
  },
  {
   "dci": "Econazol + triamcinolona",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Hidrocortisona + ácido",
   "grupo": 13,
   "codigo": "13.6",
   "associacao": true,
@@ -3218,14 +3129,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Hidroquinona",
-  "grupo": 13,
-  "codigo": "13.8",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Colagenase",
   "grupo": 13,
   "codigo": "13.8.1",
@@ -3250,36 +3153,12 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Lidocaína + prilocaína",
-  "grupo": 13,
-  "codigo": "13.8.2",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Difenidramina + calamina + cânfora",
   "grupo": 13,
   "codigo": "13.8.2",
   "associacao": true,
   "componentes_com_ficha": "0/3",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Ácido salicílico + ácido",
-  "grupo": 13,
-  "codigo": "13.8.3",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Ácido salicílico + fluorouracilo",
-  "grupo": 13,
-  "codigo": "13.8.3",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
  },
  {
   "dci": "Cistina + piridoxina",
