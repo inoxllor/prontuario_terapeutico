@@ -107,8 +107,8 @@ export function App() {
     <>
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-bg focus:p-2">Saltar para o conteúdo</a>
       <header className="bg-nav text-white shadow-md">
-        <div className="max-w-6xl mx-auto px-4 py-3 md:pb-0 md:pt-4 flex flex-wrap md:flex-nowrap items-center gap-x-4 gap-y-3">
-          <h1 className="text-xl md:text-2xl font-bold tracking-tight whitespace-nowrap"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
+        <div className="max-w-6xl mx-auto px-4 pt-2 pb-2.5 md:pb-0 md:pt-4 flex flex-wrap md:flex-nowrap items-center gap-x-4 gap-y-2">
+          <h1 className="text-[19px] leading-tight md:text-2xl font-bold tracking-tight whitespace-nowrap"><a href="#/" className="no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
           {pesquisa && <BarraPesquisa valor={consulta} mudar={(v) => { setConsulta(v); if (p !== "consultar") location.hash = "#/"; }} sugerir={(q) => pesquisa.sugerir(q)} abrir={(id) => { location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />}
           <label className="hidden md:flex text-sm items-center gap-2 shrink-0"><span className="sr-only lg:not-sr-only text-white/80">Tema</span>
             <SeletorTema tema={tema} setTema={setTema} className="rounded-lg bg-nav border border-white/30 px-2 py-1 text-white" />

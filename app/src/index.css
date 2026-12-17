@@ -225,6 +225,11 @@ body { min-width: 320px; }
     border-radius: .9rem;
     background: var(--ficha-surface);
     scrollbar-width: thin;
+    /* Fica fixa no topo ao descer (P1 aprovado pelo RG em 17-12-2026). */
+    position: sticky;
+    top: 0;
+    z-index: 15;
+    box-shadow: 0 6px 16px -10px rgb(15 23 42 / .35);
   }
   #conteudo article[aria-labelledby] > nav[aria-label="Navegar na ficha"] ul {
     width: max-content;
