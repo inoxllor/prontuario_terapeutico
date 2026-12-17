@@ -57,8 +57,12 @@ export class Pesquisa<T extends FichaV1> {
     if (q.length < 2) return [];
     const inicio = this.docs.filter((d) => d.dci.startsWith(q) || d.marcas.split(/[,;]\s*|\s+/).some((m) => m.startsWith(q))).map((d) => d.f);
     if (inicio.length >= n) return inicio.sort((a, b) => a.dci.localeCompare(b.dci, "pt")).slice(0, n);
-    const mais = q.length >= 3 ? this.fuse.search(q).map((r) => r.item.f).filter((f) => !inicio.includes(f)) : [];
-    return [...inicio, ...mais].slice(0, n);
+    // Depois do início, o texto no meio da DCI ou da marca (ex. «amox» em Diamox); a pesquisa aproximada só entra
+    // quando não há nenhuma correspondência literal (erros de escrita), para não sugerir fármacos sem relação.
+    const contem = this.docs.filter((d) => !inicio.includes(d.f) && (d.dci.includes(q) || d.marcas.includes(q))).map((d) => d.f);
+    const literais = [...inicio, ...contem];
+    if (literais.length || q.length < 3) return literais.slice(0, n);
+    return this.fuse.search(q).map((r) => r.item.f).slice(0, n);
   }
 }
 
