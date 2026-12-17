@@ -132,7 +132,7 @@ def main():
     safe_links = []
     for link in parser.links:
         link["href"] = clean_url(link.get("href", ""), result_url) if link.get("href") else ""
-        link["onclick"] = re.sub(r";?jsessionid=[^'\\"]+", "", link.get("onclick", ""), flags=re.I)
+        link["onclick"] = re.sub(r";?jsessionid=[^;?]+", "", link.get("onclick", ""), flags=re.I)
         safe_links.append(link)
 
     document = None
