@@ -15,7 +15,7 @@ concurrency:
 jobs:
   catalogo:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 360
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,10 +31,22 @@ jobs:
             --saida resultados/catalogo-cima \
             --intervalo 0.12 \
             --retries 4
-      - name: Publicar inventário como artefacto
+      - name: Extrair posologias das fichas técnicas (secção 4.2)
+        run: |
+          python scripts/extrair_posologias_cima.py \
+            --catalogo resultados/catalogo-cima/medicamentos.json.gz \
+            --saida resultados/base-posologias-cima.jsonl.gz \
+            --workers 5 \
+            --retries 3
+
+      - name: Publicar catálogo e base inicial de posologias
         uses: actions/upload-artifact@v4
         with:
-          name: catalogo-cima-integral-${{ github.run_id }}
-          path: resultados/catalogo-cima/
+          name: base-medicamentos-posologias-cima-${{ github.run_id }}
+          path: |
+            resultados/catalogo-cima/
+            resultados/base-posologias-cima.jsonl.gz
+            resultados/base-posologias-cima.jsonl.gz.resumo.json
+            resultados/base-posologias-cima.jsonl.gz.checkpoint.jsonl
           if-no-files-found: error
           retention-days: 90
