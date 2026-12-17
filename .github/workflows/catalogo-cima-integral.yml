@@ -39,6 +39,15 @@ jobs:
             --workers 5 \
             --retries 3
 
+      - name: Guardar checkpoint mesmo se a extração falhar
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-posologias-cima-${{ github.run_id }}
+          path: resultados/base-posologias-cima.jsonl.gz.checkpoint.jsonl
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Publicar catálogo e base inicial de posologias
         uses: actions/upload-artifact@v4
         with:
