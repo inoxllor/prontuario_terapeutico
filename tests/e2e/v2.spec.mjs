@@ -450,3 +450,20 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
   }
   expect(erros).toEqual([]);
 });
+
+test("v2: barra de secções da ficha desloca até à secção sem sair da ficha", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/ficha/amoxicilina" });
+  const barra = page.getByRole("navigation", { name: "Navegar na ficha" });
+  await expect(barra.getByRole("link", { name: "Posologia" })).toHaveAttribute("aria-current", "location");
+  for (const [nome, id] of [["Indicações", "sec-ind"], ["Interações", "sec-int"], ["Fontes", "sec-fonte"]]) {
+    await barra.getByRole("link", { name: nome, exact: true }).click();
+    await expect(page).toHaveURL(/#\/ficha\/amoxicilina$/);
+    await expect(page.getByRole("heading", { name: "Amoxicilina", level: 2, exact: true })).toHaveCount(1);
+    await expect(page.locator(`#${id}`)).toBeInViewport();
+    await expect(barra.getByRole("link", { name: nome, exact: true })).toHaveAttribute("aria-current", "location");
+  }
+  await page.getByRole("link", { name: /Consultar tabelas completas/ }).click();
+  await expect(page).toHaveURL(/#\/ficha\/amoxicilina$/);
+  await expect(page.getByTestId("posologia-completa")).toBeInViewport();
+  expect(erros).toEqual([]);
+});

@@ -1,4 +1,4 @@
-import { useEffect, useId, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
 import { Posologia } from "./Posologia";
 import { PosologiaResumo } from "./PosologiaResumo";
@@ -68,8 +68,38 @@ interface Props {
   remover: () => void;
 }
 
+const NAV_FICHA = [["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]] as const;
+const SECOES_NAV = NAV_FICHA.map(([id]) => id);
+
 export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, alternarFavorito, juntarInteracoes, remover }: Props) {
   const [copiado, setCopiado] = useState(false);
+  const [secaoAtiva, setSecaoAtiva] = useState("posologia");
+  // Depois de um toque na barra, a secção escolhida fica assinalada enquanto a página desliza até ela.
+  const escolhidaAte = useRef(0);
+  // Assinala na barra de navegação a secção que está à vista (antes ficava sempre «Posologia»).
+  useEffect(() => {
+    setSecaoAtiva("posologia");
+    if (typeof IntersectionObserver === "undefined") return;
+    const visiveis = new Map<string, number>();
+    const obs = new IntersectionObserver((entradas) => {
+      for (const e of entradas) {
+        const id = e.target.id === "sec-posologia" ? "posologia" : e.target.id.replace(/^sec-/, "");
+        if (e.isIntersecting) visiveis.set(id, e.boundingClientRect.top); else visiveis.delete(id);
+      }
+      const primeira = [...visiveis.entries()].sort((a, b) => a[1] - b[1])[0];
+      if (primeira && Date.now() > escolhidaAte.current) setSecaoAtiva(primeira[0]);
+    }, { rootMargin: "-15% 0px -55% 0px" });
+    for (const id of SECOES_NAV) { const el = document.getElementById(id === "posologia" ? "sec-posologia" : `sec-${id}`); if (el) obs.observe(el); }
+    return () => obs.disconnect();
+  }, [d.id]);
+  // No telemóvel a barra desliza na horizontal: manter visível o separador assinalado.
+  const barra = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const nav = barra.current; const a = nav?.querySelector<HTMLElement>('a[aria-current="location"]');
+    if (!nav || !a || nav.scrollWidth <= nav.clientWidth) return;
+    const alvo = nav.scrollLeft + a.getBoundingClientRect().left - nav.getBoundingClientRect().left - (nav.clientWidth - a.offsetWidth) / 2;
+    nav.scrollTo({ left: Math.max(0, alvo), behavior: "smooth" });
+  }, [secaoAtiva]);
   const base = useId();
   const renal = useFuncaoRenal();
 
@@ -146,13 +176,14 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-0.5" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
       {/* Posologia primeiro e sempre visível: tabela indicação/dose e cartões renal, hepático, gravidez e pediatria. */}
-      <nav aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
+      <nav ref={barra} aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
         <ul className="flex w-max gap-2 text-sm">
-          {[["posologia", "Posologia"], ["ind", "Indicações"], ["ci", "Contraindicações"], ["int", "Interações"], ["ea", "Reações adversas"], ["prec", "Precauções"], ["pop", "Gravidez e aleitamento"], ["fonte", "Fontes"]].map(([id, label]) => (
-            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} onClick={() => {
-              const destino = document.getElementById(id === "posologia" ? "sec-posologia" : `sec-${id}`);
-              if (destino instanceof HTMLDetailsElement) destino.open = true;
-            }} className={id === "posologia" ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold" : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
+          {NAV_FICHA.map(([id, label]) => (
+            <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} aria-current={secaoAtiva === id ? "location" : undefined}
+              onClick={() => { escolhidaAte.current = Date.now() + 1000; setSecaoAtiva(id); }}
+              className={secaoAtiva === id
+                ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold"
+                : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
           ))}
         </ul>
       </nav>

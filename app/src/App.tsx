@@ -51,6 +51,27 @@ export function App() {
     return () => { removeEventListener("online", ler); removeEventListener("storage", outroSeparador); };
   }, []);
 
+  // Ligações para secções da mesma página (#sec-ind, #posologia-completa, #conteudo): o endereço usa o # para as rotas,
+  // por isso o comportamento normal do navegador trocava a rota e voltava à lista. Desloca-se até à secção sem mudar a rota.
+  useEffect(() => {
+    const clique = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as Element | null)?.closest?.("a[href^='#']");
+      const href = a?.getAttribute("href") ?? "";
+      if (!a || href.startsWith("#/") || href.length < 2) return;
+      const destino = document.getElementById(decodeURIComponent(href.slice(1)));
+      if (!destino) return;
+      e.preventDefault();
+      if (destino instanceof HTMLDetailsElement) destino.open = true;
+      const reduzir = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      destino.scrollIntoView({ behavior: reduzir ? "auto" : "smooth", block: "start" });
+      if (!destino.hasAttribute("tabindex") && !/^(A|BUTTON|INPUT|SELECT|TEXTAREA|SUMMARY)$/.test(destino.tagName)) destino.setAttribute("tabindex", "-1");
+      destino.focus({ preventScroll: true });
+    };
+    document.addEventListener("click", clique);
+    return () => document.removeEventListener("click", clique);
+  }, []);
+
   const fichas = useMemo<FichaApp[]>(() => (carga ? fundir(carga.fichas, lerLocais()) : []), [carga, versaoLocais]);
   const porId = useMemo(() => new Map(fichas.map((f) => [f.id, f])), [fichas]);
   const pt = useMemo(() => (carga ? listaPT(carga.classificacao) : []), [carga]);
