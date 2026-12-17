@@ -46,3 +46,10 @@ The page is an XHTML application. Its actual form field names, view-state lifecy
 ## Extraction contract (next implementation stage)
 
 Each downloaded document should be recorded with: INFOMED MED ID, process/AIM identifier where available, medicine name, presentation, source URL, retrieval timestamp (UTC), document filename, SHA-256, PDF metadata, detected language, extraction method and parser version. Extracted sections must retain page numbers and exact source text. Structured clinical fields are draft candidates only; they must never overwrite production content without validation.
+
+## First live catalogue search
+
+The GitHub Actions probe completed successfully: all three INFOMED pages returned HTTP 200. The advanced-search page returned a valid JSF form with a fresh `javax.faces.ViewState`, and a single POST search for `paracetamol` returned catalogue rows with MED IDs and the expected document commands. This validates the session-cookie + JSF form submission mechanism.
+
+The first result was MED ID 147 (Afebryl; combination containing paracetamol), with an RCM command present. The pilot now tests the RCM command for one result only; it does not crawl or bulk-download documents. A transient syntax error in the first version of the optional download step was corrected before the next validation run.
+
