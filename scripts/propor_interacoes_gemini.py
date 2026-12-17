@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Propõe, com o Gemini, as interações estruturadas (`int`) das fichas-rascunho a partir da secção 4.5.
 
-Só toca em fichas `rascunho-cima`/`rascunho-ema` sem `validada` e com `int` vazio que tenham o
-texto da FT/RCM guardado (ficheiros .json.gz de docs/revisoes/cima e docs/revisoes/ema).
+Só toca em fichas `rascunho-cima`/`rascunho-ema`/`rascunho-infomed` sem `validada` e com `int` vazio que tenham o
+texto da FT/RCM guardado (ficheiros .json.gz de docs/revisoes/cima, docs/revisoes/ema e docs/revisoes/infomed; o RCM português prevalece).
 O Gemini só pode usar alvos do vocabulário do projeto: etiquetas de classe já usadas nas
 fichas ou DCI/ids de fichas existentes. O script volta a verificar cada alvo e descarta os
 que não existem, para que o verificador de interações os consiga cruzar.
@@ -92,7 +92,7 @@ def main() -> None:
     modelo = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
     reserva = os.environ.get("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest")
     secoes: dict = {}
-    for c in a.secoes:
+    for c in sorted(a.secoes, key=lambda c: "infomed" in c):
         with gzip.open(RAIZ / c, "rt", encoding="utf-8") as fh:
             secoes.update(json.load(fh))
     classes, dcis = vocabulario()
@@ -112,7 +112,7 @@ def main() -> None:
             tags = f.get("tags") or ""
             s = secoes.get(f["id"])
             if (f.get("validada") or f.get("int") or "interacoes-automaticas" in tags
-                    or not re.search(r"rascunho-(cima|ema)", tags) or not s or not s["secoes"].get("4.5")):
+                    or not re.search(r"rascunho-(cima|ema|infomed)", tags) or not s or not s["secoes"].get("4.5")):
                 continue
             origem = "do RCM europeu em português (EMA)" if s.get("origem") == "ema" else "da ficha técnica espanhola (AEMPS/CIMA)"
             prompt = PROMPT.format(origem=origem, nome=s.get("nome") or f["dci"], dci=f["dci"],

@@ -35,7 +35,8 @@ Automação gratuita já ligada (D26):
 - `gemini-traducao.yml` (diário e manual): o Gemini traduz e resume as fichas `rascunho-cima` e abre PR marcado `traducao-automatica`; o Claude só revê onde o PR-Agent ou o RG assinalarem dúvida.
 - `pr-agent.yml`: revisor grátis (PR-Agent da Qodo com Gemini) em cada PR; comandos `/review`, `/ask`, `/improve` nos comentários.
 - `cima-alteracoes.yml` (semanal): issue com as fichas cuja FT mudou na CIMA; `ema-novidades.yml` (mensal): novidades da EMA.
-- `reconciliacao-integral.yml` (semanal, prioridade, D29): reconciliar → CIMA → associações por componentes (`rascunho-componentes`) → RCM em português da EMA (`rascunho-ema`) → triagem → relatório `docs/cobertura/cobertura.md`, num PR. DCI relevante = lista do PT menos `docs/cobertura/excluidas.json` (com motivo). Cobertura ≠ validação.
+- `reconciliacao-integral.yml` (semanal, prioridade, D29): reconciliar → CIMA → associações por componentes (`rascunho-componentes`) → RCM em português da EMA (`rascunho-ema`) → Infomed (D31) → triagem → relatório `docs/cobertura/cobertura.md`, num PR.
+- Infomed (D31, acesso automático autorizado pelo Infarmed, confirmado pelo RG): `scripts/infomed/catalogo.py` (catálogo por subgrupo), `sincronizar.mjs` (marcas/apresentações das fichas não validadas, relatório `docs/infomed/sincronizacao.md`) e `rcm.py` (RCM português para fichas-rascunho e fichas novas `rascunho-infomed`). Nunca altera fichas validadas. DCI relevante = lista do PT menos `docs/cobertura/excluidas.json` (com motivo). Cobertura ≠ validação.
 - `gemini-interacoes.yml` (semanal): o Gemini propõe `int` a partir da secção 4.5, só com alvos do vocabulário (`interacoes-automaticas`), em PR.
 - `ligacoes-partidas.yml` (semanal): issue com as ligações `rcm` que deixaram de responder. `.github/dependabot.yml`: atualizações de npm, ações e pip.
 - Bots que acrescentam fichas usam `scripts/atualizar-total-fichas.mjs` e `scripts/versoes.mjs --atualizar`.

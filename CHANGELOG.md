@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Infomed ligado à reconciliação semanal (D31; acesso autorizado pelo Infarmed): catálogo dos medicamentos autorizados e comercializados por subgrupo, marcas e apresentações preenchidas nas fichas não validadas («Infomed, data; não validado»), RCM português para as fichas-rascunho e fichas novas `rascunho-infomed` para DCI do PT sem ficha. Correspondência por substância e sal, via e subgrupo (o piloto escolhia o 1.º resultado). Relatório `docs/infomed/sincronizacao.md`.
 - CodeRabbit retirado (D30): saem `.coderabbit.yaml` e os workflows `coderabbit-pedir-revisao.yml` e `gemini-coderabbit.yml`; o PR-Agent (Qodo com Gemini) fica como revisor automático.
 - Textos do site (v1 e v2): as referências ao «Prontuário 11.ª edição»/«Prontuário 2013» passam a «Classificação farmacoterapêutica (Despacho 4742/2014)» (aprovado pelo RG a 17-12-2026). A estrutura de grupos/subgrupos não muda; a lista de DCI do PT 11 fica só como fonte interna da reconciliação, a par da CIMA e da EMA.
 - Reconciliação integral e automática (D29): workflow semanal `reconciliacao-integral.yml` (CIMA, associações, EMA, triagem) e relatório de cobertura por grupo `docs/cobertura/cobertura.md` (`scripts/cobertura.mjs`), com estado das fichas e campos por confirmar. Critério de DCI relevante em `docs/cobertura/excluidas.json`. Primeiro relatório: 845 de 1308 DCI com ficha (64,6 %).

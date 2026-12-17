@@ -55,13 +55,15 @@ function estado(f) {
   if (f.validada) return "validada";
   if (/traducao-automatica/.test(t)) return "traducao-automatica";
   if (/rascunho-componentes/.test(t)) return "rascunho-componentes";
-  if (/rascunho-(cima|ema)/.test(t)) return "rascunho";
+  if (/rascunho-(cima|ema|infomed)/.test(t)) return "rascunho";
   return "redigida";
 }
 function porConfirmar(f) {
   const p = [];
   if (!f.marcas || /confirmar/i.test(f.marcas)) p.push("marcas");
   if (!f.apres || /confirmar/i.test(f.apres)) p.push("apres");
+  const INF = /Infomed, \d\d-\d\d-\d{4}; não validado/;
+  if (INF.test(f.marcas || "") || INF.test(f.apres || "")) p.push("marcas/apresentações do Infomed por rever");
   const vazios = CLINICOS.filter((c) => !f[c] || PH.test(f[c]));
   if (vazios.length) p.push("texto clínico: " + vazios.join(", "));
   if (/traducao-automatica/.test(f.tags || "")) p.push("tradução automática por rever");
@@ -133,8 +135,9 @@ out.push(`| **Total** | ${T.total} | ${T.excluidas} | ${T.cobertas} | ${pct(T.co
 
 out.push("## Campos não confirmados nas fichas que cobrem DCI do PT", "");
 out.push("| Campo | Fichas | Quem resolve |", "|---|---|---|");
-out.push(`| Marcas por confirmar | ${conta(/^marcas$/)} | Infomed ou base de dados do Infarmed (não automatizável: robots.txt) |`);
-out.push(`| Apresentações por confirmar | ${conta(/^apres$/)} | Infomed ou base de dados do Infarmed |`);
+out.push(`| Marcas por confirmar | ${conta(/^marcas$/)} | sincronização semanal com o Infomed (\`scripts/infomed/\`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |`);
+out.push(`| Apresentações por confirmar | ${conta(/^apres$/)} | sincronização semanal com o Infomed |`);
+out.push(`| Marcas/apresentações do Infomed por rever | ${conta(/do Infomed por rever/)} | RG (relatório \`docs/infomed/sincronizacao.md\`) |`);
 out.push(`| Texto clínico em falta | ${conta(/^texto clínico/)} | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |`);
 out.push(`| Tradução automática por rever | ${conta(/tradução automática/)} | RG |`);
 out.push(`| Interações automáticas por rever | ${conta(/interações automáticas/)} | RG |`);
