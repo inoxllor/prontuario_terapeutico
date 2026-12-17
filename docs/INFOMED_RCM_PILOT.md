@@ -32,3 +32,17 @@ The probe:
 ## Next step
 
 Use the probe output to implement the exact form submission protocol (including JSF view state if present). Do not guess internal endpoints or reuse expired session IDs. Only after one medicine/presentation passes end-to-end validation should the pilot expand to five test medicines.
+
+## Live page discovery (17 December 2026)
+
+The official advanced-search page is reachable at:
+
+- https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml
+
+The rendered page exposes search criteria for active substance/DCI, pharmaceutical form, strength, medicine name, marketing authorisation holder, process number, route, product group, registration number, CNPEM and CHNM. The results table exposes MED ID, medicine name, active substance/DCI, pharmaceutical form, strength, holder, marketing status, AIM status and a documents column. This confirms that the catalogue can be reconciled at medicine/presentation level rather than by DCI alone.
+
+The page is an XHTML application. Its actual form field names, view-state lifecycle and document URLs still need to be confirmed from a live HTTP/browser session. The rendered page is not sufficient evidence to hard-code request parameters. The probe must therefore remain read-only until its GitHub Actions report is inspected.
+
+## Extraction contract (next implementation stage)
+
+Each downloaded document should be recorded with: INFOMED MED ID, process/AIM identifier where available, medicine name, presentation, source URL, retrieval timestamp (UTC), document filename, SHA-256, PDF metadata, detected language, extraction method and parser version. Extracted sections must retain page numbers and exact source text. Structured clinical fields are draft candidates only; they must never overwrite production content without validation.
