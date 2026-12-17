@@ -211,7 +211,8 @@ def main() -> None:
         secoes[f["id"]] = {"origem": "ema", "nome": str(d["Name of medicine"]), "ft_data": a.data, "rcm": url, "secoes": s}
         atc = [c.strip() for c in str(d.get("ATC code (human)") or "").split(";") if c.strip()]
         inn = str(d.get("International non-proprietary name (INN) / common name") or "").strip().lower()
-        atc_extra[f["id"]] = {"codigos": atc, "nomes": [inn] * len(atc),  # nome do 5.º nível ATC = INN "ema": [{"nome": str(d["Name of medicine"]), "numero": str(d.get("EMA product number") or ""),
+        atc_extra[f["id"]] = {"codigos": atc, "nomes": [inn] * len(atc),  # nome do 5.º nível ATC = INN
+                              "ema": [{"nome": str(d["Name of medicine"]), "numero": str(d.get("EMA product number") or ""),
                                        "atc": atc[0] if atc else "", "url": str(d.get("Medicine URL") or "")}],
                               "concordaEma": True if atc else None,
                               "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."
