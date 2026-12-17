@@ -97,13 +97,15 @@
 2
 ]
 ],
-"pos": "1–2 g IV 4/4 a 6/6 h.\nMeningite ou endocardite: 2 g IV 4/4 h.",
-"ir": "ClCr 10–30: intervalo de 8/8 a 12/12 h; <10: 12/12 a 24/24 h.",
+"pos": "Adultos e adolescentes >12 anos: IM 500 mg 4×/dia; IV 500 mg–2 g 4–6×/dia. Perfusão IV contínua: 6–12 g/dia; perfusão intermitente: 2 g 4–6×/dia. Profilaxia da endocardite: 2 g IV em dose única, 30–60 min antes do procedimento. Individualizar pela indicação, gravidade, agente e função renal; na meningite por Listeria, administrar em associação com outros antibacterianos.",
+"ir": "ClCr >30 mL/min: sem ajuste. ClCr ≤30 mL/min: reduzir a dose. A FT CIMA consultada apresenta valores numéricos incompletos para 20–30 e <20 mL/min; indica, como regra geral na insuficiência renal grave, não exceder 1 g de 8/8 h. Não manter intervalos numéricos mais específicos sem fonte adequada para a apresentação.",
 "ih": "Sem ajuste.",
-"ped": "100–200 mg/kg/dia em 4 tomas; meningite 300–400 mg/kg/dia.",
+"ped": "IV: recém-nascidos <7 dias: 30 mg/kg 12/12 h; 7–21 dias: 30 mg/kg 8/8 h; 21–28 dias: 30 mg/kg 6/6 h (pode duplicar em infeção grave). Crianças 1 mês–12 anos: 25 mg/kg (máx. 1 g) 6/6 h; em infeção grave, 50 mg/kg (máx. 2 g) 6/6 h. Meningite bacteriana: pode aumentar até 400 mg/kg/dia IV. Profilaxia da endocardite: 50 mg/kg IV em dose única, 30–60 min antes do procedimento. Seguir recomendações específicas por indicação.",
 "gr": "Pode ser usada.",
 "tags": "penicilina, betalactamico",
-"vias": "IV"
+"vias": "IV",
+"rcm": "https://cima.aemps.es/cima/dochtml/ft/89096/FT_89096.html",
+"fonte": "Ficha técnica Ampicilina Antibiotice 500 mg e 1 g pó para solução injetável/perfusão (AEMPS/CIMA, Espanha; registos 89096/89095), secções 4.1–4.4; texto revisto em 12-2025, consultado em 17-12-2026. Fonte principal de trabalho CIMA; a secção renal contém campos numéricos incompletos, assinalados na posologia. Não confirma AIM ou comercialização em Portugal. Revisão clínica pendente."
 },
 {
 "id": "flucloxacilina",
@@ -1572,7 +1574,7 @@
 "cod": "1.4.2",
 "marcas": "Riamet; Airalam; Bluemaloc; Fluminoc; genéricos",
 "apres": "comp. 20/120 mg",
-"ind": "Malária não complicada por P. falciparum (incluindo importada).",
+"ind": "Tratamento da malária aguda não complicada por Plasmodium falciparum em adultos, crianças e lactentes com peso ≥5 kg. Não indicado para malária grave nem para profilaxia.",
 "ea": "Cefaleias, tonturas, distúrbios GI, artralgias, QT longo.",
 "ci": "Malária grave; QT longo; associação com indutores fortes do CYP3A4.",
 "prec": "Tomar com refeição gorda ou leite. Repetir a dose se vomitar até 1 h.",
@@ -1589,13 +1591,15 @@
 3
 ]
 ],
-"pos": "≥35 kg: 4 comp. às 0, 8, 24, 36, 48 e 60 h (6 doses).",
+"pos": "Adultos e adolescentes ≥12 anos com peso ≥35 kg: 4 comprimidos por toma, em 6 tomas no total: hora 0, 8, 24, 36, 48 e 60 (24 comprimidos no total). Administrar com alimentos ou leite para aumentar a absorção; se ocorrer vómito na primeira hora, repetir a dose.",
 "ir": "Sem ajuste.",
 "ih": "Precaução na doença grave.",
-"ped": "5–14 kg: 1 comp.; 15–24 kg: 2; 25–34 kg: 3 por dose, mesmo esquema.",
+"ped": "Peso 5 a <15 kg: 1 comprimido por toma; 15 a <25 kg: 2 comprimidos; 25 a <35 kg: 3 comprimidos. Em todos os escalões: 6 tomas às horas 0, 8, 24, 36, 48 e 60. <5 kg: segurança/eficácia não estabelecidas; sem recomendação de dose.",
 "gr": "Evitar no 1.º trimestre se houver alternativa.",
 "tags": "qt",
-"vias": "PO"
+"vias": "PO",
+"rcm": "https://cima.aemps.es/cima/pdfs/es/ft/63764/FT_63764.html.pdf",
+"fonte": "Ficha técnica Riamet 20 mg/120 mg comprimidos (AEMPS/CIMA, Espanha; registo 63764), secções 4.1–4.2; consultada em 17-12-2026. Fonte principal de trabalho CIMA; correspondência de substâncias, concentração e forma oral. Não confirma AIM ou comercialização em Portugal. Revisão clínica pendente."
 },
 {
 "id": "fenoximetilpenicilina",
