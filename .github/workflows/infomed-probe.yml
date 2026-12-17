@@ -25,7 +25,7 @@ jobs:
       - name: Probe INFOMED (read-only)
         run: python scripts/infomed_probe.py --delay 1.5 --output infomed-probe.json
       - name: Validate one DCI search (read-only)
-        run: python scripts/infomed_search_test.py --dci paracetamol --delay 1.5 --output infomed-search-test.json
+        run: python scripts/infomed_search_test.py --dci paracetamol --delay 1.5 --download-first-rcm --output infomed-search-test.json
       - name: Upload probe reports
         uses: actions/upload-artifact@v4
         with:
@@ -33,4 +33,5 @@ jobs:
           path: |
             infomed-probe.json
             infomed-search-test.json
+            infomed-rcm-test.pdf
           retention-days: 14
