@@ -1,0 +1,77 @@
+name: Interações propostas pelo Gemini
+
+# Uma vez por semana (e à mão) o Gemini lê a secção 4.5 das fichas-rascunho e propõe as
+# interações estruturadas (`int`), só com classes e DCI que o verificador conhece. Abre um
+# PR com a etiqueta interacoes-automaticas: nunca validadas sem o RG.
+on:
+  schedule:
+    - cron: "30 5 * * 0"
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "N.º máximo de fichas nesta execução"
+        required: false
+        default: "30"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: gemini-interacoes
+  cancel-in-progress: false
+
+jobs:
+  propor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - name: Propor interações
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          LIMITE: ${{ github.event.inputs.limite || '30' }}
+        run: |
+          python3 -u scripts/propor_interacoes_gemini.py --secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz 2>/dev/null) \
+            --limite "$LIMITE" --relatorio /tmp/interacoes.json
+      - name: Versões e validação
+        run: |
+          VERSOES_AUTOR="bot gemini-interacoes" node scripts/versoes.mjs --atualizar
+          npm run validar
+          npm test -- --run
+      - name: Abrir PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain edicao)" ]; then echo "Nada novo."; exit 0; fi
+          RAMO="gemini/interacoes-${{ github.run_id }}"
+          git config user.name "gemini-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$RAMO"
+          git add edicao versoes.json
+          git commit -m "data(rascunhos): interações propostas pelo Gemini a partir da secção 4.5"
+          git push origin "$RAMO"
+          python3 - > /tmp/corpo.md <<'PY'
+          import json
+          r = json.load(open('/tmp/interacoes.json'))
+          print("Interações estruturadas propostas pelo Gemini (" + r["modelo"] + ") a partir da secção 4.5 da FT/RCM.\n")
+          print("**Não validadas.** Conferir cada par (alvo, efeito, gravidade 3/2/1) com a secção 4.5 antes de aceitar. Fichas marcadas `interacoes-automaticas`.\n")
+          print("| Ficha | N.º |\n|---|---|")
+          for x in r["fichas"]:
+              print(f"| `{x['id']}` | {x['n']} |")
+          if r["alvos_descartados"]:
+              print(f"\n{len(r['alvos_descartados'])} alvos descartados por não existirem no vocabulário (classes/DCI das fichas).")
+          if r["falhas"]:
+              print("\nFalhas: " + ", ".join(f["id"] for f in r["falhas"]))
+          print("\nNota: PRs abertos pelo GITHUB_TOKEN não disparam o `testes.yml`; a validação estrutural e os testes unitários correram neste workflow.")
+          PY
+          gh pr create --base main --head "$RAMO" --title "Interações propostas pelo Gemini (secção 4.5)" --body-file /tmp/corpo.md

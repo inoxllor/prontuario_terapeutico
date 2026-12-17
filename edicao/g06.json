@@ -1338,5 +1338,71 @@
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/07401009/FT_07401009.html",
   "fonte": "Ficha técnica ALLI 60 MG CAPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 07401009), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "loperamida-simeticone",
+  "dci": "Loperamida + simeticone",
+  "grupo": 6,
+  "cod": "6.3.2.2.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Obstipação, cólicas, náuseas; íleo paralítico; com doses muito altas: arritmias (QT longo, torsade).",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Diarreia com sangue ou febre alta (disenteria); colite pseudomembranosa ou associada a antibióticos; colite ulcerosa aguda; <2 anos (conforme RCM, <12 anos sem prescrição).",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Tratamento apenas sintomático; reposição de líquidos e eletrólitos (sobretudo idosos). Não exceder a dose nem a duração (sobredosagem: prolongamento do QT, QRS, torsades de pointes, por vezes fatal; pode desmascarar síndrome de Brugada). Doentes com SIDA: suspender perante distensão abdominal. Abuso como substituto de opioides.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Inibidores da gp-P e CYP3A4 (ritonavir, itraconazol, quinidina) aumentam exposição.",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "↑ níveis",
+      2
+    ],
+    [
+      "qt",
+      "prolongamento do QT (doses altas)",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a gravidez.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a amamentação (pequenas quantidades no leite).",
+  "tags": "antidiarreico, medicina-viajante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Loperamida (ficha loperamida, validada), simeticone (ficha simeticone, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "loperamida-simeticone-g6",
+  "dci": "Loperamida + simeticone",
+  "grupo": 6,
+  "cod": "6.3.2.2.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Obstipação, cólicas, náuseas; íleo paralítico; com doses muito altas: arritmias (QT longo, torsade).",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Diarreia com sangue ou febre alta (disenteria); colite pseudomembranosa ou associada a antibióticos; colite ulcerosa aguda; <2 anos (conforme RCM, <12 anos sem prescrição).",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Tratamento apenas sintomático; reposição de líquidos e eletrólitos (sobretudo idosos). Não exceder a dose nem a duração (sobredosagem: prolongamento do QT, QRS, torsades de pointes, por vezes fatal; pode desmascarar síndrome de Brugada). Doentes com SIDA: suspender perante distensão abdominal. Abuso como substituto de opioides.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Inibidores da gp-P e CYP3A4 (ritonavir, itraconazol, quinidina) aumentam exposição.",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "↑ níveis",
+      2
+    ],
+    [
+      "qt",
+      "prolongamento do QT (doses altas)",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a gravidez.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a amamentação (pequenas quantidades no leite).",
+  "tags": "antidiarreico, medicina-viajante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Loperamida (ficha loperamida, validada), simeticone (ficha simeticone, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]

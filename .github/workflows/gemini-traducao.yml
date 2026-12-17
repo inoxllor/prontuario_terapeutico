@@ -1,7 +1,7 @@
 name: Tradução das fichas-rascunho (Gemini)
 
-# Traduz e resume para pt-PT o texto espanhol das FT das fichas com a etiqueta
-# rascunho-cima e abre um PR para revisão (CodeRabbit + RG). Tradução automática,
+# Traduz e resume para pt-PT o texto espanhol das FT (etiqueta rascunho-cima) e resume o
+# RCM em português da EMA (rascunho-ema) e abre um PR para revisão (CodeRabbit + RG). Tradução automática,
 # nunca validada: o merge é sempre do RG.
 on:
   schedule:
@@ -46,11 +46,12 @@ jobs:
           GRUPO: ${{ github.event.inputs.grupo }}
           LIMITE: ${{ github.event.inputs.limite || '40' }}
         run: |
-          ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz) --limite $LIMITE --relatorio /tmp/traducao.json"
+          ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz 2>/dev/null) --limite $LIMITE --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
           python3 -u scripts/traduzir_rascunhos_gemini.py $ARGS
       - name: Validar
         run: |
+          VERSOES_AUTOR="bot gemini-traducao" node scripts/versoes.mjs --atualizar
           npm run validar
           npm test -- --run
       - name: Abrir PR
@@ -62,7 +63,7 @@ jobs:
           git config user.name "gemini-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
-          git add edicao
+          git add edicao versoes.json
           git commit -m "data(rascunhos): tradução automática Gemini de $(python3 -c "import json;print(len(json.load(open('/tmp/traducao.json'))['traduzidas']))") fichas"
           git push origin "$RAMO"
           python3 - > /tmp/corpo.md <<'PY'

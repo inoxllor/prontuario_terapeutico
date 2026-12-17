@@ -6809,5 +6809,46 @@
   ,"acido-micofenolico": {"codigos": ["L04AA06"], "nomes": ["Acido micofenolico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"interferao-gama-1b": {"codigos": ["L03AB03"], "nomes": ["Interferon gamma"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"flumazenilo-g16": {"codigos": ["V03AB25"], "nomes": ["Flumazenil"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"lidocaina-adrenalina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"mepivacaina-adrenalina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"paracetamol-tiocolquicosido": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"acido-acetilsalicilico-paracetamol-acido-ascorbico": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"paracetamol-acido-ascorbico": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"hidroclorotiazida-espironolactona": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"enalapril-lercanidipina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"perindopril-amlodipina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"amlodipina-valsartan": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"amlodipina-valsartan-g3": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"enalapril-lercanidipina-g3": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"felodipina-ramipril": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"perindopril-amlodipina-g3": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"atenolol-clorotalidona": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"sinvastatina-ezetimiba": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"sulfato-ferroso-acido-folico": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"acido-acetilsalicilico-dipiridamol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"brometo-de-ipratropio-salbutamol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"guaifenesina-salbutamol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"brometo-de-ipratropio-salbutamol-g5": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"carbocisteina-sobrerol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"loperamida-simeticone": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"loperamida-simeticone-g6": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"dutasterida-tansulosina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"metilprednisolona-lidocaina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"glibenclamida-metformina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"estradiol-levonorgestrel": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"diclofenac-misoprostol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"acido-alendronico-colecalciferol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"carbonato-de-calcio-colecalciferol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"glucose-cloreto-de-sodio": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"betametasona-acido-salicilico": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"betametasona-calcipotriol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"betametasona-acido-fusidico": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"betametasona-clotrimazol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"miconazol-hidrocortisona": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"dexametasona-gentamicina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"prednisolona-cloranfenicol": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"aliscireno": {"codigos": ["C09XA02"], "nomes": ["aliskiren"], "ema": [{"nome": "Rasilez", "numero": "EMEA/H/C/000780", "atc": "C09XA02", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasilez"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"ganirrelix": {"codigos": ["H01CC01"], "nomes": ["ganirelix"], "ema": [{"nome": "Orgalutran", "numero": "EMEA/H/C/000274", "atc": "H01CC01", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orgalutran"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"degarrelix": {"codigos": ["L02BX02"], "nomes": ["degarelix"], "ema": [{"nome": "Firmagon", "numero": "EMEA/H/C/000986", "atc": "L02BX02", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/firmagon"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
  }
 }

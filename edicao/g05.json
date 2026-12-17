@@ -863,5 +863,142 @@
   "vias": "PO, retal",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53313/FT_53313.html",
   "fonte": "Ficha técnica SOBREPIN infantil 100 mg supositorios (AEMPS/CIMA, Espanha, nreg 53313), de 18-12-2019, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "brometo-de-ipratropio-salbutamol",
+  "dci": "Brometo de ipratrópio + salbutamol",
+  "grupo": 5,
+  "cod": "5.1.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Frequentes: cefaleia, tonturas, tosse, irritação da garganta, boca seca, náuseas, alterações da motilidade gastrointestinal. Pouco frequentes: hipersensibilidade/anafilaxia, angioedema, visão turva, midríase, ↑PIO, glaucoma, halos visuais, palpitações, taquicardia supraventricular, diarreia, obstipação, vómitos, retenção urinária. Raros: fibrilhação auricular, broncospasmo (incl. paradoxal), laringospasmo, edema faríngeo, perturbação da acomodação. Glaucoma agudo de ângulo fechado se a solução nebulizada contactar o olho (usar bocal). | salbutamol: Frequentes: tremor, cefaleia, taquicardia. Pouco frequentes: palpitações, cãibras musculares, irritação da boca e garganta. Raros: hipocaliemia (potencialmente grave), vasodilatação periférica. Muito raros: arritmias (incl. fibrilhação auricular), broncospasmo paradoxal, hipersensibilidade (angioedema, urticária, hipotensão), hiperatividade. Frequência desconhecida: isquemia miocárdica.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Hipersensibilidade ao ipratrópio, à atropina e derivados ou aos excipientes. Não indicado em monoterapia no tratamento inicial de episódios agudos de broncospasmo que exijam resposta rápida. | salbutamol: Hipersensibilidade ao salbutamol ou aos excipientes. Formas orais e inaladas contraindicadas para deter o trabalho de parto prematuro não complicado ou a ameaça de aborto.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Precaução na predisposição para glaucoma de ângulo fechado e na obstrução do trato urinário de saída (hiperplasia prostática, obstrução do colo vesical). Evitar contacto da solução nebulizada com os olhos (usar bocal). Pode causar broncospasmo paradoxal (suspender e substituir) e reações de hipersensibilidade imediata. Fibrose quística: maior propensão a alterações da motilidade gastrointestinal. | salbutamol: Uso crescente de SABA indica agravamento do controlo da asma: reavaliar o tratamento (considerar iniciar ou aumentar corticoide). Reavaliar quem usa >2×/semana a pedido (sem contar a profilaxia do exercício). Hipocaliemia potencialmente grave, sobretudo com via parentérica ou nebulizada e na asma aguda grave (potenciada por xantinas, corticoides, diuréticos e hipoxia). Precaução na tirotoxicose, doença cardíaca (isquemia miocárdica) e diabetes (hiperglicemia). Broncospasmo paradoxal: tratar com alternativa. Pode dar positivo em controlo antidopagem. Na asma não se recomenda SABA isolado: preferir terapêutica com corticoide inalado (não consta do RCM; confirmar).",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Outros anticolinérgicos inalados (tiotrópio, umeclidínio): não associar. | salbutamol: Bloqueadores beta não seletivos (propranolol): normalmente não prescrever em conjunto. Xantinas, corticoides e diuréticos: potenciam a hipocaliemia, sobretudo na asma aguda grave. Não está contraindicado em doentes sob IMAO.",
+  "int": [
+    [
+      "anticolinergico",
+      "efeitos anticolinérgicos aditivos",
+      1
+    ],
+    [
+      "betabloqueante",
+      "antagonismo (sobretudo não seletivos)",
+      2
+    ],
+    [
+      "diuretico, corticoide",
+      "hipocaliemia",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Segurança na gravidez não estabelecida: avaliar o benefício face ao risco para o feto (estudos pré-clínicos sem efeitos embriotóxicos nem teratogénicos). | salbutamol: Usar só se o benefício esperado para a mãe superar o risco para o feto (toxicidade reprodutiva em animais; casos isolados de anomalias congénitas sem relação causal estabelecida). Contraindicado como tocolítico (ver contraindicações).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Desconhece-se se é excretado no leite materno; improvável que o lactente ingira quantidades significativas por via inalatória; usar com precaução. | salbutamol: Provavelmente excretado no leite: não recomendado em lactantes, salvo se o benefício esperado superar o risco; desconhece-se o efeito no recém-nascido.",
+  "tags": "anticolinergico, broncodilatador, beta2, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Brometo de ipratrópio (ficha brometo-de-ipratropio, validada), salbutamol (ficha salbutamol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "guaifenesina-salbutamol",
+  "dci": "Guaifenesina + salbutamol",
+  "grupo": 5,
+  "cod": "5.1.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). salbutamol: Frequentes: tremor, cefaleia, taquicardia. Pouco frequentes: palpitações, cãibras musculares, irritação da boca e garganta. Raros: hipocaliemia (potencialmente grave), vasodilatação periférica. Muito raros: arritmias (incl. fibrilhação auricular), broncospasmo paradoxal, hipersensibilidade (angioedema, urticária, hipotensão), hiperatividade. Frequência desconhecida: isquemia miocárdica.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). salbutamol: Hipersensibilidade ao salbutamol ou aos excipientes. Formas orais e inaladas contraindicadas para deter o trabalho de parto prematuro não complicado ou a ameaça de aborto.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). salbutamol: Uso crescente de SABA indica agravamento do controlo da asma: reavaliar o tratamento (considerar iniciar ou aumentar corticoide). Reavaliar quem usa >2×/semana a pedido (sem contar a profilaxia do exercício). Hipocaliemia potencialmente grave, sobretudo com via parentérica ou nebulizada e na asma aguda grave (potenciada por xantinas, corticoides, diuréticos e hipoxia). Precaução na tirotoxicose, doença cardíaca (isquemia miocárdica) e diabetes (hiperglicemia). Broncospasmo paradoxal: tratar com alternativa. Pode dar positivo em controlo antidopagem. Na asma não se recomenda SABA isolado: preferir terapêutica com corticoide inalado (não consta do RCM; confirmar).",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). salbutamol: Bloqueadores beta não seletivos (propranolol): normalmente não prescrever em conjunto. Xantinas, corticoides e diuréticos: potenciam a hipocaliemia, sobretudo na asma aguda grave. Não está contraindicado em doentes sob IMAO.",
+  "int": [
+    [
+      "betabloqueante",
+      "antagonismo (sobretudo não seletivos)",
+      2
+    ],
+    [
+      "diuretico, corticoide",
+      "hipocaliemia",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). salbutamol: Usar só se o benefício esperado para a mãe superar o risco para o feto (toxicidade reprodutiva em animais; casos isolados de anomalias congénitas sem relação causal estabelecida). Contraindicado como tocolítico (ver contraindicações).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). salbutamol: Provavelmente excretado no leite: não recomendado em lactantes, salvo se o benefício esperado superar o risco; desconhece-se o efeito no recém-nascido.",
+  "tags": "beta2, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Guaifenesina (ficha guaifenesina, não validada), salbutamol (ficha salbutamol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "brometo-de-ipratropio-salbutamol-g5",
+  "dci": "Brometo de ipratrópio + salbutamol",
+  "grupo": 5,
+  "cod": "5.1.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Frequentes: cefaleia, tonturas, tosse, irritação da garganta, boca seca, náuseas, alterações da motilidade gastrointestinal. Pouco frequentes: hipersensibilidade/anafilaxia, angioedema, visão turva, midríase, ↑PIO, glaucoma, halos visuais, palpitações, taquicardia supraventricular, diarreia, obstipação, vómitos, retenção urinária. Raros: fibrilhação auricular, broncospasmo (incl. paradoxal), laringospasmo, edema faríngeo, perturbação da acomodação. Glaucoma agudo de ângulo fechado se a solução nebulizada contactar o olho (usar bocal). | salbutamol: Frequentes: tremor, cefaleia, taquicardia. Pouco frequentes: palpitações, cãibras musculares, irritação da boca e garganta. Raros: hipocaliemia (potencialmente grave), vasodilatação periférica. Muito raros: arritmias (incl. fibrilhação auricular), broncospasmo paradoxal, hipersensibilidade (angioedema, urticária, hipotensão), hiperatividade. Frequência desconhecida: isquemia miocárdica.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Hipersensibilidade ao ipratrópio, à atropina e derivados ou aos excipientes. Não indicado em monoterapia no tratamento inicial de episódios agudos de broncospasmo que exijam resposta rápida. | salbutamol: Hipersensibilidade ao salbutamol ou aos excipientes. Formas orais e inaladas contraindicadas para deter o trabalho de parto prematuro não complicado ou a ameaça de aborto.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Precaução na predisposição para glaucoma de ângulo fechado e na obstrução do trato urinário de saída (hiperplasia prostática, obstrução do colo vesical). Evitar contacto da solução nebulizada com os olhos (usar bocal). Pode causar broncospasmo paradoxal (suspender e substituir) e reações de hipersensibilidade imediata. Fibrose quística: maior propensão a alterações da motilidade gastrointestinal. | salbutamol: Uso crescente de SABA indica agravamento do controlo da asma: reavaliar o tratamento (considerar iniciar ou aumentar corticoide). Reavaliar quem usa >2×/semana a pedido (sem contar a profilaxia do exercício). Hipocaliemia potencialmente grave, sobretudo com via parentérica ou nebulizada e na asma aguda grave (potenciada por xantinas, corticoides, diuréticos e hipoxia). Precaução na tirotoxicose, doença cardíaca (isquemia miocárdica) e diabetes (hiperglicemia). Broncospasmo paradoxal: tratar com alternativa. Pode dar positivo em controlo antidopagem. Na asma não se recomenda SABA isolado: preferir terapêutica com corticoide inalado (não consta do RCM; confirmar).",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Outros anticolinérgicos inalados (tiotrópio, umeclidínio): não associar. | salbutamol: Bloqueadores beta não seletivos (propranolol): normalmente não prescrever em conjunto. Xantinas, corticoides e diuréticos: potenciam a hipocaliemia, sobretudo na asma aguda grave. Não está contraindicado em doentes sob IMAO.",
+  "int": [
+    [
+      "anticolinergico",
+      "efeitos anticolinérgicos aditivos",
+      1
+    ],
+    [
+      "betabloqueante",
+      "antagonismo (sobretudo não seletivos)",
+      2
+    ],
+    [
+      "diuretico, corticoide",
+      "hipocaliemia",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Segurança na gravidez não estabelecida: avaliar o benefício face ao risco para o feto (estudos pré-clínicos sem efeitos embriotóxicos nem teratogénicos). | salbutamol: Usar só se o benefício esperado para a mãe superar o risco para o feto (toxicidade reprodutiva em animais; casos isolados de anomalias congénitas sem relação causal estabelecida). Contraindicado como tocolítico (ver contraindicações).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Brometo de ipratrópio: Desconhece-se se é excretado no leite materno; improvável que o lactente ingira quantidades significativas por via inalatória; usar com precaução. | salbutamol: Provavelmente excretado no leite: não recomendado em lactantes, salvo se o benefício esperado superar o risco; desconhece-se o efeito no recém-nascido.",
+  "tags": "anticolinergico, broncodilatador, beta2, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Brometo de ipratrópio (ficha brometo-de-ipratropio, validada), salbutamol (ficha salbutamol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "carbocisteina-sobrerol",
+  "dci": "Carbocisteína + sobrerol",
+  "grupo": 5,
+  "cod": "5.2.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Carbocisteína: Pouco frequentes: desconforto digestivo (gastralgia, náuseas, diarreia), sobretudo com doses altas. Raros: hipersensibilidade com urticária. Muito raros: broncospasmo (suspender). Hemorragia gastrointestinal (rara): não consta da FT consultada; confirmar.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Carbocisteína: Hipersensibilidade ao princípio ativo ou aos excipientes; úlcera gastroduodenal ativa; crianças <2 anos.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Carbocisteína: Antecedentes de úlcera gastroduodenal: avaliar a situação clínica. Asma ou insuficiência respiratória grave: pode aumentar a obstrução das vias aéreas. Possível hipotiroidismo transitório em doentes com função tiroideia comprometida. O aumento inicial da expetoração atenua-se rapidamente. Reavaliar se sem melhoria após 5 dias. Excipientes (corantes, parabenos, sódio) variam consoante a formulação.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Carbocisteína: Antitússicos.",
+  "int": [
+    [
+      "antitussico",
+      "acumulação de secreções",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Carbocisteína: Evitar durante a gravidez (ausência de dados experimentais/estudos adequados em grávidas).",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.6 (amamentação).",
+  "tags": "mucolitico, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Carbocisteína (ficha carbocisteina, validada), sobrerol (ficha sobrerol, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]

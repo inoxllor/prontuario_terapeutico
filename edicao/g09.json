@@ -1246,5 +1246,106 @@
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49818/FT_49818.html",
   "fonte": "Ficha técnica NIFLACTOL 250 mg CAPSULAS (AEMPS/CIMA, Espanha, nreg 49818), de 16-04-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "diclofenac-misoprostol",
+  "dci": "Diclofenac + misoprostol",
+  "grupo": 9,
+  "cod": "9.1.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: Dispepsia, úlcera e hemorragia GI; elevação das transaminases (mais frequente que com outros AINE); retenção hídrica, hipertensão, lesão renal aguda; risco trombótico cardiovascular semelhante aos coxibes. | misoprostol: Diarreia, dor abdominal, náuseas; contrações uterinas, hemorragia; febre e arrepios.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: Hipersensibilidade; asma, rinite, urticária ou angioedema desencadeados por AAS/AINE; úlcera/hemorragia GI ativa ou recidivante, ou antecedentes de hemorragia/perfuração GI associadas a AINE; doença de Crohn ou colite ulcerosa ativas; perturbações da coagulação; IC congestiva estabelecida (NYHA II–IV), doença coronária, doença arterial periférica e/ou cerebrovascular; IH ou IR graves; 3.º trimestre da gravidez. | misoprostol: Mulheres em idade fértil sem contraceção eficaz; grávidas, mulheres em que não se possa excluir gravidez ou que planeiem engravidar (indicação gástrica); hipersensibilidade a misoprostol ou outras prostaglandinas. Angusta: parto iniciado, sofrimento fetal, fármacos oxitócicos, lesão/cirurgia uterina prévia (incl. cesariana), anomalias uterinas, placenta prévia ou hemorragia vaginal inexplicada, má apresentação fetal, IR com TFG <15 mL/min/1,73 m².",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: Menor dose eficaz durante o menor tempo. Gastroproteção com IBP em doentes de risco. Vigiar função renal com IECA/ARA/diuréticos. | misoprostol: Teratogénico e abortivo (risco ~3× de malformações no 1.º trimestre; síndrome de Moebius): excluir gravidez antes de iniciar e garantir contraceção. Diarreia: tomar com alimentos e evitar antiácidos com magnésio; vigiar DII e risco de desidratação. Precaução na doença coronária, cerebrovascular ou vascular periférica grave (hipotensão). Uso obstétrico só em meio hospitalar com monitorização fetal e uterina.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: IECA, ARA e diuréticos (\"triple whammy\": lesão renal); anticoagulantes, antiagregantes, ISRS e corticoides (hemorragia GI); lítio e metotrexato (↑ níveis). | misoprostol: Antiácidos com magnésio agravam diarreia.",
+  "int": [
+    [
+      "anticoagulante",
+      "↑ risco hemorrágico",
+      3
+    ],
+    [
+      "ieca, ara, diuretico",
+      "lesão renal aguda, ↓ efeito anti-hipertensor",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "metotrexato",
+      "↑ toxicidade do metotrexato",
+      2
+    ],
+    [
+      "isrs",
+      "↑ hemorragia GI",
+      2
+    ],
+    [
+      "corticoide",
+      "↑ úlcera GI",
+      2
+    ],
+    [
+      "catioes",
+      "↑ diarreia (antiácidos com magnésio)",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: 1.º e 2.º trimestres: evitar, salvo estrita necessidade (menor dose e duração); a partir das 20 semanas: risco de oligoâmnios e de constrição do canal arterial; 3.º trimestre: contraindicado. | misoprostol: Contraindicado fora das indicações obstétricas.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: Não administrar durante a amamentação (passa para o leite em pequenas quantidades). | misoprostol: Misoprostol/metabolitos detetados em lactentes; Cytotec não deve ser utilizado durante a amamentação.",
+  "tags": "aine, prostaglandina, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Diclofenac (ficha diclofenac, validada), misoprostol (ficha misoprostol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "acido-alendronico-colecalciferol",
+  "dci": "Ácido alendrónico + colecalciferol",
+  "grupo": 9,
+  "cod": "9.6.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Dispepsia, esofagite, úlcera esofágica; dor musculoesquelética; osteonecrose da mandíbula (rara); fraturas atípicas do fémur (uso prolongado); hipocalcemia. | colecalciferol: Raros nas doses habituais; hipercalcemia e hipercalciúria em sobredosagem (náuseas, poliúria, litíase, confusão).",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Hipersensibilidade; anomalias do esófago que atrasam o esvaziamento (estenose, acalasia); incapacidade de permanecer de pé ou sentado durante 30 min; hipocalcemia. ClCr <35: não recomendado (ver IR). | colecalciferol: Hipersensibilidade; hipercalcemia ou hipercalciúria; hipervitaminose D; litíase renal (nefrolitíase, nefrocalcinose); IR grave.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Tomar em jejum com copo cheio de água, 30 min antes de outros alimentos ou fármacos, mantendo-se de pé. Corrigir vitamina D e cálcio. Avaliação dentária antes. Reavaliar após 5 anos (pausa terapêutica). | colecalciferol: Sarcoidose e outras doenças granulomatosas (hipercalcemia). Doses únicas muito altas (≥300 000 UI) associadas a mais quedas e fraturas: preferir doses diárias, semanais ou mensais.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Cálcio, antiácidos, ferro e alimentos reduzem absorção; AINE (irritação GI). | colecalciferol: Tiazidas (hipercalcemia); digoxina (arritmias com hipercalcemia); indutores (↑ necessidades).",
+  "int": [
+    [
+      "catioes",
+      "↓ absorção (separar ≥30 min)",
+      2
+    ],
+    [
+      "aine",
+      "↑ irritação GI",
+      1
+    ],
+    [
+      "diuretico-tiazida",
+      "hipercalcemia",
+      1
+    ],
+    [
+      "digoxina",
+      "hipercalcemia ↑ toxicidade",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Não deve ser utilizado na gravidez. | colecalciferol: 400–2000 UI/dia; utilizável.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Não deve ser utilizado durante a amamentação. | colecalciferol: Pode ser utilizado se necessário; ter em conta a vitamina D que o lactente recebe do leite materno ao prescrever-lhe suplemento. Não substitui a suplementação do recém-nascido.",
+  "tags": "bifosfonato, vitamina-d, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Ácido alendrónico (ficha acido-alendronico, validada), colecalciferol (ficha colecalciferol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]
