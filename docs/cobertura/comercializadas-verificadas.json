@@ -1,0 +1,180 @@
+{
+ "descricao": "DCI do PT que o cruzamento automático com o catálogo do Infomed dava como sem medicamento comercializado, mas que a pesquisa direta no Infomed (17-12-2026, por substância com variantes de grafia e sal) encontrou, ou que ficam a confirmar por o nome da lista do PT estar truncado. Continuam a contar para a cobertura. Lida por scripts/cobertura.mjs. Resultados completos em verificacao-infomed-2026-12-17.jsonl.",
+ "verificado": "2026-12-17",
+ "dci": [
+  {
+   "codigo": "2.10",
+   "dci": "Paracetamol + bromofeniramina",
+   "situacao": "comercializada",
+   "infomed": "Paracetamol + Bromofeniramina + Cafeína + Ácido ascórbico (Ilvico)"
+  },
+  {
+   "codigo": "3.4.2.2",
+   "dci": "Amlodipina + olmesartan",
+   "situacao": "comercializada",
+   "infomed": "Amlodipina + Olmesartan medoxomilo"
+  },
+  {
+   "codigo": "3.4.3",
+   "dci": "Amlodipina + olmesartan",
+   "situacao": "comercializada",
+   "infomed": "Amlodipina + Olmesartan medoxomilo"
+  },
+  {
+   "codigo": "3.6",
+   "dci": "Hesperidina + ruscus",
+   "situacao": "comercializada",
+   "infomed": "Hesperidina + Ruscus aculeatus + Ácido ascórbico (Cyclo 3)"
+  },
+  {
+   "codigo": "4.1.1",
+   "dci": "Ácido fólico + complexo",
+   "situacao": "comercializada",
+   "infomed": "Ácido fólico + Complexo hidróxido férrico-polimaltose (Ferrum Fol Hausmann)"
+  },
+  {
+   "codigo": "5.2.3",
+   "dci": "Cânfora + eucaliptol",
+   "situacao": "comercializada",
+   "infomed": "Cânfora + Eucaliptol + Mentol (Transpulmina)"
+  },
+  {
+   "codigo": "5.2.3",
+   "dci": "Óleo essencial de eucalipto + cânfora + mentol + óleo",
+   "situacao": "comercializada",
+   "infomed": "Óleo essencial de eucalipto + Cânfora + Mentol + Óleo essencial de terebintina (Vicks Vaporub)"
+  },
+  {
+   "codigo": "6.3.2.1.2",
+   "dci": "Beladona + fenolftaleína e",
+   "situacao": "comercializada",
+   "infomed": "Beladona + Fenolftaleína e outras associações (Doce Alívio)"
+  },
+  {
+   "codigo": "6.3.2.1.4",
+   "dci": "Fosfato dissódico + fosfato",
+   "situacao": "comercializada",
+   "infomed": "Fosfato dissódico + Fosfato monossódico (Cleenema)"
+  },
+  {
+   "codigo": "6.4",
+   "dci": "Clorodiazepóxido + brometo",
+   "situacao": "comercializada",
+   "infomed": "Clorodiazepóxido + Brometo de clidínio (Librax)"
+  },
+  {
+   "codigo": "6.9.1",
+   "dci": "Glucoronamida + ácido",
+   "situacao": "comercializada",
+   "infomed": "Glucoronamida + Ácido ascórbico + Cafeína (Guronsan)"
+  },
+  {
+   "codigo": "7.1.3",
+   "dci": "Estriol + lactobacillus",
+   "situacao": "comercializada",
+   "infomed": "Estriol + Lactobacillus acidophilus (Gynoflor)"
+  },
+  {
+   "codigo": "8.4.1.2",
+   "dci": "Insulina humana + insulina",
+   "situacao": "comercializada",
+   "infomed": "Insulina humana (solúvel + isofânica)"
+  },
+  {
+   "codigo": "9.1.10",
+   "dci": "Salicilato de metilo + mentol",
+   "situacao": "comercializada",
+   "infomed": "Salicilato de metilo + Levomentol"
+  },
+  {
+   "codigo": "9.6.3",
+   "dci": "Carbonato de cólcio + colecalciferol",
+   "situacao": "comercializada",
+   "infomed": "Carbonato de cálcio + Colecalciferol (Cacit; «cólcio» é gralha da lista do PT)"
+  },
+  {
+   "codigo": "13.1.1",
+   "dci": "Álcool isopropílico + álcool",
+   "situacao": "comercializada",
+   "infomed": "Álcool isopropílico + Etanol / + Álcool propílico"
+  },
+  {
+   "codigo": "14.1.1",
+   "dci": "Óleo essencial de tomilho + tintura de benjoim + tintura",
+   "situacao": "comercializada",
+   "infomed": "Óleo essencial de Tomilho + Tintura de Benjoim + Tintura de Eucalipto (Vaporil)"
+  },
+  {
+   "codigo": "14.2",
+   "dci": "Clorobutanol + para-",
+   "situacao": "comercializada",
+   "infomed": "Clorobutanol + Para-diclorobenzeno + Benzocaína (Otoceril)"
+  },
+  {
+   "codigo": "15.2.3",
+   "dci": "Ácido cromoglícico",
+   "situacao": "comercializada",
+   "infomed": "Cromoglicato de sódio (Allergocrom colírio)"
+  },
+  {
+   "codigo": "5.1.5",
+   "dci": "Ácido cromoglícico",
+   "situacao": "outra-forma",
+   "infomed": "Cromoglicato de sódio só em colírio (Allergocrom) e cápsulas (Gastrofrenal)"
+  },
+  {
+   "codigo": "14.1.4",
+   "dci": "Ácido cromoglícico",
+   "situacao": "outra-forma",
+   "infomed": "Cromoglicato de sódio só em colírio (Allergocrom) e cápsulas (Gastrofrenal)"
+  },
+  {
+   "codigo": "3.7",
+   "dci": "Multivitaminas + ácido",
+   "situacao": "a-confirmar",
+   "infomed": "nome truncado na lista do PT; no Infomed: Multivitaminas + Ácido fólico (Cernevit)"
+  },
+  {
+   "codigo": "11.3.1.3",
+   "dci": "Vitaminas do complexo b + ácido",
+   "situacao": "a-confirmar",
+   "infomed": "nome truncado; no Infomed: Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol"
+  },
+  {
+   "codigo": "11.3.3",
+   "dci": "Vitaminas do complexo b + cálcio",
+   "situacao": "a-confirmar",
+   "infomed": "no Infomed: Vitaminas do complexo B + Folinato de cálcio"
+  },
+  {
+   "codigo": "11.3.2.4",
+   "dci": "Bicarbonato de sódio + cloreto",
+   "situacao": "a-confirmar",
+   "infomed": "nome truncado; no Infomed: Macrogol + Bicarbonato de sódio + Cloreto de potássio + Cloreto de sódio"
+  },
+  {
+   "codigo": "13.7",
+   "dci": "Retinol + colecalciferol",
+   "situacao": "a-confirmar",
+   "infomed": "no Infomed só dentro de Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol"
+  },
+  {
+   "codigo": "13.2.1",
+   "dci": "Ácido salicílico + salicilato",
+   "situacao": "a-confirmar",
+   "infomed": "nome truncado; no Infomed: Ácido salicílico + Salicilato de metilo + Capsaícina + Mentol"
+  },
+  {
+   "codigo": "15.1.1",
+   "dci": "Prednisolona + neomicina",
+   "situacao": "a-confirmar",
+   "infomed": "no Infomed: Prednisolona + Neomicina + Sulfacetamida (Meocil)"
+  },
+  {
+   "codigo": "15.1.1",
+   "dci": "Neomicina + polimixina b",
+   "situacao": "a-confirmar",
+   "infomed": "no Infomed só com fluocinolona (Oto-Synalar N, gotas auriculares)"
+  }
+ ]
+}
