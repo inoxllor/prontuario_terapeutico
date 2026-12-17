@@ -51,30 +51,25 @@ test("v2: pesquisa e abre monografia com secções e estado de validação", asy
   await page.locator('main a[data-id="metformina"]').click();
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await expect(page.getByTestId("estado-validacao")).toContainText("validada pelo RG");
-  // Ordem de consulta: Posologia primeiro, depois Indicações, Interações, Contraindicações, Reações adversas, Precauções.
+  // Ordem de consulta (folha de referência, proposta B, 17-12-2026): igual à barra de secções.
   const titulos = await page.locator("article h3").allTextContents();
-  expect(titulos.slice(0, 6).map((t) => t.replace(/^\W+\s/u, ""))).toEqual(["Posologia", "Indicações", "Interações clinicamente relevantes", "Contraindicações", "Reações adversas", "Precauções"]);
-  // todas as secções começam abertas; continuam recolhíveis e reabrem com o teclado
-  const ea = page.locator('details[data-secao="ea"]');
-  await expect(ea).toHaveAttribute("open", "");
-  await ea.locator("summary").focus();
-  await page.keyboard.press("Enter");
-  await expect(ea).not.toHaveAttribute("open", "");
-  await page.keyboard.press("Enter");
-  await expect(ea).toHaveAttribute("open", "");
+  expect(titulos.slice(0, 6).map((t) => t.replace(/^\W+\s/u, ""))).toEqual(["Posologia", "Indicações", "Contraindicações", "Interações", "Reações adversas", "Precauções"]);
+  // sem caixas recolhíveis: todas as secções estão sempre visíveis
+  await expect(page.locator("article details[data-secao]")).toHaveCount(0);
+  for (const id of ["ind", "ci", "int", "ea", "prec", "pop", "fonte"]) await expect(page.locator(`section[data-secao="${id}"]`)).toBeVisible();
+  await expect(page.locator('section[data-secao="ci"] li').first()).toBeVisible();
 });
 
 test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
   await abrir(page, { rota: "#/ficha/clemastina" });
-  const sec = page.locator('details[data-secao="pop"]');
-  await abrirCaixa(sec);
+  const sec = page.locator('section[data-secao="pop"]');
   await expect(sec.locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
 });
 
 test("v2: ficha mostra o código ATC com fonte, data e estado não validado", async ({ page }) => {
   await abrir(page);
   await page.goto("./#/ficha/paracetamol");
-  await abrirCaixa(page.locator('details[data-secao="fonte"]'));
+
   const atc = page.getByTestId("atc");
   await expect(atc).toContainText("N02BE01");
   await expect(atc).toContainText("OMS");
@@ -312,8 +307,7 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.getByRole("link", { name: "Editar" }).click();
   await page.fill('textarea[name="ind"]', "Indicação de teste.");
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
-  await expect(page.locator('details[data-secao="ind"]')).toContainText("Indicação de teste.");
-  await page.locator('details[data-secao="fonte"] summary').click();
+  await expect(page.locator('section[data-secao="ind"]')).toContainText("Indicação de teste.");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("indicações");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Criada");

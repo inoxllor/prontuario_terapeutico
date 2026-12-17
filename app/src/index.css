@@ -68,7 +68,6 @@ textarea { line-height: 1.55; }
 #conteudo label { color: var(--ink); font-weight: 500; }
 #conteudo label small { font-weight: 400; }
 [data-secao] { transition: box-shadow 180ms ease, border-color 180ms ease; }
-[data-secao]:hover { border-color: color-mix(in srgb, var(--acc) 28%, var(--line)); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* Etiquetas de gravidade/categoria, iguais às da v1. */
@@ -297,31 +296,7 @@ body { min-width: 320px; }
     font-size: .68rem;
   }
 
-  /* As restantes secções deixam de competir com o bloco principal. */
-  #conteudo article[aria-labelledby] details[data-secao] {
-    border-color: var(--line);
-    border-radius: .95rem;
-    background: var(--bg);
-    box-shadow: 0 2px 9px rgb(15 23 42 / .035);
-    transition: border-color 160ms ease, box-shadow 160ms ease;
-  }
-  #conteudo article[aria-labelledby] details[data-secao]:hover {
-    border-color: color-mix(in srgb, var(--acc) 32%, var(--line));
-    box-shadow: 0 4px 14px rgb(15 23 42 / .055);
-  }
-  #conteudo article[aria-labelledby] details[data-secao] > summary {
-    min-height: 3.35rem;
-    padding-inline: 1.1rem;
-  }
-  #conteudo article[aria-labelledby] details[data-secao] > summary h3 {
-    font-size: .98rem;
-    font-weight: 700;
-    letter-spacing: -.01em;
-  }
-  #conteudo article[aria-labelledby] details[data-secao][open] > summary {
-    border-bottom: 1px solid var(--line);
-    background: var(--ficha-surface);
-  }
+  /* Secções após a posologia: folha de referência sem caixas (proposta B, 17-12-2026); estilos nas classes do componente. */
 }
 @media (max-width: 640px) {
   #conteudo article[aria-labelledby] > .pt-toolbar {

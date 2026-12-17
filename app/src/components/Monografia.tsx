@@ -6,6 +6,7 @@ import { useFuncaoRenal } from "./CalculadoraRenal";
 import { validadaEm } from "../domain/esquema";
 import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
+import { itensTexto } from "../domain/listas";
 
 /** Gravidade 3/2/1 → grave/moderada/ligeira (mapeamento validado pelo RG, D15). */
 const GRAV = { 3: "Grave", 2: "Moderada", 1: "Ligeira" } as const;
@@ -44,17 +45,34 @@ const SEV = { 3: "s3", 2: "s2", 1: "s1" } as const;
 const th = "text-left text-xs font-semibold uppercase tracking-wide text-mut px-2 py-1.5 border-b border-line";
 const td = "px-2 py-2 border-b border-line align-top";
 
-/** Secção recolhível da monografia; todas as secções abrem expandidas por defeito. */
-function Secao({ id, titulo, icone, tom = "bg-bg", children }: { id: string; titulo: string; icone?: string; tom?: string; children: ReactNode }) {
+/**
+ * Secção da monografia como linha de uma folha de referência (proposta B das secções, escolhida pelo RG em
+ * 17-12-2026): título à esquerda, conteúdo à direita no PC; sempre visível, sem caixas recolhíveis.
+ */
+function Secao({ id, titulo, sub, tom, children }: { id: string; titulo: string; sub?: string; tom?: string; children: ReactNode }) {
   return (
-    <details id={`sec-${id}`} open className={`group scroll-mt-24 pt-card ${tom} overflow-hidden`} data-secao={id}>
-      <summary className="cursor-pointer min-h-12 flex items-center justify-between gap-2 px-4 list-none [&::-webkit-details-marker]:hidden">
-        <h3 className="font-semibold text-base">{icone && <span aria-hidden="true">{icone} </span>}{titulo}</h3>
-        <span aria-hidden="true" className="text-mut transition-transform group-open:rotate-90">▸</span>
-      </summary>
-      <div className="px-4 pb-4">{children}</div>
-    </details>
+    <section id={`sec-${id}`} aria-labelledby={`tit-${id}`} data-secao={id} className="scroll-mt-16 py-4 border-b border-line md:grid md:grid-cols-[13rem_minmax(0,1fr)] md:gap-6">
+      <div className="mb-2 md:mb-0">
+        <h3 id={`tit-${id}`} className={`font-bold text-base ${tom ?? "text-acc"}`}>{titulo}</h3>
+        {sub && <p className="text-[13px] text-mut leading-snug">{sub}</p>}
+      </div>
+      <div className="min-w-0">{children}</div>
+    </section>
   );
+}
+
+/** Texto em lista quando se divide em vários itens (só apresentação; ver domain/listas). */
+function Lista({ v }: { v?: string }) {
+  const itens = itensTexto(v);
+  if (itens.length < 2) return <Texto v={v} />;
+  return <ul className="list-disc pl-5 space-y-1 marker:text-mut">{itens.map((t, i) => <li key={i}>{t}</li>)}</ul>;
+}
+
+/** Indicações como etiquetas (só apresentação). */
+function Etiquetas({ v }: { v?: string }) {
+  const itens = itensTexto(v);
+  if (itens.length < 2) return <Texto v={v} />;
+  return <ul className="flex flex-wrap gap-1.5" aria-label="Indicações">{itens.map((t, i) => <li key={i} className="rounded-lg border border-line bg-bg px-2.5 py-1 text-[15px] leading-snug">{t}</li>)}</ul>;
 }
 
 interface Props {
@@ -195,19 +213,13 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
         </details>}
       </section>
-      <div className="grid gap-4 mt-4 md:grid-cols-[65fr_35fr]">
-        <div className="flex flex-col gap-4 min-w-0">
-          <Secao id="ind" titulo="Indicações" icone="🎯"><Texto v={d.ind} /></Secao>
-          <Secao id="int" titulo="Interações clinicamente relevantes" icone="🔄" tom="bg-g2">{interacoes}</Secao>
-        </div>
-        <div className="flex flex-col gap-4 min-w-0">
-          <Secao id="ci" titulo="Contraindicações" icone="⚠"><Texto v={d.ci} /></Secao>
-          <Secao id="ea" titulo="Reações adversas"><Texto v={d.ea} /></Secao>
-          <Secao id="prec" titulo="Precauções"><Texto v={d.prec} /></Secao>
-        </div>
-      </div>
-      <div className="grid gap-4 mt-4 md:grid-cols-2">
-        <Secao id="pop" titulo="Gravidez e aleitamento"><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></Secao>
+      <div className="mt-6 border-t border-line" data-testid="folha-referencia">
+        <Secao id="ind" titulo="Indicações"><Etiquetas v={d.ind} /></Secao>
+        <Secao id="ci" titulo="⚠ Contraindicações"><Lista v={d.ci} /></Secao>
+        <Secao id="int" titulo="Interações" sub="clinicamente relevantes, registadas nesta ficha">{interacoes}</Secao>
+        <Secao id="ea" titulo="Reações adversas"><Lista v={d.ea} /></Secao>
+        <Secao id="prec" titulo="Precauções"><Lista v={d.prec} /></Secao>
+        <Secao id="pop" titulo="Gravidez e aleitamento"><div className="grid gap-4 sm:grid-cols-2"><Bloco titulo="Gravidez" v={d.gr} /><Bloco titulo="Aleitamento" v={d.al} /></div></Secao>
         <Secao id="fonte" titulo="Fonte e histórico"><Atc id={d.id} dados={atc} /><div className="mt-3">{fonte}</div></Secao>
       </div>
     </article>
