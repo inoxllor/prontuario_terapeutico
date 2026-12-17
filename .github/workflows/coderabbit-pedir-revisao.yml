@@ -3,7 +3,7 @@ name: Pedir revisão ao CodeRabbit
 # O CodeRabbit deixou de rever sozinho repositórios com menos de 10 estrelas.
 # Este workflow pede a revisão em cada PR aberto (ou tirado de rascunho).
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, ready_for_review]
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   pedir:
-    if: github.event.pull_request.draft == false
+    if: github.event.pull_request.draft == false && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - env:
