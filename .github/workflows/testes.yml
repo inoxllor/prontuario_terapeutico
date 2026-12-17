@@ -4,6 +4,9 @@ on:
   pull_request:
   push:
     branches: [main]
+  # workflow_dispatch é a via explícita para PRs criados com GITHUB_TOKEN:
+  # esse evento é uma das exceções à supressão de workflows do GitHub.
+  workflow_dispatch:
 
 permissions:
   contents: read

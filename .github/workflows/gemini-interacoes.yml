@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: gemini-interacoes
@@ -72,6 +73,7 @@ jobs:
               print(f"\n{len(r['alvos_descartados'])} alvos descartados por não existirem no vocabulário (classes/DCI das fichas).")
           if r["falhas"]:
               print("\nFalhas: " + ", ".join(f["id"] for f in r["falhas"]))
-          print("\nNota: PRs abertos pelo GITHUB_TOKEN não disparam o `testes.yml`; a validação estrutural e os testes unitários correram neste workflow.")
+          print("\nA validação completa é iniciada automaticamente em `testes.yml` para este ramo.")
           PY
           gh pr create --base main --head "$RAMO" --title "Interações propostas pelo Gemini (secção 4.5)" --body-file /tmp/corpo.md
+          gh workflow run testes.yml --ref "$RAMO"

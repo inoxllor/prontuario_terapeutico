@@ -20,6 +20,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: gemini-traducao
@@ -74,6 +75,7 @@ jobs:
           print("Fichas: " + ", ".join("`" + i + "`" for i in r["traduzidas"]))
           if r["falhas"]:
               print("\nFalhas: " + ", ".join(f["id"] + " (" + f["erro"] + ")" for f in r["falhas"]))
-          print("\nNota: PRs abertos pelo GITHUB_TOKEN não disparam o `testes.yml`; a validação estrutural e os testes unitários correram neste workflow.")
+          print("\nA validação completa é iniciada automaticamente em `testes.yml` para este ramo.")
           PY
           gh pr create --base main --head "$RAMO" --title "Tradução automática de fichas-rascunho (Gemini)" --body-file /tmp/corpo.md
+          gh workflow run testes.yml --ref "$RAMO"

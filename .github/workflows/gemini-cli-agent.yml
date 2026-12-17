@@ -8,6 +8,7 @@ permissions:
   contents: write
   issues: write
   pull-requests: write
+  actions: write
 
 # Garante que não correm duas execuções em simultâneo na mesma Issue ou PR
 concurrency:
@@ -133,6 +134,8 @@ jobs:
             else
               gh issue comment ${{ github.event.issue.number }} --body "✅ Alterações aplicadas e validadas (testes + build) na branch \`$BRANCH_NAME\`."
             fi
+            # O push feito com GITHUB_TOKEN não dispara pull_request.
+            gh workflow run testes.yml --ref "$BRANCH_NAME"
           else
             gh issue comment ${{ github.event.issue.number }} --body "ℹ️ O Gemini analisou o pedido, mas não houve alterações nos ficheiros do repositório."
           fi
