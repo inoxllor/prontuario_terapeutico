@@ -462,5 +462,29 @@
   "vias": "PO, retal",
   "validada": "2026-12-12",
   "revisor": "RG"
- }
+ },
+{
+  "id": "cloreto-de-calcio",
+  "dci": "Cloreto de cálcio",
+  "grupo": 12,
+  "cod": "12.2.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal (FT de referência: CALRECIA 100 MMOL/L SOLUCION PARA PERFUSION).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-cima",
+  "vias": "IV",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/83899/FT_83899.html",
+  "fonte": "Ficha técnica CALRECIA 100 MMOL/L SOLUCION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 83899), de 29-02-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+}
 ]
