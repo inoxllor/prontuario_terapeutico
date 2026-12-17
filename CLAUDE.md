@@ -17,7 +17,7 @@ O responsável paga uma subscrição limitada. O Claude fica para o raciocínio 
 Ordem de trabalho:
 1. **Scripts e CI (custo zero):** validação de JSON, ids repetidos, campos obrigatórios e formato do ajuste renal estão em `scripts/validar-dados.mjs` e `scripts/lib/dados.mjs`, corridos pelo `testes.yml` junto com `tsc --noEmit`, vitest e Playwright. Uma verificação repetitiva nova entra nesses scripts, não fica a ser feita à mão pelo Claude.
 2. **Dados da CIMA por bot:** pesquisa, escolha da FT e descarga das secções 4.x fazem-se com `scripts/reconciliar.mjs --inventario` → `scripts/enriquecer_cima.py --secoes` (ou o workflow `inventario-diario.yml`). O Claude não consulta a API ficha a ficha nem copia texto que o bot já guardou; trabalha sobre o JSON gerado. Assim o catálogo cresce para além das fichas iniciais da v1 sem gastar créditos na recolha.
-3. **Revisão de PRs:** o CodeRabbit revê primeiro (grátis). O Claude só trata os comentários dele e o que exigir juízo clínico.
+3. **Revisão de PRs:** o PR-Agent (Qodo com Gemini, `pr-agent.yml`) revê primeiro (grátis). O Claude só trata os comentários dele que se confirmem e o que exigir juízo clínico. O CodeRabbit foi retirado a 17-12-2026 (D30).
 4. **Rascunhos e pesquisa simples:** preferir outro modelo gratuito (por exemplo Gemini, ver `GEMINI.md`) ou o próprio bot; o Claude revê o resultado em vez de o escrever de raiz.
 5. **Claude:** decisões clínicas, conflitos entre fontes, arquitetura e revisão final.
 
@@ -32,10 +32,8 @@ Regras de sessão:
 - Capturas de ecrã, maquetes e verificações visuais só em decisões de design; no resto bastam os testes (Playwright/axe).
 
 Automação gratuita já ligada (D26):
-- `gemini-traducao.yml` (diário e manual): o Gemini traduz e resume as fichas `rascunho-cima` e abre PR marcado `traducao-automatica`; o Claude só revê onde o CodeRabbit ou o RG assinalarem dúvida.
-- `coderabbit-pedir-revisao.yml`: escreve `@coderabbitai review` em cada PR novo (o CodeRabbit deixou de rever sozinho repositórios com menos de 10 estrelas).
-- `pr-agent.yml`: segundo revisor grátis (PR-Agent da Qodo com Gemini) em cada PR; comandos `/review`, `/ask`, `/improve` nos comentários.
-- `gemini-coderabbit.yml`: o Gemini CLI aplica as correções não clínicas pedidas pelo CodeRabbit; as clínicas ficam para o Claude/RG.
+- `gemini-traducao.yml` (diário e manual): o Gemini traduz e resume as fichas `rascunho-cima` e abre PR marcado `traducao-automatica`; o Claude só revê onde o PR-Agent ou o RG assinalarem dúvida.
+- `pr-agent.yml`: revisor grátis (PR-Agent da Qodo com Gemini) em cada PR; comandos `/review`, `/ask`, `/improve` nos comentários.
 - `cima-alteracoes.yml` (semanal): issue com as fichas cuja FT mudou na CIMA; `ema-novidades.yml` (mensal): novidades da EMA.
 - `reconciliacao-integral.yml` (semanal, prioridade, D29): reconciliar → CIMA → associações por componentes (`rascunho-componentes`) → RCM em português da EMA (`rascunho-ema`) → triagem → relatório `docs/cobertura/cobertura.md`, num PR. DCI relevante = lista do PT menos `docs/cobertura/excluidas.json` (com motivo). Cobertura ≠ validação.
 - `gemini-interacoes.yml` (semanal): o Gemini propõe `int` a partir da secção 4.5, só com alvos do vocabulário (`interacoes-automaticas`), em PR.
