@@ -140,6 +140,7 @@ Exemplos de decisões:
 - tests/unit/v2/: testes unitários v2.
 - tests/e2e/: testes Playwright.
 - scripts/validar-dados.mjs: validação estrutural.
+- versoes.json + scripts/versoes.mjs: versão, data e autor de cada ficha publicada (correr `VERSOES_AUTOR="Nome" node scripts/versoes.mjs --atualizar` depois de alterar fichas). A v2 lê as fichas no esquema v2, convertidas no build por scripts/extrair-base.mjs (D27); os ficheiros de origem ficam em v1.
 - scripts/metricas.mjs: métricas.
 - scripts/montar-site.mjs: montagem/publicação.
 - scripts/catalogo_cima_completo.py e scripts/extrair_posologias_cima.py: pipeline CIMA.

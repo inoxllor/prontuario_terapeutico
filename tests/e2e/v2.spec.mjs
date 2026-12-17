@@ -316,6 +316,7 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Editada");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("indicações");
   await expect(page.getByTestId("historico-alteracoes")).toContainText("Criada");
+  await expect(page.getByTestId("versao-ficha")).toContainText("Cópia local");
   await page.goto("v1/");
   await page.fill("#q", "Fármaco de teste v2");
   await expect(page.locator('button.card[data-id="farmaco-de-teste-v2"]')).toBeVisible();
@@ -461,6 +462,8 @@ test("v2: barra de secções da ficha desloca até à secção sem sair da ficha
     await expect(page.locator(`#${id}`)).toBeInViewport();
     await expect(barra.getByRole("link", { name: nome, exact: true })).toHaveAttribute("aria-current", "location");
   }
+  // versão da ficha publicada (versoes.json, convertida para o esquema v2 no build)
+  await expect(page.getByTestId("versao-ficha")).toContainText(/Versão \d+ · \d\d-\d\d-\d{4} · autor: /);
   await page.getByRole("link", { name: /Consultar tabelas completas/ }).click();
   await expect(page).toHaveURL(/#\/ficha\/amoxicilina$/);
   await expect(page.getByTestId("posologia-completa")).toBeInViewport();
@@ -478,4 +481,22 @@ test("v2: no PC, a ficha abre ao lado da lista (proposta B); no telemóvel a lis
   await expect(page.getByRole("heading", { name: "Ampicilina", level: 2, exact: true })).toBeVisible();
   await expect(painel.locator('[aria-current="page"]')).toContainText("Ampicilina");
   expect(erros).toEqual([]);
+});
+
+test("v2: no telemóvel, os alvos de toque têm pelo menos 24×24 px (WCAG 2.5.8)", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "só no perfil telemóvel");
+  for (const rota of ["#/ficha/gentamicina", "#/calculadoras", "#/dados", "#/interacoes"]) {
+    const erros = await abrir(page, { rota });
+    const pequenos = await page.evaluate(() => [...document.querySelectorAll("a[href], button, input, select, textarea, summary")].filter((el) => {
+      const s = getComputedStyle(el), q = el.getBoundingClientRect();
+      if (!q.width || !q.height || s.visibility === "hidden" || el.closest(".sr-only")) return false;
+      // exceções WCAG: ligação dentro de texto corrido; caixa de verificação dentro de etiqueta grande (o alvo é a etiqueta)
+      if (el.tagName === "A" && s.display === "inline" && el.parentElement && el.parentElement.textContent.trim().length > el.textContent.trim().length + 5) return false;
+      const etiqueta = el.closest("label");
+      if (etiqueta && etiqueta.getBoundingClientRect().height >= 24) return false;
+      return q.height < 24 || q.width < 24;
+    }).map((el) => `${el.tagName} ${(el.textContent || el.getAttribute("aria-label") || "").trim().slice(0, 30)}`));
+    expect(pequenos, rota).toEqual([]);
+    expect(erros).toEqual([]);
+  }
 });

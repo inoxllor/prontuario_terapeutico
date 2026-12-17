@@ -28,7 +28,7 @@ function Cartao({ escala, titulo, children }: { escala?: Escala; titulo: string;
       {children}
       {escala && (
         <details className="mt-3 text-sm">
-          <summary className="cursor-pointer text-acc">Fórmula, limitações e referências</summary>
+          <summary className="cursor-pointer text-acc py-2">Fórmula, limitações e referências</summary>
           <p className="mt-2"><b>Versão:</b> {escala.versao}</p>
           <ul className="list-disc pl-5 mt-2 space-y-1">{escala.limitacoes.map((l) => <li key={l}>{l}</li>)}</ul>
           <ul className="mt-2 space-y-1 text-mut">{escala.referencias.map((r) => <li key={r.texto}>{r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="underline">{r.texto} ↗</a> : r.texto}</li>)}</ul>

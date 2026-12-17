@@ -1,10 +1,13 @@
 /**
  * Carregamento das fichas e da classificação.
- * As fichas vêm dos mesmos ficheiros da v1 (copiados para data/ no build), fundidas por id pela mesma ordem.
+ * As fichas vêm dos mesmos ficheiros da v1, convertidos no build para o esquema v2 (scripts/extrair-base.mjs),
+ * e são fundidas por id pela mesma ordem. Cada ficha v2 é validada e passada ao formato interno (paraV1) sem
+ * alterar texto; uma cópia local antiga ainda no formato v1 continua a ser aceite.
  * Indica sempre a origem e a data dos dados: nunca apresentar dados antigos como atuais.
  */
-import { RE_ATC, type AtcFicha, type Classificacao, type DadosAtc, type FichaV1, type FonteAtc, type InteracaoV1, type ProdutoEma } from "../types/medicamento";
+import { RE_ATC, type AtcFicha, type InfoVersao, type Classificacao, type DadosAtc, type FichaV1, type FonteAtc, type InteracaoV1, type ProdutoEma } from "../types/medicamento";
 import { slug } from "../domain/texto";
+import { paraV1, VERSAO_ESQUEMA, type Medicamento } from "../domain/esquema";
 
 export type EstadoDados = "rede" | "cache" | "incompleto";
 
@@ -56,6 +59,53 @@ export function normalizarFicha(x: unknown): FichaV1 | null {
   if (rcm && /^https:\/\//.test(rcm)) f.rcm = rcm;
   return f;
 }
+
+const dataIso = (v: unknown): v is string => typeof v === "string" && /^\d{4}-\d\d-\d\d$/.test(v);
+
+/** Versão da ficha (versoes.json via build): número inteiro ≥ 1; data e autor só se registados. */
+export function normalizarVersao(x: unknown): InfoVersao | null {
+  if (!x || typeof x !== "object") return null;
+  const o = x as Record<string, unknown>;
+  if (!Number.isInteger(o.numero) || (o.numero as number) < 1) return null;
+  const pendente = o.pendente === true;
+  return {
+    numero: o.numero as number,
+    em: !pendente && dataIso(o.em) ? o.em : null,
+    autor: !pendente && typeof o.autor === "string" && o.autor.trim() ? o.autor.trim() : null,
+    pendente,
+  };
+}
+
+const obj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
+const campoOk = (v: unknown, lista = false) =>
+  obj(v) && (v.valor === null || (lista ? Array.isArray(v.valor) && v.valor.every((x) => typeof x === "string") : typeof v.valor === "string"));
+const CAMPOS_V2 = ["marcas", "apresentacoes", "indicacoes", "reacoesAdversas", "contraindicacoes", "precaucoes", "interacoesTexto",
+  "posologiaAdulto", "insufRenal", "insufHepatica", "posologiaPediatrica", "gravidez", "aleitamento", "rcm", "referencias", "notas"] as const;
+
+/** Lê uma ficha no esquema v2 (dados externos: valida a forma antes de converter). Formato inválido → null. */
+export function lerMedicamento(x: unknown): FichaV1 | null {
+  if (!obj(x) || x.esquema !== VERSAO_ESQUEMA) return null;
+  if (typeof x.id !== "string" || typeof x.dci !== "string" || !obj(x.subgrupo)) return null;
+  if (!CAMPOS_V2.every((k) => campoOk(x[k])) || !campoOk(x.vias, true)) return null;
+  if (!Array.isArray(x.classes) || !Array.isArray(x.interacoes)) return null;
+  const interacoes = x.interacoes.filter((i) => obj(i) && Array.isArray(i.alvo) && campoOk(i.consequencia) && [1, 2, 3].includes(i.escalaV1 as number));
+  const sub = x.subgrupo;
+  const m = {
+    ...x,
+    subgrupo: { codigo: typeof sub.codigo === "string" ? sub.codigo : null, nome: typeof sub.nome === "string" ? sub.nome : null },
+    classes: x.classes.filter((c) => typeof c === "string"),
+    interacoes,
+    versao: null,
+  } as unknown as Medicamento;
+  const f = normalizarFicha(paraV1(m));
+  // a versão vem do registo publicado; fichas locais ou importadas nunca a trazem (normalizarFicha não a lê)
+  const versao = normalizarVersao(x.versao);
+  if (f && versao) f.versao = versao;
+  return f;
+}
+
+/** Ficha de um ficheiro de dados: esquema v2 (publicado) ou v1 (cópia local anterior à mudança). */
+export const lerFicha = (x: unknown): FichaV1 | null => (obj(x) && "esquema" in x ? lerMedicamento(x) : normalizarFicha(x));
 
 const txt = (v: unknown): v is string => typeof v === "string" && v.trim() !== "";
 const https = (v: unknown): v is string => txt(v) && /^https:\/\//.test(v);
@@ -110,7 +160,7 @@ export async function carregarDados(): Promise<ResultadoCarga> {
   const [pacotes, atc] = await Promise.all([Promise.all(lista.map(lerPacote)), lerAtc()]);
   const porId = new Map<string, FichaV1>();
   for (const p of pacotes) for (const x of p.fichas) {
-    const f = normalizarFicha(x);
+    const f = lerFicha(x);
     if (f) porId.set(f.id, f);
   }
   const falhas = pacotes.filter((p) => p.falha).map((p) => p.ficheiro);
