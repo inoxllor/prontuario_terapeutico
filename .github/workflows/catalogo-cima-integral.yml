@@ -1,0 +1,61 @@
+name: Catálogo integral CIMA
+
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalogo-cima-integral
+  cancel-in-progress: false
+
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependência HTTP
+        run: python -m pip install requests
+      - name: Descarregar catálogo completo CIMA
+        run: |
+          python scripts/catalogo_cima_completo.py \
+            --saida resultados/catalogo-cima \
+            --intervalo 0.12 \
+            --retries 4
+      - name: Extrair posologias das fichas técnicas (secção 4.2)
+        run: |
+          python scripts/extrair_posologias_cima.py \
+            --catalogo resultados/catalogo-cima/medicamentos.json.gz \
+            --saida resultados/base-posologias-cima.jsonl.gz \
+            --workers 5 \
+            --retries 3
+
+      - name: Guardar checkpoint mesmo se a extração falhar
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-posologias-cima-${{ github.run_id }}
+          path: resultados/base-posologias-cima.jsonl.gz.checkpoint.jsonl
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Publicar catálogo e base inicial de posologias
+        uses: actions/upload-artifact@v4
+        with:
+          name: base-medicamentos-posologias-cima-${{ github.run_id }}
+          path: |
+            resultados/catalogo-cima/
+            resultados/base-posologias-cima.jsonl.gz
+            resultados/base-posologias-cima.jsonl.gz.resumo.json
+            resultados/base-posologias-cima.jsonl.gz.checkpoint.jsonl
+          if-no-files-found: error
+          retention-days: 90
