@@ -33,9 +33,60 @@ REGRAS = [
     (r"ç", "z"), (r"nh", "ñ"), (r"lh", "ll"), (r"ómega", "omega"),
     (r"floxacina\b", "floxacino"), (r"potássic[oa]", "potásica"), (r"\bsódic[oa]", "sódica"), (r"\bcálcic[oa]", "cálcica"),
 ]
+# Nomes cuja grafia espanhola não sai das REGRAS (confirmados na CIMA a 17-12-2026, ver
+# docs/revisoes/2026-12-17-triagem-sem-cima.md). Chave: DCI PT em minúsculas, sem parênteses.
+# Falsos positivos da triagem deixados de fora de propósito: piperazina (≠ piperaquina),
+# cetazolam (≠ acetazolamida), desonida (≠ budesonida), lactobacillus casei (≠ L. gasseri),
+# di-hidroergocriptina (≠ di-hidroergocristina).
+ALIAS = {
+    "benzilpenicilina procaínica": "bencilpenicilina procaina",
+    "ácido para-aminossalicílico": "para-aminosalicilico acido",
+    "toxina botulínica a": "toxina botulinica tipo a",
+    "palonossetrom": "palonosetron",
+    "clonixina": "clonixino",
+    "aspartato de arginina": "aspartato arginina",
+    "modafinil": "modafinilo",
+    "lacidipina": "lacidipino",
+    "nitrendipina": "nitrendipino",
+    "mesilato de di-hidroergocristina": "dihidroergocristina",
+    "mesilato de di-hidroergocriptina": "dihidroergocriptina",
+    "proteínosuccinilato de ferro": "proteinsuccinilato hierro",
+    "folinato de cálcio": "folinato calcio",
+    "\"heparinóide\"": "heparinoide",
+    "eptifibatido": "eptifibatida",
+    "estreptoquinase": "estreptoquinasa",
+    "reteplase": "reteplasa",
+    "diclofenac": "diclofenaco",
+    "bicarbonato de sódio": "sodio bicarbonato",
+    "fosfato de alumínio": "aluminio fosfato",
+    "simeticone": "simeticona",
+    "orlistato": "orlistat",
+    "tolterrodina": "tolterodina",
+    "alprostadilo": "alprostadil",
+    "vardenafil": "vardenafilo",
+    "tetracosactido": "tetracosactida",
+    "cetrorrelix": "cetrorelix",
+    "deflazacorte": "deflazacort",
+    "acarbose": "acarbosa",
+    "salicilato de dietilamina": "salicilato dietilamina",
+    "salicilato de metilo": "salicilato metilo",
+    "amilase": "amilasa",
+    "glucose": "glucosa",
+    "cocarboxilase": "cocarboxilasa",
+    "pidolato de magnésio": "pidolato magnesio",
+    "cloreto de cálcio": "calcio cloruro",
+    "peróxido de hidrogénio": "peroxido de hidrogeno",
+    "piritiona zinco": "piritiona zincica",
+    "nedocromil": "nedocromilo",
+    "hipromelose": "hipromelosa",
+    "triptorrelina": "triptorelina",
+    "acetato de glatirâmero": "glatiramero",
+    "interferão gama-1b": "interferon gamma-1b",
+    "flumazenilo": "flumazenil",
+}
 # Palavras de sal/forma que a CIMA põe noutra ordem ou omite no princípio ativo.
 SAIS = re.compile(r"\b(cloridrato|bromidrato|sulfato|fosfato|acetato|citrato|maleato|mesilato|tartarato|"
-                  r"succinato|fumarato|besilato|sódic[oa]|potáss?ic[oa]|cálcic[oa]|dipotáss?ic[oa]|procaínic[oa]|"
+                  r"succinato|fumarato|besilato|sódic[oa]|potáss?ic[oa]|cálcic[oa]|dipotáss?ic[oa]|procaínic[oa]|procaína|procaina|"
                   r"di-hidratad[oa]|mono-hidratad[oa]|de|do|da)\b", re.I)
 
 
@@ -46,10 +97,14 @@ def sem_acentos(s: str) -> str:
 def para_es(dci: str) -> list[str]:
     """Candidatos de pesquisa em espanhol, do mais ao menos específico."""
     base = re.sub(r"\(.*?\)", "", dci).strip().lower()
-    es = base
+    es = ALIAS.get(base, base)
     for a, b in REGRAS:
         es = re.sub(a, b, es)
     cand = [es]
+    if re.match(r"ácido \S", es):  # a CIMA escreve «fusídico ácido»
+        cand.insert(0, re.sub(r"^ácido (.+)$", r"\1 ácido", es))
+    if re.search(r"triptano$", es):  # almotriptano → almotriptán
+        cand.insert(0, es[:-1])
     if re.match(r"ceto", es):  # cetoconazol → ketoconazol, cetotifeno → ketotifeno (mas cetirizina fica)
         cand.append("k" + es[1:])
     cand.append(base)
@@ -64,7 +119,9 @@ def componentes(dci: str) -> int:
 
 
 def get_json(session: requests.Session, url: str, params: dict) -> dict | list | None:
-    r = session.get(url, params=params, timeout=30)
+    # Sem «Accept: application/json» o docSegmentado responde às vezes em text/plain (HTML
+    # já sem tags), e o r.json() falha: as secções ficavam vazias sem aviso.
+    r = session.get(url, params=params, timeout=30, headers={"Accept": "application/json"})
     if r.status_code == 204:
         return None
     r.raise_for_status()  # um 503 sem corpo é erro, não «sem resultados»
@@ -95,7 +152,7 @@ def tem_ft(item: dict) -> str:
 
 
 # Vias esperadas por grupo do PT: evita escolher um colírio ou um creme para uma ficha sistémica.
-VIAS_GRUPO = {13: ("CUTÁNEA", "TÓPICA"), 15: ("OFTÁLMICA",), 14: ("NASAL", "ÓTICA", "BUCAL", "BUCOFARÍNGEA", "OROFARÍNGEA"),
+VIAS_GRUPO = {13: ("CUTÁNEA", "CUTÁNEO", "TÓPICA"), 15: ("OFTÁLMICA",), 14: ("NASAL", "ÓTICA", "BUCAL", "BUCOFARÍNGEA", "OROFARÍNGEA"),
               7: ("VAGINAL", "ORAL", "INTRAVESICAL")}
 SISTEMICAS = ("ORAL", "INTRAVENOSA", "INTRAMUSCULAR", "SUBCUTÁNEA", "INHALATORIA", "SUBLINGUAL",
               "PERFUSIÓN", "PARENTERAL", "RECTAL", "TRANSDÉRMICA", "BUCAL")
@@ -121,7 +178,14 @@ def vias_ok(it: dict, grupo: int | None, codigo: str = "") -> bool:
 
 
 def nucleo(termo: str) -> str:
-    return re.sub(r"\s+", " ", SAIS.sub(" ", sem_acentos(termo))).strip()
+    # z/c: a CIMA escreve «bromacepam» no VTM e «bromazepam» no princípio ativo.
+    return re.sub(r"\s+", " ", SAIS.sub(" ", sem_acentos(termo))).strip().replace("z", "c")
+
+
+def mesmo_nome(p: str, v: str) -> bool:
+    """Mesmo princípio ativo, sem depender da ordem das palavras («ácido fusídico» = «fusidico acido»)."""
+    a, b = set(p.split()), set(v.split())
+    return bool(a) and bool(b) and (a <= b or b <= a)
 
 
 def mesmos_componentes(dci: str, vtm: str) -> bool:
@@ -132,7 +196,7 @@ def mesmos_componentes(dci: str, vtm: str) -> bool:
         return False
     livres = list(tem)
     for p in pedidos:
-        m = next((v for v in livres if v == p or p.startswith(v + " ") or v.startswith(p + " ")), None)
+        m = next((v for v in livres if mesmo_nome(p, v)), None)
         if m is None:
             return False
         livres.remove(m)
