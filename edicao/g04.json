@@ -1301,5 +1301,91 @@
   "vias": "IV",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/96018001/FT_96018001.html",
   "fonte": "Ficha técnica RAPILYSIN 10 U, POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 96018001), consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "sulfato-ferroso-acido-folico",
+  "dci": "Sulfato ferroso + ácido fólico",
+  "grupo": 4,
+  "cod": "4.1.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Sulfato ferroso: Frequentes: obstipação, diarreia, distensão e dor abdominal, náuseas, alteração da cor das fezes (escurecidas); dispepsia, vómitos, gastrite; hipersensibilidade, prurido, erupção cutânea, urticária. Comprimidos mastigados, chupados ou aspirados: úlceras orais, manchas nos dentes, lesões e ulceração esofágicas, necrose/granuloma brônquico e broncostenose; raramente melanose GI e úlcera/hemorragia gástrica. | ácido fólico: Raros: sintomas GI, reações de hipersensibilidade.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Sulfato ferroso: Sobrecarga de ferro, em particular anemia normo ou hipersiderémica (talassemia, anemia refratária, anemia por insuficiência medular); hipersensibilidade ao fármaco ou excipientes. Anemias não ferropénicas (hemolíticas, sideroblásticas) e transfusões repetidas (não consta do RCM; confirmar). | ácido fólico: Hipersensibilidade; anemia perniciosa e outras anemias megaloblásticas por défice de vitamina B12 (corrige a anemia mas não as alterações neurológicas, mascarando o défice e permitindo progressão neurológica).",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Sulfato ferroso: Engolir os comprimidos inteiros com água (não mastigar nem chupar). Idosos e doentes com disfagia: risco de aspiração com necrose brônquica; ponderar formulação líquida. Eficácia avaliável só após 3 meses (Hb, VCM, ferritina, saturação da transferrina); continuar para repor reservas. Hiposideremia inflamatória geralmente não responde. Fezes escuras são inofensivas. Informar o cirurgião (melanose GI). Doses únicas diárias ou em dias alternados melhoram absorção e tolerância (hepcidina; não consta do RCM; confirmar). Vitamina C aumenta a absorção. | ácido fólico: Excluir défice de vitamina B12 antes de tratar anemia megaloblástica. Doses elevadas e contínuas podem reduzir a vitamina B12 sérica. Na prevenção de DTN usar ácido fólico isolado, nunca em multivitamínico.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Sulfato ferroso: Separar ≥2 h de: bifosfonatos, tetraciclinas, fluoroquinolonas, antiácidos (Ca, Al, Mg), penicilamina, levotiroxina, cálcio e zinco, metildopa/levodopa/carbidopa, entacapona, trientina, inibidores da integrase (bictegravir: ≥2 h antes do ferro ou com alimentos). Colestiramina: ferro 1–2 h antes ou 4–6 h depois. Não associar ferro parentérico. Vitamina C aumenta a absorção; cloranfenicol pode atrasar a resposta. Cereais integrais, chá, café, vinho tinto, lacticínios e ovos reduzem a absorção (intervalo ≥2 h). | ácido fólico: Pode reduzir os níveis de fenobarbital, fenitoína e primidona (maior metabolismo; mais convulsões): uso concomitante não recomendado. Défice de folato com zinco, antiácidos, colestiramina, colestipol, triamtereno, antimaláricos, sulfassalazina, corticoides prolongados, contracetivos orais, carbamazepina, valproato, antagonistas do folato (metotrexato, sulfonamidas, trimetoprim, pirimetamina), álcool e antituberculosos. Cloranfenicol pode antagonizar a resposta hematopoiética.",
+  "int": [
+    [
+      "levotiroxina",
+      "↓ absorção de levotiroxina (separar 4 h)",
+      2
+    ],
+    [
+      "quinolona",
+      "↓ absorção da quinolona",
+      2
+    ],
+    [
+      "tetraciclina",
+      "↓ absorção de ambos",
+      2
+    ],
+    [
+      "ibp",
+      "↓ absorção do ferro",
+      1
+    ],
+    [
+      "levodopa",
+      "↓ absorção de levodopa",
+      1
+    ],
+    [
+      "fenitoina",
+      "↓ níveis de fenitoína",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Sulfato ferroso: Pode ser usado se clinicamente necessário (dados bibliográficos >1000 gravidezes no 2.º/3.º trimestre sem malformações nem toxicidade fetal/neonatal); indicado na anemia ferropénica da gravidez. | ácido fólico: Pode ser usado com segurança na gravidez (ver posologia).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Sulfato ferroso: Passam quantidades baixas de ferro para o leite; sem efeitos previstos no lactente; pode ser usado. | ácido fólico: Excreta-se no leite materno; pode ser usado durante a amamentação.",
+  "tags": "ferro, catioes, vitamina, antianemico, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Sulfato ferroso (ficha sulfato-ferroso, validada), ácido fólico (ficha acido-folico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "acido-acetilsalicilico-dipiridamol",
+  "dci": "Ácido acetilsalicílico + dipiridamol",
+  "grupo": 4,
+  "cod": "4.3.1.4",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Ácido acetilsalicílico: Dispepsia, hemorragia GI, broncoespasmo.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Ácido acetilsalicílico: Hipersensibilidade ao AAS, a outros salicilatos/AINE ou à tartrazina; asma e pólipos nasais induzidos ou agravados por AAS; úlcera gastroduodenal ativa, crónica ou recorrente e antecedentes de hemorragia ou perfuração GI por AAS/AINE; hemorragia ativa; hemofilia, hipoprotrombinemia e outras coagulopatias; insuficiência renal, hepática ou cardíaca grave; metotrexato ≥15 mg/semana; <16 anos com febre, gripe ou varicela (síndrome de Reye); dose >100 mg/dia no 3.º trimestre.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Ácido acetilsalicílico: Considerar IBP se risco GI elevado. O efeito antiagregante persiste vários dias: suspender cerca de 1 semana antes de cirurgia ou extração dentária, salvo decisão em contrário. Ibuprofeno e naproxeno podem atenuar o efeito antiagregante. Risco de broncoespasmo; défice de G6PD (hemólise); gota (reduz a excreção de ácido úrico).",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.5.",
+  "int": [
+    [
+      "anticoagulante, antiagregante, aine, isrs",
+      "↑ risco hemorrágico",
+      2
+    ],
+    [
+      "metotrexato",
+      "↑ toxicidade do metotrexato",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Ácido acetilsalicílico: Dose ≤100 mg/dia: apenas sob vigilância obstétrica estrita (p. ex., prevenção de pré-eclâmpsia; não consta do RCM; confirmar). Evitar no 1.º e 2.º trimestres salvo estrita necessidade. Dose >100 mg/dia: contraindicada no 3.º trimestre (toxicidade cardiopulmonar e renal fetal, prolongamento da hemorragia, atraso do parto).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Ácido acetilsalicílico: Passa para o leite em pequenas quantidades; uso ocasional não requer interrupção; uso regular ou em doses altas: interromper a amamentação.",
+  "tags": "aas, antiagregante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Ácido acetilsalicílico (ficha acido-acetilsalicilico, validada), dipiridamol (ficha dipiridamol, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]

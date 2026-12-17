@@ -991,5 +991,43 @@
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/82923/FT_82923.html",
   "fonte": "Ficha técnica SARILEN 10 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (AEMPS/CIMA, Espanha, nreg 82923), de 14-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "dutasterida-tansulosina",
+  "dci": "Dutasterida + tansulosina",
+  "grupo": 7,
+  "cod": "7.4.2.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Dutasterida: Disfunção erétil, diminuição da libido, perturbações da ejaculação, ginecomastia; depressão. | tansulosina: Tonturas (frequente); cefaleia, palpitações, hipotensão ortostática, rinite, obstipação, diarreia, náuseas, vómitos, exantema, prurido, urticária, astenia; síncope, angioedema; priapismo, síndrome de Stevens-Johnson, alterações da ejaculação (ejaculação retrógrada, insuficiência ejaculatória); síndrome da íris flácida intraoperatória (IFIS); pós-comercialização: visão turva, epistaxe, boca seca, eritema multiforme, dermatite esfoliativa, fibrilhação auricular.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Dutasterida: Mulheres, crianças e adolescentes; hipersensibilidade à dutasterida, a outros inibidores da 5-alfa-redutase, a soja, a amendoim ou a excipientes; IH grave. | tansulosina: Hipersensibilidade à tansulosina (incluindo angioedema induzido por fármacos) ou a algum excipiente; história de hipotensão ortostática; IH grave.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Dutasterida: Reduz PSA ~50% após 6 meses. Não doar sangue até 6 meses após última dose. Mulheres não devem manipular cápsulas danificadas. | tansulosina: Informar oftalmologista antes de cirurgia de cataratas. Iniciar com precaução em doentes sob anti-hipertensores.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Dutasterida: Inibidores potentes do CYP3A4 (↑ níveis). | tansulosina: Inibidores potentes do CYP3A4 (cetoconazol: AUC ×2,8): não associar em metabolizadores lentos do CYP2D6; precaução com inibidores potentes e moderados do CYP3A4. Outros bloqueadores alfa-1: efeitos hipotensores. Cimetidina aumenta os níveis; furosemida diminui-os (sem ajuste). Diclofenac e varfarina podem aumentar a eliminação.",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "↑ níveis",
+      1
+    ],
+    [
+      "inibidor-pde5",
+      "hipotensão",
+      2
+    ],
+    [
+      "bloqueador-alfa",
+      "hipotensão (não associar)",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Dutasterida: Contraindicada em mulheres (inibe o desenvolvimento dos genitais externos de fetos masculinos). Se a parceira estiver ou puder estar grávida, usar preservativo para evitar a exposição ao sémen. | tansulosina: Não indicado em mulheres (uso exclusivo em homens).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Dutasterida: Desconhece-se se é excretada no leite materno; contraindicada em mulheres.",
+  "tags": "inibidor-5-alfa-redutase, bloqueador-alfa, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Dutasterida (ficha dutasterida, validada), tansulosina (ficha tansulosina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]

@@ -1297,5 +1297,28 @@
   "vias": "IV",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57806/FT_57806.html",
   "fonte": "Ficha técnica ANEXATE 0,5 mg/5 ml SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 57806), de 04-02-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "degarrelix",
+  "dci": "Degarrelix",
+  "grupo": 16,
+  "cod": "16.2.2.5",
+  "marcas": "Firmagon (AIM centralizada da UE; confirmar comercialização em Portugal no Infomed).",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-ema",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/firmagon-epar-product-information_pt.pdf",
+  "fonte": "RCM Firmagon (EMA, AIM centralizada, versão portuguesa), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
 }
 ]

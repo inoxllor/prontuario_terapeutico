@@ -3682,5 +3682,628 @@
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54553/FT_54553.html",
   "fonte": "Ficha técnica DOXIUM FUERTE 500 mg CAPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 54553), de 11-02-2019, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "hidroclorotiazida-espironolactona",
+  "dci": "Hidroclorotiazida + espironolactona",
+  "grupo": 3,
+  "cod": "3.4.1.6",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Hidroclorotiazida: Hipocaliemia, hiponatremia, hiperuricemia, hiperglicemia, dislipidemia; fotossensibilidade; risco aumentado de cancro cutâneo não melanoma com uso prolongado; miopia aguda/glaucoma de ângulo fechado (raro). | espironolactona: Hipercaliemia, ginecomastia, mastodinia.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Hidroclorotiazida: Anúria; IR grave; IH grave; hipocaliemia refratária, hipercalcemia; gota sintomática; hipersensibilidade às sulfonamidas. | espironolactona: Hipersensibilidade; insuficiência renal aguda, função renal notoriamente alterada ou anúria; insuficiência renal moderada a grave (ver nota em IR); hipercaliemia; doença de Addison; uso concomitante de eplerenona.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Hidroclorotiazida: Proteção solar e vigilância da pele. Vigiar ionograma. Diabetes. | espironolactona: Potássio e creatinina à 1.ª semana, ao 1.º mês e depois periodicamente (não consta do RCM; confirmar). Hipercaliemia grave com poupadores de K, IECA, ARA, heparinas, suplementos de K, substitutos do sal; AINE e betabloqueantes também facilitam. Doença hepática grave: pode precipitar coma hepático; diabéticos; acidose metabólica hiperclorémica; vigiar Na e K.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Hidroclorotiazida: Lítio, AINE, digoxina, fármacos que prolongam o QT, corticosteroides (hipocaliemia aditiva).",
+  "int": [
+    [
+      "litio",
+      "↑ níveis de lítio",
+      3
+    ],
+    [
+      "aine",
+      "↓ efeito anti-hipertensor, risco de lesão renal",
+      2
+    ],
+    [
+      "digoxina",
+      "hipocaliemia ↑ toxicidade digitálica",
+      2
+    ],
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ],
+    [
+      "ieca, ara, potassio, trimetoprim",
+      "hipercaliemia",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Hidroclorotiazida: Evitar: pode causar hipoperfusão placentar, icterícia ou trombocitopenia neonatais; não usar na HTA da grávida. | espironolactona: Dados limitados; toxicidade reprodutiva em animais (efeito antiandrogénico); os diuréticos podem reduzir a perfusão placentar. Não utilizar salvo se o benefício potencial justificar o risco.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Hidroclorotiazida: Excreta-se no leite e pode inibir a lactação; evitar. | espironolactona: A canrenona excreta-se no leite; não utilizar durante a amamentação (decidir interromper a amamentação ou o tratamento).",
+  "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor, k-poupador, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Hidroclorotiazida (ficha hidroclorotiazida, validada), espironolactona (ficha espironolactona, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "enalapril-lercanidipina",
+  "dci": "Enalapril + lercanidipina",
+  "grupo": 3,
+  "cod": "3.4.2.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Tosse seca, tonturas, hipotensão, hipercaliemia, agravamento da função renal; angioedema; cefaleia. | lercanidipina: Cefaleia, rubor, edema periférico (menos que amlodipina), taquicardia, palpitações.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Hipersensibilidade ao enalapril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose). | lercanidipina: Hipersensibilidade; obstrução da via de saída do ventrículo esquerdo; IC congestiva não tratada; angina instável ou EAM no último mês; IH grave; IR grave (TFG <30 mL/min), incluindo diálise; inibidores potentes do CYP3A4, ciclosporina e sumo de toranja.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Estenose bilateral da artéria renal; hipovolemia; vigiar creatinina e potássio. Estenose aórtica grave. | lercanidipina: Tomar de preferência de manhã, ≥15 min antes da refeição, sem sumo de toranja; evitar álcool. Precaução na doença do nó sinusal sem pacemaker, disfunção VE e doença coronária isquémica (angina pode agravar-se); diálise peritoneal: possível turvação do efluente (triglicéridos), sem confundir com peritonite; indutores do CYP3A4 reduzem o efeito.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Hipercaliemia com poupadores de K⁺, suplementos, trimetoprim; AINE; lítio. | lercanidipina: Inibidores potentes do CYP3A4 e ciclosporina (contraindicados); indutores reduzem efeito.",
+  "int": [
+    [
+      "k-poupador",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "potassio",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "lesão renal aguda, ↓ efeito anti-hipertensor",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "sacubitril-valsartan",
+      "angioedema (contraindicado; intervalo 36 h)",
+      3
+    ],
+    [
+      "ara",
+      "duplo bloqueio SRAA",
+      2
+    ],
+    [
+      "cyp3a4-forte",
+      "↑ níveis (contraindicado)",
+      3
+    ],
+    [
+      "ciclosporina",
+      "↑ níveis de ambos (contraindicado)",
+      3
+    ],
+    [
+      "inibidor-cyp3a4",
+      "↑ níveis de lercanidipina",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (salvo se o tratamento for essencial). | lercanidipina: Não recomendada.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Concentrações muito baixas no leite; não recomendado em lactentes prematuros nem nas primeiras semanas pós-parto (risco hipotético CV e renal); em lactentes mais velhos pode considerar-se se necessário para a mãe, com vigilância do lactente. | lercanidipina: Desconhece-se se é excretada no leite; não pode excluir-se risco para o lactente: não deve ser utilizada durante a amamentação.",
+  "tags": "ieca, anti-hipertensor, hipercaliemiante, antagonista-calcio, di-hidropiridina, substrato-cyp3a4, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Enalapril (ficha enalapril, validada), lercanidipina (ficha lercanidipina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "perindopril-amlodipina",
+  "dci": "Perindopril + amlodipina",
+  "grupo": 3,
+  "cod": "3.4.2.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Tosse, tonturas, cefaleia, hipotensão, hipercaliemia, agravamento da função renal; angioedema. | amlodipina: Edema (muito frequente); sonolência, tonturas, cefaleia, palpitações, rubor, dor abdominal, náuseas, tumefação dos tornozelos, fadiga e astenia, cãibras; raramente hiperplasia gengival e angioedema.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Hipersensibilidade ao perindopril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose; não consta da FT consultada). | amlodipina: Hipersensibilidade às di-hidropiridinas ou ao amlodipino; hipotensão grave; choque (incluindo cardiogénico); obstrução da via de saída do ventrículo esquerdo (ex.: estenose aórtica grave); insuficiência cardíaca hemodinamicamente instável após EAM.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Atenção às duas formas de sal (doses não equivalentes em mg: 5 mg arginina ≈ 4 mg terc-butilamina). | amlodipina: Precaução na IC (maior incidência de edema pulmonar na IC grave NYHA III–IV). IH: iniciar com a dose mais baixa e titular lentamente. Idosos: aumentar a dose com precaução. Segurança e eficácia não estabelecidas na crise hipertensiva. Evitar toranja e sumo de toranja.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Hipercaliemia com poupadores de K⁺; AINE; lítio. | amlodipina: Inibidores fortes ou moderados do CYP3A4 (inibidores da protease, azóis, macrólidos, verapamilo, diltiazem): ↑ exposição e risco de hipotensão. Indutores do CYP3A4 (rifampicina, hipericão): vigiar a PA. Toranja: não recomendada. Dantroleno IV: evitar. Sinvastatina: máximo 20 mg/dia. Tacrolímus, ciclosporina e inibidores mTOR: ↑ níveis (monitorizar).",
+  "int": [
+    [
+      "k-poupador",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "potassio",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "lesão renal aguda",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "sacubitril-valsartan",
+      "angioedema (contraindicado)",
+      3
+    ],
+    [
+      "cyp3a4-forte",
+      "↑ amlodipina: hipotensão e edema",
+      1
+    ],
+    [
+      "sinvastatina",
+      "limitar sinvastatina a 20 mg/dia",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º. | amlodipina: Segurança na gravidez não estabelecida; usar apenas se não existir alternativa segura e a doença implicar maior risco para a mãe e o feto.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros. | amlodipina: Excretado no leite materno (≈3–7% da dose materna, máximo 15%); decidir entre continuar/interromper a amamentação ou o tratamento.",
+  "tags": "ieca, anti-hipertensor, hipercaliemiante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Perindopril (ficha perindopril, validada), amlodipina (ficha amlodipina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "amlodipina-valsartan",
+  "dci": "Amlodipina + valsartan",
+  "grupo": 3,
+  "cod": "3.4.2.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Edema (muito frequente); sonolência, tonturas, cefaleia, palpitações, rubor, dor abdominal, náuseas, tumefação dos tornozelos, fadiga e astenia, cãibras; raramente hiperplasia gengival e angioedema. | valsartan: Tonturas, hipotensão, hipercaliemia, agravamento da função renal.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Hipersensibilidade às di-hidropiridinas ou ao amlodipino; hipotensão grave; choque (incluindo cardiogénico); obstrução da via de saída do ventrículo esquerdo (ex.: estenose aórtica grave); insuficiência cardíaca hemodinamicamente instável após EAM. | valsartan: Hipersensibilidade; IH grave, cirrose biliar e colestase; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Precaução na IC (maior incidência de edema pulmonar na IC grave NYHA III–IV). IH: iniciar com a dose mais baixa e titular lentamente. Idosos: aumentar a dose com precaução. Segurança e eficácia não estabelecidas na crise hipertensiva. Evitar toranja e sumo de toranja. | valsartan: Como os outros ARA.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Inibidores fortes ou moderados do CYP3A4 (inibidores da protease, azóis, macrólidos, verapamilo, diltiazem): ↑ exposição e risco de hipotensão. Indutores do CYP3A4 (rifampicina, hipericão): vigiar a PA. Toranja: não recomendada. Dantroleno IV: evitar. Sinvastatina: máximo 20 mg/dia. Tacrolímus, ciclosporina e inibidores mTOR: ↑ níveis (monitorizar). | valsartan: Poupadores de K⁺; AINE; lítio.",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "↑ amlodipina: hipotensão e edema",
+      1
+    ],
+    [
+      "sinvastatina",
+      "limitar sinvastatina a 20 mg/dia",
+      2
+    ],
+    [
+      "k-poupador",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "potassio",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "lesão renal aguda",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "ieca",
+      "duplo bloqueio SRAA",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Segurança na gravidez não estabelecida; usar apenas se não existir alternativa segura e a doença implicar maior risco para a mãe e o feto. | valsartan: Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Excretado no leite materno (≈3–7% da dose materna, máximo 15%); decidir entre continuar/interromper a amamentação ou o tratamento. | valsartan: Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
+  "tags": "ara, anti-hipertensor, hipercaliemiante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Amlodipina (ficha amlodipina, validada), valsartan (ficha valsartan, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "amlodipina-valsartan-g3",
+  "dci": "Amlodipina + valsartan",
+  "grupo": 3,
+  "cod": "3.4.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Edema (muito frequente); sonolência, tonturas, cefaleia, palpitações, rubor, dor abdominal, náuseas, tumefação dos tornozelos, fadiga e astenia, cãibras; raramente hiperplasia gengival e angioedema. | valsartan: Tonturas, hipotensão, hipercaliemia, agravamento da função renal.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Hipersensibilidade às di-hidropiridinas ou ao amlodipino; hipotensão grave; choque (incluindo cardiogénico); obstrução da via de saída do ventrículo esquerdo (ex.: estenose aórtica grave); insuficiência cardíaca hemodinamicamente instável após EAM. | valsartan: Hipersensibilidade; IH grave, cirrose biliar e colestase; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Precaução na IC (maior incidência de edema pulmonar na IC grave NYHA III–IV). IH: iniciar com a dose mais baixa e titular lentamente. Idosos: aumentar a dose com precaução. Segurança e eficácia não estabelecidas na crise hipertensiva. Evitar toranja e sumo de toranja. | valsartan: Como os outros ARA.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Inibidores fortes ou moderados do CYP3A4 (inibidores da protease, azóis, macrólidos, verapamilo, diltiazem): ↑ exposição e risco de hipotensão. Indutores do CYP3A4 (rifampicina, hipericão): vigiar a PA. Toranja: não recomendada. Dantroleno IV: evitar. Sinvastatina: máximo 20 mg/dia. Tacrolímus, ciclosporina e inibidores mTOR: ↑ níveis (monitorizar). | valsartan: Poupadores de K⁺; AINE; lítio.",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "↑ amlodipina: hipotensão e edema",
+      1
+    ],
+    [
+      "sinvastatina",
+      "limitar sinvastatina a 20 mg/dia",
+      2
+    ],
+    [
+      "k-poupador",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "potassio",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "lesão renal aguda",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "ieca",
+      "duplo bloqueio SRAA",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Segurança na gravidez não estabelecida; usar apenas se não existir alternativa segura e a doença implicar maior risco para a mãe e o feto. | valsartan: Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Amlodipina: Excretado no leite materno (≈3–7% da dose materna, máximo 15%); decidir entre continuar/interromper a amamentação ou o tratamento. | valsartan: Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros.",
+  "tags": "ara, anti-hipertensor, hipercaliemiante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Amlodipina (ficha amlodipina, validada), valsartan (ficha valsartan, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "enalapril-lercanidipina-g3",
+  "dci": "Enalapril + lercanidipina",
+  "grupo": 3,
+  "cod": "3.4.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Tosse seca, tonturas, hipotensão, hipercaliemia, agravamento da função renal; angioedema; cefaleia. | lercanidipina: Cefaleia, rubor, edema periférico (menos que amlodipina), taquicardia, palpitações.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Hipersensibilidade ao enalapril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose). | lercanidipina: Hipersensibilidade; obstrução da via de saída do ventrículo esquerdo; IC congestiva não tratada; angina instável ou EAM no último mês; IH grave; IR grave (TFG <30 mL/min), incluindo diálise; inibidores potentes do CYP3A4, ciclosporina e sumo de toranja.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Estenose bilateral da artéria renal; hipovolemia; vigiar creatinina e potássio. Estenose aórtica grave. | lercanidipina: Tomar de preferência de manhã, ≥15 min antes da refeição, sem sumo de toranja; evitar álcool. Precaução na doença do nó sinusal sem pacemaker, disfunção VE e doença coronária isquémica (angina pode agravar-se); diálise peritoneal: possível turvação do efluente (triglicéridos), sem confundir com peritonite; indutores do CYP3A4 reduzem o efeito.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Hipercaliemia com poupadores de K⁺, suplementos, trimetoprim; AINE; lítio. | lercanidipina: Inibidores potentes do CYP3A4 e ciclosporina (contraindicados); indutores reduzem efeito.",
+  "int": [
+    [
+      "k-poupador",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "potassio",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "lesão renal aguda, ↓ efeito anti-hipertensor",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "sacubitril-valsartan",
+      "angioedema (contraindicado; intervalo 36 h)",
+      3
+    ],
+    [
+      "ara",
+      "duplo bloqueio SRAA",
+      2
+    ],
+    [
+      "cyp3a4-forte",
+      "↑ níveis (contraindicado)",
+      3
+    ],
+    [
+      "ciclosporina",
+      "↑ níveis de ambos (contraindicado)",
+      3
+    ],
+    [
+      "inibidor-cyp3a4",
+      "↑ níveis de lercanidipina",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º (salvo se o tratamento for essencial). | lercanidipina: Não recomendada.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Enalapril: Concentrações muito baixas no leite; não recomendado em lactentes prematuros nem nas primeiras semanas pós-parto (risco hipotético CV e renal); em lactentes mais velhos pode considerar-se se necessário para a mãe, com vigilância do lactente. | lercanidipina: Desconhece-se se é excretada no leite; não pode excluir-se risco para o lactente: não deve ser utilizada durante a amamentação.",
+  "tags": "ieca, anti-hipertensor, hipercaliemiante, antagonista-calcio, di-hidropiridina, substrato-cyp3a4, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Enalapril (ficha enalapril, validada), lercanidipina (ficha lercanidipina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "felodipina-ramipril",
+  "dci": "Felodipina + ramipril",
+  "grupo": 3,
+  "cod": "3.4.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Felodipina: Edema periférico, cefaleia, rubor, palpitações, tonturas; hiperplasia gengival. | ramipril: Tosse seca, hipotensão, hipercaliemia, agravamento da função renal, angioedema.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Felodipina: Hipersensibilidade; gravidez; IC não compensada; enfarte agudo do miocárdio; angina instável; obstrução valvular hemodinamicamente significativa; obstrução dinâmica do fluxo cardíaco; choque cardiogénico (não consta do RCM consultado; confirmar). | ramipril: Hipersensibilidade ao ramipril ou a outros IECA; antecedentes de angioedema (hereditário, idiopático ou por IECA/ARA); sacubitril/valsartan (não iniciar antes de 36 h após a última toma); tratamentos extracorpóreos com contacto do sangue com superfícies de carga negativa; estenose bilateral significativa da artéria renal (ou rim único funcionante); 2.º e 3.º trimestres da gravidez; hipotensão ou instabilidade hemodinâmica; aliscireno em doentes com diabetes ou TFG <60 mL/min/1,73 m².",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Felodipina: Sumo de toranja aumenta muito a biodisponibilidade. | ramipril: Creatinina e potássio antes e 1–2 semanas após início ou aumento.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Felodipina: Inibidores do CYP3A4 (itraconazol, claritromicina, toranja) e indutores.",
+  "int": [
+    [
+      "inibidor-cyp3a4",
+      "↑ níveis, hipotensão",
+      2
+    ],
+    [
+      "indutor-forte",
+      "↓ eficácia",
+      2
+    ],
+    [
+      "k-poupador, potassio, trimetoprim",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "↓ efeito anti-hipertensor e risco de lesão renal aguda",
+      2
+    ],
+    [
+      "litio",
+      "↑ litemia",
+      2
+    ],
+    [
+      "ara, aliscireno",
+      "duplo bloqueio do SRAA: evitar",
+      3
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Felodipina: Contraindicada. | ramipril: 1.º trimestre: não recomendado; 2.º e 3.º trimestres: contraindicado (fetotoxicidade e toxicidade neonatal). Se for detetada gravidez, suspender de imediato e iniciar alternativa.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Felodipina: Felodipina detetada no leite materno; dados insuficientes: tratamento não recomendado durante a amamentação. | ramipril: Informação insuficiente; amamentação não recomendada (preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros).",
+  "tags": "antagonista-calcio, di-hidropiridina, anti-hipertensor, substrato-cyp3a4, ieca, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Felodipina (ficha felodipina, validada), ramipril (ficha ramipril, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "perindopril-amlodipina-g3",
+  "dci": "Perindopril + amlodipina",
+  "grupo": 3,
+  "cod": "3.4.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Tosse, tonturas, cefaleia, hipotensão, hipercaliemia, agravamento da função renal; angioedema. | amlodipina: Edema (muito frequente); sonolência, tonturas, cefaleia, palpitações, rubor, dor abdominal, náuseas, tumefação dos tornozelos, fadiga e astenia, cãibras; raramente hiperplasia gengival e angioedema.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Hipersensibilidade ao perindopril ou a outro IECA; antecedentes de angioedema associado a IECA; angioedema hereditário ou idiopático; 2.º e 3.º trimestres da gravidez; aliscireno em diabéticos ou TFG <60; sacubitril/valsartan (não iniciar antes de 36 h após a última dose; não consta da FT consultada). | amlodipina: Hipersensibilidade às di-hidropiridinas ou ao amlodipino; hipotensão grave; choque (incluindo cardiogénico); obstrução da via de saída do ventrículo esquerdo (ex.: estenose aórtica grave); insuficiência cardíaca hemodinamicamente instável após EAM.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Atenção às duas formas de sal (doses não equivalentes em mg: 5 mg arginina ≈ 4 mg terc-butilamina). | amlodipina: Precaução na IC (maior incidência de edema pulmonar na IC grave NYHA III–IV). IH: iniciar com a dose mais baixa e titular lentamente. Idosos: aumentar a dose com precaução. Segurança e eficácia não estabelecidas na crise hipertensiva. Evitar toranja e sumo de toranja.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Hipercaliemia com poupadores de K⁺; AINE; lítio. | amlodipina: Inibidores fortes ou moderados do CYP3A4 (inibidores da protease, azóis, macrólidos, verapamilo, diltiazem): ↑ exposição e risco de hipotensão. Indutores do CYP3A4 (rifampicina, hipericão): vigiar a PA. Toranja: não recomendada. Dantroleno IV: evitar. Sinvastatina: máximo 20 mg/dia. Tacrolímus, ciclosporina e inibidores mTOR: ↑ níveis (monitorizar).",
+  "int": [
+    [
+      "k-poupador",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "potassio",
+      "hipercaliemia",
+      2
+    ],
+    [
+      "aine",
+      "lesão renal aguda",
+      2
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      2
+    ],
+    [
+      "sacubitril-valsartan",
+      "angioedema (contraindicado)",
+      3
+    ],
+    [
+      "cyp3a4-forte",
+      "↑ amlodipina: hipotensão e edema",
+      1
+    ],
+    [
+      "sinvastatina",
+      "limitar sinvastatina a 20 mg/dia",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º. | amlodipina: Segurança na gravidez não estabelecida; usar apenas se não existir alternativa segura e a doença implicar maior risco para a mãe e o feto.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Perindopril: Sem informação sobre o uso durante a amamentação: não recomendado; preferir alternativas com melhor perfil de segurança, sobretudo em recém-nascidos e prematuros. | amlodipina: Excretado no leite materno (≈3–7% da dose materna, máximo 15%); decidir entre continuar/interromper a amamentação ou o tratamento.",
+  "tags": "ieca, anti-hipertensor, hipercaliemiante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Perindopril (ficha perindopril, validada), amlodipina (ficha amlodipina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "atenolol-clorotalidona",
+  "dci": "Atenolol + clorotalidona",
+  "grupo": 3,
+  "cod": "3.4.4.2.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Atenolol: Bradicardia, extremidades frias, fadiga, perturbações do sono; broncospasmo em suscetíveis; disfunção erétil. | clorotalidona: Hipocaliemia, hiponatremia, hipomagnesiemia, hiperuricemia e gota, hiperglicemia; tonturas, disfunção erétil; fotossensibilidade.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Atenolol: Hipersensibilidade; bradicardia; choque cardiogénico; hipotensão; acidose metabólica; perturbações graves da circulação arterial periférica; bloqueio AV de 2.º ou 3.º grau; síndrome do nó sinusal (seno enfermo); feocromocitoma não tratado; insuficiência cardíaca não controlada. | clorotalidona: Hipersensibilidade (incluindo sulfonamidas); anúria; IR grave (ClCr <30 mL/min); IH grave; hipocaliemia refratária ou perdas importantes de K; hiponatremia; hipercalcemia; hiperuricemia sintomática (gota, litíase úrica); hipertensão na gravidez; doença de Addison.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Atenolol: Asma/DPOC: preferir outros (cardiosseletividade relativa). Diabetes: mascara hipoglicemia. Não suspender abruptamente. Excreção renal. | clorotalidona: Semivida longa (efeito >48 h). Vigiar ionograma e função renal.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Atenolol: Verapamilo/diltiazem: bradicardia, bloqueio. Clonidina: rebound hipertensivo na suspensão. Antiarrítmicos. | clorotalidona: Idênticas às das tiazidas: lítio, AINE, digoxina, fármacos que prolongam o QT.",
+  "int": [
+    [
+      "verapamilo",
+      "bradicardia, bloqueio AV",
+      3
+    ],
+    [
+      "diltiazem",
+      "bradicardia, bloqueio AV",
+      2
+    ],
+    [
+      "clonidina",
+      "rebound hipertensivo ao suspender clonidina",
+      2
+    ],
+    [
+      "antidiabetico-hipo",
+      "mascara sinais de hipoglicemia",
+      1
+    ],
+    [
+      "litio",
+      "↑ níveis de lítio",
+      3
+    ],
+    [
+      "aine",
+      "↓ efeito diurético e anti-hipertensor",
+      2
+    ],
+    [
+      "digoxina",
+      "hipocaliemia ↑ toxicidade digitálica",
+      2
+    ],
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Atenolol: Atravessa a placenta; sem estudos no 1.º trimestre (dano fetal não excluível); associado a restrição do crescimento fetal em HTA leve a moderada; usar só se o benefício justificar o risco, sobretudo no 1.º e 2.º trimestres. Preferir labetalol (não consta do RCM; confirmar). | clorotalidona: Contraindicada na hipertensão da gravidez; evitar durante a gravidez (hipoperfusão placentar, alterações eletrolíticas e trombocitopenia neonatal).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Atenolol: Excretado no leite materno; risco de hipoglicemia e bradicardia no lactente: precaução. | clorotalidona: Excreta-se no leite em baixas quantidades; as tiazidas podem suprimir a lactação; evitar; interromper a amamentação durante o tratamento.",
+  "tags": "betabloqueante, bradicardizante, anti-hipertensor, diuretico, diuretico-tiazida, diuretico-hipocaliemiante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Atenolol (ficha atenolol, validada), clorotalidona (ficha clorotalidona, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "sinvastatina-ezetimiba",
+  "dci": "Sinvastatina + ezetimiba",
+  "grupo": 3,
+  "cod": "3.7",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Sinvastatina: Mialgias, miopatia, raramente rabdomiólise (dose-dependente: incidência de miopatia ~0,03%, 0,08% e 0,61% com 20, 40 e 80 mg/dia); elevação das transaminases; sintomas GI; aumento ligeiro do risco de diabetes. | ezetimiba: Dor abdominal, diarreia, flatulência, fadiga; elevação de transaminases (com estatina); mialgias.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Sinvastatina: Hipersensibilidade à sinvastatina ou aos excipientes; doença hepática ativa ou elevações persistentes e inexplicadas das transaminases; gravidez e aleitamento; inibidores potentes do CYP3A4 (itraconazol, cetoconazol, posaconazol, voriconazol, inibidores da protease do VIH, boceprevir, telaprevir, eritromicina, claritromicina, telitromicina, nefazodona, cobicistat); gemfibrozil, ciclosporina, danazol; na HF homozigótica, lomitapida com sinvastatina >40 mg. | ezetimiba: Hipersensibilidade à ezetimiba ou aos excipientes; em associação com estatina: doença hepática ativa ou elevações persistentes e inexplicadas das transaminases, gravidez e aleitamento (consultar o RCM da estatina).",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Sinvastatina: Fortemente dependente do CYP3A4. Vigiar CK se sintomas musculares. Toranja. | ezetimiba: IH moderada/grave: não recomendada.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Sinvastatina: Inibidores potentes do CYP3A4, gemfibrozil, ciclosporina, danazol (contraindicados); lomitapida (máx. 40 mg/dia); fibratos exceto gemfibrozil, incluindo fenofibrato (máx. 10 mg/dia); amiodarona, amlodipina, verapamilo, diltiazem, elbasvir/grazoprevir (máx. 20 mg/dia); ranolazina (máx. 20 mg/dia, RCM Ranexa); ácido fusídico. | ezetimiba: Ciclosporina (↑ níveis de ambos); fibratos (litíase); colestiramina (separar tomas: ezetimiba ≥2 h antes ou ≥4 h depois).",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "rabdomiólise (contraindicado)",
+      3
+    ],
+    [
+      "gemfibrozil",
+      "rabdomiólise (contraindicado)",
+      3
+    ],
+    [
+      "ciclosporina",
+      "rabdomiólise (contraindicado)",
+      3
+    ],
+    [
+      "amiodarona",
+      "↑ miopatia; máx. 20 mg",
+      2
+    ],
+    [
+      "amlodipina",
+      "↑ níveis; máx. 20 mg",
+      2
+    ],
+    [
+      "verapamilo",
+      "↑ miopatia; máx. 10 mg",
+      2
+    ],
+    [
+      "diltiazem",
+      "↑ miopatia; máx. 10 mg",
+      2
+    ],
+    [
+      "acido-fusidico",
+      "rabdomiólise (suspender estatina)",
+      3
+    ],
+    [
+      "colestiramina",
+      "↓ absorção da ezetimiba",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Sinvastatina: Contraindicada; suspender durante aleitamento. | ezetimiba: Só usar na gravidez se claramente necessária (sem dados clínicos); contraindicada em associação com estatina.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Sinvastatina: Contraindicada durante o aleitamento (RCM 4.3). | ezetimiba: Excretada no leite em ratos; não utilizar durante a amamentação.",
+  "tags": "estatina, substrato-cyp3a4, hipolipemiante, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Sinvastatina (ficha sinvastatina, validada), ezetimiba (ficha ezetimiba, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "aliscireno",
+  "dci": "Aliscireno",
+  "grupo": 3,
+  "cod": "3.4.2",
+  "marcas": "Rasilez (AIM centralizada da UE; confirmar comercialização em Portugal no Infomed).",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-ema",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/rasilez-epar-product-information_pt.pdf",
+  "fonte": "RCM Rasilez (EMA, AIM centralizada, versão portuguesa), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
 }
 ]

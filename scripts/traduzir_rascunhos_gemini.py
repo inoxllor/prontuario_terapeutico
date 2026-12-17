@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Traduz e resume, com o Gemini, o texto espanhol das FT para as fichas-rascunho.
 
-Só toca em fichas com a etiqueta `rascunho-cima`, sem `validada`, cujo campo
-`pos` ainda é o texto-padrão («Rascunho: consultar a FT…»). O texto de origem
-vem do ficheiro gerado por scripts/gerar_rascunhos_cima.py (--secoes).
+Só toca em fichas com a etiqueta `rascunho-cima` ou `rascunho-ema`, sem `validada`,
+cujo campo `pos` ainda é o texto-padrão («Rascunho: consultar a FT/o RCM…»). O texto
+de origem vem dos ficheiros gerados por scripts/gerar_rascunhos_cima.py (FT espanhola)
+ou scripts/ema/rcm_pt.py (RCM da EMA em português; aí só resume).
 
 O resultado é tradução automática: a etiqueta passa a `traducao-automatica`
 e a `fonte` diz que o texto não foi revisto. Nunca preenche `validada`,
@@ -39,8 +40,8 @@ CAMPOS = {
     "al": ("4.6", "Amamentação."),
 }
 PROMPT = """És um farmacêutico a preparar uma ficha de prontuário em português de Portugal (pt-PT, acordo ortográfico de 1990).
-Abaixo estão secções da ficha técnica espanhola (AEMPS/CIMA) de {nome}.
-Para cada campo do JSON pedido, traduz e resume fielmente o que a secção indicada diz. Regras:
+Abaixo estão secções {origem} de {nome}.
+Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. Regras:
 - Usa só informação presente no texto. Não acrescentes doses, indicações, interações ou dados que lá não estejam.
 - Mantém números, unidades, intervalos e limites exatamente como na fonte.
 - Se a secção for omissa para um campo, escreve «A FT não indica.».
@@ -79,9 +80,16 @@ def chamar_gemini(prompt: str, chave: str, modelo: str) -> dict:
     raise RuntimeError("Gemini sem resposta")
 
 
+ORIGENS = {
+    "cima": ("da ficha técnica espanhola (AEMPS/CIMA)", "traduz e resume", "a partir da FT espanhola", "rascunho-cima"),
+    "ema": ("do RCM europeu em português (EMA)", "resume", "a partir do RCM da EMA", "rascunho-ema"),
+}
+
+
 def e_rascunho(f: dict) -> bool:
-    return ("rascunho-cima" in (f.get("tags") or "") and not f.get("validada")
-            and "Rascunho: consultar a FT" in (f.get("pos") or ""))
+    tags = f.get("tags") or ""
+    return (("rascunho-cima" in tags or "rascunho-ema" in tags) and "traducao-automatica" not in tags
+            and not f.get("validada") and re.search(r"Rascunho: consultar (a FT|o RCM)", f.get("pos") or "") is not None)
 
 
 def main() -> None:
@@ -117,7 +125,8 @@ def main() -> None:
                 continue
             s = secoes[f["id"]]
             fonte_txt = "\n\n".join(f"[{n}]\n{s['secoes'].get(n, '')[:12000]}" for n in ("4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.8"))
-            prompt = PROMPT.format(nome=s.get("nome") or f["dci"],
+            origem, acao, de_onde, etiqueta = ORIGENS[s.get("origem", "cima")]
+            prompt = PROMPT.format(nome=s.get("nome") or f["dci"], origem=origem, acao=acao,
                                    campos="\n".join(f"- {c}: (secção {sec}) {o}" for c, (sec, o) in CAMPOS.items()),
                                    chaves=", ".join(CAMPOS), texto=fonte_txt)
             try:
@@ -145,9 +154,9 @@ def main() -> None:
             novo = dict(f)
             for c in CAMPOS:
                 novo[c] = r[c].strip()
-            novo["tags"] = (f.get("tags") or "").replace("rascunho-cima", "rascunho-cima, traducao-automatica")
-            novo["fonte"] = (f.get("fonte") or "") + (f" Texto traduzido e resumido automaticamente ({modelo}, {hoje}) "
-                                                       "a partir da FT espanhola; não revisto por humano.")
+            novo["tags"] = (f.get("tags") or "").replace(etiqueta, f"{etiqueta}, traducao-automatica", 1)
+            novo["fonte"] = (f.get("fonte") or "") + (f" Texto {'traduzido e ' if acao != 'resume' else ''}resumido automaticamente "
+                                                       f"({modelo}, {hoje}) {de_onde}; não revisto por humano.")
             txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
             mudou = True
             feitos.append(f["id"])

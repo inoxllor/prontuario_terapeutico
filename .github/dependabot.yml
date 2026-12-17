@@ -1,0 +1,33 @@
+# Dependabot: atualizações semanais das bibliotecas do site (npm) e das ações do GitHub.
+# Os alertas de segurança chegam também por aqui. Os PRs passam pelo testes.yml como os outros.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      dependencias-de-desenvolvimento:
+        dependency-type: development
+        update-types: [minor, patch]
+      dependencias-de-producao:
+        dependency-type: production
+        update-types: [minor, patch]
+    labels: [dependencias]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      acoes:
+        patterns: ["*"]
+    labels: [dependencias]
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 2
+    labels: [dependencias]

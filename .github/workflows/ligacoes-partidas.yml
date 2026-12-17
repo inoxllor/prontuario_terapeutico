@@ -1,0 +1,37 @@
+name: Ligações partidas (RCM/FT)
+
+# Uma vez por semana verifica se as ligações `rcm` das fichas (CIMA, EMA, DOI) ainda
+# respondem e abre uma issue com as que falharam. Não altera fichas. O Infomed não é
+# verificado (robots.txt proíbe acesso automático).
+on:
+  schedule:
+    - cron: "0 6 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ligacoes-partidas
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verificar ligações
+        id: verificar
+        run: |
+          python3 -u scripts/verificar_ligacoes.py --saida /tmp/ligacoes.md | tee /tmp/saida.log
+          echo "n=$(tail -1 /tmp/saida.log | python3 -c "import json,sys;print(json.load(sys.stdin)['partidas'])")" >> "$GITHUB_OUTPUT"
+      - name: Abrir issue
+        if: steps.verificar.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --title "Ligações partidas nas fichas — $(date +%Y-%m-%d)" --body-file /tmp/ligacoes.md

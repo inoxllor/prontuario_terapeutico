@@ -486,5 +486,33 @@
   "vias": "IV",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/83899/FT_83899.html",
   "fonte": "Ficha técnica CALRECIA 100 MMOL/L SOLUCION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 83899), de 29-02-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "glucose-cloreto-de-sodio",
+  "dci": "Glucose + cloreto de sódio",
+  "grupo": 12,
+  "cod": "12.2.8",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Glucose: Hiperglicemia e glicosúria (perfusão rápida ou volume excessivo); desequilíbrio de líquidos e eletrólitos; hiponatremia hospitalar e encefalopatia hiponatrémica; flebite e necrose por extravasão (hipertónicas) (não consta do RCM; confirmar); síndrome de realimentação e encefalopatia de Wernicke em doentes de risco (não consta do RCM; confirmar). | cloreto de sódio: 0,9% em grande volume: acidose metabólica hiperclorémica, hipernatremia, hiperhidratação/hipervolemia e edemas; hiponatremia hospitalar (encefalopatia hiponatrémica). Hipertónico: sobrecorreção da natremia e desmielinização osmótica; irritação venosa e flebite.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Glucose: Hiperglicemia (exceto no tratamento agudo da hipoglicemia (não consta do RCM; confirmar)); hiperlactacidemia; hiperhidratação e edema por sobrecarga de líquidos; intolerância importante à glucose (incl. coma hiperosmolar); desidratação hipotónica sem reposição simultânea de eletrólitos; primeiras 24 h após traumatismo craniano; hipersensibilidade. Anúria e hemorragia intracraniana (hipertónica), relativo (não consta do RCM; confirmar). | cloreto de sódio: Hipernatremia; hipercloremia; hiperhidratação; acidose (0,9%); hipersensibilidade.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Glucose: Em alcoólicos/desnutridos dar tiamina antes. Glucose 5% não é solução de reposição de volume. Hipertónica por veia de grande calibre. | cloreto de sódio: Hiponatremia crónica: não exceder correção de 8–10 mmol/L em 24 h (RCM do concentrado: 0,35–0,5 mmol/L/h, 8–12 mmol/L/dia); 6–8 em alto risco (alcoolismo, desnutrição, hipocaliemia, cirrose) (não consta do RCM; confirmar). Natremia cada 2–4 h durante correção com hipertónico (não consta do RCM; confirmar). Concentrados a 20% devem ser diluídos (osmolaridade ≤800 mOsm/L em veia periférica). Precaução em hipertensão/pré-eclâmpsia, IC, edema pulmonar ou periférico, IR grave, cirrose descompensada, hipocaliemia, idosos e com corticoides/ACTH; vigiar o sódio com vasopressina ou SIADH (hiponatremia hospitalar).",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Glucose: Insulina e antidiabéticos orais: ↓ eficácia. Corticoides sistémicos: hiperglicemia importante. Digitálicos: hipocaliemia ↑ toxicidade se a solução não contiver potássio. Fármacos que estimulam ou potenciam a vasopressina: risco de hiponatremia hospitalar. | cloreto de sódio: Lítio: ↑ excreção renal (↓ efeito). Corticoides/ACTH: retenção de água e sódio. Fármacos que estimulam ou potenciam a vasopressina (carbamazepina, vincristina, ISRS, ifosfamida, antipsicóticos, opioides, AINE, ciclofosfamida) e análogos (desmopressina, ocitocina, terlipressina): risco de hiponatremia hospitalar.",
+  "int": [
+    [
+      "litio",
+      "↓ níveis de lítio",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Glucose: Utilizável; precaução com grandes volumes no parto (hiperglicemia, hiperinsulinemia e acidose fetal) e com ocitocina (hiponatremia). | cloreto de sódio: Utilizável; precaução no parto (vigiar o sódio se associado a ocitocina) e na pré-eclâmpsia.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Glucose: Sem evidência de efeitos adversos no lactente; usar com precaução. | cloreto de sódio: Compatível: sódio e cloreto são componentes naturais do leite materno.",
+  "tags": "soro, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Glucose (ficha glucose, validada), cloreto de sódio (ficha cloreto-de-sodio, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]

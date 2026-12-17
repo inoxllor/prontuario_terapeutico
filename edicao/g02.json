@@ -4981,5 +4981,155 @@
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84141/FT_84141.html",
   "fonte": "Ficha técnica MODAFINILO ARISTO 100 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 84141), de 19-11-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+},
+{
+  "id": "lidocaina-adrenalina",
+  "dci": "Lidocaína + adrenalina",
+  "grupo": 2,
+  "cod": "2.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Lidocaína: Toxicidade sistémica: parestesias periorais, zumbidos, sabor metálico, confusão, convulsões, depressão respiratória, bradicardia, arritmias e colapso cardiovascular; metemoglobinemia (rara); hipersensibilidade (rara). | adrenalina: Taquicardia, palpitações, tremor, HTA, arritmias.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Lidocaína: Hipersensibilidade à lidocaína ou a anestésicos locais tipo amida; epidural com hipotensão pronunciada ou choque cardiogénico/hipovolémico. Uso antiarrítmico: perturbações graves da condução; enfarte do miocárdio nos 3 meses anteriores ou débito cardíaco muito diminuído (exceto arritmia ventricular com risco de vida). Penso: não aplicar em pele inflamada ou lesada. Preparações com adrenalina: evitar em extremidades com circulação comprometida (não consta das FT consultadas; confirmar). | adrenalina: Sem contraindicações absolutas na emergência alérgica; hipersensibilidade à adrenalina ou a excipientes (sulfitos) não impede o uso na anafilaxia.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Lidocaína: Aspirar antes de injetar. Respeitar dose máxima. Em toxicidade sistémica: suporte e emulsão lipídica a 20%. Precaução em IH e IC. | adrenalina: Autoinjetor: injetar apenas na face anterolateral da coxa, nunca na nádega; massajar 10 s; chamar assistência médica após o uso (anafilaxia bifásica) e transportar sempre 2 autoinjetores. Precaução em doença cardíaca (coronária, arritmias), hipertiroidismo, hipertensão, feocromocitoma e diabetes (pode requerer ajuste da insulina).",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Lidocaína: Amiodarona, bloqueadores beta e cimetidina aumentam níveis. Antiarrítmicos classe I: toxicidade aditiva.",
+  "int": [
+    [
+      "amiodarona",
+      "↑ níveis de lidocaína",
+      2
+    ],
+    [
+      "betabloqueante",
+      "↑ níveis de lidocaína",
+      1
+    ],
+    [
+      "antiarritmico",
+      "cardiotoxicidade aditiva",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Lidocaína: Utilizar na gravidez só com indicação imperativa e na menor dose possível; atravessa a placenta (risco de depressão do SNC e cardiovascular no feto; bloqueio paracervical/pudendo: bradicardia fetal). Contrariamente à versão anterior da ficha, o RCM não afirma compatibilidade. | adrenalina: Usar na anafilaxia: só se o benefício potencial justificar o risco para o feto (pode reduzir o fluxo sanguíneo placentar; a própria anafilaxia tem o mesmo efeito).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Lidocaína: Excretada no leite em pequenas quantidades; sem efeitos esperados no recém-nascido às doses recomendadas: pode continuar-se o tratamento durante a amamentação. | adrenalina: Adrenalina não é biodisponível por via oral: não se espera efeito no lactente (RCM Anapen). A ampola 1 mg/mL (RCM Adrenalina B. Braun) recomenda suspender ou evitar durante a amamentação.",
+  "tags": "anestesico-local, antiarritmico, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Lidocaína (ficha lidocaina, validada), adrenalina (ficha adrenalina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "mepivacaina-adrenalina",
+  "dci": "Mepivacaína + adrenalina",
+  "grupo": 2,
+  "cod": "2.2",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). adrenalina: Taquicardia, palpitações, tremor, HTA, arritmias.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). adrenalina: Sem contraindicações absolutas na emergência alérgica; hipersensibilidade à adrenalina ou a excipientes (sulfitos) não impede o uso na anafilaxia.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). adrenalina: Autoinjetor: injetar apenas na face anterolateral da coxa, nunca na nádega; massajar 10 s; chamar assistência médica após o uso (anafilaxia bifásica) e transportar sempre 2 autoinjetores. Precaução em doença cardíaca (coronária, arritmias), hipertiroidismo, hipertensão, feocromocitoma e diabetes (pode requerer ajuste da insulina).",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.5.",
+  "int": [
+    [
+      "betabloqueante",
+      "resposta reduzida; considerar glucagina",
+      2
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). adrenalina: Usar na anafilaxia: só se o benefício potencial justificar o risco para o feto (pode reduzir o fluxo sanguíneo placentar; a própria anafilaxia tem o mesmo efeito).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). adrenalina: Adrenalina não é biodisponível por via oral: não se espera efeito no lactente (RCM Anapen). A ampola 1 mg/mL (RCM Adrenalina B. Braun) recomenda suspender ou evitar durante a amamentação.",
+  "tags": "rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Mepivacaína (ficha mepivacaina, não validada), adrenalina (ficha adrenalina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "paracetamol-tiocolquicosido",
+  "dci": "Paracetamol + tiocolquicosido",
+  "grupo": 2,
+  "cod": "2.3.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Raros: hipotensão, ↑ transaminases, mal-estar. Muito raros: trombocitopenia, agranulocitose, leucopenia, neutropenia, anemia hemolítica, hipoglicemia, hepatotoxicidade, piúria estéril, reações de hipersensibilidade (exantema a anafilaxia), reações cutâneas graves. Frequência desconhecida: acidose metabólica com hiato aniónico elevado. | tiocolquicosido: Diarreia, dor abdominal, sonolência; convulsões (raras); aneuploidia (metabolito) em estudos pré-clínicos.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Hipersensibilidade ao paracetamol (e ao propacetamol, na forma IV); insuficiência hepatocelular grave (Child-Pugh >9). | tiocolquicosido: Gravidez, aleitamento e mulheres em idade fértil sem contraceção eficaz; paralisia flácida, hipotonia muscular.",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Sobredosagem: N-acetilcisteína segundo nomograma. Hepatotoxicidade possível com doses diárias <4 g; evitar outros medicamentos com paracetamol. Alcoolismo crónico: máx. 2 g/dia. Acidose metabólica com hiato aniónico elevado (acidose piroglutâmica) em doença grave, desnutrição ou com flucloxacilina. Asma sensível ao AAS (broncospasmo). Défice de G6PD (anemia hemolítica). Reações cutâneas graves: suspender. IV: risco de erro de dose mg/mL. | tiocolquicosido: Limitação europeia: máx. 16 mg/dia oral durante 7 dias e 8 mg/dia IM durante 5 dias. Epilepsia.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Indutores enzimáticos (rifampicina, barbitúricos, antiepiléticos como carbamazepina, fenitoína, fenobarbital), isoniazida e álcool: ↑ risco de hepatotoxicidade. Probenecida: ↓ depuração do paracetamol (considerar reduzir a dose). Flucloxacilina: risco de acidose metabólica com hiato aniónico elevado. Anticoagulantes orais: pequenas variações do INR com 4 g/dia durante ≥4 dias (monitorizar). Colestiramina: ↓ absorção. Metoclopramida e domperidona: ↑ absorção. Zidovudina: ↑ neutropenia. Cloranfenicol: prolonga a sua ação. | tiocolquicosido: Sem interações relevantes descritas.",
+  "int": [
+    [
+      "varfarina",
+      "uso regular >2 g/dia pode ↑ INR",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Analgésico de primeira escolha; menor dose eficaz pelo menor tempo. | tiocolquicosido: Contraindicado (potencial aneugénico).",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Excretado em pequenas quantidades no leite materno, sem efeitos adversos descritos nos lactentes; pode ser utilizado durante a amamentação (dose mínima eficaz).",
+  "tags": "relaxante-muscular, rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Paracetamol (ficha paracetamol, validada), tiocolquicosido (ficha tiocolquicosido, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "acido-acetilsalicilico-paracetamol-acido-ascorbico",
+  "dci": "Ácido acetilsalicílico + paracetamol + ácido ascórbico",
+  "grupo": 2,
+  "cod": "2.10",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). paracetamol: Raros: hipotensão, ↑ transaminases, mal-estar. Muito raros: trombocitopenia, agranulocitose, leucopenia, neutropenia, anemia hemolítica, hipoglicemia, hepatotoxicidade, piúria estéril, reações de hipersensibilidade (exantema a anafilaxia), reações cutâneas graves. Frequência desconhecida: acidose metabólica com hiato aniónico elevado.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). paracetamol: Hipersensibilidade ao paracetamol (e ao propacetamol, na forma IV); insuficiência hepatocelular grave (Child-Pugh >9).",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). paracetamol: Sobredosagem: N-acetilcisteína segundo nomograma. Hepatotoxicidade possível com doses diárias <4 g; evitar outros medicamentos com paracetamol. Alcoolismo crónico: máx. 2 g/dia. Acidose metabólica com hiato aniónico elevado (acidose piroglutâmica) em doença grave, desnutrição ou com flucloxacilina. Asma sensível ao AAS (broncospasmo). Défice de G6PD (anemia hemolítica). Reações cutâneas graves: suspender. IV: risco de erro de dose mg/mL.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). paracetamol: Indutores enzimáticos (rifampicina, barbitúricos, antiepiléticos como carbamazepina, fenitoína, fenobarbital), isoniazida e álcool: ↑ risco de hepatotoxicidade. Probenecida: ↓ depuração do paracetamol (considerar reduzir a dose). Flucloxacilina: risco de acidose metabólica com hiato aniónico elevado. Anticoagulantes orais: pequenas variações do INR com 4 g/dia durante ≥4 dias (monitorizar). Colestiramina: ↓ absorção. Metoclopramida e domperidona: ↑ absorção. Zidovudina: ↑ neutropenia. Cloranfenicol: prolonga a sua ação.",
+  "int": [
+    [
+      "varfarina",
+      "uso regular >2 g/dia pode ↑ INR",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). paracetamol: Analgésico de primeira escolha; menor dose eficaz pelo menor tempo.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). paracetamol: Excretado em pequenas quantidades no leite materno, sem efeitos adversos descritos nos lactentes; pode ser utilizado durante a amamentação (dose mínima eficaz).",
+  "tags": "rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Ácido acetilsalicílico (ficha acido-acetilsalicilico-g2, não validada), paracetamol (ficha paracetamol, validada), ácido ascórbico (ficha acido-ascorbico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+},
+{
+  "id": "paracetamol-acido-ascorbico",
+  "dci": "Paracetamol + ácido ascórbico",
+  "grupo": 2,
+  "cod": "2.10",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.1.",
+  "ea": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Raros: hipotensão, ↑ transaminases, mal-estar. Muito raros: trombocitopenia, agranulocitose, leucopenia, neutropenia, anemia hemolítica, hipoglicemia, hepatotoxicidade, piúria estéril, reações de hipersensibilidade (exantema a anafilaxia), reações cutâneas graves. Frequência desconhecida: acidose metabólica com hiato aniónico elevado.",
+  "ci": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Hipersensibilidade ao paracetamol (e ao propacetamol, na forma IV); insuficiência hepatocelular grave (Child-Pugh >9).",
+  "prec": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Sobredosagem: N-acetilcisteína segundo nomograma. Hepatotoxicidade possível com doses diárias <4 g; evitar outros medicamentos com paracetamol. Alcoolismo crónico: máx. 2 g/dia. Acidose metabólica com hiato aniónico elevado (acidose piroglutâmica) em doença grave, desnutrição ou com flucloxacilina. Asma sensível ao AAS (broncospasmo). Défice de G6PD (anemia hemolítica). Reações cutâneas graves: suspender. IV: risco de erro de dose mg/mL.",
+  "intx": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Indutores enzimáticos (rifampicina, barbitúricos, antiepiléticos como carbamazepina, fenitoína, fenobarbital), isoniazida e álcool: ↑ risco de hepatotoxicidade. Probenecida: ↓ depuração do paracetamol (considerar reduzir a dose). Flucloxacilina: risco de acidose metabólica com hiato aniónico elevado. Anticoagulantes orais: pequenas variações do INR com 4 g/dia durante ≥4 dias (monitorizar). Colestiramina: ↓ absorção. Metoclopramida e domperidona: ↑ absorção. Zidovudina: ↑ neutropenia. Cloranfenicol: prolonga a sua ação.",
+  "int": [
+    [
+      "varfarina",
+      "uso regular >2 g/dia pode ↑ INR",
+      1
+    ]
+  ],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM da associação, secção 4.2 (população pediátrica).",
+  "gr": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Analgésico de primeira escolha; menor dose eficaz pelo menor tempo.",
+  "al": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Excretado em pequenas quantidades no leite materno, sem efeitos adversos descritos nos lactentes; pode ser utilizado durante a amamentação (dose mínima eficaz).",
+  "tags": "rascunho-componentes",
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Paracetamol (ficha paracetamol, validada), ácido ascórbico (ficha acido-ascorbico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
 }
 ]

@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Propõe, com o Gemini, as interações estruturadas (`int`) das fichas-rascunho a partir da secção 4.5.
+
+Só toca em fichas `rascunho-cima`/`rascunho-ema` sem `validada` e com `int` vazio que tenham o
+texto da FT/RCM guardado (ficheiros .json.gz de docs/revisoes/cima e docs/revisoes/ema).
+O Gemini só pode usar alvos do vocabulário do projeto: etiquetas de classe já usadas nas
+fichas ou DCI/ids de fichas existentes. O script volta a verificar cada alvo e descarta os
+que não existem, para que o verificador de interações os consiga cruzar.
+
+Resultado sempre por validar: etiqueta `interacoes-automaticas` e nota na `fonte`.
+Gravidade: 3 = evitar/contraindicado, 2 = ajustar dose ou vigiar, 1 = menor.
+
+Variáveis: GEMINI_API_KEY (obrigatória), GEMINI_MODEL (predefinição gemini-flash-latest).
+Uso: python3 scripts/propor_interacoes_gemini.py --secoes docs/revisoes/cima/*.json.gz [--limite 30]
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import gzip
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from datetime import date
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / "scripts"))
+from traduzir_rascunhos_gemini import chamar_gemini  # noqa: E402
+
+PROMPT = """És um farmacêutico a estruturar interações medicamentosas para um prontuário em português de Portugal.
+Abaixo está a secção 4.5 (interações) {origem} de {nome} ({dci}).
+Extrai SÓ as interações clinicamente relevantes que o texto descreve. Para cada uma devolve
+[alvo, efeito, gravidade]:
+- alvo: UMA ou mais entradas separadas por vírgula, escolhidas EXCLUSIVAMENTE desta lista de classes
+  {classes}
+  ou o nome em português (DCI, minúsculas, sem sal) de um fármaco desta lista de DCI existentes:
+  {dcis}
+  Se o fármaco ou classe citado não estiver em nenhuma das listas, omite a interação.
+- efeito: frase curta em pt-PT com o efeito e a atitude («↑ concentração de X; vigiar/ajustar dose»),
+  fiel ao texto; não acrescentes dados que lá não estejam.
+- gravidade: 3 se o texto diz contraindicado/evitar/não usar; 2 se manda ajustar dose, vigiar ou usar com precaução; 1 se menor.
+Responde só com um objeto JSON {{"int": [[alvo, efeito, gravidade], ...]}} (lista vazia se nada servir).
+
+SECÇÃO 4.5:
+{texto}"""
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"\s+", " ", re.sub(r"\(.*?\)", " ", s)).strip()
+
+
+def vocabulario() -> tuple[list[str], dict[str, str]]:
+    """Classes (etiquetas e alvos já usados ≥2 vezes) e DCI simples → forma a usar como alvo."""
+    usos: collections.Counter = collections.Counter()
+    dcis: dict[str, str] = {}
+    fichas = []
+    for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
+        fichas += json.loads(p.read_text(encoding="utf-8"))
+    html = (RAIZ / "index.html").read_text(encoding="utf-8")
+    fichas += [{"id": i, "dci": d} for i, d in re.findall(r'\bid:"([^"]+)",dci:"([^"]+)"', html)]
+    for f in fichas:
+        for t in (f.get("tags") or "").split(","):
+            t = t.strip()
+            if t and not re.match(r"rascunho|traducao|interacoes-|em-investigacao|psicadelico", t):
+                usos[t] += 1
+        for i in f.get("int") or []:
+            for a in str(i[0]).split(","):
+                if a.strip():
+                    usos[a.strip()] += 1
+        if " + " not in f["dci"]:
+            n = norm(f["dci"])
+            dcis.setdefault(n, n)
+    classes = sorted(t for t, c in usos.items() if c >= 2 and norm(t) not in dcis)
+    return classes, dcis
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--secoes", required=True, nargs="+")
+    ap.add_argument("--limite", type=int, default=30)
+    ap.add_argument("--intervalo", type=float, default=7.0)
+    ap.add_argument("--relatorio", default="")
+    a = ap.parse_args()
+    chave = os.environ.get("GEMINI_API_KEY")
+    if not chave:
+        raise SystemExit("GEMINI_API_KEY em falta")
+    modelo = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
+    reserva = os.environ.get("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest")
+    secoes: dict = {}
+    for c in a.secoes:
+        with gzip.open(RAIZ / c, "rt", encoding="utf-8") as fh:
+            secoes.update(json.load(fh))
+    classes, dcis = vocabulario()
+    permitidos = set(classes) | set(dcis)
+    hoje = date.today().strftime("%d-%m-%Y")
+    feitos, falhas, descartados = [], [], []
+    for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
+        if len(feitos) >= a.limite:
+            break
+        txt = p.read_text(encoding="utf-8")
+        m = re.search(r"\{\n( *)\"", txt)
+        k = len(m.group(1)) if m else 0
+        mudou = False
+        for f in json.loads(txt):
+            if len(feitos) >= a.limite:
+                break
+            tags = f.get("tags") or ""
+            s = secoes.get(f["id"])
+            if (f.get("validada") or f.get("int") or "interacoes-automaticas" in tags
+                    or not re.search(r"rascunho-(cima|ema)", tags) or not s or not s["secoes"].get("4.5")):
+                continue
+            origem = "do RCM europeu em português (EMA)" if s.get("origem") == "ema" else "da ficha técnica espanhola (AEMPS/CIMA)"
+            prompt = PROMPT.format(origem=origem, nome=s.get("nome") or f["dci"], dci=f["dci"],
+                                   classes=", ".join(classes), dcis=", ".join(sorted(dcis)),
+                                   texto=s["secoes"]["4.5"][:15000])
+            try:
+                try:
+                    r = chamar_gemini(prompt, chave, modelo)
+                except Exception:  # noqa: BLE001
+                    r = chamar_gemini(prompt, chave, reserva)
+                lst = r.get("int") if isinstance(r, dict) else None
+                if not isinstance(lst, list):
+                    raise ValueError("resposta sem lista int")
+            except Exception as e:  # noqa: BLE001
+                falhas.append({"id": f["id"], "erro": str(e)[:300]})
+                print(f"falhou: {f['id']}: {e}", flush=True)
+                if "429" in str(e):
+                    break
+                time.sleep(a.intervalo)
+                continue
+            novas = []
+            for item in lst:
+                if not (isinstance(item, list) and len(item) == 3 and isinstance(item[1], str) and item[2] in (1, 2, 3)):
+                    continue
+                alvos = [x.strip() for x in str(item[0]).split(",") if x.strip()]
+                bons = [x if x in classes else dcis[norm(x)] for x in alvos if x in classes or norm(x) in dcis]
+                bons = [x for x in bons if norm(x) != norm(f["dci"])]
+                descartados += [{"id": f["id"], "alvo": x} for x in alvos if x not in classes and norm(x) not in dcis]
+                if bons:
+                    novas.append([", ".join(dict.fromkeys(bons)), item[1].strip(), item[2]])
+            antigo = json.dumps(f, ensure_ascii=False, indent=k)
+            if antigo not in txt:
+                falhas.append({"id": f["id"], "erro": "formato da ficha no ficheiro não reconhecido"})
+                continue
+            novo = dict(f)
+            novo["int"] = novas
+            novo["tags"] = tags + ", interacoes-automaticas"
+            novo["fonte"] = (f.get("fonte") or "") + (f" Interações estruturadas propostas automaticamente ({modelo}, {hoje}) "
+                                                       "a partir da secção 4.5; não validadas.")
+            txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
+            mudou = True
+            feitos.append({"id": f["id"], "n": len(novas)})
+            print(f"{f['id']}: {len(novas)} interações", flush=True)
+            time.sleep(a.intervalo)
+        if mudou:
+            json.loads(txt)
+            p.write_text(txt, encoding="utf-8")
+    res = {"modelo": modelo, "fichas": feitos, "falhas": falhas, "alvos_descartados": descartados}
+    if a.relatorio:
+        Path(a.relatorio).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({"fichas": len(feitos), "falhas": len(falhas), "descartados": len(descartados)}))
+
+
+if __name__ == "__main__":
+    main()
