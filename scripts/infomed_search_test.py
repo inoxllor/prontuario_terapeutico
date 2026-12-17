@@ -6,6 +6,7 @@ import argparse
 import json
 import re
 import sys
+import hashlib
 import time
 from datetime import datetime, timezone
 from http.cookiejar import CookieJar
@@ -80,6 +81,8 @@ def main():
     ap.add_argument("--delay", type=float, default=1.5)
     ap.add_argument("--timeout", type=int, default=45)
     ap.add_argument("--output", default="-")
+    ap.add_argument("--download-first-rcm", action="store_true")
+    ap.add_argument("--rcm-output", default="infomed-rcm-test.pdf")
     args = ap.parse_args()
     if args.delay < 1 or args.timeout < 1 or not args.dci.strip():
         ap.error("delay >= 1, timeout >= 1 and a non-empty DCI are required")
@@ -129,16 +132,63 @@ def main():
     safe_links = []
     for link in parser.links:
         link["href"] = clean_url(link.get("href", ""), result_url) if link.get("href") else ""
-        link["onclick"] = re.sub(r";?jsessionid=[^'\"]+", "", link.get("onclick", ""), flags=re.I)
+        link["onclick"] = re.sub(r";?jsessionid=[^'\\"]+", "", link.get("onclick", ""), flags=re.I)
         safe_links.append(link)
+
+    document = None
+    if args.download_first_rcm:
+        # Select only the RCM command for the first returned medicine row.
+        rcm_link = next((x for x in parser.links
+                         if "pesqAvancadaDatableRcmIcon" in (x.get("id") or "")), None)
+        if not rcm_link:
+            raise RuntimeError("No RCM command found in the first results page")
+        current_form = FormParser()
+        current_form.feed(result_html)
+        main_form = next((x for x in current_form.forms if x.get("id") == "mainForm"), None)
+        if not main_form:
+            raise RuntimeError("mainForm missing from results; refusing document action")
+        click_payload = []
+        has_view_state = False
+        for field in current_form.fields:
+            name = field.get("name")
+            if field.get("form") != "mainForm" or not name:
+                continue
+            if name == "javax.faces.ViewState":
+                has_view_state = True
+            if field["tag"] == "button":
+                continue
+            click_payload.append((name, field.get("value") or ""))
+        if not has_view_state:
+            raise RuntimeError("Fresh JSF ViewState missing; refusing document action")
+        click_payload.append((rcm_link["id"], rcm_link["id"]))
+        click_action = urljoin(result_url, main_form["action"])
+        time.sleep(args.delay)
+        click_request = Request(click_action, data=urlencode(click_payload).encode(),
+            headers={**post_headers, "Referer": result_url}, method="POST")
+        with opener.open(click_request, timeout=args.timeout) as response:
+            pdf_bytes = response.read()
+            doc_type = response.headers.get("Content-Type", "")
+            disposition = response.headers.get("Content-Disposition", "")
+            doc_status = response.status
+            doc_url = clean_url(response.geturl(), response.geturl())
+        is_pdf = pdf_bytes.startswith(b"%PDF-") or "application/pdf" in doc_type.lower()
+        if is_pdf:
+            with open(args.rcm_output, "wb") as handle:
+                handle.write(pdf_bytes)
+        document = {"command_id": rcm_link["id"], "http_status": doc_status,
+                    "content_type": doc_type, "content_disposition": disposition,
+                    "url": doc_url, "bytes": len(pdf_bytes), "is_pdf": is_pdf,
+                    "sha256": hashlib.sha256(pdf_bytes).hexdigest(),
+                    "saved_to": args.rcm_output if is_pdf else None}
+
     report = {
         "source": SEARCH, "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "query": {"dci": args.dci}, "http_status": status,
         "final_url": clean_url(result_url, result_url),
         "jsf_viewstate_submitted": True, "cookies_used": len(jar),
         "result_rows": parser.rows[:100], "links": safe_links[:200],
-        "row_count": len(parser.rows),
-        "mode": "single read-only catalogue search; no document downloads"
+        "row_count": len(parser.rows), "document_test": document,
+        "mode": "single catalogue search; optional single RCM download; no catalogue writes"
     }
     output = json.dumps(report, ensure_ascii=False, indent=2)
     if args.output == "-":
@@ -146,7 +196,7 @@ def main():
     else:
         with open(args.output, "w", encoding="utf-8") as f:
             f.write(output + "\n")
-    if status >= 400 or not parser.rows:
+    if status >= 400 or not parser.rows or (document and not document["is_pdf"]):
         return 2
     return 0
 
