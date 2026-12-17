@@ -1,5 +1,8 @@
 name: INFOMED read-only probe
 on:
+  push:
+    branches:
+      - test/infomed-rcm-pilot
   pull_request:
     paths:
       - 'scripts/infomed_probe.py'
