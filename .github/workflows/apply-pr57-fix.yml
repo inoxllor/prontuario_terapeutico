@@ -6,6 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -29,4 +30,5 @@ jobs:
           if git diff --staged --quiet; then echo "No changes"; else
             git commit -m "fix(pr57): e2e posologia indisponível + nav Posologia"
             git push origin feat/redesign-visual-fichas
+            gh workflow run testes.yml --ref feat/redesign-visual-fichas
           fi
