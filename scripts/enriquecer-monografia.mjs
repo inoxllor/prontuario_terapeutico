@@ -9,6 +9,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
+import { consultarEma, consultarInfarmed } from "./fontes-regulatorias.mjs";
 
 const USAGE = `Uso:
   node scripts/enriquecer-monografia.mjs --dci "substância PT" --atc "N02BE01" --grupo 2 [--nome-internacional "international name"] [--sinonimo-api "synonym"] [--sub "Subgrupo"] [--cod "2.3.1"] [--out "rascunho.json"]
@@ -120,7 +121,7 @@ async function main() {
   ].filter(Boolean))];
   const cimaUrl = query("https://cima.aemps.es/cima/rest/medicamentos", { atc });
 
-  const [cima, rxnavAttempts, openfdaAttempts] = await Promise.all([
+  const [cima, rxnavAttempts, openfdaAttempts, regulatoryAttempts] = await Promise.all([
     getJson(cimaUrl, "CIMA"),
     Promise.all(apiNames.map(async name => {
       const url = query("https://rxnav.nlm.nih.gov/REST/drugs.json", { name });
@@ -130,11 +131,17 @@ async function main() {
     Promise.all(apiNames.map(async name => {
       const safeName = name.replace(/["\\\\]/g, "");
       const url = query("https://api.fda.gov/drug/label.json", {
-        search: `openfda.generic_name:"${safeName}"`, limit: "5",
+        search: "openfda.generic_name:" + JSON.stringify(safeName), limit: "5",
+        ...(process.env.OPENFDA_API_KEY ? { api_key: process.env.OPENFDA_API_KEY } : {}),
       });
       const result = await getJson(url, "openFDA");
       return { searchName: name, ...result, labels: result.status === "ok" ? pickOpenFda(result.data) : [] };
     })),
+    Promise.all(apiNames.map(async name => ({
+      searchName: name,
+      ema: await consultarEma(name),
+      infarmed: await consultarInfarmed(name),
+    }))),
   ]);
 
   const rxcuis = [...new Map(rxnavAttempts.flatMap(x => x.candidates).map(x => [x.rxcui, x])).values()];
@@ -206,6 +213,14 @@ async function main() {
     cima: { ...cima, matches: cima.status === "ok" ? pickCima(cima.data) : [] },
     rxnav: { ...rxnav, candidates: rxcuis, atcClasses: rxclass },
     openfda,
+    ema: {
+      status: regulatoryAttempts.some(x => x.ema.status === "ok") ? "matches_or_queries_available" : "not_configured_or_unavailable",
+      attempts: regulatoryAttempts.map(x => ({ searchName: x.searchName, ...x.ema })),
+    },
+    infarmed: {
+      status: regulatoryAttempts.some(x => x.infarmed.status === "ok") ? "configured" : "manual_source_or_not_configured",
+      attempts: regulatoryAttempts.map(x => ({ searchName: x.searchName, ...x.infarmed })),
+    },
     reviewChecklist: [
       "Confirmar DCI e código ATC no índice ATC/DDD da OMS e classificação portuguesa.",
       "Confirmar AIM, marcas, apresentações e RCM em vigor no Infomed/EMA.",
@@ -224,7 +239,7 @@ async function main() {
   console.log(`Rascunho estrutural: ${output}`);
   console.log(`Proveniência:       ${sidecar}`);
   console.log("Estado: não validado clinicamente; não importar sem revisão.");
-  console.log(`APIs: CIMA=${cima.status}; RxNav=${rxnav.status}; openFDA=${openfda.status}`);
+  console.log("APIs: CIMA=" + cima.status + "; RxNav=" + rxnav.status + "; openFDA=" + openfda.status + "; EMA=" + sources.ema.status + "; INFARMED=" + sources.infarmed.status);
   console.log(`Termos de pesquisa externos: ${apiNames.join(" | ")}`);
 }
 
