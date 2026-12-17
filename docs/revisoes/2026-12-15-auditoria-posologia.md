@@ -107,12 +107,16 @@ Os candidatos têm texto de posologia, mas as fontes/notas apontam para CIMA/AEM
 
 **Objetivo editorial:** todas as monografias ativas devem ter uma posologia de trabalho inicial sempre que seja possível obter uma fonte documental credível, mesmo que o RCM português não esteja disponível. A ausência de RCM PT deixa de bloquear a criação de uma posologia provisória; obriga, isso sim, a identificar claramente a origem e o estado de validação.
 
-### Hierarquia de fontes
+### Hierarquia de fontes — decisão de migração para CIMA
 
-1. **RCM português em vigor**, correspondente à apresentação, concentração, via e titular relevantes.
-2. **CIMA/AEMPS (Espanha)**, para a apresentação correspondente ou equivalente, quando não se encontre RCM PT aplicável.
-3. **Documentação regulamentar oficial de outras jurisdições**: EMA, HPRA, MHRA, ANSM, BfArM, Swissmedic e autoridades equivalentes; preferir SmPC/RCM oficial atualizado.
-4. **Fontes clínicas institucionais credíveis**, quando não exista documentação regulamentar utilizável: formulários nacionais/hospitalares reconhecidos, guidelines de sociedades científicas e protocolos institucionais publicados. Usar apenas para a indicação, população, via e contexto que a fonte efetivamente cobre.
+**CIMA/AEMPS passa a ser a fonte regulamentar principal de trabalho para a construção, revisão e atualização das posologias do prontuário**, incluindo quando exista um RCM português acessível. A edição de 2012 deixa de ser referência para definir a cobertura ou a lista-alvo de medicamentos; mantém-se apenas como contexto histórico/editorial quando necessário.
+
+1. **CIMA/AEMPS (Espanha)** — fonte principal para localizar a apresentação e transcrever/adaptar a posologia a partir da ficha técnica oficial vigente. Preferir correspondência exata de medicamento, concentração, forma farmacêutica e via; registar número de registo, titular, versão/data e secções relevantes.
+2. **RCM português/Infomed e documentação EMA aplicável** — fontes de confronto regulatório nacional/europeu, não bloqueiam a utilização da CIMA como fonte principal. Registar divergências relevantes de indicação, apresentação, contraindicações, população, posologia ou situação de autorização em Portugal. Não apresentar a ficha CIMA como RCM português nem inferir AIM/comercialização nacional.
+3. **Documentação regulamentar oficial de outras jurisdições** — HPRA, MHRA, ANSM, BfArM, Swissmedic e autoridades equivalentes, quando não exista na CIMA uma ficha técnica adequada ou atualizada.
+4. **Fontes clínicas institucionais credíveis** — formulários nacionais/hospitalares reconhecidos, guidelines de sociedades científicas e protocolos institucionais publicados, apenas quando não exista documentação regulamentar utilizável.
+
+Se a CIMA não tiver uma correspondência exata ou suficiente, não forçar equivalências: registar a lacuna e avançar para a fonte oficial alternativa. Uma ficha CIMA só pode sustentar os regimes, apresentações, vias, indicações e populações que o documento efetivamente descreve.
 
 Não usar como fonte principal páginas comerciais, agregadores sem proveniência, fóruns, respostas de IA ou textos copiados sem documento primário rastreável.
 
@@ -159,3 +163,21 @@ Cada ficha deve indicar, junto da posologia ou no campo de fonte:
 4. **Controlo de qualidade:** validar automaticamente que cada ficha tem posologia ou um estado explícito de ausência de fonte; que todas as doses provisórias têm URL e data; e que nenhuma provisória é apresentada como RCM português/validada.
 
 **Critério de conclusão:** cobertura de 100% das fichas com (a) posologia de trabalho documentada e respetivo nível de fonte, ou (b) estado explícito `SEM_FONTE_CREDIVEL` com pesquisa efetuada e lacuna identificada. Não é aceitável preencher a percentagem com doses inventadas ou sem fonte verificável.
+
+
+## Decisão editorial de 17/12/2026 — CIMA como fonte principal
+
+Esta decisão substitui qualquer formulação anterior que colocasse o RCM português acima da CIMA na hierarquia operacional de elaboração das posologias. A prioridade definida é documental/editorial: a CIMA é a referência principal de trabalho do prontuário. Não altera a natureza jurídica dos documentos nem transforma uma ficha técnica espanhola em autorização portuguesa.
+
+A auditoria passa a ser de **conformidade de todas as posologias com a ficha técnica CIMA aplicável**, e não apenas de campos vazios nem de cobertura face à edição de 2012. Deve abranger todas as fichas ativas, incluindo doses já preenchidas, e verificar:
+- correspondência da substância/sal, apresentação, concentração, forma farmacêutica e via;
+- indicação e regime específico, dose, intervalo, duração, dose máxima e critérios de suspensão;
+- ajustes renal/hepático, diálise, idade/peso e populações especiais, apenas quando descritos;
+- contraindicações, advertências e restrições que condicionem a utilização do regime;
+- versão/data da ficha técnica e rastreabilidade até à secção de origem.
+
+A lista de medicamentos deixa de ser limitada pelos 1 308 itens da edição de 2012. A cobertura deve ser construída a partir do inventário CIMA e de fontes regulatórias alternativas para substâncias/apresentações sem correspondência CIMA. O inventário automático é apenas um mecanismo de descoberta: cada candidato exige confirmação manual da identidade, apresentação, via, indicação e estado documental antes de criar ou alterar uma monografia.
+
+**Estados e transparência:** manter a distinção entre fonte principal utilizada, confronto com documentação portuguesa e validação clínica. Quando a posologia vier da CIMA, identificá-la como «base de trabalho — CIMA/AEMPS (Espanha)» e como provisória até revisão clínica; registar separadamente qualquer RCM português consultado e as divergências encontradas. Não atribuir validação clínica automaticamente.
+
+**Critério de conclusão:** todas as posologias ativas revistas contra uma FT CIMA adequada ou, quando isso não seja possível, contra uma fonte regulamentar oficial alternativa devidamente justificada; toda a ficha deve ter proveniência e estado explícitos. As situações sem fonte credível permanecem identificadas como lacunas — nunca preencher por inferência.
