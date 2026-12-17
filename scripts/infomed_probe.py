@@ -83,7 +83,7 @@ def main():
             report["pages"][key] = {"status": status, "final_url": urlparse(final_url)._replace(query="", fragment="").geturl(),
                 "content_type": content_type, "bytes": len(html.encode("utf-8")),
                 "forms": parser.forms, "fields": parser.inputs, "document_links": doc_links,
-                "jsf_detected": bool(re.search(r"javax\\.faces|jakarta\\.faces|jsf", html, re.I))}
+                "jsf_detected": bool(re.search(r"javax\.faces|jakarta\.faces|jsf", html, re.I))}
         except (HTTPError, URLError, TimeoutError, OSError) as exc:
             report["pages"][key] = {"error": f"{type(exc).__name__}: {exc}"}
     output = json.dumps(report, ensure_ascii=False, indent=2)
