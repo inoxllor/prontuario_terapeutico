@@ -37,7 +37,7 @@ Automação gratuita já ligada (D26):
 - `pr-agent.yml`: segundo revisor grátis (PR-Agent da Qodo com Gemini) em cada PR; comandos `/review`, `/ask`, `/improve` nos comentários.
 - `gemini-coderabbit.yml`: o Gemini CLI aplica as correções não clínicas pedidas pelo CodeRabbit; as clínicas ficam para o Claude/RG.
 - `cima-alteracoes.yml` (semanal): issue com as fichas cuja FT mudou na CIMA; `ema-novidades.yml` (mensal): novidades da EMA.
-- `fichas-associacoes-ema.yml` (mensal): associações montadas a partir dos componentes com a mesma via (`rascunho-componentes`) e fichas a partir do RCM em português da EMA (`rascunho-ema`), em PR (D28).
+- `reconciliacao-integral.yml` (semanal, prioridade, D29): reconciliar → CIMA → associações por componentes (`rascunho-componentes`) → RCM em português da EMA (`rascunho-ema`) → triagem → relatório `docs/cobertura/cobertura.md`, num PR. DCI relevante = lista do PT menos `docs/cobertura/excluidas.json` (com motivo). Cobertura ≠ validação.
 - `gemini-interacoes.yml` (semanal): o Gemini propõe `int` a partir da secção 4.5, só com alvos do vocabulário (`interacoes-automaticas`), em PR.
 - `ligacoes-partidas.yml` (semanal): issue com as ligações `rcm` que deixaram de responder. `.github/dependabot.yml`: atualizações de npm, ações e pip.
 - Bots que acrescentam fichas usam `scripts/atualizar-total-fichas.mjs` e `scripts/versoes.mjs --atualizar`.

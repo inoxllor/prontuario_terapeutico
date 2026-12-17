@@ -1,0 +1,165 @@
+#!/usr/bin/env node
+/**
+ * Relatório de cobertura das DCI do Prontuário Terapêutico (11.ª ed., const PT) pelas fichas,
+ * por grupo farmacoterapêutico, e dos campos ainda não confirmados em cada ficha.
+ *
+ * COBERTURA NÃO É VALIDAÇÃO: uma DCI está «coberta» se tem ficha (mesmo rascunho); o estado
+ * da ficha (validada, redigida, tradução automática, rascunho) é contado à parte.
+ *
+ * DCI relevante (D29): todas as DCI da lista do PT contam, exceto as que estão em
+ * docs/cobertura/excluidas.json com motivo (ex.: «sem AIM em Portugal», confirmado pelo RG ou
+ * pelo Infomed). As DCI sem ficha e sem fonte automática (nem CIMA nem EMA) ficam como
+ * «relevância a confirmar no Infomed»: continuam a contar até alguém as excluir com motivo.
+ *
+ * Uso: node scripts/cobertura.mjs [--triagem triagem.json] --md saida.md --json saida.json
+ *   --triagem: saída de scripts/triagem_sem_cima.py (motivo de cada DCI sem ficha).
+ */
+import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
+import { join, dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { extrairPT, extrairBase } from "./lib/dados.mjs";
+
+const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
+const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
+const fMd = arg("--md"), fJson = arg("--json"), fTri = arg("--triagem");
+if (!fMd || !fJson) { console.error("Uso: --md saida.md --json saida.json [--triagem triagem.json]"); process.exit(2); }
+
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const nd = (s) => norm(String(s).replace(/\(.*?\)/g, "")).replace(/\s+/g, " ").trim();
+function near(a, b) {  // mesma regra do site e de reconciliar.mjs
+  if (a === b) return true;
+  const [l, s] = a.length > b.length ? [a, b] : [b, a];
+  return l.startsWith(s + " ") && !l.slice(s.length).includes("+");
+}
+
+const html = readFileSync(join(raiz, "index.html"), "utf8");
+const PT = extrairPT(html);
+const porId = new Map();
+for (const f of extrairBase(html)) porId.set(f.id, f);
+for (const n of readdirSync(join(raiz, "edicao")).filter((n) => /^g\d\d\.json$/.test(n)).sort())
+  for (const f of JSON.parse(readFileSync(join(raiz, "edicao", n), "utf8"))) porId.set(f.id, f);
+for (const f of JSON.parse(readFileSync(join(raiz, "farmacos.json"), "utf8"))) porId.set(f.id, f);
+const fichas = [...porId.values()];
+
+const fExc = join(raiz, "docs", "cobertura", "excluidas.json");
+const excluidas = existsSync(fExc) ? JSON.parse(readFileSync(fExc, "utf8")).dci || [] : [];
+const excl = (g, n) => excluidas.find((e) => String(e.grupo) === g && nd(e.dci) === nd(n));
+const triagem = fTri ? JSON.parse(readFileSync(resolve(fTri), "utf8")) : [];
+const motivoTri = (c, n) => triagem.find((t) => t.codigo === c && nd(t.dci) === nd(n))?.categoria;
+
+// Estado da ficha (do mais ao menos revisto) e campos por confirmar.
+const PH = /Informação não disponível|Rascunho: consultar/;
+const CLINICOS = ["ind", "pos", "ir", "ih", "ped", "ci", "prec", "intx", "ea", "gr", "al"];
+function estado(f) {
+  const t = f.tags || "";
+  if (f.validada) return "validada";
+  if (/traducao-automatica/.test(t)) return "traducao-automatica";
+  if (/rascunho-componentes/.test(t)) return "rascunho-componentes";
+  if (/rascunho-(cima|ema)/.test(t)) return "rascunho";
+  return "redigida";
+}
+function porConfirmar(f) {
+  const p = [];
+  if (!f.marcas || /confirmar/i.test(f.marcas)) p.push("marcas");
+  if (!f.apres || /confirmar/i.test(f.apres)) p.push("apres");
+  const vazios = CLINICOS.filter((c) => !f[c] || PH.test(f[c]));
+  if (vazios.length) p.push("texto clínico: " + vazios.join(", "));
+  if (/traducao-automatica/.test(f.tags || "")) p.push("tradução automática por rever");
+  if (/interacoes-automaticas/.test(f.tags || "")) p.push("interações automáticas por rever");
+  if (!f.fonte) p.push("fonte");
+  if (!f.validada) p.push("validação clínica");
+  return p;
+}
+
+const ESTADOS = ["validada", "redigida", "traducao-automatica", "rascunho", "rascunho-componentes"];
+const grupos = {};
+const linhas = [];
+for (const c of Object.keys(PT.dci)) for (const n of PT.dci[c]) {
+  const g = c.split(".")[0];
+  const G = (grupos[g] ||= { total: 0, excluidas: 0, cobertas: 0, outroGrupo: 0, semFicha: 0, aConfirmarInfomed: 0, estados: Object.fromEntries(ESTADOS.map((e) => [e, 0])) });
+  G.total++;
+  const e = excl(g, n);
+  if (e) { G.excluidas++; linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "excluida", motivo: e.motivo }); continue; }
+  const f = fichas.find((d) => String(d.grupo) === g && near(nd(n), nd(d.dci)));
+  if (f) {
+    G.cobertas++; G.estados[estado(f)]++;
+    linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "coberta", id: f.id, estado: estado(f), porConfirmar: porConfirmar(f) });
+    continue;
+  }
+  const o = fichas.find((d) => near(nd(n), nd(d.dci)));
+  if (o) { G.outroGrupo++; linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "noutro-grupo", id: o.id }); continue; }
+  G.semFicha++;
+  const m = motivoTri(c, n) || (n.includes("+") ? "associacao" : "sem-triagem");
+  const soInfomed = ["sem-fonte", "sem-componentes", "componentes-parcial"].includes(m);
+  if (soInfomed) G.aConfirmarInfomed++;
+  linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "sem-ficha", motivo: m, soInfomed });
+}
+
+const soma = (k) => Object.values(grupos).reduce((s, G) => s + G[k], 0);
+const T = { total: soma("total"), excluidas: soma("excluidas"), cobertas: soma("cobertas"), outroGrupo: soma("outroGrupo"), semFicha: soma("semFicha"), aConfirmarInfomed: soma("aConfirmarInfomed") };
+const relevantes = T.total - T.excluidas;
+const pct = (a, b) => (b ? ((100 * a) / b).toFixed(1).replace(".", ",") + " %" : "–");
+const hoje = new Date().toISOString().slice(0, 10);
+const cobertas = linhas.filter((l) => l.situacao === "coberta");
+const conta = (re) => cobertas.filter((l) => l.porConfirmar.some((p) => re.test(p))).length;
+
+const MOTIVOS = {
+  "sem-fonte": "nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador",
+  "cima-filtrado": "existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo",
+  "cima-grafia": "nome parecido na CIMA: confirmar se é a mesma substância",
+  ema: "medicamento na EMA mas não aproveitável automaticamente (outra forma, indicação ou retirado)",
+  "componentes-parcial": "associação: falta ficha de algum componente com a mesma via",
+  "sem-componentes": "associação: nenhum componente tem ficha",
+  componentes: "associação: componentes com ficha mas de outra via",
+  associacao: "associação sem FT na CIMA",
+  "sem-triagem": "ainda não triada",
+};
+
+const out = [];
+out.push(`# Cobertura das DCI do Prontuário — ${hoje}`, "");
+out.push("Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.", "");
+out.push(`- DCI na classificação do PT (11.ª ed.): **${T.total}**; excluídas com motivo: ${T.excluidas}; **relevantes: ${relevantes}**.`);
+out.push(`- Com ficha no grupo: **${T.cobertas} (${pct(T.cobertas, relevantes)})**; com ficha só noutro grupo: ${T.outroGrupo}; sem ficha: ${T.semFicha} (${T.aConfirmarInfomed} só resolúveis com o Infomed/RCM português).`);
+out.push(`- Fichas que cobrem DCI do PT: ${cobertas.length}; validadas: ${cobertas.filter((l) => l.estado === "validada").length} (${pct(cobertas.filter((l) => l.estado === "validada").length, relevantes)} das relevantes).`, "");
+out.push("**Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo (por exemplo, sem AIM em Portugal confirmado no Infomed). As DCI sem fonte automática não são excluídas por suposição: ficam «a confirmar no Infomed».", "");
+
+out.push("## Cobertura por grupo", "");
+out.push("| Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|");
+for (const g of Object.keys(grupos).sort((a, b) => a - b)) {
+  const G = grupos[g], E = G.estados;
+  out.push(`| ${g} | ${G.total} | ${G.excluidas} | ${G.cobertas} | ${pct(G.cobertas, G.total - G.excluidas)} | ${E.validada} | ${E.redigida} | ${E["traducao-automatica"]} | ${E.rascunho} | ${E["rascunho-componentes"]} | ${G.outroGrupo} | ${G.semFicha} | ${G.aConfirmarInfomed} |`);
+}
+out.push(`| **Total** | ${T.total} | ${T.excluidas} | ${T.cobertas} | ${pct(T.cobertas, relevantes)} | | | | | | ${T.outroGrupo} | ${T.semFicha} | ${T.aConfirmarInfomed} |`, "");
+
+out.push("## Campos não confirmados nas fichas que cobrem DCI do PT", "");
+out.push("| Campo | Fichas | Quem resolve |", "|---|---|---|");
+out.push(`| Marcas por confirmar | ${conta(/^marcas$/)} | Infomed ou base de dados do Infarmed (não automatizável: robots.txt) |`);
+out.push(`| Apresentações por confirmar | ${conta(/^apres$/)} | Infomed ou base de dados do Infarmed |`);
+out.push(`| Texto clínico em falta | ${conta(/^texto clínico/)} | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |`);
+out.push(`| Tradução automática por rever | ${conta(/tradução automática/)} | RG |`);
+out.push(`| Interações automáticas por rever | ${conta(/interações automáticas/)} | RG |`);
+out.push(`| Sem fonte registada | ${conta(/^fonte$/)} | Claude/RG |`);
+out.push(`| Sem validação clínica | ${conta(/validação clínica/)} | RG |`, "");
+
+out.push("## DCI sem ficha, por motivo", "");
+out.push("| Motivo | N.º |", "|---|---|");
+const semF = linhas.filter((l) => l.situacao === "sem-ficha");
+for (const [k, t] of Object.entries(MOTIVOS)) { const n = semF.filter((l) => l.motivo === k).length; if (n) out.push(`| ${t} | ${n} |`); }
+out.push("");
+for (const g of Object.keys(grupos).sort((a, b) => a - b)) {
+  const L = semF.filter((l) => String(l.grupo) === g);
+  if (!L.length) continue;
+  out.push(`<details><summary>Grupo ${g} — ${L.length} sem ficha</summary>`, "");
+  for (const l of L) out.push(`- ${l.codigo} ${l.dci} — ${MOTIVOS[l.motivo] || l.motivo}${l.soInfomed ? " **(Infomed)**" : ""}`);
+  out.push("", "</details>", "");
+}
+const og = linhas.filter((l) => l.situacao === "noutro-grupo");
+if (og.length) {
+  out.push(`## Com ficha só noutro grupo (${og.length})`, "", "Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de um fármaco sistémico): não conta como coberta.", "");
+  out.push(`<details><summary>Lista</summary>`, "");
+  for (const l of og) out.push(`- ${l.codigo} ${l.dci} → \`${l.id}\``);
+  out.push("", "</details>", "");
+}
+writeFileSync(resolve(fMd), out.join("\n") + "\n");
+writeFileSync(resolve(fJson), JSON.stringify({ data: hoje, criterio: "PT 11.ª ed. menos docs/cobertura/excluidas.json", totais: { ...T, relevantes }, grupos, dci: linhas }, null, 1) + "\n");
+console.log(JSON.stringify({ ...T, relevantes, cobertura: pct(T.cobertas, relevantes) }));
