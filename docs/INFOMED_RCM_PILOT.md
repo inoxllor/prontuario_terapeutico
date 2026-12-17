@@ -79,3 +79,8 @@ Acceptance status for this one-document pilot: catalogue search **passed**, one 
 
 Expand the controlled pilot to five medicines with different pharmaceutical forms, then build the incremental catalogue synchronizer. The full synchronizer must deduplicate by MED ID/AIM/presentation, track changed RCMs by SHA-256, and create reviewable JSON proposals; it must not write clinical content directly into production fiches.
 
+
+## Five-medicine expansion
+
+The pilot workflow is being expanded to five DCI queries: paracetamol, ibuprofeno, amoxicilina, omeprazol and metformina. For each query it will download only the first matching RCM, validate the PDF, extract sections and store the result in a short-lived Actions artifact. This tests the same pipeline against different products before catalog-wide scheduling.
+
