@@ -81,7 +81,7 @@ def e_rascunho(f: dict) -> bool:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--secoes", required=True, help="ficheiro .json.gz com o texto das FT")
+    ap.add_argument("--secoes", required=True, nargs="+", help="ficheiro(s) .json.gz com o texto das FT")
     ap.add_argument("--grupo", type=int, action="append")
     ap.add_argument("--limite", type=int, default=20)
     ap.add_argument("--intervalo", type=float, default=7.0, help="segundos entre pedidos (quota grátis)")
@@ -91,8 +91,10 @@ def main() -> None:
     if not chave:
         raise SystemExit("GEMINI_API_KEY em falta")
     modelo = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    with gzip.open(RAIZ / a.secoes, "rt", encoding="utf-8") as fh:
-        secoes = json.load(fh)
+    secoes: dict = {}
+    for caminho in a.secoes:
+        with gzip.open(RAIZ / caminho, "rt", encoding="utf-8") as fh:
+            secoes.update(json.load(fh))
     hoje = date.today().strftime("%d-%m-%Y")
     feitos, falhas = [], []
     for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
