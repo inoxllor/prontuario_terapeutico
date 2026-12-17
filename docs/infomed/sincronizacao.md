@@ -11,8 +11,8 @@ Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, 
 | Fichas | 1106 |
 | Com medicamento comercializado (mesma substância e via) | 950 |
 | Sem correspondência no Infomed | 156 |
-| Marcas preenchidas nesta execução | 78 |
-| Apresentações preenchidas nesta execução | 84 |
+| Marcas preenchidas nesta execução | 1 |
+| Apresentações preenchidas nesta execução | 7 |
 | Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 157 |
 | Substâncias comercializadas em Portugal sem ficha | 799 |
 | DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |

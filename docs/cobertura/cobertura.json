@@ -1,23 +1,23 @@
 {
  "data": "2026-12-17",
- "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json",
+ "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 0,
+  "excluidas": 223,
   "cobertas": 1017,
   "outroGrupo": 20,
-  "semFicha": 271,
-  "aConfirmarInfomed": 230,
-  "relevantes": 1308
+  "semFicha": 48,
+  "aConfirmarInfomed": 34,
+  "relevantes": 1085
  },
  "grupos": {
   "1": {
    "total": 124,
-   "excluidas": 0,
+   "excluidas": 15,
    "cobertas": 103,
    "outroGrupo": 3,
-   "semFicha": 18,
-   "aConfirmarInfomed": 10,
+   "semFicha": 3,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 44,
     "redigida": 19,
@@ -28,11 +28,11 @@
   },
   "2": {
    "total": 199,
-   "excluidas": 0,
+   "excluidas": 20,
    "cobertas": 177,
    "outroGrupo": 1,
-   "semFicha": 21,
-   "aConfirmarInfomed": 19,
+   "semFicha": 1,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 70,
     "redigida": 5,
@@ -43,11 +43,11 @@
   },
   "3": {
    "total": 141,
-   "excluidas": 0,
+   "excluidas": 20,
    "cobertas": 119,
    "outroGrupo": 0,
-   "semFicha": 22,
-   "aConfirmarInfomed": 20,
+   "semFicha": 2,
+   "aConfirmarInfomed": 2,
    "estados": {
     "validada": 58,
     "redigida": 0,
@@ -58,11 +58,11 @@
   },
   "4": {
    "total": 62,
-   "excluidas": 0,
+   "excluidas": 9,
    "cobertas": 48,
    "outroGrupo": 0,
-   "semFicha": 14,
-   "aConfirmarInfomed": 11,
+   "semFicha": 5,
+   "aConfirmarInfomed": 4,
    "estados": {
     "validada": 20,
     "redigida": 3,
@@ -73,11 +73,11 @@
   },
   "5": {
    "total": 51,
-   "excluidas": 0,
+   "excluidas": 13,
    "cobertas": 36,
    "outroGrupo": 0,
-   "semFicha": 15,
-   "aConfirmarInfomed": 13,
+   "semFicha": 2,
+   "aConfirmarInfomed": 2,
    "estados": {
     "validada": 21,
     "redigida": 1,
@@ -88,11 +88,11 @@
   },
   "6": {
    "total": 127,
-   "excluidas": 0,
+   "excluidas": 39,
    "cobertas": 82,
    "outroGrupo": 2,
-   "semFicha": 43,
-   "aConfirmarInfomed": 40,
+   "semFicha": 4,
+   "aConfirmarInfomed": 3,
    "estados": {
     "validada": 24,
     "redigida": 1,
@@ -103,11 +103,11 @@
   },
   "7": {
    "total": 50,
-   "excluidas": 0,
+   "excluidas": 8,
    "cobertas": 41,
    "outroGrupo": 1,
-   "semFicha": 8,
-   "aConfirmarInfomed": 8,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 15,
     "redigida": 0,
@@ -118,11 +118,11 @@
   },
   "8": {
    "total": 95,
-   "excluidas": 0,
+   "excluidas": 7,
    "cobertas": 86,
    "outroGrupo": 0,
-   "semFicha": 9,
-   "aConfirmarInfomed": 8,
+   "semFicha": 2,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 29,
     "redigida": 2,
@@ -133,11 +133,11 @@
   },
   "9": {
    "total": 80,
-   "excluidas": 0,
+   "excluidas": 17,
    "cobertas": 52,
    "outroGrupo": 1,
-   "semFicha": 27,
-   "aConfirmarInfomed": 20,
+   "semFicha": 10,
+   "aConfirmarInfomed": 4,
    "estados": {
     "validada": 26,
     "redigida": 2,
@@ -148,11 +148,11 @@
   },
   "10": {
    "total": 25,
-   "excluidas": 0,
+   "excluidas": 2,
    "cobertas": 22,
    "outroGrupo": 1,
-   "semFicha": 2,
-   "aConfirmarInfomed": 2,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 9,
     "redigida": 1,
@@ -163,11 +163,11 @@
   },
   "11": {
    "total": 40,
-   "excluidas": 0,
+   "excluidas": 14,
    "cobertas": 24,
    "outroGrupo": 1,
-   "semFicha": 15,
-   "aConfirmarInfomed": 13,
+   "semFicha": 1,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 2,
     "redigida": 0,
@@ -193,11 +193,11 @@
   },
   "13": {
    "total": 125,
-   "excluidas": 0,
+   "excluidas": 35,
    "cobertas": 82,
    "outroGrupo": 2,
-   "semFicha": 41,
-   "aConfirmarInfomed": 37,
+   "semFicha": 6,
+   "aConfirmarInfomed": 5,
    "estados": {
     "validada": 16,
     "redigida": 0,
@@ -208,11 +208,11 @@
   },
   "14": {
    "total": 24,
-   "excluidas": 0,
+   "excluidas": 5,
    "cobertas": 14,
    "outroGrupo": 2,
-   "semFicha": 8,
-   "aConfirmarInfomed": 6,
+   "semFicha": 3,
+   "aConfirmarInfomed": 2,
    "estados": {
     "validada": 3,
     "redigida": 0,
@@ -223,11 +223,11 @@
   },
   "15": {
    "total": 79,
-   "excluidas": 0,
+   "excluidas": 12,
    "cobertas": 64,
    "outroGrupo": 3,
-   "semFicha": 12,
-   "aConfirmarInfomed": 9,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 14,
     "redigida": 0,
@@ -238,11 +238,11 @@
   },
   "16": {
    "total": 52,
-   "excluidas": 0,
+   "excluidas": 5,
    "cobertas": 43,
    "outroGrupo": 2,
-   "semFicha": 7,
-   "aConfirmarInfomed": 5,
+   "semFicha": 2,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 12,
     "redigida": 0,
@@ -253,11 +253,11 @@
   },
   "18": {
    "total": 21,
-   "excluidas": 0,
+   "excluidas": 2,
    "cobertas": 12,
    "outroGrupo": 0,
-   "semFicha": 9,
-   "aConfirmarInfomed": 9,
+   "semFicha": 7,
+   "aConfirmarInfomed": 7,
    "estados": {
     "validada": 7,
     "redigida": 0,
@@ -428,9 +428,9 @@
    "grupo": 1,
    "codigo": "1.1.2.1",
    "dci": "Cefatrizina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -462,17 +462,17 @@
    "grupo": 1,
    "codigo": "1.1.2.2",
    "dci": "Cefeprozil",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
    "codigo": "1.1.2.2",
    "dci": "Cefonicida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -511,9 +511,9 @@
    "grupo": 1,
    "codigo": "1.1.2.3",
    "dci": "Cefetamet",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -530,9 +530,9 @@
    "grupo": 1,
    "codigo": "1.1.2.3",
    "dci": "Cefodizima sódica",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -746,9 +746,9 @@
    "grupo": 1,
    "codigo": "1.1.8",
    "dci": "Telitromicina",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -783,9 +783,9 @@
    "grupo": 1,
    "codigo": "1.1.10",
    "dci": "Lomefloxacina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -971,9 +971,9 @@
    "grupo": 1,
    "codigo": "1.1.12",
    "dci": "Ácido para-aminossalicílico",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1151,9 +1151,9 @@
    "grupo": 1,
    "codigo": "1.3.1.1",
    "dci": "Indinavir",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1172,9 +1172,9 @@
    "grupo": 1,
    "codigo": "1.3.1.1",
    "dci": "Nelfinavir",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1301,9 +1301,9 @@
    "grupo": 1,
    "codigo": "1.3.1.3",
    "dci": "Didanosina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1348,9 +1348,9 @@
    "grupo": 1,
    "codigo": "1.3.1.3",
    "dci": "Estavudina",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1535,9 +1535,9 @@
    "grupo": 1,
    "codigo": "1.4.1",
    "dci": "Piperazina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-grafia",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1557,9 +1557,9 @@
    "grupo": 1,
    "codigo": "1.4.2",
    "dci": "Artesunato + mefloquina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1590,9 +1590,9 @@
    "grupo": 1,
    "codigo": "1.4.2",
    "dci": "Halofantrina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 1,
@@ -1780,9 +1780,9 @@
    "grupo": 2,
    "codigo": "2.4",
    "dci": "Brometo de distigmina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -1863,9 +1863,9 @@
    "grupo": 2,
    "codigo": "2.5.2",
    "dci": "Mesilato de di-hidroergocriptina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-grafia",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -2243,9 +2243,9 @@
    "grupo": 2,
    "codigo": "2.7",
    "dci": "Tropissetrom",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -2424,9 +2424,9 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Halazepam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -2504,9 +2504,9 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Prazepam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -2628,9 +2628,9 @@
    "grupo": 2,
    "codigo": "2.9.2",
    "dci": "Flufenazina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -2823,9 +2823,9 @@
    "grupo": 2,
    "codigo": "2.9.3",
    "dci": "Amitriptilina + perfenazina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3051,9 +3051,9 @@
    "grupo": 2,
    "codigo": "2.9.3",
    "dci": "Milnaciprano",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3217,17 +3217,17 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Clorofeniramina + paracetamol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Flupirtina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3265,9 +3265,9 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Paracetamol + bromofeniramina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3312,9 +3312,9 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Paracetamol + mepiramina + cafeína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3455,17 +3455,17 @@
    "grupo": 2,
    "codigo": "2.11",
    "dci": "Mesilato de di-hidroergotamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
    "codigo": "2.11",
    "dci": "Paracetamol + codeína + buclizina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3573,9 +3573,9 @@
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Aceglumato de deanol + heptaminol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3607,25 +3607,25 @@
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Deanol + ácido ascórbico + para-aminobenzoato de magnésio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Deanol + glicerofosfato de magnésio + hesperidina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Deanol + gluco-heptonato de cálcio + lisina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3672,9 +3672,9 @@
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Hidrolisado cerebral de porco",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3719,9 +3719,9 @@
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Piritinol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 2,
@@ -3949,9 +3949,9 @@
    "grupo": 3,
    "codigo": "3.3",
    "dci": "Etilefrina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4407,9 +4407,9 @@
    "grupo": 3,
    "codigo": "3.4.2.2",
    "dci": "Amlodipina + olmesartan",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4596,9 +4596,9 @@
    "grupo": 3,
    "codigo": "3.4.3",
    "dci": "Amlodipina + olmesartan",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4661,9 +4661,9 @@
    "grupo": 3,
    "codigo": "3.4.3",
    "dci": "Isradipina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4700,9 +4700,9 @@
    "grupo": 3,
    "codigo": "3.4.3",
    "dci": "Nilvadipina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4752,9 +4752,9 @@
    "grupo": 3,
    "codigo": "3.4.4.2.1",
    "dci": "Acebutolol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4831,9 +4831,9 @@
    "grupo": 3,
    "codigo": "3.4.4.2.2",
    "dci": "Tertatolol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4946,9 +4946,9 @@
    "grupo": 3,
    "codigo": "3.5.1",
    "dci": "Nicorandilo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -4981,9 +4981,9 @@
    "grupo": 3,
    "codigo": "3.5.2",
    "dci": "Codergocrina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5016,9 +5016,9 @@
    "grupo": 3,
    "codigo": "3.5.2",
    "dci": "Naftidrofurilo",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5072,17 +5072,17 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Centela",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Cromocarbo dietilamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5132,9 +5132,9 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Hesperidina + ruscus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5153,17 +5153,17 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Oxerrutinas",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Troxerrutina + “heparinóide”",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5272,17 +5272,17 @@
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Ciprofibrato",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Etofibrato",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5315,17 +5315,17 @@
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Ácido nicotínico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Ácido nicotínico + laropiprant",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5352,9 +5352,9 @@
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Multivitaminas + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 3,
@@ -5382,9 +5382,9 @@
    "grupo": 4,
    "codigo": "4.1.1",
    "dci": "Ácido fólico + complexo",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -5492,9 +5492,9 @@
    "grupo": 4,
    "codigo": "4.1.2",
    "dci": "Cianocobalamina + sais minerais",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -5632,9 +5632,9 @@
    "grupo": 4,
    "codigo": "4.2",
    "dci": "Molgramostim",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -5684,17 +5684,17 @@
    "grupo": 4,
    "codigo": "4.3.1.1",
    "dci": "Parnaparina sódica",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
    "codigo": "4.3.1.1",
    "dci": "Reviparina sódica",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -5954,9 +5954,9 @@
    "grupo": 4,
    "codigo": "4.3.2",
    "dci": "Estreptoquinase",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -5985,9 +5985,9 @@
    "grupo": 4,
    "codigo": "4.3.2",
    "dci": "Uroquinase",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -6006,9 +6006,9 @@
    "grupo": 4,
    "codigo": "4.4.1",
    "dci": "Aprotinina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 4,
@@ -6036,9 +6036,9 @@
    "grupo": 4,
    "codigo": "4.4.2",
    "dci": "Hemocoagulase",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6066,9 +6066,9 @@
    "grupo": 5,
    "codigo": "5.1.1",
    "dci": "Brometo de ipratrópio + fenoterol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6141,9 +6141,9 @@
    "grupo": 5,
    "codigo": "5.1.1",
    "dci": "Procaterol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6188,9 +6188,9 @@
    "grupo": 5,
    "codigo": "5.1.2",
    "dci": "Brometo de ipratrópio + fenoterol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6276,9 +6276,9 @@
    "grupo": 5,
    "codigo": "5.1.3.2",
    "dci": "Zafirlucaste",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6293,9 +6293,9 @@
    "grupo": 5,
    "codigo": "5.1.4",
    "dci": "Diprofilina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6312,9 +6312,9 @@
    "grupo": 5,
    "codigo": "5.1.5",
    "dci": "Ácido cromoglícico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6333,9 +6333,9 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Butamirato",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6352,9 +6352,9 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Codeína + feniltoloxamina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6371,9 +6371,9 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Dextrometorfano + efedrina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6492,9 +6492,9 @@
    "grupo": 5,
    "codigo": "5.2.2",
    "dci": "Fenspirida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6527,9 +6527,9 @@
    "grupo": 5,
    "codigo": "5.2.3",
    "dci": "Cânfora + eucaliptol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
@@ -6543,17 +6543,17 @@
    "grupo": 5,
    "codigo": "5.2.3",
    "dci": "Erisimo officinalis",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 5,
    "codigo": "5.2.3",
    "dci": "Óleo essencial de eucalipto + cânfora + mentol + óleo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6585,9 +6585,9 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Benzidamina + benzocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6607,25 +6607,25 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Benzocaína + cloreto de cetilpiridínio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Benzocaína + cloreto de dequalínio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Brometo de domifeno",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6639,17 +6639,17 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + benzocaína + tripsina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + cinchocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6663,9 +6663,9 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloreto de zinco + mentol + salicilato de metilo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6678,17 +6678,17 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloro-hexidina + clorobutanol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Dectaflúor + fluoreto de sódio + olaflúor",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6720,9 +6720,9 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Fluoreto de sódio + fluorofosfato de sódio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6741,9 +6741,9 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Fusafungina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6762,9 +6762,9 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Iodeto de tibezónio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6804,9 +6804,9 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Salicilato de colina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6942,9 +6942,9 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Fosfato de alumínio",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6963,9 +6963,9 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -6997,9 +6997,9 @@
    "grupo": 6,
    "codigo": "6.2.2.2",
    "dci": "Cimetidina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7111,9 +7111,9 @@
    "grupo": 6,
    "codigo": "6.3.1",
    "dci": "Cisaprida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7178,9 +7178,9 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Beladona + fenolftaleína e",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7195,17 +7195,17 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Bisacodilo + sene",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Cascara + sene e outras",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7224,17 +7224,17 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Docusato de sódio + sorbitol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Gelatina + glicerol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7253,9 +7253,9 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Maçã reineta + manitol + sene",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7274,9 +7274,9 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Sene",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7295,9 +7295,9 @@
    "grupo": 6,
    "codigo": "6.3.2.1.3",
    "dci": "Bassorina + amieiro negro",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7316,9 +7316,9 @@
    "grupo": 6,
    "codigo": "6.3.2.1.3",
    "dci": "Ispagula (tegumento) + ispagula (semente)",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7337,9 +7337,9 @@
    "grupo": 6,
    "codigo": "6.3.2.1.4",
    "dci": "Fosfato dissódico + fosfato",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7407,9 +7407,9 @@
    "grupo": 6,
    "codigo": "6.3.2.2.1",
    "dci": "Óleo essencial de hortelã",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7507,9 +7507,9 @@
    "grupo": 6,
    "codigo": "6.4",
    "dci": "Clorodiazepóxido + brometo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7524,17 +7524,17 @@
    "grupo": 6,
    "codigo": "6.4",
    "dci": "Propinoxato",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.4",
    "dci": "Tiropramida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7566,9 +7566,9 @@
    "grupo": 6,
    "codigo": "6.6",
    "dci": "Amilase + bromoprida + lipase + pepsina + simeticone",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7633,9 +7633,9 @@
    "grupo": 6,
    "codigo": "6.6",
    "dci": "Tilactase",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7706,9 +7706,9 @@
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Hidrocortisona + fenilefrina + lidocaína + tetracaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7727,9 +7727,9 @@
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Óxido de zinco + dióxido de titânio + tetracaína",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7761,9 +7761,9 @@
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Prednisolona + “heparinóide”",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -7837,25 +7837,25 @@
    "grupo": 6,
    "codigo": "6.9.1",
    "dci": "Ácido dimecrótico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.9.1",
    "dci": "Galium molugo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
    "codigo": "6.9.1",
    "dci": "Glucoronamida + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 6,
@@ -8042,9 +8042,9 @@
    "grupo": 7,
    "codigo": "7.1.2",
    "dci": "Nifuratel + nistatina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
@@ -8096,25 +8096,25 @@
    "grupo": 7,
    "codigo": "7.1.3",
    "dci": "Cloroquinaldol + promestrieno",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
    "codigo": "7.1.3",
    "dci": "Estriol + lactobacillus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
    "codigo": "7.1.3",
    "dci": "Policresuleno",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
@@ -8129,9 +8129,9 @@
    "grupo": 7,
    "codigo": "7.2.3",
    "dci": "Isoxsuprina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
@@ -8252,17 +8252,17 @@
    "grupo": 7,
    "codigo": "7.4.2.1",
    "dci": "Mepartricina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
    "codigo": "7.4.2.1",
    "dci": "Pygeum africanum + sabal serulata",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
@@ -8412,9 +8412,9 @@
    "grupo": 7,
    "codigo": "7.4.3",
    "dci": "Ioimbina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 7,
@@ -8451,9 +8451,9 @@
    "grupo": 8,
    "codigo": "8.1.1",
    "dci": "Prolactina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
@@ -8817,9 +8817,9 @@
    "grupo": 8,
    "codigo": "8.4.1.2",
    "dci": "Insulina humana + insulina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
@@ -9065,9 +9065,9 @@
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Ciproterona + valerato de estradiol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
@@ -9123,9 +9123,9 @@
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Estradiol + gestodeno",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
@@ -9157,17 +9157,17 @@
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Medroxiprogesterona + valerato de estradiol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Norgestrel + valerato de estradiol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
@@ -9413,9 +9413,9 @@
    "grupo": 8,
    "codigo": "8.5.1.3",
    "dci": "Promegestona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 8,
@@ -9550,9 +9550,9 @@
    "grupo": 9,
    "codigo": "9.1.1",
    "dci": "Ácido mefenâmico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -9589,9 +9589,9 @@
    "grupo": 9,
    "codigo": "9.1.2",
    "dci": "Bendazac",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -9720,9 +9720,9 @@
    "grupo": 9,
    "codigo": "9.1.5",
    "dci": "Proglumetacina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -9830,25 +9830,25 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Ácido flufenâmico + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Ácido flufenâmico + “heparinóide”",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Ácido salicílico + “heparinóide”",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -9924,9 +9924,9 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Heparina sódica + salicilato",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -9963,9 +9963,9 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Nicoboxil + nonivamida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10004,9 +10004,9 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Proglumetacina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10028,9 +10028,9 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Salicilato de glicol + mentol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10044,9 +10044,9 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Salicilato de metilo + mentol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10060,9 +10060,9 @@
    "grupo": 9,
    "codigo": "9.2",
    "dci": "Aurotiomalato de sódio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10174,25 +10174,25 @@
    "grupo": 9,
    "codigo": "9.5",
    "dci": "Bromelaína",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
    "codigo": "9.5",
    "dci": "Quimotripsina + tripsina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
    "codigo": "9.5",
    "dci": "Serrapeptase",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10300,9 +10300,9 @@
    "grupo": 9,
    "codigo": "9.6.3",
    "dci": "Carbonato de cólcio + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10345,9 +10345,9 @@
    "grupo": 9,
    "codigo": "9.6.4",
    "dci": "Ranelato de estrôncio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 9,
@@ -10455,17 +10455,17 @@
    "grupo": 10,
    "codigo": "10.1.1",
    "dci": "Mequitazina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 10,
    "codigo": "10.1.1",
    "dci": "Oxatomida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 10,
@@ -10756,25 +10756,25 @@
    "grupo": 11,
    "codigo": "11.3.1.2",
    "dci": "Cocarboxilase",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
    "codigo": "11.3.1.2",
    "dci": "Fitina + glutamina + tiamina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
    "codigo": "11.3.1.2",
    "dci": "Pangamato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -10794,9 +10794,9 @@
    "grupo": 11,
    "codigo": "11.3.1.3",
    "dci": "Alfatocoferol + piridoxina + retinol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -10815,9 +10815,9 @@
    "grupo": 11,
    "codigo": "11.3.1.3",
    "dci": "Cobamamida + cocarboxilase + piridoxina + riboflavina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -10844,9 +10844,9 @@
    "grupo": 11,
    "codigo": "11.3.1.3",
    "dci": "Vitaminas do complexo b + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -10865,9 +10865,9 @@
    "grupo": 11,
    "codigo": "11.3.1.3",
    "dci": "Vitaminas do complexo b + glutamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -10936,25 +10936,25 @@
    "grupo": 11,
    "codigo": "11.3.2.1.1",
    "dci": "Fosfato tricálcico + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
    "codigo": "11.3.2.1.1",
    "dci": "Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
    "codigo": "11.3.2.1.1",
    "dci": "Hidrogenofosfato de cálcio + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -10987,9 +10987,9 @@
    "grupo": 11,
    "codigo": "11.3.2.1.2",
    "dci": "Aspartato de magnésio + aspartato de potássio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -11039,9 +11039,9 @@
    "grupo": 11,
    "codigo": "11.3.2.4",
    "dci": "Bicarbonato de sódio + cloreto",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
@@ -11060,17 +11060,17 @@
    "grupo": 11,
    "codigo": "11.3.3",
    "dci": "Multivitaminas + sais minerais",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 11,
    "codigo": "11.3.3",
    "dci": "Vitaminas do complexo b + cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 12,
@@ -11193,25 +11193,25 @@
    "grupo": 13,
    "codigo": "13.1.1",
    "dci": "Álcool isopropílico + álcool",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.1.1",
    "dci": "Cetrimida",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.1.1",
    "dci": "Cloreto de benzalcónio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11291,9 +11291,9 @@
    "grupo": 13,
    "codigo": "13.1.2",
    "dci": "Clioquinol + ácido salicílico",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11313,9 +11313,9 @@
    "grupo": 13,
    "codigo": "13.1.2",
    "dci": "Retapamulina",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11430,9 +11430,9 @@
    "grupo": 13,
    "codigo": "13.1.3",
    "dci": "Omoconazol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11464,9 +11464,9 @@
    "grupo": 13,
    "codigo": "13.1.3",
    "dci": "Sulfureto de selénio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11498,9 +11498,9 @@
    "grupo": 13,
    "codigo": "13.1.3",
    "dci": "Tolnaftato",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11541,9 +11541,9 @@
    "grupo": 13,
    "codigo": "13.1.4",
    "dci": "Tromantadina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11562,17 +11562,17 @@
    "grupo": 13,
    "codigo": "13.1.5",
    "dci": "Crotamiton",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.1.5",
    "dci": "Fenotrina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11589,65 +11589,65 @@
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Ácido láctico + lecitina de soja",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Ácido salicílico + salicilato",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Ictiol + óleo de soja",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Óleo de soja",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Óxido de zinco + ácido bórico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Óxido de zinco + amido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Ureia + ácido láctico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.2.3",
    "dci": "Ácido bórico + ácido salicílico + óxido de zinco e outras",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11719,9 +11719,9 @@
    "grupo": 13,
    "codigo": "13.3.1",
    "dci": "Ditranol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11741,9 +11741,9 @@
    "grupo": 13,
    "codigo": "13.3.1",
    "dci": "Triamcinolona + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -11840,17 +11840,17 @@
    "grupo": 13,
    "codigo": "13.4.2.1",
    "dci": "Eritromicina + acetato de zinco",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.4.2.1",
    "dci": "Eritromicina + isotretinoína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12051,9 +12051,9 @@
    "grupo": 13,
    "codigo": "13.5",
    "dci": "Probutato de hidrocortisona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12080,9 +12080,9 @@
    "grupo": 13,
    "codigo": "13.6",
    "dci": "Betametasona + clioquinol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12166,9 +12166,9 @@
    "grupo": 13,
    "codigo": "13.6",
    "dci": "Difluocortolona + cloroquinaldol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12214,9 +12214,9 @@
    "grupo": 13,
    "codigo": "13.6",
    "dci": "Hidrocortisona + natamicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12235,17 +12235,17 @@
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Benzocaína + foliculina + retinol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Centela",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12277,9 +12277,9 @@
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Fenoxietanol + triticum",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12298,25 +12298,25 @@
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Óxido de zinco + óleo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Óxido de zinco + talco",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Retinol + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12434,9 +12434,9 @@
    "grupo": 13,
    "codigo": "13.8.2",
    "dci": "Difenidramina + calamina + cânfora",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 13,
@@ -12538,9 +12538,9 @@
    "grupo": 13,
    "codigo": "13.8.6",
    "dci": "Cistina + retinol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 14,
@@ -12576,17 +12576,17 @@
    "grupo": 14,
    "codigo": "14.1.1",
    "dci": "Lisozima + tonzilamina + isobenzidrina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 14,
    "codigo": "14.1.1",
    "dci": "Óleo essencial de tomilho + tintura de benjoim + tintura",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 14,
@@ -12717,9 +12717,9 @@
    "grupo": 14,
    "codigo": "14.1.4",
    "dci": "Ácido cromoglícico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 14,
@@ -12749,9 +12749,9 @@
    "grupo": 14,
    "codigo": "14.2",
    "dci": "Clorobutanol + para-",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 14,
@@ -12777,9 +12777,9 @@
    "grupo": 14,
    "codigo": "14.2",
    "dci": "Dexametasona + neomicina + polimixina b",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 14,
@@ -12847,9 +12847,9 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Dexametasona + framicetina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -12908,9 +12908,9 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Fluorometolona + neomicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -12951,9 +12951,9 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Neomicina + polimixina b",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13012,17 +13012,17 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Prednisolona + neomicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Prednisolona + neomicina + polimixina b",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13120,17 +13120,17 @@
    "grupo": 15,
    "codigo": "15.2.1",
    "dci": "Rimexolona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
    "codigo": "15.2.2",
    "dci": "Bendazac",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13182,9 +13182,9 @@
    "grupo": 15,
    "codigo": "15.2.3",
    "dci": "Ácido cromoglícico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13452,9 +13452,9 @@
    "grupo": 15,
    "codigo": "15.4.3",
    "dci": "Levobunolol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13601,9 +13601,9 @@
    "grupo": 15,
    "codigo": "15.6.1",
    "dci": "Álcool polivinílico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13672,17 +13672,17 @@
    "grupo": 15,
    "codigo": "15.6.3",
    "dci": "Água de hamamelis",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
    "codigo": "15.6.3",
    "dci": "Pirenoxina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 15,
@@ -13767,9 +13767,9 @@
    "grupo": 16,
    "codigo": "16.1.3",
    "dci": "Tegafur + uramustina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 16,
@@ -13788,9 +13788,9 @@
    "grupo": 16,
    "codigo": "16.1.5",
    "dci": "Teniposido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 16,
@@ -13835,9 +13835,9 @@
    "grupo": 16,
    "codigo": "16.2.1.3",
    "dci": "Buserrelina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 16,
@@ -14056,9 +14056,9 @@
    "grupo": 16,
    "codigo": "16.3",
    "dci": "Glicofosfopeptical",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 16,
@@ -14100,9 +14100,9 @@
    "grupo": 16,
    "codigo": "16.3",
    "dci": "Interferão alfa-2b",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 16,
@@ -14433,17 +14433,17 @@
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina viva contra o sarampo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 18,
    "codigo": "18.2",
    "dci": "Lisado de colibacilos",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "automatica": true
   },
   {
    "grupo": 18,
