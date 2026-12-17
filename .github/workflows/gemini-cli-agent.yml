@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   gemini-agent:
-    # Blindagem contra loops com CodeRabbit e outros bots
+    # Blindagem contra loops com outros bots
     if: |
       github.event.comment.user.type != 'Bot' &&
       !endsWith(github.event.comment.user.login, '[bot]') &&

@@ -1,7 +1,7 @@
 name: Tradução das fichas-rascunho (Gemini)
 
 # Traduz e resume para pt-PT o texto espanhol das FT (etiqueta rascunho-cima) e resume o
-# RCM em português da EMA (rascunho-ema) e abre um PR para revisão (CodeRabbit + RG). Tradução automática,
+# RCM em português da EMA (rascunho-ema) e abre um PR para revisão (PR-Agent + RG). Tradução automática,
 # nunca validada: o merge é sempre do RG.
 on:
   schedule:
