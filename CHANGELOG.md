@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Triagem das 580 DCI do PT sem FT na CIMA (`scripts/triagem_sem_cima.py`, relatório `docs/revisoes/2026-12-17-triagem-sem-cima.md`): 71 com grafia espanhola diferente, 69 rejeitadas pelos filtros do bot, 12 com medicamento na EMA, 200 sem fonte (RCM português), 228 associações (36 com todos os componentes já com ficha). Tradução Gemini sobe para 40 fichas por dia.
 - 63 fichas-rascunho de associações a partir da CIMA (mesmas regras de D25); 228 associações sem FT na CIMA listadas, não inventadas. Total 813. Relatório em `docs/revisoes/2026-12-17-associacoes-rascunho-cima.md`. O tradutor Gemini aceita vários ficheiros de secções.
 - 256 fichas-rascunho novas a partir da CIMA (fármacos simples do PT em falta): DCI, grupo/subgrupo, ATC e vias da CIMA, ligação à FT; texto clínico por redigir («consultar a FT, secção 4.x»), marcas e apresentações a confirmar; etiqueta `rascunho-cima`; nenhuma validada. Novo `scripts/gerar_rascunhos_cima.py`; texto espanhol das secções 4.x em `docs/revisoes/cima/`. 352 DCI sem FT na CIMA listadas, não inventadas. Total 750. Relatório em `docs/revisoes/2026-12-17-fichas-rascunho-cima.md`.
 - Fichas novas, grupo 1, lote 1 (não validadas, FT espanhola do CIMA via bot): fenoximetilpenicilina, pivmecilinam, cefoxitina, cefditoreno, minociclina, espiramicina, roxitromicina e norfloxacina; total 492. Relatório em `docs/revisoes/2026-12-14-fichas-novas-g1-lote1.md`.
