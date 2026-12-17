@@ -219,7 +219,8 @@ def escolher(resultados: list[dict], dci: str, termo: str, grupo: int | None = N
             continue
         if not vias_ok(it, grupo, codigo):
             continue
-        texto = sem_acentos((it.get("nombre") or "") + " " + (it.get("dosis") or ""))
+        # O sal pode vir só no VTM (FARMAPROINA = «bencilpenicilina procaína»).
+        texto = sem_acentos((it.get("nombre") or "") + " " + (it.get("dosis") or "") + " " + vtm)
         if any(x not in texto for x in sais):
             continue
         p = 10
