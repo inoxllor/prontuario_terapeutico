@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: reconciliacao-integral
@@ -67,7 +68,7 @@ jobs:
           VERSOES_AUTOR="bot reconciliacao-integral" node scripts/versoes.mjs --atualizar
           npm run validar
           npm test -- --run
-      - name: Abrir PR
+      - name: Abrir PR e agendar testes completos
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -87,6 +88,9 @@ jobs:
           print(f"- Fichas novas: CIMA {len(r['novas'])}, associações por componentes {len(a['novas'])}, EMA {len(e['novas'])}.")
           print(f"- Sem ficha: {c['semFicha']} ({c['aConfirmarInfomed']} só com o Infomed/RCM português).")
           print("- Relatório por grupo e campos por confirmar: `docs/cobertura/cobertura.md`; motivos: `docs/cobertura/triagem.md`.")
-          print("\nNota: PRs abertos pelo GITHUB_TOKEN não disparam o `testes.yml`; a validação estrutural e os testes unitários correram neste workflow.")
+          print("\nA validação completa é iniciada automaticamente no workflow `testes.yml` para este ramo.")
           PY
           gh pr create --base main --head "$RAMO" --title "Reconciliação integral e cobertura ($(date +%Y-%m-%d))" --body-file /tmp/corpo.md
+          # workflow_dispatch é permitido mesmo quando a chamada usa GITHUB_TOKEN.
+          # O ref do ramo garante que o checkout e todos os testes incidem no PR recém-criado.
+          gh workflow run testes.yml --ref "$RAMO"
