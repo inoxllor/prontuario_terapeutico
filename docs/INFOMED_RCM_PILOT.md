@@ -53,3 +53,18 @@ The GitHub Actions probe completed successfully: all three INFOMED pages returne
 
 The first result was MED ID 147 (Afebryl; combination containing paracetamol), with an RCM command present. The pilot now tests the RCM command for one result only; it does not crawl or bulk-download documents. A transient syntax error in the first version of the optional download step was corrected before the next validation run.
 
+
+## End-to-end pilot result
+
+Validated in GitHub Actions on 17 December 2026:
+
+- INFOMED home, advanced-search and guide pages: HTTP 200.
+- Advanced-search JSF form: session cookie and fresh ViewState successfully reused for one search.
+- Query `paracetamol`: HTTP 200; catalogue rows returned with MED IDs and RCM command controls.
+- Selected one RCM only: MED ID 147, Afebryl 300 mg + 200 mg + 300 mg, comprimido efervescente.
+- RCM download: HTTP 200, `application/pdf`, 182,142 bytes, 13 pages; PDF signature verified.
+- SHA-256: `6596873167cc1069cceb2c5e303e1f23fac6c2a7d4dad1320ead835cb3f0bafd`.
+- PDF metadata indicates creation/revision on 15 July 2026; this is document metadata, not necessarily the effective regulatory date.
+
+The extractor `scripts/infomed_rcm_extract.py` now emits sections 1–10 and subsections 4.1–4.9, 5.1–5.3 and 6.1–6.6 with page numbers, raw extracted text, PDF metadata and SHA-256. It does not interpret clinical meaning or update the medicine catalogue. The workflow now includes this extraction step; its first run is pending.
+
