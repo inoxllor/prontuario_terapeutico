@@ -39,7 +39,7 @@ jobs:
               --output "infomed-${dci}.json" \
               --rcm-output "infomed-${dci}.pdf"
             med_id=$(python -c 'import json,sys; print(json.load(open(sys.argv[1], encoding="utf-8"))["result_rows"][1][0])' "infomed-${dci}.json")
-            med_name=$(python -c 'import json,re,sys; s=json.load(open(sys.argv[1], encoding="utf-8"))["result_rows"][1][1]; s=re.sub(r"\\$\\(function.*", "", s); print(s.replace("Autorizado", "").strip() or "DCI " + sys.argv[2])' "infomed-${dci}.json" "$dci")
+            med_name=$(python -c 'import json,re,sys; s=json.load(open(sys.argv[1], encoding="utf-8"))["result_rows"][1][1]; s=re.sub(r"\$\(function.*", "", s); print(s.replace("Autorizado", "").strip() or "DCI " + sys.argv[2])' "infomed-${dci}.json" "$dci")
             python scripts/infomed_rcm_extract.py "infomed-${dci}.pdf" \
               --source-url https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml \
               --medicine-id "$med_id" --medicine-name "$med_name" \
