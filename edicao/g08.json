@@ -1,1378 +1,1378 @@
 [
- {
-  "id": "hidrocortisona",
-  "dci": "Hidrocortisona",
-  "grupo": 8,
-  "cod": "8.2.2",
-  "marcas": "Solu-Cortef; Hydrocortone (oral, confirmar); genéricos",
-  "apres": "pó p/ sol. inj. 100, 500 mg; comp. 10, 20 mg",
-  "ind": "Insuficiência suprarrenal primária ou secundária (Addison, hiperplasia suprarrenal congénita): substituição oral e crise suprarrenal aguda (IV); choque anafilático e reações de hipersensibilidade imediata graves (angioedema, edema laríngeo); exacerbações agudas de asma; rejeição aguda de transplante; coma mixedematoso; vasculite necrosante; artrite reumatoide, tenossinovite e bursite (IV/infiltração). Choque sético refratário a vasopressores (não consta do RCM; confirmar).",
-  "ea": "Uso prolongado: hiperglicemia, hipertensão, retenção hídrica, hipocaliemia, osteoporose, miopatia, Cushing, infeções, alterações do humor, úlcera péptica, atrofia cutânea.",
-  "ci": "Hipersensibilidade. Fora de situações de urgência: úlcera gástrica ou duodenal, perturbações psiquiátricas conhecidas, glaucoma, queratite herpética, infeção por amebas, infeções fúngicas sistémicas, poliomielite, doenças víricas (varicela, herpes simples, herpes zoster em fase virémica), tuberculose latente ou ativa; vacinas vivas atenuadas em doses imunossupressoras (cerca de 8 semanas antes e 2 depois). Infeções sistémicas não tratadas (exceto choque sético).",
-  "prec": "Na insuficiência suprarrenal, duplicar ou triplicar a dose em doença intercorrente (\"sick day rules\") e via parentérica se vómitos. Não suspender abruptamente após >3 semanas.",
-  "intx": "Indutores (rifampicina, carbamazepina, fenitoína) reduzem efeito; AINE (úlcera); diuréticos (hipocaliemia); antidiabéticos (hiperglicemia).",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ efeito do corticoide",
-    2
-   ],
-   [
-    "aine",
-    "↑ risco de úlcera e hemorragia GI",
-    2
-   ],
-   [
-    "diuretico",
-    "hipocaliemia",
-    1
-   ],
-   [
-    "antidiabetico-hipo",
-    "hiperglicemia",
-    1
-   ]
-  ],
-  "pos": "Crise suprarrenal: 100 mg IV bólus, depois 200 mg/24 h (perfusão ou 50 mg cada 6 h). RCM consultado (IV): dose única de menos de ~75 mg até ~373 mg de hidrocortisona em injeção IV lenta (1–10 min), repetível cada 2, 4 ou 6 h; máximo 6 g/dia.\nChoque sético: 200 mg/dia (50 mg cada 6 h) (não consta do RCM; confirmar).\nSubstituição oral: 20–30 mg/dia, habitualmente em toma única de manhã; dose mais alta estudada 40 mg/dia. Em doença intercorrente ligeira aumentar o número de tomas (2–3 tomas a intervalos de 8 ± 2 h); em doença grave, vómitos ou diarreia passar a via parentérica.",
-  "ir": "Insuficiência ligeira a moderada: sem ajuste; grave: vigiar a resposta clínica, pode ser necessário ajustar a dose.",
-  "ih": "Sem ajuste habitual.",
-  "ped": "Crise suprarrenal: 2 mg/kg (máx. 100 mg) IV. Substituição: 8–10 mg/m²/dia.",
-  "gr": "Substituição fisiológica na insuficiência suprarrenal: pode e deve ser mantida durante a gravidez, com vigilância da dose. Doses altas ou outras indicações: a hidrocortisona atravessa rapidamente a placenta; dados insuficientes e toxicidade reprodutiva em animais; usar só se necessário.",
-  "tags": "corticoide",
-  "fonte": "Ficha técnica Actocortina 373 mg (AEMPS/CIMA, Espanha, nreg 52105), de 08-08-2025; Ficha técnica Hidroaltesona 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 25699), de 05-08-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/52105/FT_52105.html",
-  "al": "Passa para o leite materno; em substituição pode ser usada durante a amamentação; doses altas prolongadas: risco de supressão suprarrenal no lactente.",
-  "vias": "PO, IV",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "metilprednisolona",
-  "dci": "Metilprednisolona",
-  "grupo": 8,
-  "cod": "8.2.2",
-  "marcas": "Medrol; Solu-Medrol; Depo-Medrol",
-  "apres": "comp. 4, 16 mg; pó p/ sol. inj. 40, 125, 500, 1000 mg; susp. inj. depot 40 mg/mL",
-  "ind": "Doenças inflamatórias e autoimunes (asma persistente grave, exacerbações de DPOC, sarcoidose, doenças reumáticas, vasculites, LES, colite ulcerosa, Crohn, síndrome nefrótico, doenças hematológicas e cutâneas); substituição na insuficiência suprarrenal. IV (urgência): crise suprarrenal, anafilaxia e hipersensibilidade graves, exacerbação aguda de asma, exacerbações de esclerose múltipla, edema cerebral, lesão medular aguda (antes de 8 h), rejeição aguda de transplante, adjuvante da quimioterapia. Pulsos em vasculites e lúpus; infiltrações articulares (depot) (não consta dos RCM consultados; confirmar).",
-  "ea": "Como outros corticoides; com pulsos: hiperglicemia, hipertensão, alterações do humor, arritmias (infusão rápida).",
-  "ci": "Hipersensibilidade; infeções fúngicas sistémicas; vias intratecal e epidural; vacinas vivas ou vivas atenuadas com doses imunossupressoras. Oral, exceto substituição ou urgência: úlcera gástrica ou duodenal, osteoporose grave, antecedentes psiquiátricos, glaucoma, queratite herpética, infeção por amebas, tuberculose, doenças víricas (varicela, herpes), poliomielite. Forma depot não por via IV (não consta do RCM consultado; confirmar). Infeções sistémicas não tratadas.",
-  "prec": "Pulsos IV em ≥30–60 min. 4 mg metilprednisolona ≈ 5 mg prednisolona.",
-  "intx": "Inibidores do CYP3A4 (↑ efeito); indutores (↓); AINE; antidiabéticos.",
-  "int": [
-   [
-    "cyp3a4-forte",
-    "↑ efeito sistémico",
-    2
-   ],
-   [
-    "indutor-forte",
-    "↓ efeito",
-    2
-   ],
-   [
-    "aine",
-    "↑ risco de úlcera",
-    2
-   ],
-   [
-    "antidiabetico-hipo",
-    "hiperglicemia",
-    1
-   ]
-  ],
-  "pos": "Oral: inicial 12–80 mg/dia; manutenção 4–8 mg/dia (até 16 mg/dia por períodos curtos); autoimunes 40–160 mg/dia; asma/DPOC 16–40 mg/dia, manutenção 4–8 mg/dia.\nIV: dose inicial 10–500 mg conforme o quadro (até 250 mg em ≥5 min; doses maiores em ≥30 min); situações de risco vital 250–1000 mg em dose única; asma/DPOC 40 mg/dia (não consta do RCM; confirmar).\nPulsos: 500–1000 mg/dia IV durante 3–5 dias (não consta do RCM; confirmar).",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste habitual.",
-  "ped": "Oral: inicial 0,8–1,5 mg/kg/dia (máx. 80 mg/dia); manutenção 2–4 mg/dia (até 8 mg/dia). IV em doença potencialmente mortal: 30 mg/kg em ≥30 min, repetível cada 4–6 h até 48 h; pulsos 30 mg/kg (máx. 1 g) (limite não consta do RCM; confirmar).",
-  "gr": "Utilizável se necessária.",
-  "tags": "corticoide",
-  "fonte": "Ficha técnica Urbason 4 mg comprimidos (AEMPS/CIMA, Espanha, nreg 32729), de 26-11-2024; Ficha técnica Solu-Moderin 125 mg (AEMPS/CIMA, Espanha, nreg 49768), de 04-12-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/32729/FT_32729.html",
-  "al": "Excretada no leite materno; tratamentos prolongados com doses elevadas podem afetar a função suprarrenal do lactente; se forem necessárias doses relativamente altas, evitar a amamentação.",
-  "vias": "PO, IV",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "dexametasona",
-  "dci": "Dexametasona",
-  "grupo": 8,
-  "cod": "8.2.2",
-  "marcas": "Decadron (confirmar); Fortecortin; genéricos",
-  "apres": "comp. 0,5, 1, 4, 8, 20 mg; sol. inj. 4 mg/mL, 5 mg/mL",
-  "ind": "Edema cerebral tumoral; meningite bacteriana (adjuvante); crupe; náuseas e vómitos por quimioterapia; COVID-19 grave com oxigénio; maturação pulmonar fetal; teste de supressão; doenças inflamatórias; mal agudo de montanha (edema cerebral de altitude).",
-  "ea": "Como outros corticoides (efeito mineralocorticoide mínimo); hiperglicemia; insónia; prurido perineal com bólus IV.",
-  "ci": "Hipersensibilidade. IV: infeções sistémicas sem tratamento anti-infecioso específico. Intra-articular: infeção na articulação ou vizinhança, artrite bacteriana, instabilidade articular, tendência hemorrágica (espontânea ou por anticoagulantes), calcificação periarticular, necrose avascular, rotura de tendão, doença de Charcot. Vacinas vivas com doses imunossupressoras (não consta do RCM consultado; confirmar).",
-  "prec": "Semivida longa. 0,75 mg dexametasona ≈ 5 mg prednisolona.",
-  "intx": "Indutor do CYP3A4 (reduz níveis de alguns fármacos); indutores reduzem o seu efeito; AINE.",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ efeito",
-    2
-   ],
-   [
-    "aine",
-    "↑ risco de úlcera",
-    2
-   ],
-   [
-    "antidiabetico-hipo",
-    "hiperglicemia",
-    1
-   ]
-  ],
-  "pos": "Edema cerebral: 8 mg IV, depois 4 mg cada 6 h IM até remissão (oral: 16–24 mg/dia, até 48 mg, em 3–4 doses, 4–8 dias). Referência habitual 10 mg IV inicial (não consta do RCM; confirmar).\nMeningite bacteriana: 0,15 mg/kg IV (≈10 mg) antes da 1.ª dose de antibiótico, depois 4 vezes/dia nos primeiros dias.\nCOVID-19 grave com oxigénio: 6 mg/dia (oral, ou 7,2 mg de fosfato IV), até 10 dias.\nNáuseas e vómitos por quimioterapia: 10–20 mg antes da quimioterapia, depois 4–8 mg 2–3 vezes/dia durante 1–3 dias (até 6 dias se muito emetogénica).\nAsma aguda grave: 8–20 mg IV, repetir 8 mg cada 4 h.\nMaturação pulmonar fetal: 6 mg IM cada 12 h × 4; mal agudo de montanha: 8 mg, depois 4 mg cada 6 h (não constam do RCM; confirmar).",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste habitual.",
-  "ped": "Dose em crianças: 0,08–0,3 mg/kg/dia. Meningite: 0,15 mg/kg cada 6 h. COVID-19 (≥12 anos e ≥40 kg): 6 mg/dia até 10 dias. Crupe: 0,15–0,6 mg/kg em dose única (máx. 10–16 mg) (não consta do RCM; confirmar).",
-  "gr": "Atravessa a placenta; no 1.º trimestre iniciar só após avaliar benefício-risco; risco de atrofia suprarrenal fetal no fim da gestação e de hipoglicemia neonatal após ciclo pré-natal curto. Usada na maturação pulmonar fetal.",
-  "tags": "corticoide, medicina-viajante",
-  "fonte": "Ficha técnica Fortecortin 1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 32224), de 25-08-2023; Ficha técnica Fortecortin 4 mg/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 36225), de 17-02-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/32224/FT_32224.html",
-  "al": "Excretada no leite materno; usar na amamentação só se imprescindível; com doses altas, desmamar o lactente.",
-  "vias": "PO, IV, IM",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "fludrocortisona",
-  "dci": "Fludrocortisona",
-  "grupo": 8,
-  "cod": "8.2.1",
-  "marcas": "Florinef (importação; confirmar disponibilidade)",
-  "apres": "comp. 0,1 mg",
-  "ind": "Insuficiência suprarrenal primária (substituição mineralocorticoide); hiperplasia suprarrenal congénita; off-label: hipotensão ortostática.",
-  "ea": "Retenção de sódio, edema, hipertensão, hipocaliemia; insuficiência cardíaca.",
-  "ci": "Hipersensibilidade; doenças que causem ou predisponham a edema (IC, cirrose hepática, nefrose); hipertensão arterial não controlada; esclerose cerebral avançada; choque hipovolémico; hipotensão por doença orgânica cardíaca; hipocaliemia. Infeções sistémicas não tratadas.",
-  "prec": "Vigiar PA, potássio e renina. Reduzir dose se hipertensão ou edema.",
-  "intx": "Saluréticos, glicósidos digitálicos e laxantes (↑ excreção de potássio); inibidores da prostaglandina (↑ efeito hipertensor); antiulcerosos com ácido glicirrízico (↑ efeitos mineralocorticoides); inibidores do CYP3A, incluindo cobicistat (↑ reações adversas; evitar); diuréticos (hipocaliemia).",
-  "int": [
-   [
-    "diuretico",
-    "hipocaliemia",
-    2
-   ],
-   [
-    "digoxina",
-    "hipocaliemia ↑ toxicidade digitálica",
-    2
-   ]
-  ],
-  "pos": "0,1–0,3 mg/dia, em associação com hidrocortisona oral 15–30 mg/m²/dia. Dose habitual 0,1 mg/dia; 0,05 mg/dia usada na prática (não consta do RCM; confirmar). Hipotensão ortostática: off-label (não consta do RCM; confirmar).",
-  "ir": "Precaução.",
-  "ih": "Precaução.",
-  "ped": "Primeiros meses de vida: 0,1–0,3 mg/m²/dia; 2.º ano: metade da dose inicial; 3.º ano: um terço a um quarto da dose inicial. Com 1 comprimido/dia, passar a dias alternados quando a doença melhorar.",
-  "gr": "Dados clínicos sem evidência clara de aumento de risco teratogénico (fenda palatina em coelhos). Manter na doença de Addison e aumentar progressivamente a dose ao longo da gravidez, vigiando PA e potássio.",
-  "tags": "mineralocorticoide",
-  "fonte": "Ficha técnica Astonin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 48921), de 19-06-2023, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/48921/FT_48921.html",
-  "al": "Desconhece-se se passa para o leite humano; decidir pesando o benefício da amamentação e o do tratamento.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "tiamazol",
-  "dci": "Tiamazol",
-  "grupo": 8,
-  "cod": "8.3",
-  "marcas": "Metibasol",
-  "apres": "comp. 5 mg",
-  "ind": "Hipertiroidismo (adultos e crianças ≥3 anos); crise tirotóxica; preparação para tiroidectomia; preparação antes e depois de iodo radioativo; profilaxia em hipertiroidismo subclínico, adenomas autónomos ou antecedentes de hipertiroidismo quando a exposição a iodo é indispensável (ex.: contraste iodado).",
-  "ea": "Exantema, prurido, artralgias; agranulocitose (0,2–0,5%, sobretudo nos primeiros 3 meses); hepatotoxicidade (colestática); vasculite ANCA; embriopatia (1.º trimestre).",
-  "ci": "Hipersensibilidade ao tiamazol; alterações moderadas ou graves do hemograma (neutropenia); colestase pré-existente não causada pelo hipertiroidismo; lesão prévia da medula óssea com tiamazol ou carbimazol; pancreatite aguda prévia com tiamazol ou carbimazol; associação com hormonas tiroideias na gravidez.",
-  "prec": "Informar o doente: suspender e fazer hemograma se febre ou odinofagia. Hemograma e provas hepáticas basais. Preferir propiltiouracilo no 1.º trimestre.",
-  "intx": "Varfarina (efeito pode variar com o estado tiroideu); digoxina e bloqueadores beta (doses a ajustar quando eutiroideu).",
-  "int": [
-   [
-    "varfarina",
-    "variação do INR com o estado tiroideu",
-    1
-   ]
-  ],
-  "pos": "Hipertiroidismo (≥12 anos e adultos): inicial 15 mg (moderado), 30–40 mg (moderado-grave) ou 60 mg (grave), em doses fracionadas cada 8 h até eutiroidismo; depois reduzir gradualmente para manutenção de 5–15 mg/dia, durante 1–2 anos.\nCrise tirotóxica: 30 mg de carga, depois 30 mg cada 4–6 h (iodo 1 h depois).\nPreparação para tiroidectomia: mesmas doses, 3–4 semanas, com iodo.\nProfilaxia por exposição a iodo: 10–20 mg/dia durante cerca de 10 dias.",
-  "ir": "Sem dados farmacocinéticos na IR; ajuste individual cuidadoso, com a dose mais baixa possível e vigilância apertada.",
-  "ih": "Depuração plasmática diminuída: usar a dose mais baixa possível, com vigilância apertada.",
-  "ped": "≥3 anos: inicial 0,4 mg/kg/dia em doses divididas cada 8 h; manutenção cerca de metade (0,2 mg/kg/dia). Não recomendado <3 anos.",
-  "gr": "Não é o tratamento de eleição; suspeita de malformações congénitas (sobretudo no 1.º trimestre e doses altas); usar só após avaliação individual rigorosa, à dose mínima eficaz, sem hormonas tiroideias; no último trimestre metade da dose habitual. Mulheres em idade fértil: contraceção eficaz.",
-  "tags": "antitiroideu",
-  "fonte": "Ficha técnica Tirodril 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 24700), de 14-10-2026, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/24700/FT_24700.html",
-  "al": "Passa para o leite materno (concentrações semelhantes às do soro); amamentação possível apenas com doses baixas, até 10 mg/dia, sem hormonas tiroideias adicionais.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "propiltiouracilo",
-  "dci": "Propiltiouracilo",
-  "grupo": 8,
-  "cod": "8.3",
-  "marcas": "Propycil (importação; confirmar)",
-  "apres": "comp. 50 mg",
-  "ind": "Hipertiroidismo no 1.º trimestre da gravidez ou em pré-conceção; crise tirotóxica; intolerância ao tiamazol.",
-  "ea": "Hepatotoxicidade grave (insuficiência hepática fulminante); agranulocitose; exantema; vasculite ANCA.",
-  "ci": "Insuficiência hepática; agranulocitose prévia.",
-  "prec": "Provas hepáticas e hemograma. Substituir por tiamazol após o 1.º trimestre.",
-  "intx": "Varfarina.",
-  "int": [
-   [
-    "varfarina",
-    "variação do INR",
-    1
-   ]
-  ],
-  "pos": "Inicial: 100–150 mg cada 8 h (crise tirotóxica: 200–250 mg cada 4–6 h); manutenção 50–150 mg/dia.",
-  "ir": "ClCr 10–50: 75% da dose; <10: 50%.",
-  "ih": "Evitar.",
-  "ped": "Evitar (hepatotoxicidade).",
-  "gr": "Preferido no 1.º trimestre.",
-  "tags": "antitiroideu",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
-  "vias": "PO"
- },
- {
-  "id": "gliclazida",
-  "dci": "Gliclazida",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Diamicron LM; genéricos",
-  "apres": "comp. LM 30, 60 mg; comp. 80 mg",
-  "ind": "Diabetes tipo 2.",
-  "ea": "Hipoglicemia (menor que glibenclamida), aumento de peso, sintomas GI; reações cutâneas.",
-  "ci": "Hipersensibilidade à gliclazida, outras sulfonilureias ou sulfonamidas; diabetes tipo 1; pré-coma e coma diabético, cetoacidose; IR ou IH graves (usar insulina); miconazol; amamentação.",
-  "prec": "Idosos, IR e jejum: risco de hipoglicemia prolongada. Défice de G6PD (hemólise).",
-  "intx": "Miconazol (contraindicado), fluconazol, claritromicina, cotrimoxazol, AINE aumentam o efeito; bloqueadores beta mascaram hipoglicemia; corticoides e diuréticos reduzem.",
-  "int": [
-   [
-    "fluconazol",
-    "hipoglicemia grave",
-    3
-   ],
-   [
-    "macrolido",
-    "hipoglicemia",
-    2
-   ],
-   [
-    "cotrimoxazol",
-    "hipoglicemia",
-    2
-   ],
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ],
-   [
-    "corticoide",
-    "hiperglicemia",
-    1
-   ]
-  ],
-  "pos": "LM: 30 mg/dia numa toma ao pequeno-almoço; aumentar para 60, 90 ou 120 mg com intervalos de pelo menos 1 mês (ao fim de 2 semanas se a glicemia não baixar); máximo 120 mg/dia.",
-  "ir": "ClCr 30–59: precaução, iniciar 30 mg; <30: contraindicada.",
-  "ih": "Contraindicada em IH grave.",
-  "ped": "Não aplicável.",
-  "gr": "Dados limitados (<300 gestações); preferível evitar; a insulina é a primeira escolha; mudar para insulina antes de tentar engravidar ou logo que diagnosticada.",
-  "tags": "sulfonilureia, antidiabetico-hipo",
-  "fonte": "Ficha técnica Diamicron 30 mg comprimidos de liberación modificada (AEMPS/CIMA, Espanha, nreg 63644), de 27-03-2020, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/63644/FT_63644.html",
-  "al": "Contraindicada na amamentação (risco de hipoglicemia neonatal).",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "glimepirida",
-  "dci": "Glimepirida",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Amaryl; genéricos",
-  "apres": "comp. 1, 2, 3, 4, 6 mg",
-  "ind": "Diabetes tipo 2.",
-  "ea": "Hipoglicemia, aumento de peso, sintomas GI, reações cutâneas.",
-  "ci": "Hipersensibilidade à glimepirida, a outras sulfonilureias ou a sulfonamidas; diabetes tipo 1; coma diabético; cetoacidose; alterações graves da função renal ou hepática (mudar para insulina).",
-  "prec": "Idosos e IR: hipoglicemia prolongada.",
-  "intx": "Como gliclazida (azóis, macrólidos, cotrimoxazol, AINE aumentam efeito).",
-  "int": [
-   [
-    "fluconazol",
-    "hipoglicemia grave",
-    3
-   ],
-   [
-    "macrolido",
-    "hipoglicemia",
-    2
-   ],
-   [
-    "cotrimoxazol",
-    "hipoglicemia",
-    2
-   ],
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ]
-  ],
-  "pos": "1 mg ao pequeno-almoço; aumentar 1 mg cada 1–2 semanas até 4 mg (máx. 6 mg).",
-  "ir": "ClCr 30–59: iniciar 1 mg; <30: contraindicada.",
-  "ih": "Contraindicada em IH grave.",
-  "ped": "Não aplicável.",
-  "gr": "Dados insuficientes; toxicidade reprodutiva em animais; não usar durante toda a gravidez; passar para insulina logo que possível (ao planear ou detetar gravidez).",
-  "tags": "sulfonilureia, antidiabetico-hipo",
-  "fonte": "Ficha técnica Amaryl 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61406), de 29-11-2022, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/61406/FT_61406.html",
-  "al": "Desconhece-se se passa para o leite humano (passa no rato); risco de hipoglicemia no lactente; amamentação desaconselhada.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "sitagliptina",
-  "dci": "Sitagliptina",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Januvia; Janumet (com metformina); genéricos",
-  "apres": "comp. 25, 50, 100 mg",
-  "ind": "Diabetes tipo 2 (adultos): monoterapia se metformina inapropriada (contraindicação/intolerância); associada a metformina, sulfonilureia ou tiazolidinediona (dupla), a sulfonilureia+metformina ou tiazolidinediona+metformina (tripla), ou como adjuvante da insulina (com ou sem metformina).",
-  "ea": "Frequentes: hipoglicemia (com sulfonilureia ou insulina), cefaleia. Pouco frequentes: tonturas, obstipação, prurido. Rara: trombocitopenia. Frequência desconhecida: pancreatite aguda (incl. necrosante/hemorrágica, fatal), hipersensibilidade (anafilaxia, angioedema, síndrome de Stevens-Johnson, vasculite cutânea), penfigoide bolhoso, doença pulmonar intersticial, vómitos, artralgia, mialgia, dorsalgia, artropatia, insuficiência renal aguda.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Não usar na DM1 nem na cetoacidose diabética. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada; precaução se história. Hipersensibilidade grave (nos primeiros 3 meses): suspender. Penfigoide bolhoso: suspender. Com sulfonilureia ou insulina considerar dose menor destes. Avaliar função renal antes de iniciar e periodicamente. Neutra no peso; sem hipoglicemia em monoterapia.",
-  "intx": "Sulfonilureias e insulina (hipoglicemia: considerar reduzir a dose destes); digoxina (↑ ligeiro da exposição: vigiar se risco de toxicidade).",
-  "int": [
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ]
-  ],
-  "pos": "100 mg 1×/dia.",
-  "ir": "TFG ≥45: sem ajuste; 30–44: 50 mg/dia; <30 (incl. hemodiálise/diálise peritoneal): 25 mg/dia.",
-  "ih": "Ligeiro/moderado: sem ajuste; grave: não estudada, usar com precaução.",
-  "ped": "Não utilizar dos 10 aos 17 anos (eficácia insuficiente); não estudada <10 anos.",
-  "gr": "Não utilizar (dados insuficientes; toxicidade reprodutiva em animais).",
-  "tags": "idpp4",
-  "fonte": "RCM Januvia (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/januvia-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (excreção no leite em animais).",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "linagliptina",
-  "dci": "Linagliptina",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Trajenta; Jentadueto (com metformina)",
-  "apres": "comp. 5 mg",
-  "ind": "Diabetes tipo 2 (adultos): monoterapia se metformina inadequada por intolerância ou contraindicada por compromisso renal; em associação com outros antidiabéticos, incl. insulina.",
-  "ea": "Muito frequente: hipoglicemia (com metformina + sulfonilureia). Frequente: ↑ lipase. Pouco frequentes: nasofaringite, tosse, hipersensibilidade, obstipação (com insulina), erupção cutânea, ↑ amilase. Raros: pancreatite, penfigoide bolhoso, angioedema, urticária.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Não usar na DM1 nem na cetoacidose diabética. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada; precaução se história. Penfigoide bolhoso: suspender. Com sulfonilureia ou insulina considerar dose menor destes. Sem ajuste renal (útil na DRC).",
-  "intx": "Indutores (rifampicina) reduzem eficácia; sulfonilureias e insulina (hipoglicemia).",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ eficácia",
-    2
-   ],
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ]
-  ],
-  "pos": "5 mg 1×/dia.",
-  "ir": "Sem ajuste.",
-  "ih": "Sem ajuste (estudos farmacocinéticos); sem experiência clínica em compromisso hepático.",
-  "ped": "Não recomendada (eficácia não demonstrada dos 10 aos 17 anos); não estudada <10 anos.",
-  "gr": "Evitar.",
-  "tags": "idpp4",
-  "fonte": "RCM Trajenta (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 22-03-2016).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trajenta-epar-product-information_pt.pdf",
-  "al": "Decidir entre suspender a amamentação ou o tratamento (excreção no leite em animais; risco não excluído).",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "dapagliflozina",
-  "dci": "Dapagliflozina",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Forxiga; Xigduo (com metformina); genéricos",
-  "apres": "comp. 5, 10 mg",
-  "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos (monoterapia se metformina inapropriada por intolerância; ou em associação com outros antidiabéticos); insuficiência cardíaca crónica sintomática (adultos); doença renal crónica (adultos).",
-  "ea": "Muito frequente: hipoglicemia (com sulfonilureia ou insulina). Frequentes: vulvovaginite, balanite e infeções genitais; infeção urinária; tonturas; erupção cutânea; dorsalgia; poliúria; disúria; ↑ hematócrito; dislipidemia; ↓ inicial da depuração da creatinina. Pouco frequentes: depleção de volume, sede, obstipação, boca seca, noctúria, ↑ creatinina e ureia. Raros: cetoacidose diabética (DM2). Raros/muito raros: fasciite necrotizante do períneo (gangrena de Fournier; o RCM diz «rara» em 4.4 e coloca-a em «muito raros» na Tabela 1), nefrite tubulointersticial, angioedema.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Não usar na DM1. Interromper em doentes hospitalizados para cirurgia major ou doença aguda grave e monitorizar cetonas (preferir cetonemia); reiniciar quando as cetonas normalizarem e o doente estiver estável. Suspeitar de cetoacidose perante náuseas, vómitos, dor abdominal, sede, dispneia, confusão ou fadiga, mesmo com glicemia <14 mmol/L; não reiniciar após cetoacidose prévia com iSGLT2 sem causa resolvida. Risco de depleção de volume/hipotensão (idosos, anti-hipertensores, diuréticos): vigiar volémia. Suspender se suspeita de gangrena de Fournier; considerar interromper em pielonefrite/urosepsis. Cuidados preventivos dos pés (↑ amputações com iSGLT2). Monitorizar hematócrito. Testes de glucose urinária positivos; 1,5-AG não fiável.",
-  "intx": "Diuréticos da ansa e tiazidas (↑ diurese; depleção de volume e hipotensão); insulina e sulfonilureias (hipoglicemia: considerar reduzir a dose destes); lítio (pode ↓ litemia: monitorizar); teste 1,5-AG não fiável.",
-  "int": [
-   [
-    "diuretico-ansa",
-    "depleção de volume",
-    2
-   ],
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "litio",
-    "↓ níveis de lítio",
-    2
-   ]
-  ],
-  "pos": "DM2: 10 mg 1×/dia.\nInsuficiência cardíaca: 10 mg 1×/dia.\nDoença renal crónica: 10 mg 1×/dia.",
-  "ir": "TFG ≥45: sem ajuste; 25–44: sem ajuste de dose, mas eficácia hipoglicemiante reduzida (considerar outro antidiabético na DM2); <25: não iniciar (experiência limitada).",
-  "ih": "Ligeira/moderada: sem ajuste; grave: iniciar 5 mg e, se bem tolerada, aumentar para 10 mg.",
-  "ped": "DM2 ≥10 anos: 10 mg 1×/dia, sem ajuste. Insuficiência cardíaca e DRC <18 anos: segurança e eficácia não estabelecidas.",
-  "gr": "Não recomendada no 2.º e 3.º trimestres (toxicidade renal em ratos); suspender quando se deteta gravidez.",
-  "tags": "isglt2",
-  "fonte": "RCM Forxiga (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forxiga-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (excreção no leite em animais; risco não excluído).",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "pioglitazona",
-  "dci": "Pioglitazona",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Actos; genéricos",
-  "apres": "comp. 15, 30, 45 mg",
-  "ind": "Diabetes tipo 2 em adultos, 2.ª ou 3.ª linha: monoterapia se metformina inadequada; com metformina; com sulfonilureia (só se metformina contraindicada/não tolerada); tripla com metformina + sulfonilureia; com insulina (se metformina inadequada). Reavaliar aos 3–6 meses e suspender se resposta inadequada. (Esteato-hepatite não alcoólica: utilização fora do RCM.)",
-  "ea": "Frequentes: infeção respiratória alta, anemia, hipoestesia, distúrbios visuais, IC (com insulina), hipoglicemia (com sulfonilureia/insulina). Pouco frequentes: sinusite, insónia, cancro da bexiga. Retenção de líquidos com aumento de peso e edema; fraturas ósseas em mulheres (ver 4.4). Muito raras: disfunção hepatocelular. Frequência desconhecida: hipersensibilidade e reações alérgicas, edema macular.",
-  "ci": "Hipersensibilidade; insuficiência cardíaca ou história de IC (NYHA I–IV); compromisso hepático; cetoacidose diabética; cancro da bexiga ou história prévia de cancro da bexiga; hematúria macroscópica não investigada.",
-  "prec": "Medir enzimas hepáticas antes de iniciar (não iniciar se ALT >2,5× LSN ou doença hepática); parar se ALT persistentemente >3× LSN ou icterícia. Retenção de líquidos/IC: iniciar com dose mais baixa se fatores de risco ou idosos; vigiar peso e edema, sobretudo com insulina ou AINE. Avaliar fatores de risco de cancro da bexiga e investigar hematúria macroscópica antes de iniciar. Risco de fraturas (mulheres). Edema macular: avaliação oftalmológica se alteração visual. Reavaliar aos 3–6 meses. Pode restabelecer a ovulação no SOP.",
-  "intx": "Gemfibrozil (↑ AUC ~3×, CYP2C8: considerar reduzir a dose); rifampicina (↓ AUC 54%: pode ser necessário aumentar a dose); insulina e AINE (edema e IC).",
-  "int": [
-   [
-    "gemfibrozil",
-    "↑ níveis de pioglitazona",
-    2
-   ],
-   [
-    "insulina",
-    "↑ edema e IC",
-    2
-   ]
-  ],
-  "pos": "Iniciar com 15 ou 30 mg 1×/dia; aumentar progressivamente até 45 mg 1×/dia (máx.). Idosos: iniciar com a dose mais baixa. Com insulina: manter a dose de insulina; reduzir se hipoglicemia.",
-  "ir": "Sem ajuste (não em diálise).",
-  "ih": "Contraindicada.",
-  "ped": "Não recomendada.",
-  "gr": "Não utilizar (dados humanos inadequados; ↓ crescimento fetal em animais).",
-  "tags": "glitazona",
-  "fonte": "RCM Actos (EMA), consultado em 11-12-2026; data de revisão do texto 08/2023.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actos-epar-product-information_pt.pdf",
-  "al": "Não administrar a mulheres que amamentam.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "semaglutido",
-  "dci": "Semaglutido",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Ozempic; Rybelsus (oral); Wegovy (obesidade)",
-  "apres": "Ozempic: solução injetável SC em caneta ou seringa pré-cheia (0,25, 0,5, 1 e 2 mg/semana). Rybelsus: comp. 1,5, 4, 9, 25 e 50 mg.",
-  "ind": "Diabetes tipo 2 em adultos (Ozempic, Rybelsus): monoterapia se metformina inapropriada por intolerância/contraindicação; em associação com outros antidiabéticos. (Obesidade: Wegovy, RCM próprio.)",
-  "ea": "Muito frequentes: náuseas, diarreia; hipoglicemia (com insulina ou sulfonilureia). Frequentes: vómitos, dor abdominal, distensão, obstipação, dispepsia, gastrite, DRGE, eructação, flatulência, tonturas, cefaleia, ↓ apetite, fadiga, ↑ lipase e amilase, ↓ peso, colelitíase (SC), complicações da retinopatia diabética (SC), disestesia (oral). Pouco frequentes: ↑ frequência cardíaca, esvaziamento gástrico retardado, disgeusia, hipersensibilidade; pancreatite aguda (pouco frequente SC; rara oral). Raros: reação anafilática, neuropatia ótica isquémica anterior não arterítica (NOIAN). Frequência desconhecida: obstrução intestinal, angioedema.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Não usar na cetoacidose diabética (não substitui a insulina). Não recomendado em IC classe IV NYHA nem na gastroparesia grave. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. NOIAN: perda súbita de visão exige exame oftalmológico; suspender se confirmada. Retinopatia diabética: precaução, sobretudo com insulina (2 mg SC e 25/50 mg oral não recomendados se retinopatia não controlada/instável). Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Desidratação com vómitos/diarreia (lesão renal). Risco de aspiração em anestesia geral/sedação profunda. Oral: absorção muito variável (resposta inferior à esperada).",
-  "intx": "Insulina e sulfonilureias (hipoglicemia: reduzir dose destes); varfarina e outros cumarínicos (monitorizar INR com frequência ao iniciar); levotiroxina oral (↑ AUC 33%: monitorizar função tiroideia); atraso do esvaziamento gástrico pode alterar a absorção de outros fármacos orais (Rybelsus: aguardar ≥30 min antes de outros medicamentos orais). Sem efeito clinicamente relevante nos contracetivos orais.",
-  "int": [
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "varfarina",
-    "vigiar INR",
-    1
-   ]
-  ],
-  "pos": "Ozempic (SC): 0,25 mg 1×/semana durante 4 semanas; depois 0,5 mg; se necessário 1 mg após ≥4 semanas e 2 mg após ≥4 semanas com 1 mg (máx. 2 mg/semana; 0,25 mg não é dose de manutenção).\nRybelsus (oral): 1,5 mg 1×/dia durante 1 mês; depois 4 mg; se necessário 9, 25 e 50 mg, com ≥1 mês em cada dose (máx. 50 mg/dia; 1 comprimido por dia). Tomar em jejum (≥8 h), engolir inteiro com ≤120 mL de água e aguardar ≥30 min antes de comer, beber ou tomar outros medicamentos orais.",
-  "ir": "Sem ajuste (ligeira, moderada ou grave); doença renal terminal: experiência limitada (precaução com a forma oral).",
-  "ih": "Sem ajuste; precaução em grave.",
-  "ped": "Ozempic e Rybelsus: <18 anos, segurança e eficácia não estabelecidas. (Wegovy: RCM próprio.)",
-  "gr": "Não utilizar na gravidez (toxicidade reprodutiva em animais; dados limitados); suspender ≥2 meses antes de gravidez planeada; contraceção em mulheres com potencial para engravidar. Não consta de 4.3 como contraindicação.",
-  "tags": "agonista-glp1",
-  "fonte": "RCM Ozempic e RCM Rybelsus (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ozempic-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (risco não excluído; excretado no leite em ratos).",
-  "vias": "PO, SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "dulaglutido",
-  "dci": "Dulaglutido",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Trulicity",
-  "apres": "caneta SC 0,75, 1,5, 3, 4,5 mg",
-  "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos: monoterapia se metformina contraindicada ou inadequada por intolerância; em associação com outros antidiabéticos.",
-  "ea": "Muito frequentes: náuseas, diarreia, vómitos, dor abdominal, hipoglicemia (com insulina, sulfonilureia ou metformina). Frequentes: ↓ apetite, dispepsia, obstipação, flatulência, distensão abdominal, DRGE, eructação, fadiga, taquicardia sinusal, BAV de 1.º grau. Pouco frequentes: desidratação, hipersensibilidade, disgeusia, colelitíase, colecistite, reações no local de injeção. Raros: pancreatite aguda, esvaziamento gástrico retardado, anafilaxia, angioedema.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Não usar na DM1 nem na cetoacidose (não substitui a insulina; cetoacidose se a insulina for reduzida rapidamente). Não recomendado em doença gastrointestinal grave, incl. gastroparésia grave. Risco de aspiração em anestesia geral/sedação profunda. Desidratação (pode causar lesão renal). Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. Com sulfonilureia ou insulina: reduzir dose destes.",
-  "intx": "Insulina e sulfonilureias (hipoglicemia).",
-  "int": [
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ]
-  ],
-  "pos": "Monoterapia: 0,75 mg SC 1×/semana.\nAssociação: 1,5 mg SC 1×/semana; se necessário, 3 mg e depois 4,5 mg após ≥4 semanas em cada dose (máx. 4,5 mg/semana).\nCrianças ≥10 anos: 0,75 mg 1×/semana; pode aumentar-se para 1,5 mg após ≥4 semanas (máx. 1,5 mg/semana).",
-  "ir": "TFG 15–89: sem ajuste; <15: não recomendado (experiência muito limitada).",
-  "ih": "Sem ajuste.",
-  "ped": "≥10 anos: 0,75 mg/semana; pode aumentar-se para 1,5 mg após ≥4 semanas (máx. 1,5 mg/semana). <10 anos: não estabelecida.",
-  "gr": "Não recomendado (toxicidade reprodutiva em animais; dados escassos).",
-  "tags": "agonista-glp1",
-  "fonte": "RCM Trulicity (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 23-08-2019).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trulicity-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (risco não excluído).",
-  "vias": "SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "liraglutido",
-  "dci": "Liraglutido",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Victoza; Saxenda (obesidade); genéricos",
-  "apres": "caneta SC 6 mg/mL",
-  "ind": "Diabetes tipo 2 em adultos, adolescentes e crianças ≥10 anos (Victoza): monoterapia se metformina inapropriada por intolerância/contraindicação; em adição a outros antidiabéticos. Obesidade (Saxenda): RCM próprio.",
-  "ea": "Muito frequentes: náuseas, diarreia. Frequentes: vómitos, dispepsia, dor abdominal superior, obstipação, gastrite, flatulência, hipoglicemia, ↓ apetite, cefaleia, tonturas, ↑ ritmo cardíaco, nasofaringite, bronquite, erupção cutânea, fadiga, reações no local de injeção, ↑ lipase e amilase. Pouco frequentes: colelitíase, colecistite, desidratação, esvaziamento gástrico retardado, compromisso/insuficiência renal aguda, urticária, prurido, disgeusia. Pancreatite; reações anafiláticas (raras); amiloidose cutânea (frequência desconhecida).",
-  "ci": "Hipersensibilidade.",
-  "prec": "Não usar na DM1 nem na cetoacidose (não substitui a insulina). Não recomendado em IC classe IV NYHA, doença inflamatória intestinal e gastroparesia diabética (experiência limitada). Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. Doença tiroideia pré-existente: precaução (bócio). Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Desidratação (lesão renal). Risco de aspiração em anestesia geral/sedação profunda. Alternar locais de injeção (amiloidose cutânea).",
-  "intx": "Insulina e sulfonilureias (hipoglicemia); varfarina e outros cumarínicos (monitorizar o INR mais frequentemente ao iniciar).",
-  "int": [
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ]
-  ],
-  "pos": "DM2: 0,6 mg/dia SC 1 semana, depois 1,2 mg (máx. 1,8 mg).\nObesidade: aumentar 0,6 mg/semana até 3 mg/dia.",
-  "ir": "Sem ajuste; doença renal terminal não recomendado.",
-  "ih": "IH grave: não recomendado.",
-  "ped": "≥10 anos (DM2) e ≥12 anos (obesidade).",
-  "gr": "Não utilizar (toxicidade reprodutiva em animais); preferir insulina; suspender se planeia ou ocorre gravidez.",
-  "tags": "agonista-glp1",
-  "fonte": "RCM Victoza (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 11-04-2014).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/victoza-epar-product-information_pt.pdf",
-  "al": "Não utilizar durante a amamentação (falta de experiência; ↓ crescimento neonatal em ratinhos).",
-  "vias": "SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "tirzepatida",
-  "dci": "Tirzepatida",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Mounjaro",
-  "apres": "Solução injetável SC: caneta pré-cheia e frasco para injetáveis (2,5, 5, 7,5, 10, 12,5 e 15 mg); KwikPen multidose (2,5 a 15 mg/dose; 4 doses por caneta).",
-  "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos (monoterapia se metformina inadequada; em associação com outros antidiabéticos); controlo do peso em adultos com IMC ≥30 ou ≥27 com pelo menos uma comorbilidade relacionada com o peso. Apneia obstrutiva do sono e ICFEp: apenas dados em 5.1, não constam como indicação.",
-  "ea": "Muito frequentes: náuseas, diarreia, vómitos, dor abdominal, obstipação, fadiga; hipoglicemia (DM2 com sulfonilureia ou insulina); ↓ apetite. Frequentes: dispepsia, distensão abdominal, eructação, flatulência, DRGE, tonturas, hipotensão, queda de cabelo, reações no local de injeção, ↑ frequência cardíaca, ↑ lipase/amilase/calcitonina, hipersensibilidade. Pouco frequentes: colelitíase, colecistite, pancreatite aguda, esvaziamento gástrico retardado, disgeusia, disestesia. Raros: reação anafilática, angioedema.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Pancreatite: não estudada com história de pancreatite (precaução); suspender se suspeita; não reiniciar se confirmada. Doença gastrointestinal grave, incl. gastroparesia grave: precaução. Desidratação por efeitos GI (sobretudo idosos): risco de lesão renal aguda. Retinopatia diabética: monitorizar. Risco de aspiração em anestesia geral/sedação profunda. Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Contracetivos orais: sem ajuste de dose.",
-  "intx": "Insulina e sulfonilureias (hipoglicemia: reduzir dose destes); contracetivos orais (↓ transitória de Cmax/AUC; sem ajuste de dose); atraso do esvaziamento gástrico: monitorizar fármacos orais de índice terapêutico estreito.",
-  "int": [
-   [
-    "contracetivo-hormonal",
-    "↓ eficácia dos contracetivos orais",
-    2
-   ],
-   [
-    "insulina",
-    "↑ risco de hipoglicemia",
-    2
-   ],
-   [
-    "sulfonilureia",
-    "↑ risco de hipoglicemia",
-    2
-   ]
-  ],
-  "pos": "Adultos: 2,5 mg SC 1×/semana durante 4 semanas; depois 5 mg; se necessário, +2,5 mg após ≥4 semanas na mesma dose (manutenção 5, 10 ou 15 mg; máx. 15 mg/semana).\nCrianças ≥10 anos (DM2): manutenção 5 ou 10 mg (máx. 10 mg/semana).",
-  "ir": "Sem ajuste, incl. doença renal terminal; experiência limitada em compromisso grave/terminal: precaução.",
-  "ih": "Sem ajuste; experiência limitada em compromisso grave: precaução.",
-  "ped": "DM2 ≥10 anos: manutenção 5 ou 10 mg/semana (máx. 10 mg); precaução ao subir para 10 mg se <60 kg. <10 anos (DM2) e <18 anos (controlo do peso): não estabelecida.",
-  "gr": "Não recomendada na gravidez nem em mulheres com potencial para engravidar sem contraceção; suspender ≥1 mês antes de gravidez planeada. Não consta de 4.3 como contraindicação.",
-  "tags": "agonista-glp1",
-  "fonte": "RCM Mounjaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/mounjaro-epar-product-information_pt.pdf",
-  "al": "Pode ser considerada durante a amamentação (tirzepatida indetetável a muito baixa no leite).",
-  "vias": "SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "glucagom",
-  "dci": "Glucagom",
-  "grupo": 8,
-  "cod": "8.4.3",
-  "marcas": "GlucaGen HypoKit; Baqsimi (nasal)",
-  "apres": "pó e solvente p/ sol. inj. 1 mg; pó nasal 3 mg",
-  "ind": "Hipoglicemia grave em doente que não pode ingerir hidratos de carbono; off-label: intoxicação por bloqueadores beta ou antagonistas do cálcio; auxiliar diagnóstico (hipotonia GI).",
-  "ea": "Náuseas, vómitos; taquicardia; hipocaliemia (doses altas).",
-  "ci": "Hipersensibilidade; feocromocitoma; insulinoma (relativo; não consta do RCM consultado; confirmar).",
-  "prec": "Ineficaz em depleção de glicogénio (jejum prolongado, alcoolismo, IH). Dar hidratos de carbono por via oral assim que possível.",
-  "intx": "Varfarina (↑ INR com doses repetidas); bloqueadores beta (taquicardia).",
-  "int": [
-   [
-    "varfarina",
-    "↑ INR",
-    1
-   ]
-  ],
-  "pos": "Hipoglicemia grave: 1 mg SC ou IM; resposta habitual em 10 min; se não responder, glicose IV; após resposta dar hidratos de carbono por via oral (nasal 3 mg: RCM Baqsimi não consultado).\nDiagnóstico (inibição da motilidade GI): estômago, duodeno e delgado 0,2–0,5 mg IV ou 1 mg IM; cólon 0,5–0,75 mg IV ou 1–2 mg IM.\nIntoxicação por bloqueador beta (off-label): 3–10 mg IV, depois 1–5 mg/h (não consta do RCM; o RCM não recomenda perfusão IV por instabilidade em solução; confirmar).",
-  "ir": "Pode ser usado na IR (sem ajuste).",
-  "ih": "Ineficaz se glicogénio depletado.",
-  "ped": "Hipoglicemia grave: 0,5 mg (<25 kg ou <6–8 anos) ou 1 mg (>25 kg ou >6–8 anos). Inibição da motilidade GI: segurança e eficácia não estabelecidas. Nasal ≥4 anos: 3 mg (RCM Baqsimi não consultado).",
-  "gr": "Não atravessa a placenta humana; pode ser usado na gravidez.",
-  "tags": "antidoto",
-  "fonte": "Ficha técnica GlucaGen HypoKit 1 mg (AEMPS/CIMA, Espanha, nreg 59327), de 13-12-2022, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59327/FT_59327.html",
-  "al": "Pode ser usado na amamentação (degradado no tubo digestivo, sem efeito metabólico no lactente).",
-  "vias": "IV, IM, SC, nasal",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "desmopressina",
-  "dci": "Desmopressina",
-  "grupo": 8,
-  "cod": "8.1.2",
-  "marcas": "Minirin; Nocutil; Octostim",
-  "apres": "comp. 0,1, 0,2 mg; liofilizado oral 60, 120, 240 µg; spray nasal 10 µg/dose; sol. inj. 4 µg/mL",
-  "ind": "Diabetes insípida central; enurese noturna primária; noctúria por poliúria noturna; doença de von Willebrand tipo 1 e hemofilia A ligeira (injetável); off-label: reversão da disfunção plaquetária urémica ou por antiagregantes.",
-  "ea": "Hiponatremia (convulsões), retenção hídrica, cefaleia, náuseas; rubor e hipotensão (IV).",
-  "ci": "Hipersensibilidade; polidipsia habitual ou psicogénica (>40 mL/kg/24 h); insuficiência cardíaca conhecida ou suspeita e situações que requeiram diuréticos; hiponatremia conhecida (ou predisposição); SIADH; ClCr <50 mL/min (formas orais/sublinguais); HTA não controlada (solução oral); angina de peito instável (injetável); doença de von Willebrand tipo 2B (hemostase).",
-  "prec": "Restringir líquidos 1 h antes a 8 h depois (enurese/noctúria). Vigiar sódio, sobretudo em ≥65 anos. Taquifilaxia com uso repetido IV.",
-  "intx": "Fármacos que causam SIADH (ISRS, tricíclicos, carbamazepina, AINE): hiponatremia.",
-  "int": [
-   [
-    "isrs",
-    "hiponatremia",
-    2
-   ],
-   [
-    "carbamazepina",
-    "hiponatremia",
-    2
-   ],
-   [
-    "aine",
-    "retenção hídrica, hiponatremia",
-    2
-   ]
-  ],
-  "pos": "Diabetes insípida central: oral inicial 0,1 mg 3×/dia (total 0,2–1,2 mg/dia; manutenção 0,1–0,2 mg 3×/dia); sublingual 60 µg 3×/dia (total 120–720 µg/dia); IV 1–4 µg 1–2×/dia; nasal 10–20 µg 1–2×/dia (não verificado; confirmar).\nEnurese: 0,2 mg (até 0,4 mg) ao deitar; liofilizado sublingual 120 µg (até 240 µg) ao deitar; duração máxima 3 meses, com pausa de ≥1 semana para reavaliar.\nHemostase (hemofilia A, von Willebrand tipo I): 0,3 µg/kg IV em perfusão lenta de 15–30 min (em 50–100 mL de soro fisiológico), repetível 1–2× cada 6–12 h.",
-  "ir": "ClCr <50: contraindicada nas formas orais/sublinguais (diabetes insípida, enurese e noctúria); injetável: sem contraindicação renal no RCM consultado (confirmar).",
-  "ih": "Sem ajuste.",
-  "ped": "Enurese ≥5 anos: 120–240 µg ao deitar.",
-  "gr": "Dados limitados sem efeitos adversos na gravidez; usar com precaução.",
-  "tags": "antidiuretico",
-  "fonte": "Ficha técnica Wetirin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65911), de 12-11-2026; Ficha técnica Minurin Flas 120 microgramos (AEMPS/CIMA, Espanha, nreg 68268), de 27-11-2026; Ficha técnica Minurin 4 microgramos/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 61413), de 23-09-2026; Ficha técnica Nictur 360 microgramos/ml solución oral (AEMPS/CIMA, Espanha, nreg 78876), de 04-11-2024, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65911/FT_65911.html",
-  "vias": "PO, IV, nasal",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "ocitocina",
-  "dci": "Oxitocina",
-  "grupo": 8,
-  "cod": "8.1.2",
-  "marcas": "Syntocinon; genéricos",
-  "apres": "sol. inj. 5 UI/mL, 10 UI/mL",
-  "ind": "Indução e estimulação do trabalho de parto; prevenção e tratamento da hemorragia pós-parto (atonia uterina).",
-  "ea": "Hiperestimulação uterina, sofrimento fetal; hipotensão e taquicardia (bólus IV rápido); intoxicação hídrica e hiponatremia (doses altas prolongadas); náuseas.",
-  "ci": "Hipersensibilidade; contrações uterinas hipertónicas; perigo para o feto se o parto não for iminente; qualquer situação em que o parto vaginal esteja contraindicado (desproporção cefalopélvica significativa, apresentação anómala, placenta prévia e vasa prévia, descolamento da placenta, prolapso do cordão, distensão ou risco de rutura uterina como em gravidez múltipla ou polihidrâmnios, parto múltiplo, cicatriz uterina de cirurgia major incluindo cesariana clássica); associação com prostaglandinas ou outros estimulantes uterinos (respeitar intervalo >6 h).",
-  "prec": "Uso hospitalar com monitorização. Nunca em bólus IV (hipotensão aguda, rubor e taquicardia reflexa): usar infusão. Precaução em isquemia miocárdica, cardiopatia, síndrome de QT longo e com fármacos que prolonguem o QT.",
-  "intx": "Prostaglandinas (potenciação); anestésicos inalatórios.",
-  "int": [
-   [
-    "prostaglandina",
-    "potenciação do efeito uterino",
-    2
-   ]
-  ],
-  "pos": "Indução ou estimulação do parto: perfusão IV (10 UI em 1000 mL = 10 mUI/mL), inicial 1–4 mUI/min, aumentos de 1–2 mUI/min com intervalos ≥20 min; máximo recomendado 20 mUI/min (em raros casos mais, com solução mais concentrada, ex.: 10 UI em 500 mL).\nHPP prevenção: 5 UI IV em infusão lenta (>5 min) ou 5–10 UI IM após a expulsão da placenta.\nHPP tratamento: 5 UI IV em infusão (>5 min) ou 5–10 UI IM, seguidas de perfusão de 5–20 UI em 500 mL de diluente com eletrólitos, ao ritmo necessário para controlar a atonia.",
-  "ir": "Sem estudos na insuficiência renal.",
-  "ih": "Sem estudos na insuficiência hepática.",
-  "ped": "Não aplicável.",
-  "gr": "Uso obstétrico.",
-  "tags": "ocitocico",
-  "fonte": "Ficha técnica Syntocinon 10 UI/ml (AEMPS/CIMA, Espanha, nreg 39393), de 20-07-2026, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/39393/FT_39393.html",
-  "al": "Excretada em pequenas quantidades no leite; improvável que cause efeitos no recém-nascido (inativada no tubo digestivo).",
-  "vias": "IV, IM",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "terlipressina",
-  "dci": "Terlipressina",
-  "grupo": 8,
-  "cod": "8.1.2",
-  "marcas": "Glypressin; Variquel",
-  "apres": "pó/sol. inj. 1 mg; 0,12 mg/mL",
-  "ind": "Hemorragia por varizes esofágicas; síndrome hepatorrenal (tipo lesão renal aguda).",
-  "ea": "Isquemia (cardíaca, mesentérica, periférica, cutânea), hipertensão, bradicardia, dor abdominal, diarreia; hiponatremia; insuficiência respiratória e sobrecarga de volume (síndrome hepatorrenal).",
-  "ci": "Hipersensibilidade; gravidez; choque sético com débito cardíaco baixo (4.4: não administrar).",
-  "prec": "Injeção exclusivamente IV (necrose local por extravasão); isquemia e necrose cutânea (maior risco em diabetes ou obesidade); grande precaução em HTA, arritmias, doença cerebrovascular, coronária ou periférica, IC, IR crónica, asma ou insuficiência respiratória e idade >70 anos; vigiar PA, FC, saturação de O2, Na e K e balanço hídrico. Na síndrome hepatorrenal: evitar se creatinina ≥5 mg/dL, ACLF grau 3 ou hipoxemia; vigiar sobrecarga de volume com a albumina (não consta do RCM; confirmar).",
-  "intx": "Bradicardizantes (bloqueadores beta, propofol): bradicardia grave.",
-  "int": [
-   [
-    "betabloqueante",
-    "bradicardia",
-    2
-   ],
-   [
-    "bradicardizante",
-    "bradicardia",
-    2
-   ]
-  ],
-  "pos": "Varizes esofagogástricas: bólus IV cada 4 h conforme o peso (<50 kg 1 mg; 50–70 kg 1,5 mg; >70 kg 2 mg); continuar até controlo da hemorragia ou no máximo 48 h; as doses seguintes podem baixar para 1 mg cada 4 h se surgirem reações adversas.\nSíndrome hepatorrenal tipo 1: 1 mg cada 4–6 h; aumentar até máximo 12 mg/dia (2 mg cada 4–6 h) se a creatinina não baixar ≥25% ao fim de 2 dias; suspender se creatinina <133 µmol/L (<1,5 mg/dL) ou ao fim de 14 dias sem resposta; alternativa: perfusão contínua de 2 mg/24 h até 12 mg/24 h, com albumina (não consta do RCM; confirmar).",
-  "ir": "Indicação na SHR; precaução.",
-  "ih": "Indicação.",
-  "ped": "Não estabelecida.",
-  "gr": "Contraindicada.",
-  "tags": "vasopressor",
-  "fonte": "Ficha técnica Glypressin 1 mg solución inyectable (AEMPS/CIMA, Espanha, nreg 72359), de 08-07-2026, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/72359/FT_72359.html",
-  "al": "Sem dados sobre a passagem para o leite; não se pode excluir risco para o lactente; decidir pesando benefício da amamentação e do tratamento.",
-  "vias": "IV",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "insulina-aspartico",
-  "dci": "Insulina aspártico",
-  "grupo": 8,
-  "cod": "8.4.1.1",
-  "marcas": "NovoRapid; Fiasp; NovoMix 30 (bifásica)",
-  "apres": "caneta/cartucho/frasco 100 U/mL",
-  "ind": "Diabetes mellitus em adultos, adolescentes e crianças ≥1 ano (insulina prandial e de correção).",
-  "ea": "Muito frequente: hipoglicemia. Pouco frequentes: urticária, erupção cutânea, anomalias de refração, retinopatia diabética, lipodistrofia, reações no local de injeção, edema. Rara: neuropatia periférica dolorosa. Muito rara: reação anafilática. Frequência desconhecida: amiloidose cutânea.",
-  "ci": "Hipersensibilidade à insulina aspártico ou aos excipientes. Não injetar durante hipoglicemia ou suspeita de hipoglicemia.",
-  "prec": "Administrar imediatamente antes da refeição (ou logo após, se necessário). Rodar locais de injeção (lipodistrofia, amiloidose cutânea). Hipoglicemia pode ocorrer mais cedo do que com insulina humana solúvel. Pioglitazona: risco de IC. Ajustar em doença, exercício, alteração da dieta e viagens com mudança de fuso horário. Em bomba não misturar com outra insulina; em seringa só com NPH (NovoRapid primeiro).",
-  "intx": "↓ necessidades de insulina: antidiabéticos orais, IMAO, betabloqueantes, IECA, salicilatos, esteroides anabolizantes, sulfonamidas. ↑ necessidades: contracetivos orais, tiazidas, glucocorticoides, hormonas tiroideias, simpaticomiméticos, hormona do crescimento, danazol. Betabloqueantes podem mascarar a hipoglicemia; octreótido/lanreótido e álcool: efeito variável. Pioglitazona: IC.",
-  "int": [
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ],
-   [
-    "corticoide",
-    "hiperglicemia",
-    1
-   ],
-   [
-    "sulfonilureia",
-    "hipoglicemia aditiva",
-    2
-   ]
-  ],
-  "pos": "SC: individualizada; necessidades habituais 0,5–1,0 U/kg/dia; no esquema basal-bólus, 50–70% cobertos por NovoRapid, o restante por insulina de ação intermédia ou prolongada. Administrar imediatamente antes da refeição.\nBomba (CSII): frasco ou PumpCart; não misturar com outra insulina.\nIV (só frasco, por profissionais de saúde): perfusão a 0,05–1,0 U/mL em NaCl 0,9% ou glicose 5–10%; monitorizar a glicemia.",
-  "ir": "Necessidades podem diminuir; intensificar a monitorização da glicemia e ajustar a dose.",
-  "ih": "Necessidades podem diminuir.",
-  "ped": "≥1 ano: pode ser utilizada (preferível à insulina humana solúvel se interessar início rápido de ação); <1 ano: não estabelecida.",
-  "gr": "Pode ser utilizada (dados de ensaios sem efeitos adversos); necessidades ↓ no 1.º trimestre e ↑ no 2.º/3.º; intensificar monitorização.",
-  "tags": "insulina, antidiabetico-hipo",
-  "fonte": "RCM NovoRapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2009).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/novorapid-epar-product-information_pt.pdf",
-  "al": "Sem restrições; pode ser necessário ajustar a dose.",
-  "vias": "IV",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "insulina-lispro",
-  "dci": "Insulina lispro",
-  "grupo": 8,
-  "cod": "8.4.1.1",
-  "marcas": "Humalog; Lyumjev; Humalog Mix 25/50",
-  "apres": "Humalog 100 U/mL: frasco, cartucho, KwikPen (1–60 U, passos de 1 U) e Junior KwikPen (0,5–30 U, passos de 0,5 U); Humalog 200 U/mL KwikPen.",
-  "ind": "Diabetes mellitus em adultos e crianças que necessitam de insulina para manter a homeostase da glucose; estabilização inicial da diabetes. (Humalog 200 U/mL: só adultos.)",
-  "ea": "Frequente: alergia local no local de administração. Pouco frequente: lipodistrofia. Rara: alergia sistémica (anafilaxia). Frequência desconhecida: amiloidose cutânea. Hipoglicemia (efeito mais frequente; sem frequência específica); edema.",
-  "ci": "Hipersensibilidade à insulina lispro ou aos excipientes; hipoglicemia.",
-  "prec": "Humalog 200 U/mL KwikPen: só em adultos com necessidades >20 U/dia de insulina de ação rápida; não retirar da caneta (seringa), não usar em bomba nem por via IV (risco de sobredosagem e hipoglicemia grave). Verificar sempre o rótulo (concentrações/insulinas diferentes). Administrar pouco antes da refeição (ou logo após, se necessário). Rodar locais de injeção (lipodistrofia, amiloidose cutânea). Pioglitazona: risco de IC. Betabloqueantes e diabetes prolongada podem atenuar os sinais de alerta de hipoglicemia.",
-  "intx": "↑ necessidades: contracetivos orais, corticosteroides, hormonas tiroideias, danazol, estimulantes beta-2. ↓ necessidades: antidiabéticos orais, salicilatos, sulfonamidas, IMAO, ISRS, IECA, ARA, betabloqueantes, octreótido, álcool. Pioglitazona: IC.",
-  "int": [
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ],
-   [
-    "corticoide",
-    "hiperglicemia",
-    1
-   ],
-   [
-    "sulfonilureia",
-    "hipoglicemia aditiva",
-    2
-   ]
-  ],
-  "pos": "SC: dose determinada pelo médico, de acordo com as necessidades; administrar pouco tempo antes das refeições (ou logo após, se necessário); duração de ação 2–5 h. Pode associar-se a insulina de ação prolongada ou sulfonilureias orais.\nBomba (ISCI): frasco ou cartucho compatível.\nIV (só frasco 100 U/mL): perfusão a 0,1–1,0 U/mL em NaCl 0,9% ou glicose 5%; monitorizar a glicemia.",
-  "ir": "Necessidades podem diminuir.",
-  "ih": "Necessidades podem diminuir (↓ neoglucogénese e catabolismo da insulina); na doença hepática crónica, a insulinorresistência pode ↑ as necessidades.",
-  "ped": "Pode ser usada em crianças e adolescentes (Humalog 200 U/mL: só adultos).",
-  "gr": "Pode ser utilizada (grande número de exposições sem efeitos adversos); necessidades ↓ no 1.º trimestre e ↑ no 2.º/3.º.",
-  "tags": "insulina, antidiabetico-hipo",
-  "fonte": "RCM Humalog (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2006).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/humalog-epar-product-information_pt.pdf",
-  "al": "Compatível; pode ser necessário ajustar a dose de insulina e/ou a dieta.",
-  "vias": "SC, IV",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "insulina-humana",
-  "dci": "Insulina humana (solúvel)",
-  "grupo": 8,
-  "cod": "8.4.1.1",
-  "marcas": "Actrapid; Humulin Regular",
-  "apres": "frasco 100 U/mL; caneta",
-  "ind": "Diabetes mellitus; perfusão IV na cetoacidose diabética, estado hiperosmolar e hiperglicemia hospitalar; hipercaliemia (com glicose).",
-  "ea": "Hipoglicemia; hipocaliemia; lipodistrofia.",
-  "ci": "Hipersensibilidade à insulina humana ou aos excipientes; hipoglicemia (não consta do RCM; confirmar).",
-  "prec": "SC: injetar 30 min antes da refeição. Na hipercaliemia: vigiar glicemia horária durante 4–6 h.",
-  "intx": "Como outras insulinas.",
-  "int": [
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ],
-   [
-    "corticoide",
-    "hiperglicemia",
-    1
-   ],
-   [
-    "sulfonilureia",
-    "hipoglicemia aditiva",
-    2
-   ]
-  ],
-  "pos": "Diabetes: dose individual, geralmente 0,3–1,0 U/kg/dia, SC (abdómen, coxa, região glútea ou deltoide), com refeição completa ou ligeira nos 30 min seguintes; pode ser associada a insulina intermédia ou lenta. Não usar em bombas de perfusão SC. IV só por profissionais de saúde (frasco para injetáveis), com monitorização da glicemia.\nCetoacidose (não consta do RCM; confirmar): 0,1 U/kg/h IV (sem bólus ou com bólus 0,1 U/kg), ajustar conforme protocolo; adicionar glicose quando glicemia <250 mg/dL; potássio adequado antes de iniciar (K⁺ ≥3,3).\nHipercaliemia (não consta do RCM; confirmar): 10 U IV com 25 g de glicose (50 mL de glicose 50%).",
-  "ir": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
-  "ih": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
-  "ped": "Pode ser usada em crianças e adolescentes, com dose individual. Cetoacidose: 0,05–0,1 U/kg/h (não consta do RCM; confirmar).",
-  "gr": "Sem restrições (a insulina não atravessa a placenta); intensificar o controlo da glicemia; necessidades geralmente ↓ no 1.º trimestre e ↑ no 2.º e 3.º; após o parto voltam rapidamente aos valores pré-gravidez.",
-  "tags": "insulina, antidiabetico-hipo",
-  "fonte": "RCM Actrapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actrapid-epar-product-information_pt.pdf",
-  "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada.",
-  "vias": "IV",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "insulina-isofanica",
-  "dci": "Insulina isofânica (NPH)",
-  "grupo": 8,
-  "cod": "8.4.1.2",
-  "marcas": "Insulatard; Humulin NPH; Mixtard 30 (bifásica)",
-  "apres": "frasco/caneta 100 U/mL (suspensão)",
-  "ind": "Diabetes mellitus (insulina basal de ação intermédia); hiperglicemia induzida por corticoides (toma matinal).",
-  "ea": "Hipoglicemia (sobretudo noturna), aumento de peso, lipodistrofia.",
-  "ci": "Hipersensibilidade à insulina humana ou aos excipientes; hipoglicemia (não consta do RCM; confirmar).",
-  "prec": "Homogeneizar antes de injetar (rolar 10 vezes). Pico às 4–8 h. Nunca por via IV; não usar em bombas de perfusão de insulina; alternar locais de injeção (lipodistrofia, amiloidose cutânea); coxa: absorção mais lenta e menos variável.",
-  "intx": "Como outras insulinas.",
-  "int": [
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ],
-   [
-    "corticoide",
-    "hiperglicemia",
-    1
-   ],
-   [
-    "sulfonilureia",
-    "hipoglicemia aditiva",
-    2
-   ]
-  ],
-  "pos": "Diabetes: dose individual, geralmente 0,3–1,0 U/kg/dia, SC, em 1 ou mais injeções diárias; isolada ou misturada com insulina de ação rápida; na terapêutica intensiva como insulina basal (à noite e/ou de manhã).\nDM2 (não consta do RCM; confirmar): 10 U (ou 0,1–0,2 U/kg) ao deitar, titular.\nHiperglicemia por corticoide (não consta do RCM; confirmar): 0,1–0,4 U/kg de manhã com a prednisolona, conforme dose do corticoide.",
-  "ir": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
-  "ih": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
-  "ped": "Pode ser usada em crianças e adolescentes, com dose individual.",
-  "gr": "Sem restrições (a insulina não atravessa a placenta); intensificar o controlo da glicemia; necessidades geralmente ↓ no 1.º trimestre e ↑ no 2.º e 3.º; após o parto voltam rapidamente aos valores pré-gravidez.",
-  "tags": "insulina, antidiabetico-hipo",
-  "fonte": "RCM Insulatard (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/insulatard-epar-product-information_pt.pdf",
-  "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada.",
-  "vias": "SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "insulina-degludec",
-  "dci": "Insulina degludec",
-  "grupo": 8,
-  "cod": "8.4.1.3",
-  "marcas": "Tresiba; Xultophy (com liraglutido)",
-  "apres": "FlexPen 100 U/mL; FlexTouch 100 e 200 U/mL; Penfill (cartucho) 100 U/mL.",
-  "ind": "Diabetes mellitus em adultos, adolescentes e crianças ≥1 ano (insulina basal 1×/dia).",
-  "ea": "Muito frequente: hipoglicemia. Frequentes: reações no local de injeção. Pouco frequentes: lipodistrofia, edema periférico. Raras: hipersensibilidade, urticária. Frequência desconhecida: amiloidose cutânea.",
-  "ci": "Hipersensibilidade à insulina degludec ou aos excipientes.",
-  "prec": "Ação >42 h; flexibilidade no horário (intervalo mínimo de 8 h entre doses). Apenas SC: não administrar por via IV (hipoglicemia grave) nem IM; não utilizar em bombas de perfusão; não retirar do cartucho para seringa. Rodar locais de injeção. Ajustar a dose pela glicemia em jejum.",
-  "intx": "↓ necessidades de insulina: antidiabéticos orais, agonistas GLP-1, IMAO, betabloqueantes, IECA, salicilatos, esteroides anabolizantes, sulfonamidas. ↑ necessidades: contracetivos orais, tiazidas, glucocorticoides, hormonas tiroideias, simpaticomiméticos, hormona do crescimento, danazol. Betabloqueantes podem ocultar a hipoglicemia; octreótido/lanreótido e álcool: efeito variável.",
-  "int": [
-   [
-    "betabloqueante",
-    "mascara hipoglicemia",
-    1
-   ],
-   [
-    "corticoide",
-    "hiperglicemia",
-    1
-   ],
-   [
-    "sulfonilureia",
-    "hipoglicemia aditiva",
-    2
-   ]
-  ],
-  "pos": "DM2: iniciar 10 U/dia SC, 1×/dia (qualquer hora, de preferência à mesma hora), ajustando pela glicemia plasmática em jejum; ao adicionar a um agonista GLP-1: 10 U/dia.\nDM1: 1×/dia com insulina prandial; ajuste individual.\nTransição: de basal 1×/dia, unidade a unidade (DM2); de basal 2×/dia ou glargina 300 U/mL: considerar ↓20%; DM1: considerar ↓20%.\nAo adicionar agonista GLP-1 a Tresiba: reduzir Tresiba 20%.",
-  "ir": "Pode ser utilizada; intensificar a monitorização da glicose e ajustar a dose individualmente.",
-  "ih": "Pode ser utilizada; intensificar a monitorização da glicose e ajustar a dose individualmente.",
-  "ped": "≥1 ano.",
-  "gr": "Pode ser considerada se clinicamente necessário (>400 gravidezes expostas sem malformações nem toxicidade fetal/neonatal).",
-  "tags": "insulina, antidiabetico-hipo",
-  "fonte": "RCM Tresiba (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 21-09-2017).",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/tresiba-epar-product-information_pt.pdf",
-  "al": "Sem experiência clínica; não são esperados efeitos metabólicos no lactente.",
-  "vias": "SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "cabergolina",
-  "dci": "Cabergolina",
-  "grupo": 8,
-  "cod": "8.1.3",
-  "marcas": "Dostinex; genéricos",
-  "apres": "comp. 0,5 mg",
-  "ind": "Hiperprolactinemia e prolactinomas; inibição da lactação.",
-  "ea": "Náuseas, tonturas, cefaleia, hipotensão ortostática; perturbação do controlo dos impulsos; valvulopatia e fibrose (doses altas, como na doença de Parkinson).",
-  "ci": "Hipersensibilidade; antecedentes de perturbações fibróticas pulmonares, pericárdicas ou retroperitoneais; valvulopatia cardíaca documentada por ecocardiograma (tratamento prolongado); IH grave; toxemia da gravidez (pré-eclâmpsia) e HTA pós-parto; associação com antipsicóticos; antecedentes de psicose puerperal.",
-  "prec": "Ecocardiograma antes e periodicamente em tratamento prolongado. Vigiar impulsos.",
-  "intx": "Antipsicóticos e metoclopramida antagonizam; macrólidos aumentam níveis.",
-  "int": [
-   [
-    "antipsicotico",
-    "antagonismo",
-    2
-   ],
-   [
-    "metoclopramida",
-    "antagonismo",
-    2
-   ],
-   [
-    "macrolido",
-    "↑ níveis de cabergolina",
-    2
-   ]
-  ],
-  "pos": "Inibição da lactação: 1 mg em dose única no 1.º dia pós-parto; supressão de lactação estabelecida: 0,25 mg cada 12 h durante 2 dias (total 1 mg). Tomar com alimentos.\nHiperprolactinemia: inicial 0,5 mg/semana em 1–2 tomas; aumentar 0,5 mg/semana em intervalos mensais; dose habitual 1 mg/semana (0,25–2 mg/semana; usados até 4,5 mg/semana); dividir a dose semanal se >1 mg.",
-  "ir": "Sem ajuste.",
-  "ih": "IH não grave: sem ajuste. IH grave (Child-Pugh C): contraindicada (4.3); em tratamento prolongado considerar doses mais baixas e vigiar provas hepáticas (4.4; a confirmar no RCM português).",
-  "ped": "Segurança e eficácia não estabelecidas em <16 anos.",
-  "gr": "Usar na gravidez só se o benefício superar o risco; suspender logo que a gravidez seja confirmada (limitar exposição fetal); prolactinoma: avaliação especializada (não consta do RCM; confirmar).",
-  "tags": "agonista-dopaminergico, dopaminergico",
-  "fonte": "Ficha técnica Dostinex 0,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60867), de 18-02-2022, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/60867/FT_60867.html",
-  "al": "Inibe a lactação; não administrar a mulheres com hiperprolactinemia que queiram amamentar; sem dados de excreção no leite humano.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "octreotido",
-  "dci": "Octreotido",
-  "grupo": 8,
-  "cod": "8.1.3",
-  "marcas": "Sandostatin; Sandostatin LAR",
-  "apres": "sol. inj. 0,05, 0,1, 0,5 mg/mL; pó p/ susp. inj. LP 10, 20, 30 mg",
-  "ind": "Acromegalia; alívio de sintomas de tumores endócrinos gastroenteropancreáticos funcionais (ex.: síndrome carcinoide); LAR: tumores neuroendócrinos avançados do intestino médio; prevenção de complicações após cirurgia pancreática; hemorragia por varizes gastroesofágicas em cirróticos (com tratamento específico, ex.: escleroterapia); adenomas hipofisários secretores de TSH. Fístulas pancreáticas, diarreia refratária e intoxicação por sulfonilureias: off-label (não constam do RCM; confirmar).",
-  "ea": "Diarreia, dor abdominal, náuseas, flatulência; colelitíase; hiperglicemia ou hipoglicemia; bradicardia; dor no local.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Vigiar glicemia e vesícula biliar. Função tiroideia em uso prolongado.",
-  "intx": "Ciclosporina (↓ absorção); bradicardizantes; insulina (ajustar).",
-  "int": [
-   [
-    "ciclosporina",
-    "↓ níveis de ciclosporina",
-    2
-   ],
-   [
-    "bradicardizante",
-    "bradicardia",
-    1
-   ]
-  ],
-  "pos": "Acromegalia: 0,05–0,1 mg SC cada 8–12 h; dose ótima habitual 0,3 mg/dia; máximo 1,5 mg/dia. LAR: 20 mg IM cada 4 semanas durante 3 meses, depois ajustar (10, 30 ou 40 mg cada 4 semanas).\nTumores GEP: 0,05 mg SC 1–2×/dia, podendo aumentar até 0,1–0,2 mg 3×/dia.\nPós-cirurgia pancreática: 0,1 mg SC 3×/dia durante 7 dias, começando ≥1 h antes da laparotomia.\nVarizes: 25 µg/h em perfusão IV contínua durante 5 dias (até 50 µg/h tolerado; não exceder 50 µg/h; evitar bólus de 50 µg seguido de 50 µg/h, risco de bloqueio AV).\nIntoxicação por sulfonilureia (off-label): 50–100 µg SC cada 6–8 h (não consta do RCM; confirmar).",
-  "ir": "Sem ajuste (a IR não afeta a exposição total; também para LAR). Precaução em diálise (não consta do RCM; confirmar).",
-  "ih": "Cirrose: pode ser necessário reduzir manutenção.",
-  "ped": "Hiperinsulinismo: uso especializado.",
-  "gr": "Dados limitados (<300 gestações) sem relação causal com malformações; preferível evitar a utilização durante a gravidez; contraceção em mulheres com acromegalia.",
-  "tags": "analogo-somatostatina",
-  "fonte": "Ficha técnica Sandostatin 100 microgramos/ml (AEMPS/CIMA, Espanha, nreg 59559), de 19-01-2024; Ficha técnica Sandostatin LAR 20 mg (AEMPS/CIMA, Espanha, nreg 62140), de 19-01-2024, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/59559/FT_59559.html",
-  "al": "Desconhece-se se passa para o leite humano (passa no animal); a doente não deve amamentar durante o tratamento.",
-  "vias": "IV, IM, SC",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "glibenclamida",
-  "dci": "Glibenclamida",
-  "grupo": 8,
-  "cod": "8.4.2",
-  "marcas": "Daonil; Euglucon; Soreat; Glibenclamida Generis; genéricos",
-  "apres": "comprimidos 5 mg (confirmar apresentações em Portugal)",
-  "ind": "Diabetes tipo 2 no adulto quando dieta, exercício e perda de peso não bastam para o controlo glicémico.",
-  "ea": "Hipoglicemia intensa e prolongada; náuseas, vómitos, hiperacidez gástrica, dor epigástrica, anorexia, obstipação, diarreia; cefaleias, tonturas, parestesias; visão turva; aumento de peso; prurido, eritema, dermatite, exantema, fotossensibilidade; raros/muito raros: anemia hemolítica, anemia aplásica, leucopenia, trombocitopenia, crise de porfiria, SIADH reversível, icterícia colestática, hepatite, insuficiência hepática, eritema multiforme, síndrome de Stevens-Johnson, dermatite exfoliativa.",
-  "ci": "Hipersensibilidade à glibenclamida, a outras sulfonilureias ou a derivados de sulfonamida (sulfamidas, tiazidas); diabetes tipo 1; cetoacidose, pré-coma e coma diabético; insuficiência renal ou hepática grave (usar insulina); porfiria associada a outras sulfonilureias; gravidez e amamentação; tratamento com bosentano.",
-  "prec": "Risco de hipoglicemia grave e prolongada (ação longa; mais frequente do que com sulfonilureias de ação curta): só em doentes com ingestão alimentar regular; maior risco com dietas hipocalóricas, exercício prolongado, álcool, associação a outros hipoglicemiantes, idosos, desnutrição. Défice de G6PD: risco de anemia hemolítica, considerar alternativa não sulfonilureia. Contém lactose. Condução: hipo/hiperglicemia e alterações visuais.",
-  "intx": "Metabolizada sobretudo pelo CYP2C9 (e CYP3A4). Potenciam a hipoglicemia: outros antidiabéticos e insulina, metformina, salicilatos, esteroides anabolizantes, cloranfenicol, tetraciclinas, quinolonas, anticoagulantes cumarínicos, fibratos, IECA, fluoxetina, betabloqueantes, disopiramida, ciclofosfamida, sulfonamidas de ação prolongada, IMAO, probenecida, miconazol, fluconazol, claritromicina, pentoxifilina parentérica em dose alta. Reduzem o efeito: estrogénios e progestagénios, diuréticos tiazídicos, glucocorticoides, fenotiazinas (clorpromazina), adrenalina e simpaticomiméticos, ácido nicotínico em dose alta, fenitoína, barbitúricos, rifampicina, acetazolamida, diazóxido, hormonas tiroideias, laxantes (uso prolongado). Antagonistas H2, betabloqueantes, clonidina e reserpina podem potenciar ou reduzir o efeito; simpaticolíticos (betabloqueantes, clonidina) podem atenuar os sinais adrenérgicos de hipoglicemia. Álcool: efeito imprevisível. Bosentano: ↑ enzimas hepáticas (contraindicado). Ciclosporina: ↑ concentração (vigiar e ajustar). Cumarínicos: efeito potenciado ou reduzido.",
-  "int": [
-   [
-    "bosentano",
-    "↑ enzimas hepáticas (associação contraindicada)",
-    3
-   ],
-   [
-    "fluconazol",
-    "↑ efeito hipoglicemiante",
-    2
-   ],
-   [
-    "miconazol",
-    "↑ efeito hipoglicemiante",
-    2
-   ],
-   [
-    "claritromicina",
-    "↑ efeito hipoglicemiante",
-    2
-   ],
-   [
-    "ieca",
-    "↑ efeito hipoglicemiante",
-    1
-   ],
-   [
-    "betabloqueante",
-    "efeito hipoglicemiante potenciado ou reduzido; sinais de hipoglicemia atenuados",
-    2
-   ],
-   [
-    "varfarina",
-    "efeito cumarínico potenciado ou reduzido; ↑ hipoglicemia",
-    2
-   ],
-   [
-    "rifampicina",
-    "↓ efeito hipoglicemiante",
-    2
-   ],
-   [
-    "ciclosporina",
-    "↑ concentração de ciclosporina (vigiar e ajustar)",
-    2
-   ],
-   [
-    "antidiabetico-hipo",
-    "↑ risco de hipoglicemia",
-    2
-   ]
-  ],
-  "pos": "Início: 2,5–5 mg/dia PO numa toma ao pequeno-almoço; aumentar 2,5–5 mg a cada 1–2 semanas.\nManutenção: 2,5–15 mg/dia (máx. recomendado 15 mg/dia; até 20 mg só em casos excecionais); >10 mg dividir em 2 tomas (pequeno-almoço e jantar).\nIdosos: iniciar com metade da dose (1,25–2,5 mg/dia).\nSubstituição de sulfonilureia de semivida longa: pode ser preciso intervalo de alguns dias sem tratamento.",
-  "ir": "IR grave: contraindicada (usar insulina). IR é fator de risco de hipoglicemia: precaução.",
-  "ih": "IH grave: contraindicada (usar insulina).",
-  "ped": "Não recomendada (segurança e eficácia não avaliadas).",
-  "gr": "Contraindicada: mudar para insulina na gravidez ou quando se planeia engravidar.",
-  "al": "Não usar durante a amamentação: mudar para insulina ou suspender a amamentação.",
-  "tags": "antidiabetico-hipo, sulfonilureia",
-  "vias": "PO",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/50337/FT_50337.html",
-  "fonte": "Ficha técnica Glucolón (AEMPS/CIMA, Espanha, nreg 50337), de 11-12-2021, consultada em 12-12-2026. Confirmar no RCM português."
- },
- {
-  "id": "testosterona",
-  "dci": "Testosterona",
-  "grupo": 8,
-  "cod": "8.5.2",
-  "marcas": "Testogel; Tostran; Nebido; Testoviron Depot (confirmar)",
-  "apres": "gel 16,2 mg/g e 20 mg/g; sol. inj. undecanoato 1000 mg/4 mL; enantato 250 mg/mL",
-  "ind": "Hipogonadismo masculino confirmado (clínica + testosterona baixa em 2 doseamentos matinais).",
-  "ea": "Policitemia, acne, ginecomastia, retenção hídrica, alterações do humor; apneia do sono; transferência por contacto (gel) para mulheres e crianças; supressão da espermatogénese.",
-  "ci": "Hipersensibilidade; carcinoma da próstata (androgénio-dependente) ou da mama no homem, suspeito ou confirmado; tumores hepáticos atuais ou antecedentes (undecanoato IM); uso em mulheres. Hipercalcemia associada a neoplasia: precaução (4.4 do gel; não consta como contraindicação no RCM consultado).",
-  "prec": "Hematócrito, PSA e toque retal basais e periódicos (suspender se Ht >54%). Não usar para fertilidade.",
-  "intx": "Varfarina (↑ INR); insulina (↓ necessidades); corticoides (edema).",
-  "int": [
-   [
-    "varfarina",
-    "↑ INR",
-    2
-   ],
-   [
-    "insulina",
-    "↓ necessidades de insulina",
-    1
-   ]
-  ],
-  "pos": "Gel (Testogel): 50 mg/dia (5 g) uma vez por dia, de manhã; ajustar por passos de 25 mg conforme a testosterona sérica (determinar a partir do 3.º dia; uma semana é razoável), sem exceder 100 mg/dia (10 g). Outros géis (Tostran, 2%): 40–60 mg/dia (não consta do RCM consultado; confirmar).\nUndecanoato (Reandron/Nebido): 1000 mg IM; 2.ª injeção após 6 semanas (o intervalo inicial pode reduzir-se até 6 semanas), depois cada 10–14 semanas; testosterona sérica antes de cada dose.",
-  "ir": "Precaução (retenção hídrica).",
-  "ih": "Precaução.",
-  "ped": "Segurança e eficácia não estabelecidas em <18 anos. Puberdade atrasada: uso especializado (não consta do RCM; confirmar).",
-  "gr": "Contraindicada em mulheres; mulheres grávidas devem evitar o contacto com o gel (efeitos virilizantes no feto); lavar com água e sabão em caso de contacto.",
-  "tags": "androgenio",
-  "fonte": "Ficha técnica Testogel 50 mg gel (AEMPS/CIMA, Espanha, nreg 65016), de 16-04-2025; Ficha técnica Reandron 1000 mg/4 ml (AEMPS/CIMA, Espanha, nreg 66470), de 29-01-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/65016/FT_65016.html",
-  "al": "Não indicada em mulheres a amamentar.",
-  "vias": "IM",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "etinilestradiol-levonorgestrel",
-  "dci": "Levonorgestrel + etinilestradiol",
-  "grupo": 8,
-  "cod": "8.5.1.2",
-  "marcas": "Microginon; Minigeste (confirmar); Stediril; genéricos",
-  "apres": "comp. 0,15 mg + 0,03 mg; 0,1 mg + 0,02 mg",
-  "ind": "Contraceção hormonal oral.",
-  "ea": "Náuseas, cefaleia, mastalgia, hemorragia intermenstrual, alterações do humor; tromboembolismo venoso (risco menor entre os combinados com levonorgestrel); AVC e EAM (fumadoras >35 anos, enxaqueca com aura); hipertensão.",
-  "ci": "TEV atual ou antecedentes, predisposição trombofílica, cirurgia major com imobilização prolongada, múltiplos fatores de risco de TEV; tromboembolismo arterial atual ou antecedentes ou pródromos, AVC/AIT, hiper-homocisteinemia ou anticorpos antifosfolípidos, enxaqueca com sintomas neurológicos focais, múltiplos fatores de risco arterial; hepatopatia grave enquanto as provas hepáticas não normalizarem; tumores hepáticos atuais ou antecedentes; tumores malignos dependentes de esteroides sexuais; hemorragia vaginal não diagnosticada; gravidez; hipersensibilidade; ombitasvir/paritaprevir/ritonavir e dasabuvir, glecaprevir/pibrentasvir, sofosbuvir/velpatasvir/voxilaprevir. Fumadoras ≥35 anos, HTA não controlada, diabetes com complicações vasculares, pós-parto <21 dias, LES com anticorpos antifosfolípidos: critérios OMS (não constam como lista do RCM consultado; confirmar).",
-  "prec": "Aplicar critérios de elegibilidade da OMS. Vigiar PA. Suspender 4 semanas antes de cirurgia major com imobilização.",
-  "intx": "Indutores enzimáticos (rifampicina, carbamazepina, fenitoína, topiramato em doses altas, hipericão, alguns antirretrovirais) reduzem eficácia; lamotrigina (↓ níveis de lamotrigina); ciclosporina (↑).",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ eficácia contracetiva",
-    3
-   ],
-   [
-    "lamotrigina",
-    "↓ níveis de lamotrigina",
-    2
-   ],
-   [
-    "acido-tranexamico",
-    "↑ risco trombótico",
-    2
-   ]
-  ],
-  "pos": "1 comprimido/dia durante 21 dias, pausa de 7 dias (ou esquemas contínuos/prolongados). Iniciar no 1.º dia do ciclo.",
-  "ir": "Sem ajuste.",
-  "ih": "Contraindicado em IH grave.",
-  "ped": "Após a menarca.",
-  "gr": "Não indicado na gravidez: suspender imediatamente se grávida; estudos epidemiológicos sem aumento de defeitos congénitos nem teratogenicidade com toma inadvertida. Risco de TEV aumentado no pós-parto. Amamentação: AOC podem reduzir a quantidade de leite e passam para o leite em pequenas quantidades; geralmente não recomendados até ao fim da amamentação.",
-  "tags": "contracetivo-hormonal, estrogenio",
-  "fonte": "Ficha técnica Microgynon 0,15 mg/0,03 mg (AEMPS/CIMA, Espanha, nreg 52612), de 09-12-2022, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/52612/FT_52612.html",
-  "al": "Podem reduzir a quantidade e modificar a composição do leite; passam pequenas quantidades de esteroides; geralmente não recomendados até ao fim da amamentação.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "desogestrel",
-  "dci": "Desogestrel",
-  "grupo": 8,
-  "cod": "8.5.1.3",
-  "marcas": "Cerazette; genéricos",
-  "apres": "comp. 75 µg",
-  "ind": "Contraceção oral com progestativo isolado (alternativa quando estrogénios contraindicados, aleitamento).",
-  "ea": "Hemorragia irregular (frequente), amenorreia, acne, alterações do humor, cefaleia, mastalgia; quistos ováricos funcionais.",
-  "ci": "Perturbação tromboembólica venosa ativa; doença hepática grave atual ou antecedentes enquanto as provas hepáticas não normalizarem; neoplasias malignas dependentes de esteroides sexuais (suspeitas ou confirmadas); hemorragia vaginal não diagnosticada; meningioma ou antecedentes de meningioma; hipersensibilidade.",
-  "prec": "Janela de esquecimento de 12 h. Sem pausa entre embalagens.",
-  "intx": "Indutores enzimáticos reduzem eficácia.",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ eficácia contracetiva",
-    3
-   ]
-  ],
-  "pos": "1 comprimido/dia, contínuo, à mesma hora.",
-  "ir": "Sem estudos clínicos na insuficiência renal.",
-  "ih": "Contraindicado em IH grave.",
-  "ped": "Após a menarca.",
-  "gr": "Não indicado na gravidez; suspender se ocorrer gravidez (sem aumento de risco de defeitos congénitos nos dados disponíveis).",
-  "tags": "contracetivo-hormonal, progestativo",
-  "fonte": "Ficha técnica Cerazet 75 microgramos (AEMPS/CIMA, Espanha, nreg 62285), de 18-11-2026, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62285/FT_62285.html",
-  "al": "Pode ser usado na amamentação (não parece influenciar a produção nem a composição do leite; raras notificações de diminuição da produção; passam pequenas quantidades de etonogestrel).",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "levonorgestrel",
-  "dci": "Levonorgestrel (contraceção de emergência)",
-  "grupo": 8,
-  "cod": "8.5.1.3",
-  "marcas": "Norlevo; Postinor; genéricos; Mirena e Kyleena (DIU)",
-  "apres": "comp. 1,5 mg; sistemas intrauterinos 52 mg, 19,5 mg",
-  "ind": "Contraceção de emergência até 72 h após relação sexual desprotegida; contraceção intrauterina e menorragia (DIU).",
-  "ea": "Náuseas, dor abdominal, cefaleia, alteração do ciclo seguinte, hemorragia irregular.",
-  "ci": "Hipersensibilidade ao levonorgestrel ou aos excipientes. Gravidez não é contraindicação (não interrompe a gravidez); não recomendado se risco de gravidez ectópica (antecedentes de salpingite ou de gravidez ectópica).",
-  "prec": "Eficácia maior quanto mais cedo; menos eficaz que acetato de ulipristal ou DIU de cobre após 72 h. IMC >30 ou peso >70 kg: considerar dose dupla (off-label) ou alternativa.",
-  "intx": "Indutores enzimáticos: duplicar a dose (3 mg) ou preferir DIU de cobre.",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ eficácia (usar 3 mg ou DIU de cobre)",
-    3
-   ]
-  ],
-  "pos": "1,5 mg em dose única, o mais cedo possível (de preferência nas primeiras 12 h e no máximo 72 h após a relação desprotegida), em qualquer fase do ciclo. Se vómitos nas 3 h seguintes, repetir a toma. Se indutores enzimáticos nas últimas 4 semanas: preferir DIU de cobre ou dose dupla (3 mg).",
-  "ir": "Sem ajuste.",
-  "ih": "Precaução em IH grave.",
-  "ped": "Eficácia em adolescentes (<18 anos) comparável à de adultos; sem ajuste de dose; sem uso relevante em pré-púberes.",
-  "gr": "Não interrompe gravidez estabelecida.",
-  "tags": "contracetivo-hormonal, progestativo",
-  "fonte": "Ficha técnica Norlevo 1,5 mg comprimido (AEMPS/CIMA, Espanha, nreg 67770), de 09-09-2025, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67770/FT_67770.html",
-  "al": "Passa para o leite materno; reduzir a exposição do lactente evitando amamentar pelo menos 8 h após a toma e desprezando o leite extraído nesse período.",
-  "vias": "PO",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "progesterona",
-  "dci": "Progesterona",
-  "grupo": 8,
-  "cod": "8.5.1.3",
-  "marcas": "Utrogestan; Crinone (gel vaginal)",
-  "apres": "cáps. 100, 200 mg (oral ou vaginal); gel vaginal 8%",
-  "ind": "Terapêutica hormonal da menopausa (proteção endometrial com estrogénio); suporte de fase lútea em procriação medicamente assistida; prevenção de parto pré-termo em grávidas com colo curto (vaginal).",
-  "ea": "Sonolência e tonturas (via oral), mastalgia, cefaleia, hemorragia irregular; TEV (com estrogénios).",
-  "ci": "Hipersensibilidade; alergia a amendoim ou soja (contém óleo de amendoim); hemorragia vaginal não diagnosticada. Via oral: alterações da função hepática; antecedentes de perturbações tromboembólicas. Cancro da mama, TEV ativo e porfíria: não constam do RCM consultado (confirmar).",
-  "prec": "Tomar ao deitar (sonolência, tonturas 1–3 h após a toma). Não é contracetivo nas doses indicadas. Gravidez: reservar ao 1.º trimestre e só por via vaginal (risco hepático no 2.º e 3.º trimestres).",
-  "intx": "Indutores enzimáticos reduzem níveis.",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ níveis",
-    2
-   ]
-  ],
-  "pos": "TH da menopausa (mulheres com útero, com estrogénio): 200 mg/dia durante as 2 últimas semanas de cada sequência mensal de estrogénio, seguida de pausa de 1 semana; alternativa 100 mg ao deitar durante todo o tratamento estrogénico (21–25 dias/mês).\nInsuficiência lútea (via oral): 200–300 mg/dia durante 10 dias por ciclo (do dia 17 ao 26).\nColo curto (vaginal): 200 mg/dia até à semana 34, com início no 2.º trimestre.\nFase lútea na FIV (vaginal): 400–600 mg/dia desde o dia da injeção de hCG até à 12.ª semana; ciclos espontâneos ou induzidos: 200–300 mg/dia a partir do dia 17, durante 10 dias; gel 90 mg/dia (RCM Crinone não consultado; confirmar).",
-  "ir": "Sem ajuste.",
-  "ih": "Contraindicada em IH grave.",
-  "ped": "Não aplicável.",
-  "gr": "A progesterona aumenta fisiologicamente na gravidez; a sua administração não induz efeitos adversos; usar na gravidez só no 1.º trimestre e por via vaginal.",
-  "tags": "progestativo",
-  "fonte": "Ficha técnica Progeffik 200 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 64560), de 09-05-2019, consultada em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/64560/FT_64560.html",
-  "al": "Excretada no leite materno; administração não aconselhável durante a amamentação.",
-  "vias": "PO, vaginal",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- },
- {
-  "id": "estradiol",
-  "dci": "Estradiol",
-  "grupo": 8,
-  "cod": "8.5.1.1",
-  "marcas": "Estrofem; Estreva (gel); Climara/Estraderm (transdérmico, confirmar); associações com progestagénios",
-  "apres": "comp. 1, 2 mg; gel 0,1%; sistemas transdérmicos 25–100 µg/24 h",
-  "ind": "Sintomas vasomotores da menopausa; prevenção da osteoporose pós-menopáusica (quando outras opções inadequadas); insuficiência ovárica prematura.",
-  "ea": "Mastalgia, hemorragia, náuseas, cefaleia, retenção hídrica; TEV (sobretudo via oral), AVC, cancro da mama (com progestativo, uso prolongado), cancro do endométrio (sem progestativo).",
-  "ci": "Cancro da mama atual, antecedentes ou suspeita; tumores malignos estrogénio-dependentes (ex.: endométrio); hemorragia vaginal não diagnosticada; hiperplasia endometrial não tratada; TEV atual ou prévio; trombofilias conhecidas; tromboembolismo arterial ativo ou recente (angina, EAM, AVC); doença hepática aguda ou antecedentes enquanto as provas hepáticas estiverem alteradas; porfíria; hipersensibilidade.",
-  "prec": "Em mulheres com útero associar sempre progestativo. Via transdérmica sem aumento do risco de TEV. Menor dose eficaz e reavaliação anual.",
-  "intx": "Indutores enzimáticos (↓); levotiroxina (↑ necessidades na via oral); lamotrigina.",
-  "int": [
-   [
-    "indutor-forte",
-    "↓ efeito",
-    2
-   ],
-   [
-    "levotiroxina",
-    "↑ necessidades de levotiroxina",
-    1
-   ],
-   [
-    "lamotrigina",
-    "↓ níveis de lamotrigina",
-    2
-   ]
-  ],
-  "pos": "Oral: iniciar com 1 mg/dia; se o controlo for insuficiente após 3 meses, 2 mg/dia; dose mínima eficaz pelo menor tempo possível. Transdérmico (Estradot): 25, 37,5, 50 ou 75 µg/24 h, aplicar 2×/semana (cada 3–4 dias); prevenção da osteoporose: iniciar com 50 µg/24 h (50 ou 75 µg). Gel 0,5–1,5 mg/dia (não consta das FT consultadas; confirmar).",
-  "ir": "Sem ajuste.",
-  "ih": "Contraindicado em doença hepática ativa.",
-  "ped": "Puberdade induzida: uso especializado.",
-  "gr": "Não indicado na gravidez: suspender imediatamente se grávida (a maioria dos estudos não indica teratogenicidade nem fetotoxicidade). Não indicado na amamentação.",
-  "tags": "estrogenio",
-  "fonte": "Ficha técnica Estradiol Meriestra 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 82115), de 26-10-2026; Ficha técnica Estradot parche transdérmico (AEMPS/CIMA, Espanha, nreg 66103), de 26-06-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/82115/FT_82115.html",
-  "al": "Não indicado durante a amamentação.",
-  "vias": "PO, transdérmica",
-  "validada": "2026-12-12",
-  "revisor": "RG"
- }
+  {
+    "id": "hidrocortisona",
+    "dci": "Hidrocortisona",
+    "grupo": 8,
+    "cod": "8.2.2",
+    "marcas": "Solu-Cortef; Hydrocortone (oral, confirmar); genéricos",
+    "apres": "pó p/ sol. inj. 100, 500 mg; comp. 10, 20 mg",
+    "ind": "Insuficiência suprarrenal primária ou secundária (Addison, hiperplasia suprarrenal congénita): substituição oral e crise suprarrenal aguda (IV); choque anafilático e reações de hipersensibilidade imediata graves (angioedema, edema laríngeo); exacerbações agudas de asma; rejeição aguda de transplante; coma mixedematoso; vasculite necrosante; artrite reumatoide, tenossinovite e bursite (IV/infiltração). Choque sético refratário a vasopressores (não consta do RCM; confirmar).",
+    "ea": "Uso prolongado: hiperglicemia, hipertensão, retenção hídrica, hipocaliemia, osteoporose, miopatia, Cushing, infeções, alterações do humor, úlcera péptica, atrofia cutânea.",
+    "ci": "Hipersensibilidade. Fora de situações de urgência: úlcera gástrica ou duodenal, perturbações psiquiátricas conhecidas, glaucoma, queratite herpética, infeção por amebas, infeções fúngicas sistémicas, poliomielite, doenças víricas (varicela, herpes simples, herpes zoster em fase virémica), tuberculose latente ou ativa; vacinas vivas atenuadas em doses imunossupressoras (cerca de 8 semanas antes e 2 depois). Infeções sistémicas não tratadas (exceto choque sético).",
+    "prec": "Na insuficiência suprarrenal, duplicar ou triplicar a dose em doença intercorrente (\"sick day rules\") e via parentérica se vómitos. Não suspender abruptamente após >3 semanas.",
+    "intx": "Indutores (rifampicina, carbamazepina, fenitoína) reduzem efeito; AINE (úlcera); diuréticos (hipocaliemia); antidiabéticos (hiperglicemia).",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ efeito do corticoide",
+        2
+      ],
+      [
+        "aine",
+        "↑ risco de úlcera e hemorragia GI",
+        2
+      ],
+      [
+        "diuretico",
+        "hipocaliemia",
+        1
+      ],
+      [
+        "antidiabetico-hipo",
+        "hiperglicemia",
+        1
+      ]
+    ],
+    "pos": "Crise suprarrenal: 100 mg IV bólus, depois 200 mg/24 h (perfusão ou 50 mg cada 6 h). RCM consultado (IV): dose única de menos de ~75 mg até ~373 mg de hidrocortisona em injeção IV lenta (1–10 min), repetível cada 2, 4 ou 6 h; máximo 6 g/dia.\nChoque sético: 200 mg/dia (50 mg cada 6 h) (não consta do RCM; confirmar).\nSubstituição oral: 20–30 mg/dia, habitualmente em toma única de manhã; dose mais alta estudada 40 mg/dia. Em doença intercorrente ligeira aumentar o número de tomas (2–3 tomas a intervalos de 8 ± 2 h); em doença grave, vómitos ou diarreia passar a via parentérica.",
+    "ir": "Insuficiência ligeira a moderada: sem ajuste; grave: vigiar a resposta clínica, pode ser necessário ajustar a dose.",
+    "ih": "Sem ajuste habitual.",
+    "ped": "Crise suprarrenal: 2 mg/kg (máx. 100 mg) IV. Substituição: 8–10 mg/m²/dia.",
+    "gr": "Substituição fisiológica na insuficiência suprarrenal: pode e deve ser mantida durante a gravidez, com vigilância da dose. Doses altas ou outras indicações: a hidrocortisona atravessa rapidamente a placenta; dados insuficientes e toxicidade reprodutiva em animais; usar só se necessário.",
+    "tags": "corticoide",
+    "fonte": "Ficha técnica Actocortina 373 mg (AEMPS/CIMA, Espanha, nreg 52105), de 08-08-2025; Ficha técnica Hidroaltesona 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 25699), de 05-08-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/52105/FT_52105.html",
+    "al": "Passa para o leite materno; em substituição pode ser usada durante a amamentação; doses altas prolongadas: risco de supressão suprarrenal no lactente.",
+    "vias": "PO, IV",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "metilprednisolona",
+    "dci": "Metilprednisolona",
+    "grupo": 8,
+    "cod": "8.2.2",
+    "marcas": "Medrol; Solu-Medrol; Depo-Medrol",
+    "apres": "comp. 4, 16 mg; pó p/ sol. inj. 40, 125, 500, 1000 mg; susp. inj. depot 40 mg/mL",
+    "ind": "Doenças inflamatórias e autoimunes (asma persistente grave, exacerbações de DPOC, sarcoidose, doenças reumáticas, vasculites, LES, colite ulcerosa, Crohn, síndrome nefrótico, doenças hematológicas e cutâneas); substituição na insuficiência suprarrenal. IV (urgência): crise suprarrenal, anafilaxia e hipersensibilidade graves, exacerbação aguda de asma, exacerbações de esclerose múltipla, edema cerebral, lesão medular aguda (antes de 8 h), rejeição aguda de transplante, adjuvante da quimioterapia. Pulsos em vasculites e lúpus; infiltrações articulares (depot) (não consta dos RCM consultados; confirmar).",
+    "ea": "Como outros corticoides; com pulsos: hiperglicemia, hipertensão, alterações do humor, arritmias (infusão rápida).",
+    "ci": "Hipersensibilidade; infeções fúngicas sistémicas; vias intratecal e epidural; vacinas vivas ou vivas atenuadas com doses imunossupressoras. Oral, exceto substituição ou urgência: úlcera gástrica ou duodenal, osteoporose grave, antecedentes psiquiátricos, glaucoma, queratite herpética, infeção por amebas, tuberculose, doenças víricas (varicela, herpes), poliomielite. Forma depot não por via IV (não consta do RCM consultado; confirmar). Infeções sistémicas não tratadas.",
+    "prec": "Pulsos IV em ≥30–60 min. 4 mg metilprednisolona ≈ 5 mg prednisolona.",
+    "intx": "Inibidores do CYP3A4 (↑ efeito); indutores (↓); AINE; antidiabéticos.",
+    "int": [
+      [
+        "cyp3a4-forte",
+        "↑ efeito sistémico",
+        2
+      ],
+      [
+        "indutor-forte",
+        "↓ efeito",
+        2
+      ],
+      [
+        "aine",
+        "↑ risco de úlcera",
+        2
+      ],
+      [
+        "antidiabetico-hipo",
+        "hiperglicemia",
+        1
+      ]
+    ],
+    "pos": "Oral: inicial 12–80 mg/dia; manutenção 4–8 mg/dia (até 16 mg/dia por períodos curtos); autoimunes 40–160 mg/dia; asma/DPOC 16–40 mg/dia, manutenção 4–8 mg/dia.\nIV: dose inicial 10–500 mg conforme o quadro (até 250 mg em ≥5 min; doses maiores em ≥30 min); situações de risco vital 250–1000 mg em dose única; asma/DPOC 40 mg/dia (não consta do RCM; confirmar).\nPulsos: 500–1000 mg/dia IV durante 3–5 dias (não consta do RCM; confirmar).",
+    "ir": "Sem ajuste.",
+    "ih": "Sem ajuste habitual.",
+    "ped": "Oral: inicial 0,8–1,5 mg/kg/dia (máx. 80 mg/dia); manutenção 2–4 mg/dia (até 8 mg/dia). IV em doença potencialmente mortal: 30 mg/kg em ≥30 min, repetível cada 4–6 h até 48 h; pulsos 30 mg/kg (máx. 1 g) (limite não consta do RCM; confirmar).",
+    "gr": "Utilizável se necessária.",
+    "tags": "corticoide",
+    "fonte": "Ficha técnica Urbason 4 mg comprimidos (AEMPS/CIMA, Espanha, nreg 32729), de 26-11-2024; Ficha técnica Solu-Moderin 125 mg (AEMPS/CIMA, Espanha, nreg 49768), de 04-12-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/32729/FT_32729.html",
+    "al": "Excretada no leite materno; tratamentos prolongados com doses elevadas podem afetar a função suprarrenal do lactente; se forem necessárias doses relativamente altas, evitar a amamentação.",
+    "vias": "PO, IV",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "dexametasona",
+    "dci": "Dexametasona",
+    "grupo": 8,
+    "cod": "8.2.2",
+    "marcas": "Decadron (confirmar); Fortecortin; genéricos",
+    "apres": "comp. 0,5, 1, 4, 8, 20 mg; sol. inj. 4 mg/mL, 5 mg/mL",
+    "ind": "Edema cerebral tumoral; meningite bacteriana (adjuvante); crupe; náuseas e vómitos por quimioterapia; COVID-19 grave com oxigénio; maturação pulmonar fetal; teste de supressão; doenças inflamatórias; mal agudo de montanha (edema cerebral de altitude).",
+    "ea": "Como outros corticoides (efeito mineralocorticoide mínimo); hiperglicemia; insónia; prurido perineal com bólus IV.",
+    "ci": "Hipersensibilidade. IV: infeções sistémicas sem tratamento anti-infecioso específico. Intra-articular: infeção na articulação ou vizinhança, artrite bacteriana, instabilidade articular, tendência hemorrágica (espontânea ou por anticoagulantes), calcificação periarticular, necrose avascular, rotura de tendão, doença de Charcot. Vacinas vivas com doses imunossupressoras (não consta do RCM consultado; confirmar).",
+    "prec": "Semivida longa. 0,75 mg dexametasona ≈ 5 mg prednisolona.",
+    "intx": "Indutor do CYP3A4 (reduz níveis de alguns fármacos); indutores reduzem o seu efeito; AINE.",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ efeito",
+        2
+      ],
+      [
+        "aine",
+        "↑ risco de úlcera",
+        2
+      ],
+      [
+        "antidiabetico-hipo",
+        "hiperglicemia",
+        1
+      ]
+    ],
+    "pos": "Edema cerebral: 8 mg IV, depois 4 mg cada 6 h IM até remissão (oral: 16–24 mg/dia, até 48 mg, em 3–4 doses, 4–8 dias). Referência habitual 10 mg IV inicial (não consta do RCM; confirmar).\nMeningite bacteriana: 0,15 mg/kg IV (≈10 mg) antes da 1.ª dose de antibiótico, depois 4 vezes/dia nos primeiros dias.\nCOVID-19 grave com oxigénio: 6 mg/dia (oral, ou 7,2 mg de fosfato IV), até 10 dias.\nNáuseas e vómitos por quimioterapia: 10–20 mg antes da quimioterapia, depois 4–8 mg 2–3 vezes/dia durante 1–3 dias (até 6 dias se muito emetogénica).\nAsma aguda grave: 8–20 mg IV, repetir 8 mg cada 4 h.\nMaturação pulmonar fetal: 6 mg IM cada 12 h × 4; mal agudo de montanha: 8 mg, depois 4 mg cada 6 h (não constam do RCM; confirmar).",
+    "ir": "Sem ajuste.",
+    "ih": "Sem ajuste habitual.",
+    "ped": "Dose em crianças: 0,08–0,3 mg/kg/dia. Meningite: 0,15 mg/kg cada 6 h. COVID-19 (≥12 anos e ≥40 kg): 6 mg/dia até 10 dias. Crupe: 0,15–0,6 mg/kg em dose única (máx. 10–16 mg) (não consta do RCM; confirmar).",
+    "gr": "Atravessa a placenta; no 1.º trimestre iniciar só após avaliar benefício-risco; risco de atrofia suprarrenal fetal no fim da gestação e de hipoglicemia neonatal após ciclo pré-natal curto. Usada na maturação pulmonar fetal.",
+    "tags": "corticoide, medicina-viajante",
+    "fonte": "Ficha técnica Fortecortin 1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 32224), de 25-08-2023; Ficha técnica Fortecortin 4 mg/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 36225), de 17-02-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/32224/FT_32224.html",
+    "al": "Excretada no leite materno; usar na amamentação só se imprescindível; com doses altas, desmamar o lactente.",
+    "vias": "PO, IV, IM",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "fludrocortisona",
+    "dci": "Fludrocortisona",
+    "grupo": 8,
+    "cod": "8.2.1",
+    "marcas": "Florinef (importação; confirmar disponibilidade)",
+    "apres": "comp. 0,1 mg",
+    "ind": "Insuficiência suprarrenal primária (substituição mineralocorticoide); hiperplasia suprarrenal congénita; off-label: hipotensão ortostática.",
+    "ea": "Retenção de sódio, edema, hipertensão, hipocaliemia; insuficiência cardíaca.",
+    "ci": "Hipersensibilidade; doenças que causem ou predisponham a edema (IC, cirrose hepática, nefrose); hipertensão arterial não controlada; esclerose cerebral avançada; choque hipovolémico; hipotensão por doença orgânica cardíaca; hipocaliemia. Infeções sistémicas não tratadas.",
+    "prec": "Vigiar PA, potássio e renina. Reduzir dose se hipertensão ou edema.",
+    "intx": "Saluréticos, glicósidos digitálicos e laxantes (↑ excreção de potássio); inibidores da prostaglandina (↑ efeito hipertensor); antiulcerosos com ácido glicirrízico (↑ efeitos mineralocorticoides); inibidores do CYP3A, incluindo cobicistat (↑ reações adversas; evitar); diuréticos (hipocaliemia).",
+    "int": [
+      [
+        "diuretico",
+        "hipocaliemia",
+        2
+      ],
+      [
+        "digoxina",
+        "hipocaliemia ↑ toxicidade digitálica",
+        2
+      ]
+    ],
+    "pos": "0,1–0,3 mg/dia, em associação com hidrocortisona oral 15–30 mg/m²/dia. Dose habitual 0,1 mg/dia; 0,05 mg/dia usada na prática (não consta do RCM; confirmar). Hipotensão ortostática: off-label (não consta do RCM; confirmar).",
+    "ir": "Precaução.",
+    "ih": "Precaução.",
+    "ped": "Primeiros meses de vida: 0,1–0,3 mg/m²/dia; 2.º ano: metade da dose inicial; 3.º ano: um terço a um quarto da dose inicial. Com 1 comprimido/dia, passar a dias alternados quando a doença melhorar.",
+    "gr": "Dados clínicos sem evidência clara de aumento de risco teratogénico (fenda palatina em coelhos). Manter na doença de Addison e aumentar progressivamente a dose ao longo da gravidez, vigiando PA e potássio.",
+    "tags": "mineralocorticoide",
+    "fonte": "Ficha técnica Astonin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 48921), de 19-06-2023, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/48921/FT_48921.html",
+    "al": "Desconhece-se se passa para o leite humano; decidir pesando o benefício da amamentação e o do tratamento.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "tiamazol",
+    "dci": "Tiamazol",
+    "grupo": 8,
+    "cod": "8.3",
+    "marcas": "Metibasol",
+    "apres": "comp. 5 mg",
+    "ind": "Hipertiroidismo (adultos e crianças ≥3 anos); crise tirotóxica; preparação para tiroidectomia; preparação antes e depois de iodo radioativo; profilaxia em hipertiroidismo subclínico, adenomas autónomos ou antecedentes de hipertiroidismo quando a exposição a iodo é indispensável (ex.: contraste iodado).",
+    "ea": "Exantema, prurido, artralgias; agranulocitose (0,2–0,5%, sobretudo nos primeiros 3 meses); hepatotoxicidade (colestática); vasculite ANCA; embriopatia (1.º trimestre).",
+    "ci": "Hipersensibilidade ao tiamazol; alterações moderadas ou graves do hemograma (neutropenia); colestase pré-existente não causada pelo hipertiroidismo; lesão prévia da medula óssea com tiamazol ou carbimazol; pancreatite aguda prévia com tiamazol ou carbimazol; associação com hormonas tiroideias na gravidez.",
+    "prec": "Informar o doente: suspender e fazer hemograma se febre ou odinofagia. Hemograma e provas hepáticas basais. Preferir propiltiouracilo no 1.º trimestre.",
+    "intx": "Varfarina (efeito pode variar com o estado tiroideu); digoxina e bloqueadores beta (doses a ajustar quando eutiroideu).",
+    "int": [
+      [
+        "varfarina",
+        "variação do INR com o estado tiroideu",
+        1
+      ]
+    ],
+    "pos": "Hipertiroidismo (≥12 anos e adultos): inicial 15 mg (moderado), 30–40 mg (moderado-grave) ou 60 mg (grave), em doses fracionadas cada 8 h até eutiroidismo; depois reduzir gradualmente para manutenção de 5–15 mg/dia, durante 1–2 anos.\nCrise tirotóxica: 30 mg de carga, depois 30 mg cada 4–6 h (iodo 1 h depois).\nPreparação para tiroidectomia: mesmas doses, 3–4 semanas, com iodo.\nProfilaxia por exposição a iodo: 10–20 mg/dia durante cerca de 10 dias.",
+    "ir": "Sem dados farmacocinéticos na IR; ajuste individual cuidadoso, com a dose mais baixa possível e vigilância apertada.",
+    "ih": "Depuração plasmática diminuída: usar a dose mais baixa possível, com vigilância apertada.",
+    "ped": "≥3 anos: inicial 0,4 mg/kg/dia em doses divididas cada 8 h; manutenção cerca de metade (0,2 mg/kg/dia). Não recomendado <3 anos.",
+    "gr": "Não é o tratamento de eleição; suspeita de malformações congénitas (sobretudo no 1.º trimestre e doses altas); usar só após avaliação individual rigorosa, à dose mínima eficaz, sem hormonas tiroideias; no último trimestre metade da dose habitual. Mulheres em idade fértil: contraceção eficaz.",
+    "tags": "antitiroideu",
+    "fonte": "Ficha técnica Tirodril 5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 24700), de 14-10-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/24700/FT_24700.html",
+    "al": "Passa para o leite materno (concentrações semelhantes às do soro); amamentação possível apenas com doses baixas, até 10 mg/dia, sem hormonas tiroideias adicionais.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "propiltiouracilo",
+    "dci": "Propiltiouracilo",
+    "grupo": 8,
+    "cod": "8.3",
+    "marcas": "Propycil (importação; confirmar)",
+    "apres": "comp. 50 mg",
+    "ind": "Hipertiroidismo em adultos e em crianças/adolescentes dos 6 aos 18 anos, conforme FT HPRA de propiltiouracilo 50 mg. A utilização na gravidez exige avaliação individual benefício/risco; esta FT não estabelece indicação autónoma para pré-conceção ou crise tirotóxica.",
+    "ea": "Hepatotoxicidade grave (insuficiência hepática fulminante); agranulocitose; exantema; vasculite ANCA.",
+    "ci": "Insuficiência hepática; agranulocitose prévia.",
+    "prec": "Provas hepáticas e hemograma. Substituir por tiamazol após o 1.º trimestre.",
+    "intx": "Varfarina.",
+    "int": [
+      [
+        "varfarina",
+        "variação do INR",
+        1
+      ]
+    ],
+    "pos": "Adultos (incluindo idosos): inicialmente 300–600 mg/dia, numa toma diária ou em doses divididas, até atingir eutiroidismo. Após controlo (habitualmente 1–2 meses), reduzir para 50–150 mg/dia e manter durante 1–2 anos.\\nCrianças 6–10 anos: dose inicial 50–150 mg/dia, numa toma ou em doses divididas; manutenção ajustada à resposta.\\nCrianças >10 anos e adolescentes: dose inicial 150–300 mg/dia, numa toma ou em doses divididas; manutenção ajustada à resposta.\\n<6 anos: segurança não estabelecida. A FT não fornece pauta de crise tirotóxica nem pauta específica de preparação cirúrgica/profilaxia por iodo.",
+    "ir": "GFR 10–50 ml/min: 75% da dose; GFR <10 ml/min: 50% da dose. Avaliar função renal antes do início e ajustar segundo GFR.",
+    "ih": "Considerar redução da dose na insuficiência hepática. Avaliar função hepática antes do início; interromper se surgirem alterações significativas das enzimas hepáticas.",
+    "ped": "6–10 anos: 50–150 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. >10 anos e adolescentes: 150–300 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. <6 anos: segurança não estabelecida.",
+    "gr": "Preferido no 1.º trimestre.",
+    "tags": "antitiroideu",
+    "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente.",
+    "vias": "PO"
+  },
+  {
+    "id": "gliclazida",
+    "dci": "Gliclazida",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Diamicron LM; genéricos",
+    "apres": "comp. LM 30, 60 mg; comp. 80 mg",
+    "ind": "Diabetes tipo 2.",
+    "ea": "Hipoglicemia (menor que glibenclamida), aumento de peso, sintomas GI; reações cutâneas.",
+    "ci": "Hipersensibilidade à gliclazida, outras sulfonilureias ou sulfonamidas; diabetes tipo 1; pré-coma e coma diabético, cetoacidose; IR ou IH graves (usar insulina); miconazol; amamentação.",
+    "prec": "Idosos, IR e jejum: risco de hipoglicemia prolongada. Défice de G6PD (hemólise).",
+    "intx": "Miconazol (contraindicado), fluconazol, claritromicina, cotrimoxazol, AINE aumentam o efeito; bloqueadores beta mascaram hipoglicemia; corticoides e diuréticos reduzem.",
+    "int": [
+      [
+        "fluconazol",
+        "hipoglicemia grave",
+        3
+      ],
+      [
+        "macrolido",
+        "hipoglicemia",
+        2
+      ],
+      [
+        "cotrimoxazol",
+        "hipoglicemia",
+        2
+      ],
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ],
+      [
+        "corticoide",
+        "hiperglicemia",
+        1
+      ]
+    ],
+    "pos": "LM: 30 mg/dia numa toma ao pequeno-almoço; aumentar para 60, 90 ou 120 mg com intervalos de pelo menos 1 mês (ao fim de 2 semanas se a glicemia não baixar); máximo 120 mg/dia.",
+    "ir": "ClCr 30–59: precaução, iniciar 30 mg; <30: contraindicada.",
+    "ih": "Contraindicada em IH grave.",
+    "ped": "Não aplicável.",
+    "gr": "Dados limitados (<300 gestações); preferível evitar; a insulina é a primeira escolha; mudar para insulina antes de tentar engravidar ou logo que diagnosticada.",
+    "tags": "sulfonilureia, antidiabetico-hipo",
+    "fonte": "Ficha técnica Diamicron 30 mg comprimidos de liberación modificada (AEMPS/CIMA, Espanha, nreg 63644), de 27-03-2020, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/63644/FT_63644.html",
+    "al": "Contraindicada na amamentação (risco de hipoglicemia neonatal).",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "glimepirida",
+    "dci": "Glimepirida",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Amaryl; genéricos",
+    "apres": "comp. 1, 2, 3, 4, 6 mg",
+    "ind": "Diabetes tipo 2.",
+    "ea": "Hipoglicemia, aumento de peso, sintomas GI, reações cutâneas.",
+    "ci": "Hipersensibilidade à glimepirida, a outras sulfonilureias ou a sulfonamidas; diabetes tipo 1; coma diabético; cetoacidose; alterações graves da função renal ou hepática (mudar para insulina).",
+    "prec": "Idosos e IR: hipoglicemia prolongada.",
+    "intx": "Como gliclazida (azóis, macrólidos, cotrimoxazol, AINE aumentam efeito).",
+    "int": [
+      [
+        "fluconazol",
+        "hipoglicemia grave",
+        3
+      ],
+      [
+        "macrolido",
+        "hipoglicemia",
+        2
+      ],
+      [
+        "cotrimoxazol",
+        "hipoglicemia",
+        2
+      ],
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ]
+    ],
+    "pos": "1 mg ao pequeno-almoço; aumentar 1 mg cada 1–2 semanas até 4 mg (máx. 6 mg).",
+    "ir": "ClCr 30–59: iniciar 1 mg; <30: contraindicada.",
+    "ih": "Contraindicada em IH grave.",
+    "ped": "Não aplicável.",
+    "gr": "Dados insuficientes; toxicidade reprodutiva em animais; não usar durante toda a gravidez; passar para insulina logo que possível (ao planear ou detetar gravidez).",
+    "tags": "sulfonilureia, antidiabetico-hipo",
+    "fonte": "Ficha técnica Amaryl 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 61406), de 29-11-2022, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/61406/FT_61406.html",
+    "al": "Desconhece-se se passa para o leite humano (passa no rato); risco de hipoglicemia no lactente; amamentação desaconselhada.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "sitagliptina",
+    "dci": "Sitagliptina",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Januvia; Janumet (com metformina); genéricos",
+    "apres": "comp. 25, 50, 100 mg",
+    "ind": "Diabetes tipo 2 (adultos): monoterapia se metformina inapropriada (contraindicação/intolerância); associada a metformina, sulfonilureia ou tiazolidinediona (dupla), a sulfonilureia+metformina ou tiazolidinediona+metformina (tripla), ou como adjuvante da insulina (com ou sem metformina).",
+    "ea": "Frequentes: hipoglicemia (com sulfonilureia ou insulina), cefaleia. Pouco frequentes: tonturas, obstipação, prurido. Rara: trombocitopenia. Frequência desconhecida: pancreatite aguda (incl. necrosante/hemorrágica, fatal), hipersensibilidade (anafilaxia, angioedema, síndrome de Stevens-Johnson, vasculite cutânea), penfigoide bolhoso, doença pulmonar intersticial, vómitos, artralgia, mialgia, dorsalgia, artropatia, insuficiência renal aguda.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Não usar na DM1 nem na cetoacidose diabética. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada; precaução se história. Hipersensibilidade grave (nos primeiros 3 meses): suspender. Penfigoide bolhoso: suspender. Com sulfonilureia ou insulina considerar dose menor destes. Avaliar função renal antes de iniciar e periodicamente. Neutra no peso; sem hipoglicemia em monoterapia.",
+    "intx": "Sulfonilureias e insulina (hipoglicemia: considerar reduzir a dose destes); digoxina (↑ ligeiro da exposição: vigiar se risco de toxicidade).",
+    "int": [
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ]
+    ],
+    "pos": "100 mg 1×/dia.",
+    "ir": "TFG ≥45: sem ajuste; 30–44: 50 mg/dia; <30 (incl. hemodiálise/diálise peritoneal): 25 mg/dia.",
+    "ih": "Ligeiro/moderado: sem ajuste; grave: não estudada, usar com precaução.",
+    "ped": "Não utilizar dos 10 aos 17 anos (eficácia insuficiente); não estudada <10 anos.",
+    "gr": "Não utilizar (dados insuficientes; toxicidade reprodutiva em animais).",
+    "tags": "idpp4",
+    "fonte": "RCM Januvia (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/januvia-epar-product-information_pt.pdf",
+    "al": "Não utilizar durante a amamentação (excreção no leite em animais).",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "linagliptina",
+    "dci": "Linagliptina",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Trajenta; Jentadueto (com metformina)",
+    "apres": "comp. 5 mg",
+    "ind": "Diabetes tipo 2 (adultos): monoterapia se metformina inadequada por intolerância ou contraindicada por compromisso renal; em associação com outros antidiabéticos, incl. insulina.",
+    "ea": "Muito frequente: hipoglicemia (com metformina + sulfonilureia). Frequente: ↑ lipase. Pouco frequentes: nasofaringite, tosse, hipersensibilidade, obstipação (com insulina), erupção cutânea, ↑ amilase. Raros: pancreatite, penfigoide bolhoso, angioedema, urticária.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Não usar na DM1 nem na cetoacidose diabética. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada; precaução se história. Penfigoide bolhoso: suspender. Com sulfonilureia ou insulina considerar dose menor destes. Sem ajuste renal (útil na DRC).",
+    "intx": "Indutores (rifampicina) reduzem eficácia; sulfonilureias e insulina (hipoglicemia).",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ eficácia",
+        2
+      ],
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ]
+    ],
+    "pos": "5 mg 1×/dia.",
+    "ir": "Sem ajuste.",
+    "ih": "Sem ajuste (estudos farmacocinéticos); sem experiência clínica em compromisso hepático.",
+    "ped": "Não recomendada (eficácia não demonstrada dos 10 aos 17 anos); não estudada <10 anos.",
+    "gr": "Evitar.",
+    "tags": "idpp4",
+    "fonte": "RCM Trajenta (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 22-03-2016).",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trajenta-epar-product-information_pt.pdf",
+    "al": "Decidir entre suspender a amamentação ou o tratamento (excreção no leite em animais; risco não excluído).",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "dapagliflozina",
+    "dci": "Dapagliflozina",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Forxiga; Xigduo (com metformina); genéricos",
+    "apres": "comp. 5, 10 mg",
+    "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos (monoterapia se metformina inapropriada por intolerância; ou em associação com outros antidiabéticos); insuficiência cardíaca crónica sintomática (adultos); doença renal crónica (adultos).",
+    "ea": "Muito frequente: hipoglicemia (com sulfonilureia ou insulina). Frequentes: vulvovaginite, balanite e infeções genitais; infeção urinária; tonturas; erupção cutânea; dorsalgia; poliúria; disúria; ↑ hematócrito; dislipidemia; ↓ inicial da depuração da creatinina. Pouco frequentes: depleção de volume, sede, obstipação, boca seca, noctúria, ↑ creatinina e ureia. Raros: cetoacidose diabética (DM2). Raros/muito raros: fasciite necrotizante do períneo (gangrena de Fournier; o RCM diz «rara» em 4.4 e coloca-a em «muito raros» na Tabela 1), nefrite tubulointersticial, angioedema.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Não usar na DM1. Interromper em doentes hospitalizados para cirurgia major ou doença aguda grave e monitorizar cetonas (preferir cetonemia); reiniciar quando as cetonas normalizarem e o doente estiver estável. Suspeitar de cetoacidose perante náuseas, vómitos, dor abdominal, sede, dispneia, confusão ou fadiga, mesmo com glicemia <14 mmol/L; não reiniciar após cetoacidose prévia com iSGLT2 sem causa resolvida. Risco de depleção de volume/hipotensão (idosos, anti-hipertensores, diuréticos): vigiar volémia. Suspender se suspeita de gangrena de Fournier; considerar interromper em pielonefrite/urosepsis. Cuidados preventivos dos pés (↑ amputações com iSGLT2). Monitorizar hematócrito. Testes de glucose urinária positivos; 1,5-AG não fiável.",
+    "intx": "Diuréticos da ansa e tiazidas (↑ diurese; depleção de volume e hipotensão); insulina e sulfonilureias (hipoglicemia: considerar reduzir a dose destes); lítio (pode ↓ litemia: monitorizar); teste 1,5-AG não fiável.",
+    "int": [
+      [
+        "diuretico-ansa",
+        "depleção de volume",
+        2
+      ],
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "litio",
+        "↓ níveis de lítio",
+        2
+      ]
+    ],
+    "pos": "DM2: 10 mg 1×/dia.\nInsuficiência cardíaca: 10 mg 1×/dia.\nDoença renal crónica: 10 mg 1×/dia.",
+    "ir": "TFG ≥45: sem ajuste; 25–44: sem ajuste de dose, mas eficácia hipoglicemiante reduzida (considerar outro antidiabético na DM2); <25: não iniciar (experiência limitada).",
+    "ih": "Ligeira/moderada: sem ajuste; grave: iniciar 5 mg e, se bem tolerada, aumentar para 10 mg.",
+    "ped": "DM2 ≥10 anos: 10 mg 1×/dia, sem ajuste. Insuficiência cardíaca e DRC <18 anos: segurança e eficácia não estabelecidas.",
+    "gr": "Não recomendada no 2.º e 3.º trimestres (toxicidade renal em ratos); suspender quando se deteta gravidez.",
+    "tags": "isglt2",
+    "fonte": "RCM Forxiga (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/forxiga-epar-product-information_pt.pdf",
+    "al": "Não utilizar durante a amamentação (excreção no leite em animais; risco não excluído).",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "pioglitazona",
+    "dci": "Pioglitazona",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Actos; genéricos",
+    "apres": "comp. 15, 30, 45 mg",
+    "ind": "Diabetes tipo 2 em adultos, 2.ª ou 3.ª linha: monoterapia se metformina inadequada; com metformina; com sulfonilureia (só se metformina contraindicada/não tolerada); tripla com metformina + sulfonilureia; com insulina (se metformina inadequada). Reavaliar aos 3–6 meses e suspender se resposta inadequada. (Esteato-hepatite não alcoólica: utilização fora do RCM.)",
+    "ea": "Frequentes: infeção respiratória alta, anemia, hipoestesia, distúrbios visuais, IC (com insulina), hipoglicemia (com sulfonilureia/insulina). Pouco frequentes: sinusite, insónia, cancro da bexiga. Retenção de líquidos com aumento de peso e edema; fraturas ósseas em mulheres (ver 4.4). Muito raras: disfunção hepatocelular. Frequência desconhecida: hipersensibilidade e reações alérgicas, edema macular.",
+    "ci": "Hipersensibilidade; insuficiência cardíaca ou história de IC (NYHA I–IV); compromisso hepático; cetoacidose diabética; cancro da bexiga ou história prévia de cancro da bexiga; hematúria macroscópica não investigada.",
+    "prec": "Medir enzimas hepáticas antes de iniciar (não iniciar se ALT >2,5× LSN ou doença hepática); parar se ALT persistentemente >3× LSN ou icterícia. Retenção de líquidos/IC: iniciar com dose mais baixa se fatores de risco ou idosos; vigiar peso e edema, sobretudo com insulina ou AINE. Avaliar fatores de risco de cancro da bexiga e investigar hematúria macroscópica antes de iniciar. Risco de fraturas (mulheres). Edema macular: avaliação oftalmológica se alteração visual. Reavaliar aos 3–6 meses. Pode restabelecer a ovulação no SOP.",
+    "intx": "Gemfibrozil (↑ AUC ~3×, CYP2C8: considerar reduzir a dose); rifampicina (↓ AUC 54%: pode ser necessário aumentar a dose); insulina e AINE (edema e IC).",
+    "int": [
+      [
+        "gemfibrozil",
+        "↑ níveis de pioglitazona",
+        2
+      ],
+      [
+        "insulina",
+        "↑ edema e IC",
+        2
+      ]
+    ],
+    "pos": "Iniciar com 15 ou 30 mg 1×/dia; aumentar progressivamente até 45 mg 1×/dia (máx.). Idosos: iniciar com a dose mais baixa. Com insulina: manter a dose de insulina; reduzir se hipoglicemia.",
+    "ir": "Sem ajuste (não em diálise).",
+    "ih": "Contraindicada.",
+    "ped": "Não recomendada.",
+    "gr": "Não utilizar (dados humanos inadequados; ↓ crescimento fetal em animais).",
+    "tags": "glitazona",
+    "fonte": "RCM Actos (EMA), consultado em 11-12-2026; data de revisão do texto 08/2023.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actos-epar-product-information_pt.pdf",
+    "al": "Não administrar a mulheres que amamentam.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "semaglutido",
+    "dci": "Semaglutido",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Ozempic; Rybelsus (oral); Wegovy (obesidade)",
+    "apres": "Ozempic: solução injetável SC em caneta ou seringa pré-cheia (0,25, 0,5, 1 e 2 mg/semana). Rybelsus: comp. 1,5, 4, 9, 25 e 50 mg.",
+    "ind": "Diabetes tipo 2 em adultos (Ozempic, Rybelsus): monoterapia se metformina inapropriada por intolerância/contraindicação; em associação com outros antidiabéticos. (Obesidade: Wegovy, RCM próprio.)",
+    "ea": "Muito frequentes: náuseas, diarreia; hipoglicemia (com insulina ou sulfonilureia). Frequentes: vómitos, dor abdominal, distensão, obstipação, dispepsia, gastrite, DRGE, eructação, flatulência, tonturas, cefaleia, ↓ apetite, fadiga, ↑ lipase e amilase, ↓ peso, colelitíase (SC), complicações da retinopatia diabética (SC), disestesia (oral). Pouco frequentes: ↑ frequência cardíaca, esvaziamento gástrico retardado, disgeusia, hipersensibilidade; pancreatite aguda (pouco frequente SC; rara oral). Raros: reação anafilática, neuropatia ótica isquémica anterior não arterítica (NOIAN). Frequência desconhecida: obstrução intestinal, angioedema.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Não usar na cetoacidose diabética (não substitui a insulina). Não recomendado em IC classe IV NYHA nem na gastroparesia grave. Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. NOIAN: perda súbita de visão exige exame oftalmológico; suspender se confirmada. Retinopatia diabética: precaução, sobretudo com insulina (2 mg SC e 25/50 mg oral não recomendados se retinopatia não controlada/instável). Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Desidratação com vómitos/diarreia (lesão renal). Risco de aspiração em anestesia geral/sedação profunda. Oral: absorção muito variável (resposta inferior à esperada).",
+    "intx": "Insulina e sulfonilureias (hipoglicemia: reduzir dose destes); varfarina e outros cumarínicos (monitorizar INR com frequência ao iniciar); levotiroxina oral (↑ AUC 33%: monitorizar função tiroideia); atraso do esvaziamento gástrico pode alterar a absorção de outros fármacos orais (Rybelsus: aguardar ≥30 min antes de outros medicamentos orais). Sem efeito clinicamente relevante nos contracetivos orais.",
+    "int": [
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "varfarina",
+        "vigiar INR",
+        1
+      ]
+    ],
+    "pos": "Ozempic (SC): 0,25 mg 1×/semana durante 4 semanas; depois 0,5 mg; se necessário 1 mg após ≥4 semanas e 2 mg após ≥4 semanas com 1 mg (máx. 2 mg/semana; 0,25 mg não é dose de manutenção).\nRybelsus (oral): 1,5 mg 1×/dia durante 1 mês; depois 4 mg; se necessário 9, 25 e 50 mg, com ≥1 mês em cada dose (máx. 50 mg/dia; 1 comprimido por dia). Tomar em jejum (≥8 h), engolir inteiro com ≤120 mL de água e aguardar ≥30 min antes de comer, beber ou tomar outros medicamentos orais.",
+    "ir": "Sem ajuste (ligeira, moderada ou grave); doença renal terminal: experiência limitada (precaução com a forma oral).",
+    "ih": "Sem ajuste; precaução em grave.",
+    "ped": "Ozempic e Rybelsus: <18 anos, segurança e eficácia não estabelecidas. (Wegovy: RCM próprio.)",
+    "gr": "Não utilizar na gravidez (toxicidade reprodutiva em animais; dados limitados); suspender ≥2 meses antes de gravidez planeada; contraceção em mulheres com potencial para engravidar. Não consta de 4.3 como contraindicação.",
+    "tags": "agonista-glp1",
+    "fonte": "RCM Ozempic e RCM Rybelsus (EMA), consultados em 11-12-2026; data de revisão do texto não indicada nos documentos.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ozempic-epar-product-information_pt.pdf",
+    "al": "Não utilizar durante a amamentação (risco não excluído; excretado no leite em ratos).",
+    "vias": "PO, SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "dulaglutido",
+    "dci": "Dulaglutido",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Trulicity",
+    "apres": "caneta SC 0,75, 1,5, 3, 4,5 mg",
+    "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos: monoterapia se metformina contraindicada ou inadequada por intolerância; em associação com outros antidiabéticos.",
+    "ea": "Muito frequentes: náuseas, diarreia, vómitos, dor abdominal, hipoglicemia (com insulina, sulfonilureia ou metformina). Frequentes: ↓ apetite, dispepsia, obstipação, flatulência, distensão abdominal, DRGE, eructação, fadiga, taquicardia sinusal, BAV de 1.º grau. Pouco frequentes: desidratação, hipersensibilidade, disgeusia, colelitíase, colecistite, reações no local de injeção. Raros: pancreatite aguda, esvaziamento gástrico retardado, anafilaxia, angioedema.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Não usar na DM1 nem na cetoacidose (não substitui a insulina; cetoacidose se a insulina for reduzida rapidamente). Não recomendado em doença gastrointestinal grave, incl. gastroparésia grave. Risco de aspiração em anestesia geral/sedação profunda. Desidratação (pode causar lesão renal). Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. Com sulfonilureia ou insulina: reduzir dose destes.",
+    "intx": "Insulina e sulfonilureias (hipoglicemia).",
+    "int": [
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ]
+    ],
+    "pos": "Monoterapia: 0,75 mg SC 1×/semana.\nAssociação: 1,5 mg SC 1×/semana; se necessário, 3 mg e depois 4,5 mg após ≥4 semanas em cada dose (máx. 4,5 mg/semana).\nCrianças ≥10 anos: 0,75 mg 1×/semana; pode aumentar-se para 1,5 mg após ≥4 semanas (máx. 1,5 mg/semana).",
+    "ir": "TFG 15–89: sem ajuste; <15: não recomendado (experiência muito limitada).",
+    "ih": "Sem ajuste.",
+    "ped": "≥10 anos: 0,75 mg/semana; pode aumentar-se para 1,5 mg após ≥4 semanas (máx. 1,5 mg/semana). <10 anos: não estabelecida.",
+    "gr": "Não recomendado (toxicidade reprodutiva em animais; dados escassos).",
+    "tags": "agonista-glp1",
+    "fonte": "RCM Trulicity (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 23-08-2019).",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/trulicity-epar-product-information_pt.pdf",
+    "al": "Não utilizar durante a amamentação (risco não excluído).",
+    "vias": "SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "liraglutido",
+    "dci": "Liraglutido",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Victoza; Saxenda (obesidade); genéricos",
+    "apres": "caneta SC 6 mg/mL",
+    "ind": "Diabetes tipo 2 em adultos, adolescentes e crianças ≥10 anos (Victoza): monoterapia se metformina inapropriada por intolerância/contraindicação; em adição a outros antidiabéticos. Obesidade (Saxenda): RCM próprio.",
+    "ea": "Muito frequentes: náuseas, diarreia. Frequentes: vómitos, dispepsia, dor abdominal superior, obstipação, gastrite, flatulência, hipoglicemia, ↓ apetite, cefaleia, tonturas, ↑ ritmo cardíaco, nasofaringite, bronquite, erupção cutânea, fadiga, reações no local de injeção, ↑ lipase e amilase. Pouco frequentes: colelitíase, colecistite, desidratação, esvaziamento gástrico retardado, compromisso/insuficiência renal aguda, urticária, prurido, disgeusia. Pancreatite; reações anafiláticas (raras); amiloidose cutânea (frequência desconhecida).",
+    "ci": "Hipersensibilidade.",
+    "prec": "Não usar na DM1 nem na cetoacidose (não substitui a insulina). Não recomendado em IC classe IV NYHA, doença inflamatória intestinal e gastroparesia diabética (experiência limitada). Pancreatite aguda: suspender se suspeita; não reiniciar se confirmada. Doença tiroideia pré-existente: precaução (bócio). Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Desidratação (lesão renal). Risco de aspiração em anestesia geral/sedação profunda. Alternar locais de injeção (amiloidose cutânea).",
+    "intx": "Insulina e sulfonilureias (hipoglicemia); varfarina e outros cumarínicos (monitorizar o INR mais frequentemente ao iniciar).",
+    "int": [
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ]
+    ],
+    "pos": "DM2: 0,6 mg/dia SC 1 semana, depois 1,2 mg (máx. 1,8 mg).\nObesidade: aumentar 0,6 mg/semana até 3 mg/dia.",
+    "ir": "Sem ajuste; doença renal terminal não recomendado.",
+    "ih": "IH grave: não recomendado.",
+    "ped": "≥10 anos (DM2) e ≥12 anos (obesidade).",
+    "gr": "Não utilizar (toxicidade reprodutiva em animais); preferir insulina; suspender se planeia ou ocorre gravidez.",
+    "tags": "agonista-glp1",
+    "fonte": "RCM Victoza (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 11-04-2014).",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/victoza-epar-product-information_pt.pdf",
+    "al": "Não utilizar durante a amamentação (falta de experiência; ↓ crescimento neonatal em ratinhos).",
+    "vias": "SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "tirzepatida",
+    "dci": "Tirzepatida",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Mounjaro",
+    "apres": "Solução injetável SC: caneta pré-cheia e frasco para injetáveis (2,5, 5, 7,5, 10, 12,5 e 15 mg); KwikPen multidose (2,5 a 15 mg/dose; 4 doses por caneta).",
+    "ind": "Diabetes tipo 2 em adultos e crianças ≥10 anos (monoterapia se metformina inadequada; em associação com outros antidiabéticos); controlo do peso em adultos com IMC ≥30 ou ≥27 com pelo menos uma comorbilidade relacionada com o peso. Apneia obstrutiva do sono e ICFEp: apenas dados em 5.1, não constam como indicação.",
+    "ea": "Muito frequentes: náuseas, diarreia, vómitos, dor abdominal, obstipação, fadiga; hipoglicemia (DM2 com sulfonilureia ou insulina); ↓ apetite. Frequentes: dispepsia, distensão abdominal, eructação, flatulência, DRGE, tonturas, hipotensão, queda de cabelo, reações no local de injeção, ↑ frequência cardíaca, ↑ lipase/amilase/calcitonina, hipersensibilidade. Pouco frequentes: colelitíase, colecistite, pancreatite aguda, esvaziamento gástrico retardado, disgeusia, disestesia. Raros: reação anafilática, angioedema.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Pancreatite: não estudada com história de pancreatite (precaução); suspender se suspeita; não reiniciar se confirmada. Doença gastrointestinal grave, incl. gastroparesia grave: precaução. Desidratação por efeitos GI (sobretudo idosos): risco de lesão renal aguda. Retinopatia diabética: monitorizar. Risco de aspiração em anestesia geral/sedação profunda. Hipoglicemia com sulfonilureia/insulina: reduzir dose destes. Contracetivos orais: sem ajuste de dose.",
+    "intx": "Insulina e sulfonilureias (hipoglicemia: reduzir dose destes); contracetivos orais (↓ transitória de Cmax/AUC; sem ajuste de dose); atraso do esvaziamento gástrico: monitorizar fármacos orais de índice terapêutico estreito.",
+    "int": [
+      [
+        "contracetivo-hormonal",
+        "↓ eficácia dos contracetivos orais",
+        2
+      ],
+      [
+        "insulina",
+        "↑ risco de hipoglicemia",
+        2
+      ],
+      [
+        "sulfonilureia",
+        "↑ risco de hipoglicemia",
+        2
+      ]
+    ],
+    "pos": "Adultos: 2,5 mg SC 1×/semana durante 4 semanas; depois 5 mg; se necessário, +2,5 mg após ≥4 semanas na mesma dose (manutenção 5, 10 ou 15 mg; máx. 15 mg/semana).\nCrianças ≥10 anos (DM2): manutenção 5 ou 10 mg (máx. 10 mg/semana).",
+    "ir": "Sem ajuste, incl. doença renal terminal; experiência limitada em compromisso grave/terminal: precaução.",
+    "ih": "Sem ajuste; experiência limitada em compromisso grave: precaução.",
+    "ped": "DM2 ≥10 anos: manutenção 5 ou 10 mg/semana (máx. 10 mg); precaução ao subir para 10 mg se <60 kg. <10 anos (DM2) e <18 anos (controlo do peso): não estabelecida.",
+    "gr": "Não recomendada na gravidez nem em mulheres com potencial para engravidar sem contraceção; suspender ≥1 mês antes de gravidez planeada. Não consta de 4.3 como contraindicação.",
+    "tags": "agonista-glp1",
+    "fonte": "RCM Mounjaro (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/mounjaro-epar-product-information_pt.pdf",
+    "al": "Pode ser considerada durante a amamentação (tirzepatida indetetável a muito baixa no leite).",
+    "vias": "SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "glucagom",
+    "dci": "Glucagom",
+    "grupo": 8,
+    "cod": "8.4.3",
+    "marcas": "GlucaGen HypoKit; Baqsimi (nasal)",
+    "apres": "pó e solvente p/ sol. inj. 1 mg; pó nasal 3 mg",
+    "ind": "Hipoglicemia grave em doente que não pode ingerir hidratos de carbono; off-label: intoxicação por bloqueadores beta ou antagonistas do cálcio; auxiliar diagnóstico (hipotonia GI).",
+    "ea": "Náuseas, vómitos; taquicardia; hipocaliemia (doses altas).",
+    "ci": "Hipersensibilidade; feocromocitoma; insulinoma (relativo; não consta do RCM consultado; confirmar).",
+    "prec": "Ineficaz em depleção de glicogénio (jejum prolongado, alcoolismo, IH). Dar hidratos de carbono por via oral assim que possível.",
+    "intx": "Varfarina (↑ INR com doses repetidas); bloqueadores beta (taquicardia).",
+    "int": [
+      [
+        "varfarina",
+        "↑ INR",
+        1
+      ]
+    ],
+    "pos": "Hipoglicemia grave: 1 mg SC ou IM; resposta habitual em 10 min; se não responder, glicose IV; após resposta dar hidratos de carbono por via oral (nasal 3 mg: RCM Baqsimi não consultado).\nDiagnóstico (inibição da motilidade GI): estômago, duodeno e delgado 0,2–0,5 mg IV ou 1 mg IM; cólon 0,5–0,75 mg IV ou 1–2 mg IM.\nIntoxicação por bloqueador beta (off-label): 3–10 mg IV, depois 1–5 mg/h (não consta do RCM; o RCM não recomenda perfusão IV por instabilidade em solução; confirmar).",
+    "ir": "Pode ser usado na IR (sem ajuste).",
+    "ih": "Ineficaz se glicogénio depletado.",
+    "ped": "Hipoglicemia grave: 0,5 mg (<25 kg ou <6–8 anos) ou 1 mg (>25 kg ou >6–8 anos). Inibição da motilidade GI: segurança e eficácia não estabelecidas. Nasal ≥4 anos: 3 mg (RCM Baqsimi não consultado).",
+    "gr": "Não atravessa a placenta humana; pode ser usado na gravidez.",
+    "tags": "antidoto",
+    "fonte": "Ficha técnica GlucaGen HypoKit 1 mg (AEMPS/CIMA, Espanha, nreg 59327), de 13-12-2022, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/59327/FT_59327.html",
+    "al": "Pode ser usado na amamentação (degradado no tubo digestivo, sem efeito metabólico no lactente).",
+    "vias": "IV, IM, SC, nasal",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "desmopressina",
+    "dci": "Desmopressina",
+    "grupo": 8,
+    "cod": "8.1.2",
+    "marcas": "Minirin; Nocutil; Octostim",
+    "apres": "comp. 0,1, 0,2 mg; liofilizado oral 60, 120, 240 µg; spray nasal 10 µg/dose; sol. inj. 4 µg/mL",
+    "ind": "Diabetes insípida central; enurese noturna primária; noctúria por poliúria noturna; doença de von Willebrand tipo 1 e hemofilia A ligeira (injetável); off-label: reversão da disfunção plaquetária urémica ou por antiagregantes.",
+    "ea": "Hiponatremia (convulsões), retenção hídrica, cefaleia, náuseas; rubor e hipotensão (IV).",
+    "ci": "Hipersensibilidade; polidipsia habitual ou psicogénica (>40 mL/kg/24 h); insuficiência cardíaca conhecida ou suspeita e situações que requeiram diuréticos; hiponatremia conhecida (ou predisposição); SIADH; ClCr <50 mL/min (formas orais/sublinguais); HTA não controlada (solução oral); angina de peito instável (injetável); doença de von Willebrand tipo 2B (hemostase).",
+    "prec": "Restringir líquidos 1 h antes a 8 h depois (enurese/noctúria). Vigiar sódio, sobretudo em ≥65 anos. Taquifilaxia com uso repetido IV.",
+    "intx": "Fármacos que causam SIADH (ISRS, tricíclicos, carbamazepina, AINE): hiponatremia.",
+    "int": [
+      [
+        "isrs",
+        "hiponatremia",
+        2
+      ],
+      [
+        "carbamazepina",
+        "hiponatremia",
+        2
+      ],
+      [
+        "aine",
+        "retenção hídrica, hiponatremia",
+        2
+      ]
+    ],
+    "pos": "Diabetes insípida central: oral inicial 0,1 mg 3×/dia (total 0,2–1,2 mg/dia; manutenção 0,1–0,2 mg 3×/dia); sublingual 60 µg 3×/dia (total 120–720 µg/dia); IV 1–4 µg 1–2×/dia; nasal 10–20 µg 1–2×/dia (não verificado; confirmar).\nEnurese: 0,2 mg (até 0,4 mg) ao deitar; liofilizado sublingual 120 µg (até 240 µg) ao deitar; duração máxima 3 meses, com pausa de ≥1 semana para reavaliar.\nHemostase (hemofilia A, von Willebrand tipo I): 0,3 µg/kg IV em perfusão lenta de 15–30 min (em 50–100 mL de soro fisiológico), repetível 1–2× cada 6–12 h.",
+    "ir": "ClCr <50: contraindicada nas formas orais/sublinguais (diabetes insípida, enurese e noctúria); injetável: sem contraindicação renal no RCM consultado (confirmar).",
+    "ih": "Sem ajuste.",
+    "ped": "Enurese ≥5 anos: 120–240 µg ao deitar.",
+    "gr": "Dados limitados sem efeitos adversos na gravidez; usar com precaução.",
+    "tags": "antidiuretico",
+    "fonte": "Ficha técnica Wetirin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65911), de 12-11-2026; Ficha técnica Minurin Flas 120 microgramos (AEMPS/CIMA, Espanha, nreg 68268), de 27-11-2026; Ficha técnica Minurin 4 microgramos/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 61413), de 23-09-2026; Ficha técnica Nictur 360 microgramos/ml solución oral (AEMPS/CIMA, Espanha, nreg 78876), de 04-11-2024, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/65911/FT_65911.html",
+    "vias": "PO, IV, nasal",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "ocitocina",
+    "dci": "Oxitocina",
+    "grupo": 8,
+    "cod": "8.1.2",
+    "marcas": "Syntocinon; genéricos",
+    "apres": "sol. inj. 5 UI/mL, 10 UI/mL",
+    "ind": "Indução e estimulação do trabalho de parto; prevenção e tratamento da hemorragia pós-parto (atonia uterina).",
+    "ea": "Hiperestimulação uterina, sofrimento fetal; hipotensão e taquicardia (bólus IV rápido); intoxicação hídrica e hiponatremia (doses altas prolongadas); náuseas.",
+    "ci": "Hipersensibilidade; contrações uterinas hipertónicas; perigo para o feto se o parto não for iminente; qualquer situação em que o parto vaginal esteja contraindicado (desproporção cefalopélvica significativa, apresentação anómala, placenta prévia e vasa prévia, descolamento da placenta, prolapso do cordão, distensão ou risco de rutura uterina como em gravidez múltipla ou polihidrâmnios, parto múltiplo, cicatriz uterina de cirurgia major incluindo cesariana clássica); associação com prostaglandinas ou outros estimulantes uterinos (respeitar intervalo >6 h).",
+    "prec": "Uso hospitalar com monitorização. Nunca em bólus IV (hipotensão aguda, rubor e taquicardia reflexa): usar infusão. Precaução em isquemia miocárdica, cardiopatia, síndrome de QT longo e com fármacos que prolonguem o QT.",
+    "intx": "Prostaglandinas (potenciação); anestésicos inalatórios.",
+    "int": [
+      [
+        "prostaglandina",
+        "potenciação do efeito uterino",
+        2
+      ]
+    ],
+    "pos": "Indução ou estimulação do parto: perfusão IV (10 UI em 1000 mL = 10 mUI/mL), inicial 1–4 mUI/min, aumentos de 1–2 mUI/min com intervalos ≥20 min; máximo recomendado 20 mUI/min (em raros casos mais, com solução mais concentrada, ex.: 10 UI em 500 mL).\nHPP prevenção: 5 UI IV em infusão lenta (>5 min) ou 5–10 UI IM após a expulsão da placenta.\nHPP tratamento: 5 UI IV em infusão (>5 min) ou 5–10 UI IM, seguidas de perfusão de 5–20 UI em 500 mL de diluente com eletrólitos, ao ritmo necessário para controlar a atonia.",
+    "ir": "Sem estudos na insuficiência renal.",
+    "ih": "Sem estudos na insuficiência hepática.",
+    "ped": "Não aplicável.",
+    "gr": "Uso obstétrico.",
+    "tags": "ocitocico",
+    "fonte": "Ficha técnica Syntocinon 10 UI/ml (AEMPS/CIMA, Espanha, nreg 39393), de 20-07-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/39393/FT_39393.html",
+    "al": "Excretada em pequenas quantidades no leite; improvável que cause efeitos no recém-nascido (inativada no tubo digestivo).",
+    "vias": "IV, IM",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "terlipressina",
+    "dci": "Terlipressina",
+    "grupo": 8,
+    "cod": "8.1.2",
+    "marcas": "Glypressin; Variquel",
+    "apres": "pó/sol. inj. 1 mg; 0,12 mg/mL",
+    "ind": "Hemorragia por varizes esofágicas; síndrome hepatorrenal (tipo lesão renal aguda).",
+    "ea": "Isquemia (cardíaca, mesentérica, periférica, cutânea), hipertensão, bradicardia, dor abdominal, diarreia; hiponatremia; insuficiência respiratória e sobrecarga de volume (síndrome hepatorrenal).",
+    "ci": "Hipersensibilidade; gravidez; choque sético com débito cardíaco baixo (4.4: não administrar).",
+    "prec": "Injeção exclusivamente IV (necrose local por extravasão); isquemia e necrose cutânea (maior risco em diabetes ou obesidade); grande precaução em HTA, arritmias, doença cerebrovascular, coronária ou periférica, IC, IR crónica, asma ou insuficiência respiratória e idade >70 anos; vigiar PA, FC, saturação de O2, Na e K e balanço hídrico. Na síndrome hepatorrenal: evitar se creatinina ≥5 mg/dL, ACLF grau 3 ou hipoxemia; vigiar sobrecarga de volume com a albumina (não consta do RCM; confirmar).",
+    "intx": "Bradicardizantes (bloqueadores beta, propofol): bradicardia grave.",
+    "int": [
+      [
+        "betabloqueante",
+        "bradicardia",
+        2
+      ],
+      [
+        "bradicardizante",
+        "bradicardia",
+        2
+      ]
+    ],
+    "pos": "Varizes esofagogástricas: bólus IV cada 4 h conforme o peso (<50 kg 1 mg; 50–70 kg 1,5 mg; >70 kg 2 mg); continuar até controlo da hemorragia ou no máximo 48 h; as doses seguintes podem baixar para 1 mg cada 4 h se surgirem reações adversas.\nSíndrome hepatorrenal tipo 1: 1 mg cada 4–6 h; aumentar até máximo 12 mg/dia (2 mg cada 4–6 h) se a creatinina não baixar ≥25% ao fim de 2 dias; suspender se creatinina <133 µmol/L (<1,5 mg/dL) ou ao fim de 14 dias sem resposta; alternativa: perfusão contínua de 2 mg/24 h até 12 mg/24 h, com albumina (não consta do RCM; confirmar).",
+    "ir": "Indicação na SHR; precaução.",
+    "ih": "Indicação.",
+    "ped": "Não estabelecida.",
+    "gr": "Contraindicada.",
+    "tags": "vasopressor",
+    "fonte": "Ficha técnica Glypressin 1 mg solución inyectable (AEMPS/CIMA, Espanha, nreg 72359), de 08-07-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/72359/FT_72359.html",
+    "al": "Sem dados sobre a passagem para o leite; não se pode excluir risco para o lactente; decidir pesando benefício da amamentação e do tratamento.",
+    "vias": "IV",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "insulina-aspartico",
+    "dci": "Insulina aspártico",
+    "grupo": 8,
+    "cod": "8.4.1.1",
+    "marcas": "NovoRapid; Fiasp; NovoMix 30 (bifásica)",
+    "apres": "caneta/cartucho/frasco 100 U/mL",
+    "ind": "Diabetes mellitus em adultos, adolescentes e crianças ≥1 ano (insulina prandial e de correção).",
+    "ea": "Muito frequente: hipoglicemia. Pouco frequentes: urticária, erupção cutânea, anomalias de refração, retinopatia diabética, lipodistrofia, reações no local de injeção, edema. Rara: neuropatia periférica dolorosa. Muito rara: reação anafilática. Frequência desconhecida: amiloidose cutânea.",
+    "ci": "Hipersensibilidade à insulina aspártico ou aos excipientes. Não injetar durante hipoglicemia ou suspeita de hipoglicemia.",
+    "prec": "Administrar imediatamente antes da refeição (ou logo após, se necessário). Rodar locais de injeção (lipodistrofia, amiloidose cutânea). Hipoglicemia pode ocorrer mais cedo do que com insulina humana solúvel. Pioglitazona: risco de IC. Ajustar em doença, exercício, alteração da dieta e viagens com mudança de fuso horário. Em bomba não misturar com outra insulina; em seringa só com NPH (NovoRapid primeiro).",
+    "intx": "↓ necessidades de insulina: antidiabéticos orais, IMAO, betabloqueantes, IECA, salicilatos, esteroides anabolizantes, sulfonamidas. ↑ necessidades: contracetivos orais, tiazidas, glucocorticoides, hormonas tiroideias, simpaticomiméticos, hormona do crescimento, danazol. Betabloqueantes podem mascarar a hipoglicemia; octreótido/lanreótido e álcool: efeito variável. Pioglitazona: IC.",
+    "int": [
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ],
+      [
+        "corticoide",
+        "hiperglicemia",
+        1
+      ],
+      [
+        "sulfonilureia",
+        "hipoglicemia aditiva",
+        2
+      ]
+    ],
+    "pos": "SC: individualizada; necessidades habituais 0,5–1,0 U/kg/dia; no esquema basal-bólus, 50–70% cobertos por NovoRapid, o restante por insulina de ação intermédia ou prolongada. Administrar imediatamente antes da refeição.\nBomba (CSII): frasco ou PumpCart; não misturar com outra insulina.\nIV (só frasco, por profissionais de saúde): perfusão a 0,05–1,0 U/mL em NaCl 0,9% ou glicose 5–10%; monitorizar a glicemia.",
+    "ir": "Necessidades podem diminuir; intensificar a monitorização da glicemia e ajustar a dose.",
+    "ih": "Necessidades podem diminuir.",
+    "ped": "≥1 ano: pode ser utilizada (preferível à insulina humana solúvel se interessar início rápido de ação); <1 ano: não estabelecida.",
+    "gr": "Pode ser utilizada (dados de ensaios sem efeitos adversos); necessidades ↓ no 1.º trimestre e ↑ no 2.º/3.º; intensificar monitorização.",
+    "tags": "insulina, antidiabetico-hipo",
+    "fonte": "RCM NovoRapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2009).",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/novorapid-epar-product-information_pt.pdf",
+    "al": "Sem restrições; pode ser necessário ajustar a dose.",
+    "vias": "IV",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "insulina-lispro",
+    "dci": "Insulina lispro",
+    "grupo": 8,
+    "cod": "8.4.1.1",
+    "marcas": "Humalog; Lyumjev; Humalog Mix 25/50",
+    "apres": "Humalog 100 U/mL: frasco, cartucho, KwikPen (1–60 U, passos de 1 U) e Junior KwikPen (0,5–30 U, passos de 0,5 U); Humalog 200 U/mL KwikPen.",
+    "ind": "Diabetes mellitus em adultos e crianças que necessitam de insulina para manter a homeostase da glucose; estabilização inicial da diabetes. (Humalog 200 U/mL: só adultos.)",
+    "ea": "Frequente: alergia local no local de administração. Pouco frequente: lipodistrofia. Rara: alergia sistémica (anafilaxia). Frequência desconhecida: amiloidose cutânea. Hipoglicemia (efeito mais frequente; sem frequência específica); edema.",
+    "ci": "Hipersensibilidade à insulina lispro ou aos excipientes; hipoglicemia.",
+    "prec": "Humalog 200 U/mL KwikPen: só em adultos com necessidades >20 U/dia de insulina de ação rápida; não retirar da caneta (seringa), não usar em bomba nem por via IV (risco de sobredosagem e hipoglicemia grave). Verificar sempre o rótulo (concentrações/insulinas diferentes). Administrar pouco antes da refeição (ou logo após, se necessário). Rodar locais de injeção (lipodistrofia, amiloidose cutânea). Pioglitazona: risco de IC. Betabloqueantes e diabetes prolongada podem atenuar os sinais de alerta de hipoglicemia.",
+    "intx": "↑ necessidades: contracetivos orais, corticosteroides, hormonas tiroideias, danazol, estimulantes beta-2. ↓ necessidades: antidiabéticos orais, salicilatos, sulfonamidas, IMAO, ISRS, IECA, ARA, betabloqueantes, octreótido, álcool. Pioglitazona: IC.",
+    "int": [
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ],
+      [
+        "corticoide",
+        "hiperglicemia",
+        1
+      ],
+      [
+        "sulfonilureia",
+        "hipoglicemia aditiva",
+        2
+      ]
+    ],
+    "pos": "SC: dose determinada pelo médico, de acordo com as necessidades; administrar pouco tempo antes das refeições (ou logo após, se necessário); duração de ação 2–5 h. Pode associar-se a insulina de ação prolongada ou sulfonilureias orais.\nBomba (ISCI): frasco ou cartucho compatível.\nIV (só frasco 100 U/mL): perfusão a 0,1–1,0 U/mL em NaCl 0,9% ou glicose 5%; monitorizar a glicemia.",
+    "ir": "Necessidades podem diminuir.",
+    "ih": "Necessidades podem diminuir (↓ neoglucogénese e catabolismo da insulina); na doença hepática crónica, a insulinorresistência pode ↑ as necessidades.",
+    "ped": "Pode ser usada em crianças e adolescentes (Humalog 200 U/mL: só adultos).",
+    "gr": "Pode ser utilizada (grande número de exposições sem efeitos adversos); necessidades ↓ no 1.º trimestre e ↑ no 2.º/3.º.",
+    "tags": "insulina, antidiabetico-hipo",
+    "fonte": "RCM Humalog (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 30-04-2006).",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/humalog-epar-product-information_pt.pdf",
+    "al": "Compatível; pode ser necessário ajustar a dose de insulina e/ou a dieta.",
+    "vias": "SC, IV",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "insulina-humana",
+    "dci": "Insulina humana (solúvel)",
+    "grupo": 8,
+    "cod": "8.4.1.1",
+    "marcas": "Actrapid; Humulin Regular",
+    "apres": "frasco 100 U/mL; caneta",
+    "ind": "Diabetes mellitus; perfusão IV na cetoacidose diabética, estado hiperosmolar e hiperglicemia hospitalar; hipercaliemia (com glicose).",
+    "ea": "Hipoglicemia; hipocaliemia; lipodistrofia.",
+    "ci": "Hipersensibilidade à insulina humana ou aos excipientes; hipoglicemia (não consta do RCM; confirmar).",
+    "prec": "SC: injetar 30 min antes da refeição. Na hipercaliemia: vigiar glicemia horária durante 4–6 h.",
+    "intx": "Como outras insulinas.",
+    "int": [
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ],
+      [
+        "corticoide",
+        "hiperglicemia",
+        1
+      ],
+      [
+        "sulfonilureia",
+        "hipoglicemia aditiva",
+        2
+      ]
+    ],
+    "pos": "Diabetes: dose individual, geralmente 0,3–1,0 U/kg/dia, SC (abdómen, coxa, região glútea ou deltoide), com refeição completa ou ligeira nos 30 min seguintes; pode ser associada a insulina intermédia ou lenta. Não usar em bombas de perfusão SC. IV só por profissionais de saúde (frasco para injetáveis), com monitorização da glicemia.\nCetoacidose (não consta do RCM; confirmar): 0,1 U/kg/h IV (sem bólus ou com bólus 0,1 U/kg), ajustar conforme protocolo; adicionar glicose quando glicemia <250 mg/dL; potássio adequado antes de iniciar (K⁺ ≥3,3).\nHipercaliemia (não consta do RCM; confirmar): 10 U IV com 25 g de glicose (50 mL de glicose 50%).",
+    "ir": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
+    "ih": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
+    "ped": "Pode ser usada em crianças e adolescentes, com dose individual. Cetoacidose: 0,05–0,1 U/kg/h (não consta do RCM; confirmar).",
+    "gr": "Sem restrições (a insulina não atravessa a placenta); intensificar o controlo da glicemia; necessidades geralmente ↓ no 1.º trimestre e ↑ no 2.º e 3.º; após o parto voltam rapidamente aos valores pré-gravidez.",
+    "tags": "insulina, antidiabetico-hipo",
+    "fonte": "RCM Actrapid (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/actrapid-epar-product-information_pt.pdf",
+    "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada.",
+    "vias": "IV",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "insulina-isofanica",
+    "dci": "Insulina isofânica (NPH)",
+    "grupo": 8,
+    "cod": "8.4.1.2",
+    "marcas": "Insulatard; Humulin NPH; Mixtard 30 (bifásica)",
+    "apres": "frasco/caneta 100 U/mL (suspensão)",
+    "ind": "Diabetes mellitus (insulina basal de ação intermédia); hiperglicemia induzida por corticoides (toma matinal).",
+    "ea": "Hipoglicemia (sobretudo noturna), aumento de peso, lipodistrofia.",
+    "ci": "Hipersensibilidade à insulina humana ou aos excipientes; hipoglicemia (não consta do RCM; confirmar).",
+    "prec": "Homogeneizar antes de injetar (rolar 10 vezes). Pico às 4–8 h. Nunca por via IV; não usar em bombas de perfusão de insulina; alternar locais de injeção (lipodistrofia, amiloidose cutânea); coxa: absorção mais lenta e menos variável.",
+    "intx": "Como outras insulinas.",
+    "int": [
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ],
+      [
+        "corticoide",
+        "hiperglicemia",
+        1
+      ],
+      [
+        "sulfonilureia",
+        "hipoglicemia aditiva",
+        2
+      ]
+    ],
+    "pos": "Diabetes: dose individual, geralmente 0,3–1,0 U/kg/dia, SC, em 1 ou mais injeções diárias; isolada ou misturada com insulina de ação rápida; na terapêutica intensiva como insulina basal (à noite e/ou de manhã).\nDM2 (não consta do RCM; confirmar): 10 U (ou 0,1–0,2 U/kg) ao deitar, titular.\nHiperglicemia por corticoide (não consta do RCM; confirmar): 0,1–0,4 U/kg de manhã com a prednisolona, conforme dose do corticoide.",
+    "ir": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
+    "ih": "Pode reduzir as necessidades de insulina; intensificar a monitorização da glicemia e ajustar a dose individualmente.",
+    "ped": "Pode ser usada em crianças e adolescentes, com dose individual.",
+    "gr": "Sem restrições (a insulina não atravessa a placenta); intensificar o controlo da glicemia; necessidades geralmente ↓ no 1.º trimestre e ↑ no 2.º e 3.º; após o parto voltam rapidamente aos valores pré-gravidez.",
+    "tags": "insulina, antidiabetico-hipo",
+    "fonte": "RCM Insulatard (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/insulatard-epar-product-information_pt.pdf",
+    "al": "Sem restrições; sem risco para o lactente; a dose pode ter de ser ajustada.",
+    "vias": "SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "insulina-degludec",
+    "dci": "Insulina degludec",
+    "grupo": 8,
+    "cod": "8.4.1.3",
+    "marcas": "Tresiba; Xultophy (com liraglutido)",
+    "apres": "FlexPen 100 U/mL; FlexTouch 100 e 200 U/mL; Penfill (cartucho) 100 U/mL.",
+    "ind": "Diabetes mellitus em adultos, adolescentes e crianças ≥1 ano (insulina basal 1×/dia).",
+    "ea": "Muito frequente: hipoglicemia. Frequentes: reações no local de injeção. Pouco frequentes: lipodistrofia, edema periférico. Raras: hipersensibilidade, urticária. Frequência desconhecida: amiloidose cutânea.",
+    "ci": "Hipersensibilidade à insulina degludec ou aos excipientes.",
+    "prec": "Ação >42 h; flexibilidade no horário (intervalo mínimo de 8 h entre doses). Apenas SC: não administrar por via IV (hipoglicemia grave) nem IM; não utilizar em bombas de perfusão; não retirar do cartucho para seringa. Rodar locais de injeção. Ajustar a dose pela glicemia em jejum.",
+    "intx": "↓ necessidades de insulina: antidiabéticos orais, agonistas GLP-1, IMAO, betabloqueantes, IECA, salicilatos, esteroides anabolizantes, sulfonamidas. ↑ necessidades: contracetivos orais, tiazidas, glucocorticoides, hormonas tiroideias, simpaticomiméticos, hormona do crescimento, danazol. Betabloqueantes podem ocultar a hipoglicemia; octreótido/lanreótido e álcool: efeito variável.",
+    "int": [
+      [
+        "betabloqueante",
+        "mascara hipoglicemia",
+        1
+      ],
+      [
+        "corticoide",
+        "hiperglicemia",
+        1
+      ],
+      [
+        "sulfonilureia",
+        "hipoglicemia aditiva",
+        2
+      ]
+    ],
+    "pos": "DM2: iniciar 10 U/dia SC, 1×/dia (qualquer hora, de preferência à mesma hora), ajustando pela glicemia plasmática em jejum; ao adicionar a um agonista GLP-1: 10 U/dia.\nDM1: 1×/dia com insulina prandial; ajuste individual.\nTransição: de basal 1×/dia, unidade a unidade (DM2); de basal 2×/dia ou glargina 300 U/mL: considerar ↓20%; DM1: considerar ↓20%.\nAo adicionar agonista GLP-1 a Tresiba: reduzir Tresiba 20%.",
+    "ir": "Pode ser utilizada; intensificar a monitorização da glicose e ajustar a dose individualmente.",
+    "ih": "Pode ser utilizada; intensificar a monitorização da glicose e ajustar a dose individualmente.",
+    "ped": "≥1 ano.",
+    "gr": "Pode ser considerada se clinicamente necessário (>400 gravidezes expostas sem malformações nem toxicidade fetal/neonatal).",
+    "tags": "insulina, antidiabetico-hipo",
+    "fonte": "RCM Tresiba (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento (última renovação da AIM: 21-09-2017).",
+    "rcm": "https://www.ema.europa.eu/pt/documents/product-information/tresiba-epar-product-information_pt.pdf",
+    "al": "Sem experiência clínica; não são esperados efeitos metabólicos no lactente.",
+    "vias": "SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "cabergolina",
+    "dci": "Cabergolina",
+    "grupo": 8,
+    "cod": "8.1.3",
+    "marcas": "Dostinex; genéricos",
+    "apres": "comp. 0,5 mg",
+    "ind": "Hiperprolactinemia e prolactinomas; inibição da lactação.",
+    "ea": "Náuseas, tonturas, cefaleia, hipotensão ortostática; perturbação do controlo dos impulsos; valvulopatia e fibrose (doses altas, como na doença de Parkinson).",
+    "ci": "Hipersensibilidade; antecedentes de perturbações fibróticas pulmonares, pericárdicas ou retroperitoneais; valvulopatia cardíaca documentada por ecocardiograma (tratamento prolongado); IH grave; toxemia da gravidez (pré-eclâmpsia) e HTA pós-parto; associação com antipsicóticos; antecedentes de psicose puerperal.",
+    "prec": "Ecocardiograma antes e periodicamente em tratamento prolongado. Vigiar impulsos.",
+    "intx": "Antipsicóticos e metoclopramida antagonizam; macrólidos aumentam níveis.",
+    "int": [
+      [
+        "antipsicotico",
+        "antagonismo",
+        2
+      ],
+      [
+        "metoclopramida",
+        "antagonismo",
+        2
+      ],
+      [
+        "macrolido",
+        "↑ níveis de cabergolina",
+        2
+      ]
+    ],
+    "pos": "Inibição da lactação: 1 mg em dose única no 1.º dia pós-parto; supressão de lactação estabelecida: 0,25 mg cada 12 h durante 2 dias (total 1 mg). Tomar com alimentos.\nHiperprolactinemia: inicial 0,5 mg/semana em 1–2 tomas; aumentar 0,5 mg/semana em intervalos mensais; dose habitual 1 mg/semana (0,25–2 mg/semana; usados até 4,5 mg/semana); dividir a dose semanal se >1 mg.",
+    "ir": "Sem ajuste.",
+    "ih": "IH não grave: sem ajuste. IH grave (Child-Pugh C): contraindicada (4.3); em tratamento prolongado considerar doses mais baixas e vigiar provas hepáticas (4.4; a confirmar no RCM português).",
+    "ped": "Segurança e eficácia não estabelecidas em <16 anos.",
+    "gr": "Usar na gravidez só se o benefício superar o risco; suspender logo que a gravidez seja confirmada (limitar exposição fetal); prolactinoma: avaliação especializada (não consta do RCM; confirmar).",
+    "tags": "agonista-dopaminergico, dopaminergico",
+    "fonte": "Ficha técnica Dostinex 0,5 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60867), de 18-02-2022, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/60867/FT_60867.html",
+    "al": "Inibe a lactação; não administrar a mulheres com hiperprolactinemia que queiram amamentar; sem dados de excreção no leite humano.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "octreotido",
+    "dci": "Octreotido",
+    "grupo": 8,
+    "cod": "8.1.3",
+    "marcas": "Sandostatin; Sandostatin LAR",
+    "apres": "sol. inj. 0,05, 0,1, 0,5 mg/mL; pó p/ susp. inj. LP 10, 20, 30 mg",
+    "ind": "Acromegalia; alívio de sintomas de tumores endócrinos gastroenteropancreáticos funcionais (ex.: síndrome carcinoide); LAR: tumores neuroendócrinos avançados do intestino médio; prevenção de complicações após cirurgia pancreática; hemorragia por varizes gastroesofágicas em cirróticos (com tratamento específico, ex.: escleroterapia); adenomas hipofisários secretores de TSH. Fístulas pancreáticas, diarreia refratária e intoxicação por sulfonilureias: off-label (não constam do RCM; confirmar).",
+    "ea": "Diarreia, dor abdominal, náuseas, flatulência; colelitíase; hiperglicemia ou hipoglicemia; bradicardia; dor no local.",
+    "ci": "Hipersensibilidade.",
+    "prec": "Vigiar glicemia e vesícula biliar. Função tiroideia em uso prolongado.",
+    "intx": "Ciclosporina (↓ absorção); bradicardizantes; insulina (ajustar).",
+    "int": [
+      [
+        "ciclosporina",
+        "↓ níveis de ciclosporina",
+        2
+      ],
+      [
+        "bradicardizante",
+        "bradicardia",
+        1
+      ]
+    ],
+    "pos": "Acromegalia: 0,05–0,1 mg SC cada 8–12 h; dose ótima habitual 0,3 mg/dia; máximo 1,5 mg/dia. LAR: 20 mg IM cada 4 semanas durante 3 meses, depois ajustar (10, 30 ou 40 mg cada 4 semanas).\nTumores GEP: 0,05 mg SC 1–2×/dia, podendo aumentar até 0,1–0,2 mg 3×/dia.\nPós-cirurgia pancreática: 0,1 mg SC 3×/dia durante 7 dias, começando ≥1 h antes da laparotomia.\nVarizes: 25 µg/h em perfusão IV contínua durante 5 dias (até 50 µg/h tolerado; não exceder 50 µg/h; evitar bólus de 50 µg seguido de 50 µg/h, risco de bloqueio AV).\nIntoxicação por sulfonilureia (off-label): 50–100 µg SC cada 6–8 h (não consta do RCM; confirmar).",
+    "ir": "Sem ajuste (a IR não afeta a exposição total; também para LAR). Precaução em diálise (não consta do RCM; confirmar).",
+    "ih": "Cirrose: pode ser necessário reduzir manutenção.",
+    "ped": "Hiperinsulinismo: uso especializado.",
+    "gr": "Dados limitados (<300 gestações) sem relação causal com malformações; preferível evitar a utilização durante a gravidez; contraceção em mulheres com acromegalia.",
+    "tags": "analogo-somatostatina",
+    "fonte": "Ficha técnica Sandostatin 100 microgramos/ml (AEMPS/CIMA, Espanha, nreg 59559), de 19-01-2024; Ficha técnica Sandostatin LAR 20 mg (AEMPS/CIMA, Espanha, nreg 62140), de 19-01-2024, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/59559/FT_59559.html",
+    "al": "Desconhece-se se passa para o leite humano (passa no animal); a doente não deve amamentar durante o tratamento.",
+    "vias": "IV, IM, SC",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "glibenclamida",
+    "dci": "Glibenclamida",
+    "grupo": 8,
+    "cod": "8.4.2",
+    "marcas": "Daonil; Euglucon; Soreat; Glibenclamida Generis; genéricos",
+    "apres": "comprimidos 5 mg (confirmar apresentações em Portugal)",
+    "ind": "Diabetes tipo 2 no adulto quando dieta, exercício e perda de peso não bastam para o controlo glicémico.",
+    "ea": "Hipoglicemia intensa e prolongada; náuseas, vómitos, hiperacidez gástrica, dor epigástrica, anorexia, obstipação, diarreia; cefaleias, tonturas, parestesias; visão turva; aumento de peso; prurido, eritema, dermatite, exantema, fotossensibilidade; raros/muito raros: anemia hemolítica, anemia aplásica, leucopenia, trombocitopenia, crise de porfiria, SIADH reversível, icterícia colestática, hepatite, insuficiência hepática, eritema multiforme, síndrome de Stevens-Johnson, dermatite exfoliativa.",
+    "ci": "Hipersensibilidade à glibenclamida, a outras sulfonilureias ou a derivados de sulfonamida (sulfamidas, tiazidas); diabetes tipo 1; cetoacidose, pré-coma e coma diabético; insuficiência renal ou hepática grave (usar insulina); porfiria associada a outras sulfonilureias; gravidez e amamentação; tratamento com bosentano.",
+    "prec": "Risco de hipoglicemia grave e prolongada (ação longa; mais frequente do que com sulfonilureias de ação curta): só em doentes com ingestão alimentar regular; maior risco com dietas hipocalóricas, exercício prolongado, álcool, associação a outros hipoglicemiantes, idosos, desnutrição. Défice de G6PD: risco de anemia hemolítica, considerar alternativa não sulfonilureia. Contém lactose. Condução: hipo/hiperglicemia e alterações visuais.",
+    "intx": "Metabolizada sobretudo pelo CYP2C9 (e CYP3A4). Potenciam a hipoglicemia: outros antidiabéticos e insulina, metformina, salicilatos, esteroides anabolizantes, cloranfenicol, tetraciclinas, quinolonas, anticoagulantes cumarínicos, fibratos, IECA, fluoxetina, betabloqueantes, disopiramida, ciclofosfamida, sulfonamidas de ação prolongada, IMAO, probenecida, miconazol, fluconazol, claritromicina, pentoxifilina parentérica em dose alta. Reduzem o efeito: estrogénios e progestagénios, diuréticos tiazídicos, glucocorticoides, fenotiazinas (clorpromazina), adrenalina e simpaticomiméticos, ácido nicotínico em dose alta, fenitoína, barbitúricos, rifampicina, acetazolamida, diazóxido, hormonas tiroideias, laxantes (uso prolongado). Antagonistas H2, betabloqueantes, clonidina e reserpina podem potenciar ou reduzir o efeito; simpaticolíticos (betabloqueantes, clonidina) podem atenuar os sinais adrenérgicos de hipoglicemia. Álcool: efeito imprevisível. Bosentano: ↑ enzimas hepáticas (contraindicado). Ciclosporina: ↑ concentração (vigiar e ajustar). Cumarínicos: efeito potenciado ou reduzido.",
+    "int": [
+      [
+        "bosentano",
+        "↑ enzimas hepáticas (associação contraindicada)",
+        3
+      ],
+      [
+        "fluconazol",
+        "↑ efeito hipoglicemiante",
+        2
+      ],
+      [
+        "miconazol",
+        "↑ efeito hipoglicemiante",
+        2
+      ],
+      [
+        "claritromicina",
+        "↑ efeito hipoglicemiante",
+        2
+      ],
+      [
+        "ieca",
+        "↑ efeito hipoglicemiante",
+        1
+      ],
+      [
+        "betabloqueante",
+        "efeito hipoglicemiante potenciado ou reduzido; sinais de hipoglicemia atenuados",
+        2
+      ],
+      [
+        "varfarina",
+        "efeito cumarínico potenciado ou reduzido; ↑ hipoglicemia",
+        2
+      ],
+      [
+        "rifampicina",
+        "↓ efeito hipoglicemiante",
+        2
+      ],
+      [
+        "ciclosporina",
+        "↑ concentração de ciclosporina (vigiar e ajustar)",
+        2
+      ],
+      [
+        "antidiabetico-hipo",
+        "↑ risco de hipoglicemia",
+        2
+      ]
+    ],
+    "pos": "Início: 2,5–5 mg/dia PO numa toma ao pequeno-almoço; aumentar 2,5–5 mg a cada 1–2 semanas.\nManutenção: 2,5–15 mg/dia (máx. recomendado 15 mg/dia; até 20 mg só em casos excecionais); >10 mg dividir em 2 tomas (pequeno-almoço e jantar).\nIdosos: iniciar com metade da dose (1,25–2,5 mg/dia).\nSubstituição de sulfonilureia de semivida longa: pode ser preciso intervalo de alguns dias sem tratamento.",
+    "ir": "IR grave: contraindicada (usar insulina). IR é fator de risco de hipoglicemia: precaução.",
+    "ih": "IH grave: contraindicada (usar insulina).",
+    "ped": "Não recomendada (segurança e eficácia não avaliadas).",
+    "gr": "Contraindicada: mudar para insulina na gravidez ou quando se planeia engravidar.",
+    "al": "Não usar durante a amamentação: mudar para insulina ou suspender a amamentação.",
+    "tags": "antidiabetico-hipo, sulfonilureia",
+    "vias": "PO",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/50337/FT_50337.html",
+    "fonte": "Ficha técnica Glucolón (AEMPS/CIMA, Espanha, nreg 50337), de 11-12-2021, consultada em 12-12-2026. Confirmar no RCM português."
+  },
+  {
+    "id": "testosterona",
+    "dci": "Testosterona",
+    "grupo": 8,
+    "cod": "8.5.2",
+    "marcas": "Testogel; Tostran; Nebido; Testoviron Depot (confirmar)",
+    "apres": "gel 16,2 mg/g e 20 mg/g; sol. inj. undecanoato 1000 mg/4 mL; enantato 250 mg/mL",
+    "ind": "Hipogonadismo masculino confirmado (clínica + testosterona baixa em 2 doseamentos matinais).",
+    "ea": "Policitemia, acne, ginecomastia, retenção hídrica, alterações do humor; apneia do sono; transferência por contacto (gel) para mulheres e crianças; supressão da espermatogénese.",
+    "ci": "Hipersensibilidade; carcinoma da próstata (androgénio-dependente) ou da mama no homem, suspeito ou confirmado; tumores hepáticos atuais ou antecedentes (undecanoato IM); uso em mulheres. Hipercalcemia associada a neoplasia: precaução (4.4 do gel; não consta como contraindicação no RCM consultado).",
+    "prec": "Hematócrito, PSA e toque retal basais e periódicos (suspender se Ht >54%). Não usar para fertilidade.",
+    "intx": "Varfarina (↑ INR); insulina (↓ necessidades); corticoides (edema).",
+    "int": [
+      [
+        "varfarina",
+        "↑ INR",
+        2
+      ],
+      [
+        "insulina",
+        "↓ necessidades de insulina",
+        1
+      ]
+    ],
+    "pos": "Gel (Testogel): 50 mg/dia (5 g) uma vez por dia, de manhã; ajustar por passos de 25 mg conforme a testosterona sérica (determinar a partir do 3.º dia; uma semana é razoável), sem exceder 100 mg/dia (10 g). Outros géis (Tostran, 2%): 40–60 mg/dia (não consta do RCM consultado; confirmar).\nUndecanoato (Reandron/Nebido): 1000 mg IM; 2.ª injeção após 6 semanas (o intervalo inicial pode reduzir-se até 6 semanas), depois cada 10–14 semanas; testosterona sérica antes de cada dose.",
+    "ir": "Precaução (retenção hídrica).",
+    "ih": "Precaução.",
+    "ped": "Segurança e eficácia não estabelecidas em <18 anos. Puberdade atrasada: uso especializado (não consta do RCM; confirmar).",
+    "gr": "Contraindicada em mulheres; mulheres grávidas devem evitar o contacto com o gel (efeitos virilizantes no feto); lavar com água e sabão em caso de contacto.",
+    "tags": "androgenio",
+    "fonte": "Ficha técnica Testogel 50 mg gel (AEMPS/CIMA, Espanha, nreg 65016), de 16-04-2025; Ficha técnica Reandron 1000 mg/4 ml (AEMPS/CIMA, Espanha, nreg 66470), de 29-01-2026, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/65016/FT_65016.html",
+    "al": "Não indicada em mulheres a amamentar.",
+    "vias": "IM",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "etinilestradiol-levonorgestrel",
+    "dci": "Levonorgestrel + etinilestradiol",
+    "grupo": 8,
+    "cod": "8.5.1.2",
+    "marcas": "Microginon; Minigeste (confirmar); Stediril; genéricos",
+    "apres": "comp. 0,15 mg + 0,03 mg; 0,1 mg + 0,02 mg",
+    "ind": "Contraceção hormonal oral.",
+    "ea": "Náuseas, cefaleia, mastalgia, hemorragia intermenstrual, alterações do humor; tromboembolismo venoso (risco menor entre os combinados com levonorgestrel); AVC e EAM (fumadoras >35 anos, enxaqueca com aura); hipertensão.",
+    "ci": "TEV atual ou antecedentes, predisposição trombofílica, cirurgia major com imobilização prolongada, múltiplos fatores de risco de TEV; tromboembolismo arterial atual ou antecedentes ou pródromos, AVC/AIT, hiper-homocisteinemia ou anticorpos antifosfolípidos, enxaqueca com sintomas neurológicos focais, múltiplos fatores de risco arterial; hepatopatia grave enquanto as provas hepáticas não normalizarem; tumores hepáticos atuais ou antecedentes; tumores malignos dependentes de esteroides sexuais; hemorragia vaginal não diagnosticada; gravidez; hipersensibilidade; ombitasvir/paritaprevir/ritonavir e dasabuvir, glecaprevir/pibrentasvir, sofosbuvir/velpatasvir/voxilaprevir. Fumadoras ≥35 anos, HTA não controlada, diabetes com complicações vasculares, pós-parto <21 dias, LES com anticorpos antifosfolípidos: critérios OMS (não constam como lista do RCM consultado; confirmar).",
+    "prec": "Aplicar critérios de elegibilidade da OMS. Vigiar PA. Suspender 4 semanas antes de cirurgia major com imobilização.",
+    "intx": "Indutores enzimáticos (rifampicina, carbamazepina, fenitoína, topiramato em doses altas, hipericão, alguns antirretrovirais) reduzem eficácia; lamotrigina (↓ níveis de lamotrigina); ciclosporina (↑).",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ eficácia contracetiva",
+        3
+      ],
+      [
+        "lamotrigina",
+        "↓ níveis de lamotrigina",
+        2
+      ],
+      [
+        "acido-tranexamico",
+        "↑ risco trombótico",
+        2
+      ]
+    ],
+    "pos": "1 comprimido/dia durante 21 dias, pausa de 7 dias (ou esquemas contínuos/prolongados). Iniciar no 1.º dia do ciclo.",
+    "ir": "Sem ajuste.",
+    "ih": "Contraindicado em IH grave.",
+    "ped": "Após a menarca.",
+    "gr": "Não indicado na gravidez: suspender imediatamente se grávida; estudos epidemiológicos sem aumento de defeitos congénitos nem teratogenicidade com toma inadvertida. Risco de TEV aumentado no pós-parto. Amamentação: AOC podem reduzir a quantidade de leite e passam para o leite em pequenas quantidades; geralmente não recomendados até ao fim da amamentação.",
+    "tags": "contracetivo-hormonal, estrogenio",
+    "fonte": "Ficha técnica Microgynon 0,15 mg/0,03 mg (AEMPS/CIMA, Espanha, nreg 52612), de 09-12-2022, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/52612/FT_52612.html",
+    "al": "Podem reduzir a quantidade e modificar a composição do leite; passam pequenas quantidades de esteroides; geralmente não recomendados até ao fim da amamentação.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "desogestrel",
+    "dci": "Desogestrel",
+    "grupo": 8,
+    "cod": "8.5.1.3",
+    "marcas": "Cerazette; genéricos",
+    "apres": "comp. 75 µg",
+    "ind": "Contraceção oral com progestativo isolado (alternativa quando estrogénios contraindicados, aleitamento).",
+    "ea": "Hemorragia irregular (frequente), amenorreia, acne, alterações do humor, cefaleia, mastalgia; quistos ováricos funcionais.",
+    "ci": "Perturbação tromboembólica venosa ativa; doença hepática grave atual ou antecedentes enquanto as provas hepáticas não normalizarem; neoplasias malignas dependentes de esteroides sexuais (suspeitas ou confirmadas); hemorragia vaginal não diagnosticada; meningioma ou antecedentes de meningioma; hipersensibilidade.",
+    "prec": "Janela de esquecimento de 12 h. Sem pausa entre embalagens.",
+    "intx": "Indutores enzimáticos reduzem eficácia.",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ eficácia contracetiva",
+        3
+      ]
+    ],
+    "pos": "1 comprimido/dia, contínuo, à mesma hora.",
+    "ir": "Sem estudos clínicos na insuficiência renal.",
+    "ih": "Contraindicado em IH grave.",
+    "ped": "Após a menarca.",
+    "gr": "Não indicado na gravidez; suspender se ocorrer gravidez (sem aumento de risco de defeitos congénitos nos dados disponíveis).",
+    "tags": "contracetivo-hormonal, progestativo",
+    "fonte": "Ficha técnica Cerazet 75 microgramos (AEMPS/CIMA, Espanha, nreg 62285), de 18-11-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/62285/FT_62285.html",
+    "al": "Pode ser usado na amamentação (não parece influenciar a produção nem a composição do leite; raras notificações de diminuição da produção; passam pequenas quantidades de etonogestrel).",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "levonorgestrel",
+    "dci": "Levonorgestrel (contraceção de emergência)",
+    "grupo": 8,
+    "cod": "8.5.1.3",
+    "marcas": "Norlevo; Postinor; genéricos; Mirena e Kyleena (DIU)",
+    "apres": "comp. 1,5 mg; sistemas intrauterinos 52 mg, 19,5 mg",
+    "ind": "Contraceção de emergência até 72 h após relação sexual desprotegida; contraceção intrauterina e menorragia (DIU).",
+    "ea": "Náuseas, dor abdominal, cefaleia, alteração do ciclo seguinte, hemorragia irregular.",
+    "ci": "Hipersensibilidade ao levonorgestrel ou aos excipientes. Gravidez não é contraindicação (não interrompe a gravidez); não recomendado se risco de gravidez ectópica (antecedentes de salpingite ou de gravidez ectópica).",
+    "prec": "Eficácia maior quanto mais cedo; menos eficaz que acetato de ulipristal ou DIU de cobre após 72 h. IMC >30 ou peso >70 kg: considerar dose dupla (off-label) ou alternativa.",
+    "intx": "Indutores enzimáticos: duplicar a dose (3 mg) ou preferir DIU de cobre.",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ eficácia (usar 3 mg ou DIU de cobre)",
+        3
+      ]
+    ],
+    "pos": "1,5 mg em dose única, o mais cedo possível (de preferência nas primeiras 12 h e no máximo 72 h após a relação desprotegida), em qualquer fase do ciclo. Se vómitos nas 3 h seguintes, repetir a toma. Se indutores enzimáticos nas últimas 4 semanas: preferir DIU de cobre ou dose dupla (3 mg).",
+    "ir": "Sem ajuste.",
+    "ih": "Precaução em IH grave.",
+    "ped": "Eficácia em adolescentes (<18 anos) comparável à de adultos; sem ajuste de dose; sem uso relevante em pré-púberes.",
+    "gr": "Não interrompe gravidez estabelecida.",
+    "tags": "contracetivo-hormonal, progestativo",
+    "fonte": "Ficha técnica Norlevo 1,5 mg comprimido (AEMPS/CIMA, Espanha, nreg 67770), de 09-09-2025, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/67770/FT_67770.html",
+    "al": "Passa para o leite materno; reduzir a exposição do lactente evitando amamentar pelo menos 8 h após a toma e desprezando o leite extraído nesse período.",
+    "vias": "PO",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "progesterona",
+    "dci": "Progesterona",
+    "grupo": 8,
+    "cod": "8.5.1.3",
+    "marcas": "Utrogestan; Crinone (gel vaginal)",
+    "apres": "cáps. 100, 200 mg (oral ou vaginal); gel vaginal 8%",
+    "ind": "Terapêutica hormonal da menopausa (proteção endometrial com estrogénio); suporte de fase lútea em procriação medicamente assistida; prevenção de parto pré-termo em grávidas com colo curto (vaginal).",
+    "ea": "Sonolência e tonturas (via oral), mastalgia, cefaleia, hemorragia irregular; TEV (com estrogénios).",
+    "ci": "Hipersensibilidade; alergia a amendoim ou soja (contém óleo de amendoim); hemorragia vaginal não diagnosticada. Via oral: alterações da função hepática; antecedentes de perturbações tromboembólicas. Cancro da mama, TEV ativo e porfíria: não constam do RCM consultado (confirmar).",
+    "prec": "Tomar ao deitar (sonolência, tonturas 1–3 h após a toma). Não é contracetivo nas doses indicadas. Gravidez: reservar ao 1.º trimestre e só por via vaginal (risco hepático no 2.º e 3.º trimestres).",
+    "intx": "Indutores enzimáticos reduzem níveis.",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ níveis",
+        2
+      ]
+    ],
+    "pos": "TH da menopausa (mulheres com útero, com estrogénio): 200 mg/dia durante as 2 últimas semanas de cada sequência mensal de estrogénio, seguida de pausa de 1 semana; alternativa 100 mg ao deitar durante todo o tratamento estrogénico (21–25 dias/mês).\nInsuficiência lútea (via oral): 200–300 mg/dia durante 10 dias por ciclo (do dia 17 ao 26).\nColo curto (vaginal): 200 mg/dia até à semana 34, com início no 2.º trimestre.\nFase lútea na FIV (vaginal): 400–600 mg/dia desde o dia da injeção de hCG até à 12.ª semana; ciclos espontâneos ou induzidos: 200–300 mg/dia a partir do dia 17, durante 10 dias; gel 90 mg/dia (RCM Crinone não consultado; confirmar).",
+    "ir": "Sem ajuste.",
+    "ih": "Contraindicada em IH grave.",
+    "ped": "Não aplicável.",
+    "gr": "A progesterona aumenta fisiologicamente na gravidez; a sua administração não induz efeitos adversos; usar na gravidez só no 1.º trimestre e por via vaginal.",
+    "tags": "progestativo",
+    "fonte": "Ficha técnica Progeffik 200 mg cápsulas blandas (AEMPS/CIMA, Espanha, nreg 64560), de 09-05-2019, consultada em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/64560/FT_64560.html",
+    "al": "Excretada no leite materno; administração não aconselhável durante a amamentação.",
+    "vias": "PO, vaginal",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  },
+  {
+    "id": "estradiol",
+    "dci": "Estradiol",
+    "grupo": 8,
+    "cod": "8.5.1.1",
+    "marcas": "Estrofem; Estreva (gel); Climara/Estraderm (transdérmico, confirmar); associações com progestagénios",
+    "apres": "comp. 1, 2 mg; gel 0,1%; sistemas transdérmicos 25–100 µg/24 h",
+    "ind": "Sintomas vasomotores da menopausa; prevenção da osteoporose pós-menopáusica (quando outras opções inadequadas); insuficiência ovárica prematura.",
+    "ea": "Mastalgia, hemorragia, náuseas, cefaleia, retenção hídrica; TEV (sobretudo via oral), AVC, cancro da mama (com progestativo, uso prolongado), cancro do endométrio (sem progestativo).",
+    "ci": "Cancro da mama atual, antecedentes ou suspeita; tumores malignos estrogénio-dependentes (ex.: endométrio); hemorragia vaginal não diagnosticada; hiperplasia endometrial não tratada; TEV atual ou prévio; trombofilias conhecidas; tromboembolismo arterial ativo ou recente (angina, EAM, AVC); doença hepática aguda ou antecedentes enquanto as provas hepáticas estiverem alteradas; porfíria; hipersensibilidade.",
+    "prec": "Em mulheres com útero associar sempre progestativo. Via transdérmica sem aumento do risco de TEV. Menor dose eficaz e reavaliação anual.",
+    "intx": "Indutores enzimáticos (↓); levotiroxina (↑ necessidades na via oral); lamotrigina.",
+    "int": [
+      [
+        "indutor-forte",
+        "↓ efeito",
+        2
+      ],
+      [
+        "levotiroxina",
+        "↑ necessidades de levotiroxina",
+        1
+      ],
+      [
+        "lamotrigina",
+        "↓ níveis de lamotrigina",
+        2
+      ]
+    ],
+    "pos": "Oral: iniciar com 1 mg/dia; se o controlo for insuficiente após 3 meses, 2 mg/dia; dose mínima eficaz pelo menor tempo possível. Transdérmico (Estradot): 25, 37,5, 50 ou 75 µg/24 h, aplicar 2×/semana (cada 3–4 dias); prevenção da osteoporose: iniciar com 50 µg/24 h (50 ou 75 µg). Gel 0,5–1,5 mg/dia (não consta das FT consultadas; confirmar).",
+    "ir": "Sem ajuste.",
+    "ih": "Contraindicado em doença hepática ativa.",
+    "ped": "Puberdade induzida: uso especializado.",
+    "gr": "Não indicado na gravidez: suspender imediatamente se grávida (a maioria dos estudos não indica teratogenicidade nem fetotoxicidade). Não indicado na amamentação.",
+    "tags": "estrogenio",
+    "fonte": "Ficha técnica Estradiol Meriestra 2 mg comprimidos (AEMPS/CIMA, Espanha, nreg 82115), de 26-10-2026; Ficha técnica Estradot parche transdérmico (AEMPS/CIMA, Espanha, nreg 66103), de 26-06-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
+    "rcm": "https://cima.aemps.es/cima/dochtml/ft/82115/FT_82115.html",
+    "al": "Não indicado durante a amamentação.",
+    "vias": "PO, transdérmica",
+    "validada": "2026-12-12",
+    "revisor": "RG"
+  }
 ]
