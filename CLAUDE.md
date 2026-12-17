@@ -27,6 +27,15 @@ Regras de sessão:
 - Ler só o necessário: no `index.html` usar `rg -n` e ler a janela à volta (`const PT` é uma linha enorme, `const B` tem uma ficha por linha); em `edicao/*.json` e `atc.json` localizar pelo `id`.
 - Depois de uma falha de testes, voltar a correr só os testes que falharam; não repetir uma bateria que passou sem alterações entretanto.
 - Lotes grandes num só PR em vez de muitos PRs pequenos: cada ronda de revisão custa créditos.
+- Pedidos agrupados: juntar várias tarefas numa só mensagem/sessão; cada tópico novo relê o contexto.
+- Tópicos curtos: para um assunto novo, abrir uma conversa nova em vez de continuar uma longa (cada resposta relê o histórico).
+- Capturas de ecrã, maquetes e verificações visuais só em decisões de design; no resto bastam os testes (Playwright/axe).
+
+Automação gratuita já ligada (D26):
+- `gemini-traducao.yml` (diário e manual): o Gemini traduz e resume as fichas `rascunho-cima` e abre PR marcado `traducao-automatica`; o Claude só revê onde o CodeRabbit ou o RG assinalarem dúvida.
+- `gemini-coderabbit.yml`: o Gemini CLI aplica as correções não clínicas pedidas pelo CodeRabbit; as clínicas ficam para o Claude/RG.
+- `cima-alteracoes.yml` (semanal): issue com as fichas cuja FT mudou na CIMA; `ema-novidades.yml` (mensal): novidades da EMA.
+- Nada clínico fica validado sem o RG.
 
 ## Objetivo do produto
 Prontuário clínico de medicamentos para prática clínica em Portugal:
