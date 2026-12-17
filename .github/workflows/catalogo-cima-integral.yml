@@ -18,9 +18,9 @@ jobs:
     timeout-minutes: 360
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Instalar dependência HTTP
@@ -41,7 +41,7 @@ jobs:
 
       - name: Guardar checkpoint mesmo se a extração falhar
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: checkpoint-posologias-cima-${{ github.run_id }}
           path: resultados/base-posologias-cima.jsonl.gz.checkpoint.jsonl
@@ -49,7 +49,7 @@ jobs:
           retention-days: 7
 
       - name: Publicar catálogo e base inicial de posologias
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: base-medicamentos-posologias-cima-${{ github.run_id }}
           path: |
