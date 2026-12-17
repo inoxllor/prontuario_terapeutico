@@ -79,7 +79,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
         </div>
         {pendentes.length > 0 && (
           <section className="mt-8" aria-labelledby="titulo-pend" data-testid="pendentes">
-            <h3 id="titulo-pend" className="font-semibold">DCI do Prontuário (11.ª ed.) ainda sem ficha <small className="text-mut">{pendentes.length}</small></h3>
+            <h3 id="titulo-pend" className="font-semibold">DCI da classificação farmacoterapêutica (Despacho 4742/2014) ainda sem ficha <small className="text-mut">{pendentes.length}</small></h3>
             <p className="text-sm text-mut mb-2">Toque numa DCI para abrir o formulário já preenchido com a DCI e o subgrupo. Preencher a partir do RCM em vigor.</p>
             <div className="flex flex-wrap gap-2">
               {pendentes.map((p) => (

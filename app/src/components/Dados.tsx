@@ -38,7 +38,7 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
       <button type="button" onClick={fazerImportacao} className="mt-2 min-h-11 rounded-lg bg-acc text-onacc px-5 font-medium">Importar</button>
       {msg && <p role="status" className="mt-2 text-sm" data-testid="msg-dados">{msg}</p>}
       </section><section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Sobre esta edição</h3>
-      <p className="text-sm">O Prontuário Terapêutico online do Infarmed foi descontinuado. Esta aplicação segue a sua organização (classificação do Despacho n.º 4742/2014) e não é uma publicação oficial. A referência para preencher e confirmar cada ficha é o RCM em vigor.</p>
+      <p className="text-sm">O Prontuário Terapêutico online do Infarmed foi descontinuado. Esta aplicação segue a classificação farmacoterapêutica (Despacho n.º 4742/2014) e não é uma publicação oficial. A referência para preencher e confirmar cada ficha é o RCM em vigor.</p>
       <p className="text-sm mt-2 flex flex-wrap gap-3">
         <a className="inline-flex items-center min-h-11 text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Infomed (RCM e folhetos) ↗</a>
         <a className="inline-flex items-center min-h-11 text-acc underline" href="https://extranet.infarmed.pt/fnm-fo/" target="_blank" rel="noopener noreferrer">Formulário Nacional de Medicamentos ↗</a>

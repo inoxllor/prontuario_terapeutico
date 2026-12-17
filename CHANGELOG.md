@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Textos do site (v1 e v2): as referências ao «Prontuário 11.ª edição»/«Prontuário 2013» passam a «Classificação farmacoterapêutica (Despacho 4742/2014)» (aprovado pelo RG a 17-12-2026). A estrutura de grupos/subgrupos não muda; a lista de DCI do PT 11 fica só como fonte interna da reconciliação, a par da CIMA e da EMA.
 - Reconciliação integral e automática (D29): workflow semanal `reconciliacao-integral.yml` (CIMA, associações, EMA, triagem) e relatório de cobertura por grupo `docs/cobertura/cobertura.md` (`scripts/cobertura.mjs`), com estado das fichas e campos por confirmar. Critério de DCI relevante em `docs/cobertura/excluidas.json`. Primeiro relatório: 845 de 1308 DCI com ficha (64,6 %).
 - Ficha nova da mefloquina (1.4.2) a partir do RCM português de Mephaquin Lactab 250 mg (Teva; aprovado em 21-09-2024), enviado pelo RG; não validada. ATC P01BC02 (OMS). Total 930.
 - 5 bots novos (D28): associações a partir dos componentes (38 fichas `rascunho-componentes`, mesma via), RCM em português da EMA (aliscireno, ganirrelix, degarrelix, `rascunho-ema`; o tradutor Gemini passa a resumir também estes), verificação semanal de ligações partidas, interações propostas pelo Gemini a partir da secção 4.5 e Dependabot. Total 929. Relatório em `docs/revisoes/2026-12-17-bots-associacoes-ema.md`.

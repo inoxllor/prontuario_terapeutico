@@ -225,7 +225,7 @@ test("v2: ficheiro de fichas em falta avisa lista incompleta", async ({ page }) 
   await expect(page.getByRole("status")).toContainText("lista de fármacos está incompleta");
 });
 
-test("v2: navegação por grupo e subgrupo, com DCI do Prontuário ainda sem ficha", async ({ page }) => {
+test("v2: navegação por grupo e subgrupo, com DCI da classificação ainda sem ficha", async ({ page }) => {
   await abrir(page);
   await page.locator('a[data-grupo="3"]').click();
   await expect(page.getByRole("heading", { level: 2 })).toContainText("3. Aparelho cardiovascular");
