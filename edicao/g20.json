@@ -72,5 +72,29 @@
   "vias": "inalatória",
   "validada": "2026-12-12",
   "revisor": "RG"
- }
+ },
+{
+  "id": "phleum-pratense",
+  "dci": "Phleum pratense",
+  "grupo": 20,
+  "cod": "20.9",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal (FT de referência: GRAZAX 75000 SQ-T LIOFILIZADO SUBLINGUAL).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-cima",
+  "vias": "SL",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/68398/FT_68398.html",
+  "fonte": "Ficha técnica GRAZAX 75000 SQ-T LIOFILIZADO SUBLINGUAL (AEMPS/CIMA, Espanha, nreg 68398), de 26-02-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+}
 ]
