@@ -193,7 +193,7 @@ def main() -> None:
         txt = txt[:k + 1] + "\n" + "\n".join(novos_atc) + txt[k + 1:]
         json.loads(txt)
         (RAIZ / "atc.json").write_text(txt, encoding="utf-8")
-    if a.secoes_saida:
+    if a.secoes_saida and secoes:  # nada novo: não criar ficheiro vazio
         s = RAIZ / a.secoes_saida
         s.parent.mkdir(parents=True, exist_ok=True)
         with gzip.open(s, "wt", encoding="utf-8") as fh:

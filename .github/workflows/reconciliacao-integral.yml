@@ -1,0 +1,92 @@
+name: Reconciliação integral e cobertura
+
+# Processo automático rumo a 100 % de cobertura das DCI do PT (D29). Corre todas as semanas
+# e à mão; cada passo só cria fichas-RASCUNHO (nada validado) e o resultado vem num PR:
+#  1. DCI do PT sem ficha (reconciliar.mjs)
+#  2. CIMA: pesquisa, escolha da FT e secções 4.x → fichas rascunho-cima
+#  3. associações cujos componentes já têm ficha com a mesma via → rascunho-componentes
+#  4. EMA: RCM em português dos medicamentos centralizados → rascunho-ema
+#  5. triagem do que falta (motivo de cada DCI) e relatório de cobertura por grupo
+# O Infomed não é consultado (robots.txt): o relatório assinala o que só ele resolve.
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: reconciliacao-integral
+  cancel-in-progress: false
+
+jobs:
+  reconciliar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          pip install -q -r requirements-bot.txt openpyxl
+      - name: 1–2. CIMA
+        run: |
+          HOJE=$(date +%d-%m-%Y); DIA=$(date +%Y-%m-%d)
+          node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
+          python3 -u scripts/enriquecer_cima.py --inventario /tmp/inv.json --secoes --saida /tmp/cima.json
+          python3 -u scripts/gerar_rascunhos_cima.py --entrada /tmp/cima.json --data "$HOJE" \
+            --secoes-saida "docs/revisoes/cima/$DIA-secoes-auto.json.gz" --relatorio /tmp/rascunhos.json --aplicar
+      - name: 3. Associações a partir dos componentes
+        run: |
+          node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
+          node scripts/montar_associacoes.mjs --inventario /tmp/inv.json --data "$(date +%d-%m-%Y)" --relatorio /tmp/assoc.json --aplicar
+      - name: 4. EMA (RCM em português)
+        run: |
+          curl -fsSL --retry 3 -A "prontuario-terapeutico-ci" -o /tmp/ema.xlsx "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+          node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
+          python3 -u scripts/ema/rcm_pt.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx --data "$(date +%d-%m-%Y)" \
+            --secoes-saida "docs/revisoes/ema/$(date +%Y-%m-%d)-secoes-ema.json.gz" --relatorio /tmp/ema.json --aplicar
+      - name: 5. Triagem e relatório de cobertura
+        run: |
+          node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
+          python3 -u scripts/triagem_sem_cima.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx \
+            --saida-md docs/cobertura/triagem.md --saida-json docs/cobertura/triagem.json
+          node scripts/cobertura.mjs --triagem docs/cobertura/triagem.json --md docs/cobertura/cobertura.md --json docs/cobertura/cobertura.json | tee /tmp/cobertura.json
+      - name: Total, versões e validação
+        run: |
+          node scripts/atualizar-total-fichas.mjs
+          VERSOES_AUTOR="bot reconciliacao-integral" node scripts/versoes.mjs --atualizar
+          npm run validar
+          npm test -- --run
+      - name: Abrir PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain edicao docs/cobertura)" ]; then echo "Nada novo."; exit 0; fi
+          RAMO="bot/reconciliacao-${{ github.run_id }}"
+          git config user.name "reconciliacao-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$RAMO"
+          git add edicao atc.json versoes.json tests/total-fichas.mjs docs/cobertura docs/revisoes/cima docs/revisoes/ema
+          git commit -m "data(cobertura): reconciliação integral $(date +%Y-%m-%d)"
+          git push origin "$RAMO"
+          python3 - > /tmp/corpo.md <<'PY'
+          import json
+          c = json.load(open('/tmp/cobertura.json'))
+          r = json.load(open('/tmp/rascunhos.json')); a = json.load(open('/tmp/assoc.json')); e = json.load(open('/tmp/ema.json'))
+          print(f"Reconciliação integral automática. **Cobertura {c['cobertura']}** ({c['cobertas']} de {c['relevantes']} DCI relevantes têm ficha). Cobertura não é validação: nada aqui fica validado.\n")
+          print(f"- Fichas novas: CIMA {len(r['novas'])}, associações por componentes {len(a['novas'])}, EMA {len(e['novas'])}.")
+          print(f"- Sem ficha: {c['semFicha']} ({c['aConfirmarInfomed']} só com o Infomed/RCM português).")
+          print("- Relatório por grupo e campos por confirmar: `docs/cobertura/cobertura.md`; motivos: `docs/cobertura/triagem.md`.")
+          print("\nNota: PRs abertos pelo GITHUB_TOKEN não disparam o `testes.yml`; a validação estrutural e os testes unitários correram neste workflow.")
+          PY
+          gh pr create --base main --head "$RAMO" --title "Reconciliação integral e cobertura ($(date +%Y-%m-%d))" --body-file /tmp/corpo.md
