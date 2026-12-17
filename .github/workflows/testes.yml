@@ -19,8 +19,11 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Verificar sintaxe do gerador
-        run: node --check scripts/enriquecer-monografia.mjs
+      - name: Verificar sintaxe dos adaptadores de fontes
+        run: |
+          node --check scripts/enriquecer-monografia.mjs
+          node --check scripts/fontes-regulatorias.mjs
+          node --check scripts/consultar-fontes-publicas-catalogo.mjs
       - name: Smoke test do gerador e dos nomes alternativos
         run: |
           node scripts/enriquecer-monografia.mjs --dci "Amoxicilina" --nome-internacional "Amoxicillin" --sinonimo-api "Amoxycillin" --atc "J01CA04" --grupo 1 --out "$RUNNER_TEMP/amoxicilina.rascunho.json"
@@ -39,6 +42,8 @@ jobs:
             assert.equal(fontes.safety.clinicalTextAutoImported, false);
             assert.ok(Array.isArray(fontes.rxnav.attempts));
             assert.ok(Array.isArray(fontes.openfda.attempts));
+            assert.ok(Array.isArray(fontes.ema.attempts));
+            assert.ok(Array.isArray(fontes.infarmed.attempts));
             console.log("Smoke test estrutural concluído; resultados externos registados no sidecar.");
           '
       - name: Validar estrutura das fichas

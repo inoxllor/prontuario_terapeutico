@@ -1,0 +1,66 @@
+name: Enriquecer monografia (fontes API)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dci:
+        description: DCI portuguesa
+        required: true
+        type: string
+      atc:
+        description: Código ATC a investigar
+        required: true
+        type: string
+      grupo:
+        description: Grupo farmacoterapêutico português (1-22)
+        required: true
+        type: number
+      nome_internacional:
+        description: Nome internacional (opcional)
+        required: false
+        type: string
+      sinonimos:
+        description: Sinónimos adicionais separados por ponto e vírgula
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  enriquecer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Consultar fontes e criar rascunho
+        env:
+          EMA_PMS_CLIENT_ID: ${{ secrets.EMA_PMS_CLIENT_ID }}
+          EMA_PMS_CLIENT_SECRET: ${{ secrets.EMA_PMS_CLIENT_SECRET }}
+          EMA_PMS_TOKEN_URL: ${{ secrets.EMA_PMS_TOKEN_URL }}
+          EMA_PMS_SCOPE: ${{ secrets.EMA_PMS_SCOPE }}
+          OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
+          INFARMED_API_URL_TEMPLATE: ${{ secrets.INFARMED_API_URL_TEMPLATE }}
+          INFARMED_API_TOKEN: ${{ secrets.INFARMED_API_TOKEN }}
+          INPUT_DCI: ${{ inputs.dci }}
+          INPUT_ATC: ${{ inputs.atc }}
+          INPUT_GRUPO: ${{ inputs.grupo }}
+          INPUT_NOME_INTERNACIONAL: ${{ inputs.nome_internacional }}
+          INPUT_SINONIMOS: ${{ inputs.sinonimos }}
+        run: |
+          args=(--dci "$INPUT_DCI" --atc "$INPUT_ATC" --grupo "$INPUT_GRUPO" --out "resultados/fontes/monografia.rascunho.json")
+          if [ -n "$INPUT_NOME_INTERNACIONAL" ]; then args+=(--nome-internacional "$INPUT_NOME_INTERNACIONAL"); fi
+          IFS=';' read -ra SYN <<< "$INPUT_SINONIMOS"
+          for synonym in "${SYN[@]}"; do
+            if [ -n "$synonym" ]; then args+=(--sinonimo-api "$synonym"); fi
+          done
+          node scripts/enriquecer-monografia.mjs "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rascunho-fontes-${{ github.run_id }}
+          path: resultados/fontes/
+          if-no-files-found: error
+          retention-days: 30

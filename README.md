@@ -45,6 +45,10 @@ A edição base foi redigida a partir de informação clínica geral e deve ser 
 
 Desde dezembro de 2026 é a versão principal (a anterior está em `/v1/`). Tem as funcionalidades da versão atual e ainda pesquisa tolerante a erros com sugestões, filtro por via, favoritos, histórico e monografias com separadores. Código em `app/` (React + TypeScript + Vite + Tailwind): `npm run dev` abre-a em http://localhost:5173/; `npm run build` compila-a para `v2/`. A publicação é automática a cada alteração no `main` (GitHub Actions), só se os testes passarem.
 
+## Integração de fontes regulamentares
+
+A consulta multi-fonte para apoiar a reconciliação de medicamentos está documentada em [docs/INTEGRACAO-APIS-MEDICAMENTOS.md](docs/INTEGRACAO-APIS-MEDICAMENTOS.md). Inclui CIMA, EMA PMS, RxNav/RxNorm, openFDA e um adaptador Infomed condicionado à disponibilização de endpoint oficial autorizado. As consultas geram rascunhos e proveniência; não validam nem publicam posologias automaticamente.
+
 ## Desenvolvimento
 
 A página continua a não precisar de compilação. O Node serve apenas para validar os dados e correr os testes:
