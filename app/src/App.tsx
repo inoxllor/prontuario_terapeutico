@@ -11,6 +11,7 @@ import type { FichaApp } from "./types/medicamento";
 import { EstadoDados } from "./components/EstadoDados";
 import { BarraPesquisa } from "./components/BarraPesquisa";
 import { Consultar } from "./components/Consultar";
+import { PainelLista } from "./components/PainelLista";
 import { Monografia } from "./components/Monografia";
 import { VerificadorInteracoes } from "./components/VerificadorInteracoes";
 import { Indices } from "./components/Indices";
@@ -118,10 +119,11 @@ export function App() {
       </header>
       <AvisoClinico fichas={fichas} />
       {carga && <div className={`max-w-6xl mx-auto ${p !== "consultar" && carga.estado === "rede" ? "sr-only" : ""}`}><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
-      <main id="conteudo" className="max-w-6xl mx-auto px-4 py-6 pb-24 md:pb-6">
+      <main id="conteudo" className={`${p === "ficha" && ficha ? "max-w-[1400px] lg:grid lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-6 lg:items-start" : "max-w-6xl"} mx-auto px-4 py-6 pb-24 md:pb-6`}>
         {erro && <p role="alert" className="rounded-lg bg-aviso p-3">Não foi possível carregar os dados: {erro}</p>}
         {!carga && !erro && <p className="text-mut">A carregar as fichas…</p>}
         {carga && p === "consultar" && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
+        {carga && p === "ficha" && ficha && <PainelLista atual={ficha} todas={fichas} resultados={resultado.fichas} consulta={consulta} via={via} classificacao={carga.classificacao} codigo={codigo} />}
         {carga && p === "ficha" && (ficha
           ? <Monografia key={ficha.id} ficha={ficha} classificacao={carga.classificacao} atc={ficha.origem === "novo" ? null : carga.atc} codigo={codigo(ficha)} favorito={favoritos.includes(ficha.id)}
               alternarFavorito={() => setFavoritos((f) => alternarFavorito(f, ficha.id))}

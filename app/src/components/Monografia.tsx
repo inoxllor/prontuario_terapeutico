@@ -182,8 +182,8 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
             <li key={id}><a href={id === "posologia" ? "#sec-posologia" : `#sec-${id}`} aria-current={secaoAtiva === id ? "location" : undefined}
               onClick={() => { escolhidaAte.current = Date.now() + 1000; setSecaoAtiva(id); }}
               className={secaoAtiva === id
-                ? "inline-flex min-h-10 items-center rounded-full border border-transparent px-3 no-underline focus-visible:outline-2 bg-acc text-onacc font-semibold"
-                : "inline-flex min-h-10 items-center rounded-full border border-line bg-soft px-3 text-ink no-underline hover:border-acc hover:text-acc focus-visible:outline-2"}>{label}</a></li>
+                ? "inline-flex min-h-11 items-center px-3 no-underline focus-visible:outline-2 border-b-2 border-acc text-acc font-semibold"
+                : "inline-flex min-h-11 items-center px-3 no-underline focus-visible:outline-2 border-b-2 border-transparent text-mut font-semibold hover:text-ink hover:border-line"}>{label}</a></li>
           ))}
         </ul>
       </nav>

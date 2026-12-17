@@ -467,3 +467,16 @@ test("v2: barra de secções da ficha desloca até à secção sem sair da ficha
   await expect(page.getByTestId("posologia-completa")).toBeInViewport();
   expect(erros).toEqual([]);
 });
+
+test("v2: no PC, a ficha abre ao lado da lista (proposta B); no telemóvel a lista não aparece", async ({ page, isMobile }) => {
+  const erros = await abrir(page, { rota: "#/ficha/amoxicilina" });
+  const painel = page.getByTestId("painel-lista");
+  if (isMobile) { await expect(painel).toBeHidden(); expect(erros).toEqual([]); return; }
+  await expect(painel).toBeVisible();
+  await expect(painel.locator('[aria-current="page"]')).toContainText("Amoxicilina");
+  await painel.getByRole("link", { name: /^Ampicilina/ }).click();
+  await expect(page).toHaveURL(/#\/ficha\/ampicilina$/);
+  await expect(page.getByRole("heading", { name: "Ampicilina", level: 2, exact: true })).toBeVisible();
+  await expect(painel.locator('[aria-current="page"]')).toContainText("Ampicilina");
+  expect(erros).toEqual([]);
+});
