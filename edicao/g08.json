@@ -211,25 +211,19 @@
   "cod": "8.3",
   "marcas": "Propycil (importação; confirmar)",
   "apres": "comp. 50 mg",
-  "ind": "Hipertiroidismo no 1.º trimestre da gravidez ou em pré-conceção; crise tirotóxica; intolerância ao tiamazol.",
+  "ind": "Hipertiroidismo em adultos e em crianças/adolescentes dos 6 aos 18 anos, conforme FT HPRA de propiltiouracilo 50 mg. A utilização na gravidez exige avaliação individual benefício/risco; esta FT não estabelece indicação autónoma para pré-conceção ou crise tirotóxica.",
   "ea": "Hepatotoxicidade grave (insuficiência hepática fulminante); agranulocitose; exantema; vasculite ANCA.",
-  "ci": "Insuficiência hepática; agranulocitose prévia.",
-  "prec": "Provas hepáticas e hemograma. Substituir por tiamazol após o 1.º trimestre.",
-  "intx": "Varfarina.",
-  "int": [
-   [
-    "varfarina",
-    "variação do INR",
-    1
-   ]
-  ],
-  "pos": "Inicial: 100–150 mg cada 8 h (crise tirotóxica: 200–250 mg cada 4–6 h); manutenção 50–150 mg/dia.",
-  "ir": "ClCr 10–50: 75% da dose; <10: 50%.",
-  "ih": "Evitar.",
-  "ped": "Evitar (hepatotoxicidade).",
-  "gr": "Preferido no 1.º trimestre.",
+  "ci": "Hipersensibilidade ao propiltiouracilo ou a qualquer excipiente.",
+  "prec": "Monitorizar regularmente função tiroideia. Avisar para procurar assistência imediata em caso de odinofagia, febre, úlceras orais, equimoses ou sinais de infeção; realizar hemograma e interromper se neutropenia. Avaliar função hepática e renal antes do início; suspender se alterações significativas das enzimas hepáticas. Monitorizar TP, sobretudo antes de cirurgia.",
+  "intx": "Alterações do estado tiroideu podem modificar necessidades de teofilina, digoxina e bloqueadores beta; reduzir doses destes fármacos quando a função tiroideia normalizar. O pré-tratamento pode reduzir a eficácia do iodo radioativo.",
+  "int": [["teofilina","necessidade de redução da dose quando a função tiroideia normaliza",1],["digoxina","necessidade de redução da dose quando a função tiroideia normaliza",1],["bloqueador-beta","necessidade de redução da dose quando a função tiroideia normaliza",1]],
+  "pos": "Adultos (incluindo idosos): inicialmente 300–600 mg/dia, numa toma diária ou em doses divididas, até atingir eutiroidismo. Após controlo (habitualmente 1–2 meses), reduzir para 50–150 mg/dia e manter durante 1–2 anos.\nCrianças 6–10 anos: dose inicial 50–150 mg/dia, numa toma ou em doses divididas; manutenção ajustada à resposta.\nCrianças >10 anos e adolescentes: dose inicial 150–300 mg/dia, numa toma ou em doses divididas; manutenção ajustada à resposta.\n<6 anos: segurança não estabelecida. A FT não fornece pauta de crise tirotóxica nem pauta específica de preparação cirúrgica/profilaxia por iodo.",
+  "ir": "GFR 10–50 ml/min: 75% da dose; GFR <10 ml/min: 50% da dose. Avaliar função renal antes do início e ajustar segundo GFR.",
+  "ih": "Considerar redução da dose na insuficiência hepática. Avaliar função hepática antes do início; interromper se surgirem alterações significativas das enzimas hepáticas.",
+  "ped": "6–10 anos: 50–150 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. >10 anos e adolescentes: 150–300 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. <6 anos: segurança não estabelecida.",
+  "gr": "Gravidez: avaliação individual benefício/risco; utilizar a menor dose eficaz, sem hormonas tiroideias adicionais, com vigilância materna, fetal e neonatal. Monitorizar função tiroideia a cada 4–6 semanas. A FT refere risco fetal e atravessamento placentário.",
   "tags": "antitiroideu",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
+  "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente.",
   "vias": "PO"
  },
  {
