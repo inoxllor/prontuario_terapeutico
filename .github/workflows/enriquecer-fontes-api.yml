@@ -45,10 +45,15 @@ jobs:
           OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
           INFARMED_API_URL_TEMPLATE: ${{ secrets.INFARMED_API_URL_TEMPLATE }}
           INFARMED_API_TOKEN: ${{ secrets.INFARMED_API_TOKEN }}
+          INPUT_DCI: ${{ inputs.dci }}
+          INPUT_ATC: ${{ inputs.atc }}
+          INPUT_GRUPO: ${{ inputs.grupo }}
+          INPUT_NOME_INTERNACIONAL: ${{ inputs.nome_internacional }}
+          INPUT_SINONIMOS: ${{ inputs.sinonimos }}
         run: |
-          args=(--dci "${{ inputs.dci }}" --atc "${{ inputs.atc }}" --grupo "${{ inputs.grupo }}" --out "resultados/fontes/${{ inputs.dci }}.rascunho.json")
-          if [ -n "${{ inputs.nome_internacional }}" ]; then args+=(--nome-internacional "${{ inputs.nome_internacional }}"); fi
-          IFS=';' read -ra SYN <<< "${{ inputs.sinonimos }}"
+          args=(--dci "$INPUT_DCI" --atc "$INPUT_ATC" --grupo "$INPUT_GRUPO" --out "resultados/fontes/monografia.rascunho.json")
+          if [ -n "$INPUT_NOME_INTERNACIONAL" ]; then args+=(--nome-internacional "$INPUT_NOME_INTERNACIONAL"); fi
+          IFS=';' read -ra SYN <<< "$INPUT_SINONIMOS"
           for synonym in "${SYN[@]}"; do
             if [ -n "$synonym" ]; then args+=(--sinonimo-api "$synonym"); fi
           done
