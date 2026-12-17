@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: gemini-interacoes
@@ -75,3 +76,4 @@ jobs:
           print("\nNota: PRs abertos pelo GITHUB_TOKEN não disparam o `testes.yml`; a validação estrutural e os testes unitários correram neste workflow.")
           PY
           gh pr create --base main --head "$RAMO" --title "Interações propostas pelo Gemini (secção 4.5)" --body-file /tmp/corpo.md
+          gh workflow run testes.yml --ref "$RAMO"
