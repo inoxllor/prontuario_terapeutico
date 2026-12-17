@@ -40,9 +40,9 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
       </section><section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Sobre esta edição</h3>
       <p className="text-sm">O Prontuário Terapêutico online do Infarmed foi descontinuado. Esta aplicação segue a sua organização (classificação do Despacho n.º 4742/2014) e não é uma publicação oficial. A referência para preencher e confirmar cada ficha é o RCM em vigor.</p>
       <p className="text-sm mt-2 flex flex-wrap gap-3">
-        <a className="text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Infomed (RCM e folhetos) ↗</a>
-        <a className="text-acc underline" href="https://extranet.infarmed.pt/fnm-fo/" target="_blank" rel="noopener noreferrer">Formulário Nacional de Medicamentos ↗</a>
-        <a className="text-acc underline" href="https://www.infarmed.pt/web/infarmed/gestao-da-disponibilidade-do-medicamento" target="_blank" rel="noopener noreferrer">Disponibilidade do medicamento ↗</a>
+        <a className="inline-flex items-center min-h-11 text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Infomed (RCM e folhetos) ↗</a>
+        <a className="inline-flex items-center min-h-11 text-acc underline" href="https://extranet.infarmed.pt/fnm-fo/" target="_blank" rel="noopener noreferrer">Formulário Nacional de Medicamentos ↗</a>
+        <a className="inline-flex items-center min-h-11 text-acc underline" href="https://www.infarmed.pt/web/infarmed/gestao-da-disponibilidade-do-medicamento" target="_blank" rel="noopener noreferrer">Disponibilidade do medicamento ↗</a>
       </p>
     </section></section>
   );

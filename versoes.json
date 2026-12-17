@@ -1,0 +1,4883 @@
+{
+ "descricao": "Versão por ficha publicada (número, data AAAA-MM-DD, autor, hash do conteúdo). Gerado por scripts/versoes.mjs; não editar à mão.",
+ "fichas": {
+  "2c-b-nbome": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "30c64bc696c0f132"
+  },
+  "5-meo-dmt": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b33112d02251552b"
+  },
+  "abacavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6276968501e975c6"
+  },
+  "abacavir-lamivudina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "26608883ad8ee2c8"
+  },
+  "abacavir-lamivudina-zidovudina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0d521779da01c150"
+  },
+  "acamprosato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bd5637b350253e9d"
+  },
+  "aceclofenac": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "571a2a42a284f313"
+  },
+  "acenocumarol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "28b9be3fa7b0267f"
+  },
+  "acetato-de-calcio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c759d5443fa69b64"
+  },
+  "acetazolamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c3bdd531fd133efe"
+  },
+  "acetilcisteina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "02726dc3b6d3e7db"
+  },
+  "acetilcisteina-g16": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fbab2c1c0f410506"
+  },
+  "acetilsalicilato-de-lisina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "df4e89bc09b3f394"
+  },
+  "acetilsalicilato-de-lisina-g4": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "14c166285af3e0fe"
+  },
+  "aciclovir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "163c5452f42ee8ed"
+  },
+  "aciclovir-oftalmico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "68d8496456d501fc"
+  },
+  "acido-acetilsalicilico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4a6375cf098faea6"
+  },
+  "acido-alendronico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "93ea2f25dd37874c"
+  },
+  "acido-bempedoico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6633820959061607"
+  },
+  "acido-folico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a43f05c028331972"
+  },
+  "acido-folico-cianocobalamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c783c03f9751127c"
+  },
+  "acido-fusidico-topico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "77a23f7ed0e68336"
+  },
+  "acido-ibandronico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "55f1080f6e2ad083"
+  },
+  "acido-tranexamico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6881e511e91ff334"
+  },
+  "acido-ursodesoxicolico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1a7f0b479886b199"
+  },
+  "acido-valproico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4c689dada350cbed"
+  },
+  "acido-zoledronico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "541f04e9a03691c3"
+  },
+  "adalimumab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "03472e7c82b67a7a"
+  },
+  "adapaleno-peroxido-benzoilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "41fac93468d5202b"
+  },
+  "adefovir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "26335011c6746338"
+  },
+  "adenosina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "dc792893c3b8b27d"
+  },
+  "adrenalina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5c268cb878419db1"
+  },
+  "agomelatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bc7044876d324762"
+  },
+  "albendazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c8b59d3784025bfb"
+  },
+  "albumina-humana": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "623f1185f2c42583"
+  },
+  "alfacalcidol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f00d280539f70cc1"
+  },
+  "alfacalcidol-g11": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0ef710c2af6b57bd"
+  },
+  "alfuzosina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1082194cadfcc073"
+  },
+  "alginato-bicarbonato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "036537b7e680dd89"
+  },
+  "alirocumab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "496dcbdf9c4db262"
+  },
+  "alopurinol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "494d5a27b59e7caa"
+  },
+  "alprazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9b3aa9e69b3cc771"
+  },
+  "alteplase": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "08e7e0301648ba90"
+  },
+  "altizida-espironolactona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b35ed5d8d4e4abc3"
+  },
+  "amantadina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c6e7c184c5f4823d"
+  },
+  "ambroxol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "713a470a621be8e0"
+  },
+  "amicacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5fdf05870cd44445"
+  },
+  "aminofilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c8fdf25e3af94f32"
+  },
+  "amiodarona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "18aa1bf4ec06305d"
+  },
+  "amissulprida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5bbb88b2eb731d38"
+  },
+  "amitriptilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f4ee2af4a69bb0ee"
+  },
+  "amlodipina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "238cd7fef889d142"
+  },
+  "amoxicilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6803c7d2efdb2377"
+  },
+  "amoxicilina-clavulanico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d1d17ac94e474c5c"
+  },
+  "ampicilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3abad45c4a305c3b"
+  },
+  "anastrozol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d978c655343243f1"
+  },
+  "antazolina-nafazolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d31128ff4749e483"
+  },
+  "anticorpos-antidigoxina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a647de1e6343ef4a"
+  },
+  "apixabano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0454426dfc34ee97"
+  },
+  "apraclonidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7ef2d6ce4e60fa79"
+  },
+  "aprepitant": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f02be92cacb33eed"
+  },
+  "aripiprazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b37896e995d248c5"
+  },
+  "artemeter-lumefantrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "68814b30b2edd52b"
+  },
+  "atazanavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c5f1c17ea2ab0c1e"
+  },
+  "atenolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cd976f449cf57f26"
+  },
+  "atomoxetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "403b75c05a2ed24d"
+  },
+  "atorvastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "30bc2b550f463a22"
+  },
+  "atovaquona-proguanil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5a4a9d4acf9ec082"
+  },
+  "atropina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "376fe98d4c574b0c"
+  },
+  "atropina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f498e93993baa0c2"
+  },
+  "ayahuasca-dmt": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "58c9b2c3309980d3"
+  },
+  "azatioprina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e31f533bbaa40a5b"
+  },
+  "azelastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "99a6039d17519cb1"
+  },
+  "azelastina-nasal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8aad696124ff3abc"
+  },
+  "azitromicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d8a2414fe3d8d252"
+  },
+  "azitromicina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7f07ffc6bbdb37ec"
+  },
+  "aztreonam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ffaaaecd4a8bdc15"
+  },
+  "azul-de-metileno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "51ca47f114eed15f"
+  },
+  "baclofeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3c47afaf70305b88"
+  },
+  "beclometasona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3f33724e6bae5a36"
+  },
+  "beclometasona-formoterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2d8201266da4558d"
+  },
+  "beclometasona-g14": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ba439e0370c9c3a5"
+  },
+  "beclometasona-inalada": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "17d1a4fc605fc4cc"
+  },
+  "benazepril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2c5e01d6eacb9b0e"
+  },
+  "benazepril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "403c1dc4dd558d04"
+  },
+  "benzilpenicilina-benzatinica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d67e550109fc9e8e"
+  },
+  "benzocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "12d4bef9cef4502c"
+  },
+  "betaistina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "41269abf7c007caf"
+  },
+  "betametasona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "852cdc38a2bcd329"
+  },
+  "betametasona-topica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4da25fb5040e0e02"
+  },
+  "betaxolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c1b23286ab3da7ec"
+  },
+  "bezafibrato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "825e700e880996c3"
+  },
+  "bicalutamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ea7e0846277183e9"
+  },
+  "bicarbonato-de-sodio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "63ff5c0f8a64f5ef"
+  },
+  "bilastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "349ded6055e7e309"
+  },
+  "bimatoprost": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "019af85896599a58"
+  },
+  "bimatoprost-timolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "63c1eab2a4c70356"
+  },
+  "biperideno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "60eff3b1e55e9a6e"
+  },
+  "bisacodilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "80388e5df62fc237"
+  },
+  "bisoprolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "57d888fbbb962fd0"
+  },
+  "bisoprolol-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e3ed49c6fe7b8767"
+  },
+  "brimonidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "632c3365c50bc6b9"
+  },
+  "brimonidina-timolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "57bf0292c839b522"
+  },
+  "brinzolamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "87d831eddf1635c0"
+  },
+  "brivudina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "69a7295ef562c8d3"
+  },
+  "brometo-de-ipratropio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "04e8d969e3c0798f"
+  },
+  "brometo-de-otilonio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4d450e9ad73d1ac7"
+  },
+  "brometo-de-tiotropio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "33afde9801ea360c"
+  },
+  "bromocriptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f5b57a5ab9b71000"
+  },
+  "bromocriptina-g8": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b2f6cd9498a9560d"
+  },
+  "brotizolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9a42ce4c73b99a99"
+  },
+  "budesonida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1a7f78aaaced5f21"
+  },
+  "budesonida-formoterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d844307de78e4c99"
+  },
+  "budesonida-g14": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1232ace2b40b0ac7"
+  },
+  "budesonida-inalada": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1f23914dd891f790"
+  },
+  "budesonida-oral": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c3e62b008cffdc83"
+  },
+  "buprenorfina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5eb6c200d05117d5"
+  },
+  "buprenorfina-naloxona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "56db596f554184c0"
+  },
+  "bupropiom": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "47c812adc5efc782"
+  },
+  "bussulfano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2a4e62cb7408014d"
+  },
+  "butilescopolamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2125b4ff5b06440f"
+  },
+  "butilescopolamina-paracetamol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "58aeb41f035df90a"
+  },
+  "cabergolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "098c4357f28c2e22"
+  },
+  "calcifediol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f0b5b40cb39f7191"
+  },
+  "calcifediol-g11": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "800ee4fea43bb1f4"
+  },
+  "calcipotriol-betametasona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "eca689de9772d81f"
+  },
+  "calcitonina-de-salmao": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "21d328e1e7196403"
+  },
+  "calcitriol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "feccd60a29aae3cb"
+  },
+  "calcitriol-g11": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bd5a2fa7a470621d"
+  },
+  "candesartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "365ede6bcbb42a74"
+  },
+  "candesartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6815e1656461e189"
+  },
+  "capecitabina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e2c8dc89588497cb"
+  },
+  "captopril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bebe61db24ae536e"
+  },
+  "captopril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2cc70b826c28c26e"
+  },
+  "carbamazepina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3e4398359117d34c"
+  },
+  "carbimazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ed9ea65ab1ab4878"
+  },
+  "carbocisteina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "380a7be87a94053a"
+  },
+  "carbomero": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ffc58f0f4d00fa40"
+  },
+  "carbonato-de-calcio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0928a2a3c3036279"
+  },
+  "carboximaltose-ferrica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3470f17346e8c2d2"
+  },
+  "carmelose": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d9cbee00897f6ccd"
+  },
+  "carteolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "93b2645998f30f01"
+  },
+  "carvao-ativado": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3fc391732cebb4bf"
+  },
+  "carvedilol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "62963785519f4fe3"
+  },
+  "cefaclor": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d49d54651306be80"
+  },
+  "cefadroxil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "87f1d5bd2532e152"
+  },
+  "cefditoreno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cfeb694d067442e1"
+  },
+  "cefepima": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "57821ce942a6153c"
+  },
+  "cefixima": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "15c33114c6267f5c"
+  },
+  "cefotaxima": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3e992fe924c26089"
+  },
+  "cefoxitina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ddda76eef5549866"
+  },
+  "ceftazidima": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7c3e5c4ed334ebca"
+  },
+  "ceftriaxona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1d9cf9f3ff89d7e0"
+  },
+  "cefuroxima": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9719adf812ec52c6"
+  },
+  "celecoxib": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7e3d2f4e32497583"
+  },
+  "cetamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3c78545b93fe81b8"
+  },
+  "cetirizina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4dc1a2b503f5bd14"
+  },
+  "cetoconazol-topico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fcff23a437a3e38e"
+  },
+  "cetoprofeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "277ca53785f7500b"
+  },
+  "cetotifeno-oftalmico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "762415390f5c6c1d"
+  },
+  "cianocobalamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5fb82f0b762d778d"
+  },
+  "cianocobalamina-piridoxina-tiamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1b46b8ce2a06ab83"
+  },
+  "ciclobenzaprina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e8b7bfe8b2d5c79f"
+  },
+  "ciclofosfamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "45f974eea647d74c"
+  },
+  "ciclopentolato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "11fb2c73e7b4e899"
+  },
+  "ciclosporina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "af7c86940c5e6a2e"
+  },
+  "ciclossilicato-de-zirconio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0f6c76a8602c2b8a"
+  },
+  "cilazapril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4862c9bbb1b49fe7"
+  },
+  "cilazapril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3e5eaf7d50e3a73f"
+  },
+  "cinarizina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4eb43639a304fa6e"
+  },
+  "cinarizina-g10": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ed886f52e6f87635"
+  },
+  "ciprofloxacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d80c70be2e34516d"
+  },
+  "ciprofloxacina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e27109cd9d19ad43"
+  },
+  "ciproterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "04660f284363de02"
+  },
+  "ciproterona-etinilestradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2564970ead6e446c"
+  },
+  "citalopram": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "efe69c2e69add7f2"
+  },
+  "citicolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c7f3936f3a2c8c3f"
+  },
+  "citrato-de-potassio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a6bab5cfe10c533a"
+  },
+  "citrulina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a8a969cc69983b8f"
+  },
+  "claritromicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "86e0ca084dbf4ccd"
+  },
+  "cleboprida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "82c42efd09c28e4e"
+  },
+  "clemastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e5fc56fba09ec534"
+  },
+  "clindamicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6c25815b44d53c07"
+  },
+  "clindamicina-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "aa0f1d6a5be15125"
+  },
+  "clobazam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2fe47d2423234170"
+  },
+  "clobetasol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3725822be4b0540d"
+  },
+  "clomifeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f7a0888f58d56c25"
+  },
+  "clomipramina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fa7419d7880df330"
+  },
+  "clonazepam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7c192d2f9b168124"
+  },
+  "clonidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9d1f468b8a860d5b"
+  },
+  "clopidogrel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4868121dde810c5e"
+  },
+  "cloranfenicol-oftalmico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "839ec490fa78eecb"
+  },
+  "clorazepato-dipotassico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "798780179dad1732"
+  },
+  "cloreto-de-potassio-iv": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a191932b5d5e7584"
+  },
+  "cloreto-de-potassio-oral": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "be595a56cc25a5d8"
+  },
+  "cloreto-de-sodio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "db746e0a5a18e4e3"
+  },
+  "clorohexidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e223541bb84dec2d"
+  },
+  "cloropromazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e970a4987572cc8b"
+  },
+  "cloroquina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8b472d564e85cd68"
+  },
+  "clorotalidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b2b3f662b257fcd7"
+  },
+  "clotrimazol-topico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f66be2a0a2380cf9"
+  },
+  "clotrimazol-vaginal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "515879f1fbcd4dba"
+  },
+  "clozapina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d4c0c5b12f779383"
+  },
+  "codeina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6647699976b152ca"
+  },
+  "colchicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6f90caf6c4fc3c91"
+  },
+  "colecalciferol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "75d6dbd412bcc8fb"
+  },
+  "colecalciferol-g11": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a61452fb0032731f"
+  },
+  "colestiramina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2e9b3afa23dca5ee"
+  },
+  "colistimetato-de-sodio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "759d3b9875729d8a"
+  },
+  "complexo-protrombinico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "61687b5db669aba2"
+  },
+  "cotrimoxazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8176d09a40e9a608"
+  },
+  "dabigatrano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1f797195b163cee4"
+  },
+  "dalteparina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "50e554ff6e5c185c"
+  },
+  "danazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "275752b9f21b22b8"
+  },
+  "dantroleno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "29d8f5098f3b813d"
+  },
+  "dapagliflozina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0e2a5acbf73af713"
+  },
+  "dapoxetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2b25abf8af530439"
+  },
+  "dapsona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d4b5439d4ec7c208"
+  },
+  "daptomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6b383a500dc30f28"
+  },
+  "darbepoetina-alfa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d03b9290ba43c052"
+  },
+  "deanol-heptaminol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f2dd788076e6e9d2"
+  },
+  "denosumab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "147137ff40af50ec"
+  },
+  "desferroxamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f3f3b785efde249e"
+  },
+  "desloratadina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f075c8913f16f024"
+  },
+  "desmopressina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "aba6dfe172ea14ae"
+  },
+  "desogestrel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f650e5c14da7e3b9"
+  },
+  "desogestrel-etinilestradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "621b36041e7bfa11"
+  },
+  "dexametasona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e0406fd1db5beada"
+  },
+  "dexametasona-gentamicina-tetrizolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fdeb524460dad75a"
+  },
+  "dexametasona-oftalmica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9ae78296a5c74a56"
+  },
+  "dexametasona-tobramicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6dacf8c4c24438a5"
+  },
+  "dexcetoprofeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8c871732574c2eb9"
+  },
+  "dexibuprofeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "89863d6bff8f405c"
+  },
+  "dextrometorfano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0f7516328e24f37b"
+  },
+  "diacereina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "89b89107664c68ad"
+  },
+  "diazepam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7c271acd92ef481a"
+  },
+  "diclofenac": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ef275fd1387547e3"
+  },
+  "didrogesterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "db4c23e1679d1bd2"
+  },
+  "didrogesterona-estradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a428105ff2f29ad5"
+  },
+  "dienogest-etinilestradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d91c441015fceede"
+  },
+  "digoxina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8f5b32b8ec8f2b1c"
+  },
+  "diltiazem": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "85a4826879123093"
+  },
+  "dimenidrinato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4fead023dab95665"
+  },
+  "dinitrato-de-isossorbida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0e0927b110e16f06"
+  },
+  "diosmina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "12820fa7a8b7c3b9"
+  },
+  "dipiridamol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cf0fff822b5f9c27"
+  },
+  "dissulfiram": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d8629b191fb6460d"
+  },
+  "dobutamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ed51816332c96ca1"
+  },
+  "domperidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8a1e374dd69e7951"
+  },
+  "donepezilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c0a37b29286f33db"
+  },
+  "dorzolamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c8e7184723023f38"
+  },
+  "doxazosina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b6f74425971837ba"
+  },
+  "doxazosina-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ad1a679bbd6ec73f"
+  },
+  "doxiciclina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "179786b7196227ec"
+  },
+  "doxilamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e7e505867aff899e"
+  },
+  "doxilamina-g10": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "eb2586161e66b042"
+  },
+  "drospirenona-estradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "37c94c06926ea880"
+  },
+  "drospirenona-etinilestradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2bd0d0da7c06cc22"
+  },
+  "dulaglutido": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "482a511acf21e282"
+  },
+  "duloxetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "91aad6a1e4df7056"
+  },
+  "dutasterida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "706e99cc8fb43ac7"
+  },
+  "ebastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "54c175a6a01a3672"
+  },
+  "edoxabano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fc31251144a50fe8"
+  },
+  "efavirenz": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3880d957c29e8ac7"
+  },
+  "emedastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "85ba6bc270272adf"
+  },
+  "empagliflozina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d8612d140d2e26f5"
+  },
+  "emtricitabina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a6315bf5725006cb"
+  },
+  "emtricitabina-tenofovir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "188bceb28d70f15b"
+  },
+  "emulsao-lipidica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "68660e09fb8648e6"
+  },
+  "enalapril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8d475d5cce70cc94"
+  },
+  "enalapril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "612646ddededa142"
+  },
+  "enfuvirtida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3b5f5dd81a717881"
+  },
+  "enoxaparina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a22bdcb6c54d43fc"
+  },
+  "entacapona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d12c272907076bea"
+  },
+  "entecavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5037d2e6b5ebac1a"
+  },
+  "epinastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c706bedb3f34d62d"
+  },
+  "eplerenona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2acb193010af11db"
+  },
+  "epoetina-alfa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bc2261eaf08f50cf"
+  },
+  "epoetina-beta": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "79bfca8dcca46b8f"
+  },
+  "eprosartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b6079ed8c7ee724a"
+  },
+  "eprosartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "978320253e0ebf55"
+  },
+  "eritromicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a89e18f39eba7547"
+  },
+  "ertapenem": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c50a4001b88a34a4"
+  },
+  "escina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c3ac09ebd653e0b6"
+  },
+  "escitalopram": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "92fb999876b97e87"
+  },
+  "eslicarbazepina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c6c9483856dfa983"
+  },
+  "esomeprazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b1f9c9332c09e01a"
+  },
+  "espiramicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5fb573d371a49bd5"
+  },
+  "espironolactona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "130518acb5d49bc5"
+  },
+  "estradiol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f38562c56d12eba6"
+  },
+  "estradiol-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a64ab4d8e627ff4b"
+  },
+  "estradiol-nomegestrol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d90a39c8e2d634b9"
+  },
+  "estradiol-noretisterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1e255fbf4424b7e5"
+  },
+  "estramustina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e8454b352920d523"
+  },
+  "estreptomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5f689bb7a8e5ca59"
+  },
+  "estriol-vaginal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ed440be60cc88f33"
+  },
+  "etambutol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "167c39293f818666"
+  },
+  "etanercept": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d111db34b5852a8d"
+  },
+  "etinilestradiol-gestodeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d7e5023e00a7f3de"
+  },
+  "etinilestradiol-levonorgestrel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1936131d5402b0ea"
+  },
+  "etinilestradiol-levonorgestrel-g8": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6726c1fb56d7952f"
+  },
+  "etinilestradiol-norelgestromina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "975a695e1a176818"
+  },
+  "etomidato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3d7d1deea4357267"
+  },
+  "etonogestrel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "46828ea0d3ef6eb2"
+  },
+  "etoposido": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8c582b0677886237"
+  },
+  "etoricoxib": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bce64ee8402e34f0"
+  },
+  "everolimus": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e0152899edf90aab"
+  },
+  "evolocumab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8a0ff42f6f8ae223"
+  },
+  "exemestano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1da358db53e53c24"
+  },
+  "ezetimiba": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bb375296aa8116e6"
+  },
+  "famotidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a9d8f4f493725c6f"
+  },
+  "febuxostate": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "814be9271f78dd88"
+  },
+  "felodipina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "51990c908d56a9eb"
+  },
+  "fenilefrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c405141b82262d8c"
+  },
+  "fenilefrina-15-3-1": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a2c9ecd8ff60aa74"
+  },
+  "fenilefrina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b3d6bd15676844a1"
+  },
+  "fenitoina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6105f0119fee4260"
+  },
+  "fenobarbital": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "161874bc8be55cb6"
+  },
+  "fenofibrato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "af6215531788bd96"
+  },
+  "fenoximetilpenicilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e9bf8e32599c13f2"
+  },
+  "fentanilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3d246b8d3f135d48"
+  },
+  "fenticonazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "85707280c052c082"
+  },
+  "ferro-sacarose": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d190ce041b637a4c"
+  },
+  "fexofenadina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fa246d3a1c770143"
+  },
+  "filgrastim": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "355e2305221b756f"
+  },
+  "finasterida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e984b210b4113a6a"
+  },
+  "fitomenadiona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3c2ecc491794cfd1"
+  },
+  "flavoxato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3e38094a5217ceee"
+  },
+  "flecainida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3f7ca7ae97ebb07f"
+  },
+  "flucloxacilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4248d8271099373a"
+  },
+  "fluconazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e5dbf31c7f275e4e"
+  },
+  "fludrocortisona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6faec4e32370047d"
+  },
+  "flumazenilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e96247d38663b357"
+  },
+  "flunarizina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "91357c9960995b3f"
+  },
+  "fluoresceina-oxibuprocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8ac65c9ed5480fb8"
+  },
+  "fluorometolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0f26b751ee21cee4"
+  },
+  "fluorouracilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ca48ccf1880647e1"
+  },
+  "fluoxetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "da892ce10dce5f70"
+  },
+  "flurazepam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2dabae7d1d234558"
+  },
+  "flurbiprofeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6b56a5c2908daafc"
+  },
+  "flurbiprofeno-9-1-10": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "70324ecf3005e296"
+  },
+  "flurbiprofeno-g9": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1b92501d6990b891"
+  },
+  "flutamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "aeb16c72ef32fe81"
+  },
+  "fluticasona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "623f6b0de24a7253"
+  },
+  "fluticasona-g14": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e1b62df207508dd2"
+  },
+  "fluticasona-nasal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d9e5b486375742c0"
+  },
+  "fluticasona-salmeterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7c2324214bd272b9"
+  },
+  "fluvastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3b158301844e5082"
+  },
+  "fluvoxamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "62951c3d4447e60c"
+  },
+  "folitropina-alfa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5b895b43bb136ec7"
+  },
+  "folitropina-alfa-lutropina-alfa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1c23edf36e582dba"
+  },
+  "folitropina-beta": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "811f04ae02444285"
+  },
+  "fondaparinux": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "828d57fd30de5ef4"
+  },
+  "formoterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5f8a7ea8933176f4"
+  },
+  "fosamprenavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ed8c0c6380e032bd"
+  },
+  "fosfato-de-potassio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d36594d679642b40"
+  },
+  "fosfomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ebfcf7e11cdf1d2e"
+  },
+  "fosinopril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1b33ce7f87c230e6"
+  },
+  "fosinopril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "93c3298ebf6caa48"
+  },
+  "furosemida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "248f27e4c503f2e2"
+  },
+  "gabapentina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0bbb9659ba80658c"
+  },
+  "gadobutrol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e83d73eca384a314"
+  },
+  "galantamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4101824335d544d7"
+  },
+  "ganciclovir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "284d1894b1203247"
+  },
+  "gemfibrozil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "66e05fda06173d60"
+  },
+  "gentamicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ac91f7aeced98749"
+  },
+  "gentamicina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b094f23ee8ed80b9"
+  },
+  "ginkgo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "080173388b453b8b"
+  },
+  "ginkgo-biloba": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9340fd720989053e"
+  },
+  "ginkgo-biloba-g3": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "638cde5ab8325294"
+  },
+  "glibenclamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9c6887639de55478"
+  },
+  "glicerol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "432cb22e37f2b8ad"
+  },
+  "gliclazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "67ea2a08739b9d73"
+  },
+  "glimepirida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3f4afe9a180c42b0"
+  },
+  "glimepirida-pioglitazona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0c8473ecd51ebfb4"
+  },
+  "glipizida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "64e9544a28347dbb"
+  },
+  "glucagom": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "71ceca583937545a"
+  },
+  "gluconato-de-calcio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "292a3f8f83940016"
+  },
+  "glucosamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e9dc2dbb8a73dedc"
+  },
+  "glucose": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "df16e5baaea22ec6"
+  },
+  "golimumab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "df7b8f04193f1633"
+  },
+  "gonadotropina-corionica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2a6294d3b40b29b4"
+  },
+  "goserrelina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4e7eee8526d50615"
+  },
+  "guaifenesina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b0c75dd154eb2b93"
+  },
+  "haloperidol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2f257c0011960a8e"
+  },
+  "heparina-sodica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4632e3d89f1bdc72"
+  },
+  "hidralazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cdff04b7cca1a143"
+  },
+  "hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "594114141baa9e1b"
+  },
+  "hidroclorotiazida-amilorida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5e567a6984ac75f5"
+  },
+  "hidrocortisona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "84b824b99812d1d9"
+  },
+  "hidrocortisona-g6": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3a6ac7a606921242"
+  },
+  "hidrocortisona-topica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f3bad8a18f54bcea"
+  },
+  "hidromorfona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "24c0ed56400ff365"
+  },
+  "hidrosmina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "671467f9ee4b2540"
+  },
+  "hidroxicloroquina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e3217e2e97a4717e"
+  },
+  "hidroxiureia": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b0fbb08ff08660ab"
+  },
+  "hidroxizina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "34e82d547b8da7ea"
+  },
+  "hidroxocobalamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "da737df6f1aad917"
+  },
+  "hidroxocobalamina-g4": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2b828a86aeda5ce0"
+  },
+  "hipericao": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8d9a9f136bfebce2"
+  },
+  "ibogaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "577858a27101abfc"
+  },
+  "ibuprofeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c84e447017f66e1d"
+  },
+  "idarucizumab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ced3e62eed58b0b1"
+  },
+  "idebenona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6f6cc0cb4247345e"
+  },
+  "iloprost": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bd23e8f0768c98a0"
+  },
+  "imidapril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ccc714e992011a6e"
+  },
+  "imipenem-cilastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1f99c41b30558130"
+  },
+  "imipramina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cc75fbf268514357"
+  },
+  "imiquimod": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5c87dc661bdea1ec"
+  },
+  "imunoglobulina-anti-d": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "eb34fee1439c80a8"
+  },
+  "imunoglobulina-antitetanica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "758c318e8f7ed1ad"
+  },
+  "indacaterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e01b77922264fad5"
+  },
+  "indapamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7ef9f5cdc645b1fb"
+  },
+  "indometacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cbc216b9625126ff"
+  },
+  "infliximab": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ba4f5ae54acf9062"
+  },
+  "insulina-aspartico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "10daba7ecd80f9d6"
+  },
+  "insulina-degludec": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8ad2dbb4e8f1df82"
+  },
+  "insulina-detemir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d3bf55b0ed462659"
+  },
+  "insulina-glargina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7f9173fb4fc22ea0"
+  },
+  "insulina-glulisina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "475411020fe38e52"
+  },
+  "insulina-humana": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "30b7d6e28b6002d1"
+  },
+  "insulina-isofanica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e81f5b12ba0c39c3"
+  },
+  "insulina-lispro": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d568dc552d5ca800"
+  },
+  "interferao-alfa-2a": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "19410f98b2578c81"
+  },
+  "interferao-beta-1a": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "972c8fa98adfa61f"
+  },
+  "interferao-beta-1b": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9b3ffa295bb551d7"
+  },
+  "iodopovidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "76ae723b07ebc58e"
+  },
+  "ioexol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1e4ae2c7238e194a"
+  },
+  "irbesartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0d16eb2fa1e07c4f"
+  },
+  "irbesartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "36aa52aefa166110"
+  },
+  "isoniazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "81eded7ef0c885a8"
+  },
+  "isoniazida-pirazinamida-rifampicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ee749b1a462391e2"
+  },
+  "isotretinoina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "eec62dd60d1c5dc4"
+  },
+  "itraconazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "af303bae88d956dc"
+  },
+  "ivabradina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4e55a20ba07e545d"
+  },
+  "ivermectina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c69b00e2cc73505e"
+  },
+  "labetalol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4f0c3331cb1f1ecd"
+  },
+  "lacosamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5dd5c5771e9e0d6e"
+  },
+  "lactato-de-ringer": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ca639c7d8af81830"
+  },
+  "lactitol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "50f865b3f2f747d0"
+  },
+  "lactobacillus-acidophilus": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2d8af7ef9c41afcb"
+  },
+  "lactulose": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f12c9b0e01e92627"
+  },
+  "lamivudina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "663ee1d0ec835d2c"
+  },
+  "lamivudina-g1": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1a945b5e656eb7c6"
+  },
+  "lamivudina-zidovudina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "adbc9734baf2beb3"
+  },
+  "lamotrigina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e288b6b83f50616a"
+  },
+  "lanreotida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b62104254d535dca"
+  },
+  "lansoprazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "22bc777cd7b79073"
+  },
+  "lapatinib": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0f33af509aff72d7"
+  },
+  "latanoprost": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b15548d8244aa6d5"
+  },
+  "latanoprost-timolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "78a216dd4d713999"
+  },
+  "leflunomida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e30fae3f18aba6c6"
+  },
+  "leflunomida-g16": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5b31f2f3d1e31a41"
+  },
+  "lenograstim": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ffc5fbeb4de67610"
+  },
+  "lercanidipina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7ccb65cf05176f81"
+  },
+  "letrozol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7a3c1ae1840f52a4"
+  },
+  "leuprorrelina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "289ceb41272fa65f"
+  },
+  "levetiracetam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c339084a97c18080"
+  },
+  "levocabastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d0b1b5ee6cf4761f"
+  },
+  "levocabastina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9b05559a95333cab"
+  },
+  "levocetirizina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "977616dceeb11c5c"
+  },
+  "levodopa-benserazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "53f318f06be8cc6a"
+  },
+  "levodopa-carbidopa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "132de8caf7f358db"
+  },
+  "levodopa-carbidopa-entacapona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d46eb7544afa15a4"
+  },
+  "levodropropizina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "879ef02e3612203a"
+  },
+  "levofloxacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ce828e23990fefb0"
+  },
+  "levomepromazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d4366fec3fee5b0b"
+  },
+  "levonorgestrel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "941c9bc11634ff58"
+  },
+  "levotiroxina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2348fe1f551624bb"
+  },
+  "lidocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9dc8992996670953"
+  },
+  "lidocaina-g13": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ee1410cc03523226"
+  },
+  "lidocaina-g6": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "167271ee9fea7d1d"
+  },
+  "linagliptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "37b4cb50a839ec79"
+  },
+  "lincomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "12940934f31396c3"
+  },
+  "linezolida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ffe6dec6b93661bc"
+  },
+  "liraglutido": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "45d62597f60a2546"
+  },
+  "lisinopril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "424c53dafff87bf4"
+  },
+  "lisinopril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "523783e63f974144"
+  },
+  "litio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8a05cad7d936169e"
+  },
+  "loperamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "29a6bf3a81791b82"
+  },
+  "lopinavir-ritonavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3da0aaddc8d5b5b5"
+  },
+  "loprazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "78ee152a72a8a7f5"
+  },
+  "loratadina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b183e98d200f5a27"
+  },
+  "loratadina-pseudoefedrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "746a19ff1e2e804e"
+  },
+  "lorazepam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9e494cb35e92423a"
+  },
+  "lornoxicam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "dff191c9f41ce7e3"
+  },
+  "losartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1d097ce397fd1a35"
+  },
+  "losartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fa61d95bb19682db"
+  },
+  "lovastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a13f0b48ac77bca2"
+  },
+  "lsd": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b7d74e16876ab449"
+  },
+  "lutropina-alfa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f27fc94fae0a9ae4"
+  },
+  "macrogol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f2f04e2d37d78b96"
+  },
+  "magaldrato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "58ce03e45584597a"
+  },
+  "magnesio-oral": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "19af614842920708"
+  },
+  "manitol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e5c2b1354a1736d9"
+  },
+  "maprotilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "33e3f564f3e6589d"
+  },
+  "mdma": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8f021020c0887fac"
+  },
+  "mebendazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fd4cd375ae8a1cf1"
+  },
+  "mebeverina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3fce5fe9232d4b00"
+  },
+  "medroxiprogesterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "51a725cf1daacda2"
+  },
+  "medroxiprogesterona-g16": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fc778de68a342663"
+  },
+  "megestrol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d7f006b495a62eb6"
+  },
+  "melatonina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3821647099bcb0f3"
+  },
+  "meloxicam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "493505118135f437"
+  },
+  "memantina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c18be24af0bdf73a"
+  },
+  "menotropina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "52f2372446185cd6"
+  },
+  "mepivacaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2b75e8a9a4832007"
+  },
+  "meropenem": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "14a022a4572ef79a"
+  },
+  "mescalina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a80b4538ed6f89c0"
+  },
+  "mesna": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c2cff4a38bbf77ee"
+  },
+  "messalazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "dc2408d3fe8cc22c"
+  },
+  "mesterolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "62680c998b1cef04"
+  },
+  "metadona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ab90b6a04fed8ebc"
+  },
+  "metamizol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6815632acce1909b"
+  },
+  "metformina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c32a70bade736e27"
+  },
+  "metformina-pioglitazona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f50e11d8640fe4fc"
+  },
+  "metformina-sitagliptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "663510f1e367fb53"
+  },
+  "metformina-vildagliptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4eeac15062f0d171"
+  },
+  "metildigoxina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "556ab93d21433be5"
+  },
+  "metildopa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fded54efa4788790"
+  },
+  "metilergometrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d5f02cf3937902e7"
+  },
+  "metilfenidato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "80cc6de99dd5cdfd"
+  },
+  "metilprednisolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2ec1eb2c7a32384c"
+  },
+  "metilprednisolona-aceponato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cb2be0dabd1aa76b"
+  },
+  "metoclopramida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3e36fd3d54a14508"
+  },
+  "metoprolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "55d926b1bbc668f2"
+  },
+  "metotrexato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "80ec7b374b803d2f"
+  },
+  "metotrexato-g16": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "89e9eef02f201f29"
+  },
+  "metronidazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "26e46ccaf4024580"
+  },
+  "metronidazol-topico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5b0f716ea2594910"
+  },
+  "metronidazol-vaginal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cbdae45d74d46700"
+  },
+  "mianserina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b060c27357f045e3"
+  },
+  "micofenolato-de-mofetil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a2cc7380689aca89"
+  },
+  "miconazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b59f180e6484634d"
+  },
+  "midazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2ec8c2e513526eab"
+  },
+  "midodrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1d6ed2e758561a2b"
+  },
+  "minociclina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ea4b1f3a1d716e43"
+  },
+  "mirabegrom": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "17ffe58c79aa49b2"
+  },
+  "mirtazapina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0aad771f564aacaf"
+  },
+  "misoprostol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "03f630a5a109d582"
+  },
+  "mizolastina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b743968b3bb5a25d"
+  },
+  "moclobemida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7bc439f69f29fa1e"
+  },
+  "mometasona-g14": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c74f636abe800639"
+  },
+  "mometasona-nasal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5392c0433625c6eb"
+  },
+  "mononitrato-de-isossorbida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2d6a89f4e3b12a6b"
+  },
+  "montelucaste": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f73a9d2203b47a6b"
+  },
+  "morfina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "665e7ae543e62aa6"
+  },
+  "moxifloxacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "042646923eba4506"
+  },
+  "moxifloxacina-oftalmica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4577cdea2b076c12"
+  },
+  "moxonidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e5ec40124b194c24"
+  },
+  "mupirocina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "28a390236ed4bef7"
+  },
+  "nabumetona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6903c26dd01c2d1e"
+  },
+  "nadroparina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f8c4b668b1c043ab"
+  },
+  "naloxona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6b3f4b4eb9127193"
+  },
+  "naloxona-g16": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5c92d690fcf695ed"
+  },
+  "naltrexona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "25f1f412f1f35f4d"
+  },
+  "naproxeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "853facbff3a9e324"
+  },
+  "nateglinida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1f73c70935f6be3e"
+  },
+  "nebivolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6ebe446da9adc043"
+  },
+  "neomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bffbb861d46e5325"
+  },
+  "nevirapina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d46e4a35e9f9a47d"
+  },
+  "nicergolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "493aa3860d1081bf"
+  },
+  "nicotina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d8574e06f1cb12ab"
+  },
+  "nifedipina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "badaba1314393f61"
+  },
+  "nimesulida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4cb6daadc0f93a53"
+  },
+  "nimodipina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "aa22d26a804ac274"
+  },
+  "nistatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2c58867270e85703"
+  },
+  "nitrofurantoina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "55806516178112b4"
+  },
+  "nitroglicerina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "75caee23d0407375"
+  },
+  "nitroglicerina-g6": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ac8ce75245bd6e5a"
+  },
+  "noradrenalina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ff07754e4efeae79"
+  },
+  "noretisterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ee574d95c5d08d3c"
+  },
+  "norfloxacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c27719bc82753917"
+  },
+  "norfloxacina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6a7d6a9b8d14f8cd"
+  },
+  "nortriptilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b1a63d815e3224af"
+  },
+  "ocitocina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7f9c43c6891d757c"
+  },
+  "octreotido": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cd0ff0b46d814a56"
+  },
+  "ofloxacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "69d50a4cc52148f9"
+  },
+  "ofloxacina-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5b85c1746664077c"
+  },
+  "olanzapina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f2ec99fa0f230da3"
+  },
+  "olmesartan-medoxomilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6b2f890e40c73dbf"
+  },
+  "olmesartan-medoxomilo-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "344c29ad87210a52"
+  },
+  "olopatadina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "aa3dbbf260aeb444"
+  },
+  "omega-3": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7a2817882674bf79"
+  },
+  "omeprazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "86b69812868698c5"
+  },
+  "ondansetrom": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e19e0de733bdef4c"
+  },
+  "oseltamivir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3240e1499cc84a44"
+  },
+  "oxcarbazepina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "eb977a3038e0f336"
+  },
+  "oxibuprocaina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "123350e04f6b2955"
+  },
+  "oxibutinina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7cc7bcfcd5f5f164"
+  },
+  "oxicodona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4a91f01f052bb595"
+  },
+  "oxigenio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5ff7c189fabb282d"
+  },
+  "oxigenio-protoxido-azoto": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8a470114bcbc3e47"
+  },
+  "oximetazolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "66b27a2de7074ebc"
+  },
+  "oxitetraciclina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "57cd2b3bb08bdd52"
+  },
+  "paliperidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "51af01693b7f2a83"
+  },
+  "pancreatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0602a70fcb8275d9"
+  },
+  "pantoprazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c96727e53f142e72"
+  },
+  "paracetamol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f546fb8faf684f38"
+  },
+  "paracetamol-cafeina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "dc4b34ca7d2eb5cc"
+  },
+  "paracetamol-codeina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0b24cf3aaa912e18"
+  },
+  "paracetamol-propifenazona-cafeina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d874b45309bf6de4"
+  },
+  "paracetamol-pseudoefedrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a56712146605f85e"
+  },
+  "parafina-liquida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5c10e049bbadd47b"
+  },
+  "paricalcitol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "933511c943fd84e2"
+  },
+  "paroxetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "13119d8fbad772bd"
+  },
+  "patiromero": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d1d1c94f6d793f38"
+  },
+  "peginterferao-alfa-2b": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "98a1e161e005e54c"
+  },
+  "pegvisomant": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0fe9bc15904630c2"
+  },
+  "penicilamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "974e944d50f4000e"
+  },
+  "pentoxifilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "88553d7ebb801535"
+  },
+  "perindopril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b4ba4c57a000af84"
+  },
+  "perindopril-indapamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "37cf7219bbae5d84"
+  },
+  "permetrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1e4488cbf79e069b"
+  },
+  "phleum-pratense": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b742e682a1998108"
+  },
+  "picossulfato-de-sodio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1640c407e8b6eef5"
+  },
+  "pilocarpina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f4cb135d354d7a09"
+  },
+  "pimozida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3670abe92898ce07"
+  },
+  "pioglitazona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "36d41b245b8faef3"
+  },
+  "piperacilina-tazobactam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "52f683b5f4c6138d"
+  },
+  "piracetam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "528462cd0e5914d8"
+  },
+  "piracetam-g2": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b8d974e94fe36e06"
+  },
+  "piracetam-vincamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "03c9dfb4c32d628f"
+  },
+  "pirantel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "22f81ccc0ea1dfca"
+  },
+  "pirazinamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6871df0d6127ebb4"
+  },
+  "piridostigmina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "98ad17cef0dfbc28"
+  },
+  "piridoxina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b270febfb9589222"
+  },
+  "piroxicam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "51999fe5951a4202"
+  },
+  "piroxicam-g9": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e0e584b6d25ced33"
+  },
+  "pitavastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ac35d7712b08d2ab"
+  },
+  "pivmecilinam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3d66c81818c6f945"
+  },
+  "plantago-ovata": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "46c32fbb457003bb"
+  },
+  "poliestireno-sulfonato-de-calcio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f2ac2924a589f277"
+  },
+  "povidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fc86ce7e6e14406c"
+  },
+  "pramipexol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "566703e7831015f8"
+  },
+  "prasugrel": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a09a9e7d9dca8a6f"
+  },
+  "pravastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1094ce3edbef1035"
+  },
+  "prednisolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2d55b1ef5efed876"
+  },
+  "prednisolona-g15": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c1491d19f70dbd57"
+  },
+  "pregabalina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0d54627f05627e72"
+  },
+  "primidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "96bd4e6ec7014dd2"
+  },
+  "progesterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0b5de46125cbba30"
+  },
+  "progesterona-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e191b86a153adc6f"
+  },
+  "promestrieno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3b90a8ec0fbb8542"
+  },
+  "propafenona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4747811032bb7420"
+  },
+  "propiltiouracilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a281c4036986924b"
+  },
+  "propiverina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "91bab8a2bcd7f660"
+  },
+  "propofol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "50df9117ce3e3449"
+  },
+  "propranolol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5db3c040fc0d17e5"
+  },
+  "protamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "626189e90f6a067f"
+  },
+  "psilocibina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "948905ee19c1205b"
+  },
+  "quetiapina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fc1e73ee6673f304"
+  },
+  "quinapril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b8bc543a7bfac3c3"
+  },
+  "quinapril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a9f970cb89568fc7"
+  },
+  "rabeprazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "55e75585d4a50da3"
+  },
+  "racecadotril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "59643f08bd0f59a1"
+  },
+  "raloxifeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ce7ff383c58f3312"
+  },
+  "ramipril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "26a1c90d65f8cf95"
+  },
+  "ramipril-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "92dbc725780568b4"
+  },
+  "ranitidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b7ce18a4e1320458"
+  },
+  "ranolazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "002ab4d26307b3a2"
+  },
+  "rasagilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6a5ba0778767cae8"
+  },
+  "reboxetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "5a6b4fe5c09ba8bf"
+  },
+  "ribavirina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "257348f5839c52ee"
+  },
+  "rifamicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cdd0de982a590046"
+  },
+  "rifampicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "df70cf45f41c8d3b"
+  },
+  "rifaximina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "1f79afdc54527574"
+  },
+  "risedronato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9a329606367ec84f"
+  },
+  "risperidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2123648cbae2306d"
+  },
+  "ritonavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ef3255ae331d6bed"
+  },
+  "rivaroxabano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f4827983e72547b6"
+  },
+  "rivastigmina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6619b030e044e24e"
+  },
+  "rizatriptano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c8db6b69e830953e"
+  },
+  "rocuronio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7891ca01adf15c89"
+  },
+  "roflumilaste": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d55b81865b841a6e"
+  },
+  "ropinirol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a446536883ff88c6"
+  },
+  "rosuvastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cd45b29264584f2d"
+  },
+  "roxitromicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c0dbe3921fabd5ff"
+  },
+  "rufinamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "727231d07e0161c5"
+  },
+  "rupatadina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ffd29edde64eb44e"
+  },
+  "ruscogenina-trimebutina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "81b8c8994d65d8fb"
+  },
+  "saccharomyces-boulardii": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "36b41f00257df548"
+  },
+  "sacubitril-valsartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9800ade258eb66dd"
+  },
+  "sais-de-rehidratacao-oral": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "68186dbeff1745bc"
+  },
+  "salbutamol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f5f2d0c32e48cfb0"
+  },
+  "salbutamol-g7": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "702f525ea278b556"
+  },
+  "salmeterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "79c5911648f95975"
+  },
+  "saquinavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "db20637e35fc5393"
+  },
+  "saxagliptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "21df083b08e91257"
+  },
+  "secnidazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "406989b8be77472f"
+  },
+  "selegilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d2446cca1101572c"
+  },
+  "semaglutido": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a264ad682b9cbf9d"
+  },
+  "serenoa-repens": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ae041050ad0937f0"
+  },
+  "sertaconazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f9b7ca8948231a6b"
+  },
+  "sertindol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7be38e5ad6617c45"
+  },
+  "sertralina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "85681a1644e8225f"
+  },
+  "sevelamero": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "869d5573edc89d67"
+  },
+  "sildenafil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "03959e68f5ef58ac"
+  },
+  "silodosina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "37b23b21f5ab64c2"
+  },
+  "sinvastatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d11f7b77f40a6634"
+  },
+  "sirolimus": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "dce9f09aa04b27b7"
+  },
+  "sitagliptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4f7b3378e87249d1"
+  },
+  "sobrerol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4fe51f690b951ab2"
+  },
+  "solifenacina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ba2ac14211a3c8e0"
+  },
+  "somatostatina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9efb49d1d9472f53"
+  },
+  "somatropina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "54f963814596507b"
+  },
+  "sotalol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "315003b6e39bac1c"
+  },
+  "sucralfato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "da5ecbeeb2878236"
+  },
+  "sugamadex": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0954199263bb750b"
+  },
+  "sulbutiamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e9223567a566178a"
+  },
+  "sulfadiazina-de-prata": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "097fc5d4a2b1df1f"
+  },
+  "sulfassalazina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e92e2608346807ce"
+  },
+  "sulfato-de-magnesio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "164335e6df0d0b11"
+  },
+  "sulfato-ferroso": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "83d80e2e00c0ac1a"
+  },
+  "sulodexida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c0d1153da06f7e8e"
+  },
+  "sulpirida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4f4c816ec4de6f28"
+  },
+  "sumatriptano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6526a85799845697"
+  },
+  "suxametonio": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3c393b588180b26a"
+  },
+  "tacrolimus": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6f6f7747f7fcccf3"
+  },
+  "tacrolimus-topico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "c35196a01bb07ff2"
+  },
+  "tadalafil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "22002c68d7513324"
+  },
+  "tafluprost": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2edfc93252fc8878"
+  },
+  "tamoxifeno": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3cbd26ac9f724f6b"
+  },
+  "tansulosina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cce3fd695186e3a1"
+  },
+  "tapentadol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a1a4a0fd77b66171"
+  },
+  "teicoplanina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e5ed7ba0ed0d9cdf"
+  },
+  "telmisartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2e0b910f197985ea"
+  },
+  "telmisartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "173dfb0c2e64ab35"
+  },
+  "tenecteplase": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "569e752d3146b87d"
+  },
+  "tenofovir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "124c8b65116bd11e"
+  },
+  "tenoxicam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "09a128e9869a6fbd"
+  },
+  "teofilina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2e9051bcb862aeb6"
+  },
+  "terazosina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "29668b67a4ce8dbd"
+  },
+  "terbinafina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0878993bf561ba0f"
+  },
+  "terbutalina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "286826d5f65e5752"
+  },
+  "teriparatida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4bbc5a0adff7cfad"
+  },
+  "teriparatida-g8": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9697a231a0d0f9bd"
+  },
+  "terlipressina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ee2c12bc778e6d69"
+  },
+  "testosterona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a4998760d7d05361"
+  },
+  "tetrizolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "64d58cc420d3d742"
+  },
+  "tiagabina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "78ab8a6d0e31a66b"
+  },
+  "tiamazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0c274862d13fd648"
+  },
+  "tiamina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "03b928159aeeb55f"
+  },
+  "tianeptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "77433e728d2af9d3"
+  },
+  "tiaprida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b14c6e20dde1618c"
+  },
+  "tibolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "24b77af49c1ed0b8"
+  },
+  "ticagrelor": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "eb81876aac96323a"
+  },
+  "ticlopidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "46a3d1f8594517b0"
+  },
+  "timolol-dorzolamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4a3898198723ade3"
+  },
+  "timolol-oftalmico": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "69ef7b384eb925ba"
+  },
+  "tinidazol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a458f5f1f347cc7f"
+  },
+  "tinzaparina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9e4763fd1f6717d2"
+  },
+  "tiocolquicosido": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "139577b5c1907f2a"
+  },
+  "tipranavir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "0e740bdde7b7521a"
+  },
+  "tirofibano": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d25c1626a33f4a73"
+  },
+  "tirzepatida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a45c5512aeff28cd"
+  },
+  "tizanidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "df4dafd7467242d1"
+  },
+  "tobramicina-oftalmica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2a3367a9092e27ea"
+  },
+  "topiramato": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b6e251a9e62abb87"
+  },
+  "torasemida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f6018f952ea18770"
+  },
+  "tramadol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d89defef36971650"
+  },
+  "tramadol-paracetamol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "91df07961466d630"
+  },
+  "tramazolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2f4c3f458aed4c0c"
+  },
+  "trandolapril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "66b39b34afc0f5db"
+  },
+  "trazodona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9204f8b1fb888a49"
+  },
+  "triamcinolona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9098d303eada9dab"
+  },
+  "triazolam": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "bfdb2b179ff9c642"
+  },
+  "triflusal": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "071dc8a37d3c2191"
+  },
+  "trimebutina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cb2cde6df2257d3f"
+  },
+  "trimetazidina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8816ddbf6bafc3a1"
+  },
+  "trimipramina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d2c288bed6972e2a"
+  },
+  "tropicamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "405f7e154822cec4"
+  },
+  "umeclidinio-vilanterol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "f53ff5c91780b629"
+  },
+  "urapidil": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "9172be1794741b9c"
+  },
+  "ureia-13c": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "813257925feb964f"
+  },
+  "vacina-colera": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e968ae660da9bd8c"
+  },
+  "vacina-encefalite-carraca": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "10cf6b542f083cf3"
+  },
+  "vacina-encefalite-japonesa": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "64b12588bc72a660"
+  },
+  "vacina-febre-amarela": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "2dd83e20dc4d3e48"
+  },
+  "vacina-febre-tifoide": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "cfa16326d6657c2d"
+  },
+  "vacina-gripe": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "48b6fb7c2b8be066"
+  },
+  "vacina-hepatite-a": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "3dadc046b2a567ca"
+  },
+  "vacina-hepatite-b": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "12a6a9a335288186"
+  },
+  "vacina-herpes-zoster": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "4e8b92ff5a901cb1"
+  },
+  "vacina-meningococica-acwy": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8255a5d21d55ccf5"
+  },
+  "vacina-pneumococica": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6c09cc0f055c2033"
+  },
+  "vacina-raiva": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6f03d0d570f07011"
+  },
+  "vacina-td": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "05b345b31eb449a5"
+  },
+  "vacina-vsr": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "882cec874bf52530"
+  },
+  "valaciclovir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "81ead302a6cd5ea6"
+  },
+  "valeriana": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "846cf59ab591d027"
+  },
+  "valeriana-g2": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e876a843c23df3f0"
+  },
+  "valsartan": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "7d5c681963b62864"
+  },
+  "valsartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "594b0d55b5805ffd"
+  },
+  "vancomicina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "fffec9276f06aadc"
+  },
+  "vareniclina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ea1661da98613118"
+  },
+  "varfarina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "72a012dcc33a9642"
+  },
+  "venlafaxina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "93c1b1e56a224414"
+  },
+  "verapamilo": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "d5c66682f16f66f8"
+  },
+  "vibegrom": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "12ed1cb21f679934"
+  },
+  "vigabatrina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b5232fb02aff9e71"
+  },
+  "vildagliptina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "6eaf4eac78eb2c2c"
+  },
+  "vinburnina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "b9f8177b85057c05"
+  },
+  "vinpocetina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "e1705c7ac980f2e9"
+  },
+  "xilometazolina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "a56631f100a3ea40"
+  },
+  "xipamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "21eab82715737040"
+  },
+  "zanamivir": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8690859e2d4f6295"
+  },
+  "zidovudina": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "785dc9698025f4ca"
+  },
+  "ziprasidona": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "adb75f95689a4fc0"
+  },
+  "zofenopril": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "74ba502dbc083341"
+  },
+  "zolpidem": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "ab0ba0a600f45b7f"
+  },
+  "zonisamida": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "157ea35ec8eb682b"
+  },
+  "zuclopentixol": {
+   "versao": 1,
+   "em": "2026-12-17",
+   "autor": "registo inicial do projeto",
+   "hash": "8de7b79f75648ff7"
+  }
+ }
+}

@@ -11,7 +11,7 @@
  *   sem entrada ou sem código confirmado → null. Monitorização fica null até haver fonte.
  * - paraV1(paraV2(f)) devolve a ficha original (teste de ida e volta em todas as fichas).
  */
-import type { DadosAtc, FichaV1, Gravidade, InteracaoV1 } from "../types/medicamento";
+import type { DadosAtc, FichaV1, Gravidade, InfoVersao, InteracaoV1 } from "../types/medicamento";
 
 export const VERSAO_ESQUEMA = 2;
 
@@ -54,6 +54,8 @@ export interface Medicamento {
   revisor: string | null;
   /** data de última alteração na v1 (campo `atualizado`), se existir */
   atualizadoEm: string | null;
+  /** versão do registo (versoes.json): número, data e autor; null fora dos dados publicados */
+  versao: InfoVersao | null;
   dci: string;
   grupo: number;
   subgrupo: { codigo: string | null; nome: string | null };
@@ -109,7 +111,7 @@ export function dataValida(s: string): boolean {
 }
 
 /** Converte uma ficha v1 para o esquema v2. Não altera nenhum texto. `atc` = conteúdo de atc.json (opcional). */
-export function paraV2(f: FichaV1, atc?: DadosAtc | null): Medicamento {
+export function paraV2(f: FichaV1, atc?: DadosAtc | null, versao?: InfoVersao | null): Medicamento {
   const vias = lista(f.vias, /,/);
   return {
     esquema: VERSAO_ESQUEMA,
@@ -118,6 +120,7 @@ export function paraV2(f: FichaV1, atc?: DadosAtc | null): Medicamento {
     revistoEm: validadaEm(f),
     revisor: validadaEm(f) ? f.revisor!.trim() : null,
     atualizadoEm: vazio(f.atualizado) ? null : f.atualizado,
+    versao: versao ?? null,
     dci: f.dci,
     grupo: f.grupo,
     subgrupo: { codigo: vazio(f.cod) ? null : f.cod, nome: vazio(f.sub) ? null : f.sub },
@@ -130,7 +133,7 @@ export function paraV2(f: FichaV1, atc?: DadosAtc | null): Medicamento {
     contraindicacoes: campo(f.ci),
     precaucoes: campo(f.prec),
     interacoesTexto: campo(f.intx),
-    interacoes: f.int.map(([alvo, efeito, g]) => ({
+    interacoes: (f.int ?? []).map(([alvo, efeito, g]) => ({
       alvo: lista(alvo, /,/),
       mecanismo: { valor: null, proveniencia: "nao-validada" },
       consequencia: campo(efeito),
@@ -182,5 +185,6 @@ export function paraV1(m: Medicamento): FichaV1 {
   por("notas", m.notas.valor);
   por("atualizado", m.atualizadoEm);
   if (m.estado === "validada") { por("validada", m.revistoEm); por("revisor", m.revisor); }
+  if (m.versao) f.versao = { ...m.versao };
   return f;
 }

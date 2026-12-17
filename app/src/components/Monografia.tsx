@@ -30,7 +30,7 @@ function Atc({ id, dados }: { id: string; dados: DadosAtc | null }) {
       {e && e.codigos.length && dados
         ? <>
             {e.codigos.map((c, i) => (
-              <span key={c}>{i > 0 && ", "}<a className="text-acc underline font-mono" href={`https://atcddd.fhi.no/atc_ddd_index/?code=${c}`} target="_blank" rel="noopener noreferrer" title={e.nomes[i]}>{c}</a></span>
+              <span key={c}>{i > 0 && ", "}<a className="inline-block py-1 text-acc underline font-mono" href={`https://atcddd.fhi.no/atc_ddd_index/?code=${c}`} target="_blank" rel="noopener noreferrer" title={e.nomes[i]}>{c}</a></span>
             ))}
             <span className="text-mut"> — {dados.fonte.titulo}{dados.fonte.atualizadoEm ? ` (atualizado em ${dataPT(dados.fonte.atualizadoEm)})` : ""}, consultado em {dataPT(dados.fonte.obtidoEm)}
               {e.concordaEma === true && "; confere com a EMA"}{e.concordaEma === false && "; a EMA indica outro código, ver nota"}. Não validado.</span>
@@ -151,12 +151,19 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   const fonte = (
     <>
       <Bloco titulo="Fonte documental" v={d.fonte} />
-      <div className="mb-4"><h4 className="font-semibold mb-1">RCM</h4>{d.rcm ? <a href={d.rcm} target="_blank" rel="noopener noreferrer" className="text-acc underline">RCM deste medicamento ↗</a> : <Texto />}</div>
+      <div className="mb-4"><h4 className="font-semibold mb-1">RCM</h4>{d.rcm ? <a href={d.rcm} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 text-acc underline">RCM deste medicamento ↗</a> : <Texto />}</div>
       {d.notas && <Bloco titulo="Notas" v={d.notas} />}
+      <div className="mb-4" data-testid="versao-ficha">
+        <h4 className="font-semibold mb-1">Versão da ficha</h4>
+        {d.origem !== "base" ? <p className="text-sm">Cópia local deste navegador (as versões só se registam na edição publicada).</p>
+          : !d.versao ? <Texto />
+          : d.versao.pendente ? <p className="text-sm">Versão {d.versao.numero}: <b>alteração ainda não registada</b> (data e autor por registar).</p>
+          : <p className="text-sm">Versão {d.versao.numero}{d.versao.em ? ` · ${dataPT(d.versao.em)}` : ""}{d.versao.autor ? ` · autor: ${d.versao.autor}` : ""}. Alterações anteriores no histórico do repositório (git).</p>}
+      </div>
       <HistoricoAlteracoes id={d.id} />
       <p className="flex flex-wrap gap-3 text-sm">
-        <a className="text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Pesquisar no Infomed ↗</a>
-        <a className="text-acc underline" href={`https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/${encodeURIComponent(d.dci.split(/[ (+]/)[0] ?? d.dci)}`} target="_blank" rel="noopener noreferrer">Formulário Nacional ↗</a>
+        <a className="inline-flex items-center min-h-11 text-acc underline" href="https://extranet.infarmed.pt/INFOMED-fo/" target="_blank" rel="noopener noreferrer">Pesquisar no Infomed ↗</a>
+        <a className="inline-flex items-center min-h-11 text-acc underline" href={`https://extranet.infarmed.pt/fnm-fo/#/FichaMedicamento/${encodeURIComponent(d.dci.split(/[ (+]/)[0] ?? d.dci)}`} target="_blank" rel="noopener noreferrer">Formulário Nacional ↗</a>
       </p>
     </>
   );
