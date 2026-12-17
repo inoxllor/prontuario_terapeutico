@@ -62,7 +62,8 @@ def chamar_gemini(prompt: str, chave: str, modelo: str) -> dict:
     for tent in range(4):
         req = urllib.request.Request(url, data=corpo, headers={"content-type": "application/json", "x-goog-api-key": chave})
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            print(f"  pedido ao {modelo} (tentativa {tent + 1})", flush=True)
+            with urllib.request.urlopen(req, timeout=180) as r:
                 d = json.load(r)
             txt = d["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(txt)
@@ -119,7 +120,9 @@ def main() -> None:
                 if not all(isinstance(r.get(c), str) and r[c].strip() for c in CAMPOS):
                     raise ValueError("resposta sem todos os campos")
             except Exception as e:  # noqa: BLE001
-                falhas.append({"id": f["id"], "erro": str(e)[:200]})
+                detalhe = e.read().decode(errors="replace")[:300] if isinstance(e, urllib.error.HTTPError) else ""
+                falhas.append({"id": f["id"], "erro": (str(e) + " " + detalhe)[:400]})
+                print(f"falhou: {f['id']}: {e} {detalhe}", flush=True)
                 if "429" in str(e):
                     break
                 time.sleep(a.intervalo)
