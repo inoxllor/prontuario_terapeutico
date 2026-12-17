@@ -169,7 +169,7 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
   const gr = d.gr?.trim();
   const celula = "px-3 py-2 md:py-2.5 align-top max-md:block max-md:py-0";
   return (
-    <div data-testid="cartoes-posologia">
+    <div data-testid="cartoes-posologia" className="xl:grid xl:grid-cols-[1.4fr_1fr] xl:gap-4 xl:items-start">
       <div data-testid="cartao-adultos">
         <p className="text-sm text-mut mb-3 flex flex-wrap items-center gap-1.5">
           <span>Via:</span>{vias.vias.length ? vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>) : <span className="italic">{NAO_DISPONIVEL}</span>}
@@ -197,7 +197,9 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
           </button>
         )}
       </div>
-      <div className="grid gap-3 mt-4 md:grid-cols-3">
+      {/* Proposta B (17-12-2026): no PC largo, renal, hepática, gravidez e pediatria ficam ao lado da tabela de adultos. */}
+      <div className="xl:mt-0">
+      <div className="grid gap-3 mt-4 md:grid-cols-3 xl:grid-cols-1 xl:mt-0">
         <Mini teste="cartao-ir" tom={hit ? "bg-g2" : "bg-bg"} titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
           nota={ir && (hit ? <>Escalão do doente{irLinha?.rotulo ? `: ${irLinha.rotulo}` : ""} (da calculadora)</>
             : estado.r && lista.some((e) => e.min !== null)
@@ -210,6 +212,7 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
       </div>
       <div className="mt-3">
         <Mini titulo="Pediatria" nota={mais(ped.length - 1, "linha", "linhas")}>{ped[0] ? <Recolhivel texto={ped[0].rotulo ? `${ped[0].rotulo}: ${ped[0].texto}` : ped[0].texto} /> : valor()}</Mini>
+      </div>
       </div>
     </div>
   );
