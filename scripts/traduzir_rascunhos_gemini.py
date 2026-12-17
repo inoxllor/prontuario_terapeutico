@@ -9,7 +9,7 @@ O resultado é tradução automática: a etiqueta passa a `traducao-automatica`
 e a `fonte` diz que o texto não foi revisto. Nunca preenche `validada`,
 `revisor`, `int`, `marcas` ou `apres`.
 
-Variáveis: GEMINI_API_KEY (obrigatória), GEMINI_MODEL (predefinição gemini-2.5-flash).
+Variáveis: GEMINI_API_KEY (obrigatória), GEMINI_MODEL (predefinição gemini-flash-latest).
 """
 from __future__ import annotations
 
@@ -90,7 +90,7 @@ def main() -> None:
     chave = os.environ.get("GEMINI_API_KEY")
     if not chave:
         raise SystemExit("GEMINI_API_KEY em falta")
-    modelo = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    modelo = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
     secoes: dict = {}
     for caminho in a.secoes:
         with gzip.open(RAIZ / caminho, "rt", encoding="utf-8") as fh:

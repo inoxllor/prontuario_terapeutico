@@ -261,13 +261,14 @@ test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
   await expect(page.locator('main a[data-id="amoxicilina"]')).toBeVisible();
   await page.fill("#pesquisa", "metfor");
   // Há associações com metformina: a seta escolhe a 1.ª sugestão, seja ela qual for.
-  const primeira = page.getByRole("option").first();
   await expect(page.getByRole("option", { name: /Metformina/ }).first()).toBeVisible();
-  const nome = (await primeira.textContent()) ?? "";
   await page.keyboard.press("ArrowDown");
+  const ativa = page.locator('[role="option"][aria-selected="true"]');
+  await expect(ativa).toHaveCount(1);
+  const nome = (await ativa.textContent()) ?? "";
   await page.keyboard.press("Enter");
-  const titulo = (await page.getByRole("heading", { level: 2 }).textContent()) ?? "";
-  expect(titulo.length > 0 && nome.includes(titulo)).toBe(true);
+  // A sugestão mostra "DCI · marcas": a ficha aberta tem de ser a dessa DCI.
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText(nome.split(" · ")[0].trim());
 });
 
 test("v2: pesquisa por código ATC completo e parcial", async ({ page }) => {
