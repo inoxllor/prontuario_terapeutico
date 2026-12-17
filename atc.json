@@ -6851,5 +6851,20 @@
   ,"ganirrelix": {"codigos": ["H01CC01"], "nomes": ["ganirelix"], "ema": [{"nome": "Orgalutran", "numero": "EMEA/H/C/000274", "atc": "H01CC01", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orgalutran"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"degarrelix": {"codigos": ["L02BX02"], "nomes": ["degarelix"], "ema": [{"nome": "Firmagon", "numero": "EMEA/H/C/000986", "atc": "L02BX02", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/firmagon"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"mefloquina": {"codigos": ["P01BC02"], "nomes": ["mefloquine"], "ema": [], "concordaEma": null, "nota": "Índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 17-12-2026."}
+  ,"acido-acetilsalicilico-acido": {"codigos": ["N02BA51"], "nomes": ["Acido acetilsalicilico, combinaciones excluyendo psicolepticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"acido-acetilsalicilico-cafeina": {"codigos": ["N02BA51"], "nomes": ["Acido acetilsalicilico, combinaciones excluyendo psicolepticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"acido-acetilsalicilico-codeina-cafeina": {"codigos": ["N02AJ07"], "nomes": ["Codeina y acido acetilsalicilico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"diclofenac-g6": {"codigos": ["M01AB05"], "nomes": ["Diclofenaco"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"alginato-de-sodio-bicarbonato-de-sodio-carbonato-de-calcio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
+  ,"acetato-de-calcio-carbonato": {"codigos": ["A02AD01"], "nomes": ["Combinaciones de sales simples"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"acetato-de-calcio-carbonato-g11": {"codigos": ["A02AD01"], "nomes": ["Combinaciones de sales simples"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"clindamicina-peroxido-de-benzoilo": {"codigos": ["D10AF51"], "nomes": ["Clindamicina, combinaciones con"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"betametasona-gentamicina": {"codigos": ["D07CC01"], "nomes": ["Betametasona con antibioticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"hidrocortisona-acido": {"codigos": ["D07CA01"], "nomes": ["Hidrocortisona con antibioticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"hidroquinona": {"codigos": ["D11AX11"], "nomes": ["Hidroquinona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"lidocaina-prilocaina": {"codigos": ["N01BB20"], "nomes": ["Combinaciones"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"acido-salicilico-acido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
+  ,"acido-salicilico-fluorouracilo": {"codigos": ["L01BC52"], "nomes": ["Fluorouracilo, combinaciones con"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"aliscireno-hidroclorotiazida": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
  }
 }

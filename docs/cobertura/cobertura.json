@@ -4,10 +4,10 @@
  "totais": {
   "total": 1308,
   "excluidas": 0,
-  "cobertas": 845,
-  "outroGrupo": 26,
-  "semFicha": 437,
-  "aConfirmarInfomed": 369,
+  "cobertas": 860,
+  "outroGrupo": 25,
+  "semFicha": 423,
+  "aConfirmarInfomed": 358,
   "relevantes": 1308
  },
  "grupos": {
@@ -29,31 +29,31 @@
   "2": {
    "total": 199,
    "excluidas": 0,
-   "cobertas": 151,
+   "cobertas": 154,
    "outroGrupo": 1,
-   "semFicha": 47,
-   "aConfirmarInfomed": 43,
+   "semFicha": 44,
+   "aConfirmarInfomed": 40,
    "estados": {
     "validada": 70,
     "redigida": 5,
     "traducao-automatica": 0,
-    "rascunho": 71,
+    "rascunho": 74,
     "rascunho-componentes": 5
    }
   },
   "3": {
    "total": 141,
    "excluidas": 0,
-   "cobertas": 111,
+   "cobertas": 112,
    "outroGrupo": 0,
-   "semFicha": 30,
+   "semFicha": 29,
    "aConfirmarInfomed": 27,
    "estados": {
     "validada": 58,
     "redigida": 0,
     "traducao-automatica": 0,
     "rascunho": 43,
-    "rascunho-componentes": 10
+    "rascunho-componentes": 11
    }
   },
   "4": {
@@ -89,15 +89,15 @@
   "6": {
    "total": 127,
    "excluidas": 0,
-   "cobertas": 50,
-   "outroGrupo": 3,
-   "semFicha": 74,
-   "aConfirmarInfomed": 68,
+   "cobertas": 52,
+   "outroGrupo": 2,
+   "semFicha": 73,
+   "aConfirmarInfomed": 67,
    "estados": {
     "validada": 24,
     "redigida": 1,
     "traducao-automatica": 0,
-    "rascunho": 23,
+    "rascunho": 25,
     "rascunho-componentes": 2
    }
   },
@@ -164,15 +164,15 @@
   "11": {
    "total": 40,
    "excluidas": 0,
-   "cobertas": 13,
+   "cobertas": 15,
    "outroGrupo": 0,
-   "semFicha": 27,
-   "aConfirmarInfomed": 24,
+   "semFicha": 25,
+   "aConfirmarInfomed": 22,
    "estados": {
     "validada": 2,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 10,
+    "rascunho": 12,
     "rascunho-componentes": 1
    }
   },
@@ -194,15 +194,15 @@
   "13": {
    "total": 125,
    "excluidas": 0,
-   "cobertas": 52,
+   "cobertas": 59,
    "outroGrupo": 3,
-   "semFicha": 70,
-   "aConfirmarInfomed": 60,
+   "semFicha": 63,
+   "aConfirmarInfomed": 55,
    "estados": {
     "validada": 16,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 31,
+    "rascunho": 38,
     "rascunho-componentes": 5
    }
   },
@@ -3081,25 +3081,43 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Ácido acetilsalicílico + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-acetilsalicilico-acido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Ácido acetilsalicílico + cafeína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-acetilsalicilico-cafeina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Ácido acetilsalicílico + codeína + cafeína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-acetilsalicilico-codeina-cafeina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -4019,9 +4037,15 @@
    "grupo": 3,
    "codigo": "3.4.2",
    "dci": "Aliscireno + hidroclorotiazida",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "aliscireno-hidroclorotiazida",
+   "estado": "rascunho-componentes",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -6550,8 +6574,15 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Diclofenac",
-   "situacao": "noutro-grupo",
-   "id": "diclofenac"
+   "situacao": "coberta",
+   "id": "diclofenac-g6",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6897,9 +6928,15 @@
    "grupo": 6,
    "codigo": "6.2.2.5",
    "dci": "Alginato de sódio + bicarbonato de sódio + carbonato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "alginato-de-sodio-bicarbonato-de-sodio-carbonato-de-calcio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -10555,9 +10592,15 @@
    "grupo": 11,
    "codigo": "11.3.2.1.1",
    "dci": "Acetato de cálcio + carbonato",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acetato-de-calcio-carbonato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 11,
@@ -10618,9 +10661,15 @@
    "grupo": 11,
    "codigo": "11.3.2.1.2",
    "dci": "Acetato de cálcio + carbonato",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acetato-de-calcio-carbonato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 11,
@@ -11423,9 +11472,15 @@
    "grupo": 13,
    "codigo": "13.4.2.1",
    "dci": "Clindamicina + peróxido de benzoílo",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "clindamicina-peroxido-de-benzoilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11685,9 +11740,15 @@
    "grupo": 13,
    "codigo": "13.6",
    "dci": "Betametasona + gentamicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "betametasona-gentamicina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11749,9 +11810,15 @@
    "grupo": 13,
    "codigo": "13.6",
    "dci": "Hidrocortisona + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "hidrocortisona-acido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11865,9 +11932,15 @@
    "grupo": 13,
    "codigo": "13.8",
    "dci": "Hidroquinona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "hidroquinona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11938,9 +12011,15 @@
    "grupo": 13,
    "codigo": "13.8.2",
    "dci": "Lidocaína + prilocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "lidocaina-prilocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11968,17 +12047,29 @@
    "grupo": 13,
    "codigo": "13.8.3",
    "dci": "Ácido salicílico + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-salicilico-acido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
    "codigo": "13.8.3",
    "dci": "Ácido salicílico + fluorouracilo",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "acido-salicilico-fluorouracilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,

@@ -1,18 +1,18 @@
 # Triagem das DCI do PT sem FT na CIMA
 
-Gerado por `scripts/triagem_sem_cima.py` (463 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
+Gerado por `scripts/triagem_sem_cima.py` (448 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
 
 | Categoria | N.º | O que fazer |
 |---|---|---|
-| `cima-filtrado` | 58 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
+| `cima-filtrado` | 57 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
 | `cima-grafia` | 6 | Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot) |
 | `ema` | 10 | Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM em PT na EMA) |
-| `sem-fonte` | 199 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
-| `componentes` | 12 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
-| `componentes-parcial` | 104 | Associação: só alguns componentes têm ficha |
+| `sem-fonte` | 198 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
+| `componentes` | 9 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
+| `componentes-parcial` | 94 | Associação: só alguns componentes têm ficha |
 | `sem-componentes` | 74 | Associação: nenhum componente tem ficha |
 
-## cima-filtrado (58)
+## cima-filtrado (57)
 
 Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo).
 
@@ -34,7 +34,6 @@ Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de compone
 | 4 | 4.4.1 | Aprotinina | APROTININA |
 | 5 | 5.1.4 | Diprofilina | DIPROFILINA |
 | 5 | 5.1.5 | Ácido cromoglícico | CROMOGLICICO ACIDO |
-| 6 | 6.1.1 | Diclofenac | DICLOFENACO |
 | 6 | 6.1.1 | Hexetidina | HEXETIDINA |
 | 6 | 6.1.1 | Tirotricina | TIROTRICINA |
 | 6 | 6.2.1 | Fosfato de alumínio | ALUMINIO FOSFATO |
@@ -107,7 +106,7 @@ Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM
 | 13 | 13.1.2 | Retapamulina | Altargo (Withdrawn) |
 | 15 | 15.2.2 | Cetorolac | Omidria (Authorised) |
 
-## sem-fonte (199)
+## sem-fonte (198)
 
 Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português.
 
@@ -280,7 +279,6 @@ Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa d
 | 13 | 13.5 | Probutato de hidrocortisona |  |
 | 13 | 13.7 | Centela |  |
 | 13 | 13.7 | Óxido de zinco |  |
-| 13 | 13.8 | Hidroquinona |  |
 | 13 | 13.8.1 | Colagenase |  |
 | 13 | 13.8.2 | Clemastina |  |
 | 13 | 13.8.2 | Clorofenoxamina |  |
@@ -313,26 +311,23 @@ Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa d
 | 18 | 18.2 | Lisados polibacterianos |  |
 | 18 | 18.3 | Imunoglobulina humana contra |  |
 
-## componentes (12)
+## componentes (9)
 
 Associação: todos os componentes já têm ficha (ficha montada a partir deles).
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
-| 3 | 3.4.2 | Aliscireno + hidroclorotiazida | 2/2 |
 | 6 | 6.7 | Dobesilato de cálcio + lidocaína | 2/2 |
 | 11 | 11.3.2.4 | Bicarbonato de sódio + cloreto | 2/2 |
 | 13 | 13.4.2.1 | Eritromicina + isotretinoína | 2/2 |
-| 13 | 13.6 | Betametasona + gentamicina | 2/2 |
 | 13 | 13.6 | Dexametasona + neomicina | 2/2 |
-| 13 | 13.8.3 | Ácido salicílico + fluorouracilo | 2/2 |
 | 14 | 14.1.1 | Dimetindeno + fenilefrina | 2/2 |
 | 14 | 14.2 | Dexametasona + neomicina | 2/2 |
 | 15 | 15.1.1 | Dexametasona + neomicina | 2/2 |
 | 15 | 15.1.1 | Fluorometolona + neomicina | 2/2 |
 | 15 | 15.1.1 | Prednisolona + neomicina | 2/2 |
 
-## componentes-parcial (104)
+## componentes-parcial (94)
 
 Associação: só alguns componentes têm ficha.
 
@@ -341,9 +336,6 @@ Associação: só alguns componentes têm ficha.
 | 1 | 1.1.1.1 | Benzilpenicilina benzatínica + benzilpenicilina potássica + benzilpenicilina procaínica | 1/3 |
 | 1 | 1.1.7 | Bacitracina + neomicina | 1/2 |
 | 1 | 1.4.2 | Artesunato + mefloquina | 1/2 |
-| 2 | 2.10 | Ácido acetilsalicílico + ácido | 1/2 |
-| 2 | 2.10 | Ácido acetilsalicílico + cafeína | 1/2 |
-| 2 | 2.10 | Ácido acetilsalicílico + codeína + cafeína | 2/3 |
 | 2 | 2.10 | Clorofeniramina + paracetamol | 1/2 |
 | 2 | 2.10 | Paracetamol + bromofeniramina | 1/2 |
 | 2 | 2.10 | Paracetamol + clorofenamina + fenilefrina | 2/3 |
@@ -376,7 +368,6 @@ Associação: só alguns componentes têm ficha.
 | 6 | 6.1.1 | Tirotricina + benzocaína | 1/2 |
 | 6 | 6.1.1 | Tirotricina + cloreto de cetilpiridínio + oxibuprocaína | 1/3 |
 | 6 | 6.2.1 | Carbonato de cálcio + carbonato de magnésio | 1/2 |
-| 6 | 6.2.2.5 | Alginato de sódio + bicarbonato de sódio + carbonato de cálcio | 2/3 |
 | 6 | 6.3.2.1.2 | Ácido cítrico + óxido de magnésio + picossulfato de sódio | 1/3 |
 | 6 | 6.3.2.1.2 | Bisacodilo + sene | 1/2 |
 | 6 | 6.3.2.1.2 | Gelatina + glicerol | 1/2 |
@@ -404,12 +395,10 @@ Associação: só alguns componentes têm ficha.
 | 11 | 11.3.1.2 | Fitina + glutamina + tiamina | 1/3 |
 | 11 | 11.3.1.3 | Alfatocoferol + piridoxina + retinol | 1/3 |
 | 11 | 11.3.1.3 | Cobamamida + cocarboxilase + piridoxina + riboflavina | 1/4 |
-| 11 | 11.3.2.1.1 | Acetato de cálcio + carbonato | 1/2 |
 | 11 | 11.3.2.1.1 | Carbonato de cálcio + lactogluconato de cálcio | 1/2 |
 | 11 | 11.3.2.1.1 | Fosfato tricálcico + colecalciferol | 1/2 |
 | 11 | 11.3.2.1.1 | Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol | 2/3 |
 | 11 | 11.3.2.1.1 | Hidrogenofosfato de cálcio + colecalciferol | 1/2 |
-| 11 | 11.3.2.1.2 | Acetato de cálcio + carbonato | 1/2 |
 | 11 | 11.3.2.4 | Electrólitos + glucose | 1/2 |
 | 12 | 12.2.8 | Electrólitos + glucose | 1/2 |
 | 13 | 13.1.2 | Bacitracina + neomicina | 1/2 |
@@ -417,7 +406,6 @@ Associação: só alguns componentes têm ficha.
 | 13 | 13.2.1 | Ácido salicílico + salicilato | 1/2 |
 | 13 | 13.2.3 | Ácido bórico + ácido salicílico + óxido de zinco e outras | 1/3 |
 | 13 | 13.3.1 | Triamcinolona + ácido | 1/2 |
-| 13 | 13.4.2.1 | Clindamicina + peróxido de benzoílo | 1/2 |
 | 13 | 13.4.2.1 | Eritromicina + acetato de zinco | 1/2 |
 | 13 | 13.4.2.2 | Ciproterona + etinilestradiol | 1/2 |
 | 13 | 13.5 | Dexametasona + clorofenamina | 1/2 |
@@ -428,13 +416,10 @@ Associação: só alguns componentes têm ficha.
 | 13 | 13.6 | Dexametasona + clotrimazol | 1/2 |
 | 13 | 13.6 | Difluocortolona + isoconazol | 1/2 |
 | 13 | 13.6 | Econazol + triamcinolona | 1/2 |
-| 13 | 13.6 | Hidrocortisona + ácido | 1/2 |
 | 13 | 13.6 | Hidrocortisona + natamicina | 1/2 |
 | 13 | 13.7 | Benzocaína + foliculina + retinol | 1/3 |
 | 13 | 13.7 | Dexpantenol + cloro-hexidina | 1/2 |
 | 13 | 13.7 | Retinol + colecalciferol | 1/2 |
-| 13 | 13.8.2 | Lidocaína + prilocaína | 1/2 |
-| 13 | 13.8.3 | Ácido salicílico + ácido | 1/2 |
 | 13 | 13.8.6 | Cistina + piridoxina | 1/2 |
 | 14 | 14.2 | Acetonido de fluocinolona + neomicina + polimixina b | 1/3 |
 | 14 | 14.2 | Dexametasona + neomicina + polimixina b | 2/3 |
