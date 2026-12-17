@@ -213,7 +213,10 @@ const ptSemComerc = [];
 for (const [cod, lista] of Object.entries(PT.dci || {})) {
   for (const d of lista) {
     const k = chave(d);
-    if (!porChave.has(k) && ![...porChave.keys()].some((c) => !c.includes("+") && !k.includes("+") && near(c, k))) ptSemComerc.push({ cod, dci: d });
+    if (porChave.has(k) || [...porChave.keys()].some((c) => !c.includes("+") && !k.includes("+") && near(c, k))) continue;
+    // Só comercializada dentro de uma associação: leva ficha da associação (regra do RG, 17-12-2026).
+    const assoc = k.includes("+") ? [] : [...porChave.keys()].filter((c) => c.includes("+") && c.split(" + ").some((x) => near(x, k)));
+    ptSemComerc.push({ cod, dci: d, ...(assoc.length ? { emAssociacao: assoc.slice(0, 5) } : {}) });
   }
 }
 

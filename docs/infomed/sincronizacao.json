@@ -9,8 +9,8 @@
   "fichas": 1106,
   "comCorrespondencia": 950,
   "semCorrespondencia": 156,
-  "aplicadasMarcas": 78,
-  "aplicadasApres": 84,
+  "aplicadasMarcas": 1,
+  "aplicadasApres": 7,
   "validadasComMarcasNovas": 157,
   "novasPossiveis": 7,
   "dciComercializadasSemFicha": 799,
@@ -4234,8 +4234,7 @@
    "apres": "Cápsula 125 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "metilfenidato",
@@ -4414,8 +4413,7 @@
    "apres": "Cápsula 5 mg, 10 mg, 15 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "quetiapina",
@@ -4601,8 +4599,7 @@
    "apres": "Comprimido revestido 25 mg, 100 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "amissulprida",
@@ -4627,8 +4624,7 @@
    "apres": "Comprimido 50 mg, 200 mg; Solução oral 50 mg/10 ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "amitriptilina",
@@ -11614,8 +11610,7 @@
    "apres": "Pó para inalação 500 µg/dose [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "budesonida-inalada",
@@ -14319,8 +14314,8 @@
    "marcas": "Choliatron [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido 40 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "clotrimazol-vaginal",
@@ -15147,8 +15142,8 @@
    "marcas": "Fluomizin [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido vaginal 10 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "econazol",
@@ -15172,8 +15167,8 @@
    "marcas": "Gyno-Pevaryl, Gyno-Pevaryl Combipack [Infomed, 17-12-2026; não validado]",
    "apres": "Creme vaginal + Óvulo (10 mg/g) + (150 mg); Óvulo 150 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "iodopovidona-g7",
@@ -15202,8 +15197,8 @@
     "Colírio, solução",
     "Solução para gargarejar"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "isoconazol",
@@ -15226,8 +15221,8 @@
    "marcas": "só genéricos (1 titular) [Infomed, 17-12-2026; não validado]",
    "apres": "Creme vaginal 10 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "bacillus-doederlein",
@@ -15250,8 +15245,8 @@
    "marcas": "Normogin [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido vaginal 40 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "benzidamina-g7",
@@ -15277,8 +15272,8 @@
    "formasExcluidas": [
     "Solução para lavagem da boca"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "acido-citrico-citrato-de-potassio-citrato-de-sodio",
@@ -15301,8 +15296,8 @@
    "marcas": "Uralyt-U [Infomed, 17-12-2026; não validado]",
    "apres": "Granulado 145 mg/g + 463 mg/g + 390 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cloreto-de-trospio",
@@ -15327,8 +15322,8 @@
    "marcas": "Spasmoplex, Urivesc SR; genéricos (3 titulares) [Infomed, 17-12-2026; não validado]",
    "apres": "Cápsula de libertação prolongada 60 mg; Comprimido revestido 20 mg; Comprimido revestido por película 20 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "alprostadilo",
@@ -15353,8 +15348,8 @@
    "formasExcluidas": [
     "Creme"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "hidrocortisona",
@@ -15511,8 +15506,7 @@
    "apres": "Comprimido 50 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": true,
-   "aplicarApres": false,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": false
   },
   {
    "id": "gliclazida",
@@ -16043,8 +16037,7 @@
    "apres": "Comprimido 2.5 mg, 5 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "testosterona",
@@ -17373,8 +17366,8 @@
    "marcas": "Qlaira; genéricos (1 titular) [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido revestido por película Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cloromadinona-etinilestradiol",
@@ -17397,8 +17390,8 @@
    "marcas": "Belara; genéricos (1 titular) [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido revestido por película 2 mg + 0.03 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dienogest-valerato-de-estradiol-g8",
@@ -17421,8 +17414,8 @@
    "marcas": "Qlaira; genéricos (1 titular) [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido revestido por película Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "nandrolona-g8",
@@ -17445,8 +17438,8 @@
    "marcas": "Deca-Durabolin [Infomed, 17-12-2026; não validado]",
    "apres": "Solução injetável 50 mg/ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cetoconazol-cushing",
@@ -18464,8 +18457,8 @@
    "marcas": "Rantudil, Rantudil 90 Retard [Infomed, 17-12-2026; não validado]",
    "apres": "Cápsula 60 mg; Cápsula de libertação prolongada 90 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "etodolac",
@@ -18489,8 +18482,8 @@
    "marcas": "Dualgan, Sodolac [Infomed, 17-12-2026; não validado]",
    "apres": "Cápsula 400 mg; Comprimido revestido 300 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "acido-hialuronico",
@@ -18513,8 +18506,8 @@
    "marcas": "Hyalart [Infomed, 17-12-2026; não validado]",
    "apres": "Solução injetável 20 mg/2 ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "condroitina",
@@ -18537,8 +18530,8 @@
    "marcas": "Structum [Infomed, 17-12-2026; não validado]",
    "apres": "Cápsula 500 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "amilase",
@@ -18561,8 +18554,8 @@
    "marcas": "Maxilase [Infomed, 17-12-2026; não validado]",
    "apres": "Xarope 200 U.CEIP/ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "hidroxizina",
@@ -19020,8 +19013,8 @@
    "marcas": "Viternum [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido 6 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "difenidramina",
@@ -19047,8 +19040,8 @@
     "Pomada",
     "Gel"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dimetindeno",
@@ -19074,8 +19067,8 @@
     "Gel",
     "Emulsão cutânea"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "prometazina",
@@ -19098,8 +19091,8 @@
    "marcas": "só genéricos (1 titular) [Infomed, 17-12-2026; não validado]",
    "apres": "Solução injetável 50 mg/2 ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "pseudoefedrina-triprolidina",
@@ -19122,8 +19115,8 @@
    "marcas": "Actifed, Dinaxil [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido 60 mg + 2.5 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cloreto-de-potassio-oral",
@@ -19533,8 +19526,8 @@
    "marcas": "Ketosteril [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido revestido Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "levocarnitina",
@@ -19557,8 +19550,8 @@
    "marcas": "Disocor [Infomed, 17-12-2026; não validado]",
    "apres": "Solução oral 1000 mg/10 ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "alfatocoferol",
@@ -19581,8 +19574,8 @@
    "marcas": "Ve 150 [Infomed, 17-12-2026; não validado]",
    "apres": "Cápsula 150 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "multivitaminas",
@@ -19605,8 +19598,8 @@
    "marcas": "Vitalipid N Adulto, Vitalipid N Infantil [Infomed, 17-12-2026; não validado]",
    "apres": "Emulsão injetável Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "vitaminas-do-complexo-b-biotina",
@@ -19629,8 +19622,8 @@
    "marcas": "Becozyme Forte [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido revestido Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "carbonato-de-calcio-lactogluconato-de-calcio",
@@ -19653,8 +19646,8 @@
    "marcas": "Calcium Sandoz Forte [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido efervescente 875 mg + 1132 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "aspartato-de-magnesio",
@@ -19677,8 +19670,8 @@
    "marcas": "Magnesiocard, Magnesiocard sem açúcar [Infomed, 17-12-2026; não validado]",
    "apres": "Pó para solução oral 1229.6 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cloreto-de-magnesio",
@@ -19701,8 +19694,8 @@
    "marcas": "Magnoral [Infomed, 17-12-2026; não validado]",
    "apres": "Solução oral 1028.4 mg/10 ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "electrolitos-glucose",
@@ -19729,8 +19722,8 @@
     "Solução para hemodiálise ou hemofiltração",
     "Solução para hemofiltração"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cloreto-de-potassio-iv",
@@ -20101,8 +20094,8 @@
    "formasExcluidas": [
     "Solução para hemodiálise ou hemofiltração"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "electrolitos-glucose-g12",
@@ -20129,8 +20122,8 @@
     "Solução para hemodiálise ou hemofiltração",
     "Solução para hemofiltração"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "polistireno-sulfonato-de-sodio",
@@ -20153,8 +20146,8 @@
    "marcas": "Resonium [Infomed, 17-12-2026; não validado]",
    "apres": "Granulado para solução oral ou retal 454 g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "acido-fusidico-topico",
@@ -21683,8 +21676,8 @@
    "marcas": "Polisulfadê [Infomed, 17-12-2026; não validado]",
    "apres": "Pomada 500 U.I./g + 10000 U.I./g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "bacitracina-retinol",
@@ -21707,8 +21700,8 @@
    "marcas": "Bacitracina Zimaia [Infomed, 17-12-2026; não validado]",
    "apres": "Pomada 500 U.I./g + 2000 U.I./g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "sulfadiazina-prata",
@@ -21731,8 +21724,8 @@
    "marcas": "Silvederma [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 10 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "econazol-g13",
@@ -21760,8 +21753,8 @@
     "Creme vaginal + Óvulo",
     "Óvulo"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "piritiona-zinco",
@@ -21785,8 +21778,8 @@
    "marcas": "Z.P. Dermil [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 5 mg/g; Suspensão cutânea 20 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "benzoato-de-benzilo",
@@ -21809,8 +21802,8 @@
    "marcas": "Acarilbial [Infomed, 17-12-2026; não validado]",
    "apres": "Solução cutânea 277 mg/ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "alcatrao-mineral",
@@ -21833,8 +21826,8 @@
    "marcas": "Tarmed [Infomed, 17-12-2026; não validado]",
    "apres": "Champô 40 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "peroxido-de-benzoilo",
@@ -21857,8 +21850,8 @@
    "marcas": "Benzac 5, Benzac Wash 5, Peroxiben [Infomed, 17-12-2026; não validado]",
    "apres": "Gel 50 mg/g, 100 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "butirato-de-hidrocortisona",
@@ -21883,8 +21876,8 @@
    "marcas": "Locoid, Locoid Capilar, Locoid Crelo, Locoid Lipocreme [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 1 mg/g; Emulsão cutânea 1 mg/g; Solução cutânea 1 mg/ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "desonida",
@@ -21908,8 +21901,8 @@
    "marcas": "Zotinar, Zotinar Capilar [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 1 mg/g; Solução cutânea 1 mg/ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexametasona-g13",
@@ -21941,8 +21934,8 @@
     "Solução injetável ou para perfusão",
     "Comprimido"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexametasona-clorofenamina",
@@ -21965,8 +21958,8 @@
    "marcas": "Dexaval A [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 1 mg/g + 10 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "desonida-neomicina",
@@ -21989,8 +21982,8 @@
    "marcas": "Zotinar N [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 1 mg/g + 3 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexametasona-clioquinol",
@@ -22013,8 +22006,8 @@
    "marcas": "Dexaval V [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 1 mg/g + 30 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexametasona-clotrimazol",
@@ -22037,8 +22030,8 @@
    "marcas": "Baycuten [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 0.4 mg/g + 10 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexametasona-neomicina",
@@ -22063,8 +22056,8 @@
    "formasExcluidas": [
     "Colírio, solução"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "difluocortolona-isoconazol",
@@ -22087,8 +22080,8 @@
    "marcas": "Travocort [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 1 mg/g + 10 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "econazol-triamcinolona",
@@ -22111,8 +22104,8 @@
    "marcas": "Pevisone [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 10 mg/g + 1 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexpantenol",
@@ -22136,8 +22129,8 @@
    "marcas": "Bepanthene, Recreol [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 50 mg/g; Pomada 50 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexpantenol-cloro-hexidina",
@@ -22160,8 +22153,8 @@
    "marcas": "Bepanthene Plus [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 50 mg/g + 5 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "oxido-de-zinco",
@@ -22185,8 +22178,8 @@
    "marcas": "Halibut, Lassadermil, Óleo-Dermosina Simples, Olidermil [Infomed, 17-12-2026; não validado]",
    "apres": "Pomada 150 mg/g, 250 mg/g; Suspensão cutânea 400 mg/g, 500 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "colagenase",
@@ -22209,8 +22202,8 @@
    "marcas": "Ulcerase [Infomed, 17-12-2026; não validado]",
    "apres": "Pomada 0.6 U/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "clorofenoxamina-g13",
@@ -22233,8 +22226,8 @@
    "marcas": "Systral [Infomed, 17-12-2026; não validado]",
    "apres": "Pomada 15 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "hidrocortisona-acido-fusidico",
@@ -22257,8 +22250,8 @@
    "marcas": "Fucidine H [Infomed, 17-12-2026; não validado]",
    "apres": "Creme 10 mg/g + 20 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "hidrocortisona-bacitracina-neomicina",
@@ -22570,8 +22563,8 @@
    "marcas": "Avamys, Fluvyon, Furoato de Fluticasona Bluepharma; genéricos (1 titular) [Infomed, 17-12-2026; não validado]",
    "apres": "Suspensão para pulverização nasal 27.5 µg/dose [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "dexametasona-g14",
@@ -22603,8 +22596,8 @@
     "Solução injetável ou para perfusão",
     "Comprimido"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "ofloxacina-g14",
@@ -22632,8 +22625,8 @@
     "Gel oftálmico",
     "Colírio, solução em recipiente unidose"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cloranfenicol-oftalmico",
@@ -24003,8 +23996,8 @@
    "formasExcluidas": [
     "Creme"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "levofloxacina-g15",
@@ -24030,8 +24023,8 @@
     "Comprimido revestido por película",
     "Solução para perfusão"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "prednisolona-neomicina-sulfacetamida",
@@ -24054,8 +24047,8 @@
    "marcas": "Meocil [Infomed, 17-12-2026; não validado]",
    "apres": "Pomada oftálmica 5 mg/g + 5 mg/g + 100 mg/g [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "clotrimazol",
@@ -24086,8 +24079,8 @@
     "Cápsula mole vaginal",
     "Creme vaginal"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "cetorolac",
@@ -24113,8 +24106,8 @@
     "Solução injetável",
     "Comprimido revestido"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "flurbiprofeno-g15",
@@ -24141,8 +24134,8 @@
     "Solução para pulverização bucal",
     "Penso impregnado"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "oximetazolina-g15",
@@ -24169,8 +24162,8 @@
     "Gotas nasais, solução",
     "Solução para inalação por nebulização"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "clonidina-g15",
@@ -24195,8 +24188,8 @@
    "formasExcluidas": [
     "Comprimido"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "retinol",
@@ -24221,8 +24214,8 @@
    "formasExcluidas": [
     "Cápsula"
    ],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "netilmicina-oftalmica",
@@ -25330,8 +25323,8 @@
    "marcas": "Anandron [Infomed, 17-12-2026; não validado]",
    "apres": "Comprimido 150 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "flumazenilo",
@@ -25845,8 +25838,8 @@
    "marcas": "Rabipur [Infomed, 17-12-2026; não validado]",
    "apres": "Pó e solvente para solução injetável em seringa pré-cheia 2.5 U.I./1 ml [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "vacina-pneumococica-poliosidica",
@@ -25869,8 +25862,8 @@
    "marcas": "Pneumovax 23 [Infomed, 17-12-2026; não validado]",
    "apres": "Solução injetável em seringa pré-cheia Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "lisado-de-escherichia-coli",
@@ -25893,8 +25886,8 @@
    "marcas": "Uro-Vaxom [Infomed, 17-12-2026; não validado]",
    "apres": "Cápsula 6 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "lisados-polibacterianos",
@@ -25917,8 +25910,8 @@
    "marcas": "Lantigen B [Infomed, 17-12-2026; não validado]",
    "apres": "Suspensão oral Associação [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "ioexol",
@@ -26067,8 +26060,7 @@
    "apres": "Comprimido 400 mg; Comprimido revestido 45 mg, 125 mg, 450 mg; Comprimido revestido por película 500 mg [Infomed, 17-12-2026; não validado]",
    "formasExcluidas": [],
    "aplicarMarcas": false,
-   "aplicarApres": true,
-   "erro": "formato da ficha no ficheiro não reconhecido"
+   "aplicarApres": true
   },
   {
    "id": "ginkgo",
@@ -31990,7 +31982,10 @@
   },
   {
    "cod": "1.1.1.4",
-   "dci": "Piperacilina"
+   "dci": "Piperacilina",
+   "emAssociacao": [
+    "piperacilina + tazobactam"
+   ]
   },
   {
    "cod": "1.1.2.1",
@@ -32022,7 +32017,14 @@
   },
   {
    "cod": "1.1.7",
-   "dci": "Neomicina"
+   "dci": "Neomicina",
+   "emAssociacao": [
+    "bacitracina + neomicina",
+    "acetonido fluocinolona + neomicina",
+    "dexametasona + neomicina",
+    "desonida + neomicina",
+    "acetonido fluocinolona + neomicina + polimixina b"
+   ]
   },
   {
    "cod": "1.1.7",
@@ -32042,7 +32044,12 @@
   },
   {
    "cod": "1.1.11",
-   "dci": "Bacitracina"
+   "dci": "Bacitracina",
+   "emAssociacao": [
+    "bacitracina + neomicina",
+    "bacitracina + polimixina b",
+    "bacitracina + retinol"
+   ]
   },
   {
    "cod": "1.1.11",
@@ -32150,7 +32157,10 @@
   },
   {
    "cod": "2.9.1",
-   "dci": "Clorodiazepóxido"
+   "dci": "Clorodiazepóxido",
+   "emAssociacao": [
+    "brometo clidinio + clorodiazepoxido"
+   ]
   },
   {
    "cod": "2.9.1",
@@ -32294,7 +32304,10 @@
   },
   {
    "cod": "3.4.2.1",
-   "dci": "Cilazapril"
+   "dci": "Cilazapril",
+   "emAssociacao": [
+    "cilazapril + hidroclorotiazida"
+   ]
   },
   {
    "cod": "3.4.2.1",
@@ -32358,7 +32371,10 @@
   },
   {
    "cod": "3.6",
-   "dci": "Escina"
+   "dci": "Escina",
+   "emAssociacao": [
+    "escina + salicilato dietilamina"
+   ]
   },
   {
    "cod": "3.6",
@@ -32506,7 +32522,10 @@
   },
   {
    "cod": "5.2.2",
-   "dci": "Sobrerol"
+   "dci": "Sobrerol",
+   "emAssociacao": [
+    "carbocisteina + sobrerol"
+   ]
   },
   {
    "cod": "5.2.3",
@@ -32538,7 +32557,11 @@
   },
   {
    "cod": "6.1.1",
-   "dci": "Cloreto de cetilpiridínio"
+   "dci": "Cloreto de cetilpiridínio",
+   "emAssociacao": [
+    "benzidamina + cloreto cetilpiridinio",
+    "cloreto cetilpiridinio + oxibuprocaina + tirotricina"
+   ]
   },
   {
    "cod": "6.1.1",
@@ -32578,7 +32601,11 @@
   },
   {
    "cod": "6.1.1",
-   "dci": "Tirotricina"
+   "dci": "Tirotricina",
+   "emAssociacao": [
+    "benzocaina + tirotricina",
+    "cloreto cetilpiridinio + oxibuprocaina + tirotricina"
+   ]
   },
   {
    "cod": "6.2.1",
@@ -32794,11 +32821,18 @@
   },
   {
    "cod": "8.5.1.3",
-   "dci": "Nomegestrol"
+   "dci": "Nomegestrol",
+   "emAssociacao": [
+    "estradiol + nomegestrol"
+   ]
   },
   {
    "cod": "8.5.1.3",
-   "dci": "Noretisterona"
+   "dci": "Noretisterona",
+   "emAssociacao": [
+    "estradiol + noretisterona",
+    "estradiol + noretisterona + relugolix"
+   ]
   },
   {
    "cod": "8.5.1.3",
@@ -32806,7 +32840,10 @@
   },
   {
    "cod": "8.6",
-   "dci": "Lutropina alfa"
+   "dci": "Lutropina alfa",
+   "emAssociacao": [
+    "folitropina alfa + lutropina alfa"
+   ]
   },
   {
    "cod": "9.1.1",
@@ -32930,7 +32967,12 @@
   },
   {
    "cod": "11.3.1.3",
-   "dci": "Vitaminas do complexo b"
+   "dci": "Vitaminas do complexo b",
+   "emAssociacao": [
+    "acido ascorbico + colecalciferol + retinol + vitaminas complexo b",
+    "biotina + vitaminas complexo b",
+    "folinato calcio + vitaminas complexo b"
+   ]
   },
   {
    "cod": "11.3.1.3",
@@ -33058,7 +33100,10 @@
   },
   {
    "cod": "13.3.1",
-   "dci": "Calcipotriol"
+   "dci": "Calcipotriol",
+   "emAssociacao": [
+    "betametasona + calcipotriol"
+   ]
   },
   {
    "cod": "13.3.1",
@@ -33086,7 +33131,10 @@
   },
   {
    "cod": "13.5",
-   "dci": "Difluocortolona"
+   "dci": "Difluocortolona",
+   "emAssociacao": [
+    "difluocortolona + isoconazol"
+   ]
   },
   {
    "cod": "13.5",

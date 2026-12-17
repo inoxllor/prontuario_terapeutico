@@ -11,7 +11,12 @@
  * pelo Infomed). As DCI sem ficha e sem fonte automática (nem CIMA nem EMA) ficam como
  * «relevância a confirmar no Infomed»: continuam a contar até alguém as excluir com motivo.
  *
- * Uso: node scripts/cobertura.mjs [--triagem triagem.json] --md saida.md --json saida.json
+ * Sem medicamento comercializado em Portugal (decisão do RG, 17-12-2026): com --infomed, as DCI
+ * sem ficha que o catálogo do Infomed não tem como autorizadas e comercializadas (nem sozinhas
+ * nem dentro de uma associação) saem da contagem, mas continuam listadas no relatório.
+ * Se ganharem ficha ou voltarem a ser comercializadas, voltam a contar na execução seguinte.
+ *
+ * Uso: node scripts/cobertura.mjs [--triagem triagem.json] [--infomed sincronizacao.json] --md saida.md --json saida.json
  *   --triagem: saída de scripts/triagem_sem_cima.py (motivo de cada DCI sem ficha).
  */
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
@@ -21,7 +26,7 @@ import { extrairPT, extrairBase } from "./lib/dados.mjs";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
-const fMd = arg("--md"), fJson = arg("--json"), fTri = arg("--triagem");
+const fMd = arg("--md"), fJson = arg("--json"), fTri = arg("--triagem"), fInf = arg("--infomed");
 if (!fMd || !fJson) { console.error("Uso: --md saida.md --json saida.json [--triagem triagem.json]"); process.exit(2); }
 
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -44,6 +49,10 @@ const fichas = [...porId.values()];
 const fExc = join(raiz, "docs", "cobertura", "excluidas.json");
 const excluidas = existsSync(fExc) ? JSON.parse(readFileSync(fExc, "utf8")).dci || [] : [];
 const excl = (g, n) => excluidas.find((e) => String(e.grupo) === g && nd(e.dci) === nd(n));
+const infomed = fInf && existsSync(resolve(fInf)) ? JSON.parse(readFileSync(resolve(fInf), "utf8")) : null;
+const dataInfomed = infomed?.resumo?.catalogo?.data || "";
+const semComerc = (c, n) => infomed?.ptSemComercializacao?.find((x) => x.cod === c && nd(x.dci) === nd(n) && !x.emAssociacao);
+const MOTIVO_COMERC = `sem medicamento autorizado e comercializado em Portugal (Infomed, ${dataInfomed}); excluída por decisão do RG de 17-12-2026`;
 const triagem = fTri ? JSON.parse(readFileSync(resolve(fTri), "utf8")) : [];
 const motivoTri = (c, n) => triagem.find((t) => t.codigo === c && nd(t.dci) === nd(n))?.categoria;
 
@@ -90,6 +99,7 @@ for (const c of Object.keys(PT.dci)) for (const n of PT.dci[c]) {
   }
   const o = fichas.find((d) => near(nd(n), nd(d.dci)));
   if (o) { G.outroGrupo++; linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "noutro-grupo", id: o.id }); continue; }
+  if (semComerc(c, n)) { G.excluidas++; linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "excluida", motivo: MOTIVO_COMERC, automatica: true }); continue; }
   G.semFicha++;
   const m = motivoTri(c, n) || (n.includes("+") ? "associacao" : "sem-triagem");
   const soInfomed = ["sem-fonte", "sem-componentes", "componentes-parcial"].includes(m);
@@ -123,7 +133,7 @@ out.push("Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.y
 out.push(`- DCI na classificação do PT (11.ª ed.): **${T.total}**; excluídas com motivo: ${T.excluidas}; **relevantes: ${relevantes}**.`);
 out.push(`- Com ficha no grupo: **${T.cobertas} (${pct(T.cobertas, relevantes)})**; com ficha só noutro grupo: ${T.outroGrupo}; sem ficha: ${T.semFicha} (${T.aConfirmarInfomed} só resolúveis com o Infomed/RCM português).`);
 out.push(`- Fichas que cobrem DCI do PT: ${cobertas.length}; validadas: ${cobertas.filter((l) => l.estado === "validada").length} (${pct(cobertas.filter((l) => l.estado === "validada").length, relevantes)} das relevantes).`, "");
-out.push("**Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo (por exemplo, sem AIM em Portugal confirmado no Infomed). As DCI sem fonte automática não são excluídas por suposição: ficam «a confirmar no Infomed».", "");
+out.push("**Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.", "");
 
 out.push("## Cobertura por grupo", "");
 out.push("| Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|");
@@ -156,6 +166,17 @@ for (const g of Object.keys(grupos).sort((a, b) => a - b)) {
   for (const l of L) out.push(`- ${l.codigo} ${l.dci} — ${MOTIVOS[l.motivo] || l.motivo}${l.soInfomed ? " **(Infomed)**" : ""}`);
   out.push("", "</details>", "");
 }
+const exc = linhas.filter((l) => l.situacao === "excluida");
+if (exc.length) {
+  out.push(`## Excluídas da contagem (${exc.length})`, "");
+  for (const g of Object.keys(grupos).sort((a, b) => a - b)) {
+    const L = exc.filter((l) => String(l.grupo) === g);
+    if (!L.length) continue;
+    out.push(`<details><summary>Grupo ${g} — ${L.length} excluídas</summary>`, "");
+    for (const l of L) out.push(`- ${l.codigo} ${l.dci} — ${l.automatica ? "sem medicamento comercializado em Portugal (Infomed)" : l.motivo}`);
+    out.push("", "</details>", "");
+  }
+}
 const og = linhas.filter((l) => l.situacao === "noutro-grupo");
 if (og.length) {
   out.push(`## Com ficha só noutro grupo (${og.length})`, "", "Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de um fármaco sistémico): não conta como coberta.", "");
@@ -164,5 +185,5 @@ if (og.length) {
   out.push("", "</details>", "");
 }
 writeFileSync(resolve(fMd), out.join("\n") + "\n");
-writeFileSync(resolve(fJson), JSON.stringify({ data: hoje, criterio: "PT 11.ª ed. menos docs/cobertura/excluidas.json", totais: { ...T, relevantes }, grupos, dci: linhas }, null, 1) + "\n");
+writeFileSync(resolve(fJson), JSON.stringify({ data: hoje, criterio: "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)", totais: { ...T, relevantes }, grupos, dci: linhas }, null, 1) + "\n");
 console.log(JSON.stringify({ ...T, relevantes, cobertura: pct(T.cobertas, relevantes) }));

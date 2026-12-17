@@ -80,7 +80,7 @@ jobs:
           node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
           python3 -u scripts/triagem_sem_cima.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx \
             --saida-md docs/cobertura/triagem.md --saida-json docs/cobertura/triagem.json
-          node scripts/cobertura.mjs --triagem docs/cobertura/triagem.json --md docs/cobertura/cobertura.md --json docs/cobertura/cobertura.json | tee /tmp/cobertura.json
+          node scripts/cobertura.mjs --triagem docs/cobertura/triagem.json --infomed docs/infomed/sincronizacao.json --md docs/cobertura/cobertura.md --json docs/cobertura/cobertura.json | tee /tmp/cobertura.json
       - name: Total, versões e validação
         run: |
           node scripts/atualizar-total-fichas.mjs
