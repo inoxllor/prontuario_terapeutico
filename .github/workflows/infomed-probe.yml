@@ -1,5 +1,10 @@
 name: INFOMED read-only probe
 on:
+  pull_request:
+    paths:
+      - 'scripts/infomed_probe.py'
+      - 'docs/INFOMED_RCM_PILOT.md'
+      - '.github/workflows/infomed-probe.yml'
   workflow_dispatch:
   schedule:
     - cron: "23 5 * * 1"
