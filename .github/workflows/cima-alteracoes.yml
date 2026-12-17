@@ -1,0 +1,37 @@
+name: Alterações de FT na CIMA
+
+# Uma vez por semana cruza o registro de cambios da CIMA com as fichas que
+# ligam a uma FT da CIMA e abre uma issue com as que mudaram. Não altera fichas.
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Procurar alterações dos últimos N dias"
+        required: false
+        default: "7"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cruzar alterações
+        id: cruzar
+        run: |
+          python3 scripts/cima_alteracoes.py --dias "${{ github.event.inputs.dias || '7' }}" --saida /tmp/alteracoes.md | tee /tmp/resumo.json
+          echo "n=$(python3 -c "import json;print(json.load(open('/tmp/resumo.json'))['alteradas'])")" >> "$GITHUB_OUTPUT"
+      - name: Abrir issue
+        if: steps.cruzar.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --title "Alterações de FT na CIMA — $(date +%Y-%m-%d)" --body-file /tmp/alteracoes.md
