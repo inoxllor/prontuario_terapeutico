@@ -1,0 +1,40 @@
+name: Catálogo integral CIMA
+
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalogo-cima-integral
+  cancel-in-progress: false
+
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependência HTTP
+        run: python -m pip install requests
+      - name: Descarregar catálogo completo CIMA
+        run: |
+          python scripts/catalogo_cima_completo.py \
+            --saida resultados/catalogo-cima \
+            --intervalo 0.12 \
+            --retries 4
+      - name: Publicar inventário como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalogo-cima-integral-${{ github.run_id }}
+          path: resultados/catalogo-cima/
+          if-no-files-found: error
+          retention-days: 90
