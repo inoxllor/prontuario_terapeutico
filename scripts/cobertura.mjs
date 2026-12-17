@@ -51,7 +51,11 @@ const excluidas = existsSync(fExc) ? JSON.parse(readFileSync(fExc, "utf8")).dci 
 const excl = (g, n) => excluidas.find((e) => String(e.grupo) === g && nd(e.dci) === nd(n));
 const infomed = fInf && existsSync(resolve(fInf)) ? JSON.parse(readFileSync(resolve(fInf), "utf8")) : null;
 const dataInfomed = infomed?.resumo?.catalogo?.data || "";
-const semComerc = (c, n) => infomed?.ptSemComercializacao?.find((x) => x.cod === c && nd(x.dci) === nd(n) && !x.emAssociacao);
+// Verificação direta no Infomed: estas foram encontradas (ou ficam a confirmar) e continuam a contar.
+const fVer = join(raiz, "docs", "cobertura", "comercializadas-verificadas.json");
+const verificadas = existsSync(fVer) ? JSON.parse(readFileSync(fVer, "utf8")).dci || [] : [];
+const semComerc = (c, n) => !verificadas.some((v) => v.codigo === c && nd(v.dci) === nd(n))
+  && infomed?.ptSemComercializacao?.find((x) => x.cod === c && nd(x.dci) === nd(n) && !x.emAssociacao);
 const MOTIVO_COMERC = `sem medicamento autorizado e comercializado em Portugal (Infomed, ${dataInfomed}); excluída por decisão do RG de 17-12-2026`;
 const triagem = fTri ? JSON.parse(readFileSync(resolve(fTri), "utf8")) : [];
 const motivoTri = (c, n) => triagem.find((t) => t.codigo === c && nd(t.dci) === nd(n))?.categoria;
