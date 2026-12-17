@@ -37,6 +37,18 @@ export interface FichaV1 {
   validada?: string;
   /** quem validou (por exemplo "RG") */
   revisor?: string;
+  /** versão do registo da ficha (versoes.json); só nas fichas publicadas, nunca no formato v1 dos ficheiros */
+  versao?: InfoVersao;
+}
+
+/** Versão de uma ficha publicada: número, data e autor da última alteração registada. */
+export interface InfoVersao {
+  numero: number;
+  /** AAAA-MM-DD da alteração registada; null quando a alteração ainda não foi registada */
+  em: string | null;
+  autor: string | null;
+  /** true quando o conteúdo mudou desde o último registo (correr scripts/versoes.mjs --atualizar) */
+  pendente: boolean;
 }
 
 export interface Classificacao {

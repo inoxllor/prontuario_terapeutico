@@ -6,17 +6,18 @@ Fases do briefing v2.0. Cada fase termina numa versão funcional e testada; não
 
 Definidos pelo RG. Cada critério tem a sua verificação; só se marca quando a verificação passa.
 
+Em 17-12-2026 o RG retirou dos critérios da 3.0 o servidor (módulos institucionais com permissões e testes de autorização no backend): passa para depois da 3.0, nas Fases 5–6.
+
 | Critério | Verificação | Estado |
 |---|---|---|
 | A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ✅ v2 (ATC incluído) |
-| Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel; revisão `ui-ux-tester` | ⏳ parcial (testes corridos em Pixel 7) |
+| Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel (incl. alvos de toque ≥24 px); revisão de usabilidade | ✅ automático (Pixel 7, [revisão de 17-12-2026](docs/revisoes/2026-12-17-usabilidade-telemovel.md)) · ⏳ teste manual com leitor de ecrã (TalkBack/VoiceOver) e em iPhone |
 | PWA funciona offline | Teste Playwright offline | ✅ v1 e v2 (testado em Chromium; falta confirmar em iPhone/Safari) |
-| Dados existentes preservados | `npm run validar` (459 fichas); teste de ida e volta v1 → v2 | ✅ v1 · ⏳ v2 |
+| Dados existentes preservados | `npm run validar`; teste de ida e volta v1 → v2; a v2 lê o esquema v2 com o mesmo texto em todas as fichas (`dados-v2.test.ts`) | ✅ v1 · ✅ v2 (17-12-2026) |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
-| Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | 🔄 alterações locais registadas (v2); edição base pelo git/CHANGELOG; autor e versão por ficha na Fase 2 |
+| Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ✅ versão, data e autor por ficha (`versoes.json`, mostrados em «Fonte e histórico»); alterações locais registadas; edição base pelo git/CHANGELOG |
 | Verificador de interações validado | Casos de referência aprovados pelo RG passam | 🔄 20 casos propostos e a passar; ⛔ aprovação do RG |
 | Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas, aprovados pelo RG em 2026-12-11) |
-| Módulos institucionais respeitam permissões | Testes de autorização no backend | ⏳ Fases 5–6 |
 | Testes automatizados essenciais passam | CI verde no `main` | ✅ |
 | Sem vulnerabilidades críticas conhecidas | `npm audit --audit-level=high` no CI; revisão `code-reviewer` | ✅ |
 
@@ -54,7 +55,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
-| 2.1 | Esquema v2 (ver DATA_MODEL.md) e conversão v1 → v2 | ✅ conversão e teste (app/src/domain/esquema.ts); a app ainda lê o formato v1 | Ida e volta sem perda; tudo "não validada" |
+| 2.1 | Esquema v2 (ver DATA_MODEL.md) e conversão v1 → v2 | ✅ conversão e teste (app/src/domain/esquema.ts); desde 17-12-2026 a app lê as fichas publicadas no esquema v2 (aprovado pelo RG) | Ida e volta sem perda; tudo "não validada" |
 | 2.2 | "Informação não disponível ou não validada." em campos vazios | ✅ v2 · ✅ v1 | Nenhum campo vazio aparece em branco |
 | 2.2b | Preencher o campo `vias` das 459 fichas a partir do relatório de vias deduzidas, revisto pelo RG | ⛔ revisão clínica | Aviso "sem vias" = 0 |
 | 2.3 | Códigos ATC a partir de fonte oficial, com fonte e data | ✅ dados (459/459, não validados) · ⛔ revisão das escolhas pelo RG (`docs/revisoes/atc-2026-12-11.md`) | Cada código com proveniência |

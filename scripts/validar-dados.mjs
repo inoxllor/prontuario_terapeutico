@@ -5,6 +5,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { extrairPT, extrairBase, validarConjunto } from "./lib/dados.mjs";
 import { validarAtc } from "./lib/atc.mjs";
+import { fichasPublicadas, lerRegisto, versaoDe } from "./lib/versoes.mjs";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const html = readFileSync(join(raiz, "index.html"), "utf8");
@@ -30,6 +31,15 @@ else {
   const ra = validarAtc(atc, ids);
   erros.push(...ra.erros);
   for (const [a, n] of Object.entries(ra.avisos)) r.avisos[a] = (r.avisos[a] || 0) + n;
+}
+// Versão por ficha (versoes.json): fora de dia só avisa — a app mostra «alteração ainda não registada».
+const versoes = ler("versoes.json");
+if (versoes && versoes.erro) erros.push(versoes.erro);
+else if (!versoes || typeof versoes.fichas !== "object") erros.push("versoes.json: falta o objeto fichas");
+else {
+  const registo = lerRegisto(raiz);
+  const pend = [...fichasPublicadas(raiz)].filter(([id, f]) => versaoDe(registo, id, f).pendente).length;
+  if (pend) r.avisos["ficha alterada sem versão registada (node scripts/versoes.mjs --atualizar)"] = pend;
 }
 console.log(`Fichas verificadas: ${r.total} (${pacotes.length} origens)`);
 console.log("Avisos (não bloqueiam):");

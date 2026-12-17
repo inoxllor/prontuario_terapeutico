@@ -48,7 +48,7 @@ export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: Func
         <label>Creatinina sérica<input className={campo} inputMode="decimal" value={v.scr ?? ""} onChange={set("scr")} name="creatinina" /></label>
         <label>Unidade<select className={campo} value={v.u === "umol" ? "umol" : "mg"} onChange={set("u")} name="unidade"><option value="mg">mg/dL</option><option value="umol">µmol/L</option></select></label>
         <label>Peso no Cockcroft-Gault<select className={campo} value={v.wm ?? "auto"} onChange={set("wm")} name="modo-peso"><option value="auto">Automático</option><option value="tbw">Peso real</option><option value="ibw">Peso ideal</option><option value="adj">Peso ajustado</option></select></label>
-        <label className="flex items-center gap-2 col-span-2 sm:col-span-1"><input type="checkbox" checked={!!v.r1} onChange={set("r1")} /> Arredondar Cr &lt;1,0 para 1,0 mg/dL</label>
+        <label className="flex items-center gap-2 min-h-11 col-span-2 sm:col-span-1"><input type="checkbox" checked={!!v.r1} onChange={set("r1")} className="size-5 shrink-0" /> Arredondar Cr &lt;1,0 para 1,0 mg/dL</label>
       </div>
       <div className="mt-4" data-testid="resultado-renal" aria-live="polite">
         {!r ? <p className="text-mut text-sm">Introduza valores válidos. Esta calculadora utiliza equações para adultos (18–120 anos); não se destina a crianças, gravidez ou lesão renal aguda.</p> : (

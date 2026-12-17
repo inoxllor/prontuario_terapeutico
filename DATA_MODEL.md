@@ -61,7 +61,12 @@ Regras de conversão v1 → v2 (script, sem alterar texto clínico): cada campo 
 - Diferenças face à proposta acima, para não perder dados da v1: `marcas` fica texto (não lista); campos extra `subgrupo {codigo, nome}`, `interacoesTexto` (`intx`), `referencias` (`fonte`), `notas`, `atualizadoEm`, `revisor`, `esquema`.
 - Interações: `gravidade` 3 → grave, 2 → moderada, 1 → ligeira (validado pelo RG em 2026-12-10); a escala 1–3 da v1 fica também em `escalaV1`.
 - Listas (`vias`, `classes`, `alvo`) são separadas por vírgula; ao voltar à v1 são unidas com ", " (é o formato de todas as fichas atuais).
-- A aplicação continua a ler o formato v1; a troca para o esquema v2 no armazenamento será uma alteração incompatível e pede aprovação.
+- Desde 17-12-2026 (aprovado pelo RG, decisão D27) a v2 lê as fichas publicadas no esquema v2: `scripts/extrair-base.mjs` converte no build cada ficheiro (`base.json`, `edicao/gNN.json`, `farmacos.json`) com `paraV2` para `app/public/data/`, com os mesmos nomes. `app/src/services/dados.ts` valida a forma (`lerMedicamento`; ficha malformada é rejeitada, nunca completada) e aceita ainda o formato v1 de uma cópia local antiga. Os ficheiros de origem no repositório continuam no formato v1 (a v1 em `/v1/`, os bots e os scripts de dados leem-nos assim); as fichas do utilizador (localStorage) também.
+- `versao`: `{numero, em, autor, pendente}` vindo de `versoes.json` (ver abaixo); só nas fichas publicadas, `null` noutras.
+
+### Versão por ficha (`versoes.json`)
+
+Ficheiro na raiz, gerado por `node scripts/versoes.mjs --atualizar` (não editar à mão): para cada id publicado guarda `versao` (inteiro), `em` (AAAA-MM-DD), `autor` e `hash` (SHA-256 do conteúdo da ficha, chaves ordenadas, 16 caracteres). Quem altera fichas corre o script com o seu nome (`VERSOES_AUTOR="Nome"` ou o nome do git): as fichas cujo hash mudou sobem uma versão. Sem isso, a ficha aparece como «Versão N: alteração ainda não registada» e `npm run validar` avisa (não bloqueia, para não travar os PR dos bots). O registo inicial (versão 1 de todas as fichas, 17-12-2026) tem o autor «registo inicial do projeto»; a autoria anterior está no histórico do git.
 
 ### Códigos ATC (tarefa 2.3, decisão D16)
 
