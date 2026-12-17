@@ -68,3 +68,14 @@ Validated in GitHub Actions on 17 December 2026:
 
 The extractor `scripts/infomed_rcm_extract.py` now emits sections 1–10 and subsections 4.1–4.9, 5.1–5.3 and 6.1–6.6 with page numbers, raw extracted text, PDF metadata and SHA-256. It does not interpret clinical meaning or update the medicine catalogue. The workflow now includes this extraction step; its first run is pending.
 
+
+## Extraction validation result
+
+The full GitHub Actions workflow completed successfully on 17 December 2026. PyMuPDF extracted all top-level sections 1–10 and all expected subsections 4.1–4.9, 5.1–5.3 and 6.1–6.6 from the 13-page Afebryl RCM. No top-level section was missing. Section 4.2 was retained with the original Portuguese text and page provenance. The generated JSON records the source medicine ID, filename, PDF metadata, SHA-256, page count, extracted sections and a mandatory review flag.
+
+Acceptance status for this one-document pilot: catalogue search **passed**, one RCM download **passed**, PDF integrity check **passed**, structured section extraction **passed**. No production medicine data was modified. The PDF and extraction JSON remain in the temporary GitHub Actions artifact and are not committed to the repository.
+
+## Next phase
+
+Expand the controlled pilot to five medicines with different pharmaceutical forms, then build the incremental catalogue synchronizer. The full synchronizer must deduplicate by MED ID/AIM/presentation, track changed RCMs by SHA-256, and create reviewable JSON proposals; it must not write clinical content directly into production fiches.
+
