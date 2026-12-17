@@ -84,8 +84,10 @@ async function main() {
   }
   const all = [...found.values()].sort((a, b) => a.dci.localeCompare(b.dci, "pt"));
   if (!all.length) throw new Error("Não foram encontradas DCI nos ficheiros edicao/g*.json.");
-  const offset = ((RUN_NUMBER - 1) * BATCH_SIZE) % all.length;
-  const batch = Array.from({ length: Math.min(BATCH_SIZE, all.length) }, (_, i) => all[(offset + i) % all.length]);
+  const pageCount = Math.ceil(all.length / BATCH_SIZE);
+  const page = (RUN_NUMBER - 1) % pageCount;
+  const offset = page * BATCH_SIZE;
+  const batch = all.slice(offset, offset + BATCH_SIZE);
   const results = [];
   for (const item of batch) {
     const [cima, rxnav, openfda] = await Promise.all([
