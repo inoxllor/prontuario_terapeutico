@@ -43,7 +43,7 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
       <form onSubmit={juntar} className="pt-card p-3 flex gap-2 flex-wrap">
         <label className="sr-only" htmlFor="cmp-in">Fármaco a comparar</label>
         <input id="cmp-in" list="cmp-dl" value={texto} onChange={(e) => setTexto(e.target.value)} disabled={sel.length >= MAX_COMPARAR}
-          placeholder={sel.length >= MAX_COMPARAR ? `Máximo de ${MAX_COMPARAR} fármacos` : "Escreva um fármaco e prima Enter"}
+          placeholder={sel.length >= MAX_COMPARAR ? `Máximo de ${MAX_COMPARAR} fármacos` : "Nome do fármaco"}
           className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
         <datalist id="cmp-dl">{fichas.map((f) => <option key={f.id} value={f.dci} />)}</datalist>
         <button className="min-h-11 rounded-lg bg-acc text-onacc px-4 font-medium disabled:opacity-60" disabled={sel.length >= MAX_COMPARAR}>Juntar</button>
@@ -65,7 +65,7 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
           </div>
           <label className="flex items-center gap-2 mt-3 min-h-11 text-sm"><input type="checkbox" checked={so} onChange={(e) => setSo(e.target.checked)} className="size-5" /> Mostrar só os campos diferentes</label>
           <div className="overflow-x-auto mt-2" data-testid="comparacao">
-            <table className="w-full border-collapse text-sm table-fixed" style={{ minWidth: `${sel.length * 15}rem` }}>
+            <table className="w-full border-collapse text-sm table-fixed" style={{ minWidth: `${sel.length * 11}rem` }}>
               <caption className="sr-only">Comparação de {sel.map((f) => f.dci).join(", ")}</caption>
               <thead>
                 <tr>{sel.map((f) => (

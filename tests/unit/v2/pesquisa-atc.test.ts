@@ -48,3 +48,17 @@ describe("pesquisa por ATC", () => {
     for (const q of ["amoxicilina", "IECA", "3.4.2"]) expect(semAtc.procurar(q).fichas.map((f) => f.id)).toEqual(pesquisar(fichas, c, q).map((f) => f.id));
   });
 });
+
+describe("sugestões da barra de pesquisa", () => {
+  it("dá prioridade a correspondências literais na DCI ou marca e não junta resultados aproximados sem relação", () => {
+    const s = p.sugerir("amox").map((f) => f.id);
+    expect(s.slice(0, 2)).toEqual(expect.arrayContaining(["amoxicilina"]));
+    for (const id of s) {
+      const f = fichas.find((x) => x.id === id)!;
+      expect(`${f.dci} ${f.marcas}`.toLowerCase()).toContain("amox");
+    }
+  });
+  it("mantém a pesquisa aproximada para erros de escrita", () => {
+    expect(p.sugerir("amoxicilna").map((f) => f.id)).toContain("amoxicilina");
+  });
+});

@@ -46,7 +46,7 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
       <div className="pt-page-heading"><div><p className="pt-eyebrow">Segurança terapêutica</p><h2 id="titulo-int" className="text-2xl font-semibold">Verificar interações</h2></div></div>
       <form onSubmit={juntar} className="pt-card p-4 flex gap-2 flex-wrap items-end">
         <label className="sr-only" htmlFor="int-in">Fármaco</label>
-        <input id="int-in" list="int-dl" value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="Escreva um fármaco e prima Enter"
+        <input id="int-in" list="int-dl" value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="Nome do fármaco"
           className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
         <datalist id="int-dl">{fichas.map((f) => <option key={f.id} value={f.dci} />)}</datalist>
         <button className="min-h-11 rounded-lg bg-acc text-onacc px-4 font-medium">Juntar</button>

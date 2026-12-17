@@ -36,7 +36,8 @@ function Linha({ l }: { l: LinhaPosologia }) {
 }
 
 function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalho?: [string, string] }) {
-  const linhas = linhasPosologia(v);
+  // Mesma divisão rótulo/dose da consulta rápida, para as duas vistas não apresentarem a mesma linha de forma diferente.
+  const linhas = linhasPosologia(v).map((l) => dividirCartao(l)!);
   return (
     <section className="mb-5" aria-label={titulo}>
       <h4 className="font-semibold mb-1">{titulo}</h4>
