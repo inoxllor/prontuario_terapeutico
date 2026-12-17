@@ -1,0 +1,35 @@
+name: Consulta automática de fontes públicas
+
+on:
+  schedule:
+    - cron: "15 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: consulta-fontes-publicas
+  cancel-in-progress: false
+
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Consultar lote do catálogo em CIMA, RxNav e openFDA
+        env:
+          BATCH_SIZE: "30"
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+          OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
+        run: node scripts/consultar-fontes-publicas-catalogo.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fontes-publicas-catalogo-${{ github.run_number }}
+          path: resultados/fontes/catalogo-publico.json
+          if-no-files-found: error
+          retention-days: 30
