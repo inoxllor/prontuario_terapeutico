@@ -1,0 +1,888 @@
+# Sincronização com o Infomed — 17-12-2026
+
+Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10552 de 10577 linhas, 1662 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
+
+**Nada disto é validação clínica.** Marcas e apresentações escritas nas fichas levam «Infomed, data; não validado». Fichas validadas não são alteradas.
+
+## Resumo
+
+| | n.º |
+|---|---|
+| Fichas | 1024 |
+| Com medicamento comercializado (mesma substância e via) | 873 |
+| Sem correspondência no Infomed | 151 |
+| Marcas preenchidas nesta execução | 436 |
+| Apresentações preenchidas nesta execução | 449 |
+| Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 157 |
+| Substâncias comercializadas em Portugal sem ficha | 858 |
+| DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |
+
+## Fichas validadas com marcas por rever
+
+Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `marcas`:
+
+- **Amoxicilina + ácido clavulânico** (amoxicilina-clavulanico): Betamox Plus 400, Betamox Plus, Betamox
+- **Azitromicina** (azitromicina): Zithromax
+- **Ciprofloxacina** (ciprofloxacina): Nivoflox, Quinox
+- **Doxiciclina** (doxiciclina): Actidox 100, Efracea
+- **Paracetamol** (paracetamol): Paramas, Dafalgan 1 g, Doloramol Xpress, Apiretal, Supofen, Nuridol, Holdofeb, Paramolan, Xumadol 1g, Dafalgan 500mg…
+- **Metamizol magnésico** (metamizol): Dolocalma
+- **Tramadol** (tramadol): Tram-u-ron OD, Travex, Paxilfar, Travex Rapid
+- **Sertralina** (sertralina): Semonic
+- **Lorazepam** (lorazepam): Lorsedal, Ansilor
+- **Levetiracetam** (levetiracetam): Lovos, Laurak
+- **Furosemida** (furosemida): Entix
+- **Rosuvastatina** (rosuvastatina): Visacor 5 mg, Visacor 10 mg, Visacor 20 mg
+- **Ácido acetilsalicílico (dose antiagregante)** (acido-acetilsalicilico): Migraspirina
+- **Salbutamol** (salbutamol): Ventilan-Inalador
+- **Pantoprazol** (pantoprazol): Kairol, Apton 40 mg, Pantoc 40 mg, Pantoc IV, Pantoc, Apton
+- **Metoclopramida** (metoclopramida): Metgen
+- **Metformina** (metformina): Glucophage, Stagid
+- **Insulina glargina** (insulina-glargina): Semglee
+- **Ibuprofeno** (ibuprofeno): Spidifen EF, Nurofen, Spidifen, Ib-u-ron, Dimidon, Nurofen Migrxpress, Inflanor, Trifene 400, Nurofen Xpress, Nurofen Morango…
+- **Alopurinol** (alopurinol): Zurim
+- **Cetirizina** (cetirizina): Cetix
+- **Amoxicilina** (amoxicilina): Cipamox
+- **Cefuroxima** (cefuroxima): Zoref, Zipos
+- **Cefixima** (cefixima): Tricef, Neocef
+- **Ceftriaxona** (ceftriaxona): Kemudin 1g I.V., Kemudin 1g I.M., Betasporina, Kemudin, Betasporina IV
+- **Ceftazidima** (ceftazidima): Alfagem
+- **Cefepima** (cefepima): Ilipim IP
+- **Sulfametoxazol + trimetoprim** (cotrimoxazol): Bactrimel, Sultrimix
+- **Pirazinamida** (pirazinamida): Pramide
+- **Etambutol** (etambutol): Turresis
+- **Nistatina** (nistatina): Mycostatin
+- **Aciclovir** (aciclovir): Cicloviral
+- **Mebendazol** (mebendazol): Zenteverme, Toloxim
+- **Lidocaína** (lidocaina): Lincaína 2% Braun, Lincaína 1% Braun, Vessatis, Lidonostrum
+- **Ciclobenzaprina** (ciclobenzaprina): Miodia
+- **Amantadina** (amantadina): Parkadina
+- **Ácido valpróico** (acido-valproico): Orfiril XR, Valproato de sódio Seacross
+- **Oxcarbazepina** (oxcarbazepina): Zigabal, Proaxen
+- **Acetato de eslicarbazepina** (eslicarbazepina): Escarpilo
+- **Clonazepam** (clonazepam): Zepacla
+- **Fenobarbital** (fenobarbital): Luminaletas
+- **Ondansetrom** (ondansetrom): Otobrol
+- **Cinarizina** (cinarizina): Cinon Forte
+- **Dimenidrinato** (dimenidrinato): Viabom, Vomidrine, Nauzer
+- **Metilfenidato** (metilfenidato): Atexam
+- **Diazepam** (diazepam): Bialzepam, Bialzepam Retard, Unisedil
+- **Quetiapina** (quetiapina): Zenexel, Quetamed
+- **Risperidona** (risperidona): Okedi
+- **Aripiprazol** (aripiprazol): Arpixor
+- **Clozapina** (clozapina): Ozapim
+- **Amitriptilina** (amitriptilina): Adt
+- **Trazodona** (trazodona): Trazone OD, Trazone AC
+- **Fluoxetina** (fluoxetina): Psipax, Digassim
+- **Paroxetina** (paroxetina): Dropax
+- **Venlafaxina** (venlafaxina): Zarelix, Milven, Genexin
+- **Duloxetina** (duloxetina): Dulxetenon
+- **Lítio** (litio): Plenur
+- **Fentanilo** (fentanilo): Breakyl, Vellofent, Fentanest
+- **Oxicodona** (oxicodona): Olbete
+- **Naltrexona** (naltrexona): Destoxican
+- **Adenosina** (adenosina): Adenoscan
+- **Noradrenalina** (noradrenalina): Mykronor, L-Noradrenalina Braun
+- **Indapamida** (indapamida): Fluidema
+- **Acetazolamida** (acetazolamida): Carbinib
+- **Lisinopril** (lisinopril): Lipril 20, Lipril 5
+- **Olmesartan medoxomilo** (olmesartan-medoxomilo): Olsar 10 mg, Olsar 20 mg, Olsar 40 mg
+- **Lercanidipina** (lercanidipina): Zanicor 20, Zanicor
+- **Nimodipina** (nimodipina): Brainox, Modina, Sobrepina
+- **Propranolol** (propranolol): Hemangiol
+- **Metildopa** (metildopa): Aldomet, Aldomet Forte
+- **Nitroglicerina** (nitroglicerina): Epinitril 5, Epinitril 10, Plastranit, Gtn
+- **Dinitrato de isossorbida** (dinitrato-de-isossorbida): Flindix, Flindix Retard
+- **Mononitrato de isossorbida** (mononitrato-de-isossorbida): Monopront, Monopront Retard
+- **Diosmina** (diosmina): Venex 900, Thrombovarix, Flabien, Venex, Venex Forte
+- **Fenofibrato** (fenofibrato): Catalip 267 Micronizado, Catalip
+- **Sulfato ferroso** (sulfato-ferroso): Ferro-Tardyferon
+- **Ácido fólico** (acido-folico): Enser, Balfolic, Ellyfol
+- **Cianocobalamina** (cianocobalamina): Permadoze Oral
+- **Brometo de tiotrópio** (brometo-de-tiotropio): Gregal, Braltus
+- **Beclometasona (inalada)** (beclometasona-inalada): Beclotaide Forte, Beclotaide
+- **Fluticasona + salmeterol** (fluticasona-salmeterol): Seffalair Spiromax, Seretaide Inalador, Airflusal Forspiro, Maizar Diskus, Brisomax Diskus, Seretaide Diskus, Salflumix Easyhaler
+- **Budesonida + formoterol** (budesonida-formoterol): BiResp Spiromax, Gibiter Easyhaler, Bufomix Easyhaler
+- **Beclometasona + formoterol** (beclometasona-formoterol): Forobex
+- **Teofilina** (teofilina): Unicontin
+- **Carbocisteína** (carbocisteina): Pulmiben Unidia, Pulmiben Lisina, Pulmiben 2%, Pulmiben 5%, Finatux, Lavocestine
+- **Ambroxol** (ambroxol): Drenoxol, Mucodrenol, Benflux, Benflux Forte, Bronxol, Broncoliber
+- **Dextrometorfano** (dextrometorfano): Toceliv, Diacol, Broncoliber tosse seca, Vicks Xarope Antitussico Mel, Benflux Tosse Seca, Calmarum tosse seca e irritativa
+- **Codeína** (codeina): Toseína
+- **Omeprazol** (omeprazol): Albosan, Proclor 40 mg cápsulas duras gastrorresistentes, Proton, Helant
+- **Lansoprazol** (lansoprazol): Gastroliber, Ogasto, Monolitum
+- **Domperidona** (domperidona): Vomigastro, Cinet
+- **Macrogol** (macrogol): Casenlax
+- **Bisacodilo** (bisacodilo): Bekunis Laxante Bisacodil, Moderlax, Normalax, Aero-OM Laxante
+- **Loperamida** (loperamida): Aero-OM antidiarreico
+- **Brometo de otilónio** (brometo-de-otilonio): Spasmomen
+- **Messalazina** (messalazina): Azzavix
+- **Sulfassalazina** (sulfassalazina): Salazopirina EN
+- **Budesonida (oral, intestinal)** (budesonida-oral): Coramen
+- **Saccharomyces boulardii** (saccharomyces-boulardii): UL-500, Prolif
+- **Clotrimazol (vaginal)** (clotrimazol-vaginal): Nalbix, Gino-Canesten 1, Gino-Canesten, Candiset 3 dias
+- **Dutasterida** (dutasterida): Duagen
+- **Sildenafil** (sildenafil): Erepry
+- **Sitagliptina** (sitagliptina): Xelevia
+- **Dapagliflozina** (dapagliflozina): Edistride
+- **Liraglutido** (liraglutido): Plyzari
+- **Desmopressina** (desmopressina): Nocdurna, Nictur, Ddavp Desmopressin
+- **Terlipressina** (terlipressina): Glypressine
+- **Octreotido** (octreotido): Sandostatina Lar
+- **Testosterona** (testosterona): Sustenon
+- **Levonorgestrel + etinilestradiol** (etinilestradiol-levonorgestrel): Seasonique, Trinordiol, Miranova
+- **Progesterona** (progesterona): Cyclogest
+- **Estradiol** (estradiol): Dermestril-Septem 25, Dermestril-Septem 50, Dermestril-Septem 75, Lenzetto, Dermestril 100, Dermestril 25, Dermestril 50, Zumenon, Lenzetto IP
+- **Diclofenac** (diclofenac): Fenil-V, Olfen Retard, Dagesil, Fenil-V Retard, Fenil-V Dispersivel
+- **Naproxeno** (naproxeno): Actronadol, Reuxen, Ilgesin
+- **Etoricoxib** (etoricoxib): Exxiv, Turox
+- **Metotrexato** (metotrexato): Nordimet, Methofill, Ledertrexato, Metex, Metex PEN, Fauldexato
+- **Ácido alendrónico** (acido-alendronico): Binosto, Bonasol
+- **Denosumab** (denosumab): Kefdensis, Junod, Osvyrti, Zadenvi, Ponlimsi, Evfraxy, Rolcya, Obodence, Jubbonti, Stoboclo
+- **Colecalciferol** (colecalciferol): Deltius, Molinar, Aldexina, Vitamina D Alter, Thorens, Pravid, Fedivelle, Tredivit, Devik, Vigantol…
+- **Teriparatida** (teriparatida): Sondelbay
+- **Bilastina** (bilastina): Lergonix, Astrilax, Astrilax Odis
+- **Rupatadina** (rupatadina): Rinialer
+- **Mometasona (nasal)** (mometasona-nasal): Zenayr Rinus
+- **Fluticasona (nasal)** (fluticasona-nasal): Vibrocil Anti-Alergias, Flutaide
+- **Carbonato de cálcio** (carbonato-de-calcio): Calcioral
+- **Glucose** (glucose): Soro Glucosado a 10% B.Braun, Soro Glucosado Isotónico
+- **Albumina humana** (albumina-humana): Alburex 5, Alburex 20
+- **Polistireno sulfonato de cálcio** (poliestireno-sulfonato-de-calcio): Resical
+- **Ácido fusídico (tópico)** (acido-fusidico-topico): Fysubac, Infloc 2 % Pomada, Infloc 2 % Creme, Nadiclox 2% pomada
+- **Iodopovidona** (iodopovidona): Braunol
+- **Clotrimazol (tópico)** (clotrimazol-topico): Nalbix, Micolysin
+- **Cetoconazol (tópico)** (cetoconazol-topico): Tedol
+- **Permetrina** (permetrina): Nix
+- **Imiquimod** (imiquimod): Imicare
+- **Hidrocortisona (tópica)** (hidrocortisona-topica): Pandermil
+- **Betametasona (tópica)** (betametasona-topica): Cilestoderme, Soluderme
+- **Clobetasol** (clobetasol): Etrivex, Clarelux
+- **Calcipotriol + betametasona** (calcipotriol-betametasona): Dilabion, Katriomet, Closalis
+- **Adapaleno + peróxido de benzoílo** (adapaleno-peroxido-benzoilo): Aceduo, Benzopalen
+- **Metronidazol (tópico)** (metronidazol-topico): Rodermil, Metroderme
+- **Oximetazolina** (oximetazolina): Vicks Sinex Respir, Vicks Sinex Aloé, Nasarox, Nasitrim
+- **Cloranfenicol (oftálmico)** (cloranfenicol-oftalmico): Micetinoftalmina
+- **Moxifloxacina (oftálmica)** (moxifloxacina-oftalmica): Moflok
+- **Aciclovir (pomada oftálmica)** (aciclovir-oftalmico): Cicloviral, Aciclosina, Lipovir
+- **Dexametasona (oftálmica)** (dexametasona-oftalmica): Dexavit, Ronic, Demax
+- **Cetotifeno (oftálmico)** (cetotifeno-oftalmico): Zabak, Lidinafree, Lidina
+- **Latanoprost** (latanoprost): Tanolux, Enicilfree, Lifog, Catiolanze
+- **Timolol (oftálmico)** (timolol-oftalmico): Timabak, Timogel, Timoglau, Timolen Forte
+- **Dorzolamida** (dorzolamida): Dimaz, Dorcil
+- **Tropicamida** (tropicamida): Minims Tropicamida
+- **Leuprorrelina** (leuprorrelina): Camcevi
+- **Azatioprina** (azatioprina): Azafalk
+- **Tacrolímus** (tacrolimus): Modigraf
+- **Adalimumab** (adalimumab): Idacio
+- **Hidroxicarbamida** (hidroxiureia): Hydroxyurea Medac
+- **Vacina contra a gripe** (vacina-gripe): Fluarix
+- **Ureia (13C)** (ureia-13c): Espikur, Helicobacter Test Infai, Pylobactell
+
+## Correspondência só sem o sal
+
+O Infomed não tem o sal da ficha; as marcas vêm do mesmo princípio ativo com outro sal (confirmar).
+
+- Gluconato ferroso (gluconato-ferroso) ↔ Sulfato ferroso
+
+## Fichas sem medicamento comercializado no Infomed
+
+Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medicamento não comercializado, nome diferente no Infomed ou via diferente.
+
+- Cefadroxil (cefadroxil, 1.1.2.1)
+- Tinidazol (tinidazol, 1.4.3)
+- Aztreonam (aztreonam, 1.1.3) — há 1 linha(s) noutra via
+- Eritromicina (eritromicina, 1.1.8) — há 3 linha(s) noutra via
+- Fenoximetilpenicilina (fenoximetilpenicilina, 1.1.1.1)
+- Cefditoreno (cefditoreno, 1.1.2.3)
+- Roxitromicina (roxitromicina, 1.1.8)
+- Neomicina (neomicina, 1.1.7)
+- Lincomicina (lincomicina, 1.1.11)
+- Estreptomicina (estreptomicina, 1.1.12)
+- Rifamicina (rifamicina, 1.1.12) — há 1 linha(s) noutra via
+- Dapsona (dapsona, 1.1.13)
+- Fosamprenavir (fosamprenavir, 1.3.1.1)
+- Saquinavir (saquinavir, 1.3.1.1)
+- Tipranavir (tipranavir, 1.3.1.1)
+- Adefovir (adefovir, 1.3.1.3)
+- Enfuvirtida (enfuvirtida, 1.3.1.3)
+- Ribavirina (ribavirina, 1.3.2)
+- Pirantel (pirantel, 1.4.1)
+- Cloroquina (cloroquina, 1.4.2)
+- Secnidazol (secnidazol, 1.4.3)
+- Abacavir + lamivudina + zidovudina (abacavir-lamivudina-zidovudina, 1.3.1.3)
+- Rocurónio (rocuronio, 2.3.2)
+- Suxametónio (suxametonio, 2.3.2)
+- Sertindol (sertindol, 2.9.2)
+- Maprotilina (maprotilina, 2.9.3)
+- Reboxetina (reboxetina, 2.9.3)
+- Trimipramina (trimipramina, 2.9.3)
+- Acetilsalicilato de lisina (acetilsalicilato-de-lisina, 2.10) — há 3 linha(s) noutra via
+- Vinburnina (vinburnina, 2.13.1)
+- Deanol + heptaminol (deanol-heptaminol, 2.13.1)
+- Ginseng (ginseng, 2.13.1)
+- Paracetamol + ácido ascórbico (paracetamol-acido-ascorbico, 2.10)
+- Ácido acetilsalicílico + ácido (acido-acetilsalicilico-acido, 2.10)
+- Ácido acetilsalicílico + codeína + cafeína (acido-acetilsalicilico-codeina-cafeina, 2.10)
+- Torasemida (torasemida, 3.4.1.2)
+- Urapidil (urapidil, 3.4.4.1)
+- Hidralazina (hidralazina, 3.4.5)
+- Alirocumab (alirocumab, 3.7)
+- Ésteres etílicos de ácidos ómega-3 (omega-3, 3.7)
+- Xipamida (xipamida, 3.4.1.1)
+- Benazepril (benazepril, 3.4.2.1)
+- Cilazapril (cilazapril, 3.4.2.1)
+- Quinapril (quinapril, 3.4.2.1)
+- Escina (escina, 3.6)
+- Altizida + espironolactona (altizida-espironolactona, 3.4.1.6)
+- Benazepril + hidroclorotiazida (benazepril-hidroclorotiazida, 3.4.2.1)
+- Quinapril + hidroclorotiazida (quinapril-hidroclorotiazida, 3.4.2.1)
+- Eprosartan + hidroclorotiazida (eprosartan-hidroclorotiazida, 3.4.2.2)
+- Mesilato de di-hidroergocristina (mesilato-de-di-hidroergocristina, 3.5.2)
+- Aliscireno (aliscireno, 3.4.2)
+- Aliscireno + hidroclorotiazida (aliscireno-hidroclorotiazida, 3.4.2)
+- Complexo de hidróxido férrico-sacarose (ferro-sacarose, 4.1.1)
+- Dalteparina sódica (dalteparina, 4.3.1.1)
+- Nadroparina cálcica (nadroparina, 4.3.1.1)
+- Tirofibano (tirofibano, 4.3.1.4)
+- Complexo protrombínico humano (complexo-protrombinico, 4.4.2)
+- Hidroxocobalamina (hidroxocobalamina-g4, 4.1.2)
+- Lenograstim (lenograstim, 4.2)
+- Acetilsalicilato de lisina (acetilsalicilato-de-lisina-g4, 4.3.1.4) — há 3 linha(s) noutra via
+- Eptifibatido (eptifibatido, 4.3.1.4)
+- Reteplase (reteplase, 4.3.2)
+- Ácido acetilsalicílico + dipiridamol (acido-acetilsalicilico-dipiridamol, 4.3.1.4)
+- Umeclidínio + vilanterol (umeclidinio-vilanterol, 5.1.2)
+- Sobrerol (sobrerol, 5.2.2)
+- Guaifenesina + salbutamol (guaifenesina-salbutamol, 5.1.1)
+- Alginato de sódio + bicarbonato de sódio (alginato-bicarbonato, 6.2.2.5)
+- Ispagula (Plantago ovata) (plantago-ovata, 6.3.2.1.3)
+- Benzocaína (benzocaina, 6.1.1) — há 3 linha(s) noutra via
+- Miconazol (miconazol, 6.1.1) — há 1 linha(s) noutra via
+- Triamcinolona (triamcinolona, 6.1.1) — há 1 linha(s) noutra via
+- Ranitidina (ranitidina, 6.2.2.2)
+- Metilergometrina (metilergometrina, 7.2.1)
+- Terazosina (terazosina, 7.4.2.1)
+- Tolterrodina (tolterrodina, 7.4.2.2)
+- Insulina isofânica (NPH) (insulina-isofanica, 8.4.1.2)
+- Danazol (danazol, 8.1.3)
+- Somatostatina (somatostatina, 8.1.3)
+- Carbimazol (carbimazol, 8.3)
+- Glipizida (glipizida, 8.4.2)
+- Nateglinida (nateglinida, 8.4.2)
+- Etonogestrel (etonogestrel, 8.5.1.3) — há 1 linha(s) noutra via
+- Noretisterona (noretisterona, 8.5.1.3)
+- Lutropina alfa (lutropina-alfa, 8.6)
+- Tetracosactido (tetracosactido, 8.1.1)
+- Cetrorrelix (cetrorrelix, 8.1.3)
+- Lornoxicam (lornoxicam, 9.1.6)
+- Nabumetona (nabumetona, 9.1.8)
+- Diacereína (diacereina, 9.4)
+- Calcitonina de salmão (calcitonina-de-salmao, 9.6.1)
+- Ácido niflúmico (acido-niflumico, 9.1.1)
+- Mizolastina (mizolastina, 10.1.2)
+- Magnésio (oral; pidolato, aspartato, cloreto) (magnesio-oral, 11.3.2.1.2) — há 4 linha(s) noutra via
+- Sais de reidratação oral (sais-de-rehidratacao-oral, 11.3.2.4)
+- Acetato de cálcio (acetato-de-calcio, 11.3.2.1.1) — há 2 linha(s) noutra via
+- Ácido ascórbico (acido-ascorbico, 11.3.1.2) — há 5 linha(s) noutra via
+- Acetato de cálcio + carbonato (acetato-de-calcio-carbonato, 11.3.2.1.1)
+- Acetato de cálcio + carbonato (acetato-de-calcio-carbonato-g11, 11.3.2.1.2)
+- Solução de Ringer lactato (lactato-de-ringer, 12.2.8)
+- Fosfato de potássio (injetável) (fosfato-de-potassio, 12.2.2) — há 1 linha(s) noutra via
+- Nitrofural (nitrofural, 13.1.2)
+- Calcipotriol (calcipotriol, 13.3.1)
+- Tacalcitol (tacalcitol, 13.3.1)
+- Clobetasona (clobetasona, 13.5)
+- Prometazina (prometazina-g13, 13.8.2) — há 1 linha(s) noutra via
+- Hidrocortisona + ácido (hidrocortisona-acido, 13.6)
+- Ácido salicílico + ácido (acido-salicilico-acido, 13.8.3)
+- Fenilefrina (fenilefrina, 14.1.1) — há 6 linha(s) noutra via
+- Levocabastina (levocabastina, 14.1.3)
+- Norfloxacina (norfloxacina-g15, 15.1.1) — há 2 linha(s) noutra via
+- Epinastina (epinastina, 15.2.3)
+- Levocabastina (levocabastina-g15, 15.2.3)
+- Povidona (povidona, 15.6.1)
+- Dexametasona + gentamicina + tetrizolina (dexametasona-gentamicina-tetrizolina, 15.1.1)
+- Fluoresceína + oxibuprocaína (fluoresceina-oxibuprocaina, 15.6.2)
+- Ácido fusídico (acido-fusidico-g15, 15.1.1) — há 7 linha(s) noutra via
+- Nedocromil (nedocromil, 15.2.3)
+- Goserrelina (goserrelina, 16.2.1.3) — há 4 linha(s) noutra via
+- Estramustina (estramustina, 16.1.1)
+- Flutamida (flutamida, 16.2.2.2)
+- Interferão alfa-2a (interferao-alfa-2a, 16.3)
+- Peginterferão alfa-2b (peginterferao-alfa-2b, 16.3)
+- Interferão gama-1b (interferao-gama-1b, 16.3)
+- Carvão ativado (carvao-ativado)
+- Hidroxocobalamina (hidroxocobalamina)
+- Emulsão lipídica 20% (emulsao-lipidica)
+- Fragmentos Fab antidigoxina (anticorpos-antidigoxina)
+- Azul de metileno (azul-de-metileno)
+- Vacina contra o tétano e a difteria (Td) (vacina-td, 18.1)
+- Vacina pneumocócica conjugada (vacina-pneumococica, 18.1)
+- Vacina contra a febre amarela (vacina-febre-amarela, 18.1)
+- Vacina contra a raiva (vacina-raiva, 18.1)
+- Vacina contra a encefalite da carraça (vacina-encefalite-carraca, 18.1)
+- Vacina contra o herpes zóster (recombinante) (vacina-herpes-zoster, 18.1)
+- Vacina meningocócica conjugada ACWY (vacina-meningococica-acwy, 18.1)
+- Imunoglobulina humana antitetânica (imunoglobulina-antitetanica, 18.3)
+- Imunoglobulina humana anti-D (imunoglobulina-anti-d, 18.3)
+- Ioexol (ioexol, 19.1.1)
+- Oxigénio medicinal (oxigenio, 20.4)
+- Protóxido de azoto + oxigénio (50/50) (oxigenio-protoxido-azoto, 20.4) — há 4 linha(s) noutra via
+- Phleum pratense (phleum-pratense, 20.9) — há 1 linha(s) noutra via
+- Hipericão (Hypericum perforatum L., sumidade florida) (hipericao)
+- Ginkgo (Ginkgo biloba L., folha) (ginkgo)
+- Psilocibina (psilocibina)
+- MDMA (midomafetamina) (mdma)
+- LSD (lisergida) (lsd)
+- Ibogaína (ibogaina)
+- Ayahuasca / DMT (N,N-dimetiltriptamina) (ayahuasca-dmt)
+- 5-MeO-DMT (mebufotenina) (5-meo-dmt)
+- Mescalina (peiote, cato São Pedro) (mescalina)
+- 2C-B e NBOMe (fenetilaminas psicadélicas) (2c-b-nbome)
+
+## Substâncias comercializadas em Portugal sem ficha
+
+Por subgrupo do Infomed (classificação farmacoterapêutica).
+
+- **1.1** Antibacterianos: Tigeciclina
+- **1.1.1.2** Aminopenicilinas: Ampicilina + Ampicilina benzatínica
+- **1.1.2** Cefalosporinas: Ceftarolina fosamilo; Ceftolozano + Tazobactam
+- **1.1.2.1** Cefalosporinas de 1ª. geração: Cefazolina
+- **1.1.2.3** Cefalosporinas de 3ª. geração: Ceftazidima + Avibactam
+- **1.1.4** Carbapenemes: Imipenem + Cilastatina + Relebactam; Meropenem + Vaborbactam
+- **1.1.7** Aminoglicosídeos: Bacitracina + Neomicina
+- **1.1.11** Outros antibacterianos: Fidaxomicina; Oritavancina; Subcitrato de bismuto potássico + Metronidazol + Tetraciclina
+- **1.1.12** Antituberculosos: Bedaquilina; Rifabutina
+- **1.2** Antifúngicos: Anfotericina B; Anidulafungina; Caspofungina; Isavuconazol; Micafungina; Posaconazol; Voriconazol
+- **1.3** Antivíricos: Maraviroc
+- **1.3.1** Antirretrovirais: Bictegravir + Emtricitabina + Tenofovir alafenamida; Darunavir + Cobicistate; Darunavir + Cobicistate + Emtricitabina + Tenofovir alafenamida; Dolutegravir + Lamivudina; Dolutegravir + Rilpivirina; Doravirina + Lamivudina + Tenofovir; Elvitegravir + Cobicistate + Emtricitabina + Tenofovir; Elvitegravir + Cobicistate + Emtricitabina + Tenofovir alafenamida
+- **1.3.1.1** Inibidores da protease: Darunavir; Nirmatrelvir + Ritonavir
+- **1.3.1.2** Análogos não nucleosídeos inibidores da transcriptase inversa (reversa): Doravirina; Etravirina; Rilpivirina
+- **1.3.1.3** Análogos nucleosídeos inibidores da transcriptase inversa (reversa): Emtricitabina + Tenofovir alafenamida
+- **1.3.2** Outros antivíricos: Bulevirtida; Cabotegravir; Dolutegravir; Dolutegravir + Abacavir + Lamivudina; Efavirenz + Emtricitabina + Tenofovir; Emtricitabina + Rilpivirina + Tenofovir; Emtricitabina + Rilpivirina + Tenofovir alafenamida; Foscarneto sódico; Fostemsavir; Glecaprevir + Pibrentasvir; Ledipasvir + Sofosbuvir; Lenacapavir; Letermovir; Maribavir; Raltegravir; Remdesivir; Sofosbuvir; Sofosbuvir + Velpatasvir; Sofosbuvir + Velpatasvir + Voxilaprevir; Valganciclovir
+- **1.4.2** Antimaláricos: Pirimetamina; Quinina
+- **1.4.3** Outros antiparasitários: Atovaquona
+- **2.1** Anestésicos gerais: Desflurano; Sevoflurano; Tiopental sódico
+- **2.2** Anestésicos locais: Bupivacaína; Capsaícina; Levobupivacaína; Lidocaína + Cloro-hexidina; Ropivacaína
+- **2.3** Relaxantes musculares: Brometo de rocurónio
+- **2.3.1** Ação central: Metocarbamol + Paracetamol
+- **2.3.2** Ação periférica: Besilato de atracúrio; Besilato de cisatracúrio; Cloreto de suxametónio; Toxina trenibotulínica E
+- **2.4** Antimiasténicos: Neostigmina
+- **2.5.2** Dopaminomiméticos: Apomorfina; Foslevodopa + Foscarbidopa; Opicapona; Rotigotina; Safinamida
+- **2.6** Antiepilépticos e anticonvulsivantes: Canabidiol (CBD); Cenobamato; Felbamato; Perampanel
+- **2.7** Antieméticos e antivertiginosos: Cinarizina + Dimenidrinato; Doxilamina + Piridoxina; Fosaprepitant; Granissetrom; Netupitant + Palonossetrom
+- **2.8** Estimulantes inespecíficos do sistema nervoso central: Bupropiom + Naltrexona; Cafeína; Dimesilato de lisdexanfetamina
+- **2.9.1** Ansiolíticos, sedativos e hipnóticos: Dexmedetomidina; Extracto seco Passiflora incarnata
+- **2.9.2** Antipsicóticos: Cariprazina; Droperidol; Tetrabenazina
+- **2.9.3** Antidepressores: Desvenlafaxina; Escetamina; Vortioxetina
+- **2.10** Analgésicos e antipiréticos: Ácido acetilsalicílico + Ácido ascórbico; Ácido acetilsalicílico + Paracetamol + Cafeína; Clorofenamina + Paracetamol; Delta-9-tetrahidrocanabinol (THC PFV) + Canabidiol (CBD PFV), Prep de Fármacos Vegetais, ext Cannabis sativa; Delta-9-tetrahidrocanabinol (THC) + Canabidiol (CBD), flor de Cannabis sativa; Ibuprofeno + Paracetamol; Paracetamol + Bromofeniramina + Cafeína + Ácido ascórbico; Paracetamol + Fenilefrina + Guaifenesina; Paracetamol + Feniramina + Ácido ascórbico
+- **2.11** Medicamentos usados na enxaqueca: Atogepant; Eptinezumab; Erenumab; Fremanezumab; Galcanezumab; Rimegepant; Sumatriptano + Naproxeno
+- **2.12** Analgésicos estupefacientes: Alfentanilo; Oxicodona + Naloxona; Petidina; Remifentanilo; Sufentanilo; Tramadol + Dexcetoprofeno
+- **2.13** Outros medicamentos com ação no sistema nervoso central: Acoramidis; Delta 9-tetrahidrocanabinol (THC); Diflunisal; Eplontersen; Fezolinetant; Inotersen; Omaveloxolona; Patisiran; Tafamidis; Vutrisiran
+- **2.13.1** Medicamentos utilizados no tratamento sintomático das alterações das funções cognitivas: Donanemab; Lecanemab
+- **2.13.2** Medicamentos utilizados no tratamento sintomático da doença do neurónio motor: Amifampridina; Fampridina; Nusinersen; Onasemnogene abeparvovec; Pitolisant; Riluzol; Risdiplam
+- **2.13.3** Medicamentos para tratamento da dependência de drogas: Citisiniclina; Nalmefeno
+- **3.1.2** Outros cardiotónicos: Levossimendano; Milrinona
+- **3.2.2** Bloqueadores adrenérgicos beta (classe II): Esmolol
+- **3.3** Simpaticomiméticos: Dopamina; Efedrina; Isoprenalina
+- **3.4** Anti-hipertensores: Amlodipina + Telmisartan; Amlodipina + Valsartan + Hidroclorotiazida; Atorvastatina + Perindopril + Amlodipina; Tolvaptano
+- **3.4.1.1** Tiazidas e análogos: Amlodipina + Olmesartan medoxomilo + Hidroclorotiazida; Amlodipina + Telmisartan + Hidroclorotiazida; Candesartan + Indapamida; Nebivolol + Hidroclorotiazida; Perindopril + Indapamida + Amlodipina; Ramipril + Amlodipina + Hidroclorotiazida; Rosuvastatina + Perindopril + Indapamida; Telmisartan + Indapamida; Valsartan + Indapamida
+- **3.4.1.3** Diuréticos poupadores de potássio: Finerenona
+- **3.4.1.5** Diuréticos osmóticos: Manitol + Sorbitol
+- **3.4.2.1** Inibidores da enzima de conversão da angiotensina: Bisoprolol + Perindopril; Lisinopril + Amlodipina; Ramipril + Amlodipina; Ramipril + Bisoprolol; Rosuvastatina + Amlodipina + Perindopril; Rosuvastatina + Perindopril
+- **3.4.2.2** Antagonistas dos receptores da angiotensina: Azilsartan medoxomilo; Azilsartan medoxomilo + Clorotalidona; Candesartan + Amlodipina + Hidroclorotiazida; Losartan + Amlodipina; Rosuvastatina + Valsartan
+- **3.4.3** Bloqueadores da entrada do cálcio: Amlodipina + Atorvastatina; Indapamida + Amlodipina; Nebivolol + Amlodipina; Rosuvastatina + Amlodipina
+- **3.4.4.1** Bloqueadores alfa: Urapidilo
+- **3.4.4.2.1** Seletivos cardíacos: Bisoprolol + Ácido acetilsalicílico; Landiolol cloridrato
+- **3.4.6** Outros: Ambrisentano; Amlodipina + Candesartan; Amlodipina + Olmesartan medoxomilo; Bosentano; Candesartan + Amlodipina + Atorvastatina; Macitentano; Macitentano + Tadalafil; Mavacamten; Riociguat; Sotatercept
+- **3.5** Vasodilatadores: Papaverina; Regadenosona
+- **3.5.1** Antianginosos: Vericiguat
+- **3.6** Venotrópicos: Escina + Salicilato de dietilamina; Hesperidina + Ruscus aculeatus + Ácido ascórbico; Lauromacrogol 400; Mesoglicano sódico; Polisulfato sódico de pentosano; Protoaescigenina
+- **3.7** Antidislipidémicos: Ácido acetilsalicílico + Atorvastatina + Ramipril; Ácido bempedoico + Ezetimiba; Atorvastatina + Ezetimiba; Eicosapente de etilo; Ésteres etílicos 90 do ácido omega-3; Inclisiran; Olezarsen; Pitavastatina + Ezetimiba; Pravastatina + Fenofibrato; Rosuvastatina + Ácido acetilsalicílico; Rosuvastatina + Ezetimiba; Rosuvastatina + Fenofibrato; Rosuvastatina + Ramipril; Sinvastatina + Fenofibrato; Volanesorsen
+- **4** Sangue: Hemina
+- **4.1.1** Compostos de ferro: Ácido fólico + Complexo hidróxido férrico-polimaltose; Complexo hidróxido férrico-polimaltose; Derisomaltose férrica; Óxido férrico sacarosado
+- **4.2** Factores estimulantes da hematopoiese: Luspatercept; Metoxipolietilenoglicol-epoetina beta; Pegfilgrastim; Roxadustate
+- **4.3** Anticoagulantes e antitrombóticos: Caplacizumab
+- **4.3.1.3** Antiagregantes plaquetários: Alprostadilo; Cilostazol; Epoprostenol; Eptifibatida; Selexipag; Treprostinilo
+- **4.3.1.4** Outros anticoagulantes: Bivalirudina; Heparinóide
+- **4.3.2** Fibrinolíticos (ou trombolíticos): Antitrombina III
+- **4.4** Anti-hemorrágicos: Avatrombopag; Catridecacog; Eltrombopag; Romiplostim
+- **4.4.1** Antifibrinolíticos: Inibidor da estearase C1 humana
+- **4.4.2** Hemostáticos: Albutrepenonacog alfa; Concizumab; Damoctocog alfa pegol; Efanesoctocog alfa; Efmoroctocog alfa; Eftrenonacog alfa; Emicizumab; Eptacog alfa (activado); Factor IX da coagulação humana; Factor VIII da coagulação humana + Factor de Von Willebrand humano; Factor XIII da coagulação humana; Fibrinogénio humano; Lonoctocog alfa; Marstacimab; Moroctocog alfa; Nonacog alfa; Nonacog beta pegol; Octocog alfa; Rurioctocog alfa pegol; Simoctocog alfa; Turoctocog alfa; Turoctocog alfa pegol
+- **5** Aparelho respiratório: Deutivacaftor + Tezacaftor + Vanzacaftor; Ivacaftor; Ivacaftor + Tezacaftor + Elexacaftor; Lumacaftor + Ivacaftor; Tezacaftor + Ivacaftor
+- **5.1** Antiasmáticos e broncodilatadores: Beclometasona + Formoterol + Brometo de glicopirrónio; Brometo de glicopirrónio + Formoterol; Brometo de glicopirrónio + Indacaterol; Brometo de umeclidínio + Vilanterol; Budesonida + Formoterol + Brometo de glicopirrónio; Furoato de fluticasona + Brometo de umeclidínio + Vilanterol; Furoato de fluticasona + Vilanterol; Mometasona + Indacaterol + Brometo de glicopirrónio; Olodaterol + Brometo de tiotrópio
+- **5.1.1** Agonistas adrenérgicos beta: Brometo de aclidínio + Formoterol; Fluticasona + Formoterol; Olodaterol
+- **5.1.2** Antagonistas colinérgicos: Brometo de aclidínio; Brometo de glicopirrónio; Brometo de umeclidínio
+- **5.1.3.3** Outros anti-inflamatórios: Benralizumab; Mepolizumab; Reslizumab; Tezepelumab
+- **5.1.5** Antiasmáticos de ação profiláctica: Omalizumab
+- **5.2.1** Antitússicos: Cloperastina; Gefapixant
+- **5.2.2** Expetorantes: Dornase alfa; Erdosteína; Hedera helix
+- **5.2.3** Associações e medicamentos descongestionantes: Cânfora + Eucaliptol + Mentol; Desloratadina + Pseudoefedrina; Ibuprofeno + Pseudoefedrina; Óleo essencial de eucalipto + Cânfora + Mentol + Óleo essencial de terebintina
+- **5.3** Tensioactivos (surfactantes) pulmonares: Poractante alfa
+- **6.1.1** De aplicação tópica: Ácido salicílico + Ruibarbo; Álcool diclorobenzílico + Benzidamina; Benzidamina + Cloreto de cetilpiridínio; Cloreto de zinco
+- **6.2.1** Antiácidos: Carbonato de di-hidróxido de alumínio e sódio; Hidróxido de alumínio + Hidróxido de magnésio + Simeticone
+- **6.3.2.1.2** Laxantes de contato: Beladona + Fenolftaleína e outras associações
+- **6.3.2.1.4** Laxantes osmóticos: Fosfato dissódico + Fosfato monossódico; Macrogol + Bicarbonato de sódio + Cloreto de potássio + Cloreto de sódio; Sulfato de magnésio + Sulfato de potássio + Sulfato de sódio
+- **6.3.2.2.2** Adsorventes: Carvão activado
+- **6.3.2.2.3** Antiflatulentos: Floroglucinol + Simeticone
+- **6.3.3** Modificador da dor e da motilidade intestinal: Linaclotida
+- **6.4** Antiespasmódicos: Clorodiazepóxido + Brometo de clidínio
+- **6.7** Anti-hemorroidários: Óxido de zinco + Tetracaína
+- **6.9** Medicamentos que atuam no fígado e vias biliares: Maralixibat; Seladelpar
+- **6.9.1** Coleréticos e colagogos: Trepibutona
+- **7.1.2** Anti-infeciosos: Bacillus doederlein; Cloreto de dequalínio; Isoconazol
+- **7.1.3** Outros medicamentos tópicos vaginais: Estriol + Lactobacillus acidophilus; Prasterona
+- **7.2** Medicamentos que atuam no útero: Cimicifuga racemosa (rizoma); Mifepristona
+- **7.2.2** Prostaglandinas: Dinoprostona; Sulprostona
+- **7.2.3** Simpaticomiméticos: Atosibano
+- **7.4.1** Acidificantes e alcalinizantes urinários: Ácido cítrico + Citrato de potássio + Citrato de sódio
+- **7.4.2.1** Medicamentos usados na retenção urinária: Solifenacina + Tansulosina
+- **7.4.2.2** Medicamentos usados na incontinência urinária: Cloreto de tróspio; Fesoterodina
+- **7.4.3** Medicamentos usados na disfunção eréctil: Avanafil
+- **8.1** Hormonas hipotalâmicas e hipofisárias, seus análogos e antagonistas: Tirotropina
+- **8.1.1** Lobo anterior da hipófise: Mecassermina; Somapacitano; Somatrogon
+- **8.1.2** Lobo posterior da hipófise: Argipressina; Carbetocina
+- **8.1.3** Antagonistas hipofisários: Pasireotido
+- **8.3** Hormonas da tiróide e antitiroideus: Iodeto de potássio
+- **8.4.2** Outros antidiabéticos: Alogliptina; Canagliflozina; Dapagliflozina + Metformina; Empagliflozina + Linagliptina; Empagliflozina + Metformina; Ertugliflozina; Metformina + Alogliptina; Metformina + Canagliflozina; Metformina + Linagliptina; Pioglitazona + Alogliptina; Saxagliptina + Dapagliflozina
+- **8.5.1.1** Tratamento de substituição: Estradiol + Progesterona; Ospemifeno
+- **8.5.1.2** Anticoncecionais: Cloromadinona + Etinilestradiol; Dienogest + Valerato de estradiol; Drospirenona + Estetrol; Etinilestradiol + Etonogestrel; Ulipristal
+- **8.5.1.3** Progestagénios: Dienogest; Drospirenona
+- **8.5.1.3.1** Medicamentos para o tratamento da endometriose: Relugolix + Estradiol + Noretisterona
+- **8.6** Estimulantes da ovulação e gonadotropinas: Corifolitropina alfa
+- **9.1.3** Derivados do ácido propiónico: Ibuprofeno + Fenilefrina; Naproxeno + Esomeprazol
+- **9.1.5** Derivados do indol e do indeno: Acemetacina; Etodolac
+- **9.1.9** Inibidores selectivos da Cox 2: Parecoxib
+- **9.1.10** Anti-inflamatórios não esteróides para uso tópico: Ácido salicílico + Mentol + Nicotinato de benzilo; Ácido salicílico + Salicilato de metilo + Capsaícina + Mentol; Etofenamato; Picetoprofeno; Salicilato de dietilamina; Salicilato de dietilamina + Mirtecaína; Salicilato de metilo; Salicilato de metilo + Levomentol; Symphytum officinale
+- **9.4** Medicamentos para tratamento da artrose: Ácido hialurónico; Condroitina
+- **9.5** Enzimas anti-inflamatórias: Amilase
+- **9.6** Medicamentos que atuam no osso e no metabolismo do cálcio: Cinacalcet
+- **9.6.2** Bifosfonatos: Ácido clodrónico; Ácido ibandrónico + Colecalciferol; Pamidronato de sódio
+- **9.6.4** Hormonas e análogos: Abaloparatida
+- **9.6.5** Outros: Burosumab; Etelcalcetido; Lexidronamato de samário (153Sm); Romosozumab
+- **10.1.1** Anti-histamínicos H1 sedativos: Dexclorofeniramina; Di-hexazina; Difenidramina; Difenidramina + Levomentol; Pseudoefedrina + Triprolidina
+- **11.1.1.2** Modulares: Aminoácidos; Levocarnitina
+- **11.2.1.1** Aminoácidos: Alanina-Glutamina; Aminoácidos + Electrólitos
+- **11.2.1.3** Lípidos: Lípidos
+- **11.2.1.4** Misturas de macronutrientes: Aminoácidos + Electrólitos + Glucose + Lípidos; Aminoácidos + Glucose + Lípidos
+- **11.2.2.1** Suplementos minerais: Electrólitos; Glicerofosfato de sódio
+- **11.2.2.2** Suplementos vitamínicos lipossolúveis: Multivitaminas
+- **11.2.2.3** Suplementos vitamínicos hidrossolúveis: Multivitaminas + Ácido fólico
+- **11.3.1** Vitaminas: Tocofersolano
+- **11.3.1.1** Vitaminas lipossolúveis: Alfatocoferol; Retinol
+- **11.3.1.2** Vitaminas hidrossolúveis: Benfotiamina
+- **11.3.1.3** Associações de vitaminas: Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol; Vitaminas do complexo B + Biotina
+- **11.3.2** Sais minerais: Selenito de sódio
+- **11.3.2.1.1** Cálcio: Carbonato de cálcio + Lactogluconato de cálcio
+- **11.3.2.1.2** Magnésio: Aspartato de magnésio; Cloreto de magnésio
+- **11.3.2.4** Associação de sais para re-hidratação oral: Electrólitos + Glucose
+- **11.3.3** Associações de vitaminas com sais minerais: Ácido fólico + Cianocobalamina + Iodo
+- **11.4.1** Aminoácidos e derivados: Ácido carglúmico; Betaína; Mercaptamina; Metreleptina
+- **11.4.2** Enzimas: Agalsidase alfa; Agalsidase beta; Alglucosidase alfa; Avalglucosidase alfa; Cipaglucosidase alfa; Elosulfase alfa; Galsulfase; Idursulfase; Imiglucerase; Laronidase; Pegunigalsidase alfa; Sebelipase alfa; Velaglucerase alfa; Vestronidase alfa
+- **11.4.3** Outros produtos: Acetato de zinco; Eliglustato; Fenilbutirato de glicerol; Fenilbutirato de sódio; Givosiran; Migalastate; Miglustato; Nitisinona; Sapropterina; Teduglutido; Trientina
+- **12.1.2** Alcalinizantes: Citrato de sódio
+- **12.2.2** Fósforo: Fosfato monopotássico
+- **12.2.8** Outros: Cloreto de cálcio + Cloreto de potássio + Cloreto de sódio + Lactato de sódio; Cloreto de potássio + Cloreto de sódio
+- **12.3.1** Soluções isotónicas: Icodextrina
+- **12.5** Soluções para hemofiltração: Citrato de sódio + Cloreto de sódio
+- **12.6** Substitutos do plasma e das frações proteicas do plasma: Berotralstate; Gelatina + Cloreto de sódio + Hidróxido de sódio; Plasma humano
+- **12.7.1** Fixadores de fósforo: Oxihidróxido sucroférrico
+- **12.7.2** Resinas permutadoras de catiões: Polistireno sulfonato de sódio
+- **13.1.1** Antissépticos e desinfetantes: Álcool isopropílico + Álcool propílico + Etilsulfato de mecetrónio; Álcool isopropílico + Etanol; Cloro-hexidina + Álcool isopropílico; Octenidina + Fenoxietanol
+- **13.1.2** Antibacterianos: Bacitracina + Polimixina B; Bacitracina + Retinol
+- **13.1.3** Antifúngicos: Econazol; Piritiona zinco
+- **13.1.4** Antivíricos: Aciclovir + Hidrocortisona
+- **13.1.5** Antiparasitários: Benzoato de benzilo
+- **13.2.1** Emolientes: Óxido de zinco + Ácido salicílico
+- **13.3.1** De aplicação tópica: Alcatrão mineral
+- **13.3.2** De ação sistémica: Acitretina
+- **13.4.2.1** De aplicação tópica: Clascoterona; Clindamicina + Tretinoína; Peróxido de benzoílo; Trifaroteno
+- **13.5** Corticosteróides de aplicação tópica: Acetonido de fluocinolona; Butirato de hidrocortisona; Desonida; Dexametasona + Clorofenamina
+- **13.6** Associações de antibacterianos, antifúngicos e corticosteróides: Acetonido de fluocinolona + Neomicina; Desonida + Neomicina; Dexametasona + Clioquinol; Dexametasona + Clotrimazol; Dexametasona + Neomicina; Difluocortolona + Isoconazol; Econazol + Triamcinolona; Hidrocortisona + Ácido fusídico
+- **13.7** Adjuvantes da cicatrização: Dexpantenol; Dexpantenol + Cloro-hexidina; Óxido de zinco; Trolamina
+- **13.8.1** Preparações enzimáticas e produtos aparentados: Colagenase
+- **13.8.2** Anestésicos locais e antipruriginosos: Clorofenoxamina
+- **13.8.3** Preparações para verrugas, calos e condilomas: Ácido salicílico + Ácido láctico
+- **13.8.5** Imunomoduladores de uso tópico: Efluornitina
+- **13.8.6** Produtos para as unhas: Cistina + Piridoxina
+- **14.1.1** Descongestionantes: Ácido acetilsalicílico + Pseudoefedrina; Cânfora + Mentol; Dimetindeno + Fenilefrina; Óleo essencial de Tomilho + Tintura de Benjoim + Tintura de Eucalipto; Xilometazolina + Brometo de ipratrópio; Xilometazolina + Dexpantenol
+- **14.1.2** Corticosteróides: Azelastina + Fluticasona; Furoato de fluticasona
+- **14.2** Produtos para aplicação no ouvido: Acetonido de fluocinolona + Ciprofloxacina; Acetonido de fluocinolona + Neomicina + Polimixina B; Clorobutanol + Para-diclorobenzeno + Benzocaína; Dexametasona + Ciprofloxacina; Dexametasona + Ofloxacina
+- **15.1.1** Antibacterianos: Dexametasona + Levofloxacina; Prednisolona + Neomicina + Sulfacetamida
+- **15.2.1** Corticosteróides: Loteprednol
+- **15.2.2** Anti-inflamatórios não esteróides: Bromofenac; Cetorolac; Nepafenac
+- **15.2.3** Outros anti-inflamatórios, descongestionantes e antialérgicos: Cromoglicato de sódio
+- **15.3** Midriáticos e cicloplégicos: Fenilefrina + Tropicamida; Tropicamida + Fenilefrina + Lidocaína
+- **15.4.3** Bloqueadores beta: Tafluprost + Timolol
+- **15.4.4** Análogos das prostaglandinas: Travoprost
+- **15.4.5** Outros: Brimonidina + Brinzolamida; Brinzolamida + Timolol; Timolol + Travoprost
+- **15.6.2** Medicamentos usados para diagnóstico: Fluoresceína
+- **15.6.3** Outros medicamentos: Aflibercept; Brolucizumab; Faricimab; Ranibizumab
+- **15.7** Medicamentos para uso intra-ocular: Voretigene neparvovec
+- **16** Medicamentos antineoplásicos e imunomoduladores: Trabectedina
+- **16.1** Citotóxicos: Bendamustina; Treossulfano
+- **16.1.1** Alquilantes: Carmustina; Clorambucilo; Ifosfamida; Melfalano; Oxaliplatina; Tiotepa
+- **16.1.2** Citotóxicos relacionados com alquilantes: Carboplatina; Dacarbazina; Temozolomida
+- **16.1.3** Antimetabolitos: Azacitidina; Citarabina; Cladribina; Decitabina; Fludarabina; Gemcitabina; Mercaptopurina; Nelarabina; Pemetrexedo; Pentostatina; Raltitrexedo; Trifluridina + Tipiracilo
+- **16.1.4** Inibidores da topoisomerase I: Irinotecano; Topotecano
+- **16.1.6** Citotóxicos que se intercalam no ADN: Bleomicina; Doxorrubicina; Epirrubicina; Idarrubicina; Mitomicina; Mitoxantrona
+- **16.1.7** Citotóxicos que interferem com a tubulina: Cabazitaxel; Docetaxel; Paclitaxel; Vinblastina; Vincristina; Vinorrelbina
+- **16.1.8** Inibidores das tirosinacinases: Abemaciclib; Acalabrutinib; Afatinib; Alectinib; Asciminib; Axitinib; Binimetinib; Bosutinib; Brigatinib; Cabozantinib; Capmatinib; Ceritinib; Cobimetinib; Crizotinib; Dabrafenib; Dasatinib; Encorafenib; Entrectinib; Erdafitinib; Fruquintinib; Gefitinib; Gilteritinib; Ibrutinib; Imatinib; Larotrectinib; Lazertinib; Lenvatinib; Lorlatinib; Midostaurina; Momelotinib; Nilotinib; Nintedanib; Osimertinib; Palbociclib; Pazopanib; Pemigatinib; Pirtobrutinib; Ponatinib; Quizartinib; Regorafenib; Ribociclib; Ripretinib; Ruxolitinib; Selpercatinib; Selumetinib; Sunitinib; Tepotinib; Trametinib; Tucatinib; Vandetanib; Vemurafenib; Zanubrutinib
+- **16.1.9** Outros citotóxicos: Ácido 5-aminolevulínico; Alpelisib; Aminolevulinato de metilo; Axicabtagene ciloleucel; Belzutifano; Bexaroteno; Bortezomib; Brexucabtagene autoleucel; Capivasertib; Carfilzomib; Ciltacabtagene autoleucel; Dicloreto de rádio (223Ra); Eribulina; Erlotinib; Idelalisib; Inavolisib; Ivosidenib; Ixazomib; Lutécio (177Lu) vipivotido tetraxetano; Mitotano; Niraparib; Niraparib + Abiraterona; Olaparib; Oxodotreótido de lutécio (177Lu); Pegaspargase; Sorafenib; Sotorasib; Talazoparib; Tisagenlecleucel; Trióxido de arsénio; Venetoclax; Vismodegib; Vorasidenib
+- **16.2.2** Anti-hormonas: Abiraterona
+- **16.2.2.1** Antiestrogénios: Fulvestrant
+- **16.2.2.2** Antiandrogénios: Apalutamida; Darolutamida; Enzalutamida; Nilutamida; Relugolix
+- **16.3** Imunomoduladores: Abatacept; Abrocitinib; Alemtuzumab; Amivantamab; Anacinra; Anagrelida; Anifrolumab; Atezolizumab; Avelumab; Bacilo Calmette-Guérin; Baricitinib; Basiliximab; Belantamab mafodotina; Belimumab; Bevacizumab; Blinatumomab; Brentuximab vedotina; Brodalumab; Canacinumab; Cemiplimab; Certolizumab pegol; Cetuximab; Crovalimab; Daratumumab; Datopotamab deruxtecano; Dostarlimab; Dupilumab; Durvalumab; Eculizumab; Efgartigimod alfa; Elranatamab; Enfortumab vedotina; Epcoritamab; Etrasimod; Filgotinib; Fingolimod; Fumarato de dimetilo; Gemtuzumab ozogamicina; Glofitamab; Guselcumab; Icatibant; Imunoglobulina antilinfócitos (coelho); Inotuzumab ozogamicina; Ipilimumab; Isatuximab; Ixecizumab; Lanadelumab; Lebricizumab; Lenalidomida; Loncastuximab tesirina; Miricizumab; Mirvetuximab soravtansina; Mogamulizumab; Mosunetuzumab; Natalizumab; Nivolumab; Obinutuzumab; Ocrelizumab; Ofatumumab; Ozanimod; Panitumumab; Pegcetacoplan; Peginterferão alfa-2a; Peginterferão beta-1a; Pembrolizumab; Pertuzumab; Pertuzumab + Trastuzumab; Pirfenidona; Plerixafor; Polatuzumab vedotina; Pomalidomida; Ponesimod; Ramucirumab; Ravulizumab; Risancizumab; Ritlecitinib; Rituximab; Ropeginterferão alfa-2b; Sacituzumab govitecano; Secucinumab; Serplulimab; Siltuximab; Siponimod; Spesolimab; Tafasitamab; Talidomida; Talquetamab; Tasonermina; Tebentafusp; Teclistamab; Teriflunomida; Tildracizumab; Tislelizumab; Tocilizumab; Tofacitinib; Trastuzumab; Trastuzumab deruxtecano; Trastuzumab emtansina; Tremelimumab; Ublituximab; Upadacitinib; Ustecinumab; Vedolizumab; Zolbetuximab
+- **17** Medicamentos usados no tratamento de intoxicações: Andexanet alfa; Cloreto de metiltionina; Deferasirox; Deferriprona; Dexrazoxano; Glucarpidase; Glucoronamida + Ácido ascórbico + Cafeína; Levofolinato de cálcio; Levofolinato dissódico; Rasburicase; Silibinina
+- **18.1** Vacinas (simples e conjugadas): Vacina adsorvida pneumocócica poliosídica conjugada; Vacina contra a COVID-19 (recombinante, adjuvada); Vacina contra a difteria e o tétano; Vacina contra a difteria, o tétano e a tosse convulsa; Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite; Vacina contra a difteria, o tétano, a tosse convulsa, a poliomielite e o haemophilus tipo b; Vacina contra a difteria,o tétano,a tosse convulsa,a hepatite B,a poliomielite e o haemophilus tipo b; Vacina contra a poliomielite; Vacina contra a tuberculose (BCG); Vacina contra a zona (Herpes zoster); Vacina contra o haemophilus tipo b; Vacina contra o meningococo; Vacina contra o papilomavírus humano (tipos 6, 11, 16 ,18, 31, 33, 45, 52, 58); Vacina contra o sarampo, a papeira e a rubéola; Vacina contra o vírus Chikungunya (vivo, atenuado); Vacina inactivada contra a encefalite provocada por picada de carraça; Vacina inactivada contra a raiva; Vacina pneumocócica poliosídica; Vacina pneumocócica polissacárida conjugada (21-valente); Vacina viva contra a dengue; Vacina viva contra a febre amarela; Vacina viva contra a varicela; Vacina viva contra o rotavírus
+- **18.2** Lisados bacterianos: Lisado de Escherichia coli; Lisados polibacterianos
+- **18.3** Imunoglobulinas: Imunoglobulina humana contra a hepatite B; Imunoglobulina humana contra o antigénio D; Imunoglobulina humana contra o citomegalovírus; Imunoglobulina humana contra o tétano; Imunoglobulina humana normal; Nirsevimab
+- **19.1.1** Produtos iodados: Ésteres de ácidos gordos iodados; Io-hexol; Iobitridol; Iodixanol; Iomeprol; Iopamidol; Iopromida; Ioversol
+- **19.1.2** Produtos baritados: Sulfato de bário
+- **19.1.3** Outros produtos usados em radiologia: Piflufolastat (18F)
+- **19.2** Meios de contraste para imagem por ressonância magnética: Ácido gadoxético; Gadobenato de dimeglumina; Gadoterato de meglumina
+- **19.3** Meios de contraste para ultrassonografia: Hexafluoreto de enxofre
+- **19.4** Meios de diagnóstico não radiológico: Gaxilose; Indocianina verde; Metirapona; Tuberculina
+- **19.5** Preparações radiofarmacêuticas (radiofármacos): Florbetabeno (18F); Fluodesoxiglucose (18 F); Fluorocolina (18F); Fluorodopa (18F); Germânio (68Ge) tetracloreto; Germânio (68Ge) tetracloreto + Gálio (68Ga) tricloreto
+- **19.5.3** Radiofármacos de gálio: Citrato de gálio (67Ga); Edotreotido; Gálio (68Ga) gozetotido; Gozetotido
+- **19.5.4** Radiofármacos de índio: Pentetreotida de índio (111In)
+- **19.5.5** Radiofármacos de iodo: Iodeto (131I) de sódio; Ioflupano (123I); PSMA-1007 (F18)
+- **19.5.7** Radiofármacos de tálio: Cloreto taloso (201Tl)
+- **19.5.8** Radiofármacos de tecnécio: Besilesomab; Grafite; Tecnécio (99mTc) ácido oxidrónico; Tecnécio (99mTc) ácido pentético; Tecnécio (99mTc) albumina humana; Tecnécio (99mTc) exametazima; Tecnécio (99mTc) macrosalb; Tecnécio (99mTc) mertiatido; Tecnécio (99mTc) pertecnetato; Tecnécio (99mTc) sestamibi; Tecnécio (99mTc) succímero; Tetrofosmina
+- **20.2** Hemostáticos: Factores de coagulação do sangue; Fibrinogénio humano + Trombina humana
+- **20.3** Agentes de diluição, irrigação e lubrificação: Água para preparações injectáveis
+- **20.4** Gases medicinais: Ar medicinal; Dióxido de carbono; Hélio; Monóxido de carbono + Hélio; Monóxido de carbono + Metano + Acetileno; Óxido nítrico; Protóxido de azoto
+- **20.6** Soluções para conservação de órgãos: Solução para conservação de órgãos
+- **20.9** Outros produtos: Antitripsina alfa-1; Dibotermina alfa
+
+## DCI do PT sem medicamento comercializado em Portugal
+
+Proposta para `docs/cobertura/excluidas.json` (motivo «sem medicamento autorizado e comercializado no Infomed»). Só entram na lista com confirmação do RG.
+
+- 1.1.1.1: Fenoximetilpenicilina
+- 1.1.1.4: Piperacilina
+- 1.1.2.1: Cefadroxil
+- 1.1.2.1: Cefatrizina
+- 1.1.2.2: Cefeprozil
+- 1.1.2.2: Cefonicida
+- 1.1.2.3: Cefditoreno
+- 1.1.2.3: Cefetamet
+- 1.1.2.3: Cefodizima sódica
+- 1.1.7: Neomicina
+- 1.1.7: Netilmicina
+- 1.1.8: Roxitromicina
+- 1.1.8: Telitromicina
+- 1.1.10: Lomefloxacina
+- 1.1.11: Bacitracina
+- 1.1.11: Lincomicina
+- 1.1.11: Tinidazol
+- 1.1.12: Ácido para-aminossalicílico
+- 1.1.12: Estreptomicina
+- 1.1.13: Dapsona
+- 1.3.1.1: Fosamprenavir
+- 1.3.1.1: Indinavir
+- 1.3.1.1: Nelfinavir
+- 1.3.1.1: Saquinavir
+- 1.3.1.1: Tipranavir
+- 1.3.1.3: Abacavir + lamivudina + zidovudina
+- 1.3.1.3: Adefovir
+- 1.3.1.3: Didanosina
+- 1.3.1.3: Estavudina
+- 1.3.1.3: Enfuvirtida
+- 1.3.2: Ribavirina
+- 1.4.1: Piperazina
+- 1.4.1: Pirantel
+- 1.4.2: Artesunato + mefloquina
+- 1.4.2: Cloroquina
+- 1.4.2: Halofantrina
+- 1.4.3: Secnidazol
+- 1.4.3: Tinidazol
+- 2.4: Brometo de distigmina
+- 2.5.2: Mesilato de di-hidroergocriptina
+- 2.7: Tropissetrom
+- 2.9.1: Clorodiazepóxido
+- 2.9.1: Halazepam
+- 2.9.1: Prazepam
+- 2.9.2: Flufenazina
+- 2.9.2: Sertindol
+- 2.9.3: Amitriptilina + perfenazina
+- 2.9.3: Maprotilina
+- 2.9.3: Reboxetina
+- 2.9.3: Trimipramina
+- 2.9.3: Milnaciprano
+- 2.9.3: Hipericão
+- 2.10: Ácido acetilsalicílico + ácido
+- 2.10: Ácido acetilsalicílico + codeína + cafeína
+- 2.10: Clorofeniramina + paracetamol
+- 2.10: Flupirtina
+- 2.10: Paracetamol + ácido ascórbico
+- 2.10: Paracetamol + bromofeniramina
+- 2.10: Paracetamol + mepiramina + cafeína
+- 2.11: Mesilato de di-hidroergotamina
+- 2.11: Paracetamol + codeína + buclizina
+- 2.13.1: Aceglumato de deanol + heptaminol
+- 2.13.1: Deanol + ácido ascórbico + para-aminobenzoato de magnésio
+- 2.13.1: Deanol + glicerofosfato de magnésio + hesperidina
+- 2.13.1: Deanol + gluco-heptonato de cálcio + lisina
+- 2.13.1: Deanol + heptaminol
+- 2.13.1: Ginseng
+- 2.13.1: Hidrolisado cerebral de porco
+- 2.13.1: Piritinol
+- 2.13.1: Vinburnina
+- 3.3: Etilefrina
+- 3.4.1.1: Xipamida
+- 3.4.1.6: Altizida + espironolactona
+- 3.4.2: Aliscireno
+- 3.4.2: Aliscireno + hidroclorotiazida
+- 3.4.2.1: Benazepril
+- 3.4.2.1: Benazepril + hidroclorotiazida
+- 3.4.2.1: Cilazapril
+- 3.4.2.1: Quinapril
+- 3.4.2.1: Quinapril + hidroclorotiazida
+- 3.4.2.2: Amlodipina + olmesartan
+- 3.4.2.2: Eprosartan + hidroclorotiazida
+- 3.4.3: Amlodipina + olmesartan
+- 3.4.3: Isradipina
+- 3.4.3: Nilvadipina
+- 3.4.4.2.1: Acebutolol
+- 3.4.4.2.2: Tertatolol
+- 3.5.1: Nicorandilo
+- 3.5.2: Codergocrina
+- 3.5.2: Mesilato de di-hidroergocristina
+- 3.5.2: Naftidrofurilo
+- 3.6: Centela
+- 3.6: Cromocarbo dietilamina
+- 3.6: Escina
+- 3.6: Hesperidina + ruscus
+- 3.6: Oxerrutinas
+- 3.6: Troxerrutina + “heparinóide”
+- 3.7: Ciprofibrato
+- 3.7: Etofibrato
+- 3.7: Ácido nicotínico
+- 3.7: Ácido nicotínico + laropiprant
+- 3.7: Multivitaminas + ácido
+- 4.1.1: Ácido fólico + complexo
+- 4.1.2: Cianocobalamina + sais minerais
+- 4.1.2: Hidroxocobalamina
+- 4.2: Lenograstim
+- 4.2: Molgramostim
+- 4.3.1.1: Dalteparina sódica
+- 4.3.1.1: Nadroparina cálcica
+- 4.3.1.1: Parnaparina sódica
+- 4.3.1.1: Reviparina sódica
+- 4.3.1.4: Ácido acetilsalicílico + dipiridamol
+- 4.3.1.4: Eptifibatido
+- 4.3.1.4: Tirofibano
+- 4.3.2: Estreptoquinase
+- 4.3.2: Reteplase
+- 4.3.2: Uroquinase
+- 4.4.1: Aprotinina
+- 4.4.2: Hemocoagulase
+- 5.1.1: Brometo de ipratrópio + fenoterol
+- 5.1.1: Guaifenesina + salbutamol
+- 5.1.1: Procaterol
+- 5.1.2: Brometo de ipratrópio + fenoterol
+- 5.1.3.2: Zafirlucaste
+- 5.1.4: Diprofilina
+- 5.1.5: Ácido cromoglícico
+- 5.2.1: Butamirato
+- 5.2.1: Codeína + feniltoloxamina
+- 5.2.1: Dextrometorfano + efedrina
+- 5.2.2: Fenspirida
+- 5.2.2: Sobrerol
+- 5.2.3: Cânfora + eucaliptol
+- 5.2.3: Erisimo officinalis
+- 5.2.3: Óleo essencial de eucalipto + cânfora + mentol + óleo
+- 6.1.1: Benzidamina + benzocaína
+- 6.1.1: Benzocaína + cloreto de cetilpiridínio
+- 6.1.1: Benzocaína + cloreto de dequalínio
+- 6.1.1: Brometo de domifeno
+- 6.1.1: Cloreto de cetilpiridínio
+- 6.1.1: Cloreto de dequalínio + benzocaína + tripsina
+- 6.1.1: Cloreto de dequalínio + cinchocaína
+- 6.1.1: Cloreto de zinco + mentol + salicilato de metilo
+- 6.1.1: Cloro-hexidina + clorobutanol
+- 6.1.1: Dectaflúor + fluoreto de sódio + olaflúor
+- 6.1.1: Fluoreto de sódio + fluorofosfato de sódio
+- 6.1.1: Fusafungina
+- 6.1.1: Iodeto de tibezónio
+- 6.1.1: Salicilato de colina
+- 6.1.1: Tirotricina
+- 6.2.1: Alginato de sódio + bicarbonato
+- 6.2.1: Fosfato de alumínio
+- 6.2.1: Hidróxido de alumínio + hidróxido de magnésio + dimeticone
+- 6.2.2.2: Cimetidina
+- 6.2.2.2: Ranitidina
+- 6.3.1: Cisaprida
+- 6.3.2.1.2: Beladona + fenolftaleína e
+- 6.3.2.1.2: Bisacodilo + sene
+- 6.3.2.1.2: Cascara + sene e outras
+- 6.3.2.1.2: Docusato de sódio + sorbitol
+- 6.3.2.1.2: Gelatina + glicerol
+- 6.3.2.1.2: Maçã reineta + manitol + sene
+- 6.3.2.1.2: Sene
+- 6.3.2.1.3: Bassorina + amieiro negro
+- 6.3.2.1.3: Ispagula (tegumento) + ispagula (semente)
+- 6.3.2.1.4: Fosfato dissódico + fosfato
+- 6.3.2.2.1: Óleo essencial de hortelã
+- 6.4: Clorodiazepóxido + brometo
+- 6.4: Propinoxato
+- 6.4: Tiropramida
+- 6.6: Amilase + bromoprida + lipase + pepsina + simeticone
+- 6.6: Tilactase
+- 6.7: Hidrocortisona + fenilefrina + lidocaína + tetracaína
+- 6.7: Óxido de zinco + dióxido de titânio + tetracaína
+- 6.7: Prednisolona + “heparinóide”
+- 6.9.1: Ácido dimecrótico
+- 6.9.1: Galium molugo
+- 6.9.1: Glucoronamida + ácido
+- 7.1.2: Nifuratel + nistatina
+- 7.1.3: Cloroquinaldol + promestrieno
+- 7.1.3: Estriol + lactobacillus
+- 7.1.3: Policresuleno
+- 7.2.1: Metilergometrina
+- 7.2.3: Isoxsuprina
+- 7.4.2.1: Mepartricina
+- 7.4.2.1: Pygeum africanum + sabal serulata
+- 7.4.2.1: Terazosina
+- 7.4.2.2: Tolterrodina
+- 7.4.3: Ioimbina
+- 8.1.1: Prolactina
+- 8.1.1: Tetracosactido
+- 8.1.3: Cetrorrelix
+- 8.1.3: Danazol
+- 8.1.3: Somatostatina
+- 8.3: Carbimazol
+- 8.4.1.2: Insulina humana + insulina
+- 8.4.1.2: Insulina isofânica
+- 8.4.2: Glipizida
+- 8.4.2: Nateglinida
+- 8.5.1.1: Ciproterona + valerato de estradiol
+- 8.5.1.1: Estradiol + gestodeno
+- 8.5.1.1: Medroxiprogesterona + valerato de estradiol
+- 8.5.1.1: Norgestrel + valerato de estradiol
+- 8.5.1.3: Nomegestrol
+- 8.5.1.3: Noretisterona
+- 8.5.1.3: Promegestona
+- 8.6: Lutropina alfa
+- 9.1.1: Ácido mefenâmico
+- 9.1.1: Ácido niflúmico
+- 9.1.2: Bendazac
+- 9.1.5: Proglumetacina
+- 9.1.6: Lornoxicam
+- 9.1.8: Nabumetona
+- 9.1.10: Ácido flufenâmico + ácido
+- 9.1.10: Ácido flufenâmico + “heparinóide”
+- 9.1.10: Ácido salicílico + “heparinóide”
+- 9.1.10: Heparina sódica + salicilato
+- 9.1.10: Nicoboxil + nonivamida
+- 9.1.10: Proglumetacina
+- 9.1.10: Salicilato de glicol + mentol
+- 9.1.10: Salicilato de metilo + mentol
+- 9.2: Aurotiomalato de sódio
+- 9.4: Diacereína
+- 9.5: Bromelaína
+- 9.5: Quimotripsina + tripsina
+- 9.5: Serrapeptase
+- 9.6.1: Calcitonina de salmão
+- 9.6.3: Carbonato de cólcio + colecalciferol
+- 9.6.4: Ranelato de estrôncio
+- 10.1.1: Mequitazina
+- 10.1.1: Oxatomida
+- 10.1.2: Mizolastina
+- 11.3.1.2: Cocarboxilase
+- 11.3.1.2: Fitina + glutamina + tiamina
+- 11.3.1.2: Pangamato de cálcio
+- 11.3.1.3: Alfatocoferol + piridoxina + retinol
+- 11.3.1.3: Cobamamida + cocarboxilase + piridoxina + riboflavina
+- 11.3.1.3: Vitaminas do complexo b
+- 11.3.1.3: Vitaminas do complexo b + ácido
+- 11.3.1.3: Vitaminas do complexo b + glutamina
+- 11.3.2.1.1: Acetato de cálcio + carbonato
+- 11.3.2.1.1: Fosfato tricálcico + colecalciferol
+- 11.3.2.1.1: Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol
+- 11.3.2.1.1: Hidrogenofosfato de cálcio + colecalciferol
+- 11.3.2.1.2: Acetato de cálcio + carbonato
+- 11.3.2.1.2: Aspartato de magnésio + aspartato de potássio
+- 11.3.2.4: Bicarbonato de sódio + cloreto
+- 11.3.3: Multivitaminas + sais minerais
+- 11.3.3: Vitaminas do complexo b + cálcio
+- 13.1.1: Álcool isopropílico + álcool
+- 13.1.1: Cetrimida
+- 13.1.1: Cloreto de benzalcónio
+- 13.1.2: Clioquinol + ácido salicílico
+- 13.1.2: Nitrofural
+- 13.1.2: Retapamulina
+- 13.1.3: Omoconazol
+- 13.1.3: Sulfureto de selénio
+- 13.1.3: Tolnaftato
+- 13.1.4: Tromantadina
+- 13.1.5: Crotamiton
+- 13.1.5: Fenotrina
+- 13.2.1: Ácido láctico + lecitina de soja
+- 13.2.1: Ácido salicílico + salicilato
+- 13.2.1: Ictiol + óleo de soja
+- 13.2.1: Óleo de soja
+- 13.2.1: Óxido de zinco + ácido bórico
+- 13.2.1: Óxido de zinco + amido
+- 13.2.1: Ureia + ácido láctico
+- 13.2.3: Ácido bórico + ácido salicílico + óxido de zinco e outras
+- 13.3.1: Calcipotriol
+- 13.3.1: Ditranol
+- 13.3.1: Tacalcitol
+- 13.3.1: Triamcinolona + ácido
+- 13.4.2.1: Eritromicina + acetato de zinco
+- 13.4.2.1: Eritromicina + isotretinoína
+- 13.5: Clobetasona
+- 13.5: Difluocortolona
+- 13.5: Probutato de hidrocortisona
+- 13.6: Betametasona + clioquinol
+- 13.6: Difluocortolona + cloroquinaldol
+- 13.6: Hidrocortisona + ácido
+- 13.6: Hidrocortisona + natamicina
+- 13.7: Benzocaína + foliculina + retinol
+- 13.7: Centela
+- 13.7: Fenoxietanol + triticum
+- 13.7: Óxido de zinco + óleo
+- 13.7: Óxido de zinco + talco
+- 13.7: Retinol + colecalciferol
+- 13.8.2: Difenidramina + calamina + cânfora
+- 13.8.3: Ácido salicílico + ácido
+- 13.8.6: Cistina + retinol
+- 14.1.1: Lisozima + tonzilamina + isobenzidrina
+- 14.1.1: Óleo essencial de tomilho + tintura de benjoim + tintura
+- 14.1.3: Levocabastina
+- 14.1.4: Ácido cromoglícico
+- 14.2: Clorobutanol + para-
+- 14.2: Dexametasona + neomicina + polimixina b
+- 15.1.1: Dexametasona + framicetina
+- 15.1.1: Dexametasona + gentamicina + tetrizolina
+- 15.1.1: Fluorometolona + neomicina
+- 15.1.1: Neomicina + polimixina b
+- 15.1.1: Prednisolona + neomicina
+- 15.1.1: Prednisolona + neomicina + polimixina b
+- 15.2.1: Rimexolona
+- 15.2.2: Bendazac
+- 15.2.3: Ácido cromoglícico
+- 15.2.3: Epinastina
+- 15.2.3: Levocabastina
+- 15.2.3: Nedocromil
+- 15.4.3: Levobunolol
+- 15.6.1: Álcool polivinílico
+- 15.6.1: Povidona
+- 15.6.2: Fluoresceína + oxibuprocaína
+- 15.6.3: Água de hamamelis
+- 15.6.3: Pirenoxina
+- 16.1.1: Estramustina
+- 16.1.3: Tegafur + uramustina
+- 16.1.5: Teniposido
+- 16.2.1.3: Buserrelina
+- 16.2.2.2: Flutamida
+- 16.3: Glicofosfopeptical
+- 16.3: Interferão alfa-2a
+- 16.3: Interferão alfa-2b
+- 16.3: Interferão gama-1b
+- 16.3: Peginterferão alfa-2b
+- 18.1: Vacina viva contra o sarampo
+- 18.2: Lisado de colibacilos

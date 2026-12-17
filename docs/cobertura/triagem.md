@@ -1,43 +1,37 @@
 # Triagem das DCI do PT sem FT na CIMA
 
-Gerado por `scripts/triagem_sem_cima.py` (448 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
+Gerado por `scripts/triagem_sem_cima.py` (369 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
 
 | Categoria | N.º | O que fazer |
 |---|---|---|
-| `cima-filtrado` | 57 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
-| `cima-grafia` | 6 | Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot) |
+| `cima-filtrado` | 51 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
+| `cima-grafia` | 4 | Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot) |
 | `ema` | 10 | Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM em PT na EMA) |
-| `sem-fonte` | 198 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
+| `sem-fonte` | 156 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
 | `componentes` | 9 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
-| `componentes-parcial` | 94 | Associação: só alguns componentes têm ficha |
-| `sem-componentes` | 74 | Associação: nenhum componente tem ficha |
+| `componentes-parcial` | 77 | Associação: só alguns componentes têm ficha |
+| `sem-componentes` | 62 | Associação: nenhum componente tem ficha |
 
-## cima-filtrado (57)
+## cima-filtrado (51)
 
 Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo).
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
-| 1 | 1.1.1.1 | Benzilpenicilina potássica | BENCILPENICILINA POTASICA |
 | 1 | 1.1.1.1 | Benzilpenicilina procaínica | BENCILPENICILINA PROCAINA |
 | 1 | 1.1.1.4 | Piperacilina | PIPERACILINA |
 | 1 | 1.1.11 | Ácido fusídico | FUSIDICO ACIDO |
 | 1 | 1.1.11 | Bacitracina | BACITRACINA |
 | 1 | 1.1.7 | Netilmicina | NETILMICINA |
-| 2 | 2.9.2 | Flupentixol | FLUPENTIXOL |
 | 2 | 2.9.3 | Hipericão | HIPERICON |
 | 3 | 3.5.2 | Naftidrofurilo | NAFTIDROFURILO |
 | 3 | 3.7 | Ácido nicotínico | NICOTINICO ACIDO |
-| 4 | 4.1.2 | Cobamamida | COBAMAMIDA |
-| 4 | 4.1.2 | Folinato de cálcio | FOLINATO CALCIO |
 | 4 | 4.3.2 | Estreptoquinase | ESTREPTOQUINASA |
 | 4 | 4.4.1 | Aprotinina | APROTININA |
 | 5 | 5.1.4 | Diprofilina | DIPROFILINA |
 | 5 | 5.1.5 | Ácido cromoglícico | CROMOGLICICO ACIDO |
-| 6 | 6.1.1 | Hexetidina | HEXETIDINA |
 | 6 | 6.1.1 | Tirotricina | TIROTRICINA |
 | 6 | 6.2.1 | Fosfato de alumínio | ALUMINIO FOSFATO |
-| 6 | 6.9.1 | Silimarina | SILIMARINA |
 | 7 | 7.1.2 | Tioconazol | TIOCONAZOL |
 | 7 | 7.4.3 | Alprostadilo | ALPROSTADIL |
 | 8 | 8.5.1.3 | Nomegestrol | NOMEGESTROL |
@@ -76,7 +70,7 @@ Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de compone
 | 16 | 16.3 | Peginterferão alfa-2a | PEGINTERFERON ALFA- 2A |
 | 16 | 16.3 | Folinato de cálcio | FOLINATO CALCIO |
 
-## cima-grafia (6)
+## cima-grafia (4)
 
 Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot).
 
@@ -84,9 +78,7 @@ Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e 
 |---|---|---|---|
 | 1 | 1.4.1 | Piperazina | PIPERAQUINA |
 | 2 | 2.5.2 | Mesilato de di-hidroergocriptina | DIHIDROERGOCRISTINA MESILATO |
-| 2 | 2.9.1 | Cetazolam | ACETAZOLAMIDA |
 | 4 | 4.3.1.3 | "heparinóide" | HEPARINOIDES |
-| 6 | 6.6 | Lactobacillus casei | LACTOBACILLUS GASSERI |
 | 13 | 13.5 | Desonida | BUDESONIDA |
 
 ## ema (10)
@@ -106,115 +98,73 @@ Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM
 | 13 | 13.1.2 | Retapamulina | Altargo (Withdrawn) |
 | 15 | 15.2.2 | Cetorolac | Omidria (Authorised) |
 
-## sem-fonte (198)
+## sem-fonte (156)
 
 Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português.
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
 | 1 | 1.1.10 | Lomefloxacina |  |
-| 1 | 1.1.10 | Prulifloxacina |  |
 | 1 | 1.1.2.1 | Cefatrizina |  |
-| 1 | 1.1.2.1 | Cefradina |  |
 | 1 | 1.1.2.2 | Cefeprozil |  |
 | 1 | 1.1.2.2 | Cefonicida |  |
 | 1 | 1.1.2.3 | Cefetamet |  |
 | 1 | 1.1.2.3 | Cefodizima sódica |  |
 | 1 | 1.3.1.3 | Didanosina |  |
-| 1 | 1.4.1 | Flubendazol |  |
 | 1 | 1.4.2 | Halofantrina |  |
 | 2 | 2.10 | Flupirtina |  |
-| 2 | 2.11 | Oxitriptano |  |
 | 2 | 2.11 | Mesilato de di-hidroergotamina |  |
 | 2 | 2.13.1 | Hidrolisado cerebral de porco |  |
 | 2 | 2.13.1 | Piritinol |  |
 | 2 | 2.4 | Brometo de distigmina |  |
-| 2 | 2.5.1 | Tri-hexifenidilo |  |
-| 2 | 2.5.2 | Piribedil |  |
-| 2 | 2.6 | Valproato semisódico |  |
 | 2 | 2.7 | Tropissetrom |  |
 | 2 | 2.9.1 | Clorodiazepóxido |  |
-| 2 | 2.9.1 | Cloxazolam |  |
-| 2 | 2.9.1 | Estazolam |  |
 | 2 | 2.9.1 | Halazepam |  |
-| 2 | 2.9.1 | Loflazepato de etilo |  |
-| 2 | 2.9.1 | Mexazolam |  |
-| 2 | 2.9.1 | Oxazepam |  |
 | 2 | 2.9.1 | Prazepam |  |
-| 2 | 2.9.1 | Temazepam |  |
-| 2 | 2.9.1 | Buspirona |  |
-| 2 | 2.9.2 | Ciamemazina |  |
 | 2 | 2.9.2 | Flufenazina |  |
-| 2 | 2.9.2 | Melperona |  |
-| 2 | 2.9.2 | Zotepina |  |
-| 2 | 2.9.3 | Dosulepina |  |
-| 2 | 2.9.3 | Pirlindol |  |
-| 2 | 2.9.3 | Oxitriptano |  |
-| 3 | 3.1.2 | Ubidecarenona |  |
 | 3 | 3.3 | Etilefrina |  |
-| 3 | 3.4.1.1 | Metolazona |  |
 | 3 | 3.4.3 | Isradipina |  |
 | 3 | 3.4.3 | Nilvadipina |  |
 | 3 | 3.4.4.2.1 | Acebutolol |  |
 | 3 | 3.4.4.2.2 | Tertatolol |  |
-| 3 | 3.4.4.3 | Rilmenidina |  |
 | 3 | 3.5.1 | Nicorandilo |  |
 | 3 | 3.5.2 | Codergocrina |  |
-| 3 | 3.6 | Aminaftona |  |
-| 3 | 3.6 | Bioflavonóides |  |
 | 3 | 3.6 | Centela |  |
 | 3 | 3.6 | Cromocarbo dietilamina |  |
 | 3 | 3.6 | Oxerrutinas |  |
-| 3 | 3.6 | Vaccinium myrtillus |  |
 | 3 | 3.7 | Ciprofibrato |  |
 | 3 | 3.7 | Etofibrato |  |
 | 3 | 3.7 | Ésteres etílicos 90 do ácido |  |
 | 4 | 4.1.1 | Complexo hidróxido |  |
-| 4 | 4.1.1 | Gluconato ferroso |  |
 | 4 | 4.1.2 | Levofolinato de cálcio |  |
-| 4 | 4.1.3 | Nandrolona |  |
 | 4 | 4.2 | Molgramostim |  |
 | 4 | 4.3.1.1 | Parnaparina sódica |  |
 | 4 | 4.3.1.1 | Reviparina sódica |  |
 | 4 | 4.3.1.3 | Mesoglicano sódico |  |
 | 4 | 4.3.1.3 | Polisulfato sódico de pentosano |  |
-| 4 | 4.3.1.4 | Indobufeno |  |
 | 4 | 4.3.2 | Uroquinase |  |
-| 4 | 4.4.1 | Ácido aminocapróico |  |
-| 4 | 4.4.2 | Factor viii da coagulação humana |  |
 | 4 | 4.4.2 | Hemocoagulase |  |
 | 5 | 5.1.1 | Procaterol |  |
 | 5 | 5.1.3.2 | Zafirlucaste |  |
-| 5 | 5.1.5 | Cetotifeno |  |
 | 5 | 5.2.1 | Butamirato |  |
-| 5 | 5.2.1 | Dropropizina |  |
-| 5 | 5.2.1 | Oxolamina |  |
-| 5 | 5.2.2 | Bromexina |  |
 | 5 | 5.2.2 | Fenspirida |  |
 | 5 | 5.2.3 | Erisimo officinalis |  |
-| 6 | 6.1.1 | Benzidamina |  |
 | 6 | 6.1.1 | Brometo de domifeno |  |
 | 6 | 6.1.1 | Cloreto de cetilpiridínio |  |
 | 6 | 6.1.1 | Cloreto de zinco |  |
 | 6 | 6.1.1 | Cloro-hexidina |  |
-| 6 | 6.1.1 | Fluoreto de sódio |  |
 | 6 | 6.1.1 | Fusafungina |  |
 | 6 | 6.1.1 | Iodeto de tibezónio |  |
 | 6 | 6.1.1 | Iodopovidona |  |
 | 6 | 6.1.1 | Salicilato de colina |  |
 | 6 | 6.2.1 | Carbonato de di-hidróxido |  |
-| 6 | 6.2.1 | Hidróxido de alumínio |  |
-| 6 | 6.2.1 | Hidróxido de magnésio |  |
 | 6 | 6.2.2.2 | Cimetidina |  |
 | 6 | 6.3.1 | Cisaprida |  |
 | 6 | 6.3.2.1.2 | Sene |  |
-| 6 | 6.3.2.1.3 | Plantago afra |  |
 | 6 | 6.3.2.2.1 | Óleo essencial de hortelã |  |
-| 6 | 6.4 | Brometo de pinavério |  |
 | 6 | 6.4 | Propinoxato |  |
 | 6 | 6.4 | Tiropramida |  |
 | 6 | 6.6 | Tilactase |  |
-| 6 | 6.7 | Cinchocaína |  |
 | 6 | 6.9.1 | Ácido dimecrótico |  |
 | 6 | 6.9.1 | Galium molugo |  |
 | 6 | 6.9.1 | Trepibutona |  |
@@ -317,7 +267,7 @@ Associação: todos os componentes já têm ficha (ficha montada a partir deles)
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
-| 6 | 6.7 | Dobesilato de cálcio + lidocaína | 2/2 |
+| 6 | 6.1.1 | Benzidamina + benzocaína | 2/2 |
 | 11 | 11.3.2.4 | Bicarbonato de sódio + cloreto | 2/2 |
 | 13 | 13.4.2.1 | Eritromicina + isotretinoína | 2/2 |
 | 13 | 13.6 | Dexametasona + neomicina | 2/2 |
@@ -327,60 +277,43 @@ Associação: todos os componentes já têm ficha (ficha montada a partir deles)
 | 15 | 15.1.1 | Fluorometolona + neomicina | 2/2 |
 | 15 | 15.1.1 | Prednisolona + neomicina | 2/2 |
 
-## componentes-parcial (94)
+## componentes-parcial (77)
 
 Associação: só alguns componentes têm ficha.
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
-| 1 | 1.1.1.1 | Benzilpenicilina benzatínica + benzilpenicilina potássica + benzilpenicilina procaínica | 1/3 |
 | 1 | 1.1.7 | Bacitracina + neomicina | 1/2 |
 | 1 | 1.4.2 | Artesunato + mefloquina | 1/2 |
 | 2 | 2.10 | Clorofeniramina + paracetamol | 1/2 |
 | 2 | 2.10 | Paracetamol + bromofeniramina | 1/2 |
-| 2 | 2.10 | Paracetamol + clorofenamina + fenilefrina | 2/3 |
 | 2 | 2.10 | Paracetamol + mepiramina + cafeína | 1/3 |
-| 2 | 2.11 | Ergotamina + paracetamol + beladona (alcalóides) + cafeína | 1/4 |
 | 2 | 2.11 | Paracetamol + codeína + buclizina | 2/3 |
 | 2 | 2.13.1 | Deanol + ácido ascórbico + para-aminobenzoato de magnésio | 1/3 |
-| 2 | 2.2 | Articaína + adrenalina | 1/2 |
-| 2 | 2.7 | Doxilamina + dicloverina + piridoxina | 2/3 |
 | 2 | 2.9.3 | Amitriptilina + perfenazina | 1/2 |
-| 3 | 3.4.1.6 | Hidroclorotiazida + triamtereno | 1/2 |
 | 3 | 3.4.2.2 | Amlodipina + olmesartan | 1/2 |
 | 3 | 3.4.3 | Amlodipina + olmesartan | 1/2 |
 | 3 | 3.6 | Escina + salicilato de dietilamina | 1/2 |
 | 4 | 4.1.1 | Ácido fólico + complexo | 1/2 |
-| 4 | 4.1.1 | Ácido fólico + ferro | 1/2 |
 | 4 | 4.1.2 | Cianocobalamina + sais minerais | 1/2 |
-| 5 | 5.1.1 | Ambroxol + clenbuterol | 1/2 |
 | 5 | 5.1.1 | Brometo de ipratrópio + fenoterol | 1/2 |
 | 5 | 5.1.2 | Brometo de ipratrópio + fenoterol | 1/2 |
 | 5 | 5.2.1 | Codeína + feniltoloxamina | 1/2 |
 | 5 | 5.2.1 | Dextrometorfano + efedrina | 1/2 |
-| 5 | 5.2.2 | Ambroxol + clenbuterol | 1/2 |
-| 6 | 6.1.1 | Benzidamina + benzocaína | 1/2 |
 | 6 | 6.1.1 | Benzocaína + cloreto de cetilpiridínio | 1/2 |
 | 6 | 6.1.1 | Benzocaína + cloreto de dequalínio | 1/2 |
 | 6 | 6.1.1 | Cloreto de dequalínio + benzocaína + tripsina | 1/3 |
+| 6 | 6.1.1 | Cloreto de dequalínio + cinchocaína | 1/2 |
 | 6 | 6.1.1 | Cloro-hexidina + clorobutanol | 1/2 |
-| 6 | 6.1.1 | Tetracaína + cloro-hexidina | 1/2 |
-| 6 | 6.1.1 | Tirotricina + benzocaína | 1/2 |
-| 6 | 6.1.1 | Tirotricina + cloreto de cetilpiridínio + oxibuprocaína | 1/3 |
-| 6 | 6.2.1 | Carbonato de cálcio + carbonato de magnésio | 1/2 |
-| 6 | 6.3.2.1.2 | Ácido cítrico + óxido de magnésio + picossulfato de sódio | 1/3 |
+| 6 | 6.1.1 | Dectaflúor + fluoreto de sódio + olaflúor | 1/3 |
+| 6 | 6.1.1 | Fluoreto de sódio + fluorofosfato de sódio | 1/2 |
+| 6 | 6.2.1 | Hidróxido de alumínio + hidróxido de magnésio + dimeticone | 2/3 |
 | 6 | 6.3.2.1.2 | Bisacodilo + sene | 1/2 |
 | 6 | 6.3.2.1.2 | Gelatina + glicerol | 1/2 |
 | 6 | 6.3.2.1.2 | Maçã reineta + manitol + sene | 1/3 |
-| 6 | 6.3.2.2.3 | Pancreatina + dimeticone | 1/2 |
 | 6 | 6.6 | Amilase + bromoprida + lipase + pepsina + simeticone | 1/5 |
-| 6 | 6.6 | Pancreatina + dimeticone | 1/2 |
-| 6 | 6.7 | Acetonido de fluocinolona + lidocaína + subgalhato de bismuto | 1/3 |
-| 6 | 6.7 | Fluocortolona + lidocaína | 1/2 |
 | 6 | 6.7 | Hidrocortisona + fenilefrina + lidocaína + tetracaína | 3/4 |
-| 6 | 6.7 | Prednisolona + cinchocaína | 1/2 |
 | 6 | 6.7 | Prednisolona + “heparinóide” | 1/2 |
-| 6 | 6.7 | Tribenosido + lidocaína | 1/2 |
 | 7 | 7.1.2 | Nifuratel + nistatina | 1/2 |
 | 7 | 7.1.3 | Cloroquinaldol + promestrieno | 1/2 |
 | 8 | 8.5.1.1 | Ciproterona + valerato de estradiol | 1/2 |
@@ -394,7 +327,7 @@ Associação: só alguns componentes têm ficha.
 | 9 | 9.6.3 | Carbonato de cólcio + colecalciferol | 1/2 |
 | 11 | 11.3.1.2 | Fitina + glutamina + tiamina | 1/3 |
 | 11 | 11.3.1.3 | Alfatocoferol + piridoxina + retinol | 1/3 |
-| 11 | 11.3.1.3 | Cobamamida + cocarboxilase + piridoxina + riboflavina | 1/4 |
+| 11 | 11.3.1.3 | Cobamamida + cocarboxilase + piridoxina + riboflavina | 2/4 |
 | 11 | 11.3.2.1.1 | Carbonato de cálcio + lactogluconato de cálcio | 1/2 |
 | 11 | 11.3.2.1.1 | Fosfato tricálcico + colecalciferol | 1/2 |
 | 11 | 11.3.2.1.1 | Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol | 2/3 |
@@ -428,7 +361,7 @@ Associação: só alguns componentes têm ficha.
 | 15 | 15.1.1 | Prednisolona + neomicina + polimixina b | 2/3 |
 | 15 | 15.1.1 | Prednisolona + neomicina + sulfacetamida | 2/3 |
 
-## sem-componentes (74)
+## sem-componentes (62)
 
 Associação: nenhum componente tem ficha.
 
@@ -441,31 +374,19 @@ Associação: nenhum componente tem ficha.
 | 3 | 3.6 | Troxerrutina + “heparinóide” | 0/2 |
 | 3 | 3.7 | Ácido nicotínico + laropiprant | 0/2 |
 | 3 | 3.7 | Multivitaminas + ácido | 0/2 |
-| 4 | 4.1.2 | Vitaminas do complexo b + folinato de cálcio | 0/2 |
 | 5 | 5.2.1 | Difenidramina + levomentol | 0/2 |
 | 5 | 5.2.3 | Cânfora + eucaliptol | 0/2 |
 | 5 | 5.2.3 | Cânfora + eucaliptol + mentol | 0/3 |
 | 5 | 5.2.3 | Óleo essencial de eucalipto + cânfora + mentol + óleo | 0/4 |
-| 6 | 6.1.1 | Álcool diclorobenzílico + amilmetacresol | 0/2 |
-| 6 | 6.1.1 | Cloreto de dequalínio + cinchocaína | 0/2 |
 | 6 | 6.1.1 | Cloreto de zinco + mentol + salicilato de metilo | 0/3 |
-| 6 | 6.1.1 | Dectaflúor + fluoreto de sódio + olaflúor | 0/3 |
-| 6 | 6.1.1 | Fluoreto de sódio + fluorofosfato de sódio | 0/2 |
-| 6 | 6.2.1 | Carbonato de di-hidróxido de alumínio e sódio + dimeticone | 0/2 |
-| 6 | 6.2.1 | Hidróxido de alumínio + hidróxido de magnésio + dimeticone | 0/3 |
 | 6 | 6.3.2.1.2 | Beladona + fenolftaleína e | 0/2 |
 | 6 | 6.3.2.1.2 | Cascara + sene e outras | 0/2 |
-| 6 | 6.3.2.1.2 | Citrato de sódio + laurilsulfoacetato de sódio | 0/2 |
 | 6 | 6.3.2.1.2 | Docusato de sódio + sorbitol | 0/2 |
-| 6 | 6.3.2.1.2 | Senosido a + senosido b | 0/2 |
 | 6 | 6.3.2.1.3 | Bassorina + amieiro negro | 0/2 |
-| 6 | 6.3.2.1.3 | Cassia angustifolia (fruto) + ispagula (mucilagem) + plantago ovata (sementes) | 0/3 |
 | 6 | 6.3.2.1.3 | Ispagula (tegumento) + ispagula (semente) | 0/2 |
 | 6 | 6.3.2.1.4 | Fosfato dissódico + fosfato | 0/2 |
 | 6 | 6.4 | Clorodiazepóxido + brometo | 0/2 |
-| 6 | 6.7 | Células vivas de levedura + óleo de fígado de tubarão | 0/2 |
 | 6 | 6.7 | Óxido de zinco + dióxido de titânio + tetracaína | 0/3 |
-| 6 | 6.7 | Policresaleno + cinchocaína | 0/2 |
 | 6 | 6.9.1 | Glucoronamida + ácido | 0/2 |
 | 7 | 7.1.3 | Estriol + lactobacillus | 0/2 |
 | 7 | 7.4.1 | Ácido cítrico + citrato de potássio + citrato de sódio | 0/3 |

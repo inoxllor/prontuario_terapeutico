@@ -1,22 +1,5 @@
 [
  {
-  "dci": "Benzilpenicilina benzatínica + benzilpenicilina potássica + benzilpenicilina procaínica",
-  "grupo": 1,
-  "codigo": "1.1.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/3",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Benzilpenicilina potássica",
-  "grupo": 1,
-  "codigo": "1.1.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "BENCILPENICILINA POTASICA"
- },
- {
   "dci": "Benzilpenicilina procaínica",
   "grupo": 1,
   "codigo": "1.1.1.1",
@@ -36,14 +19,6 @@
  },
  {
   "dci": "Cefatrizina",
-  "grupo": 1,
-  "codigo": "1.1.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Cefradina",
   "grupo": 1,
   "codigo": "1.1.2.1",
   "associacao": false,
@@ -112,14 +87,6 @@
  },
  {
   "dci": "Lomefloxacina",
-  "grupo": 1,
-  "codigo": "1.1.10",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Prulifloxacina",
   "grupo": 1,
   "codigo": "1.1.10",
   "associacao": false,
@@ -204,14 +171,6 @@
   "categoria": "ema"
  },
  {
-  "dci": "Flubendazol",
-  "grupo": 1,
-  "codigo": "1.4.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Piperazina",
   "grupo": 1,
   "codigo": "1.4.1",
@@ -237,25 +196,9 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Articaína + adrenalina",
-  "grupo": 2,
-  "codigo": "2.2",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Brometo de distigmina",
   "grupo": 2,
   "codigo": "2.4",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Tri-hexifenidilo",
-  "grupo": 2,
-  "codigo": "2.5.1",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -270,30 +213,6 @@
   "cima": "DIHIDROERGOCRISTINA MESILATO"
  },
  {
-  "dci": "Piribedil",
-  "grupo": 2,
-  "codigo": "2.5.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Valproato semisódico",
-  "grupo": 2,
-  "codigo": "2.6",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Doxilamina + dicloverina + piridoxina",
-  "grupo": 2,
-  "codigo": "2.7",
-  "associacao": true,
-  "componentes_com_ficha": "2/3",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Tropissetrom",
   "grupo": 2,
   "codigo": "2.7",
@@ -302,32 +221,7 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Cetazolam",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-grafia",
-  "cima": "ACETAZOLAMIDA"
- },
- {
   "dci": "Clorodiazepóxido",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Cloxazolam",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Estazolam",
   "grupo": 2,
   "codigo": "2.9.1",
   "associacao": false,
@@ -343,57 +237,9 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Loflazepato de etilo",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Mexazolam",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Oxazepam",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Prazepam",
   "grupo": 2,
   "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Temazepam",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Buspirona",
-  "grupo": 2,
-  "codigo": "2.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Ciamemazina",
-  "grupo": 2,
-  "codigo": "2.9.2",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -407,53 +253,12 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Flupentixol",
-  "grupo": 2,
-  "codigo": "2.9.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "FLUPENTIXOL"
- },
- {
-  "dci": "Melperona",
-  "grupo": 2,
-  "codigo": "2.9.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Zotepina",
-  "grupo": 2,
-  "codigo": "2.9.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Amitriptilina + perfenazina",
   "grupo": 2,
   "codigo": "2.9.3",
   "associacao": true,
   "componentes_com_ficha": "1/2",
   "categoria": "componentes-parcial"
- },
- {
-  "dci": "Dosulepina",
-  "grupo": 2,
-  "codigo": "2.9.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Pirlindol",
-  "grupo": 2,
-  "codigo": "2.9.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Milnaciprano",
@@ -474,14 +279,6 @@
   "ema": [],
   "categoria": "cima-filtrado",
   "cima": "HIPERICON"
- },
- {
-  "dci": "Oxitriptano",
-  "grupo": 2,
-  "codigo": "2.9.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Clorofeniramina + paracetamol",
@@ -508,35 +305,11 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Paracetamol + clorofenamina + fenilefrina",
-  "grupo": 2,
-  "codigo": "2.10",
-  "associacao": true,
-  "componentes_com_ficha": "2/3",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Paracetamol + mepiramina + cafeína",
   "grupo": 2,
   "codigo": "2.10",
   "associacao": true,
   "componentes_com_ficha": "1/3",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Oxitriptano",
-  "grupo": 2,
-  "codigo": "2.11",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Ergotamina + paracetamol + beladona (alcalóides) + cafeína",
-  "grupo": 2,
-  "codigo": "2.11",
-  "associacao": true,
-  "componentes_com_ficha": "1/4",
   "categoria": "componentes-parcial"
  },
  {
@@ -604,36 +377,12 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Ubidecarenona",
-  "grupo": 3,
-  "codigo": "3.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Etilefrina",
   "grupo": 3,
   "codigo": "3.3",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Metolazona",
-  "grupo": 3,
-  "codigo": "3.4.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Hidroclorotiazida + triamtereno",
-  "grupo": 3,
-  "codigo": "3.4.1.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Amlodipina + olmesartan",
@@ -684,14 +433,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Rilmenidina",
-  "grupo": 3,
-  "codigo": "3.4.4.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Nicorandilo",
   "grupo": 3,
   "codigo": "3.5.1",
@@ -715,22 +456,6 @@
   "ema": [],
   "categoria": "cima-filtrado",
   "cima": "NAFTIDROFURILO"
- },
- {
-  "dci": "Aminaftona",
-  "grupo": 3,
-  "codigo": "3.6",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Bioflavonóides",
-  "grupo": 3,
-  "codigo": "3.6",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Centela",
@@ -779,14 +504,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Vaccinium myrtillus",
-  "grupo": 3,
-  "codigo": "3.6",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Ciprofibrato",
@@ -850,23 +567,7 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Ácido fólico + ferro",
-  "grupo": 4,
-  "codigo": "4.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Complexo hidróxido",
-  "grupo": 4,
-  "codigo": "4.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Gluconato ferroso",
   "grupo": 4,
   "codigo": "4.1.1",
   "associacao": false,
@@ -882,43 +583,9 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Cobamamida",
-  "grupo": 4,
-  "codigo": "4.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "COBAMAMIDA"
- },
- {
-  "dci": "Folinato de cálcio",
-  "grupo": 4,
-  "codigo": "4.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "FOLINATO CALCIO"
- },
- {
   "dci": "Levofolinato de cálcio",
   "grupo": 4,
   "codigo": "4.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Vitaminas do complexo b + folinato de cálcio",
-  "grupo": 4,
-  "codigo": "4.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Nandrolona",
-  "grupo": 4,
-  "codigo": "4.1.3",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -973,14 +640,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Indobufeno",
-  "grupo": 4,
-  "codigo": "4.3.1.4",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Estreptoquinase",
   "grupo": 4,
   "codigo": "4.3.2",
@@ -998,14 +657,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Ácido aminocapróico",
-  "grupo": 4,
-  "codigo": "4.4.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Aprotinina",
   "grupo": 4,
   "codigo": "4.4.1",
@@ -1015,28 +666,12 @@
   "cima": "APROTININA"
  },
  {
-  "dci": "Factor viii da coagulação humana",
-  "grupo": 4,
-  "codigo": "4.4.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Hemocoagulase",
   "grupo": 4,
   "codigo": "4.4.2",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Ambroxol + clenbuterol",
-  "grupo": 5,
-  "codigo": "5.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Brometo de ipratrópio + fenoterol",
@@ -1089,14 +724,6 @@
   "cima": "CROMOGLICICO ACIDO"
  },
  {
-  "dci": "Cetotifeno",
-  "grupo": 5,
-  "codigo": "5.1.5",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Butamirato",
   "grupo": 5,
   "codigo": "5.2.1",
@@ -1127,38 +754,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Dropropizina",
-  "grupo": 5,
-  "codigo": "5.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Oxolamina",
-  "grupo": 5,
-  "codigo": "5.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Ambroxol + clenbuterol",
-  "grupo": 5,
-  "codigo": "5.2.2",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Bromexina",
-  "grupo": 5,
-  "codigo": "5.2.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Fenspirida",
@@ -1201,28 +796,12 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Álcool diclorobenzílico + amilmetacresol",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Benzidamina",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Benzidamina + benzocaína",
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
+  "componentes_com_ficha": "2/2",
+  "categoria": "componentes"
  },
  {
   "dci": "Benzocaína + cloreto de cetilpiridínio",
@@ -1269,8 +848,8 @@
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Cloreto de zinco",
@@ -1309,24 +888,16 @@
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "0/3",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Fluoreto de sódio",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
+  "componentes_com_ficha": "1/3",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Fluoreto de sódio + fluorofosfato de sódio",
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Fusafungina",
@@ -1335,15 +906,6 @@
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Hexetidina",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "HEXETIDINA"
  },
  {
   "dci": "Iodeto de tibezónio",
@@ -1370,14 +932,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Tetracaína + cloro-hexidina",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Tirotricina",
   "grupo": 6,
   "codigo": "6.1.1",
@@ -1387,44 +941,12 @@
   "cima": "TIROTRICINA"
  },
  {
-  "dci": "Tirotricina + benzocaína",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Tirotricina + cloreto de cetilpiridínio + oxibuprocaína",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/3",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Carbonato de cálcio + carbonato de magnésio",
-  "grupo": 6,
-  "codigo": "6.2.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Carbonato de di-hidróxido",
   "grupo": 6,
   "codigo": "6.2.1",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Carbonato de di-hidróxido de alumínio e sódio + dimeticone",
-  "grupo": 6,
-  "codigo": "6.2.1",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
  },
  {
   "dci": "Fosfato de alumínio",
@@ -1436,28 +958,12 @@
   "cima": "ALUMINIO FOSFATO"
  },
  {
-  "dci": "Hidróxido de alumínio",
-  "grupo": 6,
-  "codigo": "6.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone",
   "grupo": 6,
   "codigo": "6.2.1",
   "associacao": true,
-  "componentes_com_ficha": "0/3",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Hidróxido de magnésio",
-  "grupo": 6,
-  "codigo": "6.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
+  "componentes_com_ficha": "2/3",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Cimetidina",
@@ -1474,14 +980,6 @@
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Ácido cítrico + óxido de magnésio + picossulfato de sódio",
-  "grupo": 6,
-  "codigo": "6.3.2.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "1/3",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Beladona + fenolftaleína e",
@@ -1501,14 +999,6 @@
  },
  {
   "dci": "Cascara + sene e outras",
-  "grupo": 6,
-  "codigo": "6.3.2.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Citrato de sódio + laurilsulfoacetato de sódio",
   "grupo": 6,
   "codigo": "6.3.2.1.2",
   "associacao": true,
@@ -1548,27 +1038,11 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Senosido a + senosido b",
-  "grupo": 6,
-  "codigo": "6.3.2.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
   "dci": "Bassorina + amieiro negro",
   "grupo": 6,
   "codigo": "6.3.2.1.3",
   "associacao": true,
   "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Cassia angustifolia (fruto) + ispagula (mucilagem) + plantago ovata (sementes)",
-  "grupo": 6,
-  "codigo": "6.3.2.1.3",
-  "associacao": true,
-  "componentes_com_ficha": "0/3",
   "categoria": "sem-componentes"
  },
  {
@@ -1578,14 +1052,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Plantago afra",
-  "grupo": 6,
-  "codigo": "6.3.2.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Fosfato dissódico + fosfato",
@@ -1599,22 +1065,6 @@
   "dci": "Óleo essencial de hortelã",
   "grupo": 6,
   "codigo": "6.3.2.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Pancreatina + dimeticone",
-  "grupo": 6,
-  "codigo": "6.3.2.2.3",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Brometo de pinavério",
-  "grupo": 6,
-  "codigo": "6.4",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -1652,69 +1102,12 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Lactobacillus casei",
-  "grupo": 6,
-  "codigo": "6.6",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-grafia",
-  "cima": "LACTOBACILLUS GASSERI"
- },
- {
-  "dci": "Pancreatina + dimeticone",
-  "grupo": 6,
-  "codigo": "6.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Tilactase",
   "grupo": 6,
   "codigo": "6.6",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Acetonido de fluocinolona + lidocaína + subgalhato de bismuto",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "1/3",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Células vivas de levedura + óleo de fígado de tubarão",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Cinchocaína",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Dobesilato de cálcio + lidocaína",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
- },
- {
-  "dci": "Fluocortolona + lidocaína",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Hidrocortisona + fenilefrina + lidocaína + tetracaína",
@@ -1733,31 +1126,7 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Policresaleno + cinchocaína",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Prednisolona + cinchocaína",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Prednisolona + “heparinóide”",
-  "grupo": 6,
-  "codigo": "6.7",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Tribenosido + lidocaína",
   "grupo": 6,
   "codigo": "6.7",
   "associacao": true,
@@ -1787,15 +1156,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Silimarina",
-  "grupo": 6,
-  "codigo": "6.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "SILIMARINA"
  },
  {
   "dci": "Trepibutona",
@@ -2465,7 +1825,7 @@
   "grupo": 11,
   "codigo": "11.3.1.3",
   "associacao": true,
-  "componentes_com_ficha": "1/4",
+  "componentes_com_ficha": "2/4",
   "categoria": "componentes-parcial"
  },
  {

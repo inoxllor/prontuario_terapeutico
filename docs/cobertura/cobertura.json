@@ -4,100 +4,100 @@
  "totais": {
   "total": 1308,
   "excluidas": 0,
-  "cobertas": 860,
-  "outroGrupo": 25,
-  "semFicha": 423,
-  "aConfirmarInfomed": 358,
+  "cobertas": 939,
+  "outroGrupo": 29,
+  "semFicha": 340,
+  "aConfirmarInfomed": 284,
   "relevantes": 1308
  },
  "grupos": {
   "1": {
    "total": 124,
    "excluidas": 0,
-   "cobertas": 97,
+   "cobertas": 102,
    "outroGrupo": 2,
-   "semFicha": 25,
-   "aConfirmarInfomed": 14,
+   "semFicha": 20,
+   "aConfirmarInfomed": 10,
    "estados": {
     "validada": 44,
     "redigida": 19,
     "traducao-automatica": 3,
-    "rascunho": 31,
+    "rascunho": 36,
     "rascunho-componentes": 0
    }
   },
   "2": {
    "total": 199,
    "excluidas": 0,
-   "cobertas": 154,
+   "cobertas": 177,
    "outroGrupo": 1,
-   "semFicha": 44,
-   "aConfirmarInfomed": 40,
+   "semFicha": 21,
+   "aConfirmarInfomed": 19,
    "estados": {
     "validada": 70,
     "redigida": 5,
     "traducao-automatica": 0,
-    "rascunho": 74,
+    "rascunho": 97,
     "rascunho-componentes": 5
    }
   },
   "3": {
    "total": 141,
    "excluidas": 0,
-   "cobertas": 112,
+   "cobertas": 119,
    "outroGrupo": 0,
-   "semFicha": 29,
-   "aConfirmarInfomed": 27,
+   "semFicha": 22,
+   "aConfirmarInfomed": 20,
    "estados": {
     "validada": 58,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 43,
+    "rascunho": 50,
     "rascunho-componentes": 11
    }
   },
   "4": {
    "total": 62,
    "excluidas": 0,
-   "cobertas": 39,
+   "cobertas": 48,
    "outroGrupo": 0,
-   "semFicha": 23,
-   "aConfirmarInfomed": 18,
+   "semFicha": 14,
+   "aConfirmarInfomed": 11,
    "estados": {
     "validada": 20,
     "redigida": 3,
     "traducao-automatica": 0,
-    "rascunho": 14,
+    "rascunho": 23,
     "rascunho-componentes": 2
    }
   },
   "5": {
    "total": 51,
    "excluidas": 0,
-   "cobertas": 30,
-   "outroGrupo": 1,
-   "semFicha": 20,
-   "aConfirmarInfomed": 18,
+   "cobertas": 36,
+   "outroGrupo": 0,
+   "semFicha": 15,
+   "aConfirmarInfomed": 13,
    "estados": {
     "validada": 21,
     "redigida": 1,
     "traducao-automatica": 0,
-    "rascunho": 4,
+    "rascunho": 10,
     "rascunho-componentes": 4
    }
   },
   "6": {
    "total": 127,
    "excluidas": 0,
-   "cobertas": 52,
+   "cobertas": 81,
    "outroGrupo": 2,
-   "semFicha": 73,
-   "aConfirmarInfomed": 67,
+   "semFicha": 44,
+   "aConfirmarInfomed": 41,
    "estados": {
     "validada": 24,
     "redigida": 1,
     "traducao-automatica": 0,
-    "rascunho": 25,
+    "rascunho": 54,
     "rascunho-componentes": 2
    }
   },
@@ -105,9 +105,9 @@
    "total": 50,
    "excluidas": 0,
    "cobertas": 32,
-   "outroGrupo": 2,
-   "semFicha": 16,
-   "aConfirmarInfomed": 15,
+   "outroGrupo": 3,
+   "semFicha": 15,
+   "aConfirmarInfomed": 14,
    "estados": {
     "validada": 15,
     "redigida": 0,
@@ -120,9 +120,9 @@
    "total": 95,
    "excluidas": 0,
    "cobertas": 82,
-   "outroGrupo": 0,
-   "semFicha": 13,
-   "aConfirmarInfomed": 12,
+   "outroGrupo": 1,
+   "semFicha": 12,
+   "aConfirmarInfomed": 11,
    "estados": {
     "validada": 29,
     "redigida": 2,
@@ -135,9 +135,9 @@
    "total": 80,
    "excluidas": 0,
    "cobertas": 47,
-   "outroGrupo": 0,
-   "semFicha": 33,
-   "aConfirmarInfomed": 23,
+   "outroGrupo": 1,
+   "semFicha": 32,
+   "aConfirmarInfomed": 22,
    "estados": {
     "validada": 26,
     "redigida": 2,
@@ -165,9 +165,9 @@
    "total": 40,
    "excluidas": 0,
    "cobertas": 15,
-   "outroGrupo": 0,
-   "semFicha": 25,
-   "aConfirmarInfomed": 22,
+   "outroGrupo": 1,
+   "semFicha": 24,
+   "aConfirmarInfomed": 21,
    "estados": {
     "validada": 2,
     "redigida": 0,
@@ -240,8 +240,8 @@
    "total": 52,
    "excluidas": 0,
    "cobertas": 42,
-   "outroGrupo": 1,
-   "semFicha": 9,
+   "outroGrupo": 2,
+   "semFicha": 8,
    "aConfirmarInfomed": 6,
    "estados": {
     "validada": 12,
@@ -311,17 +311,27 @@
    "grupo": 1,
    "codigo": "1.1.1.1",
    "dci": "Benzilpenicilina benzatínica + benzilpenicilina potássica + benzilpenicilina procaínica",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
    "codigo": "1.1.1.1",
    "dci": "Benzilpenicilina potássica",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "benzilpenicilina-potassica",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
@@ -393,7 +403,7 @@
    "id": "pivmecilinam",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -420,9 +430,14 @@
    "grupo": 1,
    "codigo": "1.1.2.1",
    "dci": "Cefradina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "cefradina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
@@ -432,8 +447,7 @@
    "id": "cefaclor",
    "estado": "traducao-automatica",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "tradução automática por rever",
     "validação clínica"
    ]
@@ -462,7 +476,7 @@
    "id": "cefoxitina",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -522,7 +536,7 @@
    "id": "cefotaxima",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -615,7 +629,7 @@
    "id": "minociclina",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -707,7 +721,7 @@
    "id": "espiramicina",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -787,7 +801,7 @@
    "id": "norfloxacina",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -807,9 +821,14 @@
    "grupo": 1,
    "codigo": "1.1.10",
    "dci": "Prulifloxacina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "prulifloxacina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
@@ -843,8 +862,7 @@
    "id": "colistimetato-de-sodio",
    "estado": "traducao-automatica",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "tradução automática por rever",
     "validação clínica"
    ]
@@ -909,7 +927,7 @@
    "id": "rifaximina",
    "estado": "redigida",
    "porConfirmar": [
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "validação clínica"
    ]
   },
@@ -992,8 +1010,7 @@
    "id": "isoniazida-pirazinamida-rifampicina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1106,8 +1123,7 @@
    "id": "atazanavir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1142,8 +1158,7 @@
    "id": "lopinavir-ritonavir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1164,8 +1179,7 @@
    "id": "ritonavir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1206,8 +1220,7 @@
    "id": "efavirenz",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1220,8 +1233,7 @@
    "id": "nevirapina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1234,8 +1246,7 @@
    "id": "abacavir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1248,8 +1259,7 @@
    "id": "abacavir-lamivudina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1298,8 +1308,7 @@
    "id": "emtricitabina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1312,8 +1321,7 @@
    "id": "emtricitabina-tenofovir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1326,8 +1334,7 @@
    "id": "entecavir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1348,8 +1355,7 @@
    "id": "lamivudina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1362,8 +1368,7 @@
    "id": "lamivudina-zidovudina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1376,8 +1381,7 @@
    "id": "tenofovir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1390,8 +1394,7 @@
    "id": "zidovudina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1427,8 +1430,7 @@
    "id": "brivudina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1441,8 +1443,7 @@
    "id": "lamivudina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1487,8 +1488,7 @@
    "id": "zanamivir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1508,9 +1508,14 @@
    "grupo": 1,
    "codigo": "1.4.1",
    "dci": "Flubendazol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "flubendazol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
@@ -1644,9 +1649,14 @@
    "grupo": 2,
    "codigo": "2.2",
    "dci": "Articaína + adrenalina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "articaina-adrenalina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -1665,8 +1675,7 @@
    "id": "lidocaina-adrenalina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -1679,8 +1688,7 @@
    "id": "mepivacaina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1693,8 +1701,7 @@
    "id": "mepivacaina-adrenalina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, intx",
     "validação clínica"
    ]
@@ -1725,8 +1732,7 @@
    "id": "paracetamol-tiocolquicosido",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -1760,8 +1766,7 @@
    "id": "toxina-botulinica-a",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1796,9 +1801,14 @@
    "grupo": 2,
    "codigo": "2.5.1",
    "dci": "Tri-hexifenidilo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "tri-hexifenidilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -1826,8 +1836,7 @@
    "id": "levodopa-carbidopa-entacapona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1840,8 +1849,7 @@
    "id": "bromocriptina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1858,9 +1866,14 @@
    "grupo": 2,
    "codigo": "2.5.2",
    "dci": "Piribedil",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "piribedil",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -1897,8 +1910,7 @@
    "id": "selegilina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -1911,8 +1923,7 @@
    "id": "entacapona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2033,8 +2044,7 @@
    "id": "piracetam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2056,8 +2066,7 @@
    "id": "primidona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2070,8 +2079,7 @@
    "id": "rufinamida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2084,8 +2092,7 @@
    "id": "tiagabina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2103,9 +2110,14 @@
    "grupo": 2,
    "codigo": "2.6",
    "dci": "Valproato semisódico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "valproato-semisodico",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2115,8 +2127,7 @@
    "id": "vigabatrina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2129,8 +2140,7 @@
    "id": "zonisamida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2180,9 +2190,14 @@
    "grupo": 2,
    "codigo": "2.7",
    "dci": "Doxilamina + dicloverina + piridoxina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "doxilamina-dicloverina-piridoxina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2192,8 +2207,7 @@
    "id": "flunarizina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2215,8 +2229,7 @@
    "id": "palonossetrom",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2237,8 +2250,7 @@
    "id": "atomoxetina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2260,8 +2272,7 @@
    "id": "doxilamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2292,8 +2303,7 @@
    "id": "bromazepam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2306,8 +2316,7 @@
    "id": "brotizolam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2316,9 +2325,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Cetazolam",
-   "situacao": "sem-ficha",
-   "motivo": "cima-grafia",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "cetazolam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2328,8 +2342,7 @@
    "id": "clobazam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2358,9 +2371,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Cloxazolam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "cloxazolam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2375,9 +2393,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Estazolam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "estazolam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2387,8 +2410,7 @@
    "id": "flurazepam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2405,9 +2427,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Loflazepato de etilo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "loflazepato-de-etilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2417,8 +2444,7 @@
    "id": "loprazolam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2438,9 +2464,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Mexazolam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "mexazolam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2455,9 +2486,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Oxazepam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "oxazepam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2471,9 +2507,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Temazepam",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "temazepam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2483,8 +2524,7 @@
    "id": "triazolam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2493,9 +2533,14 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Buspirona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "buspirona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2514,8 +2559,7 @@
    "id": "valeriana-g2",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2545,9 +2589,14 @@
    "grupo": 2,
    "codigo": "2.9.2",
    "dci": "Ciamemazina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "ciamemazina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2582,9 +2631,14 @@
    "grupo": 2,
    "codigo": "2.9.2",
    "dci": "Flupentixol",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "flupentixol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2605,8 +2659,7 @@
    "id": "levomepromazina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2615,9 +2668,14 @@
    "grupo": 2,
    "codigo": "2.9.2",
    "dci": "Melperona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "melperona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2636,8 +2694,7 @@
    "id": "paliperidona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2650,8 +2707,7 @@
    "id": "pimozida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2696,8 +2752,7 @@
    "id": "sulpirida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2719,8 +2774,7 @@
    "id": "ziprasidona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2729,9 +2783,14 @@
    "grupo": 2,
    "codigo": "2.9.2",
    "dci": "Zotepina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "zotepina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2741,8 +2800,7 @@
    "id": "zuclopentixol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2772,8 +2830,7 @@
    "id": "clomipramina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2782,9 +2839,14 @@
    "grupo": 2,
    "codigo": "2.9.3",
    "dci": "Dosulepina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "dosulepina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2794,8 +2856,7 @@
    "id": "imipramina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2822,8 +2883,7 @@
    "id": "mianserina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2845,8 +2905,7 @@
    "id": "nortriptilina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2896,8 +2955,7 @@
    "id": "moclobemida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -2906,9 +2964,14 @@
    "grupo": 2,
    "codigo": "2.9.3",
    "dci": "Pirlindol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "pirlindol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2945,8 +3008,7 @@
    "id": "fluvoxamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3005,8 +3067,7 @@
    "id": "agomelatina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3022,9 +3083,14 @@
    "grupo": 2,
    "codigo": "2.9.3",
    "dci": "Oxitriptano",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "oxitriptano",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3034,8 +3100,7 @@
    "id": "tianeptina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3071,8 +3136,7 @@
    "id": "acido-acetilsalicilico-g2",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3099,8 +3163,7 @@
    "id": "acido-acetilsalicilico-cafeina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3127,8 +3190,7 @@
    "id": "acido-acetilsalicilico-paracetamol-acido-ascorbico",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -3141,8 +3203,7 @@
    "id": "clonixina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3211,8 +3272,7 @@
    "id": "paracetamol-cafeina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3221,9 +3281,14 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Paracetamol + clorofenamina + fenilefrina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "paracetamol-clorofenamina-fenilefrina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3233,8 +3298,7 @@
    "id": "paracetamol-codeina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3255,8 +3319,7 @@
    "id": "paracetamol-propifenazona-cafeina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3269,8 +3332,7 @@
    "id": "paracetamol-pseudoefedrina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3283,8 +3345,7 @@
    "id": "almotriptano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3297,8 +3358,7 @@
    "id": "eletriptano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3311,8 +3371,7 @@
    "id": "frovatriptano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3325,8 +3384,7 @@
    "id": "naratriptano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3335,9 +3393,14 @@
    "grupo": 2,
    "codigo": "2.11",
    "dci": "Oxitriptano",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "oxitriptano",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3365,8 +3428,7 @@
    "id": "zolmitriptano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3375,9 +3437,14 @@
    "grupo": 2,
    "codigo": "2.11",
    "dci": "Ergotamina + paracetamol + beladona (alcalóides) + cafeína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "ergotamina-paracetamol-beladona-alcaloides-cafeina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3421,8 +3488,7 @@
    "id": "hidromorfona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3453,8 +3519,7 @@
    "id": "tramadol-paracetamol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3476,8 +3541,7 @@
    "id": "galantamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3516,8 +3580,7 @@
    "id": "aspartato-de-arginina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3530,8 +3593,7 @@
    "id": "citicolina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3582,8 +3644,7 @@
    "id": "ginkgo-biloba",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3618,8 +3679,7 @@
    "id": "idebenona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3632,8 +3692,7 @@
    "id": "piracetam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3646,8 +3705,7 @@
    "id": "piracetam-vincamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3668,8 +3726,7 @@
    "id": "sulbutiamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3696,8 +3753,7 @@
    "id": "vinpocetina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3728,8 +3784,7 @@
    "id": "buprenorfina-naloxona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3751,8 +3806,7 @@
    "id": "dissulfiram",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3783,8 +3837,7 @@
    "id": "vareniclina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3797,8 +3850,7 @@
    "id": "modafinil",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -3825,9 +3877,14 @@
    "grupo": 3,
    "codigo": "3.1.2",
    "dci": "Ubidecarenona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "ubidecarenona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -3922,9 +3979,14 @@
    "grupo": 3,
    "codigo": "3.4.1.1",
    "dci": "Metolazona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "metolazona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -3991,8 +4053,7 @@
    "id": "hidroclorotiazida-amilorida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4005,8 +4066,7 @@
    "id": "hidroclorotiazida-espironolactona",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4015,9 +4075,14 @@
    "grupo": 3,
    "codigo": "3.4.1.6",
    "dci": "Hidroclorotiazida + triamtereno",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "hidroclorotiazida-triamtereno",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4092,8 +4157,7 @@
    "id": "captopril-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4120,8 +4184,7 @@
    "id": "cilazapril-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4143,8 +4206,7 @@
    "id": "enalapril-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4157,8 +4219,7 @@
    "id": "enalapril-lercanidipina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4171,8 +4232,7 @@
    "id": "fosinopril",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4185,8 +4245,7 @@
    "id": "fosinopril-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4199,8 +4258,7 @@
    "id": "imidapril",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4222,8 +4280,7 @@
    "id": "lisinopril-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4245,8 +4302,7 @@
    "id": "perindopril-amlodipina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4259,8 +4315,7 @@
    "id": "perindopril-indapamida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4312,8 +4367,7 @@
    "id": "ramipril-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4326,8 +4380,7 @@
    "id": "trandolapril",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4340,8 +4393,7 @@
    "id": "zofenopril",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4362,8 +4414,7 @@
    "id": "amlodipina-valsartan",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4385,8 +4436,7 @@
    "id": "candesartan-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4399,8 +4449,7 @@
    "id": "eprosartan",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4436,8 +4485,7 @@
    "id": "irbesartan-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4459,8 +4507,7 @@
    "id": "losartan-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4482,8 +4529,7 @@
    "id": "olmesartan-medoxomilo-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4505,8 +4551,7 @@
    "id": "telmisartan-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4528,8 +4573,7 @@
    "id": "valsartan-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4559,8 +4603,7 @@
    "id": "amlodipina-valsartan",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4582,8 +4625,7 @@
    "id": "enalapril-lercanidipina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4605,8 +4647,7 @@
    "id": "felodipina-ramipril",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4627,8 +4668,7 @@
    "id": "lacidipina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4676,8 +4716,7 @@
    "id": "nitrendipina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4690,8 +4729,7 @@
    "id": "perindopril-amlodipina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4730,8 +4768,7 @@
    "id": "atenolol-clorotalidona",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -4753,8 +4790,7 @@
    "id": "bisoprolol-hidroclorotiazida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4829,8 +4865,7 @@
    "id": "moxonidina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4839,9 +4874,14 @@
    "grupo": 3,
    "codigo": "3.4.4.3",
    "dci": "Rilmenidina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "rilmenidina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4948,8 +4988,7 @@
    "id": "ginkgo-biloba-g3",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -4984,8 +5023,7 @@
    "id": "nicergolina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5003,17 +5041,27 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Aminaftona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "aminaftona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Bioflavonóides",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "bioflavonoides",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5048,8 +5096,7 @@
    "id": "dobesilato-de-calcio",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5092,8 +5139,7 @@
    "id": "hidrosmina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5118,9 +5164,14 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Vaccinium myrtillus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vaccinium-myrtillus",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5139,8 +5190,7 @@
    "id": "fluvastatina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5153,8 +5203,7 @@
    "id": "lovastatina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5167,8 +5216,7 @@
    "id": "pitavastatina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5210,8 +5258,7 @@
    "id": "bezafibrato",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5283,8 +5330,7 @@
    "id": "colestiramina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5313,8 +5359,7 @@
    "id": "sinvastatina-ezetimiba",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -5340,9 +5385,14 @@
    "grupo": 4,
    "codigo": "4.1.1",
    "dci": "Ácido fólico + ferro",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-folico-ferro",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5356,9 +5406,14 @@
    "grupo": 4,
    "codigo": "4.1.1",
    "dci": "Gluconato ferroso",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "gluconato-ferroso",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5368,8 +5423,7 @@
    "id": "proteinosuccinilato-de-ferro",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5391,8 +5445,7 @@
    "id": "sulfato-ferroso-acido-folico",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -5414,8 +5467,7 @@
    "id": "acido-folico-cianocobalamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5443,17 +5495,27 @@
    "grupo": 4,
    "codigo": "4.1.2",
    "dci": "Cobamamida",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "cobamamida",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
    "codigo": "4.1.2",
    "dci": "Folinato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "folinato-de-calcio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5481,17 +5543,27 @@
    "grupo": 4,
    "codigo": "4.1.2",
    "dci": "Vitaminas do complexo b + folinato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vitaminas-do-complexo-b-folinato-de-calcio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
    "codigo": "4.1.3",
    "dci": "Nandrolona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "nandrolona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5501,8 +5573,7 @@
    "id": "piridoxina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5524,8 +5595,7 @@
    "id": "epoetina-beta",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5711,8 +5781,7 @@
    "id": "sulodexida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5775,8 +5844,7 @@
    "id": "dipiridamol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5803,8 +5871,7 @@
    "id": "iloprost",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5813,9 +5880,14 @@
    "grupo": 4,
    "codigo": "4.3.1.4",
    "dci": "Indobufeno",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "indobufeno",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5834,8 +5906,7 @@
    "id": "ticlopidina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5860,8 +5931,7 @@
    "id": "triflusal",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -5918,9 +5988,14 @@
    "grupo": 4,
    "codigo": "4.4.1",
    "dci": "Ácido aminocapróico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-aminocaproico",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5934,9 +6009,14 @@
    "grupo": 4,
    "codigo": "4.4.2",
    "dci": "Factor viii da coagulação humana",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "factor-viii-da-coagulacao-humana",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5959,9 +6039,14 @@
    "grupo": 5,
    "codigo": "5.1.1",
    "dci": "Ambroxol + clenbuterol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "ambroxol-clenbuterol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -5988,8 +6073,7 @@
    "id": "brometo-de-ipratropio-salbutamol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -6043,8 +6127,7 @@
    "id": "indacaterol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6112,8 +6195,7 @@
    "id": "brometo-de-ipratropio-salbutamol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -6162,8 +6244,7 @@
    "id": "fluticasona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6234,8 +6315,14 @@
    "grupo": 5,
    "codigo": "5.1.5",
    "dci": "Cetotifeno",
-   "situacao": "noutro-grupo",
-   "id": "cetotifeno-oftalmico"
+   "situacao": "coberta",
+   "id": "cetotifeno",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6295,9 +6382,14 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Dropropizina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "dropropizina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6312,9 +6404,14 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Oxolamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "oxolamina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6340,17 +6437,27 @@
    "grupo": 5,
    "codigo": "5.2.2",
    "dci": "Ambroxol + clenbuterol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "ambroxol-clenbuterol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
    "codigo": "5.2.2",
    "dci": "Bromexina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "bromexina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6371,8 +6478,7 @@
    "id": "carbocisteina-sobrerol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, al",
     "validação clínica"
    ]
@@ -6393,8 +6499,7 @@
    "id": "guaifenesina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6449,25 +6554,35 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Álcool diclorobenzílico + amilmetacresol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "alcool-diclorobenzilico-amilmetacresol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Benzidamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "benzidamina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Benzidamina + benzocaína",
    "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "motivo": "componentes",
+   "soInfomed": false
   },
   {
    "grupo": 6,
@@ -6528,7 +6643,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + cinchocaína",
    "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
+   "motivo": "componentes-parcial",
    "soInfomed": true
   },
   {
@@ -6567,7 +6682,7 @@
    "codigo": "6.1.1",
    "dci": "Dectaflúor + fluoreto de sódio + olaflúor",
    "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
+   "motivo": "componentes-parcial",
    "soInfomed": true
   },
   {
@@ -6578,8 +6693,7 @@
    "id": "diclofenac-g6",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6588,16 +6702,21 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Fluoreto de sódio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "fluoreto-de-sodio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Fluoreto de sódio + fluorofosfato de sódio",
    "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
+   "motivo": "componentes-parcial",
    "soInfomed": true
   },
   {
@@ -6608,8 +6727,7 @@
    "id": "flurbiprofeno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6626,9 +6744,14 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Hexetidina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "hexetidina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6653,8 +6776,7 @@
    "id": "lidocaina-g6",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6685,9 +6807,14 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Tetracaína + cloro-hexidina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "tetracaina-cloro-hexidina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6701,17 +6828,27 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Tirotricina + benzocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "tirotricina-benzocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Tirotricina + cloreto de cetilpiridínio + oxibuprocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "tirotricina-cloreto-de-cetilpiridinio-oxibuprocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6735,8 +6872,7 @@
    "id": "pilocarpina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6758,8 +6894,7 @@
    "id": "bicarbonato-de-sodio-g6",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6768,9 +6903,14 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Carbonato de cálcio + carbonato de magnésio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "carbonato-de-calcio-carbonato-de-magnesio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6784,9 +6924,14 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Carbonato de di-hidróxido de alumínio e sódio + dimeticone",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "carbonato-de-di-hidroxido-de-aluminio-e-sodio-dimeticone",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6800,25 +6945,35 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Hidróxido de alumínio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "hidroxido-de-aluminio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone",
    "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
+   "motivo": "componentes-parcial",
    "soInfomed": true
   },
   {
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Hidróxido de magnésio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "hidroxido-de-magnesio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6828,8 +6983,7 @@
    "id": "magaldrato",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6909,8 +7063,7 @@
    "id": "rabeprazol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6932,8 +7085,7 @@
    "id": "alginato-de-sodio-bicarbonato-de-sodio-carbonato-de-calcio",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -6966,8 +7118,7 @@
    "id": "cleboprida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7000,8 +7151,7 @@
    "id": "parafina-liquida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7010,9 +7160,14 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Ácido cítrico + óxido de magnésio + picossulfato de sódio",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7051,9 +7206,14 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Citrato de sódio + laurilsulfoacetato de sódio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "citrato-de-sodio-laurilsulfoacetato-de-sodio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7079,8 +7239,7 @@
    "id": "glicerol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7101,8 +7260,7 @@
    "id": "picossulfato-de-sodio",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7119,9 +7277,14 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Senosido a + senosido b",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "senosido-a-senosido-b",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7135,9 +7298,14 @@
    "grupo": 6,
    "codigo": "6.3.2.1.3",
    "dci": "Cassia angustifolia (fruto) + ispagula (mucilagem) + plantago ovata (sementes)",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "cassia-angustifolia-fruto-ispagula-mucilagem-plantago-ovata-sementes",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7151,9 +7319,14 @@
    "grupo": 6,
    "codigo": "6.3.2.1.3",
    "dci": "Plantago afra",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "plantago-afra",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7171,8 +7344,7 @@
    "id": "lactitol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7221,8 +7393,7 @@
    "id": "loperamida-simeticone",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -7252,8 +7423,7 @@
    "id": "loperamida-simeticone",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -7262,9 +7432,14 @@
    "grupo": 6,
    "codigo": "6.3.2.2.3",
    "dci": "Pancreatina + dimeticone",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "pancreatina-dimeticone",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7274,8 +7449,7 @@
    "id": "simeticone",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7293,9 +7467,14 @@
    "grupo": 6,
    "codigo": "6.4",
    "dci": "Brometo de pinavério",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "brometo-de-pinaverio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7314,8 +7493,7 @@
    "id": "butilescopolamina-paracetamol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7361,8 +7539,7 @@
    "id": "trimebutina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7375,8 +7552,7 @@
    "id": "orlistato",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7397,8 +7573,7 @@
    "id": "lactobacillus-acidophilus",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7407,9 +7582,14 @@
    "grupo": 6,
    "codigo": "6.6",
    "dci": "Lactobacillus casei",
-   "situacao": "sem-ficha",
-   "motivo": "cima-grafia",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "lactobacillus-casei",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7426,9 +7606,14 @@
    "grupo": 6,
    "codigo": "6.6",
    "dci": "Pancreatina + dimeticone",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "pancreatina-dimeticone",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7451,41 +7636,66 @@
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Acetonido de fluocinolona + lidocaína + subgalhato de bismuto",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acetonido-de-fluocinolona-lidocaina-subgalhato-de-bismuto",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Células vivas de levedura + óleo de fígado de tubarão",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "celulas-vivas-de-levedura-oleo-de-figado-de-tubarao",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Cinchocaína",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "cinchocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Dobesilato de cálcio + lidocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "dobesilato-de-calcio-lidocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Fluocortolona + lidocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "fluocortolona-lidocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7503,8 +7713,7 @@
    "id": "nitroglicerina-g6",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7521,17 +7730,27 @@
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Policresaleno + cinchocaína",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "policresaleno-cinchocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Prednisolona + cinchocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "prednisolona-cinchocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7549,8 +7768,7 @@
    "id": "ruscogenina-trimebutina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7559,9 +7777,14 @@
    "grupo": 6,
    "codigo": "6.7",
    "dci": "Tribenosido + lidocaína",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "tribenosido-lidocaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7580,8 +7803,7 @@
    "id": "hidrocortisona-g6",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7634,9 +7856,14 @@
    "grupo": 6,
    "codigo": "6.9.1",
    "dci": "Silimarina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "silimarina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7665,8 +7892,7 @@
    "id": "estradiol-g7",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7688,8 +7914,7 @@
    "id": "progesterona-g7",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7702,8 +7927,7 @@
    "id": "promestrieno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7716,8 +7940,7 @@
    "id": "clindamicina-g7",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7755,8 +7978,7 @@
    "id": "fenticonazol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7801,8 +8023,7 @@
    "id": "sertaconazol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7826,9 +8047,8 @@
    "grupo": 7,
    "codigo": "7.1.3",
    "dci": "Benzidamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "noutro-grupo",
+   "id": "benzidamina"
   },
   {
    "grupo": 7,
@@ -7879,8 +8099,7 @@
    "id": "salbutamol-g7",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7902,8 +8121,7 @@
    "id": "dapoxetina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7947,8 +8165,7 @@
    "id": "doxazosina-g7",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -7970,8 +8187,7 @@
    "id": "dutasterida-tansulosina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -8009,8 +8225,7 @@
    "id": "serenoa-repens",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8065,8 +8280,7 @@
    "id": "darifenacina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8079,8 +8293,7 @@
    "id": "flavoxato",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8102,8 +8315,7 @@
    "id": "propiverina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8173,8 +8385,7 @@
    "id": "vardenafil",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8195,8 +8406,7 @@
    "id": "somatropina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8243,8 +8453,7 @@
    "id": "bromocriptina-g8",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8294,8 +8503,7 @@
    "id": "ganirrelix",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8308,8 +8516,7 @@
    "id": "lanreotida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8331,8 +8538,7 @@
    "id": "pegvisomant",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8359,8 +8565,7 @@
    "id": "betametasona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8373,8 +8578,7 @@
    "id": "deflazacorte",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8418,8 +8622,7 @@
    "id": "metilprednisolona-lidocaina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -8481,8 +8684,7 @@
    "id": "teriparatida-g8",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8513,8 +8715,7 @@
    "id": "insulina-glulisina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8589,8 +8790,7 @@
    "id": "insulina-detemir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8667,8 +8867,7 @@
    "id": "glibenclamida-metformina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -8681,8 +8880,7 @@
    "id": "glimepirida-pioglitazona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8695,8 +8893,7 @@
    "id": "metformina-pioglitazona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8709,8 +8906,7 @@
    "id": "metformina-sitagliptina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8723,8 +8919,7 @@
    "id": "metformina-vildagliptina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8760,8 +8955,7 @@
    "id": "saxagliptina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8783,8 +8977,7 @@
    "id": "vildagliptina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8797,8 +8990,7 @@
    "id": "acarbose",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8828,8 +9020,7 @@
    "id": "didrogesterona-estradiol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8850,8 +9041,7 @@
    "id": "drospirenona-estradiol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8883,8 +9073,7 @@
    "id": "estradiol-levonorgestrel",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -8897,8 +9086,7 @@
    "id": "estradiol-noretisterona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8927,8 +9115,7 @@
    "id": "tibolona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8941,8 +9128,7 @@
    "id": "ciproterona-etinilestradiol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8963,8 +9149,7 @@
    "id": "desogestrel-etinilestradiol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8977,8 +9162,7 @@
    "id": "dienogest-etinilestradiol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -8999,8 +9183,7 @@
    "id": "drospirenona-etinilestradiol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9013,8 +9196,7 @@
    "id": "estradiol-nomegestrol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9035,8 +9217,7 @@
    "id": "etinilestradiol-gestodeno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9049,8 +9230,7 @@
    "id": "etinilestradiol-levonorgestrel-g8",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9063,8 +9243,7 @@
    "id": "etinilestradiol-norelgestromina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9086,8 +9265,7 @@
    "id": "didrogesterona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9123,8 +9301,7 @@
    "id": "medroxiprogesterona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9176,8 +9353,7 @@
    "id": "mesterolona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9186,9 +9362,8 @@
    "grupo": 8,
    "codigo": "8.5.2",
    "dci": "Nandrolona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "noutro-grupo",
+   "id": "nandrolona"
   },
   {
    "grupo": 8,
@@ -9209,8 +9384,7 @@
    "id": "folitropina-alfa",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9223,8 +9397,7 @@
    "id": "folitropina-alfa-lutropina-alfa",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9237,8 +9410,7 @@
    "id": "folitropina-beta",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9251,8 +9423,7 @@
    "id": "gonadotropina-corionica",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9279,8 +9450,7 @@
    "id": "menotropina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9293,8 +9463,7 @@
    "id": "clomifeno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9363,8 +9532,7 @@
    "id": "diclofenac-misoprostol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -9395,8 +9563,7 @@
    "id": "dexibuprofeno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9409,8 +9576,7 @@
    "id": "flurbiprofeno-g9",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9501,8 +9667,7 @@
    "id": "piroxicam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9515,8 +9680,7 @@
    "id": "tenoxicam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9618,9 +9782,8 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Benzidamina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "noutro-grupo",
+   "id": "benzidamina"
   },
   {
    "grupo": 9,
@@ -9664,8 +9827,7 @@
    "id": "flurbiprofeno-g9",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9745,8 +9907,7 @@
    "id": "piroxicam",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9893,8 +10054,7 @@
    "id": "glucosamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -9962,8 +10122,7 @@
    "id": "acido-alendronico-colecalciferol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -9976,8 +10135,7 @@
    "id": "acido-ibandronico",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10008,8 +10166,7 @@
    "id": "alfacalcidol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10022,8 +10179,7 @@
    "id": "calcifediol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10064,8 +10220,7 @@
    "id": "paricalcitol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10078,8 +10233,7 @@
    "id": "raloxifeno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10109,8 +10263,7 @@
    "id": "cinarizina-g10",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10166,8 +10319,7 @@
    "id": "doxilamina-g10",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10249,8 +10401,7 @@
    "id": "fexofenadina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10281,8 +10432,7 @@
    "id": "loratadina-pseudoefedrina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10318,8 +10468,7 @@
    "id": "beclometasona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10332,8 +10481,7 @@
    "id": "budesonida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10374,8 +10522,7 @@
    "id": "citrulina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10396,8 +10543,7 @@
    "id": "glucose-g11",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10410,8 +10556,7 @@
    "id": "alfacalcidol-g11",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10424,8 +10569,7 @@
    "id": "calcifediol-g11",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10438,8 +10582,7 @@
    "id": "calcitriol-g11",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10452,8 +10595,7 @@
    "id": "colecalciferol-g11",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10520,8 +10662,7 @@
    "id": "cianocobalamina-piridoxina-tiamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10619,8 +10760,7 @@
    "id": "carbonato-de-calcio-colecalciferol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -10703,8 +10843,7 @@
    "id": "pidolato-de-magnesio",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10713,9 +10852,8 @@
    "grupo": 11,
    "codigo": "11.3.2.2",
    "dci": "Fluoreto de sódio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "noutro-grupo",
+   "id": "fluoreto-de-sodio"
   },
   {
    "grupo": 11,
@@ -10768,8 +10906,7 @@
    "id": "cloreto-de-calcio",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -10833,8 +10970,7 @@
    "id": "glucose-cloreto-de-sodio",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -10915,8 +11051,7 @@
    "id": "peroxido-de-hidrogenio",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11000,8 +11135,7 @@
    "id": "amorolfina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11014,8 +11148,7 @@
    "id": "bifonazol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11037,8 +11170,7 @@
    "id": "ciclopirox",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11068,8 +11200,7 @@
    "id": "fenticonazol-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11082,8 +11213,7 @@
    "id": "miconazol-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11112,8 +11242,7 @@
    "id": "sertaconazol-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11134,8 +11263,7 @@
    "id": "terbinafina-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11148,8 +11276,7 @@
    "id": "tioconazol-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11170,8 +11297,7 @@
    "id": "aciclovir-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11193,8 +11319,7 @@
    "id": "penciclovir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11322,8 +11447,7 @@
    "id": "betametasona-acido-salicilico",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -11336,8 +11460,7 @@
    "id": "betametasona-calcipotriol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -11364,8 +11487,7 @@
    "id": "calcitriol-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11425,8 +11547,7 @@
    "id": "acido-azelaico",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11439,8 +11560,7 @@
    "id": "adapaleno",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11462,8 +11582,7 @@
    "id": "clindamicina-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11476,8 +11595,7 @@
    "id": "clindamicina-peroxido-de-benzoilo",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11490,8 +11608,7 @@
    "id": "eritromicina-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11537,8 +11654,7 @@
    "id": "tretinoina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11655,8 +11771,7 @@
    "id": "fluticasona-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11678,8 +11793,7 @@
    "id": "mometasona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11708,8 +11822,7 @@
    "id": "betametasona-acido-fusidico",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -11730,8 +11843,7 @@
    "id": "betametasona-clotrimazol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -11744,8 +11856,7 @@
    "id": "betametasona-gentamicina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11836,8 +11947,7 @@
    "id": "miconazol-hidrocortisona",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -11922,8 +12032,7 @@
    "id": "diclofenac-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11936,8 +12045,7 @@
    "id": "hidroquinona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -11973,8 +12081,7 @@
    "id": "dimetindeno-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12001,8 +12108,7 @@
    "id": "lidocaina-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12015,8 +12121,7 @@
    "id": "lidocaina-prilocaina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12037,8 +12142,7 @@
    "id": "acido-salicilico",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12065,8 +12169,7 @@
    "id": "acido-salicilico-fluorouracilo",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12079,8 +12182,7 @@
    "id": "finasterida-g13",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12093,8 +12195,7 @@
    "id": "minoxidil",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12107,8 +12208,7 @@
    "id": "pimecrolimus",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12203,8 +12303,7 @@
    "id": "tramazolina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12217,8 +12316,7 @@
    "id": "xilometazolina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12231,8 +12329,7 @@
    "id": "beclometasona-g14",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12245,8 +12342,7 @@
    "id": "budesonida-g14",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12259,8 +12355,7 @@
    "id": "fluticasona-g14",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12281,8 +12376,7 @@
    "id": "mometasona-g14",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12323,7 +12417,7 @@
    "codigo": "14.1.4",
    "dci": "Cetotifeno",
    "situacao": "noutro-grupo",
-   "id": "cetotifeno-oftalmico"
+   "id": "cetotifeno"
   },
   {
    "grupo": 14,
@@ -12402,8 +12496,7 @@
    "id": "azitromicina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12416,8 +12509,7 @@
    "id": "ciprofloxacina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12447,8 +12539,7 @@
    "id": "dexametasona-gentamicina",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -12483,8 +12574,7 @@
    "id": "dexametasona-tobramicina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12505,8 +12595,7 @@
    "id": "gentamicina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12557,8 +12646,7 @@
    "id": "ofloxacina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12571,8 +12659,7 @@
    "id": "oxitetraciclina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12585,8 +12672,7 @@
    "id": "prednisolona-cloranfenicol",
    "estado": "rascunho-componentes",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
@@ -12648,8 +12734,7 @@
    "id": "ganciclovir",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12671,8 +12756,7 @@
    "id": "fluorometolona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12685,8 +12769,7 @@
    "id": "prednisolona-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12723,8 +12806,7 @@
    "id": "diclofenac-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12759,8 +12841,7 @@
    "id": "acido-espaglumico",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12773,8 +12854,7 @@
    "id": "antazolina-nafazolina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12787,8 +12867,7 @@
    "id": "azelastina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12810,8 +12889,7 @@
    "id": "emedastina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12838,8 +12916,7 @@
    "id": "fenilefrina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12896,8 +12973,7 @@
    "id": "tetrizolina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12910,8 +12986,7 @@
    "id": "fenilefrina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12924,8 +12999,7 @@
    "id": "atropina-g15",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12938,8 +13012,7 @@
    "id": "ciclopentolato",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12963,8 +13036,7 @@
    "id": "apraclonidina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -12993,8 +13065,7 @@
    "id": "betaxolol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13007,8 +13078,7 @@
    "id": "carteolol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13038,8 +13108,7 @@
    "id": "bimatoprost",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13061,8 +13130,7 @@
    "id": "tafluprost",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13082,8 +13150,7 @@
    "id": "bimatoprost-timolol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13096,8 +13163,7 @@
    "id": "brimonidina-timolol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13110,8 +13176,7 @@
    "id": "brinzolamida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13133,8 +13198,7 @@
    "id": "latanoprost-timolol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13147,8 +13211,7 @@
    "id": "timolol-dorzolamida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13185,8 +13248,7 @@
    "id": "carbomero",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13208,8 +13270,7 @@
    "id": "hipromelose",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13274,8 +13335,7 @@
    "id": "bussulfano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13288,8 +13348,7 @@
    "id": "ciclofosfamida",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13316,8 +13375,7 @@
    "id": "fluorouracilo",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13330,8 +13388,7 @@
    "id": "metotrexato-g16",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13352,8 +13409,7 @@
    "id": "etoposido",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13374,8 +13430,7 @@
    "id": "lapatinib",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13388,8 +13443,7 @@
    "id": "medroxiprogesterona-g16",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13402,8 +13456,7 @@
    "id": "megestrol",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13445,8 +13498,7 @@
    "id": "triptorrelina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13477,8 +13529,7 @@
    "id": "ciproterona",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13522,8 +13573,7 @@
    "id": "exemestano",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13545,8 +13595,7 @@
    "id": "degarrelix",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13559,8 +13608,7 @@
    "id": "acetato-de-glatiramero",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13573,8 +13621,7 @@
    "id": "acido-micofenolico",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13625,8 +13672,7 @@
    "id": "everolimus",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13647,8 +13693,7 @@
    "id": "golimumab",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13692,8 +13737,7 @@
    "id": "interferao-beta-1a",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13706,8 +13750,7 @@
    "id": "interferao-beta-1b",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13734,8 +13777,7 @@
    "id": "leflunomida-g16",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13779,8 +13821,7 @@
    "id": "sirolimus",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13793,8 +13834,7 @@
    "id": "acetilcisteina-g16",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13814,8 +13854,7 @@
    "id": "flumazenilo-g16",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13824,9 +13863,8 @@
    "grupo": 16,
    "codigo": "16.3",
    "dci": "Folinato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "noutro-grupo",
+   "id": "folinato-de-calcio"
   },
   {
    "grupo": 16,
@@ -13844,8 +13882,7 @@
    "id": "mesna",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13858,8 +13895,7 @@
    "id": "naloxona-g16",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
@@ -13872,8 +13908,7 @@
    "id": "penicilamina",
    "estado": "rascunho",
    "porConfirmar": [
-    "marcas",
-    "apres",
+    "marcas/apresentações do Infomed por rever",
     "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
