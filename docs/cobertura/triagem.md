@@ -1,24 +1,23 @@
 # Triagem das DCI do PT sem FT na CIMA
 
-Gerado por `scripts/triagem_sem_cima.py` (369 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
+Gerado por `scripts/triagem_sem_cima.py` (290 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
 
 | Categoria | N.º | O que fazer |
 |---|---|---|
-| `cima-filtrado` | 51 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
-| `cima-grafia` | 4 | Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot) |
-| `ema` | 10 | Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM em PT na EMA) |
-| `sem-fonte` | 156 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
-| `componentes` | 9 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
-| `componentes-parcial` | 77 | Associação: só alguns componentes têm ficha |
-| `sem-componentes` | 62 | Associação: nenhum componente tem ficha |
+| `cima-filtrado` | 32 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
+| `cima-grafia` | 3 | Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot) |
+| `ema` | 9 | Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM em PT na EMA) |
+| `sem-fonte` | 120 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
+| `componentes` | 10 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
+| `componentes-parcial` | 73 | Associação: só alguns componentes têm ficha |
+| `sem-componentes` | 43 | Associação: nenhum componente tem ficha |
 
-## cima-filtrado (51)
+## cima-filtrado (32)
 
 Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo).
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
-| 1 | 1.1.1.1 | Benzilpenicilina procaínica | BENCILPENICILINA PROCAINA |
 | 1 | 1.1.1.4 | Piperacilina | PIPERACILINA |
 | 1 | 1.1.11 | Ácido fusídico | FUSIDICO ACIDO |
 | 1 | 1.1.11 | Bacitracina | BACITRACINA |
@@ -33,7 +32,6 @@ Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de compone
 | 6 | 6.1.1 | Tirotricina | TIROTRICINA |
 | 6 | 6.2.1 | Fosfato de alumínio | ALUMINIO FOSFATO |
 | 7 | 7.1.2 | Tioconazol | TIOCONAZOL |
-| 7 | 7.4.3 | Alprostadilo | ALPROSTADIL |
 | 8 | 8.5.1.3 | Nomegestrol | NOMEGESTROL |
 | 9 | 9.1.1 | Ácido mefenâmico | MEFENAMICO ACIDO |
 | 9 | 9.1.1 | Etofenamato | ETOFENAMATO |
@@ -41,36 +39,19 @@ Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de compone
 | 9 | 9.1.10 | Etofenamato | ETOFENAMATO |
 | 9 | 9.1.10 | Salicilato de dietilamina | SALICILATO DIETILAMINA |
 | 9 | 9.1.10 | Salicilato de metilo | SALICILATO METILO |
-| 9 | 9.4 | Ácido hialurónico | HIALURONICO ACIDO |
-| 9 | 9.4 | Condroitina | CONDROITINA |
-| 9 | 9.5 | Amilase | AMILASA |
-| 10 | 10.1.1 | Dimetindeno | DIMETINDENO |
-| 10 | 10.1.1 | Prometazina | PROMETAZINA |
-| 11 | 11.1.1.2 | Levocarnitina | LEVOCARNITINA |
 | 11 | 11.3.1.2 | Cocarboxilase | COCARBOXILASA |
-| 13 | 13.1.3 | Piritiona zinco | PIRITIONA ZINCICA |
 | 13 | 13.1.3 | Tolnaftato | TOLNAFTATO |
 | 13 | 13.3.2 | Acitretina | ACITRETINA |
-| 13 | 13.5 | Dexametasona | DEXAMETASONA |
-| 13 | 13.7 | Dexpantenol | DEXPANTENOL |
 | 14 | 14.1.4 | Ácido cromoglícico | CROMOGLICICO ACIDO |
-| 14 | 14.2 | Dexametasona | DEXAMETASONA |
-| 14 | 14.2 | Ofloxacina | OFLOXACINO |
-| 15 | 15.1.1 | Levofloxacina | LEVOFLOXACINO |
-| 15 | 15.1.2 | Clotrimazol | CLOTRIMAZOL |
-| 15 | 15.2.2 | Flurbiprofeno | FLURBIPROFENO |
 | 15 | 15.2.2 | Indometacina | INDOMETACINA |
 | 15 | 15.2.3 | Ácido cromoglícico | CROMOGLICICO ACIDO |
-| 15 | 15.2.3 | Oximetazolina | OXIMETAZOLINA |
-| 15 | 15.4.2 | Clonidina | CLONIDINA |
 | 15 | 15.4.5 | Acetazolamida | ACETAZOLAMIDA |
 | 15 | 15.6.1 | Acetilcisteína | ACETILCISTEINA |
-| 15 | 15.6.3 | Retinol | RETINOL |
 | 16 | 16.3 | Interferão alfa-2b | INTERFERON ALFA- 2B |
 | 16 | 16.3 | Peginterferão alfa-2a | PEGINTERFERON ALFA- 2A |
 | 16 | 16.3 | Folinato de cálcio | FOLINATO CALCIO |
 
-## cima-grafia (4)
+## cima-grafia (3)
 
 Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot).
 
@@ -79,9 +60,8 @@ Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e 
 | 1 | 1.4.1 | Piperazina | PIPERAQUINA |
 | 2 | 2.5.2 | Mesilato de di-hidroergocriptina | DIHIDROERGOCRISTINA MESILATO |
 | 4 | 4.3.1.3 | "heparinóide" | HEPARINOIDES |
-| 13 | 13.5 | Desonida | BUDESONIDA |
 
-## ema (10)
+## ema (9)
 
 Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM em PT na EMA).
 
@@ -96,9 +76,8 @@ Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM
 | 2 | 2.9.3 | Milnaciprano | Impulsor (Refused); Milnacipran Pierre Fabre Medicament (Refused) |
 | 9 | 9.1.10 | Picetoprofeno | Diractin (Application withdrawn) |
 | 13 | 13.1.2 | Retapamulina | Altargo (Withdrawn) |
-| 15 | 15.2.2 | Cetorolac | Omidria (Authorised) |
 
-## sem-fonte (156)
+## sem-fonte (120)
 
 Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português.
 
@@ -167,72 +146,42 @@ Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa d
 | 6 | 6.6 | Tilactase |  |
 | 6 | 6.9.1 | Ácido dimecrótico |  |
 | 6 | 6.9.1 | Galium molugo |  |
-| 6 | 6.9.1 | Trepibutona |  |
-| 7 | 7.1.2 | Cloreto de dequalínio |  |
-| 7 | 7.1.2 | Econazol |  |
-| 7 | 7.1.2 | Iodopovidona |  |
-| 7 | 7.1.2 | Isoconazol |  |
-| 7 | 7.1.3 | Bacillus doederlein |  |
-| 7 | 7.1.3 | Benzidamina |  |
 | 7 | 7.1.3 | Policresuleno |  |
 | 7 | 7.2.3 | Isoxsuprina |  |
 | 7 | 7.4.2.1 | Mepartricina |  |
-| 7 | 7.4.2.2 | Cloreto de tróspio |  |
 | 7 | 7.4.3 | Ioimbina |  |
 | 8 | 8.1.1 | Prolactina |  |
 | 8 | 8.5.1.3 | Promegestona |  |
-| 8 | 8.5.2 | Nandrolona |  |
 | 9 | 9.1.10 | Benzidamina |  |
 | 9 | 9.1.10 | Proglumetacina |  |
 | 9 | 9.1.10 | Symphytum officinale |  |
 | 9 | 9.1.2 | Bendazac |  |
-| 9 | 9.1.5 | Acemetacina |  |
-| 9 | 9.1.5 | Etodolac |  |
 | 9 | 9.1.5 | Proglumetacina |  |
 | 9 | 9.2 | Aurotiomalato de sódio |  |
 | 9 | 9.5 | Bromelaína |  |
 | 9 | 9.5 | Serrapeptase |  |
 | 9 | 9.6.4 | Ranelato de estrôncio |  |
 | 10 | 10.1.1 | Clorofenoxamina |  |
-| 10 | 10.1.1 | Di-hexazina |  |
-| 10 | 10.1.1 | Difenidramina |  |
 | 10 | 10.1.1 | Mequitazina |  |
 | 10 | 10.1.1 | Oxatomida |  |
-| 11 | 11.1.1.2 | Aminoácidos |  |
-| 11 | 11.3.1.1 | Alfatocoferol |  |
 | 11 | 11.3.1.2 | Pangamato de cálcio |  |
-| 11 | 11.3.1.3 | Multivitaminas |  |
 | 11 | 11.3.1.3 | Vitaminas do complexo b |  |
-| 11 | 11.3.2.1.2 | Aspartato de magnésio |  |
-| 11 | 11.3.2.1.2 | Cloreto de magnésio |  |
 | 11 | 11.3.2.2 | Fluoreto de sódio |  |
 | 12 | 12.2.3 | Cloreto de magnésio |  |
-| 12 | 12.2.8 | Electrólitos |  |
-| 12 | 12.7.2 | Polistireno sulfonato de sódio |  |
 | 13 | 13.1.1 | Cetrimida |  |
 | 13 | 13.1.1 | Cloreto de benzalcónio |  |
-| 13 | 13.1.2 | Sulfadiazina prata |  |
-| 13 | 13.1.3 | Econazol |  |
 | 13 | 13.1.3 | Omoconazol |  |
 | 13 | 13.1.3 | Sulfureto de selénio |  |
 | 13 | 13.1.4 | Tromantadina |  |
-| 13 | 13.1.5 | Benzoato de benzilo |  |
 | 13 | 13.1.5 | Crotamiton |  |
 | 13 | 13.1.5 | Fenotrina |  |
 | 13 | 13.2.1 | Óleo de soja |  |
-| 13 | 13.3.1 | Alcatrão mineral |  |
 | 13 | 13.3.1 | Ditranol |  |
-| 13 | 13.4.2.1 | Peróxido de benzoílo |  |
 | 13 | 13.5 | Acetonido de fluocinolona |  |
-| 13 | 13.5 | Butirato de hidrocortisona |  |
 | 13 | 13.5 | Difluocortolona |  |
 | 13 | 13.5 | Probutato de hidrocortisona |  |
 | 13 | 13.7 | Centela |  |
-| 13 | 13.7 | Óxido de zinco |  |
-| 13 | 13.8.1 | Colagenase |  |
 | 13 | 13.8.2 | Clemastina |  |
-| 13 | 13.8.2 | Clorofenoxamina |  |
-| 14 | 14.1.2 | Furoato de fluticasona |  |
 | 14 | 14.1.4 | Cetotifeno |  |
 | 15 | 15.2.1 | Rimexolona |  |
 | 15 | 15.2.2 | Bendazac |  |
@@ -242,7 +191,6 @@ Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa d
 | 15 | 15.6.3 | Pirenoxina |  |
 | 16 | 16.1.5 | Teniposido |  |
 | 16 | 16.2.1.3 | Buserrelina |  |
-| 16 | 16.2.2.2 | Nilutamida |  |
 | 16 | 16.3 | Glicofosfopeptical |  |
 | 16 | 16.3 | Desferroxamina |  |
 | 16 | 16.3 | Levofolinato de cálcio |  |
@@ -251,33 +199,29 @@ Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa d
 | 18 | 18.1 | Vacina contra o haemophilus |  |
 | 18 | 18.1 | Vacina contra o meningococo |  |
 | 18 | 18.1 | Vacina contra o papilomavírus |  |
-| 18 | 18.1 | Vacina inactivada contra a |  |
-| 18 | 18.1 | Vacina inactivada contra a raiva |  |
-| 18 | 18.1 | Vacina pneumocócica poliosídica |  |
 | 18 | 18.1 | Vacina viva contra o rotavírus |  |
 | 18 | 18.1 | Vacina viva contra o sarampo |  |
 | 18 | 18.2 | Lisado de colibacilos |  |
-| 18 | 18.2 | Lisado de escherichia coli |  |
-| 18 | 18.2 | Lisados polibacterianos |  |
 | 18 | 18.3 | Imunoglobulina humana contra |  |
 
-## componentes (9)
+## componentes (10)
 
 Associação: todos os componentes já têm ficha (ficha montada a partir deles).
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
-| 6 | 6.1.1 | Benzidamina + benzocaína | 2/2 |
+| 6 | 6.1.1 | Benzocaína + cloreto de dequalínio | 2/2 |
+| 6 | 6.1.1 | Cloreto de dequalínio + cinchocaína | 2/2 |
+| 11 | 11.3.1.3 | Alfatocoferol + piridoxina + retinol | 3/3 |
 | 11 | 11.3.2.4 | Bicarbonato de sódio + cloreto | 2/2 |
 | 13 | 13.4.2.1 | Eritromicina + isotretinoína | 2/2 |
-| 13 | 13.6 | Dexametasona + neomicina | 2/2 |
+| 13 | 13.7 | Retinol + colecalciferol | 2/2 |
 | 14 | 14.1.1 | Dimetindeno + fenilefrina | 2/2 |
 | 14 | 14.2 | Dexametasona + neomicina | 2/2 |
-| 15 | 15.1.1 | Dexametasona + neomicina | 2/2 |
 | 15 | 15.1.1 | Fluorometolona + neomicina | 2/2 |
 | 15 | 15.1.1 | Prednisolona + neomicina | 2/2 |
 
-## componentes-parcial (77)
+## componentes-parcial (73)
 
 Associação: só alguns componentes têm ficha.
 
@@ -294,16 +238,16 @@ Associação: só alguns componentes têm ficha.
 | 3 | 3.4.2.2 | Amlodipina + olmesartan | 1/2 |
 | 3 | 3.4.3 | Amlodipina + olmesartan | 1/2 |
 | 3 | 3.6 | Escina + salicilato de dietilamina | 1/2 |
+| 3 | 3.7 | Multivitaminas + ácido | 1/2 |
 | 4 | 4.1.1 | Ácido fólico + complexo | 1/2 |
 | 4 | 4.1.2 | Cianocobalamina + sais minerais | 1/2 |
 | 5 | 5.1.1 | Brometo de ipratrópio + fenoterol | 1/2 |
 | 5 | 5.1.2 | Brometo de ipratrópio + fenoterol | 1/2 |
 | 5 | 5.2.1 | Codeína + feniltoloxamina | 1/2 |
 | 5 | 5.2.1 | Dextrometorfano + efedrina | 1/2 |
+| 5 | 5.2.1 | Difenidramina + levomentol | 1/2 |
 | 6 | 6.1.1 | Benzocaína + cloreto de cetilpiridínio | 1/2 |
-| 6 | 6.1.1 | Benzocaína + cloreto de dequalínio | 1/2 |
-| 6 | 6.1.1 | Cloreto de dequalínio + benzocaína + tripsina | 1/3 |
-| 6 | 6.1.1 | Cloreto de dequalínio + cinchocaína | 1/2 |
+| 6 | 6.1.1 | Cloreto de dequalínio + benzocaína + tripsina | 2/3 |
 | 6 | 6.1.1 | Cloro-hexidina + clorobutanol | 1/2 |
 | 6 | 6.1.1 | Dectaflúor + fluoreto de sódio + olaflúor | 1/3 |
 | 6 | 6.1.1 | Fluoreto de sódio + fluorofosfato de sódio | 1/2 |
@@ -311,8 +255,9 @@ Associação: só alguns componentes têm ficha.
 | 6 | 6.3.2.1.2 | Bisacodilo + sene | 1/2 |
 | 6 | 6.3.2.1.2 | Gelatina + glicerol | 1/2 |
 | 6 | 6.3.2.1.2 | Maçã reineta + manitol + sene | 1/3 |
-| 6 | 6.6 | Amilase + bromoprida + lipase + pepsina + simeticone | 1/5 |
+| 6 | 6.6 | Amilase + bromoprida + lipase + pepsina + simeticone | 2/5 |
 | 6 | 6.7 | Hidrocortisona + fenilefrina + lidocaína + tetracaína | 3/4 |
+| 6 | 6.7 | Óxido de zinco + dióxido de titânio + tetracaína | 1/3 |
 | 6 | 6.7 | Prednisolona + “heparinóide” | 1/2 |
 | 7 | 7.1.2 | Nifuratel + nistatina | 1/2 |
 | 7 | 7.1.3 | Cloroquinaldol + promestrieno | 1/2 |
@@ -326,42 +271,37 @@ Associação: só alguns componentes têm ficha.
 | 9 | 9.1.10 | Heparina sódica + salicilato | 1/2 |
 | 9 | 9.6.3 | Carbonato de cólcio + colecalciferol | 1/2 |
 | 11 | 11.3.1.2 | Fitina + glutamina + tiamina | 1/3 |
-| 11 | 11.3.1.3 | Alfatocoferol + piridoxina + retinol | 1/3 |
 | 11 | 11.3.1.3 | Cobamamida + cocarboxilase + piridoxina + riboflavina | 2/4 |
-| 11 | 11.3.2.1.1 | Carbonato de cálcio + lactogluconato de cálcio | 1/2 |
 | 11 | 11.3.2.1.1 | Fosfato tricálcico + colecalciferol | 1/2 |
 | 11 | 11.3.2.1.1 | Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol | 2/3 |
 | 11 | 11.3.2.1.1 | Hidrogenofosfato de cálcio + colecalciferol | 1/2 |
-| 11 | 11.3.2.4 | Electrólitos + glucose | 1/2 |
-| 12 | 12.2.8 | Electrólitos + glucose | 1/2 |
+| 11 | 11.3.2.1.2 | Aspartato de magnésio + aspartato de potássio | 1/2 |
+| 11 | 11.3.3 | Multivitaminas + sais minerais | 1/2 |
 | 13 | 13.1.2 | Bacitracina + neomicina | 1/2 |
 | 13 | 13.1.2 | Clioquinol + ácido salicílico | 1/2 |
 | 13 | 13.2.1 | Ácido salicílico + salicilato | 1/2 |
+| 13 | 13.2.1 | Óxido de zinco + ácido bórico | 1/2 |
+| 13 | 13.2.1 | Óxido de zinco + amido | 1/2 |
 | 13 | 13.2.3 | Ácido bórico + ácido salicílico + óxido de zinco e outras | 1/3 |
 | 13 | 13.3.1 | Triamcinolona + ácido | 1/2 |
 | 13 | 13.4.2.1 | Eritromicina + acetato de zinco | 1/2 |
 | 13 | 13.4.2.2 | Ciproterona + etinilestradiol | 1/2 |
-| 13 | 13.5 | Dexametasona + clorofenamina | 1/2 |
 | 13 | 13.6 | Acetonido de fluocinolona + neomicina | 1/2 |
 | 13 | 13.6 | Betametasona + clioquinol | 1/2 |
-| 13 | 13.6 | Desonida + neomicina | 1/2 |
-| 13 | 13.6 | Dexametasona + clioquinol | 1/2 |
-| 13 | 13.6 | Dexametasona + clotrimazol | 1/2 |
-| 13 | 13.6 | Difluocortolona + isoconazol | 1/2 |
-| 13 | 13.6 | Econazol + triamcinolona | 1/2 |
 | 13 | 13.6 | Hidrocortisona + natamicina | 1/2 |
-| 13 | 13.7 | Benzocaína + foliculina + retinol | 1/3 |
-| 13 | 13.7 | Dexpantenol + cloro-hexidina | 1/2 |
-| 13 | 13.7 | Retinol + colecalciferol | 1/2 |
+| 13 | 13.7 | Benzocaína + foliculina + retinol | 2/3 |
+| 13 | 13.7 | Óxido de zinco + óleo | 1/2 |
+| 13 | 13.7 | Óxido de zinco + talco | 1/2 |
+| 13 | 13.8.2 | Difenidramina + calamina + cânfora | 1/3 |
 | 13 | 13.8.6 | Cistina + piridoxina | 1/2 |
+| 13 | 13.8.6 | Cistina + retinol | 1/2 |
 | 14 | 14.2 | Acetonido de fluocinolona + neomicina + polimixina b | 1/3 |
 | 14 | 14.2 | Dexametasona + neomicina + polimixina b | 2/3 |
 | 15 | 15.1.1 | Dexametasona + framicetina | 1/2 |
 | 15 | 15.1.1 | Neomicina + polimixina b | 1/2 |
 | 15 | 15.1.1 | Prednisolona + neomicina + polimixina b | 2/3 |
-| 15 | 15.1.1 | Prednisolona + neomicina + sulfacetamida | 2/3 |
 
-## sem-componentes (62)
+## sem-componentes (43)
 
 Associação: nenhum componente tem ficha.
 
@@ -373,8 +313,6 @@ Associação: nenhum componente tem ficha.
 | 3 | 3.6 | Hesperidina + ruscus | 0/2 |
 | 3 | 3.6 | Troxerrutina + “heparinóide” | 0/2 |
 | 3 | 3.7 | Ácido nicotínico + laropiprant | 0/2 |
-| 3 | 3.7 | Multivitaminas + ácido | 0/2 |
-| 5 | 5.2.1 | Difenidramina + levomentol | 0/2 |
 | 5 | 5.2.3 | Cânfora + eucaliptol | 0/2 |
 | 5 | 5.2.3 | Cânfora + eucaliptol + mentol | 0/3 |
 | 5 | 5.2.3 | Óleo essencial de eucalipto + cânfora + mentol + óleo | 0/4 |
@@ -386,16 +324,11 @@ Associação: nenhum componente tem ficha.
 | 6 | 6.3.2.1.3 | Ispagula (tegumento) + ispagula (semente) | 0/2 |
 | 6 | 6.3.2.1.4 | Fosfato dissódico + fosfato | 0/2 |
 | 6 | 6.4 | Clorodiazepóxido + brometo | 0/2 |
-| 6 | 6.7 | Óxido de zinco + dióxido de titânio + tetracaína | 0/3 |
 | 6 | 6.9.1 | Glucoronamida + ácido | 0/2 |
 | 7 | 7.1.3 | Estriol + lactobacillus | 0/2 |
-| 7 | 7.4.1 | Ácido cítrico + citrato de potássio + citrato de sódio | 0/3 |
 | 7 | 7.4.2.1 | Pygeum africanum + sabal serulata | 0/2 |
 | 8 | 8.4.1.2 | Insulina humana + insulina | 0/2 |
-| 8 | 8.5.1.1 | Dienogest + valerato de estradiol | 0/2 |
 | 8 | 8.5.1.1 | Norgestrel + valerato de estradiol | 0/2 |
-| 8 | 8.5.1.2 | Cloromadinona + etinilestradiol | 0/2 |
-| 8 | 8.5.1.2 | Dienogest + valerato de estradiol | 0/2 |
 | 9 | 9.1.10 | Ácido flufenâmico + ácido | 0/2 |
 | 9 | 9.1.10 | Ácido flufenâmico + “heparinóide” | 0/2 |
 | 9 | 9.1.10 | Nicoboxil + nonivamida | 0/2 |
@@ -403,27 +336,15 @@ Associação: nenhum componente tem ficha.
 | 9 | 9.1.10 | Salicilato de glicol + mentol | 0/2 |
 | 9 | 9.1.10 | Salicilato de metilo + mentol | 0/2 |
 | 9 | 9.5 | Quimotripsina + tripsina | 0/2 |
-| 10 | 10.1.1 | Pseudoefedrina + triprolidina | 0/2 |
 | 11 | 11.3.1.3 | Vitaminas do complexo b + ácido | 0/2 |
-| 11 | 11.3.1.3 | Vitaminas do complexo b + biotina | 0/2 |
 | 11 | 11.3.1.3 | Vitaminas do complexo b + glutamina | 0/2 |
-| 11 | 11.3.2.1.2 | Aspartato de magnésio + aspartato de potássio | 0/2 |
-| 11 | 11.3.3 | Multivitaminas + sais minerais | 0/2 |
 | 11 | 11.3.3 | Vitaminas do complexo b + cálcio | 0/2 |
 | 13 | 13.1.1 | Álcool isopropílico + álcool | 0/2 |
-| 13 | 13.1.2 | Bacitracina + polimixina b | 0/2 |
-| 13 | 13.1.2 | Bacitracina + retinol | 0/2 |
 | 13 | 13.2.1 | Ácido láctico + lecitina de soja | 0/2 |
 | 13 | 13.2.1 | Ictiol + óleo de soja | 0/2 |
-| 13 | 13.2.1 | Óxido de zinco + ácido bórico | 0/2 |
-| 13 | 13.2.1 | Óxido de zinco + amido | 0/2 |
 | 13 | 13.2.1 | Ureia + ácido láctico | 0/2 |
 | 13 | 13.6 | Difluocortolona + cloroquinaldol | 0/2 |
 | 13 | 13.7 | Fenoxietanol + triticum | 0/2 |
-| 13 | 13.7 | Óxido de zinco + óleo | 0/2 |
-| 13 | 13.7 | Óxido de zinco + talco | 0/2 |
-| 13 | 13.8.2 | Difenidramina + calamina + cânfora | 0/3 |
-| 13 | 13.8.6 | Cistina + retinol | 0/2 |
 | 14 | 14.1.1 | Cânfora + mentol | 0/2 |
 | 14 | 14.1.1 | Lisozima + tonzilamina + isobenzidrina | 0/3 |
 | 14 | 14.1.1 | Óleo essencial de tomilho + tintura de benjoim + tintura | 0/3 |
