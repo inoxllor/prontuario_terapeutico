@@ -49,6 +49,10 @@ const fichas = [...porId.values()];
 const fExc = join(raiz, "docs", "cobertura", "excluidas.json");
 const excluidas = existsSync(fExc) ? JSON.parse(readFileSync(fExc, "utf8")).dci || [] : [];
 const excl = (g, n) => excluidas.find((e) => String(e.grupo) === g && nd(e.dci) === nd(n));
+// DCI do PT cobertas por uma ficha com outro nome (associação confirmada pelo RG).
+const fCor = join(raiz, "docs", "cobertura", "correspondencias.json");
+const correspondencias = existsSync(fCor) ? JSON.parse(readFileSync(fCor, "utf8")).dci || [] : [];
+const corresp = (c, n) => correspondencias.find((e) => e.codigo === c && nd(e.dci) === nd(n));
 const infomed = fInf && existsSync(resolve(fInf)) ? JSON.parse(readFileSync(resolve(fInf), "utf8")) : null;
 const dataInfomed = infomed?.resumo?.catalogo?.data || "";
 // Verificação direta no Infomed: estas foram encontradas (ou ficam a confirmar) e continuam a contar.
@@ -95,7 +99,8 @@ for (const c of Object.keys(PT.dci)) for (const n of PT.dci[c]) {
   G.total++;
   const e = excl(g, n);
   if (e) { G.excluidas++; linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "excluida", motivo: e.motivo }); continue; }
-  const f = fichas.find((d) => String(d.grupo) === g && near(nd(n), nd(d.dci)));
+  const cr = corresp(c, n);
+  const f = (cr && fichas.find((d) => d.id === cr.id)) || fichas.find((d) => String(d.grupo) === g && near(nd(n), nd(d.dci)));
   if (f) {
     G.cobertas++; G.estados[estado(f)]++;
     linhas.push({ grupo: +g, codigo: c, dci: n, situacao: "coberta", id: f.id, estado: estado(f), porConfirmar: porConfirmar(f) });

@@ -1,4 +1,33 @@
 {
  "descricao": "DCI da lista do PT (11.ª ed.) que deixam de contar para a cobertura, sempre com motivo e quem confirmou (ex.: sem AIM em Portugal, confirmado no Infomed pelo RG). Lida por scripts/cobertura.mjs. Não excluir por suposição.",
- "dci": []
+ "dci": [
+  {
+   "grupo": 3,
+   "codigo": "3.7",
+   "dci": "Multivitaminas + ácido",
+   "motivo": "Nome truncado; no Infomed só Multivitaminas + Ácido fólico injetável (Cernevit, Soluvit N; CFT 11.3.1.3), que não corresponde ao subgrupo 3.7. Excluída por decisão do RG de 18-12-2026.",
+   "confirmado": "RG, 18-12-2026"
+  },
+  {
+   "grupo": 13,
+   "codigo": "13.2.1",
+   "dci": "Ácido salicílico + salicilato",
+   "motivo": "Nome truncado; no Infomed só Ácido salicílico + Salicilato de metilo + Capsaícina + Mentol (Bálsamo Analgésico Sanitas, 9.1.10, já com ficha), que não é queratolítico. Excluída por decisão do RG de 18-12-2026.",
+   "confirmado": "RG, 18-12-2026"
+  },
+  {
+   "grupo": 13,
+   "codigo": "13.7",
+   "dci": "Retinol + colecalciferol",
+   "motivo": "No Infomed só dentro de Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol (Dagravit 8, oral; ficha no 11.3.1.3). Excluída por decisão do RG de 18-12-2026.",
+   "confirmado": "RG, 18-12-2026"
+  },
+  {
+   "grupo": 15,
+   "codigo": "15.1.1",
+   "dci": "Neomicina + polimixina b",
+   "motivo": "No Infomed só com fluocinolona em gotas auriculares (Oto-Synalar N, 14.2); sem forma oftálmica. Excluída por decisão do RG de 18-12-2026.",
+   "confirmado": "RG, 18-12-2026"
+  }
+ ]
 }

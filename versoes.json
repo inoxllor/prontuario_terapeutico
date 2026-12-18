@@ -5611,6 +5611,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "79f390d2bce66ce3"
   },
+  "prednisolona-neomicina": {
+   "versao": 1,
+   "em": "2026-12-18",
+   "autor": "Claude (pedido do RG)",
+   "hash": "8e957480495986d1"
+  },
   "prednisolona-neomicina-sulfacetamida": {
    "versao": 2,
    "em": "2026-12-18",
@@ -6871,11 +6877,23 @@
    "autor": "Claude (pedido do RG)",
    "hash": "a2829f3f6fbd76b9"
   },
+  "vitaminas-do-complexo-b-acido": {
+   "versao": 1,
+   "em": "2026-12-18",
+   "autor": "Claude (pedido do RG)",
+   "hash": "236ef423d2e37a20"
+  },
   "vitaminas-do-complexo-b-biotina": {
    "versao": 2,
    "em": "2026-12-18",
    "autor": "bot reconciliacao-integral",
    "hash": "0bd8a6df3121d28f"
+  },
+  "vitaminas-do-complexo-b-calcio": {
+   "versao": 1,
+   "em": "2026-12-18",
+   "autor": "Claude (pedido do RG)",
+   "hash": "352e302b421fee4f"
   },
   "vitaminas-do-complexo-b-folinato-de-calcio": {
    "versao": 2,
