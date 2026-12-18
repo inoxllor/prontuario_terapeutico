@@ -7028,5 +7028,56 @@
   ,"hidrocortisona-bacitracina-neomicina": {"codigos": ["D07CA01"], "nomes": ["Hidrocortisona con antibioticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"cetoconazol-cushing": {"codigos": ["H02CA03"], "nomes": ["ketoconazole"], "ema": [{"nome": "Ketoconazole Esteve (previously Ketoconazole HRA)", "numero": "EMEA/H/C/003906", "atc": "H02CA03", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ketoconazole-esteve"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"benzidamina-benzocaina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
+  ,"piperacilina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"clorodiazepoxido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"paracetamol-bromofeniramina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"amlodipina-olmesartan": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"escina-salicilato-de-dietilamina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"hesperidina-ruscus": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"esteres-etilicos-90-do-acido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"acido-folico-complexo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"complexo-hidroxido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"levofolinato-de-calcio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"heparinoide": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"mesoglicano-sodico": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"polisulfato-sodico-de-pentosano": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"difenidramina-levomentol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"canfora-eucaliptol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"canfora-eucaliptol-mentol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"oleo-essencial-de-eucalipto-canfora-mentol-oleo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"cloreto-de-cetilpiridinio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"cloreto-de-zinco": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"tirotricina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"carbonato-de-di-hidroxido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"beladona-fenolftaleina-e": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"fosfato-dissodico-fosfato": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"clorodiazepoxido-brometo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"glucoronamida-acido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"estriol-lactobacillus": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"insulina-humana-insulina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"etinilestradiol-etonogestrel": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"etofenamato": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"acido-salicilico-mentol-nicotinato-de-benzilo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"acido-salicilico-salicilato-de-metilo-capsaicina-mentol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"capsaicina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"picetoprofeno": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"salicilato-de-dietilamina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"salicilato-de-metilo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"salicilato-de-metilo-mentol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"symphytum-officinale": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"carbonato-de-colcio-colecalciferol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"vitaminas-do-complexo-b": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"alcool-isopropilico-alcool": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"acitretina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"difluocortolona": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"canfora-mentol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"dimetindeno-fenilefrina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"oleo-essencial-de-tomilho-tintura-de-benjoim-tintura": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"clorobutanol-para": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"acido-cromoglicico-g15": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"levofolinato-de-calcio-g16": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"vacina-contra-a-difteria": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"vacina-contra-o-haemophilus": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
+  ,"imunoglobulina-humana-contra": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Ficha criada a partir do RCM português (Infomed); código ATC por confirmar no índice da OMS."}
  }
 }

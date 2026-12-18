@@ -1342,5 +1342,27 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Anandron 150 mg comprimido (Infomed, MED ID 10344), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+},
+{
+  "id": "levofolinato-de-calcio-g16",
+  "dci": "Levofolinato de cálcio",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "só genéricos (1 titular) [Infomed, 18-12-2026; não validado]",
+  "apres": "Solução injetável 10 mg/ml [Infomed, 18-12-2026; não validado]",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
+  "tags": "rascunho-infomed",
+  "fonte": "RCM português de Levofolinato de Cálcio Farmoz 10 mg/ml solução injetável (Infomed, MED ID 31526), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 17); confirmar se a indicação corresponde ao subgrupo 16.3 do PT."
 }
 ]

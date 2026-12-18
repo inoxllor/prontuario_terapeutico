@@ -4,145 +4,145 @@
  "totais": {
   "total": 1308,
   "excluidas": 193,
-  "cobertas": 1018,
-  "outroGrupo": 20,
-  "semFicha": 77,
-  "aConfirmarInfomed": 57,
+  "cobertas": 1071,
+  "outroGrupo": 22,
+  "semFicha": 22,
+  "aConfirmarInfomed": 16,
   "relevantes": 1115
  },
  "grupos": {
   "1": {
    "total": 124,
    "excluidas": 15,
-   "cobertas": 103,
+   "cobertas": 104,
    "outroGrupo": 3,
-   "semFicha": 3,
+   "semFicha": 2,
    "aConfirmarInfomed": 1,
    "estados": {
     "validada": 44,
     "redigida": 19,
     "traducao-automatica": 3,
-    "rascunho": 37,
+    "rascunho": 38,
     "rascunho-componentes": 0
    }
   },
   "2": {
    "total": 199,
    "excluidas": 19,
-   "cobertas": 177,
+   "cobertas": 179,
    "outroGrupo": 1,
-   "semFicha": 2,
-   "aConfirmarInfomed": 2,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 70,
     "redigida": 5,
     "traducao-automatica": 0,
-    "rascunho": 97,
+    "rascunho": 99,
     "rascunho-componentes": 5
    }
   },
   "3": {
    "total": 141,
    "excluidas": 16,
-   "cobertas": 119,
+   "cobertas": 124,
    "outroGrupo": 0,
-   "semFicha": 6,
-   "aConfirmarInfomed": 6,
+   "semFicha": 1,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 58,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 50,
+    "rascunho": 55,
     "rascunho-componentes": 11
    }
   },
   "4": {
    "total": 62,
    "excluidas": 8,
-   "cobertas": 48,
+   "cobertas": 54,
    "outroGrupo": 0,
-   "semFicha": 6,
-   "aConfirmarInfomed": 5,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 20,
     "redigida": 3,
     "traducao-automatica": 0,
-    "rascunho": 23,
+    "rascunho": 29,
     "rascunho-componentes": 2
    }
   },
   "5": {
    "total": 51,
    "excluidas": 10,
-   "cobertas": 36,
-   "outroGrupo": 0,
-   "semFicha": 5,
-   "aConfirmarInfomed": 4,
+   "cobertas": 40,
+   "outroGrupo": 1,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 21,
     "redigida": 1,
     "traducao-automatica": 0,
-    "rascunho": 10,
+    "rascunho": 14,
     "rascunho-componentes": 4
    }
   },
   "6": {
    "total": 127,
    "excluidas": 34,
-   "cobertas": 83,
+   "cobertas": 91,
    "outroGrupo": 2,
-   "semFicha": 8,
-   "aConfirmarInfomed": 7,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 24,
     "redigida": 1,
     "traducao-automatica": 0,
-    "rascunho": 55,
+    "rascunho": 63,
     "rascunho-componentes": 3
    }
   },
   "7": {
    "total": 50,
    "excluidas": 7,
-   "cobertas": 41,
+   "cobertas": 42,
    "outroGrupo": 1,
-   "semFicha": 1,
-   "aConfirmarInfomed": 1,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 15,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 25,
+    "rascunho": 26,
     "rascunho-componentes": 1
    }
   },
   "8": {
    "total": 95,
    "excluidas": 6,
-   "cobertas": 86,
+   "cobertas": 88,
    "outroGrupo": 0,
-   "semFicha": 3,
-   "aConfirmarInfomed": 2,
+   "semFicha": 1,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 29,
     "redigida": 2,
     "traducao-automatica": 0,
-    "rascunho": 52,
+    "rascunho": 54,
     "rascunho-componentes": 3
    }
   },
   "9": {
    "total": 80,
    "excluidas": 15,
-   "cobertas": 52,
+   "cobertas": 63,
    "outroGrupo": 1,
-   "semFicha": 12,
-   "aConfirmarInfomed": 6,
+   "semFicha": 1,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 26,
     "redigida": 2,
     "traducao-automatica": 0,
-    "rascunho": 22,
+    "rascunho": 33,
     "rascunho-componentes": 2
    }
   },
@@ -164,15 +164,15 @@
   "11": {
    "total": 40,
    "excluidas": 11,
-   "cobertas": 24,
+   "cobertas": 25,
    "outroGrupo": 1,
-   "semFicha": 4,
-   "aConfirmarInfomed": 3,
+   "semFicha": 3,
+   "aConfirmarInfomed": 2,
    "estados": {
     "validada": 2,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 21,
+    "rascunho": 22,
     "rascunho-componentes": 1
    }
   },
@@ -194,75 +194,75 @@
   "13": {
    "total": 125,
    "excluidas": 32,
-   "cobertas": 82,
+   "cobertas": 85,
    "outroGrupo": 2,
-   "semFicha": 9,
-   "aConfirmarInfomed": 7,
+   "semFicha": 6,
+   "aConfirmarInfomed": 5,
    "estados": {
     "validada": 16,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 61,
+    "rascunho": 64,
     "rascunho-componentes": 5
    }
   },
   "14": {
    "total": 24,
    "excluidas": 2,
-   "cobertas": 14,
-   "outroGrupo": 2,
-   "semFicha": 6,
-   "aConfirmarInfomed": 4,
+   "cobertas": 18,
+   "outroGrupo": 3,
+   "semFicha": 1,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 3,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 11,
+    "rascunho": 15,
     "rascunho-componentes": 0
    }
   },
   "15": {
    "total": 79,
    "excluidas": 9,
-   "cobertas": 64,
+   "cobertas": 65,
    "outroGrupo": 3,
-   "semFicha": 3,
+   "semFicha": 2,
    "aConfirmarInfomed": 1,
    "estados": {
     "validada": 14,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 48,
+    "rascunho": 49,
     "rascunho-componentes": 2
    }
   },
   "16": {
    "total": 52,
    "excluidas": 5,
-   "cobertas": 43,
+   "cobertas": 44,
    "outroGrupo": 2,
-   "semFicha": 2,
-   "aConfirmarInfomed": 1,
+   "semFicha": 1,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 12,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 31,
+    "rascunho": 32,
     "rascunho-componentes": 0
    }
   },
   "18": {
    "total": 21,
    "excluidas": 2,
-   "cobertas": 12,
+   "cobertas": 15,
    "outroGrupo": 0,
-   "semFicha": 7,
-   "aConfirmarInfomed": 7,
+   "semFicha": 4,
+   "aConfirmarInfomed": 4,
    "estados": {
     "validada": 7,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 5,
+    "rascunho": 8,
     "rascunho-componentes": 0
    }
   },
@@ -397,9 +397,15 @@
    "grupo": 1,
    "codigo": "1.1.1.4",
    "dci": "Piperacilina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "piperacilina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
@@ -2368,9 +2374,15 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Clorodiazepóxido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "clorodiazepoxido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3265,9 +3277,15 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Paracetamol + bromofeniramina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "paracetamol-bromofeniramina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -4407,9 +4425,15 @@
    "grupo": 3,
    "codigo": "3.4.2.2",
    "dci": "Amlodipina + olmesartan",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "amlodipina-olmesartan",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4596,9 +4620,15 @@
    "grupo": 3,
    "codigo": "3.4.3",
    "dci": "Amlodipina + olmesartan",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "amlodipina-olmesartan",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5124,17 +5154,29 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Escina + salicilato de dietilamina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "escina-salicilato-de-dietilamina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Hesperidina + ruscus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "hesperidina-ruscus",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5344,9 +5386,15 @@
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Ésteres etílicos 90 do ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "esteres-etilicos-90-do-acido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5382,9 +5430,15 @@
    "grupo": 4,
    "codigo": "4.1.1",
    "dci": "Ácido fólico + complexo",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-folico-complexo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5403,9 +5457,15 @@
    "grupo": 4,
    "codigo": "4.1.1",
    "dci": "Complexo hidróxido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "complexo-hidroxido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5540,9 +5600,14 @@
    "grupo": 4,
    "codigo": "4.1.2",
    "dci": "Levofolinato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "levofolinato-de-calcio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -5758,25 +5823,42 @@
    "grupo": 4,
    "codigo": "4.3.1.3",
    "dci": "\"heparinóide\"",
-   "situacao": "sem-ficha",
-   "motivo": "cima-grafia",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "heparinoide",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
    "codigo": "4.3.1.3",
    "dci": "Mesoglicano sódico",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "mesoglicano-sodico",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
    "codigo": "4.3.1.3",
    "dci": "Polisulfato sódico de pentosano",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "polisulfato-sodico-de-pentosano",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -6312,9 +6394,8 @@
    "grupo": 5,
    "codigo": "5.1.5",
    "dci": "Ácido cromoglícico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "noutro-grupo",
+   "id": "acido-cromoglicico-g15"
   },
   {
    "grupo": 5,
@@ -6379,9 +6460,14 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Difenidramina + levomentol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "difenidramina-levomentol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6527,17 +6613,29 @@
    "grupo": 5,
    "codigo": "5.2.3",
    "dci": "Cânfora + eucaliptol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "canfora-eucaliptol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
    "codigo": "5.2.3",
    "dci": "Cânfora + eucaliptol + mentol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "canfora-eucaliptol-mentol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6551,9 +6649,15 @@
    "grupo": 5,
    "codigo": "5.2.3",
    "dci": "Óleo essencial de eucalipto + cânfora + mentol + óleo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "oleo-essencial-de-eucalipto-canfora-mentol-oleo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6637,9 +6741,15 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloreto de cetilpiridínio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "cloreto-de-cetilpiridinio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6661,9 +6771,15 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloreto de zinco",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "cloreto-de-zinco",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6831,9 +6947,15 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Tirotricina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "tirotricina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6927,9 +7049,15 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Carbonato de di-hidróxido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "carbonato-de-di-hidroxido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7184,9 +7312,15 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Beladona + fenolftaleína e",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "beladona-fenolftaleina-e",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7343,9 +7477,15 @@
    "grupo": 6,
    "codigo": "6.3.2.1.4",
    "dci": "Fosfato dissódico + fosfato",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "fosfato-dissodico-fosfato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7513,9 +7653,15 @@
    "grupo": 6,
    "codigo": "6.4",
    "dci": "Clorodiazepóxido + brometo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "clorodiazepoxido-brometo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7859,9 +8005,15 @@
    "grupo": 6,
    "codigo": "6.9.1",
    "dci": "Glucoronamida + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "glucoronamida-acido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -8110,9 +8262,15 @@
    "grupo": 7,
    "codigo": "7.1.3",
    "dci": "Estriol + lactobacillus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "estriol-lactobacillus",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 7,
@@ -8823,9 +8981,15 @@
    "grupo": 8,
    "codigo": "8.4.1.2",
    "dci": "Insulina humana + insulina",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "insulina-humana-insulina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 8,
@@ -9283,9 +9447,15 @@
    "grupo": 8,
    "codigo": "8.5.1.2",
    "dci": "Etinilestradiol + etonogestrel",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "etinilestradiol-etonogestrel",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 8,
@@ -9578,9 +9748,15 @@
    "grupo": 9,
    "codigo": "9.1.1",
    "dci": "Etofenamato",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "etofenamato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -9860,17 +10036,29 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Ácido salicílico + mentol + nicotinato de benzilo",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-salicilico-mentol-nicotinato-de-benzilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Ácido salicílico + salicilato de metilo + capsaícina + mentol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acido-salicilico-salicilato-de-metilo-capsaicina-mentol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -9883,9 +10071,15 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Capsaícina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "capsaicina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -9909,9 +10103,15 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Etofenamato",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "etofenamato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -9989,9 +10189,15 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Picetoprofeno",
-   "situacao": "sem-ficha",
-   "motivo": "ema",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "picetoprofeno",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -10018,9 +10224,15 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Salicilato de dietilamina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "salicilato-de-dietilamina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -10042,25 +10254,43 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Salicilato de metilo",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "salicilato-de-metilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Salicilato de metilo + mentol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "salicilato-de-metilo-mentol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Symphytum officinale",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "symphytum-officinale",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -10306,9 +10536,15 @@
    "grupo": 9,
    "codigo": "9.6.3",
    "dci": "Carbonato de cólcio + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "carbonato-de-colcio-colecalciferol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -10842,9 +11078,15 @@
    "grupo": 11,
    "codigo": "11.3.1.3",
    "dci": "Vitaminas do complexo b",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vitaminas-do-complexo-b",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 11,
@@ -11199,9 +11441,15 @@
    "grupo": 13,
    "codigo": "13.1.1",
    "dci": "Álcool isopropílico + álcool",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "alcool-isopropilico-alcool",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11755,9 +12003,15 @@
    "grupo": 13,
    "codigo": "13.3.2",
    "dci": "Acitretina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "acitretina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -12014,9 +12268,15 @@
    "grupo": 13,
    "codigo": "13.5",
    "dci": "Difluocortolona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "difluocortolona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -12552,17 +12812,29 @@
    "grupo": 14,
    "codigo": "14.1.1",
    "dci": "Cânfora + mentol",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "canfora-mentol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 14,
    "codigo": "14.1.1",
    "dci": "Dimetindeno + fenilefrina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "dimetindeno-fenilefrina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 14,
@@ -12590,9 +12862,15 @@
    "grupo": 14,
    "codigo": "14.1.1",
    "dci": "Óleo essencial de tomilho + tintura de benjoim + tintura",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "oleo-essencial-de-tomilho-tintura-de-benjoim-tintura",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 14,
@@ -12723,9 +13001,8 @@
    "grupo": 14,
    "codigo": "14.1.4",
    "dci": "Ácido cromoglícico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "noutro-grupo",
+   "id": "acido-cromoglicico-g15"
   },
   {
    "grupo": 14,
@@ -12755,9 +13032,15 @@
    "grupo": 14,
    "codigo": "14.2",
    "dci": "Clorobutanol + para-",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "clorobutanol-para",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 14,
@@ -13188,9 +13471,15 @@
    "grupo": 15,
    "codigo": "15.2.3",
    "dci": "Ácido cromoglícico",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "acido-cromoglicico-g15",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 15,
@@ -14251,9 +14540,14 @@
    "grupo": 16,
    "codigo": "16.3",
    "dci": "Levofolinato de cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "levofolinato-de-calcio-g16",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 16,
@@ -14315,9 +14609,15 @@
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina contra a difteria,",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vacina-contra-a-difteria",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,
@@ -14368,9 +14668,15 @@
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina contra o haemophilus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vacina-contra-o-haemophilus",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,
@@ -14481,9 +14787,15 @@
    "grupo": 18,
    "codigo": "18.3",
    "dci": "Imunoglobulina humana contra",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "imunoglobulina-humana-contra",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,
