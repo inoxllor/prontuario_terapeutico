@@ -1,14 +1,14 @@
 {
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 194,
-  "cobertas": 1017,
+  "excluidas": 193,
+  "cobertas": 1018,
   "outroGrupo": 20,
   "semFicha": 77,
-  "aConfirmarInfomed": 58,
-  "relevantes": 1114
+  "aConfirmarInfomed": 57,
+  "relevantes": 1115
  },
  "grupos": {
   "1": {
@@ -88,8 +88,8 @@
   },
   "6": {
    "total": 127,
-   "excluidas": 35,
-   "cobertas": 82,
+   "excluidas": 34,
+   "cobertas": 83,
    "outroGrupo": 2,
    "semFicha": 8,
    "aConfirmarInfomed": 7,
@@ -98,7 +98,7 @@
     "redigida": 1,
     "traducao-automatica": 0,
     "rascunho": 55,
-    "rascunho-componentes": 2
+    "rascunho-componentes": 3
    }
   },
   "7": {
@@ -197,7 +197,7 @@
    "cobertas": 82,
    "outroGrupo": 2,
    "semFicha": 9,
-   "aConfirmarInfomed": 8,
+   "aConfirmarInfomed": 7,
    "estados": {
     "validada": 16,
     "redigida": 0,
@@ -429,7 +429,7 @@
    "codigo": "1.1.2.1",
    "dci": "Cefatrizina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -463,7 +463,7 @@
    "codigo": "1.1.2.2",
    "dci": "Cefeprozil",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -471,7 +471,7 @@
    "codigo": "1.1.2.2",
    "dci": "Cefonicida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -512,7 +512,7 @@
    "codigo": "1.1.2.3",
    "dci": "Cefetamet",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -531,7 +531,7 @@
    "codigo": "1.1.2.3",
    "dci": "Cefodizima sódica",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -747,7 +747,7 @@
    "codigo": "1.1.8",
    "dci": "Telitromicina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -784,7 +784,7 @@
    "codigo": "1.1.10",
    "dci": "Lomefloxacina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -972,7 +972,7 @@
    "codigo": "1.1.12",
    "dci": "Ácido para-aminossalicílico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1152,7 +1152,7 @@
    "codigo": "1.3.1.1",
    "dci": "Indinavir",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1173,7 +1173,7 @@
    "codigo": "1.3.1.1",
    "dci": "Nelfinavir",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1302,7 +1302,7 @@
    "codigo": "1.3.1.3",
    "dci": "Didanosina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1349,7 +1349,7 @@
    "codigo": "1.3.1.3",
    "dci": "Estavudina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1536,7 +1536,7 @@
    "codigo": "1.4.1",
    "dci": "Piperazina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1558,7 +1558,7 @@
    "codigo": "1.4.2",
    "dci": "Artesunato + mefloquina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1591,7 +1591,7 @@
    "codigo": "1.4.2",
    "dci": "Halofantrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1781,7 +1781,7 @@
    "codigo": "2.4",
    "dci": "Brometo de distigmina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -1864,7 +1864,7 @@
    "codigo": "2.5.2",
    "dci": "Mesilato de di-hidroergocriptina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -2244,7 +2244,7 @@
    "codigo": "2.7",
    "dci": "Tropissetrom",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -2425,7 +2425,7 @@
    "codigo": "2.9.1",
    "dci": "Halazepam",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -2505,7 +2505,7 @@
    "codigo": "2.9.1",
    "dci": "Prazepam",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -2629,7 +2629,7 @@
    "codigo": "2.9.2",
    "dci": "Flufenazina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -2824,7 +2824,7 @@
    "codigo": "2.9.3",
    "dci": "Amitriptilina + perfenazina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3052,7 +3052,7 @@
    "codigo": "2.9.3",
    "dci": "Milnaciprano",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3218,7 +3218,7 @@
    "codigo": "2.10",
    "dci": "Clorofeniramina + paracetamol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3226,7 +3226,7 @@
    "codigo": "2.10",
    "dci": "Flupirtina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3313,7 +3313,7 @@
    "codigo": "2.10",
    "dci": "Paracetamol + mepiramina + cafeína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3456,7 +3456,7 @@
    "codigo": "2.11",
    "dci": "Mesilato de di-hidroergotamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3464,7 +3464,7 @@
    "codigo": "2.11",
    "dci": "Paracetamol + codeína + buclizina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3574,7 +3574,7 @@
    "codigo": "2.13.1",
    "dci": "Aceglumato de deanol + heptaminol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3608,7 +3608,7 @@
    "codigo": "2.13.1",
    "dci": "Deanol + ácido ascórbico + para-aminobenzoato de magnésio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3616,7 +3616,7 @@
    "codigo": "2.13.1",
    "dci": "Deanol + glicerofosfato de magnésio + hesperidina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3624,7 +3624,7 @@
    "codigo": "2.13.1",
    "dci": "Deanol + gluco-heptonato de cálcio + lisina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3673,7 +3673,7 @@
    "codigo": "2.13.1",
    "dci": "Hidrolisado cerebral de porco",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3720,7 +3720,7 @@
    "codigo": "2.13.1",
    "dci": "Piritinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -3950,7 +3950,7 @@
    "codigo": "3.3",
    "dci": "Etilefrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -4662,7 +4662,7 @@
    "codigo": "3.4.3",
    "dci": "Isradipina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -4701,7 +4701,7 @@
    "codigo": "3.4.3",
    "dci": "Nilvadipina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -4753,7 +4753,7 @@
    "codigo": "3.4.4.2.1",
    "dci": "Acebutolol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -4832,7 +4832,7 @@
    "codigo": "3.4.4.2.2",
    "dci": "Tertatolol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -4947,7 +4947,7 @@
    "codigo": "3.5.1",
    "dci": "Nicorandilo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -4982,7 +4982,7 @@
    "codigo": "3.5.2",
    "dci": "Codergocrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5017,7 +5017,7 @@
    "codigo": "3.5.2",
    "dci": "Naftidrofurilo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5073,7 +5073,7 @@
    "codigo": "3.6",
    "dci": "Centela",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5081,7 +5081,7 @@
    "codigo": "3.6",
    "dci": "Cromocarbo dietilamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5154,7 +5154,7 @@
    "codigo": "3.6",
    "dci": "Oxerrutinas",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5162,7 +5162,7 @@
    "codigo": "3.6",
    "dci": "Troxerrutina + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5273,7 +5273,7 @@
    "codigo": "3.7",
    "dci": "Ciprofibrato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5281,7 +5281,7 @@
    "codigo": "3.7",
    "dci": "Etofibrato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5316,7 +5316,7 @@
    "codigo": "3.7",
    "dci": "Ácido nicotínico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5324,7 +5324,7 @@
    "codigo": "3.7",
    "dci": "Ácido nicotínico + laropiprant",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5353,7 +5353,7 @@
    "codigo": "3.7",
    "dci": "Multivitaminas + ácido",
    "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
+   "motivo": "componentes-parcial",
    "soInfomed": true
   },
   {
@@ -5493,7 +5493,7 @@
    "codigo": "4.1.2",
    "dci": "Cianocobalamina + sais minerais",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5633,7 +5633,7 @@
    "codigo": "4.2",
    "dci": "Molgramostim",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5685,7 +5685,7 @@
    "codigo": "4.3.1.1",
    "dci": "Parnaparina sódica",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5693,7 +5693,7 @@
    "codigo": "4.3.1.1",
    "dci": "Reviparina sódica",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5955,7 +5955,7 @@
    "codigo": "4.3.2",
    "dci": "Estreptoquinase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5986,7 +5986,7 @@
    "codigo": "4.3.2",
    "dci": "Uroquinase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6007,7 +6007,7 @@
    "codigo": "4.4.1",
    "dci": "Aprotinina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6037,7 +6037,7 @@
    "codigo": "4.4.2",
    "dci": "Hemocoagulase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6067,7 +6067,7 @@
    "codigo": "5.1.1",
    "dci": "Brometo de ipratrópio + fenoterol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6142,7 +6142,7 @@
    "codigo": "5.1.1",
    "dci": "Procaterol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6189,7 +6189,7 @@
    "codigo": "5.1.2",
    "dci": "Brometo de ipratrópio + fenoterol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6277,7 +6277,7 @@
    "codigo": "5.1.3.2",
    "dci": "Zafirlucaste",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6294,7 +6294,7 @@
    "codigo": "5.1.4",
    "dci": "Diprofilina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6334,7 +6334,7 @@
    "codigo": "5.2.1",
    "dci": "Butamirato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6353,7 +6353,7 @@
    "codigo": "5.2.1",
    "dci": "Codeína + feniltoloxamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6372,7 +6372,7 @@
    "codigo": "5.2.1",
    "dci": "Dextrometorfano + efedrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6380,7 +6380,7 @@
    "codigo": "5.2.1",
    "dci": "Difenidramina + levomentol",
    "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
+   "motivo": "componentes-parcial",
    "soInfomed": true
   },
   {
@@ -6493,7 +6493,7 @@
    "codigo": "5.2.2",
    "dci": "Fenspirida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6544,7 +6544,7 @@
    "codigo": "5.2.3",
    "dci": "Erisimo officinalis",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6585,9 +6585,15 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Benzidamina + benzocaína",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "benzidamina-benzocaina",
+   "estado": "rascunho-componentes",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6608,7 +6614,7 @@
    "codigo": "6.1.1",
    "dci": "Benzocaína + cloreto de cetilpiridínio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6616,7 +6622,7 @@
    "codigo": "6.1.1",
    "dci": "Benzocaína + cloreto de dequalínio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6624,7 +6630,7 @@
    "codigo": "6.1.1",
    "dci": "Brometo de domifeno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6640,7 +6646,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + benzocaína + tripsina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6648,7 +6654,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + cinchocaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6664,7 +6670,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de zinco + mentol + salicilato de metilo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6679,7 +6685,7 @@
    "codigo": "6.1.1",
    "dci": "Cloro-hexidina + clorobutanol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6687,7 +6693,7 @@
    "codigo": "6.1.1",
    "dci": "Dectaflúor + fluoreto de sódio + olaflúor",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6721,7 +6727,7 @@
    "codigo": "6.1.1",
    "dci": "Fluoreto de sódio + fluorofosfato de sódio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6742,7 +6748,7 @@
    "codigo": "6.1.1",
    "dci": "Fusafungina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6763,7 +6769,7 @@
    "codigo": "6.1.1",
    "dci": "Iodeto de tibezónio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6805,7 +6811,7 @@
    "codigo": "6.1.1",
    "dci": "Salicilato de colina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6943,7 +6949,7 @@
    "codigo": "6.2.1",
    "dci": "Fosfato de alumínio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6964,7 +6970,7 @@
    "codigo": "6.2.1",
    "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6998,7 +7004,7 @@
    "codigo": "6.2.2.2",
    "dci": "Cimetidina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7112,7 +7118,7 @@
    "codigo": "6.3.1",
    "dci": "Cisaprida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7196,7 +7202,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Bisacodilo + sene",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7204,7 +7210,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Cascara + sene e outras",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7225,7 +7231,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Docusato de sódio + sorbitol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7233,7 +7239,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Gelatina + glicerol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7254,7 +7260,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Maçã reineta + manitol + sene",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7275,7 +7281,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Sene",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7296,7 +7302,7 @@
    "codigo": "6.3.2.1.3",
    "dci": "Bassorina + amieiro negro",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7317,7 +7323,7 @@
    "codigo": "6.3.2.1.3",
    "dci": "Ispagula (tegumento) + ispagula (semente)",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7408,7 +7414,7 @@
    "codigo": "6.3.2.2.1",
    "dci": "Óleo essencial de hortelã",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7525,7 +7531,7 @@
    "codigo": "6.4",
    "dci": "Propinoxato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7533,7 +7539,7 @@
    "codigo": "6.4",
    "dci": "Tiropramida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7567,7 +7573,7 @@
    "codigo": "6.6",
    "dci": "Amilase + bromoprida + lipase + pepsina + simeticone",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7634,7 +7640,7 @@
    "codigo": "6.6",
    "dci": "Tilactase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7707,7 +7713,7 @@
    "codigo": "6.7",
    "dci": "Hidrocortisona + fenilefrina + lidocaína + tetracaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7728,7 +7734,7 @@
    "codigo": "6.7",
    "dci": "Óxido de zinco + dióxido de titânio + tetracaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7762,7 +7768,7 @@
    "codigo": "6.7",
    "dci": "Prednisolona + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7838,7 +7844,7 @@
    "codigo": "6.9.1",
    "dci": "Ácido dimecrótico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7846,7 +7852,7 @@
    "codigo": "6.9.1",
    "dci": "Galium molugo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8043,7 +8049,7 @@
    "codigo": "7.1.2",
    "dci": "Nifuratel + nistatina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8097,7 +8103,7 @@
    "codigo": "7.1.3",
    "dci": "Cloroquinaldol + promestrieno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8113,7 +8119,7 @@
    "codigo": "7.1.3",
    "dci": "Policresuleno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8130,7 +8136,7 @@
    "codigo": "7.2.3",
    "dci": "Isoxsuprina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8253,7 +8259,7 @@
    "codigo": "7.4.2.1",
    "dci": "Mepartricina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8261,7 +8267,7 @@
    "codigo": "7.4.2.1",
    "dci": "Pygeum africanum + sabal serulata",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8413,7 +8419,7 @@
    "codigo": "7.4.3",
    "dci": "Ioimbina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8452,7 +8458,7 @@
    "codigo": "8.1.1",
    "dci": "Prolactina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9066,7 +9072,7 @@
    "codigo": "8.5.1.1",
    "dci": "Ciproterona + valerato de estradiol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9124,7 +9130,7 @@
    "codigo": "8.5.1.1",
    "dci": "Estradiol + gestodeno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9158,7 +9164,7 @@
    "codigo": "8.5.1.1",
    "dci": "Medroxiprogesterona + valerato de estradiol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9166,7 +9172,7 @@
    "codigo": "8.5.1.1",
    "dci": "Norgestrel + valerato de estradiol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9414,7 +9420,7 @@
    "codigo": "8.5.1.3",
    "dci": "Promegestona",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9551,7 +9557,7 @@
    "codigo": "9.1.1",
    "dci": "Ácido mefenâmico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9590,7 +9596,7 @@
    "codigo": "9.1.2",
    "dci": "Bendazac",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9721,7 +9727,7 @@
    "codigo": "9.1.5",
    "dci": "Proglumetacina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9831,7 +9837,7 @@
    "codigo": "9.1.10",
    "dci": "Ácido flufenâmico + ácido",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9839,7 +9845,7 @@
    "codigo": "9.1.10",
    "dci": "Ácido flufenâmico + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9847,7 +9853,7 @@
    "codigo": "9.1.10",
    "dci": "Ácido salicílico + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9925,7 +9931,7 @@
    "codigo": "9.1.10",
    "dci": "Heparina sódica + salicilato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9964,7 +9970,7 @@
    "codigo": "9.1.10",
    "dci": "Nicoboxil + nonivamida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10005,7 +10011,7 @@
    "codigo": "9.1.10",
    "dci": "Proglumetacina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10029,7 +10035,7 @@
    "codigo": "9.1.10",
    "dci": "Salicilato de glicol + mentol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10061,7 +10067,7 @@
    "codigo": "9.2",
    "dci": "Aurotiomalato de sódio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10175,7 +10181,7 @@
    "codigo": "9.5",
    "dci": "Bromelaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10183,7 +10189,7 @@
    "codigo": "9.5",
    "dci": "Quimotripsina + tripsina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10191,7 +10197,7 @@
    "codigo": "9.5",
    "dci": "Serrapeptase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10346,7 +10352,7 @@
    "codigo": "9.6.4",
    "dci": "Ranelato de estrôncio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10456,7 +10462,7 @@
    "codigo": "10.1.1",
    "dci": "Mequitazina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10464,7 +10470,7 @@
    "codigo": "10.1.1",
    "dci": "Oxatomida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10757,7 +10763,7 @@
    "codigo": "11.3.1.2",
    "dci": "Cocarboxilase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10765,7 +10771,7 @@
    "codigo": "11.3.1.2",
    "dci": "Fitina + glutamina + tiamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10773,7 +10779,7 @@
    "codigo": "11.3.1.2",
    "dci": "Pangamato de cálcio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10795,7 +10801,7 @@
    "codigo": "11.3.1.3",
    "dci": "Alfatocoferol + piridoxina + retinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10816,7 +10822,7 @@
    "codigo": "11.3.1.3",
    "dci": "Cobamamida + cocarboxilase + piridoxina + riboflavina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10866,7 +10872,7 @@
    "codigo": "11.3.1.3",
    "dci": "Vitaminas do complexo b + glutamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10937,7 +10943,7 @@
    "codigo": "11.3.2.1.1",
    "dci": "Fosfato tricálcico + colecalciferol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10945,7 +10951,7 @@
    "codigo": "11.3.2.1.1",
    "dci": "Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10953,7 +10959,7 @@
    "codigo": "11.3.2.1.1",
    "dci": "Hidrogenofosfato de cálcio + colecalciferol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10988,7 +10994,7 @@
    "codigo": "11.3.2.1.2",
    "dci": "Aspartato de magnésio + aspartato de potássio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11061,7 +11067,7 @@
    "codigo": "11.3.3",
    "dci": "Multivitaminas + sais minerais",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11202,7 +11208,7 @@
    "codigo": "13.1.1",
    "dci": "Cetrimida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11210,7 +11216,7 @@
    "codigo": "13.1.1",
    "dci": "Cloreto de benzalcónio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11292,7 +11298,7 @@
    "codigo": "13.1.2",
    "dci": "Clioquinol + ácido salicílico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11314,7 +11320,7 @@
    "codigo": "13.1.2",
    "dci": "Retapamulina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11431,7 +11437,7 @@
    "codigo": "13.1.3",
    "dci": "Omoconazol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11465,7 +11471,7 @@
    "codigo": "13.1.3",
    "dci": "Sulfureto de selénio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11499,7 +11505,7 @@
    "codigo": "13.1.3",
    "dci": "Tolnaftato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11542,7 +11548,7 @@
    "codigo": "13.1.4",
    "dci": "Tromantadina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11563,7 +11569,7 @@
    "codigo": "13.1.5",
    "dci": "Crotamiton",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11571,7 +11577,7 @@
    "codigo": "13.1.5",
    "dci": "Fenotrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11590,7 +11596,7 @@
    "codigo": "13.2.1",
    "dci": "Ácido láctico + lecitina de soja",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11606,7 +11612,7 @@
    "codigo": "13.2.1",
    "dci": "Ictiol + óleo de soja",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11614,7 +11620,7 @@
    "codigo": "13.2.1",
    "dci": "Óleo de soja",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11622,7 +11628,7 @@
    "codigo": "13.2.1",
    "dci": "Óxido de zinco + ácido bórico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11630,7 +11636,7 @@
    "codigo": "13.2.1",
    "dci": "Óxido de zinco + amido",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11638,7 +11644,7 @@
    "codigo": "13.2.1",
    "dci": "Ureia + ácido láctico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11646,7 +11652,7 @@
    "codigo": "13.2.3",
    "dci": "Ácido bórico + ácido salicílico + óxido de zinco e outras",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11720,7 +11726,7 @@
    "codigo": "13.3.1",
    "dci": "Ditranol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11742,7 +11748,7 @@
    "codigo": "13.3.1",
    "dci": "Triamcinolona + ácido",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11841,7 +11847,7 @@
    "codigo": "13.4.2.1",
    "dci": "Eritromicina + acetato de zinco",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11849,7 +11855,7 @@
    "codigo": "13.4.2.1",
    "dci": "Eritromicina + isotretinoína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12052,7 +12058,7 @@
    "codigo": "13.5",
    "dci": "Probutato de hidrocortisona",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12081,7 +12087,7 @@
    "codigo": "13.6",
    "dci": "Betametasona + clioquinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12167,7 +12173,7 @@
    "codigo": "13.6",
    "dci": "Difluocortolona + cloroquinaldol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12215,7 +12221,7 @@
    "codigo": "13.6",
    "dci": "Hidrocortisona + natamicina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12236,7 +12242,7 @@
    "codigo": "13.7",
    "dci": "Benzocaína + foliculina + retinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12244,7 +12250,7 @@
    "codigo": "13.7",
    "dci": "Centela",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12278,7 +12284,7 @@
    "codigo": "13.7",
    "dci": "Fenoxietanol + triticum",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12299,7 +12305,7 @@
    "codigo": "13.7",
    "dci": "Óxido de zinco + óleo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12307,7 +12313,7 @@
    "codigo": "13.7",
    "dci": "Óxido de zinco + talco",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12315,8 +12321,8 @@
    "codigo": "13.7",
    "dci": "Retinol + colecalciferol",
    "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "motivo": "componentes",
+   "soInfomed": false
   },
   {
    "grupo": 13,
@@ -12435,7 +12441,7 @@
    "codigo": "13.8.2",
    "dci": "Difenidramina + calamina + cânfora",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12539,7 +12545,7 @@
    "codigo": "13.8.6",
    "dci": "Cistina + retinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12577,7 +12583,7 @@
    "codigo": "14.1.1",
    "dci": "Lisozima + tonzilamina + isobenzidrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12778,7 +12784,7 @@
    "codigo": "14.2",
    "dci": "Dexametasona + neomicina + polimixina b",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12848,7 +12854,7 @@
    "codigo": "15.1.1",
    "dci": "Dexametasona + framicetina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12909,7 +12915,7 @@
    "codigo": "15.1.1",
    "dci": "Fluorometolona + neomicina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13021,7 +13027,7 @@
    "codigo": "15.1.1",
    "dci": "Prednisolona + neomicina + polimixina b",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13121,7 +13127,7 @@
    "codigo": "15.2.1",
    "dci": "Rimexolona",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13129,7 +13135,7 @@
    "codigo": "15.2.2",
    "dci": "Bendazac",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13453,7 +13459,7 @@
    "codigo": "15.4.3",
    "dci": "Levobunolol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13602,7 +13608,7 @@
    "codigo": "15.6.1",
    "dci": "Álcool polivinílico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13673,7 +13679,7 @@
    "codigo": "15.6.3",
    "dci": "Água de hamamelis",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13681,7 +13687,7 @@
    "codigo": "15.6.3",
    "dci": "Pirenoxina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13768,7 +13774,7 @@
    "codigo": "16.1.3",
    "dci": "Tegafur + uramustina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13789,7 +13795,7 @@
    "codigo": "16.1.5",
    "dci": "Teniposido",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13836,7 +13842,7 @@
    "codigo": "16.2.1.3",
    "dci": "Buserrelina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14057,7 +14063,7 @@
    "codigo": "16.3",
    "dci": "Glicofosfopeptical",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14101,7 +14107,7 @@
    "codigo": "16.3",
    "dci": "Interferão alfa-2b",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14434,7 +14440,7 @@
    "codigo": "18.1",
    "dci": "Vacina viva contra o sarampo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14442,7 +14448,7 @@
    "codigo": "18.2",
    "dci": "Lisado de colibacilos",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-17); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {

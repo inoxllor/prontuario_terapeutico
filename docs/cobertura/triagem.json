@@ -1,14 +1,5 @@
 [
  {
-  "dci": "Benzilpenicilina procaínica",
-  "grupo": 1,
-  "codigo": "1.1.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "BENCILPENICILINA PROCAINA"
- },
- {
   "dci": "Piperacilina",
   "grupo": 1,
   "codigo": "1.1.1.4",
@@ -555,8 +546,8 @@
   "grupo": 3,
   "codigo": "3.7",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Ácido fólico + complexo",
@@ -752,8 +743,8 @@
   "grupo": 5,
   "codigo": "5.2.1",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Fenspirida",
@@ -796,14 +787,6 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Benzidamina + benzocaína",
-  "grupo": 6,
-  "codigo": "6.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
- },
- {
   "dci": "Benzocaína + cloreto de cetilpiridínio",
   "grupo": 6,
   "codigo": "6.1.1",
@@ -816,8 +799,8 @@
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
+  "componentes_com_ficha": "2/2",
+  "categoria": "componentes"
  },
  {
   "dci": "Brometo de domifeno",
@@ -840,7 +823,7 @@
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "1/3",
+  "componentes_com_ficha": "2/3",
   "categoria": "componentes-parcial"
  },
  {
@@ -848,8 +831,8 @@
   "grupo": 6,
   "codigo": "6.1.1",
   "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
+  "componentes_com_ficha": "2/2",
+  "categoria": "componentes"
  },
  {
   "dci": "Cloreto de zinco",
@@ -1098,7 +1081,7 @@
   "grupo": 6,
   "codigo": "6.6",
   "associacao": true,
-  "componentes_com_ficha": "1/5",
+  "componentes_com_ficha": "2/5",
   "categoria": "componentes-parcial"
  },
  {
@@ -1122,8 +1105,8 @@
   "grupo": 6,
   "codigo": "6.7",
   "associacao": true,
-  "componentes_com_ficha": "0/3",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/3",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Prednisolona + “heparinóide”",
@@ -1158,46 +1141,6 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Trepibutona",
-  "grupo": 6,
-  "codigo": "6.9.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Cloreto de dequalínio",
-  "grupo": 7,
-  "codigo": "7.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Econazol",
-  "grupo": 7,
-  "codigo": "7.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Iodopovidona",
-  "grupo": 7,
-  "codigo": "7.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Isoconazol",
-  "grupo": 7,
-  "codigo": "7.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Nifuratel + nistatina",
   "grupo": 7,
   "codigo": "7.1.2",
@@ -1213,22 +1156,6 @@
   "ema": [],
   "categoria": "cima-filtrado",
   "cima": "TIOCONAZOL"
- },
- {
-  "dci": "Bacillus doederlein",
-  "grupo": 7,
-  "codigo": "7.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Benzidamina",
-  "grupo": 7,
-  "codigo": "7.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Cloroquinaldol + promestrieno",
@@ -1263,14 +1190,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Ácido cítrico + citrato de potássio + citrato de sódio",
-  "grupo": 7,
-  "codigo": "7.4.1",
-  "associacao": true,
-  "componentes_com_ficha": "0/3",
-  "categoria": "sem-componentes"
- },
- {
   "dci": "Mepartricina",
   "grupo": 7,
   "codigo": "7.4.2.1",
@@ -1285,23 +1204,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Cloreto de tróspio",
-  "grupo": 7,
-  "codigo": "7.4.2.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Alprostadilo",
-  "grupo": 7,
-  "codigo": "7.4.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "ALPROSTADIL"
  },
  {
   "dci": "Ioimbina",
@@ -1336,14 +1238,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Dienogest + valerato de estradiol",
-  "grupo": 8,
-  "codigo": "8.5.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
   "dci": "Estradiol + gestodeno",
   "grupo": 8,
   "codigo": "8.5.1.1",
@@ -1363,22 +1257,6 @@
   "dci": "Norgestrel + valerato de estradiol",
   "grupo": 8,
   "codigo": "8.5.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Cloromadinona + etinilestradiol",
-  "grupo": 8,
-  "codigo": "8.5.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Dienogest + valerato de estradiol",
-  "grupo": 8,
-  "codigo": "8.5.1.2",
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
@@ -1412,14 +1290,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Nandrolona",
-  "grupo": 8,
-  "codigo": "8.5.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Ácido mefenâmico",
   "grupo": 9,
   "codigo": "9.1.1",
@@ -1441,22 +1311,6 @@
   "dci": "Bendazac",
   "grupo": 9,
   "codigo": "9.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Acemetacina",
-  "grupo": 9,
-  "codigo": "9.1.5",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Etodolac",
-  "grupo": 9,
-  "codigo": "9.1.5",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -1630,33 +1484,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Ácido hialurónico",
-  "grupo": 9,
-  "codigo": "9.4",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "HIALURONICO ACIDO"
- },
- {
-  "dci": "Condroitina",
-  "grupo": 9,
-  "codigo": "9.4",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "CONDROITINA"
- },
- {
-  "dci": "Amilase",
-  "grupo": 9,
-  "codigo": "9.5",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "AMILASA"
- },
- {
   "dci": "Bromelaína",
   "grupo": 9,
   "codigo": "9.5",
@@ -1705,31 +1532,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Di-hexazina",
-  "grupo": 10,
-  "codigo": "10.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Difenidramina",
-  "grupo": 10,
-  "codigo": "10.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Dimetindeno",
-  "grupo": 10,
-  "codigo": "10.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "DIMETINDENO"
- },
- {
   "dci": "Mequitazina",
   "grupo": 10,
   "codigo": "10.1.1",
@@ -1741,48 +1543,6 @@
   "dci": "Oxatomida",
   "grupo": 10,
   "codigo": "10.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Prometazina",
-  "grupo": 10,
-  "codigo": "10.1.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "PROMETAZINA"
- },
- {
-  "dci": "Pseudoefedrina + triprolidina",
-  "grupo": 10,
-  "codigo": "10.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Aminoácidos",
-  "grupo": 11,
-  "codigo": "11.1.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Levocarnitina",
-  "grupo": 11,
-  "codigo": "11.1.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "LEVOCARNITINA"
- },
- {
-  "dci": "Alfatocoferol",
-  "grupo": 11,
-  "codigo": "11.3.1.1",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -1817,8 +1577,8 @@
   "grupo": 11,
   "codigo": "11.3.1.3",
   "associacao": true,
-  "componentes_com_ficha": "1/3",
-  "categoria": "componentes-parcial"
+  "componentes_com_ficha": "3/3",
+  "categoria": "componentes"
  },
  {
   "dci": "Cobamamida + cocarboxilase + piridoxina + riboflavina",
@@ -1827,14 +1587,6 @@
   "associacao": true,
   "componentes_com_ficha": "2/4",
   "categoria": "componentes-parcial"
- },
- {
-  "dci": "Multivitaminas",
-  "grupo": 11,
-  "codigo": "11.3.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Vitaminas do complexo b",
@@ -1853,28 +1605,12 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Vitaminas do complexo b + biotina",
-  "grupo": 11,
-  "codigo": "11.3.1.3",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
   "dci": "Vitaminas do complexo b + glutamina",
   "grupo": 11,
   "codigo": "11.3.1.3",
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Carbonato de cálcio + lactogluconato de cálcio",
-  "grupo": 11,
-  "codigo": "11.3.2.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Fosfato tricálcico + colecalciferol",
@@ -1901,28 +1637,12 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Aspartato de magnésio",
-  "grupo": 11,
-  "codigo": "11.3.2.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Aspartato de magnésio + aspartato de potássio",
   "grupo": 11,
   "codigo": "11.3.2.1.2",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Cloreto de magnésio",
-  "grupo": 11,
-  "codigo": "11.3.2.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Fluoreto de sódio",
@@ -1941,20 +1661,12 @@
   "categoria": "componentes"
  },
  {
-  "dci": "Electrólitos + glucose",
-  "grupo": 11,
-  "codigo": "11.3.2.4",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Multivitaminas + sais minerais",
   "grupo": 11,
   "codigo": "11.3.3",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Vitaminas do complexo b + cálcio",
@@ -1968,30 +1680,6 @@
   "dci": "Cloreto de magnésio",
   "grupo": 12,
   "codigo": "12.2.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Electrólitos",
-  "grupo": 12,
-  "codigo": "12.2.8",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Electrólitos + glucose",
-  "grupo": 12,
-  "codigo": "12.2.8",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Polistireno sulfonato de sódio",
-  "grupo": 12,
-  "codigo": "12.7.2",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -2029,22 +1717,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Bacitracina + polimixina b",
-  "grupo": 13,
-  "codigo": "13.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Bacitracina + retinol",
-  "grupo": 13,
-  "codigo": "13.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
   "dci": "Clioquinol + ácido salicílico",
   "grupo": 13,
   "codigo": "13.1.2",
@@ -2063,37 +1735,12 @@
   "categoria": "ema"
  },
  {
-  "dci": "Sulfadiazina prata",
-  "grupo": 13,
-  "codigo": "13.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Econazol",
-  "grupo": 13,
-  "codigo": "13.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Omoconazol",
   "grupo": 13,
   "codigo": "13.1.3",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Piritiona zinco",
-  "grupo": 13,
-  "codigo": "13.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "PIRITIONA ZINCICA"
  },
  {
   "dci": "Sulfureto de selénio",
@@ -2116,14 +1763,6 @@
   "dci": "Tromantadina",
   "grupo": 13,
   "codigo": "13.1.4",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Benzoato de benzilo",
-  "grupo": 13,
-  "codigo": "13.1.5",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -2181,16 +1820,16 @@
   "grupo": 13,
   "codigo": "13.2.1",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Óxido de zinco + amido",
   "grupo": 13,
   "codigo": "13.2.1",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Ureia + ácido láctico",
@@ -2207,14 +1846,6 @@
   "associacao": true,
   "componentes_com_ficha": "1/3",
   "categoria": "componentes-parcial"
- },
- {
-  "dci": "Alcatrão mineral",
-  "grupo": 13,
-  "codigo": "13.3.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Ditranol",
@@ -2258,14 +1889,6 @@
   "categoria": "componentes"
  },
  {
-  "dci": "Peróxido de benzoílo",
-  "grupo": 13,
-  "codigo": "13.4.2.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Ciproterona + etinilestradiol",
   "grupo": 13,
   "codigo": "13.4.2.2",
@@ -2280,44 +1903,6 @@
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Butirato de hidrocortisona",
-  "grupo": 13,
-  "codigo": "13.5",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Desonida",
-  "grupo": 13,
-  "codigo": "13.5",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-grafia",
-  "cima": "BUDESONIDA"
- },
- {
-  "dci": "Dexametasona",
-  "grupo": 13,
-  "codigo": "13.5",
-  "associacao": false,
-  "ema": [
-   "Neofordex (Application withdrawn)",
-   "Neofordex (Authorised)",
-   "Ozurdex (Authorised)"
-  ],
-  "categoria": "cima-filtrado",
-  "cima": "DEXAMETASONA"
- },
- {
-  "dci": "Dexametasona + clorofenamina",
-  "grupo": 13,
-  "codigo": "13.5",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Difluocortolona",
@@ -2352,60 +1937,12 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Desonida + neomicina",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Dexametasona + clioquinol",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Dexametasona + clotrimazol",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Dexametasona + neomicina",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
- },
- {
   "dci": "Difluocortolona + cloroquinaldol",
   "grupo": 13,
   "codigo": "13.6",
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Difluocortolona + isoconazol",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Econazol + triamcinolona",
-  "grupo": 13,
-  "codigo": "13.6",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Hidrocortisona + natamicina",
@@ -2420,7 +1957,7 @@
   "grupo": 13,
   "codigo": "13.7",
   "associacao": true,
-  "componentes_com_ficha": "1/3",
+  "componentes_com_ficha": "2/3",
   "categoria": "componentes-parcial"
  },
  {
@@ -2432,23 +1969,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Dexpantenol",
-  "grupo": 13,
-  "codigo": "13.7",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "DEXPANTENOL"
- },
- {
-  "dci": "Dexpantenol + cloro-hexidina",
-  "grupo": 13,
-  "codigo": "13.7",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Fenoxietanol + triticum",
   "grupo": 13,
   "codigo": "13.7",
@@ -2457,31 +1977,7 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Óxido de zinco",
-  "grupo": 13,
-  "codigo": "13.7",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Óxido de zinco + óleo",
-  "grupo": 13,
-  "codigo": "13.7",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Óxido de zinco + talco",
-  "grupo": 13,
-  "codigo": "13.7",
-  "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
- },
- {
-  "dci": "Retinol + colecalciferol",
   "grupo": 13,
   "codigo": "13.7",
   "associacao": true,
@@ -2489,23 +1985,23 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Colagenase",
+  "dci": "Óxido de zinco + talco",
   "grupo": 13,
-  "codigo": "13.8.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
+  "codigo": "13.7",
+  "associacao": true,
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
+ },
+ {
+  "dci": "Retinol + colecalciferol",
+  "grupo": 13,
+  "codigo": "13.7",
+  "associacao": true,
+  "componentes_com_ficha": "2/2",
+  "categoria": "componentes"
  },
  {
   "dci": "Clemastina",
-  "grupo": 13,
-  "codigo": "13.8.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Clorofenoxamina",
   "grupo": 13,
   "codigo": "13.8.2",
   "associacao": false,
@@ -2517,8 +2013,8 @@
   "grupo": 13,
   "codigo": "13.8.2",
   "associacao": true,
-  "componentes_com_ficha": "0/3",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/3",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Cistina + piridoxina",
@@ -2533,8 +2029,8 @@
   "grupo": 13,
   "codigo": "13.8.6",
   "associacao": true,
-  "componentes_com_ficha": "0/2",
-  "categoria": "sem-componentes"
+  "componentes_com_ficha": "1/2",
+  "categoria": "componentes-parcial"
  },
  {
   "dci": "Cânfora + mentol",
@@ -2567,14 +2063,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/3",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Furoato de fluticasona",
-  "grupo": 14,
-  "codigo": "14.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
  },
  {
   "dci": "Ácido cromoglícico",
@@ -2610,19 +2098,6 @@
   "categoria": "sem-componentes"
  },
  {
-  "dci": "Dexametasona",
-  "grupo": 14,
-  "codigo": "14.2",
-  "associacao": false,
-  "ema": [
-   "Neofordex (Application withdrawn)",
-   "Neofordex (Authorised)",
-   "Ozurdex (Authorised)"
-  ],
-  "categoria": "cima-filtrado",
-  "cima": "DEXAMETASONA"
- },
- {
   "dci": "Dexametasona + neomicina",
   "grupo": 14,
   "codigo": "14.2",
@@ -2639,15 +2114,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Ofloxacina",
-  "grupo": 14,
-  "codigo": "14.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "OFLOXACINO"
- },
- {
   "dci": "Dexametasona + framicetina",
   "grupo": 15,
   "codigo": "15.1.1",
@@ -2656,31 +2122,12 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Dexametasona + neomicina",
-  "grupo": 15,
-  "codigo": "15.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
- },
- {
   "dci": "Fluorometolona + neomicina",
   "grupo": 15,
   "codigo": "15.1.1",
   "associacao": true,
   "componentes_com_ficha": "2/2",
   "categoria": "componentes"
- },
- {
-  "dci": "Levofloxacina",
-  "grupo": 15,
-  "codigo": "15.1.1",
-  "associacao": false,
-  "ema": [
-   "Quinsair (Authorised)"
-  ],
-  "categoria": "cima-filtrado",
-  "cima": "LEVOFLOXACINO"
  },
  {
   "dci": "Neomicina + polimixina b",
@@ -2707,23 +2154,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Prednisolona + neomicina + sulfacetamida",
-  "grupo": 15,
-  "codigo": "15.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "2/3",
-  "categoria": "componentes-parcial"
- },
- {
-  "dci": "Clotrimazol",
-  "grupo": 15,
-  "codigo": "15.1.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "CLOTRIMAZOL"
- },
- {
   "dci": "Rimexolona",
   "grupo": 15,
   "codigo": "15.2.1",
@@ -2738,25 +2168,6 @@
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
- },
- {
-  "dci": "Cetorolac",
-  "grupo": 15,
-  "codigo": "15.2.2",
-  "associacao": false,
-  "ema": [
-   "Omidria (Authorised)"
-  ],
-  "categoria": "ema"
- },
- {
-  "dci": "Flurbiprofeno",
-  "grupo": 15,
-  "codigo": "15.2.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "FLURBIPROFENO"
  },
  {
   "dci": "Indometacina",
@@ -2775,24 +2186,6 @@
   "ema": [],
   "categoria": "cima-filtrado",
   "cima": "CROMOGLICICO ACIDO"
- },
- {
-  "dci": "Oximetazolina",
-  "grupo": 15,
-  "codigo": "15.2.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "OXIMETAZOLINA"
- },
- {
-  "dci": "Clonidina",
-  "grupo": 15,
-  "codigo": "15.4.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "CLONIDINA"
  },
  {
   "dci": "Levobunolol",
@@ -2845,15 +2238,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Retinol",
-  "grupo": 15,
-  "codigo": "15.6.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "RETINOL"
- },
- {
   "dci": "Tegafur + uramustina",
   "grupo": 16,
   "codigo": "16.1.3",
@@ -2873,14 +2257,6 @@
   "dci": "Buserrelina",
   "grupo": 16,
   "codigo": "16.2.1.3",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Nilutamida",
-  "grupo": 16,
-  "codigo": "16.2.2.2",
   "associacao": false,
   "ema": [],
   "categoria": "sem-fonte"
@@ -2982,30 +2358,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Vacina inactivada contra a",
-  "grupo": 18,
-  "codigo": "18.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Vacina inactivada contra a raiva",
-  "grupo": 18,
-  "codigo": "18.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Vacina pneumocócica poliosídica",
-  "grupo": 18,
-  "codigo": "18.1",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
   "dci": "Vacina viva contra o rotavírus",
   "grupo": 18,
   "codigo": "18.1",
@@ -3023,22 +2375,6 @@
  },
  {
   "dci": "Lisado de colibacilos",
-  "grupo": 18,
-  "codigo": "18.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Lisado de escherichia coli",
-  "grupo": 18,
-  "codigo": "18.2",
-  "associacao": false,
-  "ema": [],
-  "categoria": "sem-fonte"
- },
- {
-  "dci": "Lisados polibacterianos",
   "grupo": 18,
   "codigo": "18.2",
   "associacao": false,

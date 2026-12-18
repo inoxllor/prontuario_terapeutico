@@ -7027,5 +7027,6 @@
   ,"dexametasona-netilmicina": {"codigos": ["S01CA01"], "nomes": ["Dexametasona y antiinfecciosos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"hidrocortisona-bacitracina-neomicina": {"codigos": ["D07CA01"], "nomes": ["Hidrocortisona con antibioticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"cetoconazol-cushing": {"codigos": ["H02CA03"], "nomes": ["ketoconazole"], "ema": [{"nome": "Ketoconazole Esteve (previously Ketoconazole HRA)", "numero": "EMEA/H/C/003906", "atc": "H02CA03", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ketoconazole-esteve"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"benzidamina-benzocaina": {"codigos":[],"nomes":[],"ema":[],"concordaEma":null,"nota":"Associação montada a partir dos componentes; código ATC da associação por confirmar no índice da OMS."}
  }
 }

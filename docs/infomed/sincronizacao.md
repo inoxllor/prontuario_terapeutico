@@ -1,6 +1,6 @@
-# Sincronização com o Infomed — 17-12-2026
+# Sincronização com o Infomed — 18-12-2026
 
-Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10552 de 10577 linhas, 1662 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
+Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10547 de 10572 linhas, 1660 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
 
 **Nada disto é validação clínica.** Marcas e apresentações escritas nas fichas levam «Infomed, data; não validado». Fichas validadas não são alteradas.
 
@@ -8,13 +8,13 @@ Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, 
 
 | | n.º |
 |---|---|
-| Fichas | 1106 |
+| Fichas | 1107 |
 | Com medicamento comercializado (mesma substância e via) | 950 |
-| Sem correspondência no Infomed | 156 |
-| Marcas preenchidas nesta execução | 1 |
-| Apresentações preenchidas nesta execução | 7 |
+| Sem correspondência no Infomed | 157 |
+| Marcas preenchidas nesta execução | 513 |
+| Apresentações preenchidas nesta execução | 526 |
 | Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 157 |
-| Substâncias comercializadas em Portugal sem ficha | 799 |
+| Substâncias comercializadas em Portugal sem ficha | 797 |
 | DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |
 
 ## Fichas validadas com marcas por rever
@@ -109,7 +109,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Ambroxol** (ambroxol): Drenoxol, Mucodrenol, Benflux, Benflux Forte, Bronxol, Broncoliber
 - **Dextrometorfano** (dextrometorfano): Toceliv, Diacol, Broncoliber tosse seca, Vicks Xarope Antitussico Mel, Benflux Tosse Seca, Calmarum tosse seca e irritativa
 - **Codeína** (codeina): Toseína
-- **Omeprazol** (omeprazol): Albosan, Proclor 40 mg cápsulas duras gastrorresistentes, Proton, Helant
+- **Omeprazol** (omeprazol): Albosan, Proton, Proclor 40 mg cápsulas duras gastrorresistentes, Helant
 - **Lansoprazol** (lansoprazol): Gastroliber, Ogasto, Monolitum
 - **Domperidona** (domperidona): Vomigastro, Cinet
 - **Macrogol** (macrogol): Casenlax
@@ -133,7 +133,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Levonorgestrel + etinilestradiol** (etinilestradiol-levonorgestrel): Seasonique, Trinordiol, Miranova
 - **Progesterona** (progesterona): Cyclogest
 - **Estradiol** (estradiol): Dermestril-Septem 25, Dermestril-Septem 50, Dermestril-Septem 75, Lenzetto, Dermestril 100, Dermestril 25, Dermestril 50, Zumenon, Lenzetto IP
-- **Diclofenac** (diclofenac): Fenil-V, Olfen Retard, Dagesil, Fenil-V Retard, Fenil-V Dispersivel
+- **Diclofenac** (diclofenac): Fenil-V Dispersivel, Fenil-V, Olfen Retard, Dagesil, Fenil-V Retard
 - **Naproxeno** (naproxeno): Actronadol, Reuxen, Ilgesin
 - **Etoricoxib** (etoricoxib): Exxiv, Turox
 - **Metotrexato** (metotrexato): Nordimet, Methofill, Ledertrexato, Metex, Metex PEN, Fauldexato
@@ -262,6 +262,7 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Miconazol (miconazol, 6.1.1) — há 1 linha(s) noutra via
 - Triamcinolona (triamcinolona, 6.1.1) — há 1 linha(s) noutra via
 - Ranitidina (ranitidina, 6.2.2.2)
+- Benzidamina + benzocaína (benzidamina-benzocaina, 6.1.1)
 - Metilergometrina (metilergometrina, 7.2.1)
 - Terazosina (terazosina, 7.4.2.1)
 - Tolterrodina (tolterrodina, 7.4.2.2)
@@ -510,7 +511,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **16.1** Citotóxicos: Bendamustina; Treossulfano
 - **16.1.1** Alquilantes: Carmustina; Clorambucilo; Ifosfamida; Melfalano; Oxaliplatina; Tiotepa
 - **16.1.2** Citotóxicos relacionados com alquilantes: Carboplatina; Dacarbazina; Temozolomida
-- **16.1.3** Antimetabolitos: Azacitidina; Citarabina; Cladribina; Decitabina; Fludarabina; Gemcitabina; Mercaptopurina; Nelarabina; Pemetrexedo; Pentostatina; Raltitrexedo; Trifluridina + Tipiracilo
+- **16.1.3** Antimetabolitos: Azacitidina; Citarabina; Cladribina; Decitabina; Gemcitabina; Mercaptopurina; Nelarabina; Pemetrexedo; Pentostatina; Raltitrexedo; Trifluridina + Tipiracilo
 - **16.1.4** Inibidores da topoisomerase I: Irinotecano; Topotecano
 - **16.1.6** Citotóxicos que se intercalam no ADN: Bleomicina; Doxorrubicina; Epirrubicina; Idarrubicina; Mitomicina; Mitoxantrona
 - **16.1.7** Citotóxicos que interferem com a tubulina: Cabazitaxel; Docetaxel; Paclitaxel; Vinblastina; Vincristina; Vinorrelbina
@@ -530,7 +531,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **19.3** Meios de contraste para ultrassonografia: Hexafluoreto de enxofre
 - **19.4** Meios de diagnóstico não radiológico: Gaxilose; Indocianina verde; Metirapona; Tuberculina
 - **19.5** Preparações radiofarmacêuticas (radiofármacos): Florbetabeno (18F); Fluodesoxiglucose (18 F); Fluorocolina (18F); Fluorodopa (18F); Germânio (68Ge) tetracloreto; Germânio (68Ge) tetracloreto + Gálio (68Ga) tricloreto
-- **19.5.3** Radiofármacos de gálio: Citrato de gálio (67Ga); Edotreotido; Gálio (68Ga) gozetotido; Gozetotido
+- **19.5.3** Radiofármacos de gálio: Citrato de gálio (67Ga); Edotreotido; Gozetotido
 - **19.5.4** Radiofármacos de índio: Pentetreotida de índio (111In)
 - **19.5.5** Radiofármacos de iodo: Iodeto (131I) de sódio; Ioflupano (123I); PSMA-1007 (F18)
 - **19.5.7** Radiofármacos de tálio: Cloreto taloso (201Tl)
