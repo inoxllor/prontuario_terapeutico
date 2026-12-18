@@ -1,0 +1,13 @@
+{
+ "descricao": "DCI da lista do PT cobertas por uma ficha com outro nome (associação confirmada pelo RG). Lida por scripts/cobertura.mjs. Não acrescentar por suposição.",
+ "dci": [
+  {
+   "grupo": 11,
+   "codigo": "11.3.2.4",
+   "dci": "Bicarbonato de sódio + cloreto",
+   "id": "sais-de-rehidratacao-oral",
+   "motivo": "Nome truncado na lista do PT; corresponde aos sais de reidratação oral (o único homónimo no Infomed é o laxante Macrogol + bicarbonato + cloretos, 6.3.2.1.4).",
+   "confirmado": "RG, 18-12-2026"
+  }
+ ]
+}

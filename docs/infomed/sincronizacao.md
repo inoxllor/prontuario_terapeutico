@@ -8,11 +8,11 @@ Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, 
 
 | | n.º |
 |---|---|
-| Fichas | 1158 |
+| Fichas | 1161 |
 | Com medicamento comercializado (mesma substância e via) | 954 |
-| Sem correspondência no Infomed | 204 |
-| Marcas preenchidas nesta execução | 5 |
-| Apresentações preenchidas nesta execução | 11 |
+| Sem correspondência no Infomed | 207 |
+| Marcas preenchidas nesta execução | 1 |
+| Apresentações preenchidas nesta execução | 7 |
 | Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 157 |
 | Substâncias comercializadas em Portugal sem ficha | 763 |
 | DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |
@@ -326,6 +326,8 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Acetato de cálcio + carbonato (acetato-de-calcio-carbonato, 11.3.2.1.1)
 - Acetato de cálcio + carbonato (acetato-de-calcio-carbonato-g11, 11.3.2.1.2)
 - Vitaminas do complexo b (vitaminas-do-complexo-b, 11.3.1.3)
+- Vitaminas do complexo b + ácido (vitaminas-do-complexo-b-acido, 11.3.1.3)
+- Vitaminas do complexo b + cálcio (vitaminas-do-complexo-b-calcio, 11.3.3)
 - Solução de Ringer lactato (lactato-de-ringer, 12.2.8)
 - Fosfato de potássio (injetável) (fosfato-de-potassio, 12.2.2) — há 1 linha(s) noutra via
 - Nitrofural (nitrofural, 13.1.2)
@@ -356,6 +358,7 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Netilmicina (netilmicina-oftalmica, 15.1.1)
 - Dexametasona + netilmicina (dexametasona-netilmicina, 15.1.1)
 - Ácido cromoglícico (acido-cromoglicico-g15, 15.2.3)
+- Prednisolona + neomicina (prednisolona-neomicina, 15.1.1)
 - Goserrelina (goserrelina, 16.2.1.3) — há 4 linha(s) noutra via
 - Estramustina (estramustina, 16.1.1)
 - Flutamida (flutamida, 16.2.2.2)

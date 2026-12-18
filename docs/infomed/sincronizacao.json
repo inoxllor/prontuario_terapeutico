@@ -6,11 +6,11 @@
    "comercializadas": 10547,
    "substancias": 1660
   },
-  "fichas": 1158,
+  "fichas": 1161,
   "comCorrespondencia": 954,
-  "semCorrespondencia": 204,
-  "aplicadasMarcas": 5,
-  "aplicadasApres": 11,
+  "semCorrespondencia": 207,
+  "aplicadasMarcas": 1,
+  "aplicadasApres": 7,
   "validadasComMarcasNovas": 157,
   "novasPossiveis": 7,
   "dciComercializadasSemFicha": 763,
@@ -11619,8 +11619,8 @@
    "marcas": "só genéricos (1 titular) [Infomed, 18-12-2026; não validado]",
    "apres": "Solução injetável 10 mg/ml [Infomed, 18-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "heparinoide",
@@ -11658,8 +11658,8 @@
    "marcas": "Prisma IP [Infomed, 18-12-2026; não validado]",
    "apres": "Cápsula 24 mg [Infomed, 18-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "polisulfato-sodico-de-pentosano",
@@ -12581,8 +12581,8 @@
    "marcas": "Benylin [Infomed, 18-12-2026; não validado]",
    "apres": "Xarope 2.8 mg/ml + 0.4 mg/ml [Infomed, 18-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "canfora-eucaliptol",
@@ -20314,6 +20314,32 @@
    "formas": []
   },
   {
+   "id": "vitaminas-do-complexo-b-acido",
+   "dci": "Vitaminas do complexo b + ácido",
+   "cod": "11.3.1.3",
+   "ficheiro": "g11.json",
+   "validada": null,
+   "salDiferente": false,
+   "linhasInfomed": 0,
+   "linhasVia": 0,
+   "dciInfomed": [],
+   "cftInfomed": [],
+   "formas": []
+  },
+  {
+   "id": "vitaminas-do-complexo-b-calcio",
+   "dci": "Vitaminas do complexo b + cálcio",
+   "cod": "11.3.3",
+   "ficheiro": "g11.json",
+   "validada": null,
+   "salDiferente": false,
+   "linhasInfomed": 0,
+   "linhasVia": 0,
+   "dciInfomed": [],
+   "cftInfomed": [],
+   "formas": []
+  },
+  {
    "id": "cloreto-de-potassio-iv",
    "dci": "Cloreto de potássio (injetável)",
    "cod": "12.2.4",
@@ -24942,6 +24968,19 @@
    "formas": []
   },
   {
+   "id": "prednisolona-neomicina",
+   "dci": "Prednisolona + neomicina",
+   "cod": "15.1.1",
+   "ficheiro": "g15.json",
+   "validada": null,
+   "salDiferente": false,
+   "linhasInfomed": 0,
+   "linhasVia": 0,
+   "dciInfomed": [],
+   "cftInfomed": [],
+   "formas": []
+  },
+  {
    "id": "tamoxifeno",
    "dci": "Tamoxifeno",
    "cod": "16.2.2.1",
@@ -26045,8 +26084,8 @@
    "marcas": "só genéricos (1 titular) [Infomed, 18-12-2026; não validado]",
    "apres": "Solução injetável 10 mg/ml [Infomed, 18-12-2026; não validado]",
    "formasExcluidas": [],
-   "aplicarMarcas": true,
-   "aplicarApres": true
+   "aplicarMarcas": false,
+   "aplicarApres": false
   },
   {
    "id": "flumazenilo",

@@ -3,12 +3,12 @@
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 193,
-  "cobertas": 1071,
+  "excluidas": 197,
+  "cobertas": 1075,
   "outroGrupo": 22,
-  "semFicha": 22,
-  "aConfirmarInfomed": 16,
-  "relevantes": 1115
+  "semFicha": 14,
+  "aConfirmarInfomed": 11,
+  "relevantes": 1111
  },
  "grupos": {
   "1": {
@@ -43,11 +43,11 @@
   },
   "3": {
    "total": 141,
-   "excluidas": 16,
+   "excluidas": 17,
    "cobertas": 124,
    "outroGrupo": 0,
-   "semFicha": 1,
-   "aConfirmarInfomed": 1,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 58,
     "redigida": 0,
@@ -164,15 +164,15 @@
   "11": {
    "total": 40,
    "excluidas": 11,
-   "cobertas": 25,
+   "cobertas": 28,
    "outroGrupo": 1,
-   "semFicha": 3,
-   "aConfirmarInfomed": 2,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 2,
+    "validada": 3,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 22,
+    "rascunho": 24,
     "rascunho-componentes": 1
    }
   },
@@ -193,11 +193,11 @@
   },
   "13": {
    "total": 125,
-   "excluidas": 32,
+   "excluidas": 34,
    "cobertas": 85,
    "outroGrupo": 2,
-   "semFicha": 6,
-   "aConfirmarInfomed": 5,
+   "semFicha": 4,
+   "aConfirmarInfomed": 4,
    "estados": {
     "validada": 16,
     "redigida": 0,
@@ -223,16 +223,16 @@
   },
   "15": {
    "total": 79,
-   "excluidas": 9,
-   "cobertas": 65,
+   "excluidas": 10,
+   "cobertas": 66,
    "outroGrupo": 3,
-   "semFicha": 2,
-   "aConfirmarInfomed": 1,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 14,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 49,
+    "rascunho": 50,
     "rascunho-componentes": 2
    }
   },
@@ -5400,9 +5400,8 @@
    "grupo": 3,
    "codigo": "3.7",
    "dci": "Multivitaminas + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "Nome truncado; no Infomed só Multivitaminas + Ácido fólico injetável (Cernevit, Soluvit N; CFT 11.3.1.3), que não corresponde ao subgrupo 3.7. Excluída por decisão do RG de 18-12-2026."
   },
   {
    "grupo": 3,
@@ -11092,9 +11091,15 @@
    "grupo": 11,
    "codigo": "11.3.1.3",
    "dci": "Vitaminas do complexo b + ácido",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vitaminas-do-complexo-b-acido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 11,
@@ -11287,9 +11292,12 @@
    "grupo": 11,
    "codigo": "11.3.2.4",
    "dci": "Bicarbonato de sódio + cloreto",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "sais-de-rehidratacao-oral",
+   "estado": "validada",
+   "porConfirmar": [
+    "marcas"
+   ]
   },
   {
    "grupo": 11,
@@ -11316,9 +11324,15 @@
    "grupo": 11,
    "codigo": "11.3.3",
    "dci": "Vitaminas do complexo b + cálcio",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vitaminas-do-complexo-b-calcio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 12,
@@ -11851,9 +11865,8 @@
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Ácido salicílico + salicilato",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "Nome truncado; no Infomed só Ácido salicílico + Salicilato de metilo + Capsaícina + Mentol (Bálsamo Analgésico Sanitas, 9.1.10, já com ficha), que não é queratolítico. Excluída por decisão do RG de 18-12-2026."
   },
   {
    "grupo": 13,
@@ -12580,9 +12593,8 @@
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Retinol + colecalciferol",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "No Infomed só dentro de Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol (Dagravit 8, oral; ficha no 11.3.1.3). Excluída por decisão do RG de 18-12-2026."
   },
   {
    "grupo": 13,
@@ -13240,9 +13252,8 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Neomicina + polimixina b",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "No Infomed só com fluocinolona em gotas auriculares (Oto-Synalar N, 14.2); sem forma oftálmica. Excluída por decisão do RG de 18-12-2026."
   },
   {
    "grupo": 15,
@@ -13301,9 +13312,15 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Prednisolona + neomicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "prednisolona-neomicina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 15,

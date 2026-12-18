@@ -1648,5 +1648,27 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Allergocrom 20 mg/ml colírio, solução (Infomed, MED ID 710625), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Cromoglicato de sódio."
+},
+{
+  "id": "prednisolona-neomicina",
+  "dci": "Prednisolona + neomicina",
+  "grupo": 15,
+  "cod": "15.1.1",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
+  "tags": "rascunho-infomed",
+  "fonte": "RCM português de Meocil 5 mg/g + 5 mg/g + 100 mg/g pomada oftálmica (Infomed, MED ID 5451), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Prednisolona + Neomicina + Sulfacetamida (correspondência aceite pelo RG a 18-12-2026)."
 }
 ]
