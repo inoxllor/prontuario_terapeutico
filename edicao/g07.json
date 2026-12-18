@@ -1227,5 +1227,27 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Caverject 0.01 mg/1 ml pó e solvente para solução injetável (Infomed, MED ID 1509), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+},
+{
+  "id": "estriol-lactobacillus",
+  "dci": "Estriol + lactobacillus",
+  "grupo": 7,
+  "cod": "7.1.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
+  "tags": "rascunho-infomed",
+  "fonte": "RCM português de Gynoflor 0.03 mg + 50 mg comprimido vaginal (Infomed, MED ID 31131), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Estriol + Lactobacillus acidophilus."
 }
 ]

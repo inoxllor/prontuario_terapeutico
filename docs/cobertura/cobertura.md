@@ -3,8 +3,8 @@
 Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.
 
 - DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 193; **relevantes: 1115**.
-- Com ficha no grupo: **1018 (91,3 %)**; com ficha só noutro grupo: 20; sem ficha: 77 (57 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1018; validadas: 376 (33,7 % das relevantes).
+- Com ficha no grupo: **1071 (96,1 %)**; com ficha só noutro grupo: 22; sem ficha: 22 (16 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1071; validadas: 376 (33,7 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -12,201 +12,119 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 | Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 124 | 15 | 103 | 94,5 % | 44 | 19 | 3 | 37 | 0 | 3 | 3 | 1 |
-| 2 | 199 | 19 | 177 | 98,3 % | 70 | 5 | 0 | 97 | 5 | 1 | 2 | 2 |
-| 3 | 141 | 16 | 119 | 95,2 % | 58 | 0 | 0 | 50 | 11 | 0 | 6 | 6 |
-| 4 | 62 | 8 | 48 | 88,9 % | 20 | 3 | 0 | 23 | 2 | 0 | 6 | 5 |
-| 5 | 51 | 10 | 36 | 87,8 % | 21 | 1 | 0 | 10 | 4 | 0 | 5 | 4 |
-| 6 | 127 | 34 | 83 | 89,2 % | 24 | 1 | 0 | 55 | 3 | 2 | 8 | 7 |
-| 7 | 50 | 7 | 41 | 95,3 % | 15 | 0 | 0 | 25 | 1 | 1 | 1 | 1 |
-| 8 | 95 | 6 | 86 | 96,6 % | 29 | 2 | 0 | 52 | 3 | 0 | 3 | 2 |
-| 9 | 80 | 15 | 52 | 80,0 % | 26 | 2 | 0 | 22 | 2 | 1 | 12 | 6 |
+| 1 | 124 | 15 | 104 | 95,4 % | 44 | 19 | 3 | 38 | 0 | 3 | 2 | 1 |
+| 2 | 199 | 19 | 179 | 99,4 % | 70 | 5 | 0 | 99 | 5 | 1 | 0 | 0 |
+| 3 | 141 | 16 | 124 | 99,2 % | 58 | 0 | 0 | 55 | 11 | 0 | 1 | 1 |
+| 4 | 62 | 8 | 54 | 100,0 % | 20 | 3 | 0 | 29 | 2 | 0 | 0 | 0 |
+| 5 | 51 | 10 | 40 | 97,6 % | 21 | 1 | 0 | 14 | 4 | 1 | 0 | 0 |
+| 6 | 127 | 34 | 91 | 97,8 % | 24 | 1 | 0 | 63 | 3 | 2 | 0 | 0 |
+| 7 | 50 | 7 | 42 | 97,7 % | 15 | 0 | 0 | 26 | 1 | 1 | 0 | 0 |
+| 8 | 95 | 6 | 88 | 98,9 % | 29 | 2 | 0 | 54 | 3 | 0 | 1 | 0 |
+| 9 | 80 | 15 | 63 | 96,9 % | 26 | 2 | 0 | 33 | 2 | 1 | 1 | 1 |
 | 10 | 25 | 2 | 22 | 95,7 % | 9 | 1 | 0 | 12 | 0 | 1 | 0 | 0 |
-| 11 | 40 | 11 | 24 | 82,8 % | 2 | 0 | 0 | 21 | 1 | 1 | 4 | 3 |
+| 11 | 40 | 11 | 25 | 86,2 % | 2 | 0 | 0 | 22 | 1 | 1 | 3 | 2 |
 | 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 0 | 4 | 1 | 1 | 0 | 0 |
-| 13 | 125 | 32 | 82 | 88,2 % | 16 | 0 | 0 | 61 | 5 | 2 | 9 | 7 |
-| 14 | 24 | 2 | 14 | 63,6 % | 3 | 0 | 0 | 11 | 0 | 2 | 6 | 4 |
-| 15 | 79 | 9 | 64 | 91,4 % | 14 | 0 | 0 | 48 | 2 | 3 | 3 | 1 |
-| 16 | 52 | 5 | 43 | 91,5 % | 12 | 0 | 0 | 31 | 0 | 2 | 2 | 1 |
-| 18 | 21 | 2 | 12 | 63,2 % | 7 | 0 | 0 | 5 | 0 | 0 | 7 | 7 |
+| 13 | 125 | 32 | 85 | 91,4 % | 16 | 0 | 0 | 64 | 5 | 2 | 6 | 5 |
+| 14 | 24 | 2 | 18 | 81,8 % | 3 | 0 | 0 | 15 | 0 | 3 | 1 | 1 |
+| 15 | 79 | 9 | 65 | 92,9 % | 14 | 0 | 0 | 49 | 2 | 3 | 2 | 1 |
+| 16 | 52 | 5 | 44 | 93,6 % | 12 | 0 | 0 | 32 | 0 | 2 | 1 | 0 |
+| 18 | 21 | 2 | 15 | 78,9 % | 7 | 0 | 0 | 8 | 0 | 0 | 4 | 4 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 193 | 1018 | 91,3 % | | | | | | 20 | 77 | 57 |
+| **Total** | 1308 | 193 | 1071 | 96,1 % | | | | | | 22 | 22 | 16 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
 | Campo | Fichas | Quem resolve |
 |---|---|---|
-| Marcas por confirmar | 120 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
-| Apresentações por confirmar | 110 | sincronização semanal com o Infomed |
-| Marcas/apresentações do Infomed por rever | 519 | RG (relatório `docs/infomed/sincronizacao.md`) |
-| Texto clínico em falta | 658 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
+| Marcas por confirmar | 169 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
+| Apresentações por confirmar | 159 | sincronização semanal com o Infomed |
+| Marcas/apresentações do Infomed por rever | 523 | RG (relatório `docs/infomed/sincronizacao.md`) |
+| Texto clínico em falta | 711 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
 | Tradução automática por rever | 3 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 3 | Claude/RG |
-| Sem validação clínica | 642 | RG |
+| Sem validação clínica | 695 | RG |
 
 ## DCI sem ficha, por motivo
 
 | Motivo | N.º |
 |---|---|
-| nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador | 21 |
-| existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 14 |
-| nome parecido na CIMA: confirmar se é a mesma substância | 1 |
-| medicamento na EMA mas não aproveitável automaticamente (outra forma, indicação ou retirado) | 1 |
-| associação: falta ficha de algum componente com a mesma via | 18 |
-| associação: nenhum componente tem ficha | 18 |
-| associação: componentes com ficha mas de outra via | 4 |
+| nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador | 5 |
+| existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 3 |
+| associação: falta ficha de algum componente com a mesma via | 8 |
+| associação: nenhum componente tem ficha | 3 |
+| associação: componentes com ficha mas de outra via | 3 |
 
-<details><summary>Grupo 1 — 3 sem ficha</summary>
+<details><summary>Grupo 1 — 2 sem ficha</summary>
 
-- 1.1.1.4 Piperacilina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 - 1.1.7 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 - 1.1.11 Bacitracina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 
 </details>
 
-<details><summary>Grupo 2 — 2 sem ficha</summary>
+<details><summary>Grupo 3 — 1 sem ficha</summary>
 
-- 2.9.1 Clorodiazepóxido — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 2.10 Paracetamol + bromofeniramina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-
-</details>
-
-<details><summary>Grupo 3 — 6 sem ficha</summary>
-
-- 3.4.2.2 Amlodipina + olmesartan — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 3.4.3 Amlodipina + olmesartan — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 3.6 Escina + salicilato de dietilamina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 3.6 Hesperidina + ruscus — associação: nenhum componente tem ficha **(Infomed)**
-- 3.7 Ésteres etílicos 90 do ácido — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 - 3.7 Multivitaminas + ácido — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 
 </details>
 
-<details><summary>Grupo 4 — 6 sem ficha</summary>
+<details><summary>Grupo 8 — 1 sem ficha</summary>
 
-- 4.1.1 Ácido fólico + complexo — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 4.1.1 Complexo hidróxido — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 4.1.2 Levofolinato de cálcio — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 4.3.1.3 "heparinóide" — nome parecido na CIMA: confirmar se é a mesma substância
-- 4.3.1.3 Mesoglicano sódico — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 4.3.1.3 Polisulfato sódico de pentosano — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-
-</details>
-
-<details><summary>Grupo 5 — 5 sem ficha</summary>
-
-- 5.1.5 Ácido cromoglícico — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 5.2.1 Difenidramina + levomentol — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 5.2.3 Cânfora + eucaliptol — associação: nenhum componente tem ficha **(Infomed)**
-- 5.2.3 Cânfora + eucaliptol + mentol — associação: nenhum componente tem ficha **(Infomed)**
-- 5.2.3 Óleo essencial de eucalipto + cânfora + mentol + óleo — associação: nenhum componente tem ficha **(Infomed)**
-
-</details>
-
-<details><summary>Grupo 6 — 8 sem ficha</summary>
-
-- 6.1.1 Cloreto de cetilpiridínio — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 6.1.1 Cloreto de zinco — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 6.1.1 Tirotricina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 6.2.1 Carbonato de di-hidróxido — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 6.3.2.1.2 Beladona + fenolftaleína e — associação: nenhum componente tem ficha **(Infomed)**
-- 6.3.2.1.4 Fosfato dissódico + fosfato — associação: nenhum componente tem ficha **(Infomed)**
-- 6.4 Clorodiazepóxido + brometo — associação: nenhum componente tem ficha **(Infomed)**
-- 6.9.1 Glucoronamida + ácido — associação: nenhum componente tem ficha **(Infomed)**
-
-</details>
-
-<details><summary>Grupo 7 — 1 sem ficha</summary>
-
-- 7.1.3 Estriol + lactobacillus — associação: nenhum componente tem ficha **(Infomed)**
-
-</details>
-
-<details><summary>Grupo 8 — 3 sem ficha</summary>
-
-- 8.4.1.2 Insulina humana + insulina — associação: nenhum componente tem ficha **(Infomed)**
-- 8.5.1.2 Etinilestradiol + etonogestrel — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 - 8.5.1.3 Nomegestrol — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 
 </details>
 
-<details><summary>Grupo 9 — 12 sem ficha</summary>
+<details><summary>Grupo 9 — 1 sem ficha</summary>
 
-- 9.1.1 Etofenamato — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 9.1.10 Ácido salicílico + mentol + nicotinato de benzilo — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 9.1.10 Ácido salicílico + salicilato de metilo + capsaícina + mentol — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 9.1.10 Capsaícina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 9.1.10 Etofenamato — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 9.1.10 Picetoprofeno — medicamento na EMA mas não aproveitável automaticamente (outra forma, indicação ou retirado)
-- 9.1.10 Salicilato de dietilamina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 - 9.1.10 Salicilato de dietilamina + mirtecaína — associação: nenhum componente tem ficha **(Infomed)**
-- 9.1.10 Salicilato de metilo — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 9.1.10 Salicilato de metilo + mentol — associação: nenhum componente tem ficha **(Infomed)**
-- 9.1.10 Symphytum officinale — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 9.6.3 Carbonato de cólcio + colecalciferol — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 
 </details>
 
-<details><summary>Grupo 11 — 4 sem ficha</summary>
+<details><summary>Grupo 11 — 3 sem ficha</summary>
 
-- 11.3.1.3 Vitaminas do complexo b — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 - 11.3.1.3 Vitaminas do complexo b + ácido — associação: nenhum componente tem ficha **(Infomed)**
 - 11.3.2.4 Bicarbonato de sódio + cloreto — associação: componentes com ficha mas de outra via
 - 11.3.3 Vitaminas do complexo b + cálcio — associação: nenhum componente tem ficha **(Infomed)**
 
 </details>
 
-<details><summary>Grupo 13 — 9 sem ficha</summary>
+<details><summary>Grupo 13 — 6 sem ficha</summary>
 
-- 13.1.1 Álcool isopropílico + álcool — associação: nenhum componente tem ficha **(Infomed)**
 - 13.1.2 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 - 13.2.1 Ácido salicílico + salicilato — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 13.3.2 Acitretina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 - 13.5 Acetonido de fluocinolona — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 13.5 Difluocortolona — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 - 13.6 Acetonido de fluocinolona + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 - 13.7 Retinol + colecalciferol — associação: componentes com ficha mas de outra via
 - 13.8.6 Cistina + piridoxina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 
 </details>
 
-<details><summary>Grupo 14 — 6 sem ficha</summary>
+<details><summary>Grupo 14 — 1 sem ficha</summary>
 
-- 14.1.1 Cânfora + mentol — associação: nenhum componente tem ficha **(Infomed)**
-- 14.1.1 Dimetindeno + fenilefrina — associação: componentes com ficha mas de outra via
-- 14.1.1 Óleo essencial de tomilho + tintura de benjoim + tintura — associação: nenhum componente tem ficha **(Infomed)**
-- 14.1.4 Ácido cromoglícico — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 - 14.2 Acetonido de fluocinolona + neomicina + polimixina b — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 14.2 Clorobutanol + para- — associação: nenhum componente tem ficha **(Infomed)**
 
 </details>
 
-<details><summary>Grupo 15 — 3 sem ficha</summary>
+<details><summary>Grupo 15 — 2 sem ficha</summary>
 
 - 15.1.1 Neomicina + polimixina b — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 - 15.1.1 Prednisolona + neomicina — associação: componentes com ficha mas de outra via
-- 15.2.3 Ácido cromoglícico — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 
 </details>
 
-<details><summary>Grupo 16 — 2 sem ficha</summary>
+<details><summary>Grupo 16 — 1 sem ficha</summary>
 
 - 16.3 Peginterferão alfa-2a — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-- 16.3 Levofolinato de cálcio — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 
 </details>
 
-<details><summary>Grupo 18 — 7 sem ficha</summary>
+<details><summary>Grupo 18 — 4 sem ficha</summary>
 
 - 18.1 Vacina adsorvida pneumocócica — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 18.1 Vacina contra a difteria, — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 18.1 Vacina contra o haemophilus — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 - 18.1 Vacina contra o meningococo — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 - 18.1 Vacina contra o papilomavírus — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 - 18.1 Vacina viva contra o rotavírus — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-- 18.3 Imunoglobulina humana contra — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
 
 </details>
 
@@ -485,7 +403,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-## Com ficha só noutro grupo (20)
+## Com ficha só noutro grupo (22)
 
 Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de um fármaco sistémico): não conta como coberta.
 
@@ -495,6 +413,7 @@ Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de 
 - 1.1.11 Ácido fusídico → `acido-fusidico-topico`
 - 1.2 Cetoconazol → `cetoconazol-cushing`
 - 2.9.3 Hipericão → `hipericao`
+- 5.1.5 Ácido cromoglícico → `acido-cromoglicico-g15`
 - 6.1.1 Cloro-hexidina → `clorohexidina`
 - 6.1.1 Iodopovidona → `iodopovidona-g7`
 - 7.1.2 Tioconazol → `tioconazol-g13`
@@ -504,6 +423,7 @@ Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de 
 - 12.2.3 Cloreto de magnésio → `cloreto-de-magnesio`
 - 13.4.2.2 Ciproterona + etinilestradiol → `ciproterona-etinilestradiol`
 - 13.8.2 Clemastina → `clemastina`
+- 14.1.4 Ácido cromoglícico → `acido-cromoglicico-g15`
 - 14.1.4 Cetotifeno → `cetotifeno`
 - 14.2 Dexametasona + neomicina → `dexametasona-neomicina`
 - 15.2.2 Indometacina → `indometacina`

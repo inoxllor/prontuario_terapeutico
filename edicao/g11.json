@@ -735,5 +735,27 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Dioralyte (Sabor Groselha) Associação pó para solução oral (Infomed, MED ID 2676), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+},
+{
+  "id": "vitaminas-do-complexo-b",
+  "dci": "Vitaminas do complexo b",
+  "grupo": 11,
+  "cod": "11.3.1.3",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
+  "tags": "rascunho-infomed",
+  "fonte": "RCM português de Becozyme Forte Associação comprimido revestido (Infomed, MED ID 848), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Vitaminas do complexo B + Biotina; Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
 }
 ]
