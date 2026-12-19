@@ -98,7 +98,8 @@ def secoes_do_rcm(pdf: Path) -> dict:
     # Só o Anexo I (RCM); o resto do PDF é rotulagem e folheto informativo.
     fim = re.search(r"\n\s*ANEXO II\b", txt)
     txt = txt[: fim.start()] if fim else txt
-    marcas = list(re.finditer(r"^\s*(4\.[1-9])\.?\s+\S", txt, re.M))
+    # Só títulos reais: «4.2 e 5.1.» no início de uma linha é uma remissão, não o início da secção 4.2.
+    marcas = list(re.finditer(r"^\s*(4\.[1-9])\.?\s+(?=Indica|Posologia|Contra-?indica|Advert|Intera|Fertilidade|Gravidez|Efeitos|Sobredos)", txt, re.M))
     fim5 = re.search(r"^\s*5\.\s+PROPRIEDADES FARMACOL", txt, re.M)
     out = {}
     for i, m in enumerate(marcas):

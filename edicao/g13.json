@@ -2086,5 +2086,29 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Travocort 1 mg/g + 10 mg/g creme (Infomed, MED ID 8658), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Difluocortolona + Isoconazol. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+},
+{
+  "id": "acetonido-de-fluocinolona",
+  "dci": "Acetonido de fluocinolona",
+  "grupo": 13,
+  "cod": "13.5",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal (no Infomed: Synalar creme 0,25 mg/g (Infomed: Medinfar); FT de referência: SYNALAR 0,25 MG/G CREMA).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "vias": "tópica",
+  "tags": "rascunho-cima",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/37290/FT_37290.html",
+  "fonte": "Ficha técnica SYNALAR 0,25 MG/G CREMA (AEMPS/CIMA, Espanha, nreg 37290), de 05-12-2024, consultada em 19-12-2026. O Infomed só tem folheto (sem RCM). Rascunho: texto clínico por redigir. Confirmar no RCM português. Não validado."
 }
 ]

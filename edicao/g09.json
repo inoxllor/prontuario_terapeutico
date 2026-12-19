@@ -1677,5 +1677,29 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Calcitab D 1500 mg + 400 U.I. comprimido orodispersível (Infomed, MED ID 43380), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Carbonato de cálcio + Colecalciferol."
+},
+{
+  "id": "salicilato-de-dietilamina-mirtecaina",
+  "dci": "Salicilato de dietilamina + mirtecaína",
+  "grupo": 9,
+  "cod": "9.1.10",
+  "marcas": "A confirmar no Infomed.",
+  "apres": "A confirmar apresentações em Portugal (no Infomed: Algesal creme 100 mg/g + 10 mg/g (Infomed: CS Portugal); FT de referência: ALGESAL ACTIVADO 10 MG/G + 100 MG/G POMADA).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "vias": "tópica",
+  "tags": "rascunho-cima",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/49339/FT_49339.html",
+  "fonte": "Ficha técnica ALGESAL ACTIVADO 10 MG/G + 100 MG/G POMADA (AEMPS/CIMA, Espanha, nreg 49339), de 28-07-2022, consultada em 19-12-2026. O Infomed só tem folheto (sem RCM). Atenção: em Portugal o Algesal é CREME e a FT espanhola é de POMADA com as mesmas concentrações (10 mg/g de mirtecaína + 100 mg/g de salicilato de dietilamina); forma diferente, confirmar no RCM português antes de validar (o Infomed só tem folheto). Rascunho: texto clínico por redigir. Confirmar no RCM português. Não validado."
 }
 ]
