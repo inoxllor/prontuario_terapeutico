@@ -3,12 +3,12 @@
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 197,
-  "cobertas": 1081,
-  "outroGrupo": 22,
-  "semFicha": 8,
-  "aConfirmarInfomed": 6,
-  "relevantes": 1111
+  "excluidas": 196,
+  "cobertas": 1083,
+  "outroGrupo": 23,
+  "semFicha": 6,
+  "aConfirmarInfomed": 5,
+  "relevantes": 1112
  },
  "grupos": {
   "1": {
@@ -88,9 +88,9 @@
   },
   "6": {
    "total": 127,
-   "excluidas": 34,
+   "excluidas": 33,
    "cobertas": 91,
-   "outroGrupo": 2,
+   "outroGrupo": 3,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
@@ -119,15 +119,15 @@
   "8": {
    "total": 95,
    "excluidas": 6,
-   "cobertas": 88,
+   "cobertas": 89,
    "outroGrupo": 0,
-   "semFicha": 1,
+   "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
     "validada": 29,
     "redigida": 2,
     "traducao-automatica": 0,
-    "rascunho": 54,
+    "rascunho": 55,
     "rascunho-componentes": 3
    }
   },
@@ -254,12 +254,12 @@
   "18": {
    "total": 21,
    "excluidas": 2,
-   "cobertas": 18,
+   "cobertas": 19,
    "outroGrupo": 0,
-   "semFicha": 1,
-   "aConfirmarInfomed": 1,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 7,
+    "validada": 8,
     "redigida": 0,
     "traducao-automatica": 0,
     "rascunho": 11,
@@ -7413,9 +7413,8 @@
    "grupo": 6,
    "codigo": "6.3.2.1.2",
    "dci": "Sene",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "noutro-grupo",
+   "id": "sene-folha"
   },
   {
    "grupo": 6,
@@ -9557,9 +9556,14 @@
    "grupo": 8,
    "codigo": "8.5.1.3",
    "dci": "Nomegestrol",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "estradiol-nomegestrol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 8,
@@ -14627,9 +14631,10 @@
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina adsorvida pneumocócica",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vacina-pneumococica",
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 18,
