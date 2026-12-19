@@ -29,7 +29,7 @@ concurrency:
 jobs:
   traduzir:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -47,7 +47,7 @@ jobs:
           GRUPO: ${{ github.event.inputs.grupo }}
           LIMITE: ${{ github.event.inputs.limite || '40' }}
         run: |
-          ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz docs/revisoes/infomed/*.json.gz 2>/dev/null) --limite $LIMITE --relatorio /tmp/traducao.json"
+          ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz docs/revisoes/infomed/*.json.gz 2>/dev/null) --limite $LIMITE --tempo-max 3600 --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
           python3 -u scripts/traduzir_rascunhos_gemini.py $ARGS
       - name: Validar

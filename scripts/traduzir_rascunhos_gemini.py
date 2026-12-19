@@ -103,6 +103,9 @@ def main() -> None:
     ap.add_argument("--secoes", required=True, nargs="+", help="ficheiro(s) .json.gz com o texto das FT")
     ap.add_argument("--grupo", type=int, action="append")
     ap.add_argument("--limite", type=int, default=20)
+    ap.add_argument("--tempo-max", type=float, default=0,
+                    help="segundos; parar com o trabalho feito antes deste tempo (o Gemini pode levar minutos por ficha "
+                         "e um job cancelado por tempo perde tudo)")
     ap.add_argument("--intervalo", type=float, default=7.0, help="segundos entre pedidos (quota grátis)")
     ap.add_argument("--relatorio", default="")
     a = ap.parse_args()
@@ -117,16 +120,23 @@ def main() -> None:
         with gzip.open(RAIZ / caminho, "rt", encoding="utf-8") as fh:
             secoes.update(json.load(fh))
     hoje = date.today().strftime("%d-%m-%Y")
+    inicio = time.monotonic()
+
+    def esgotado() -> bool:
+        if a.tempo_max and time.monotonic() - inicio > a.tempo_max:
+            print(f"tempo esgotado ({a.tempo_max:.0f} s): paro aqui e guardo o que está feito", flush=True)
+            return True
+        return False
     feitos, falhas = [], []
     for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
-        if len(feitos) >= a.limite:
+        if len(feitos) >= a.limite or esgotado():
             break
         txt = p.read_text(encoding="utf-8")
         m = re.search(r"\{\n( *)\"", txt)
         k = len(m.group(1)) if m else 0
         mudou = False
         for f in json.loads(txt):
-            if len(feitos) >= a.limite:
+            if len(feitos) >= a.limite or esgotado():
                 break
             if not e_rascunho(f) or (a.grupo and f["grupo"] not in a.grupo) or f["id"] not in secoes:
                 continue
