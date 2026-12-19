@@ -24,8 +24,12 @@ describe("posologia em tabela", () => {
     const e = escaloes("ClCr 10–30: máximo 500 mg 12/12 h; <10: máximo 500 mg 24/24 h.").map((x) => dividirRotulo(x.texto));
     expect(e).toEqual([{ rotulo: "ClCr 10–30", texto: "máximo 500 mg 12/12 h" }, { rotulo: "<10", texto: "máximo 500 mg 24/24 h." }]);
   });
+  it("rótulo seguido de lista em linhas separadas (texto do tradutor Gemini) reconstrói o original", () => {
+    const t = "Adolescentes, adultos e idosos:\n- Preparação a: 15–65 mg 1–3×/dia\n- Preparação b: 14–18 mg 3×/dia";
+    expect(linhasPosologia(t).map(junta).join("\n")).toBe(t);
+  });
   it("em todas as fichas de edicao/ a tabela reconstrói o texto original", () => {
-    const limpa = (s: string) => s.split("\n").map((x) => x.trim()).filter(Boolean).join("\n").replace(/:\s+/g, ": ");
+    const limpa = (s: string) => s.split("\n").map((x) => x.trim()).filter(Boolean).join("\n").replace(/:[ \t]+/g, ": ");  // não junta linhas: «Rótulo:\n- item» fica em linhas separadas
     let n = 0;
     for (const f of readdirSync("edicao").filter((x) => /^g\d+\.json$/.test(x)))
       for (const d of JSON.parse(readFileSync(`edicao/${f}`, "utf8")) as Record<string, string>[])
