@@ -2,9 +2,9 @@
 
 Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.
 
-- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 197; **relevantes: 1111**.
-- Com ficha no grupo: **1081 (97,3 %)**; com ficha só noutro grupo: 22; sem ficha: 8 (6 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1081; validadas: 377 (33,9 % das relevantes).
+- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 196; **relevantes: 1112**.
+- Com ficha no grupo: **1083 (97,4 %)**; com ficha só noutro grupo: 23; sem ficha: 6 (5 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1083; validadas: 378 (34,0 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -17,9 +17,9 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 | 3 | 141 | 17 | 124 | 100,0 % | 58 | 0 | 0 | 55 | 11 | 0 | 0 | 0 |
 | 4 | 62 | 8 | 54 | 100,0 % | 20 | 3 | 0 | 29 | 2 | 0 | 0 | 0 |
 | 5 | 51 | 10 | 40 | 97,6 % | 21 | 1 | 0 | 14 | 4 | 1 | 0 | 0 |
-| 6 | 127 | 34 | 91 | 97,8 % | 24 | 1 | 0 | 63 | 3 | 2 | 0 | 0 |
+| 6 | 127 | 33 | 91 | 96,8 % | 24 | 1 | 0 | 63 | 3 | 3 | 0 | 0 |
 | 7 | 50 | 7 | 42 | 97,7 % | 15 | 0 | 0 | 26 | 1 | 1 | 0 | 0 |
-| 8 | 95 | 6 | 88 | 98,9 % | 29 | 2 | 0 | 54 | 3 | 0 | 1 | 0 |
+| 8 | 95 | 6 | 89 | 100,0 % | 29 | 2 | 0 | 55 | 3 | 0 | 0 | 0 |
 | 9 | 80 | 15 | 64 | 98,5 % | 26 | 2 | 0 | 34 | 2 | 1 | 0 | 0 |
 | 10 | 25 | 2 | 22 | 95,7 % | 9 | 1 | 0 | 12 | 0 | 1 | 0 | 0 |
 | 11 | 40 | 11 | 28 | 96,6 % | 3 | 0 | 0 | 24 | 1 | 1 | 0 | 0 |
@@ -28,10 +28,10 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 | 14 | 24 | 2 | 18 | 81,8 % | 3 | 0 | 0 | 15 | 0 | 3 | 1 | 1 |
 | 15 | 79 | 10 | 66 | 95,7 % | 14 | 0 | 0 | 50 | 2 | 3 | 0 | 0 |
 | 16 | 52 | 5 | 45 | 95,7 % | 12 | 0 | 0 | 33 | 0 | 2 | 0 | 0 |
-| 18 | 21 | 2 | 18 | 94,7 % | 7 | 0 | 0 | 11 | 0 | 0 | 1 | 1 |
+| 18 | 21 | 2 | 19 | 100,0 % | 8 | 0 | 0 | 11 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 197 | 1081 | 97,3 % | | | | | | 22 | 8 | 6 |
+| **Total** | 1308 | 196 | 1083 | 97,4 % | | | | | | 23 | 6 | 5 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
@@ -39,31 +39,24 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 |---|---|---|
 | Marcas por confirmar | 179 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
 | Apresentações por confirmar | 168 | sincronização semanal com o Infomed |
-| Marcas/apresentações do Infomed por rever | 523 | RG (relatório `docs/infomed/sincronizacao.md`) |
-| Texto clínico em falta | 720 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
+| Marcas/apresentações do Infomed por rever | 524 | RG (relatório `docs/infomed/sincronizacao.md`) |
+| Texto clínico em falta | 721 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
 | Tradução automática por rever | 3 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 3 | Claude/RG |
-| Sem validação clínica | 704 | RG |
+| Sem validação clínica | 705 | RG |
 
 ## DCI sem ficha, por motivo
 
 | Motivo | N.º |
 |---|---|
-| nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador | 1 |
-| existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 2 |
+| existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 1 |
 | associação: falta ficha de algum componente com a mesma via | 5 |
 
 <details><summary>Grupo 1 — 2 sem ficha</summary>
 
 - 1.1.7 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 - 1.1.11 Bacitracina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
-
-</details>
-
-<details><summary>Grupo 8 — 1 sem ficha</summary>
-
-- 8.5.1.3 Nomegestrol — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 
 </details>
 
@@ -81,13 +74,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 18 — 1 sem ficha</summary>
-
-- 18.1 Vacina adsorvida pneumocócica — nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador **(Infomed)**
-
-</details>
-
-## Excluídas da contagem (197)
+## Excluídas da contagem (196)
 
 <details><summary>Grupo 1 — 15 excluídas</summary>
 
@@ -183,7 +170,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 6 — 34 excluídas</summary>
+<details><summary>Grupo 6 — 33 excluídas</summary>
 
 - 6.1.1 Benzocaína + cloreto de cetilpiridínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Benzocaína + cloreto de dequalínio — sem medicamento comercializado em Portugal (Infomed)
@@ -206,7 +193,6 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 - 6.3.2.1.2 Docusato de sódio + sorbitol — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Gelatina + glicerol — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Maçã reineta + manitol + sene — sem medicamento comercializado em Portugal (Infomed)
-- 6.3.2.1.2 Sene — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.3 Bassorina + amieiro negro — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.3 Ispagula (tegumento) + ispagula (semente) — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.2.1 Óleo essencial de hortelã — sem medicamento comercializado em Portugal (Infomed)
@@ -366,7 +352,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-## Com ficha só noutro grupo (22)
+## Com ficha só noutro grupo (23)
 
 Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de um fármaco sistémico): não conta como coberta.
 
@@ -379,6 +365,7 @@ Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de 
 - 5.1.5 Ácido cromoglícico → `acido-cromoglicico-g15`
 - 6.1.1 Cloro-hexidina → `clorohexidina`
 - 6.1.1 Iodopovidona → `iodopovidona-g7`
+- 6.3.2.1.2 Sene → `sene-folha`
 - 7.1.2 Tioconazol → `tioconazol-g13`
 - 9.1.10 Benzidamina → `benzidamina`
 - 10.1.1 Clorofenoxamina → `clorofenoxamina-g13`

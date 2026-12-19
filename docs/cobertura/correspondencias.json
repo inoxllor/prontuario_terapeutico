@@ -8,6 +8,22 @@
    "id": "sais-de-rehidratacao-oral",
    "motivo": "Nome truncado na lista do PT; corresponde aos sais de reidratação oral (o único homónimo no Infomed é o laxante Macrogol + bicarbonato + cloretos, 6.3.2.1.4).",
    "confirmado": "RG, 18-12-2026"
+  },
+  {
+   "grupo": 8,
+   "codigo": "8.5.1.3",
+   "dci": "Nomegestrol",
+   "id": "estradiol-nomegestrol",
+   "motivo": "Em Portugal o nomegestrol só existe em associação com estradiol (Zoely, 8.5.1.2); não há medicamento só com nomegestrol comercializado (Infomed, 17-12-2026).",
+   "confirmado": "RG, 19-12-2026"
+  },
+  {
+   "grupo": 18,
+   "codigo": "18.1",
+   "dci": "Vacina adsorvida pneumocócica",
+   "id": "vacina-pneumococica",
+   "motivo": "Designação do PT para as vacinas pneumocócicas conjugadas adsorvidas (Prevenar 13/20, Vaxneuvance; no Infomed «Vacina adsorvida pneumocócica poliosídica conjugada»), já cobertas pela ficha da vacina pneumocócica conjugada.",
+   "confirmado": "RG, 19-12-2026"
   }
  ]
 }
