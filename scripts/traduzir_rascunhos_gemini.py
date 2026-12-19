@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Traduz e resume, com o Gemini, o texto espanhol das FT para as fichas-rascunho.
 
-Só toca em fichas com a etiqueta `rascunho-cima`, `rascunho-ema`, `rascunho-componentes` ou `rascunho-infomed`,
+Só toca em fichas com a etiqueta `rascunho-cima`, `rascunho-ema`, `rascunho-componentes`, `rascunho-infomed` ou `rascunho-hmpc`,
 sem `validada`, cujo campo `pos` ainda é o texto-padrão («Rascunho: consultar a FT/o RCM…»).
 O texto de origem vem dos ficheiros gerados por scripts/gerar_rascunhos_cima.py (FT espanhola),
 scripts/ema/rcm_pt.py (RCM da EMA em português) ou scripts/infomed/rcm.py (RCM português do
@@ -85,14 +85,17 @@ ORIGENS = {
     "cima": ("da ficha técnica espanhola (AEMPS/CIMA)", "traduz e resume", "a partir da FT espanhola", "rascunho-cima"),
     "ema": ("do RCM europeu em português (EMA)", "resume", "a partir do RCM da EMA", "rascunho-ema"),
     "infomed": ("do RCM português (Infomed)", "resume", "a partir do RCM português (Infomed)", None),
+    "hmpc": ("da monografia da UE de uma planta medicinal (HMPC/EMA, em inglês). Separa sempre «Uso bem estabelecido» de "
+             "«Uso tradicional» (este só com base no uso prolongado) e diz a que preparação se refere cada dose",
+             "traduz e resume", "a partir da monografia HMPC", "rascunho-hmpc"),
 }
-RASCUNHOS = ("rascunho-cima", "rascunho-ema", "rascunho-componentes", "rascunho-infomed")
+RASCUNHOS = ("rascunho-cima", "rascunho-ema", "rascunho-componentes", "rascunho-infomed", "rascunho-hmpc")
 
 
 def e_rascunho(f: dict) -> bool:
     tags = f.get("tags") or ""
     return (any(t in tags for t in RASCUNHOS) and "traducao-automatica" not in tags
-            and not f.get("validada") and re.search(r"Rascunho: consultar (a FT|o RCM)", f.get("pos") or "") is not None)
+            and not f.get("validada") and re.search(r"Rascunho: consultar (a FT|o RCM|a monografia)", f.get("pos") or "") is not None)
 
 
 def main() -> None:
