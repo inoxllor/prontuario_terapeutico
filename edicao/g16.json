@@ -1364,5 +1364,29 @@
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Levofolinato de Cálcio Farmoz 10 mg/ml solução injetável (Infomed, MED ID 31526), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 17); confirmar se a indicação corresponde ao subgrupo 16.3 do PT."
+},
+{
+  "id": "peginterferao-alfa-2a",
+  "dci": "Peginterferão alfa-2a",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Pegasys (AIM centralizada da UE; confirmar comercialização em Portugal no Infomed).",
+  "apres": "A confirmar apresentações em Portugal.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6 (amamentação).",
+  "vias": "SC",
+  "tags": "rascunho-ema",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/pegasys-epar-product-information_pt.pdf",
+  "fonte": "RCM Pegasys (EMA, AIM centralizada, versão portuguesa: https://www.ema.europa.eu/pt/documents/product-information/pegasys-epar-product-information_pt.pdf), consultado em 19-12-2026. Rascunho: texto clínico por redigir. Não validado."
 }
 ]

@@ -1,13 +1,13 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
   "excluidas": 197,
-  "cobertas": 1075,
+  "cobertas": 1081,
   "outroGrupo": 22,
-  "semFicha": 14,
-  "aConfirmarInfomed": 11,
+  "semFicha": 8,
+  "aConfirmarInfomed": 6,
   "relevantes": 1111
  },
  "grupos": {
@@ -134,15 +134,15 @@
   "9": {
    "total": 80,
    "excluidas": 15,
-   "cobertas": 63,
+   "cobertas": 64,
    "outroGrupo": 1,
-   "semFicha": 1,
-   "aConfirmarInfomed": 1,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 26,
     "redigida": 2,
     "traducao-automatica": 0,
-    "rascunho": 33,
+    "rascunho": 34,
     "rascunho-componentes": 2
    }
   },
@@ -194,15 +194,15 @@
   "13": {
    "total": 125,
    "excluidas": 34,
-   "cobertas": 85,
+   "cobertas": 86,
    "outroGrupo": 2,
-   "semFicha": 4,
-   "aConfirmarInfomed": 4,
+   "semFicha": 3,
+   "aConfirmarInfomed": 3,
    "estados": {
     "validada": 16,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 64,
+    "rascunho": 65,
     "rascunho-componentes": 5
    }
   },
@@ -239,30 +239,30 @@
   "16": {
    "total": 52,
    "excluidas": 5,
-   "cobertas": 44,
+   "cobertas": 45,
    "outroGrupo": 2,
-   "semFicha": 1,
+   "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
     "validada": 12,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 32,
+    "rascunho": 33,
     "rascunho-componentes": 0
    }
   },
   "18": {
    "total": 21,
    "excluidas": 2,
-   "cobertas": 15,
+   "cobertas": 18,
    "outroGrupo": 0,
-   "semFicha": 4,
-   "aConfirmarInfomed": 4,
+   "semFicha": 1,
+   "aConfirmarInfomed": 1,
    "estados": {
     "validada": 7,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 8,
+    "rascunho": 11,
     "rascunho-componentes": 0
    }
   },
@@ -10237,9 +10237,15 @@
    "grupo": 9,
    "codigo": "9.1.10",
    "dci": "Salicilato de dietilamina + mirtecaína",
-   "situacao": "sem-ficha",
-   "motivo": "sem-componentes",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "salicilato-de-dietilamina-mirtecaina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -12189,9 +12195,15 @@
    "grupo": 13,
    "codigo": "13.5",
    "dci": "Acetonido de fluocinolona",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acetonido-de-fluocinolona",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -14482,9 +14494,15 @@
    "grupo": 16,
    "codigo": "16.3",
    "dci": "Peginterferão alfa-2a",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "coberta",
+   "id": "peginterferao-alfa-2a",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 16,
@@ -14699,17 +14717,29 @@
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina contra o meningococo",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vacina-meningococica-b",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina contra o papilomavírus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vacina-papilomavirus",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,
@@ -14754,9 +14784,15 @@
    "grupo": 18,
    "codigo": "18.1",
    "dci": "Vacina viva contra o rotavírus",
-   "situacao": "sem-ficha",
-   "motivo": "sem-fonte",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "vacina-rotavirus",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas",
+    "apres",
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,
