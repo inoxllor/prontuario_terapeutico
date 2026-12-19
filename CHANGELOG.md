@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Teste da posologia em tabela: a normalização juntava a linha seguinte a um rótulo terminado em «:», o que fazia falhar o texto do tradutor Gemini com «Rótulo:» seguido de lista (perdeu-se a tradução de 19 plantas a 19-12). Passa a comparar linha a linha; novo caso de teste.
 - Tradutor Gemini: as execuções diárias de 17 a 19-12 foram canceladas aos 60 min (o Gemini leva 1–3 min por ficha) e perdiam todo o trabalho sem abrir PR. Novo `--tempo-max` (3600 s no workflow): pára antes do limite e abre o PR com o que traduziu; job com 90 min.
 - D32 (decisão do RG, 19-12-2026): fontes da posologia das plantas medicinais — HMPC e RCM português primeiro; depois monografias da OMS; MSKCC «About Herbs», NIH/NCCIH e MedlinePlus para posologia em falta, interações e segurança; Cochrane/PubMed só para eficácia.
 - Correspondências confirmadas pelo RG (19-12-2026): «Nomegestrol» (8.5.1.3) → ficha estradiol + nomegestrol (só existe em associação em Portugal); «Vacina adsorvida pneumocócica» (18.1) → ficha da vacina pneumocócica conjugada. Cobertura 97,4 % (1083 de 1112: a DCI «Sene» do PT, antes excluída por não ter medicamento comercializado, passou a contar como «ficha noutro grupo» por causa da nova ficha de sene no grupo 21).
