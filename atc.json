@@ -7088,5 +7088,27 @@
   ,"vacina-meningococica-b": {"codigos": ["J07AH09"], "nomes": ["meningococcus B, multicomponent vaccine"], "ema": [{"nome": "Bexsero", "numero": "EMEA/H/C/002333", "atc": "J07AH09", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bexsero"}, {"nome": "Trumenba", "numero": "EMEA/H/C/004051", "atc": "J07AH09", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trumenba"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"acetonido-de-fluocinolona": {"codigos": ["D07AC04"], "nomes": ["Fluocinolona, acetonido de"], "ema": [], "concordaEma": null, "nota": "ATC da CIMA; confirmar no índice da OMS."}
   ,"salicilato-de-dietilamina-mirtecaina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A CIMA dá M02AC92, código nacional espanhol que não existe no índice da OMS (nível 4 da OMS: M02AC, preparações com derivados do ácido salicílico); código de 5.º nível por confirmar."}
+  ,"camomila": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"sene-folha": {"codigos": ["A06AB06"], "nomes": ["senna glycosides"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"equinacea-purpurea": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"gengibre": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"alcacuz": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"uva-ursina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"castanheiro-da-india": {"codigos": ["C05CX03"], "nomes": ["Hippocastani semen"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"pilriteiro": {"codigos": ["C01EB04"], "nomes": ["crataegus glycosides"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"passiflora": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"melissa": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"lupulo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"cimicifuga": {"codigos": ["G02CX04"], "nomes": ["Cimicifugae rhizoma"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"alcachofra": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"hera": {"codigos": ["R05CA12"], "nomes": ["Hederae helicis folium"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"pelargonio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"rodiola": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"alho": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"garra-do-diabo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"agnocasto": {"codigos": ["G02CX03"], "nomes": ["Agni casti fructus"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"lavanda-oleo": {"codigos": ["N05BX05"], "nomes": ["Lavandulae aetheroleum"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
+  ,"curcuma": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"tomilho": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
  }
 }
