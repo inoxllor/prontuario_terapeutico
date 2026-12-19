@@ -1,0 +1,1406 @@
+[
+ {
+  "dci": "Cefatrizina",
+  "codigo": "1.1.2.1",
+  "grupo": 1,
+  "id_sugerido": "cefatrizina"
+ },
+ {
+  "dci": "Cefeprozil",
+  "codigo": "1.1.2.2",
+  "grupo": 1,
+  "id_sugerido": "cefeprozil"
+ },
+ {
+  "dci": "Cefonicida",
+  "codigo": "1.1.2.2",
+  "grupo": 1,
+  "id_sugerido": "cefonicida"
+ },
+ {
+  "dci": "Cefetamet",
+  "codigo": "1.1.2.3",
+  "grupo": 1,
+  "id_sugerido": "cefetamet"
+ },
+ {
+  "dci": "Cefodizima sódica",
+  "codigo": "1.1.2.3",
+  "grupo": 1,
+  "id_sugerido": "cefodizima-sodica"
+ },
+ {
+  "dci": "Bacitracina + neomicina",
+  "codigo": "1.1.7",
+  "grupo": 1,
+  "id_sugerido": "bacitracina-neomicina"
+ },
+ {
+  "dci": "Netilmicina",
+  "codigo": "1.1.7",
+  "grupo": 1,
+  "id_sugerido": "netilmicina"
+ },
+ {
+  "dci": "Telitromicina",
+  "codigo": "1.1.8",
+  "grupo": 1,
+  "id_sugerido": "telitromicina"
+ },
+ {
+  "dci": "Lomefloxacina",
+  "codigo": "1.1.10",
+  "grupo": 1,
+  "id_sugerido": "lomefloxacina"
+ },
+ {
+  "dci": "Ácido fusídico",
+  "codigo": "1.1.11",
+  "grupo": 1,
+  "id_sugerido": "acido-fusidico"
+ },
+ {
+  "dci": "Bacitracina",
+  "codigo": "1.1.11",
+  "grupo": 1,
+  "id_sugerido": "bacitracina"
+ },
+ {
+  "dci": "Ácido para-aminossalicílico",
+  "codigo": "1.1.12",
+  "grupo": 1,
+  "id_sugerido": "acido-para-aminossalicilico"
+ },
+ {
+  "dci": "Cetoconazol",
+  "codigo": "1.2",
+  "grupo": 1,
+  "id_sugerido": "cetoconazol"
+ },
+ {
+  "dci": "Indinavir",
+  "codigo": "1.3.1.1",
+  "grupo": 1,
+  "id_sugerido": "indinavir"
+ },
+ {
+  "dci": "Nelfinavir",
+  "codigo": "1.3.1.1",
+  "grupo": 1,
+  "id_sugerido": "nelfinavir"
+ },
+ {
+  "dci": "Didanosina",
+  "codigo": "1.3.1.3",
+  "grupo": 1,
+  "id_sugerido": "didanosina"
+ },
+ {
+  "dci": "Estavudina",
+  "codigo": "1.3.1.3",
+  "grupo": 1,
+  "id_sugerido": "estavudina"
+ },
+ {
+  "dci": "Piperazina",
+  "codigo": "1.4.1",
+  "grupo": 1,
+  "id_sugerido": "piperazina"
+ },
+ {
+  "dci": "Artesunato + mefloquina",
+  "codigo": "1.4.2",
+  "grupo": 1,
+  "id_sugerido": "artesunato-mefloquina"
+ },
+ {
+  "dci": "Halofantrina",
+  "codigo": "1.4.2",
+  "grupo": 1,
+  "id_sugerido": "halofantrina"
+ },
+ {
+  "dci": "Brometo de distigmina",
+  "codigo": "2.4",
+  "grupo": 2,
+  "id_sugerido": "brometo-de-distigmina"
+ },
+ {
+  "dci": "Mesilato de di-hidroergocriptina",
+  "codigo": "2.5.2",
+  "grupo": 2,
+  "id_sugerido": "mesilato-de-di-hidroergocriptina"
+ },
+ {
+  "dci": "Tropissetrom",
+  "codigo": "2.7",
+  "grupo": 2,
+  "id_sugerido": "tropissetrom"
+ },
+ {
+  "dci": "Halazepam",
+  "codigo": "2.9.1",
+  "grupo": 2,
+  "id_sugerido": "halazepam"
+ },
+ {
+  "dci": "Prazepam",
+  "codigo": "2.9.1",
+  "grupo": 2,
+  "id_sugerido": "prazepam"
+ },
+ {
+  "dci": "Flufenazina",
+  "codigo": "2.9.2",
+  "grupo": 2,
+  "id_sugerido": "flufenazina"
+ },
+ {
+  "dci": "Amitriptilina + perfenazina",
+  "codigo": "2.9.3",
+  "grupo": 2,
+  "id_sugerido": "amitriptilina-perfenazina"
+ },
+ {
+  "dci": "Milnaciprano",
+  "codigo": "2.9.3",
+  "grupo": 2,
+  "id_sugerido": "milnaciprano"
+ },
+ {
+  "dci": "Hipericão",
+  "codigo": "2.9.3",
+  "grupo": 2,
+  "id_sugerido": "hipericao-g2"
+ },
+ {
+  "dci": "Clorofeniramina + paracetamol",
+  "codigo": "2.10",
+  "grupo": 2,
+  "id_sugerido": "clorofeniramina-paracetamol"
+ },
+ {
+  "dci": "Flupirtina",
+  "codigo": "2.10",
+  "grupo": 2,
+  "id_sugerido": "flupirtina"
+ },
+ {
+  "dci": "Paracetamol + mepiramina + cafeína",
+  "codigo": "2.10",
+  "grupo": 2,
+  "id_sugerido": "paracetamol-mepiramina-cafeina"
+ },
+ {
+  "dci": "Mesilato de di-hidroergotamina",
+  "codigo": "2.11",
+  "grupo": 2,
+  "id_sugerido": "mesilato-de-di-hidroergotamina"
+ },
+ {
+  "dci": "Paracetamol + codeína + buclizina",
+  "codigo": "2.11",
+  "grupo": 2,
+  "id_sugerido": "paracetamol-codeina-buclizina"
+ },
+ {
+  "dci": "Aceglumato de deanol + heptaminol",
+  "codigo": "2.13.1",
+  "grupo": 2,
+  "id_sugerido": "aceglumato-de-deanol-heptaminol"
+ },
+ {
+  "dci": "Deanol + ácido ascórbico + para-aminobenzoato de magnésio",
+  "codigo": "2.13.1",
+  "grupo": 2,
+  "id_sugerido": "deanol-acido-ascorbico-para-aminobenzoato-de-magnesio"
+ },
+ {
+  "dci": "Deanol + glicerofosfato de magnésio + hesperidina",
+  "codigo": "2.13.1",
+  "grupo": 2,
+  "id_sugerido": "deanol-glicerofosfato-de-magnesio-hesperidina"
+ },
+ {
+  "dci": "Deanol + gluco-heptonato de cálcio + lisina",
+  "codigo": "2.13.1",
+  "grupo": 2,
+  "id_sugerido": "deanol-gluco-heptonato-de-calcio-lisina"
+ },
+ {
+  "dci": "Hidrolisado cerebral de porco",
+  "codigo": "2.13.1",
+  "grupo": 2,
+  "id_sugerido": "hidrolisado-cerebral-de-porco"
+ },
+ {
+  "dci": "Piritinol",
+  "codigo": "2.13.1",
+  "grupo": 2,
+  "id_sugerido": "piritinol"
+ },
+ {
+  "dci": "Etilefrina",
+  "codigo": "3.3",
+  "grupo": 3,
+  "id_sugerido": "etilefrina"
+ },
+ {
+  "dci": "Isradipina",
+  "codigo": "3.4.3",
+  "grupo": 3,
+  "id_sugerido": "isradipina"
+ },
+ {
+  "dci": "Nilvadipina",
+  "codigo": "3.4.3",
+  "grupo": 3,
+  "id_sugerido": "nilvadipina"
+ },
+ {
+  "dci": "Acebutolol",
+  "codigo": "3.4.4.2.1",
+  "grupo": 3,
+  "id_sugerido": "acebutolol"
+ },
+ {
+  "dci": "Tertatolol",
+  "codigo": "3.4.4.2.2",
+  "grupo": 3,
+  "id_sugerido": "tertatolol"
+ },
+ {
+  "dci": "Nicorandilo",
+  "codigo": "3.5.1",
+  "grupo": 3,
+  "id_sugerido": "nicorandilo"
+ },
+ {
+  "dci": "Codergocrina",
+  "codigo": "3.5.2",
+  "grupo": 3,
+  "id_sugerido": "codergocrina"
+ },
+ {
+  "dci": "Naftidrofurilo",
+  "codigo": "3.5.2",
+  "grupo": 3,
+  "id_sugerido": "naftidrofurilo"
+ },
+ {
+  "dci": "Centela",
+  "codigo": "3.6",
+  "grupo": 3,
+  "id_sugerido": "centela"
+ },
+ {
+  "dci": "Cromocarbo dietilamina",
+  "codigo": "3.6",
+  "grupo": 3,
+  "id_sugerido": "cromocarbo-dietilamina"
+ },
+ {
+  "dci": "Oxerrutinas",
+  "codigo": "3.6",
+  "grupo": 3,
+  "id_sugerido": "oxerrutinas"
+ },
+ {
+  "dci": "Troxerrutina + “heparinóide”",
+  "codigo": "3.6",
+  "grupo": 3,
+  "id_sugerido": "troxerrutina-heparinoide"
+ },
+ {
+  "dci": "Ciprofibrato",
+  "codigo": "3.7",
+  "grupo": 3,
+  "id_sugerido": "ciprofibrato"
+ },
+ {
+  "dci": "Etofibrato",
+  "codigo": "3.7",
+  "grupo": 3,
+  "id_sugerido": "etofibrato"
+ },
+ {
+  "dci": "Ácido nicotínico",
+  "codigo": "3.7",
+  "grupo": 3,
+  "id_sugerido": "acido-nicotinico"
+ },
+ {
+  "dci": "Ácido nicotínico + laropiprant",
+  "codigo": "3.7",
+  "grupo": 3,
+  "id_sugerido": "acido-nicotinico-laropiprant"
+ },
+ {
+  "dci": "Multivitaminas + ácido",
+  "codigo": "3.7",
+  "grupo": 3,
+  "id_sugerido": "multivitaminas-acido"
+ },
+ {
+  "dci": "Cianocobalamina + sais minerais",
+  "codigo": "4.1.2",
+  "grupo": 4,
+  "id_sugerido": "cianocobalamina-sais-minerais"
+ },
+ {
+  "dci": "Molgramostim",
+  "codigo": "4.2",
+  "grupo": 4,
+  "id_sugerido": "molgramostim"
+ },
+ {
+  "dci": "Parnaparina sódica",
+  "codigo": "4.3.1.1",
+  "grupo": 4,
+  "id_sugerido": "parnaparina-sodica"
+ },
+ {
+  "dci": "Reviparina sódica",
+  "codigo": "4.3.1.1",
+  "grupo": 4,
+  "id_sugerido": "reviparina-sodica"
+ },
+ {
+  "dci": "Estreptoquinase",
+  "codigo": "4.3.2",
+  "grupo": 4,
+  "id_sugerido": "estreptoquinase"
+ },
+ {
+  "dci": "Uroquinase",
+  "codigo": "4.3.2",
+  "grupo": 4,
+  "id_sugerido": "uroquinase"
+ },
+ {
+  "dci": "Aprotinina",
+  "codigo": "4.4.1",
+  "grupo": 4,
+  "id_sugerido": "aprotinina"
+ },
+ {
+  "dci": "Hemocoagulase",
+  "codigo": "4.4.2",
+  "grupo": 4,
+  "id_sugerido": "hemocoagulase"
+ },
+ {
+  "dci": "Brometo de ipratrópio + fenoterol",
+  "codigo": "5.1.1",
+  "grupo": 5,
+  "id_sugerido": "brometo-de-ipratropio-fenoterol"
+ },
+ {
+  "dci": "Procaterol",
+  "codigo": "5.1.1",
+  "grupo": 5,
+  "id_sugerido": "procaterol"
+ },
+ {
+  "dci": "Brometo de ipratrópio + fenoterol",
+  "codigo": "5.1.2",
+  "grupo": 5,
+  "id_sugerido": "brometo-de-ipratropio-fenoterol-g5"
+ },
+ {
+  "dci": "Zafirlucaste",
+  "codigo": "5.1.3.2",
+  "grupo": 5,
+  "id_sugerido": "zafirlucaste"
+ },
+ {
+  "dci": "Diprofilina",
+  "codigo": "5.1.4",
+  "grupo": 5,
+  "id_sugerido": "diprofilina"
+ },
+ {
+  "dci": "Ácido cromoglícico",
+  "codigo": "5.1.5",
+  "grupo": 5,
+  "id_sugerido": "acido-cromoglicico"
+ },
+ {
+  "dci": "Butamirato",
+  "codigo": "5.2.1",
+  "grupo": 5,
+  "id_sugerido": "butamirato"
+ },
+ {
+  "dci": "Codeína + feniltoloxamina",
+  "codigo": "5.2.1",
+  "grupo": 5,
+  "id_sugerido": "codeina-feniltoloxamina"
+ },
+ {
+  "dci": "Dextrometorfano + efedrina",
+  "codigo": "5.2.1",
+  "grupo": 5,
+  "id_sugerido": "dextrometorfano-efedrina"
+ },
+ {
+  "dci": "Fenspirida",
+  "codigo": "5.2.2",
+  "grupo": 5,
+  "id_sugerido": "fenspirida"
+ },
+ {
+  "dci": "Erisimo officinalis",
+  "codigo": "5.2.3",
+  "grupo": 5,
+  "id_sugerido": "erisimo-officinalis"
+ },
+ {
+  "dci": "Benzocaína + cloreto de cetilpiridínio",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "benzocaina-cloreto-de-cetilpiridinio"
+ },
+ {
+  "dci": "Benzocaína + cloreto de dequalínio",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "benzocaina-cloreto-de-dequalinio"
+ },
+ {
+  "dci": "Brometo de domifeno",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "brometo-de-domifeno"
+ },
+ {
+  "dci": "Cloreto de dequalínio + benzocaína + tripsina",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "cloreto-de-dequalinio-benzocaina-tripsina"
+ },
+ {
+  "dci": "Cloreto de dequalínio + cinchocaína",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "cloreto-de-dequalinio-cinchocaina"
+ },
+ {
+  "dci": "Cloreto de zinco + mentol + salicilato de metilo",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "cloreto-de-zinco-mentol-salicilato-de-metilo"
+ },
+ {
+  "dci": "Cloro-hexidina",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "cloro-hexidina"
+ },
+ {
+  "dci": "Cloro-hexidina + clorobutanol",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "cloro-hexidina-clorobutanol"
+ },
+ {
+  "dci": "Dectaflúor + fluoreto de sódio + olaflúor",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "dectafluor-fluoreto-de-sodio-olafluor"
+ },
+ {
+  "dci": "Fluoreto de sódio + fluorofosfato de sódio",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "fluoreto-de-sodio-fluorofosfato-de-sodio"
+ },
+ {
+  "dci": "Fusafungina",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "fusafungina"
+ },
+ {
+  "dci": "Iodeto de tibezónio",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "iodeto-de-tibezonio"
+ },
+ {
+  "dci": "Iodopovidona",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "iodopovidona-g6"
+ },
+ {
+  "dci": "Salicilato de colina",
+  "codigo": "6.1.1",
+  "grupo": 6,
+  "id_sugerido": "salicilato-de-colina"
+ },
+ {
+  "dci": "Fosfato de alumínio",
+  "codigo": "6.2.1",
+  "grupo": 6,
+  "id_sugerido": "fosfato-de-aluminio"
+ },
+ {
+  "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone",
+  "codigo": "6.2.1",
+  "grupo": 6,
+  "id_sugerido": "hidroxido-de-aluminio-hidroxido-de-magnesio-dimeticone"
+ },
+ {
+  "dci": "Cimetidina",
+  "codigo": "6.2.2.2",
+  "grupo": 6,
+  "id_sugerido": "cimetidina"
+ },
+ {
+  "dci": "Cisaprida",
+  "codigo": "6.3.1",
+  "grupo": 6,
+  "id_sugerido": "cisaprida"
+ },
+ {
+  "dci": "Bisacodilo + sene",
+  "codigo": "6.3.2.1.2",
+  "grupo": 6,
+  "id_sugerido": "bisacodilo-sene"
+ },
+ {
+  "dci": "Cascara + sene e outras",
+  "codigo": "6.3.2.1.2",
+  "grupo": 6,
+  "id_sugerido": "cascara-sene-e-outras"
+ },
+ {
+  "dci": "Docusato de sódio + sorbitol",
+  "codigo": "6.3.2.1.2",
+  "grupo": 6,
+  "id_sugerido": "docusato-de-sodio-sorbitol"
+ },
+ {
+  "dci": "Gelatina + glicerol",
+  "codigo": "6.3.2.1.2",
+  "grupo": 6,
+  "id_sugerido": "gelatina-glicerol"
+ },
+ {
+  "dci": "Maçã reineta + manitol + sene",
+  "codigo": "6.3.2.1.2",
+  "grupo": 6,
+  "id_sugerido": "maca-reineta-manitol-sene"
+ },
+ {
+  "dci": "Sene",
+  "codigo": "6.3.2.1.2",
+  "grupo": 6,
+  "id_sugerido": "sene"
+ },
+ {
+  "dci": "Bassorina + amieiro negro",
+  "codigo": "6.3.2.1.3",
+  "grupo": 6,
+  "id_sugerido": "bassorina-amieiro-negro"
+ },
+ {
+  "dci": "Ispagula (tegumento) + ispagula (semente)",
+  "codigo": "6.3.2.1.3",
+  "grupo": 6,
+  "id_sugerido": "ispagula-tegumento-ispagula-semente"
+ },
+ {
+  "dci": "Óleo essencial de hortelã",
+  "codigo": "6.3.2.2.1",
+  "grupo": 6,
+  "id_sugerido": "oleo-essencial-de-hortela"
+ },
+ {
+  "dci": "Propinoxato",
+  "codigo": "6.4",
+  "grupo": 6,
+  "id_sugerido": "propinoxato"
+ },
+ {
+  "dci": "Tiropramida",
+  "codigo": "6.4",
+  "grupo": 6,
+  "id_sugerido": "tiropramida"
+ },
+ {
+  "dci": "Amilase + bromoprida + lipase + pepsina + simeticone",
+  "codigo": "6.6",
+  "grupo": 6,
+  "id_sugerido": "amilase-bromoprida-lipase-pepsina-simeticone"
+ },
+ {
+  "dci": "Tilactase",
+  "codigo": "6.6",
+  "grupo": 6,
+  "id_sugerido": "tilactase"
+ },
+ {
+  "dci": "Hidrocortisona + fenilefrina + lidocaína + tetracaína",
+  "codigo": "6.7",
+  "grupo": 6,
+  "id_sugerido": "hidrocortisona-fenilefrina-lidocaina-tetracaina"
+ },
+ {
+  "dci": "Óxido de zinco + dióxido de titânio + tetracaína",
+  "codigo": "6.7",
+  "grupo": 6,
+  "id_sugerido": "oxido-de-zinco-dioxido-de-titanio-tetracaina"
+ },
+ {
+  "dci": "Prednisolona + “heparinóide”",
+  "codigo": "6.7",
+  "grupo": 6,
+  "id_sugerido": "prednisolona-heparinoide"
+ },
+ {
+  "dci": "Ácido dimecrótico",
+  "codigo": "6.9.1",
+  "grupo": 6,
+  "id_sugerido": "acido-dimecrotico"
+ },
+ {
+  "dci": "Galium molugo",
+  "codigo": "6.9.1",
+  "grupo": 6,
+  "id_sugerido": "galium-molugo"
+ },
+ {
+  "dci": "Nifuratel + nistatina",
+  "codigo": "7.1.2",
+  "grupo": 7,
+  "id_sugerido": "nifuratel-nistatina"
+ },
+ {
+  "dci": "Tioconazol",
+  "codigo": "7.1.2",
+  "grupo": 7,
+  "id_sugerido": "tioconazol"
+ },
+ {
+  "dci": "Cloroquinaldol + promestrieno",
+  "codigo": "7.1.3",
+  "grupo": 7,
+  "id_sugerido": "cloroquinaldol-promestrieno"
+ },
+ {
+  "dci": "Policresuleno",
+  "codigo": "7.1.3",
+  "grupo": 7,
+  "id_sugerido": "policresuleno"
+ },
+ {
+  "dci": "Isoxsuprina",
+  "codigo": "7.2.3",
+  "grupo": 7,
+  "id_sugerido": "isoxsuprina"
+ },
+ {
+  "dci": "Mepartricina",
+  "codigo": "7.4.2.1",
+  "grupo": 7,
+  "id_sugerido": "mepartricina"
+ },
+ {
+  "dci": "Pygeum africanum + sabal serulata",
+  "codigo": "7.4.2.1",
+  "grupo": 7,
+  "id_sugerido": "pygeum-africanum-sabal-serulata"
+ },
+ {
+  "dci": "Ioimbina",
+  "codigo": "7.4.3",
+  "grupo": 7,
+  "id_sugerido": "ioimbina"
+ },
+ {
+  "dci": "Prolactina",
+  "codigo": "8.1.1",
+  "grupo": 8,
+  "id_sugerido": "prolactina"
+ },
+ {
+  "dci": "Ciproterona + valerato de estradiol",
+  "codigo": "8.5.1.1",
+  "grupo": 8,
+  "id_sugerido": "ciproterona-valerato-de-estradiol"
+ },
+ {
+  "dci": "Estradiol + gestodeno",
+  "codigo": "8.5.1.1",
+  "grupo": 8,
+  "id_sugerido": "estradiol-gestodeno"
+ },
+ {
+  "dci": "Medroxiprogesterona + valerato de estradiol",
+  "codigo": "8.5.1.1",
+  "grupo": 8,
+  "id_sugerido": "medroxiprogesterona-valerato-de-estradiol"
+ },
+ {
+  "dci": "Norgestrel + valerato de estradiol",
+  "codigo": "8.5.1.1",
+  "grupo": 8,
+  "id_sugerido": "norgestrel-valerato-de-estradiol"
+ },
+ {
+  "dci": "Nomegestrol",
+  "codigo": "8.5.1.3",
+  "grupo": 8,
+  "id_sugerido": "nomegestrol"
+ },
+ {
+  "dci": "Promegestona",
+  "codigo": "8.5.1.3",
+  "grupo": 8,
+  "id_sugerido": "promegestona"
+ },
+ {
+  "dci": "Ácido mefenâmico",
+  "codigo": "9.1.1",
+  "grupo": 9,
+  "id_sugerido": "acido-mefenamico"
+ },
+ {
+  "dci": "Bendazac",
+  "codigo": "9.1.2",
+  "grupo": 9,
+  "id_sugerido": "bendazac"
+ },
+ {
+  "dci": "Proglumetacina",
+  "codigo": "9.1.5",
+  "grupo": 9,
+  "id_sugerido": "proglumetacina"
+ },
+ {
+  "dci": "Ácido flufenâmico + ácido",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "acido-flufenamico-acido"
+ },
+ {
+  "dci": "Ácido flufenâmico + “heparinóide”",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "acido-flufenamico-heparinoide"
+ },
+ {
+  "dci": "Ácido salicílico + “heparinóide”",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "acido-salicilico-heparinoide"
+ },
+ {
+  "dci": "Benzidamina",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "benzidamina-g9"
+ },
+ {
+  "dci": "Heparina sódica + salicilato",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "heparina-sodica-salicilato"
+ },
+ {
+  "dci": "Nicoboxil + nonivamida",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "nicoboxil-nonivamida"
+ },
+ {
+  "dci": "Proglumetacina",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "proglumetacina-g9"
+ },
+ {
+  "dci": "Salicilato de dietilamina + mirtecaína",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "salicilato-de-dietilamina-mirtecaina"
+ },
+ {
+  "dci": "Salicilato de glicol + mentol",
+  "codigo": "9.1.10",
+  "grupo": 9,
+  "id_sugerido": "salicilato-de-glicol-mentol"
+ },
+ {
+  "dci": "Aurotiomalato de sódio",
+  "codigo": "9.2",
+  "grupo": 9,
+  "id_sugerido": "aurotiomalato-de-sodio"
+ },
+ {
+  "dci": "Bromelaína",
+  "codigo": "9.5",
+  "grupo": 9,
+  "id_sugerido": "bromelaina"
+ },
+ {
+  "dci": "Quimotripsina + tripsina",
+  "codigo": "9.5",
+  "grupo": 9,
+  "id_sugerido": "quimotripsina-tripsina"
+ },
+ {
+  "dci": "Serrapeptase",
+  "codigo": "9.5",
+  "grupo": 9,
+  "id_sugerido": "serrapeptase"
+ },
+ {
+  "dci": "Ranelato de estrôncio",
+  "codigo": "9.6.4",
+  "grupo": 9,
+  "id_sugerido": "ranelato-de-estroncio"
+ },
+ {
+  "dci": "Clorofenoxamina",
+  "codigo": "10.1.1",
+  "grupo": 10,
+  "id_sugerido": "clorofenoxamina"
+ },
+ {
+  "dci": "Mequitazina",
+  "codigo": "10.1.1",
+  "grupo": 10,
+  "id_sugerido": "mequitazina"
+ },
+ {
+  "dci": "Oxatomida",
+  "codigo": "10.1.1",
+  "grupo": 10,
+  "id_sugerido": "oxatomida"
+ },
+ {
+  "dci": "Cocarboxilase",
+  "codigo": "11.3.1.2",
+  "grupo": 11,
+  "id_sugerido": "cocarboxilase"
+ },
+ {
+  "dci": "Fitina + glutamina + tiamina",
+  "codigo": "11.3.1.2",
+  "grupo": 11,
+  "id_sugerido": "fitina-glutamina-tiamina"
+ },
+ {
+  "dci": "Pangamato de cálcio",
+  "codigo": "11.3.1.2",
+  "grupo": 11,
+  "id_sugerido": "pangamato-de-calcio"
+ },
+ {
+  "dci": "Alfatocoferol + piridoxina + retinol",
+  "codigo": "11.3.1.3",
+  "grupo": 11,
+  "id_sugerido": "alfatocoferol-piridoxina-retinol"
+ },
+ {
+  "dci": "Cobamamida + cocarboxilase + piridoxina + riboflavina",
+  "codigo": "11.3.1.3",
+  "grupo": 11,
+  "id_sugerido": "cobamamida-cocarboxilase-piridoxina-riboflavina"
+ },
+ {
+  "dci": "Vitaminas do complexo b + glutamina",
+  "codigo": "11.3.1.3",
+  "grupo": 11,
+  "id_sugerido": "vitaminas-do-complexo-b-glutamina"
+ },
+ {
+  "dci": "Fosfato tricálcico + colecalciferol",
+  "codigo": "11.3.2.1.1",
+  "grupo": 11,
+  "id_sugerido": "fosfato-tricalcico-colecalciferol"
+ },
+ {
+  "dci": "Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol",
+  "codigo": "11.3.2.1.1",
+  "grupo": 11,
+  "id_sugerido": "gluconato-de-calcio-hidrogenofosfato-de-calcio-colecalciferol"
+ },
+ {
+  "dci": "Hidrogenofosfato de cálcio + colecalciferol",
+  "codigo": "11.3.2.1.1",
+  "grupo": 11,
+  "id_sugerido": "hidrogenofosfato-de-calcio-colecalciferol"
+ },
+ {
+  "dci": "Aspartato de magnésio + aspartato de potássio",
+  "codigo": "11.3.2.1.2",
+  "grupo": 11,
+  "id_sugerido": "aspartato-de-magnesio-aspartato-de-potassio"
+ },
+ {
+  "dci": "Fluoreto de sódio",
+  "codigo": "11.3.2.2",
+  "grupo": 11,
+  "id_sugerido": "fluoreto-de-sodio-g11"
+ },
+ {
+  "dci": "Bicarbonato de sódio + cloreto",
+  "codigo": "11.3.2.4",
+  "grupo": 11,
+  "id_sugerido": "bicarbonato-de-sodio-cloreto"
+ },
+ {
+  "dci": "Multivitaminas + sais minerais",
+  "codigo": "11.3.3",
+  "grupo": 11,
+  "id_sugerido": "multivitaminas-sais-minerais"
+ },
+ {
+  "dci": "Cloreto de magnésio",
+  "codigo": "12.2.3",
+  "grupo": 12,
+  "id_sugerido": "cloreto-de-magnesio-g12"
+ },
+ {
+  "dci": "Cetrimida",
+  "codigo": "13.1.1",
+  "grupo": 13,
+  "id_sugerido": "cetrimida"
+ },
+ {
+  "dci": "Cloreto de benzalcónio",
+  "codigo": "13.1.1",
+  "grupo": 13,
+  "id_sugerido": "cloreto-de-benzalconio"
+ },
+ {
+  "dci": "Bacitracina + neomicina",
+  "codigo": "13.1.2",
+  "grupo": 13,
+  "id_sugerido": "bacitracina-neomicina-g13"
+ },
+ {
+  "dci": "Clioquinol + ácido salicílico",
+  "codigo": "13.1.2",
+  "grupo": 13,
+  "id_sugerido": "clioquinol-acido-salicilico"
+ },
+ {
+  "dci": "Retapamulina",
+  "codigo": "13.1.2",
+  "grupo": 13,
+  "id_sugerido": "retapamulina"
+ },
+ {
+  "dci": "Omoconazol",
+  "codigo": "13.1.3",
+  "grupo": 13,
+  "id_sugerido": "omoconazol"
+ },
+ {
+  "dci": "Sulfureto de selénio",
+  "codigo": "13.1.3",
+  "grupo": 13,
+  "id_sugerido": "sulfureto-de-selenio"
+ },
+ {
+  "dci": "Tolnaftato",
+  "codigo": "13.1.3",
+  "grupo": 13,
+  "id_sugerido": "tolnaftato"
+ },
+ {
+  "dci": "Tromantadina",
+  "codigo": "13.1.4",
+  "grupo": 13,
+  "id_sugerido": "tromantadina"
+ },
+ {
+  "dci": "Crotamiton",
+  "codigo": "13.1.5",
+  "grupo": 13,
+  "id_sugerido": "crotamiton"
+ },
+ {
+  "dci": "Fenotrina",
+  "codigo": "13.1.5",
+  "grupo": 13,
+  "id_sugerido": "fenotrina"
+ },
+ {
+  "dci": "Ácido láctico + lecitina de soja",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "acido-lactico-lecitina-de-soja"
+ },
+ {
+  "dci": "Ácido salicílico + salicilato",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "acido-salicilico-salicilato"
+ },
+ {
+  "dci": "Ictiol + óleo de soja",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "ictiol-oleo-de-soja"
+ },
+ {
+  "dci": "Óleo de soja",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "oleo-de-soja"
+ },
+ {
+  "dci": "Óxido de zinco + ácido bórico",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "oxido-de-zinco-acido-borico"
+ },
+ {
+  "dci": "Óxido de zinco + amido",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "oxido-de-zinco-amido"
+ },
+ {
+  "dci": "Ureia + ácido láctico",
+  "codigo": "13.2.1",
+  "grupo": 13,
+  "id_sugerido": "ureia-acido-lactico"
+ },
+ {
+  "dci": "Ácido bórico + ácido salicílico + óxido de zinco e outras",
+  "codigo": "13.2.3",
+  "grupo": 13,
+  "id_sugerido": "acido-borico-acido-salicilico-oxido-de-zinco-e-outras"
+ },
+ {
+  "dci": "Ditranol",
+  "codigo": "13.3.1",
+  "grupo": 13,
+  "id_sugerido": "ditranol"
+ },
+ {
+  "dci": "Triamcinolona + ácido",
+  "codigo": "13.3.1",
+  "grupo": 13,
+  "id_sugerido": "triamcinolona-acido"
+ },
+ {
+  "dci": "Eritromicina + acetato de zinco",
+  "codigo": "13.4.2.1",
+  "grupo": 13,
+  "id_sugerido": "eritromicina-acetato-de-zinco"
+ },
+ {
+  "dci": "Eritromicina + isotretinoína",
+  "codigo": "13.4.2.1",
+  "grupo": 13,
+  "id_sugerido": "eritromicina-isotretinoina"
+ },
+ {
+  "dci": "Ciproterona + etinilestradiol",
+  "codigo": "13.4.2.2",
+  "grupo": 13,
+  "id_sugerido": "ciproterona-etinilestradiol-g13"
+ },
+ {
+  "dci": "Acetonido de fluocinolona",
+  "codigo": "13.5",
+  "grupo": 13,
+  "id_sugerido": "acetonido-de-fluocinolona"
+ },
+ {
+  "dci": "Probutato de hidrocortisona",
+  "codigo": "13.5",
+  "grupo": 13,
+  "id_sugerido": "probutato-de-hidrocortisona"
+ },
+ {
+  "dci": "Acetonido de fluocinolona + neomicina",
+  "codigo": "13.6",
+  "grupo": 13,
+  "id_sugerido": "acetonido-de-fluocinolona-neomicina"
+ },
+ {
+  "dci": "Betametasona + clioquinol",
+  "codigo": "13.6",
+  "grupo": 13,
+  "id_sugerido": "betametasona-clioquinol"
+ },
+ {
+  "dci": "Difluocortolona + cloroquinaldol",
+  "codigo": "13.6",
+  "grupo": 13,
+  "id_sugerido": "difluocortolona-cloroquinaldol"
+ },
+ {
+  "dci": "Hidrocortisona + natamicina",
+  "codigo": "13.6",
+  "grupo": 13,
+  "id_sugerido": "hidrocortisona-natamicina"
+ },
+ {
+  "dci": "Benzocaína + foliculina + retinol",
+  "codigo": "13.7",
+  "grupo": 13,
+  "id_sugerido": "benzocaina-foliculina-retinol"
+ },
+ {
+  "dci": "Centela",
+  "codigo": "13.7",
+  "grupo": 13,
+  "id_sugerido": "centela-g13"
+ },
+ {
+  "dci": "Fenoxietanol + triticum",
+  "codigo": "13.7",
+  "grupo": 13,
+  "id_sugerido": "fenoxietanol-triticum"
+ },
+ {
+  "dci": "Óxido de zinco + óleo",
+  "codigo": "13.7",
+  "grupo": 13,
+  "id_sugerido": "oxido-de-zinco-oleo"
+ },
+ {
+  "dci": "Óxido de zinco + talco",
+  "codigo": "13.7",
+  "grupo": 13,
+  "id_sugerido": "oxido-de-zinco-talco"
+ },
+ {
+  "dci": "Retinol + colecalciferol",
+  "codigo": "13.7",
+  "grupo": 13,
+  "id_sugerido": "retinol-colecalciferol"
+ },
+ {
+  "dci": "Clemastina",
+  "codigo": "13.8.2",
+  "grupo": 13,
+  "id_sugerido": "clemastina-g13"
+ },
+ {
+  "dci": "Difenidramina + calamina + cânfora",
+  "codigo": "13.8.2",
+  "grupo": 13,
+  "id_sugerido": "difenidramina-calamina-canfora"
+ },
+ {
+  "dci": "Cistina + piridoxina",
+  "codigo": "13.8.6",
+  "grupo": 13,
+  "id_sugerido": "cistina-piridoxina"
+ },
+ {
+  "dci": "Cistina + retinol",
+  "codigo": "13.8.6",
+  "grupo": 13,
+  "id_sugerido": "cistina-retinol"
+ },
+ {
+  "dci": "Lisozima + tonzilamina + isobenzidrina",
+  "codigo": "14.1.1",
+  "grupo": 14,
+  "id_sugerido": "lisozima-tonzilamina-isobenzidrina"
+ },
+ {
+  "dci": "Ácido cromoglícico",
+  "codigo": "14.1.4",
+  "grupo": 14,
+  "id_sugerido": "acido-cromoglicico-g14"
+ },
+ {
+  "dci": "Cetotifeno",
+  "codigo": "14.1.4",
+  "grupo": 14,
+  "id_sugerido": "cetotifeno-g14"
+ },
+ {
+  "dci": "Acetonido de fluocinolona + neomicina + polimixina b",
+  "codigo": "14.2",
+  "grupo": 14,
+  "id_sugerido": "acetonido-de-fluocinolona-neomicina-polimixina-b"
+ },
+ {
+  "dci": "Dexametasona + neomicina",
+  "codigo": "14.2",
+  "grupo": 14,
+  "id_sugerido": "dexametasona-neomicina-g14"
+ },
+ {
+  "dci": "Dexametasona + neomicina + polimixina b",
+  "codigo": "14.2",
+  "grupo": 14,
+  "id_sugerido": "dexametasona-neomicina-polimixina-b"
+ },
+ {
+  "dci": "Dexametasona + framicetina",
+  "codigo": "15.1.1",
+  "grupo": 15,
+  "id_sugerido": "dexametasona-framicetina"
+ },
+ {
+  "dci": "Fluorometolona + neomicina",
+  "codigo": "15.1.1",
+  "grupo": 15,
+  "id_sugerido": "fluorometolona-neomicina"
+ },
+ {
+  "dci": "Neomicina + polimixina b",
+  "codigo": "15.1.1",
+  "grupo": 15,
+  "id_sugerido": "neomicina-polimixina-b"
+ },
+ {
+  "dci": "Prednisolona + neomicina + polimixina b",
+  "codigo": "15.1.1",
+  "grupo": 15,
+  "id_sugerido": "prednisolona-neomicina-polimixina-b"
+ },
+ {
+  "dci": "Rimexolona",
+  "codigo": "15.2.1",
+  "grupo": 15,
+  "id_sugerido": "rimexolona"
+ },
+ {
+  "dci": "Bendazac",
+  "codigo": "15.2.2",
+  "grupo": 15,
+  "id_sugerido": "bendazac-g15"
+ },
+ {
+  "dci": "Indometacina",
+  "codigo": "15.2.2",
+  "grupo": 15,
+  "id_sugerido": "indometacina-g15"
+ },
+ {
+  "dci": "Levobunolol",
+  "codigo": "15.4.3",
+  "grupo": 15,
+  "id_sugerido": "levobunolol"
+ },
+ {
+  "dci": "Acetazolamida",
+  "codigo": "15.4.5",
+  "grupo": 15,
+  "id_sugerido": "acetazolamida-g15"
+ },
+ {
+  "dci": "Acetilcisteína",
+  "codigo": "15.6.1",
+  "grupo": 15,
+  "id_sugerido": "acetilcisteina-g15"
+ },
+ {
+  "dci": "Álcool polivinílico",
+  "codigo": "15.6.1",
+  "grupo": 15,
+  "id_sugerido": "alcool-polivinilico"
+ },
+ {
+  "dci": "Água de hamamelis",
+  "codigo": "15.6.3",
+  "grupo": 15,
+  "id_sugerido": "agua-de-hamamelis"
+ },
+ {
+  "dci": "Pirenoxina",
+  "codigo": "15.6.3",
+  "grupo": 15,
+  "id_sugerido": "pirenoxina"
+ },
+ {
+  "dci": "Tegafur + uramustina",
+  "codigo": "16.1.3",
+  "grupo": 16,
+  "id_sugerido": "tegafur-uramustina"
+ },
+ {
+  "dci": "Teniposido",
+  "codigo": "16.1.5",
+  "grupo": 16,
+  "id_sugerido": "teniposido"
+ },
+ {
+  "dci": "Buserrelina",
+  "codigo": "16.2.1.3",
+  "grupo": 16,
+  "id_sugerido": "buserrelina"
+ },
+ {
+  "dci": "Glicofosfopeptical",
+  "codigo": "16.3",
+  "grupo": 16,
+  "id_sugerido": "glicofosfopeptical"
+ },
+ {
+  "dci": "Interferão alfa-2b",
+  "codigo": "16.3",
+  "grupo": 16,
+  "id_sugerido": "interferao-alfa-2b"
+ },
+ {
+  "dci": "Peginterferão alfa-2a",
+  "codigo": "16.3",
+  "grupo": 16,
+  "id_sugerido": "peginterferao-alfa-2a"
+ },
+ {
+  "dci": "Desferroxamina",
+  "codigo": "16.3",
+  "grupo": 16,
+  "id_sugerido": "desferroxamina-g16"
+ },
+ {
+  "dci": "Folinato de cálcio",
+  "codigo": "16.3",
+  "grupo": 16,
+  "id_sugerido": "folinato-de-calcio-g16"
+ },
+ {
+  "dci": "Vacina adsorvida pneumocócica",
+  "codigo": "18.1",
+  "grupo": 18,
+  "id_sugerido": "vacina-adsorvida-pneumococica"
+ },
+ {
+  "dci": "Vacina contra o meningococo",
+  "codigo": "18.1",
+  "grupo": 18,
+  "id_sugerido": "vacina-contra-o-meningococo"
+ },
+ {
+  "dci": "Vacina contra o papilomavírus",
+  "codigo": "18.1",
+  "grupo": 18,
+  "id_sugerido": "vacina-contra-o-papilomavirus"
+ },
+ {
+  "dci": "Vacina viva contra o rotavírus",
+  "codigo": "18.1",
+  "grupo": 18,
+  "id_sugerido": "vacina-viva-contra-o-rotavirus"
+ },
+ {
+  "dci": "Vacina viva contra o sarampo",
+  "codigo": "18.1",
+  "grupo": 18,
+  "id_sugerido": "vacina-viva-contra-o-sarampo"
+ },
+ {
+  "dci": "Lisado de colibacilos",
+  "codigo": "18.2",
+  "grupo": 18,
+  "id_sugerido": "lisado-de-colibacilos"
+ }
+]
