@@ -488,7 +488,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Carbonato de cálcio: Utilizável; ingestão total de cálcio ≤2500 mg/dia (a hipercalcemia permanente associa-se a efeitos adversos no feto). Prevenção de pré-eclâmpsia em dietas pobres em cálcio (não consta do RCM; confirmar).",
   "al": "Montado a partir das fichas dos componentes (não revisto). Carbonato de cálcio: Compatível: o cálcio passa para o leite, mas em doses terapêuticas não se preveem efeitos no lactente.",
   "tags": "calcio, catioes, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Carbonato de cálcio (ficha carbonato-de-calcio, validada), colecalciferol (ficha colecalciferol-g11, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Carbonato de cálcio (ficha carbonato-de-calcio, validada), colecalciferol (ficha colecalciferol-g11, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Cacit 1000 mg + 880 U.I. granulado efervescente (Infomed, MED ID 41335) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=41335&tipo_doc=rcm"
 },
 {
   "id": "acetato-de-calcio-carbonato",
@@ -558,7 +559,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Ketosteril Associação comprimido revestido (Infomed, MED ID 4803), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Ketosteril Associação comprimido revestido (Infomed, MED ID 4803), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4803&tipo_doc=rcm"
 },
 {
   "id": "levocarnitina",
@@ -580,7 +582,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Disocor 1000 mg/10 ml solução oral (Infomed, MED ID 2715), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Disocor 1000 mg/10 ml solução oral (Infomed, MED ID 2715), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2715&tipo_doc=rcm"
 },
 {
   "id": "alfatocoferol",
@@ -602,7 +605,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Ve 150 150 mg cápsula (Infomed, MED ID 9044), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Ve 150 150 mg cápsula (Infomed, MED ID 9044), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9044&tipo_doc=rcm"
 },
 {
   "id": "multivitaminas",
@@ -624,7 +628,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Vitalipid N Adulto Associação emulsão injetável (Infomed, MED ID 9247), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Vitalipid N Adulto Associação emulsão injetável (Infomed, MED ID 9247), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9247&tipo_doc=rcm"
 },
 {
   "id": "vitaminas-do-complexo-b-biotina",
@@ -646,7 +651,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Becozyme Forte Associação comprimido revestido (Infomed, MED ID 848), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Becozyme Forte Associação comprimido revestido (Infomed, MED ID 848), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=848&tipo_doc=rcm"
 },
 {
   "id": "carbonato-de-calcio-lactogluconato-de-calcio",
@@ -668,7 +674,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Calcium Sandoz Forte 875 mg + 1132 mg comprimido efervescente (Infomed, MED ID 1352), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Calcium Sandoz Forte 875 mg + 1132 mg comprimido efervescente (Infomed, MED ID 1352), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=1352&tipo_doc=rcm"
 },
 {
   "id": "aspartato-de-magnesio",
@@ -690,7 +697,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Magnesiocard 1229.6 mg pó para solução oral (Infomed, MED ID 5280), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Magnesiocard 1229.6 mg pó para solução oral (Infomed, MED ID 5280), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5280&tipo_doc=rcm"
 },
 {
   "id": "cloreto-de-magnesio",
@@ -712,7 +720,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Magnoral 1028.4 mg/10 ml solução oral (Infomed, MED ID 5291), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Magnoral 1028.4 mg/10 ml solução oral (Infomed, MED ID 5291), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5291&tipo_doc=rcm"
 },
 {
   "id": "electrolitos-glucose",
@@ -734,7 +743,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dioralyte (Sabor Groselha) Associação pó para solução oral (Infomed, MED ID 2676), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dioralyte (Sabor Groselha) Associação pó para solução oral (Infomed, MED ID 2676), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2676&tipo_doc=rcm"
 },
 {
   "id": "vitaminas-do-complexo-b",
@@ -756,7 +766,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Becozyme Forte Associação comprimido revestido (Infomed, MED ID 848), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Vitaminas do complexo B + Biotina; Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+  "fonte": "RCM português de Becozyme Forte Associação comprimido revestido (Infomed, MED ID 848), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Vitaminas do complexo B + Biotina; Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=848&tipo_doc=rcm"
 },
 {
   "id": "vitaminas-do-complexo-b-acido",
@@ -778,7 +789,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dagravit 8 Associação solução oral (Infomed, MED ID 2307), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol (correspondência aceite pelo RG a 18-12-2026)."
+  "fonte": "RCM português de Dagravit 8 Associação solução oral (Infomed, MED ID 2307), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol (correspondência aceite pelo RG a 18-12-2026).",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2307&tipo_doc=rcm"
 },
 {
   "id": "vitaminas-do-complexo-b-calcio",
@@ -800,6 +812,7 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dodepar Associação solução oral + pó para solução oral (Infomed, MED ID 2757), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vitaminas do complexo B + Folinato de cálcio (correspondência aceite pelo RG a 18-12-2026). O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 4.1.2); confirmar se a indicação corresponde ao subgrupo 11.3.3 do PT."
+  "fonte": "RCM português de Dodepar Associação solução oral + pó para solução oral (Infomed, MED ID 2757), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vitaminas do complexo B + Folinato de cálcio (correspondência aceite pelo RG a 18-12-2026). O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 4.1.2); confirmar se a indicação corresponde ao subgrupo 11.3.3 do PT.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2757&tipo_doc=rcm"
 }
 ]

@@ -3,7 +3,7 @@
 | # | Gravidade | Problema | Plano |
 |---|---|---|---|
 | P1 | Alta (clínica) | Nenhuma ficha validada contra o RCM em vigor | Revisão humana; Fase 2.4 |
-| P2 | Média | 453/459 fichas sem ligação ao RCM; 28 com marcas "(confirmar)" | Preencher a partir do Infomed |
+| P2 | Média | 5 fichas sem ligação ao RCM (20-12-2026, ver `docs/revisoes/2026-12-20-ligacoes-rcm.md`); 28 com marcas "(confirmar)" | Preencher a partir do Infomed |
 | P3 | Média | Sem código ATC, vias, monitorização, estado de validação | Fase 2 |
 | P5 | Média | `tags` escassas em várias fichas base limitam o verificador por classes | Rever com o RG |
 | P6 | Baixa | Categorias dos Índices (gravidez, aleitamento, pediatria) deduzidas por palavras-chave | Campos estruturados na Fase 2 |

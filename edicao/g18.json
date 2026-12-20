@@ -347,10 +347,11 @@
   "ped": "≥1 ano: formulação pediátrica.",
   "gr": "Usar se risco elevado.",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de FSME-IMMUN 0,5 ml suspensão injetável (Infomed, MED ID 37350) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
   "vias": "IM",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=37350&tipo_doc=rcm"
  },
  {
   "id": "vacina-herpes-zoster",
@@ -526,7 +527,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Rabipur 2.5 U.I./1 ml pó e solvente para solução injetável em seringa pré-cheia (Infomed, MED ID 600164), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Rabipur 2.5 U.I./1 ml pó e solvente para solução injetável em seringa pré-cheia (Infomed, MED ID 600164), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=600164&tipo_doc=rcm"
 },
 {
   "id": "vacina-pneumococica-poliosidica",
@@ -548,7 +550,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pneumovax 23 Associação solução injetável em seringa pré-cheia (Infomed, MED ID 585121), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pneumovax 23 Associação solução injetável em seringa pré-cheia (Infomed, MED ID 585121), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=585121&tipo_doc=rcm"
 },
 {
   "id": "lisado-de-escherichia-coli",
@@ -570,7 +573,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Uro-Vaxom 6 mg cápsula (Infomed, MED ID 8920), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Uro-Vaxom 6 mg cápsula (Infomed, MED ID 8920), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8920&tipo_doc=rcm"
 },
 {
   "id": "lisados-polibacterianos",
@@ -592,7 +596,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Lantigen B Associação suspensão oral (Infomed, MED ID 4894), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Lantigen B Associação suspensão oral (Infomed, MED ID 4894), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4894&tipo_doc=rcm"
 },
 {
   "id": "vacina-contra-a-difteria",
@@ -614,7 +619,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Boostrix Associação suspensão injetável em seringa pré-cheia (Infomed, MED ID 29792), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vacina contra a difteria, o tétano e a tosse convulsa."
+  "fonte": "RCM português de Boostrix Associação suspensão injetável em seringa pré-cheia (Infomed, MED ID 29792), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vacina contra a difteria, o tétano e a tosse convulsa.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=29792&tipo_doc=rcm"
 },
 {
   "id": "vacina-contra-o-haemophilus",
@@ -636,7 +642,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Hiberix 10 µg/0.5 ml pó e solvente para solução injetável (Infomed, MED ID 4236), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vacina contra o haemophilus tipo b."
+  "fonte": "RCM português de Hiberix 10 µg/0.5 ml pó e solvente para solução injetável (Infomed, MED ID 4236), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Vacina contra o haemophilus tipo b.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4236&tipo_doc=rcm"
 },
 {
   "id": "imunoglobulina-humana-contra",
@@ -658,7 +665,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Gammaglobulina Antihepatitis B P Behring 1000 U.I./5 ml solução injetável (Infomed, MED ID 47523), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Imunoglobulina humana contra a hepatite B."
+  "fonte": "RCM português de Gammaglobulina Antihepatitis B P Behring 1000 U.I./5 ml solução injetável (Infomed, MED ID 47523), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Imunoglobulina humana contra a hepatite B.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=47523&tipo_doc=rcm"
 },
 {
   "id": "vacina-papilomavirus",

@@ -1341,7 +1341,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Anandron 150 mg comprimido (Infomed, MED ID 10344), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Anandron 150 mg comprimido (Infomed, MED ID 10344), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=10344&tipo_doc=rcm"
 },
 {
   "id": "levofolinato-de-calcio-g16",
@@ -1363,7 +1364,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Levofolinato de Cálcio Farmoz 10 mg/ml solução injetável (Infomed, MED ID 31526), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 17); confirmar se a indicação corresponde ao subgrupo 16.3 do PT."
+  "fonte": "RCM português de Levofolinato de Cálcio Farmoz 10 mg/ml solução injetável (Infomed, MED ID 31526), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 17); confirmar se a indicação corresponde ao subgrupo 16.3 do PT.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=31526&tipo_doc=rcm"
 },
 {
   "id": "peginterferao-alfa-2a",

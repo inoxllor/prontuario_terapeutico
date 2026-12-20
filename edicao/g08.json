@@ -226,7 +226,8 @@
   "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente. Validada pelo RG em 20-12-2026.",
   "vias": "PO",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "rcm": "https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf"
  },
  {
   "id": "gliclazida",
@@ -2557,7 +2558,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Metilprednisolona: Utilizável se necessária. | lidocaína: Utilizar na gravidez só com indicação imperativa e na menor dose possível; atravessa a placenta (risco de depressão do SNC e cardiovascular no feto; bloqueio paracervical/pudendo: bradicardia fetal). Contrariamente à versão anterior da ficha, o RCM não afirma compatibilidade.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Metilprednisolona: Excretada no leite materno; tratamentos prolongados com doses elevadas podem afetar a função suprarrenal do lactente; se forem necessárias doses relativamente altas, evitar a amamentação. | lidocaína: Excretada no leite em pequenas quantidades; sem efeitos esperados no recém-nascido às doses recomendadas: pode continuar-se o tratamento durante a amamentação.",
   "tags": "corticoide, anestesico-local, antiarritmico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Metilprednisolona (ficha metilprednisolona, validada), lidocaína (ficha lidocaina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Metilprednisolona (ficha metilprednisolona, validada), lidocaína (ficha lidocaina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Depo-Medrol Com Lidocaína 40 mg/ml + 10 mg/ml suspensão injetável (Infomed, MED ID 2422) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2422&tipo_doc=rcm"
 },
 {
   "id": "glibenclamida-metformina",
@@ -2635,7 +2637,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Glibenclamida: Contraindicada: mudar para insulina na gravidez ou quando se planeia engravidar. | metformina: Pode ser usada.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Glibenclamida: Não usar durante a amamentação: mudar para insulina ou suspender a amamentação. | metformina: Excretada no leite materno; sem efeitos adversos observados em lactentes, mas amamentação não recomendada durante o tratamento (informação limitada); decidir pesando benefício e risco.",
   "tags": "antidiabetico-hipo, sulfonilureia, metformina, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Glibenclamida (ficha glibenclamida, não validada), metformina (ficha metformina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Glibenclamida (ficha glibenclamida, não validada), metformina (ficha metformina, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Glucovance 2.5 mg + 500 mg comprimido revestido por película (Infomed, MED ID 33407) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=33407&tipo_doc=rcm"
 },
 {
   "id": "estradiol-levonorgestrel",
@@ -2673,7 +2676,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Estradiol: Não indicado na gravidez: suspender imediatamente se grávida (a maioria dos estudos não indica teratogenicidade nem fetotoxicidade). Não indicado na amamentação. | levonorgestrel: Não interrompe gravidez estabelecida.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Estradiol: Não indicado durante a amamentação. | levonorgestrel: Passa para o leite materno; reduzir a exposição do lactente evitando amamentar pelo menos 8 h após a toma e desprezando o leite extraído nesse período.",
   "tags": "estrogenio, contracetivo-hormonal, progestativo, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Estradiol (ficha estradiol, validada), levonorgestrel (ficha levonorgestrel, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Estradiol (ficha estradiol, validada), levonorgestrel (ficha levonorgestrel, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Femsete Evo 1.5 mg + 0.525 mg adesivo transdérmico (Infomed, MED ID 37217) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=37217&tipo_doc=rcm"
 },
 {
   "id": "ganirrelix",
@@ -2718,7 +2722,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Qlaira Associação comprimido revestido por película (Infomed, MED ID 45896), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Qlaira Associação comprimido revestido por película (Infomed, MED ID 45896), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=45896&tipo_doc=rcm"
 },
 {
   "id": "cloromadinona-etinilestradiol",
@@ -2740,7 +2745,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Belara 2 mg + 0.03 mg comprimido revestido por película (Infomed, MED ID 39500), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Belara 2 mg + 0.03 mg comprimido revestido por película (Infomed, MED ID 39500), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=39500&tipo_doc=rcm"
 },
 {
   "id": "dienogest-valerato-de-estradiol-g8",
@@ -2762,7 +2768,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Qlaira Associação comprimido revestido por película (Infomed, MED ID 45896), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Qlaira Associação comprimido revestido por película (Infomed, MED ID 45896), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=45896&tipo_doc=rcm"
 },
 {
   "id": "nandrolona-g8",
@@ -2784,7 +2791,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Deca-Durabolin 50 mg/ml solução injetável (Infomed, MED ID 2373), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Deca-Durabolin 50 mg/ml solução injetável (Infomed, MED ID 2373), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2373&tipo_doc=rcm"
 },
 {
   "id": "cetoconazol-cushing",
@@ -2829,7 +2837,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Humulin M3 100 U.I./ml (30% + 70%) suspensão injetável (Infomed, MED ID 4346), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Insulina humana (solúvel + isofânica). Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+  "fonte": "RCM português de Humulin M3 100 U.I./ml (30% + 70%) suspensão injetável (Infomed, MED ID 4346), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Insulina humana (solúvel + isofânica). Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4346&tipo_doc=rcm"
 },
 {
   "id": "etinilestradiol-etonogestrel",
@@ -2851,6 +2860,7 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Circlet 0.015 mg/24 h + 0.12 mg/24 h sistema de libertação vaginal (Infomed, MED ID 50420), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Circlet 0.015 mg/24 h + 0.12 mg/24 h sistema de libertação vaginal (Infomed, MED ID 50420), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=50420&tipo_doc=rcm"
 }
 ]
