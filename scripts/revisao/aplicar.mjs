@@ -23,5 +23,5 @@ const ids = idsMarcados(corpo);
 const r = aplicar(raiz, ids, data, revisor);
 const rel = { data, revisor, marcadas: ids, ...r };
 if (opt("--relatorio")) writeFileSync(opt("--relatorio"), JSON.stringify(rel, null, 1) + "\n");
-console.log(`Validadas: ${r.validadas.length}. Recusadas: ${r.recusadas.length}.`);
+console.log(`Validadas: ${r.validadas.length}. Já validadas antes: ${r.jaValidadas.length}. Recusadas: ${r.recusadas.length}.`);
 for (const x of r.recusadas) console.log(`  ${x.id}: ${x.motivo}`);

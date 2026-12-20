@@ -68,6 +68,8 @@ jobs:
           import json
           r = json.load(open('/tmp/validacao.json'))
           print(f"Validadas: {len(r['validadas'])} ({', '.join('`'+i+'`' for i in r['validadas']) or 'nenhuma'}).")
+          if r.get('jaValidadas'):
+              print(f"\nJá estavam validadas: {len(r['jaValidadas'])}.")
           if r['recusadas']:
               print("\nNão aplicadas:")
               for x in r['recusadas']:
