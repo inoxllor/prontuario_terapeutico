@@ -169,19 +169,21 @@ test("ficha validada mostra quem validou e quando", async ({ page }) => {
   await abrirFicha(page, "oxigenio");
   await expect(page.locator("article.mono .meta")).toContainText("Validada pelo RG em 12-12-2026");
 });
-test("grupo 21 Plantas medicinais: aparece no índice e as fichas abrem como não validadas", async ({ page }) => {
+test("grupo 21 Plantas medicinais: aparece no índice e as fichas abrem com o estado de validação", async ({ page }) => {
   await abrir(page);
   await expect(page.locator('#idx button[data-g="21"]')).toContainText("Plantas medicinais");
   await abrirFicha(page, "hipericao");
   await expect(page.locator("article.mono .grp")).toContainText("21 Plantas medicinais");
-  await expect(page.locator("article.mono .meta")).not.toContainText("Validada pelo");
+  // validada pelo RG no lote #127 (D34)
+  await expect(page.locator("article.mono .meta")).toContainText("Validada pelo RG em 20-12-2026");
 });
 test("grupo 22 psicadélicos: aparece no índice e a ficha mostra o aviso sem AIM", async ({ page }) => {
   await abrir(page);
   await expect(page.locator('#idx button[data-g="22"]')).toContainText("Em investigação: psicadélicos");
   await abrirFicha(page, "psilocibina");
   await expect(page.locator("article.mono .semaim")).toContainText("Sem AIM em Portugal/UE");
-  await expect(page.locator("article.mono .meta")).not.toContainText("Validada pelo");
+  // validada pelo RG no lote #128 (D34): o aviso sem AIM continua visível
+  await expect(page.locator("article.mono .meta")).toContainText("Validada pelo RG em 20-12-2026");
 });
 test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ page }) => {
   await abrir(page);

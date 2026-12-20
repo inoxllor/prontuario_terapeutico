@@ -71,8 +71,10 @@
   "ped": "IM 0,025 mg/kg/dia em 2 tomas (uso especializado).",
   "gr": "Usar só se necessária.",
   "tags": "anti-histaminico, sedativo, anticolinergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
-  "vias": "PO, IV, IM"
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "vias": "PO, IV, IM",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "desloratadina",

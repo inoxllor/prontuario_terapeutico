@@ -347,8 +347,10 @@
   "ped": "≥1 ano: formulação pediátrica.",
   "gr": "Usar se risco elevado.",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
-  "vias": "IM"
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "vias": "IM",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "vacina-herpes-zoster",

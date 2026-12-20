@@ -260,8 +260,10 @@
   "ped": "<16 anos: contraindicado.",
   "gr": "Contraindicado (potencial aneugénico).",
   "tags": "relaxante-muscular",
-  "fonte": "Fonte regulamentar europeia: texto harmonizado de RCM para tiocolquicosido sistémico, anexo 5, secção 4.2 (p. 63), incluído no documento EMA/PASS, versão 2 de 08-08-2016; consultado em 16-12-2026. Confirma os limites oral/IM, a indicação restrita e a idade mínima de 16 anos. Não é confirmação do RCM português atualmente em vigor; posologia provisória, a reconciliar com o RCM PT da apresentação/titular.",
-  "vias": "PO, IM"
+  "fonte": "Fonte regulamentar europeia: texto harmonizado de RCM para tiocolquicosido sistémico, anexo 5, secção 4.2 (p. 63), incluído no documento EMA/PASS, versão 2 de 08-08-2016; consultado em 16-12-2026. Confirma os limites oral/IM, a indicação restrita e a idade mínima de 16 anos. Não é confirmação do RCM português atualmente em vigor; posologia provisória, a reconciliar com o RCM PT da apresentação/titular. Validada pelo RG em 20-12-2026.",
+  "vias": "PO, IM",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "tizanidina",
@@ -1478,7 +1480,9 @@
   "tags": "antiemetico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84781/FT_84781.html",
-  "fonte": "Ficha técnica Aprepitant Sandoz 125 mg/80 mg (AEMPS/CIMA, Espanha, nreg 84781), de 13-08-2026, consultada em 12-12-2026. Confirmar no RCM português."
+  "fonte": "Ficha técnica Aprepitant Sandoz 125 mg/80 mg (AEMPS/CIMA, Espanha, nreg 84781), de 13-08-2026, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "metilfenidato",
@@ -1760,7 +1764,9 @@
   "tags": "benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48986/FT_48986.html",
-  "fonte": "Ficha técnica Tranxilium 5, 10 e 15 mg (AEMPS/CIMA, Espanha, nreg 48986), de 03-07-2023, consultada em 12-12-2026. Confirmar no RCM português."
+  "fonte": "Ficha técnica Tranxilium 5, 10 e 15 mg (AEMPS/CIMA, Espanha, nreg 48986), de 03-07-2023, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "quetiapina",
@@ -2087,7 +2093,9 @@
   "tags": "antipsicotico, qt, sedativo, anticolinergico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/42934/FT_42934.html",
-  "fonte": "Ficha técnica Largactil 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 42934), de 03-07-2023, consultada em 12-12-2026. Confirmar no RCM português."
+  "fonte": "Ficha técnica Largactil 100 mg comprimidos (AEMPS/CIMA, Espanha, nreg 42934), de 03-07-2023, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "amissulprida",
@@ -2137,7 +2145,9 @@
   "tags": "antipsicotico, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/69796/FT_69796.html",
-  "fonte": "Ficha técnica Amisulprida Normon 100 mg (AEMPS/CIMA, Espanha, nreg 69796), de 10-02-2025, consultada em 12-12-2026. Confirmar no RCM português."
+  "fonte": "Ficha técnica Amisulprida Normon 100 mg (AEMPS/CIMA, Espanha, nreg 69796), de 10-02-2025, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "amitriptilina",

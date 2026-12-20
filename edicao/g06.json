@@ -197,8 +197,10 @@
   "ped": "Uso especializado.",
   "gr": "Utilizável.",
   "tags": "catioes",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
-  "vias": "PO"
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "vias": "PO",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "misoprostol",

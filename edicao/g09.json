@@ -467,8 +467,10 @@
   "ped": "Contraindicada <12 anos.",
   "gr": "Contraindicada no 3.º trimestre; evitar.",
   "tags": "aine",
-  "fonte": "EMA, texto harmonizado do Anexo III do procedimento do artigo 107 para nimesulida sistémica, secções 4.1–4.4 (inclui 2.ª linha, posologia, duração máxima e restrições hepáticas/renais); consultado em 16-12-2026: https://www.ema.europa.eu/es/documents/referral/nimesulide-article-107-procedures-annex-iii_es.pdf. Fonte regulamentar europeia, não RCM português específico; posologia provisória até confirmação no RCM PT em vigor.",
-  "vias": "PO"
+  "fonte": "EMA, texto harmonizado do Anexo III do procedimento do artigo 107 para nimesulida sistémica, secções 4.1–4.4 (inclui 2.ª linha, posologia, duração máxima e restrições hepáticas/renais); consultado em 16-12-2026: https://www.ema.europa.eu/es/documents/referral/nimesulide-article-107-procedures-annex-iii_es.pdf. Fonte regulamentar europeia, não RCM português específico; posologia provisória até confirmação no RCM PT em vigor. Validada pelo RG em 20-12-2026.",
+  "vias": "PO",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "metotrexato",

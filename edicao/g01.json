@@ -105,7 +105,9 @@
 "tags": "penicilina, betalactamico",
 "vias": "IV",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/89096/FT_89096.html",
-"fonte": "Ficha técnica Ampicilina Antibiotice 500 mg e 1 g pó para solução injetável/perfusão (AEMPS/CIMA, Espanha; registos 89096/89095), secções 4.1–4.4; texto revisto em 12-2025, consultado em 17-12-2026. Fonte principal de trabalho CIMA; a secção renal contém campos numéricos incompletos, assinalados na posologia. Não confirma AIM ou comercialização em Portugal. Revisão clínica pendente."
+"fonte": "Ficha técnica Ampicilina Antibiotice 500 mg e 1 g pó para solução injetável/perfusão (AEMPS/CIMA, Espanha; registos 89096/89095), secções 4.1–4.4; texto revisto em 12-2025, consultado em 17-12-2026. Fonte principal de trabalho CIMA; a secção renal contém campos numéricos incompletos, assinalados na posologia. Não confirma AIM ou comercialização em Portugal. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "flucloxacilina",
@@ -1142,7 +1144,7 @@
 "grupo": 1,
 "cod": "1.1.2.3",
 "marcas": "Antadar; Cefotaxima Labesfal; Fotaxil; genéricos",
-"apres": "Pó para solução injetável 500 mg/2 ml, 1000 mg/4 ml; Pó para solução injetável ou para perfusão 1000 mg [Infomed, 18-12-2026; não validado]",
+"apres": "Pó para solução injetável 500 mg/2 ml, 1000 mg/4 ml; Pó para solução injetável ou para perfusão 1000 mg [Infomed, 18-12-2026]",
 "ind": "Infeções graves por bactérias sensíveis, ou antes da identificação do agente: respiratórias, ORL, renais e urinárias, pele e tecidos moles, osso e articulações (osteomielite, artrite séptica), ginecológicas (incl. gonorreia), abdominais (incl. peritonite), meningite bacteriana, doença de Lyme (estádios II e III), sépsis, endocardite. Profilaxia perioperatória em doentes de maior risco.",
 "ea": "Diarreia, anorexia, náuseas, vómitos, colite pseudomembranosa; reações no local de injeção (flebite, dor); exantema, prurido, urticária; eosinofilia, granulocitopenia, trombocitopenia, raramente agranulocitose e anemia hemolítica; ↑ transaminases e bilirrubina; convulsões e encefalopatia (doses altas, IR); anafilaxia; arritmia com injeção rápida por cateter venoso central; reação de Jarisch-Herxheimer (borreliose).",
 "ci": "Hipersensibilidade à cefotaxima ou aos excipientes; antecedentes de hipersensibilidade imediata ou grave a cefalosporinas; reação anafilática a penicilinas ou outros betalactâmicos. Formulação com lidocaína (IM): não usar em crianças <30 meses.",
@@ -1174,7 +1176,9 @@
 "tags": "cefalosporina, betalactamico",
 "vias": "IV, IM",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/57720/FT_57720.html",
-"fonte": "Ficha técnica Cefotaxima Normon 1 g polvo y disolvente para solución inyectable (AEMPS/CIMA, Espanha, nreg 57720), de 14-07-2025, consultada em 12-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Cefotaxima Normon 1 g polvo y disolvente para solución inyectable (AEMPS/CIMA, Espanha, nreg 57720), de 14-07-2025, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "aztreonam",
@@ -1204,7 +1208,9 @@
 "tags": "betalactamico",
 "vias": "IV, IM",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/57781/FT_57781.html",
-"fonte": "Ficha técnica Azactam 1 g polvo para solución inyectable (AEMPS/CIMA, Espanha, nreg 57781), de 31-07-2025, consultada em 12-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Azactam 1 g polvo para solución inyectable (AEMPS/CIMA, Espanha, nreg 57781), de 31-07-2025, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "eritromicina",
@@ -1269,7 +1275,9 @@
 "tags": "macrolido, qt, inibidor-cyp3a4",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/39690/FT_39690.html",
-"fonte": "Ficha técnica Eritromicina Normon 500 mg comprimidos recubiertos (AEMPS/CIMA, Espanha, nreg 39690), de 16-05-2023, consultada em 12-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Eritromicina Normon 500 mg comprimidos recubiertos (AEMPS/CIMA, Espanha, nreg 39690), de 16-05-2023, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "itraconazol",
@@ -1599,7 +1607,9 @@
 "tags": "qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/pdfs/es/ft/63764/FT_63764.html.pdf",
-"fonte": "Ficha técnica Riamet 20 mg/120 mg comprimidos (AEMPS/CIMA, Espanha; registo 63764), secções 4.1–4.2; consultada em 17-12-2026. Fonte principal de trabalho CIMA; correspondência de substâncias, concentração e forma oral. Não confirma AIM ou comercialização em Portugal. Revisão clínica pendente."
+"fonte": "Ficha técnica Riamet 20 mg/120 mg comprimidos (AEMPS/CIMA, Espanha; registo 63764), secções 4.1–4.2; consultada em 17-12-2026. Fonte principal de trabalho CIMA; correspondência de substâncias, concentração e forma oral. Não confirma AIM ou comercialização em Portugal. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "fenoximetilpenicilina",
@@ -1634,7 +1644,9 @@
 "tags": "penicilina, betalactamico",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/56749/FT_56749.html",
-"fonte": "Ficha técnica Penilevel 250 mg polvo para solución oral (AEMPS/CIMA, Espanha, nreg 56749), de 29-07-2026, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Penilevel 250 mg polvo para solución oral (AEMPS/CIMA, Espanha, nreg 56749), de 29-07-2026, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "pivmecilinam",
@@ -1642,7 +1654,7 @@
 "grupo": 1,
 "cod": "1.1.1.5",
 "marcas": "Selexid; Pivmecilinam Aurobindo; genéricos",
-"apres": "Comprimido revestido 200 mg [Infomed, 18-12-2026; não validado]",
+"apres": "Comprimido revestido 200 mg [Infomed, 18-12-2026]",
 "ind": "Cistite aguda não complicada por bactérias sensíveis ao mecilinam, em adultos.",
 "ea": "Frequentes: náuseas, diarreia, candidíase vulvovaginal. Pouco frequentes: vómitos, dor abdominal, dispepsia, úlcera esofágica, esofagite, ulceração oral; colite por C. difficile; trombocitopenia; reação anafilática; ↓ carnitina; cefaleia, tonturas, vertigem; alteração da função hepática; exantema, urticária, prurido. Frequência desconhecida: choque anafilático, angioedema, reações cutâneas graves (DRESS, SJS, NET).",
 "ci": "Hipersensibilidade ao pivmecilinam, a penicilinas ou a cefalosporinas ou aos excipientes. Qualquer perturbação que agrave o trânsito esofágico. Défice grave de carnitina de causa genética (défice do transportador de carnitina, acidúria metilmalónica, acidemia propiónica).",
@@ -1669,7 +1681,9 @@
 "tags": "penicilina, betalactamico",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/81499/FT_81499.html",
-"fonte": "Ficha técnica Selexid 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 81499), de 01-03-2024, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Selexid 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 81499), de 01-03-2024, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "cefoxitina",
@@ -1677,7 +1691,7 @@
 "grupo": 1,
 "cod": "1.1.2.2",
 "marcas": "Atralxitina; Cefoxitina Basi; Cefoxitina Hikma; Cefoxitina Labesfal; genéricos",
-"apres": "Pó e solvente para solução injetável 1000 mg/10 ml; Pó para solução injetável 1000 mg [Infomed, 18-12-2026; não validado]",
+"apres": "Pó e solvente para solução injetável 1000 mg/10 ml; Pó para solução injetável 1000 mg [Infomed, 18-12-2026]",
 "ind": "Adultos e adolescentes, após consulta de especialista em doenças infecciosas, quando há (suspeita de) agente sensível ou os antibacterianos habituais não são adequados: infeções urinárias complicadas, pielonefrite. Pode ser útil em infeções intra-abdominais e algumas ginecológicas. Não indicada na meningite bacteriana.",
 "ea": "Frequência desconhecida: anafilaxia; eosinofilia, leucopenia, neutropenia/agranulocitose, anemia (incl. hemolítica), trombocitopenia, falência medular; tromboflebite no local IV; náuseas, vómitos, diarreia, colite pseudomembranosa; encefalopatia (confusão, alteração da consciência, convulsões, movimentos anormais), sobretudo com sobredosagem ou IR; ↑ transaminases.",
 "ci": "Hipersensibilidade à cefoxitina, a outra cefalosporina ou aos excipientes. Antecedentes de hipersensibilidade grave (ex.: anafilaxia) a outro betalactâmico (penicilinas, monobactamos, carbapenemes).",
@@ -1709,7 +1723,9 @@
 "tags": "cefalosporina, betalactamico",
 "vias": "IV",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/84251/FT_84251.html",
-"fonte": "Ficha técnica Cefoxitina LDP Laboratorios Torlan 1 g polvo para solución inyectable y para perfusión (AEMPS/CIMA, Espanha, nreg 84251), de 10-06-2019, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Cefoxitina LDP Laboratorios Torlan 1 g polvo para solución inyectable y para perfusión (AEMPS/CIMA, Espanha, nreg 84251), de 10-06-2019, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "cefditoreno",
@@ -1739,7 +1755,9 @@
 "tags": "cefalosporina, betalactamico",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/65943/FT_65943.html",
-"fonte": "Ficha técnica Meiact 200 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 65943), de 17-04-2026, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Meiact 200 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 65943), de 17-04-2026, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "minociclina",
@@ -1747,7 +1765,7 @@
 "grupo": 1,
 "cod": "1.1.6",
 "marcas": "Minocin; Cipancin; Minotrex; Minociclina Melora; genéricos",
-"apres": "Cápsula 100 mg; Comprimido revestido 100 mg [Infomed, 18-12-2026; não validado]",
+"apres": "Cápsula 100 mg; Comprimido revestido 100 mg [Infomed, 18-12-2026]",
 "ind": "Infeções por microrganismos sensíveis: uretrite não gonocócica não complicada; traqueobronquite aguda por Mycoplasma pneumoniae; tracoma; sífilis, actinomicose ou carbúnculo em doentes alérgicos à penicilina.",
 "ea": "Frequentes: trombocitopenia, neutropenia, eosinofilia; urticária, angioedema. Raras: anemia hemolítica; anafilaxia, púrpura, pericardite, exacerbação de lúpus, síndrome semelhante a lúpus, infiltrados pulmonares eosinofílicos, doença do soro, vasculite. Desconhecida: leucopenia, pancitopenia, agranulocitose; sobrecrescimento de microrganismos não sensíveis; colite por C. difficile; fotossensibilidade; hipertensão intracraniana; descoloração dentária (crianças).",
 "ci": "Hipersensibilidade à minociclina ou aos excipientes. Insuficiência hepática grave. Insuficiência renal grave. Gravidez e amamentação. Crianças <8 anos. Metoxiflurano (toxicidade renal fatal).",
@@ -1794,7 +1812,9 @@
 "tags": "tetraciclina",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/51179/FT_51179.html",
-"fonte": "Ficha técnica Minocin 100 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 51179), de 21-10-2025, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Minocin 100 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 51179), de 21-10-2025, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "espiramicina",
@@ -1802,7 +1822,7 @@
 "grupo": 1,
 "cod": "1.1.8",
 "marcas": "Rovamycine",
-"apres": "Comprimido revestido 1500000 U.I. [Infomed, 18-12-2026; não validado]",
+"apres": "Comprimido revestido 1500000 U.I. [Infomed, 18-12-2026]",
 "ind": "Faringoamigdalite; otite; sinusite; infeções da cavidade oral; gonococias; toxoplasmose.",
 "ea": "Muito frequentes: parestesias transitórias ocasionais. Frequentes: disgeusia transitória; dor abdominal, náuseas, vómitos, diarreia, colite pseudomembranosa. Desconhecida: hemólise aguda (défice de G6PD), leucopenia, neutropenia; choque anafilático, vasculite (incl. púrpura de Henoch-Schönlein); arritmia ventricular, taquicardia ventricular, torsade de pointes; reações cutâneas graves (SJS, NET, PEGA).",
 "ci": "Hipersensibilidade à espiramicina ou aos excipientes.",
@@ -1829,7 +1849,9 @@
 "tags": "macrolido, qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/49735/FT_49735.html",
-"fonte": "Ficha técnica Rovamycine 1,5 millones de UI comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 49735), de 05-05-2025, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Rovamycine 1,5 millones de UI comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 49735), de 05-05-2025, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "roxitromicina",
@@ -1864,7 +1886,9 @@
 "tags": "macrolido, qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/64803/FT_64803.html",
-"fonte": "Ficha técnica Roxitromicina Sandoz 150 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 64803), de 21-12-2021, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Roxitromicina Sandoz 150 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 64803), de 21-12-2021, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "norfloxacina",
@@ -1872,7 +1896,7 @@
 "grupo": 1,
 "cod": "1.1.10",
 "marcas": "Uroflox; Norazan; Laboxin; Quinoxin; Norfloxacina Vitória; genéricos; Chibroxol (oftálmico)",
-"apres": "Comprimido revestido 400 mg [Infomed, 18-12-2026; não validado]",
+"apres": "Comprimido revestido 400 mg [Infomed, 18-12-2026]",
 "ind": "Adultos, bactérias aeróbias sensíveis: cistite aguda não complicada (só quando não for apropriado outro antibacteriano habitual); prostatite bacteriana; orquiepididimite e uretrite (incluindo gonocócica sensível); infeções urinárias complicadas (exceto pielonefrite complicada); cistite aguda complicada.",
 "ea": "Frequentes: cefaleia, tonturas, náuseas. Pouco/raras/muito raras: candidíase vaginal; leucopenia, neutropenia, eosinofilia, trombocitopenia, anemia hemolítica (défice de G6PD); hipersensibilidade (anafilaxia, angioedema, urticária, nefrite intersticial, vasculite); alterações do humor, insónia, depressão, ansiedade, confusão, reações psicóticas; sonolência, vertigem, convulsões, neuropatia periférica; tendinite e rotura de tendões; fotossensibilidade; reações graves, incapacitantes e possivelmente irreversíveis (musculoesqueléticas, nervosas, psiquiátricas, sensoriais); prolongamento do QT.",
 "ci": "Hipersensibilidade à norfloxacina, a outra quinolona ou aos excipientes. Tizanidina. Antecedentes de tendinite e/ou rotura de tendão com fluoroquinolonas. Gravidez, amamentação e crianças e adolescentes em crescimento.",
@@ -1924,7 +1948,9 @@
 "tags": "quinolona, fluoroquinolona, qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/68627/FT_68627.html",
-"fonte": "Ficha técnica Norfloxacino Cinfa 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 68627), de 28-05-2025, consultada em 14-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Norfloxacino Cinfa 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 68627), de 28-05-2025, consultada em 14-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {"id":"neomicina",
 "dci":"Neomicina",
@@ -1951,8 +1977,10 @@
 "tags":"aminoglicosido, antibiotico, antiinfeccioso",
 "vias":"PO",
 "rcm":"https://cima.aemps.es/cima/dochtml/ft/45462/FT_45462.html",
-"fonte":"Ficha técnica Neomicina Salvat 500 mg comprimidos, AEMPS/CIMA (Espanha), n.º de registo 45462; documento com data indicada de 07-08-2026; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor.",
-"notas":"Ficha provisória criada a partir da apresentação oral de neomicina 500 mg da CIMA. A correspondência de princípio ativo não confirma que esta apresentação esteja autorizada/comercializada em Portugal. Posologia limitada às duas indicações e à população adulta descritas na secção 4.2 da FT. Revisão clínica e confirmação no Infomed/RCM português pendentes."},
+"fonte":"Ficha técnica Neomicina Salvat 500 mg comprimidos, AEMPS/CIMA (Espanha), n.º de registo 45462; documento com data indicada de 07-08-2026; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor. Validada pelo RG em 20-12-2026.",
+"notas":"Ficha provisória criada a partir da apresentação oral de neomicina 500 mg da CIMA. A correspondência de princípio ativo não confirma que esta apresentação esteja autorizada/comercializada em Portugal. Posologia limitada às duas indicações e à população adulta descritas na secção 4.2 da FT. Revisão clínica e confirmação no Infomed/RCM português pendentes.",
+"validada":"2026-12-20",
+"revisor":"RG"},
 {"id":"ofloxacina",
 "dci":"Ofloxacina",
 "grupo":1,
@@ -1978,15 +2006,17 @@
 "tags":"fluoroquinolona, antibiotico",
 "vias":"PO",
 "rcm":"https://cima.aemps.es/cima/dochtml/ft/59653/FT_59653.html",
-"fonte":"Ficha técnica OFLOVIR 200 mg comprimidos revestidos por película, AEMPS/CIMA (Espanha), n.º de registo 59653; documento indicado na API CIMA como datado de 20-06-2025; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor.",
-"notas":"Ficha provisória baseada exclusivamente na apresentação oral de ofloxacina 200 mg descrita na FT CIMA. A correspondência não confirma AIM/comercialização em Portugal. As restrições de utilização de fluoroquinolonas, indicações, população e ajustes por função renal/hepática devem ser confirmados no RCM português em vigor. Revisão clínica pendente."},
+"fonte":"Ficha técnica OFLOVIR 200 mg comprimidos revestidos por película, AEMPS/CIMA (Espanha), n.º de registo 59653; documento indicado na API CIMA como datado de 20-06-2025; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor. Validada pelo RG em 20-12-2026.",
+"notas":"Ficha provisória baseada exclusivamente na apresentação oral de ofloxacina 200 mg descrita na FT CIMA. A correspondência não confirma AIM/comercialização em Portugal. As restrições de utilização de fluoroquinolonas, indicações, população e ajustes por função renal/hepática devem ser confirmados no RCM português em vigor. Revisão clínica pendente.",
+"validada":"2026-12-20",
+"revisor":"RG"},
 {
 "id": "cefaclor",
 "dci": "Cefaclor",
 "grupo": 1,
 "cod": "1.1.2.2",
-"marcas": "Ceclor, Ceclor Retard [Infomed, 18-12-2026; não validado]",
-"apres": "Cápsula 500 mg; Comprimido de libertação modificada 750 mg; Pó para suspensão oral 250 mg/5 ml, 375 mg/5 ml [Infomed, 18-12-2026; não validado]",
+"marcas": "Ceclor, Ceclor Retard [Infomed, 18-12-2026]",
+"apres": "Cápsula 500 mg; Comprimido de libertação modificada 750 mg; Pó para suspensão oral 250 mg/5 ml, 375 mg/5 ml [Infomed, 18-12-2026]",
 "ind": "Tratamento de sinusite bacteriana aguda em adultos e crianças a partir de um mês de idade. Tratamento de otite média aguda em adultos e crianças a partir de um mês de idade. Tratamento de amigdalite e faringite estreptocócica aguda em adultos e crianças a partir de um mês de idade. Tratamento da exacerbação aguda da bronquite crónica em adultos e crianças a partir de um mês de idade. Tratamento de cistite não complicada em adultos e crianças a partir de um mês de idade. Tratamento de infeções não complicadas da pele e dos tecidos moles em adultos e crianças a partir de um mês de idade.",
 "ea": "Frequentes/Comuns: diarreia (numa pequena proporção de doentes). Raros: náuseas, vómitos, nefrite intersticial reversível, hepatite transitória, icterícia colestática, trombocitopenia. Graves: reações graves de hipersensibilidade (incluindo síndrome de Stevens-Johnson, necrólise epidérmica tóxica e anafilaxia); reações semelhantes à doença do soro (eritema multiforme, exantemas com artrite/artralgia, com ou sem febre; mais frequentes em crianças). Outros comunicados: erupção morbiliforme, urticária, prurido, eosinofilia e elevações ligeiras de AST, ALT e fosfatase alcalina.",
 "ci": "Hipersensibilidade à substância ativa (cefaclor) ou a qualquer um dos excipientes.",
@@ -1999,18 +2029,20 @@
 "ped": "Não recomendado em crianças com menos de um mês de idade. Crianças a partir de um mês de idade: dose habitual de 20 mg/kg/dia fracionada de 8 em 8 horas; bronquite: 20 mg/kg/dia fracionada de 8 em 8 horas; infeções mais graves, otite média, sinusite e microrganismos menos sensíveis: 40 mg/kg/dia em doses fracionadas (máximo de 1 g/dia). Regime opcional em duas tomas diárias para faringite (20 mg/kg/dia dividida de 12 em 12 horas) e otite média (40 mg/kg/dia dividida de 12 em 12 horas).",
 "gr": "A segurança durante a gravidez não foi estabelecida. Embora estudos em animais não tenham indicado danos diretos ou indiretos no desenvolvimento do embrião, feto, curso da gestação ou desenvolvimento peri e pós-natal, o cefaclor apenas deve ser administrado na gravidez se for claramente necessário.",
 "al": "O cefaclor é excretado no leite materno humano. Dado que os efeitos no lactente são desconhecidos, deve ser administrado com precaução em mulheres a amamentar.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/59825/FT_59825.html",
-"fonte": "Ficha técnica CECLOR 250 mg/5 ml GRANULADO PARA SUSPENSIÓN ORAL (AEMPS/CIMA, Espanha, nreg 59825), de 14-01-2020, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 17-12-2026) a partir da FT espanhola; não revisto por humano."
+"fonte": "Ficha técnica CECLOR 250 mg/5 ml GRANULADO PARA SUSPENSIÓN ORAL (AEMPS/CIMA, Espanha, nreg 59825), de 14-01-2020, consultada em 17-12-2026. Autorização revogada em Espanha. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 17-12-2026) a partir da FT espanhola. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "colistimetato-de-sodio",
 "dci": "Colistimetato de sódio",
 "grupo": 1,
 "cod": "1.1.11",
-"marcas": "Colixin, Colobreathe, Promixin; genéricos (3 titulares) [Infomed, 18-12-2026; não validado]",
-"apres": "Pó para inalação, cápsula 1662500 U.I.; Pó para solução injetável ou para solução para inalação por nebulização 1000000 U.I., 2000000 U.I.; Pó para solução para inalação por nebulização 1000000 U.I. [Infomed, 18-12-2026; não validado]",
+"marcas": "Colixin, Colobreathe, Promixin; genéricos (3 titulares) [Infomed, 18-12-2026]",
+"apres": "Pó para inalação, cápsula 1662500 U.I.; Pó para solução injetável ou para solução para inalação por nebulização 1000000 U.I., 2000000 U.I.; Pó para solução para inalação por nebulização 1000000 U.I. [Infomed, 18-12-2026]",
 "ind": "Tratamento de infeções graves causadas por determinados agentes patogénicos aeróbios Gram-negativos em adultos e crianças, incluindo recém-nascidos, com opções de tratamento limitadas. Tratamento de infeções pulmonares crónicas causadas por Pseudomonas aeruginosa em doentes com fibrose quística, em adultos e doentes pediátricos.",
 "ea": "Frequentes (via inalatória): tosse e broncospasmo (cerca de 10% dos doentes), manifestados por aperto torácico e descida do VEF1. Frequência não referida / graves: neurotoxicidade (tonturas, parestesias faciais transitórias, fala arrastada, instabilidade vasomotora, perturbações visuais, confusão, psicose e apneia); deterioração da função renal/nefrotoxicidade (geralmente reversível); pseudo-síndrome de Bartter (via IV); reações de hipersensibilidade (erupções cutâneas); dor de garganta, irritação bucal ou candidíase; irritação local no local de injeção.",
 "ci": "Hipersensibilidade conhecida ao colistimetato de sódio.",
@@ -2023,10 +2055,12 @@
 "ped": "Via intravenosa: crianças com peso <= 40 kg: 75.000-150.000 UI/kg/dia divididas em 3 doses, calculadas pelo peso corporal magro e maturidade renal (doses > 150.000 UI/kg/dia descritas na fibrose quística; sem dados sobre dose de carga em estado crítico ou recomendações na insuficiência renal); crianças > 40 kg: considerar dose de adultos. Via inalatória: crianças < 2 anos: 0,5-1 MUI duas vezes ao dia (máximo 2 MUI/dia); crianças >= 2 anos: 1-2 MUI duas a três vezes ao dia (máximo 6 MUI/dia). Vias intratecal e intraventricular: sem recomendações concretas em crianças.",
 "gr": "Segurança no uso em mulheres grávidas não estabelecida. O fármaco atravessa a barreira placentária, existindo risco de toxicidade fetal; estudos em animais são insuficientes quanto à reprodução. Só deve ser administrado durante a gravidez se os benefícios superarem qualquer risco potencial.",
 "al": "O colistimetato de sódio é excretado no leite materno, pelo que a amamentação deve ser evitada durante o tratamento.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "",
 "vias": "IV, inalatória",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/74156/FT_74156.html",
-"fonte": "Ficha técnica COLIXIN 1MUI. POLVO PARA SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 74156), de 12-12-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 17-12-2026) a partir da FT espanhola; não revisto por humano."
+"fonte": "Ficha técnica COLIXIN 1MUI. POLVO PARA SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 74156), de 12-12-2025, consultada em 17-12-2026. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 17-12-2026) a partir da FT espanhola. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "lincomicina",
@@ -2047,10 +2081,12 @@
 "ped": "Adolescentes a partir dos 12 anos (capazes de engolir cápsulas inteiras): 30 mg/kg/dia divididos em 3 ou 4 doses iguais; em infeções mais graves, até 60 mg/kg/dia divididos em 3 ou 4 doses iguais; dose máxima de 500 mg por toma. Crianças de 1 mês a 12 anos: o uso de cápsulas não é adequado. Crianças com menos de 1 mês: segurança e eficácia não estabelecidas (sem dados).",
 "gr": "A lincomicina atravessa a barreira placentária. Dados limitados em mulheres grávidas não mostraram aumento de anomalias congénitas ou atraso no desenvolvimento, e os estudos em animais não indicam toxicidade reprodutiva. Não deve ser utilizada durante a gravidez, exceto se estritamente necessário.",
 "al": "Contraindicada. A lincomicina é excretada no leite materno (0,5 a 2,4 microgramas/mL), existindo potencial para reações adversas graves no lactente.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "",
 "vias": "PO, IV, IM",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/41290/FT_41290.html",
-"fonte": "Ficha técnica LINCOCIN 500 MG CAPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 41290), de 05-11-2024, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 17-12-2026) a partir da FT espanhola; não revisto por humano."
+"fonte": "Ficha técnica LINCOCIN 500 MG CAPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 41290), de 05-11-2024, consultada em 17-12-2026. Autorização revogada em Espanha. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 17-12-2026) a partir da FT espanhola. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "estreptomicina",
@@ -2859,7 +2895,9 @@
 "tags": "medicina-viajante",
 "vias": "PO",
 "notas": "Transcrito do RCM: as tabelas por peso saltam de 5–10 kg para 15–20 kg (10–15 kg não indicado) e a tabela de tratamento chama «dose semanal» à dose total do tratamento. Confirmar com o RG.",
-"fonte": "RCM Mephaquin Lactab 250 mg comprimido revestido (Teva Pharma; Infarmed, AIM n.º 2905982, 2906089 e 4506481), aprovado em 21-09-2024; documento enviado pelo RG em 17-12-2026. Não validada por revisor clínico."
+"fonte": "RCM Mephaquin Lactab 250 mg comprimido revestido (Teva Pharma; Infarmed, AIM n.º 2905982, 2906089 e 4506481), aprovado em 21-09-2024; documento enviado pelo RG em 17-12-2026. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica",

@@ -198,8 +198,10 @@
   "ped": "0,5 mL/kg de gluconato 10% (máx. 20 mL) IV lento.",
   "gr": "Utilizável.",
   "tags": "calcio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever.",
-  "vias": "IV"
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "vias": "IV",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "sulfato-de-magnesio",
