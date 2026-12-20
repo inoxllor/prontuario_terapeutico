@@ -861,7 +861,7 @@
 "grupo": 1,
 "cod": "1.1.11",
 "marcas": "Xifaxan; Refero",
-"apres": "Comprimido revestido por película 200 mg, 550 mg [Infomed, 18-12-2026; não validado]",
+"apres": "Comprimido revestido por película 200 mg, 550 mg [Infomed, 18-12-2026]",
 "ind": "Enterocolite bacteriana resistente ao tratamento sintomático em doentes de risco (comorbilidade, imunodepressão, idade avançada); colite pseudomembranosa resistente à vancomicina; diverticulite aguda; profilaxia pré e pós-operatória em cirurgia gastrointestinal; adjuvante na hiperamoniemia. (Prevenção da encefalopatia hepática com rifaximina 550 mg: outra formulação, confirmar no RCM português.)",
 "ea": "Tonturas, cefaleia; náuseas, dor abdominal, flatulência, obstipação ou diarreia; raramente hipersensibilidade, anafilaxia, trombocitopenia, colite por C. difficile.",
 "ci": "Hipersensibilidade à rifaximina ou a outras rifamicinas; obstrução intestinal; lesões ulcerativas intestinais graves; diarreia complicada com febre ou sangue nas fezes.",
@@ -883,7 +883,9 @@
 "tags": "rifamicina",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/62250/FT_62250.html",
-"fonte": "Ficha técnica Spiraxin 200 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 62250), de 06-11-2026, consultada em 12-12-2026. Confirmar no RCM português."
+"fonte": "Ficha técnica Spiraxin 200 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 62250), de 06-11-2026, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+"validada": "2026-12-20",
+"revisor": "RG"
 },
 {
 "id": "metronidazol",

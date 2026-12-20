@@ -66,6 +66,9 @@ describe("scripts de revisão (linha de comandos)", () => {
     const f = join(mkdtempSync(join(tmpdir(), "rev-")), "corpo.md");
     writeFileSync(f, "<!-- revisao-clinica -->\n- [ ] `nada` — nada\n");
     expect(execFileSync("node", ["scripts/revisao/aplicar.mjs", "--corpo", f, "--revisor", "RG"], { encoding: "utf8" })).toContain("Validadas: 0.");
+    // ficha já validada: não é recusa (repetir /validar no mesmo lote é o uso normal)
+    writeFileSync(f, "- [x] `amoxicilina` — já validada\n");
+    expect(execFileSync("node", ["scripts/revisao/aplicar.mjs", "--corpo", f, "--revisor", "RG"], { encoding: "utf8" })).toContain("Já validadas antes: 1. Recusadas: 0.");
     expect(JSON.parse(execFileSync("node", ["scripts/revisao/criar-lote.mjs", "--resumo"], { encoding: "utf8" }))).toBeTypeOf("object");
   });
 });

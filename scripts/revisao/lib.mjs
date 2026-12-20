@@ -105,14 +105,16 @@ export function validar(f, dataIso, revisor) {
 /** Aplica a validação aos ids dados, preservando o formato de cada ficheiro. */
 export function aplicar(raiz, ids, dataIso, revisor) {
   const pedidos = new Set(ids);
-  const res = { validadas: [], recusadas: [] };
+  // jaValidadas: repetir /validar num lote parcialmente validado é o uso normal, não é erro
+  const res = { validadas: [], jaValidadas: [], recusadas: [] };
   const todos = lerFichas(raiz);
   for (const id of pedidos) {
     const r = todos.find((x) => x.ficha.id === id);
     if (!r) res.recusadas.push({ id, motivo: "id inexistente" });
+    else if (r.ficha.validada) res.jaValidadas.push(id);
     else if (motivoNaoRevisavel(r.ficha)) res.recusadas.push({ id, motivo: motivoNaoRevisavel(r.ficha) });
   }
-  const ok = new Set([...pedidos].filter((id) => !res.recusadas.some((x) => x.id === id)));
+  const ok = new Set([...pedidos].filter((id) => !res.jaValidadas.includes(id) && !res.recusadas.some((x) => x.id === id)));
   for (const n of [...new Set(todos.filter((x) => ok.has(x.ficha.id)).map((x) => x.ficheiro))]) {
     const p = join(raiz, "edicao", n);
     let txt = readFileSync(p, "utf8");
