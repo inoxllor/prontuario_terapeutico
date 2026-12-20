@@ -17,6 +17,6 @@ Cada ligação foi descarregada uma vez para confirmar que devolve um PDF. Nenhu
 - Paracetamol + ácido ascórbico: FT espanhola de Efferaldol con vitamina C (CIMA, nreg 49875, FT de 27-03-2026), assinalada como não sendo RCM português.
 - Aliscireno + hidroclorotiazida: RCM de Rasilez HCT (EMA, português).
 
-## Ficam sem ligação (5)
+## Ficam sem ligação (5) — exceções aceites pelo RG a 20-12-2026
 
 Sem medicamento comercializado no Infomed, sem FT na CIMA e sem RCM na EMA: tinidazol (já conhecido), ácido acetilsalicílico + dipiridamol, guaifenesina + salbutamol, benzidamina + benzocaína; e anticorpos antidigoxina (DigiFab, importação/hospitalar, sem RCM no Infomed nem na CIMA).

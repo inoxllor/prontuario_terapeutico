@@ -4,6 +4,10 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+## [3.0.0] — 2026-12-20 — Versão 3.0
+
+Todos os critérios da 3.0 do `ROADMAP.md` cumpridos: testes manuais com leitor de ecrã e no iPhone feitos pelo RG; 20 casos de referência do verificador de interações aprovados pelo RG; ligação ao RCM em todas as fichas exceto 5 sem fonte encontrada, aceites pelo RG como exceção. O servidor (módulos institucionais) fica para as Fases 5–6 (D27). Inclui as alterações abaixo, desde a 2.0.0.
+
 - Ligação ao RCM (pedido do RG, 20-12-2026): 250 das 262 fichas sem `rcm` passam a ter ligação. 210 fichas `rascunho-infomed` já citavam o RCM português na `fonte` (MED ID) e recebem a ligação direta ao PDF no Infomed; 37 associações e outras fichas recebem o RCM português de um medicamento comercializado com a mesma substância, forma e via (Infomed), e 3 o RCM da EMA (Exforge, Adrovance), com nota na `fonte` de que o texto ainda não foi conferido com esse RCM; propiltiouracilo e nimesulida ligam à fonte já citada (HPRA, EMA). Cada PDF foi descarregado para confirmar a ligação. Texto clínico inalterado. `scripts/infomed/rcm.py` passa a preencher `rcm` nas fichas que trata. Depois, por decisão do RG, mais 7: as 5 validadas redigidas sem RCM recebem o RCM português (Infomed) com nota de texto não conferido, paracetamol + ácido ascórbico a FT espanhola (CIMA) e aliscireno + hidroclorotiazida o RCM da EMA. Ficam 5 sem ligação, sem fonte encontrada (`docs/revisoes/2026-12-20-ligacoes-rcm.md`).
 - Verificador de interações: os 20 casos de referência (tarefa 3.5) foram aprovados pelo RG a 20-12-2026; critério da 3.0 marcado no `ROADMAP.md`. Fica para a 3.0 só a ligação ao RCM em todas as fichas.
 - Versão 3.0: o RG fez o teste manual com leitor de ecrã e o teste no iPhone (instalação como app e uso offline) a 20-12-2026; critérios marcados no `ROADMAP.md`. Contagem de fichas sem ligação ao RCM atualizada (262).
