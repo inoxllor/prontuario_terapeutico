@@ -56,3 +56,16 @@ describe("revisão clínica por lotes (D34)", () => {
     expect(c).toContain("tradução automática");
   });
 });
+
+describe("scripts de revisão (linha de comandos)", () => {
+  it("aplicar.mjs e criar-lote.mjs arrancam sem erros", async () => {
+    const { execFileSync } = await import("node:child_process");
+    const { writeFileSync, mkdtempSync } = await import("node:fs");
+    const { join } = await import("node:path");
+    const { tmpdir } = await import("node:os");
+    const f = join(mkdtempSync(join(tmpdir(), "rev-")), "corpo.md");
+    writeFileSync(f, "<!-- revisao-clinica -->\n- [ ] `nada` — nada\n");
+    expect(execFileSync("node", ["scripts/revisao/aplicar.mjs", "--corpo", f, "--revisor", "RG"], { encoding: "utf8" })).toContain("Validadas: 0.");
+    expect(JSON.parse(execFileSync("node", ["scripts/revisao/criar-lote.mjs", "--resumo"], { encoding: "utf8" }))).toBeTypeOf("object");
+  });
+});
