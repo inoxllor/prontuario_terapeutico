@@ -1,0 +1,49 @@
+# Abre um issue com a checklist de um lote de revisão clínica (D34).
+# O RG marca as fichas revistas e comenta /validar (ver revisao-validar.yml).
+name: Revisão clínica — abrir lote
+
+on:
+  workflow_dispatch:
+    inputs:
+      grupo:
+        description: "Grupo (1–22); escolhe as fichas prontas para revisão, RCM PT primeiro"
+        required: false
+      ids:
+        description: "Ou ids separados por vírgulas (tem prioridade sobre o grupo)"
+        required: false
+      limite:
+        description: "Máximo de fichas no lote"
+        required: false
+        default: "25"
+      titulo:
+        description: "Título do issue (opcional)"
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  lote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Gerar e abrir o lote
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GRUPO: ${{ github.event.inputs.grupo }}
+          IDS: ${{ github.event.inputs.ids }}
+          LIMITE: ${{ github.event.inputs.limite }}
+          TITULO: ${{ github.event.inputs.titulo }}
+        run: |
+          set -euo pipefail
+          if [ -n "$IDS" ]; then SEL=(--ids "$IDS"); else SEL=(--grupo "$GRUPO" --limite "${LIMITE:-25}"); fi
+          if [ -n "$TITULO" ]; then SEL+=(--titulo "$TITULO"); fi
+          node scripts/revisao/criar-lote.mjs "${SEL[@]}" > /tmp/lote.md
+          T=$(sed -n 's/^# //p' /tmp/lote.md | head -1)
+          gh label create revisao-clinica --color 0E8A16 --description "Lote de revisão clínica (D34)" 2>/dev/null || true
+          gh issue create --title "$T" --body-file /tmp/lote.md --label revisao-clinica --assignee inoxllor

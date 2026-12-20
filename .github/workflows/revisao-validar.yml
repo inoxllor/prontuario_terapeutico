@@ -1,0 +1,91 @@
+# Aplica a validação do RG às fichas marcadas num lote de revisão clínica (D34).
+# Dispara quando o dono do repositório comenta /validar num issue com a etiqueta revisao-clinica.
+# Só altera o estado de validação (validada, revisor, fonte, etiquetas de rascunho); nunca texto clínico.
+name: Revisão clínica — validar marcadas
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: revisao-validar
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    if: >-
+      !github.event.issue.pull_request &&
+      contains(github.event.issue.labels.*.name, 'revisao-clinica') &&
+      startsWith(github.event.comment.body, '/validar') &&
+      github.event.comment.user.login == 'inoxllor' &&
+      github.event.comment.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - name: Ler o lote e aplicar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          # o corpo é lido de novo pela API (estado das caixas no momento do comentário), nunca interpolado no shell
+          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}" --jq .body > /tmp/corpo.md
+          grep -q '<!-- revisao-clinica -->' /tmp/corpo.md || { echo "Issue sem marca de lote."; exit 1; }
+          node scripts/revisao/aplicar.mjs --corpo /tmp/corpo.md --revisor RG --relatorio /tmp/validacao.json
+      - name: Validar dados e testes
+        run: |
+          VERSOES_AUTOR="RG" node scripts/versoes.mjs --atualizar
+          npm run validar
+          npm test -- --run
+      - name: Abrir PR e responder no issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          python3 - > /tmp/resposta.md <<'PY'
+          import json
+          r = json.load(open('/tmp/validacao.json'))
+          print(f"Validadas: {len(r['validadas'])} ({', '.join('`'+i+'`' for i in r['validadas']) or 'nenhuma'}).")
+          if r['recusadas']:
+              print("\nNão aplicadas:")
+              for x in r['recusadas']:
+                  print(f"- `{x['id']}`: {x['motivo']}")
+          PY
+          if [ -z "$(git status --porcelain edicao)" ]; then
+            gh issue comment "$ISSUE" --body-file /tmp/resposta.md
+            exit 0
+          fi
+          RAMO="revisao/lote-${ISSUE}-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$RAMO"
+          git add edicao versoes.json
+          N=$(python3 -c "import json;print(len(json.load(open('/tmp/validacao.json'))['validadas']))")
+          git commit -m "data(validacao): $N fichas validadas pelo RG (lote #${ISSUE})"
+          git push origin "$RAMO"
+          { echo "Validação pelo RG das fichas marcadas no lote #${ISSUE} (D34)."; echo; cat /tmp/resposta.md; echo; echo "Só muda o estado de validação: \`validada\`, \`revisor\`, frase de estado na \`fonte\`, etiquetas \`rascunho-*\`/\`traducao-automatica\` e a marca «não validado» de marcas/apresentações. Texto clínico inalterado."; } > /tmp/pr.md
+          URL=$(gh pr create --base main --head "$RAMO" --title "Validação clínica: $N fichas (lote #${ISSUE})" --body-file /tmp/pr.md)
+          gh workflow run testes.yml --ref "$RAMO" || true
+          gh pr merge "$URL" --auto --squash || true
+          { cat /tmp/resposta.md; echo; echo "PR: $URL"; } > /tmp/resp2.md
+          gh issue comment "$ISSUE" --body-file /tmp/resp2.md
+          python3 - "$ISSUE" <<'PY' || true
+          import json, re, subprocess, sys
+          corpo = open('/tmp/corpo.md').read()
+          rel = json.load(open('/tmp/validacao.json'))
+          if not rel['recusadas'] and not re.search(r'^\s*[-*] \[ \] `', corpo, re.M):
+              subprocess.run(["gh", "issue", "close", sys.argv[1], "--reason", "completed"], check=False)
+          PY

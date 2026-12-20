@@ -40,6 +40,7 @@ Automação gratuita já ligada (D26):
 - `gemini-interacoes.yml` (semanal): o Gemini propõe `int` a partir da secção 4.5, só com alvos do vocabulário (`interacoes-automaticas`), em PR.
 - `ligacoes-partidas.yml` (semanal): issue com as ligações `rcm` que deixaram de responder. `.github/dependabot.yml`: atualizações de npm, ações e pip.
 - Bots que acrescentam fichas usam `scripts/atualizar-total-fichas.mjs` e `scripts/versoes.mjs --atualizar`.
+- Revisão clínica por lotes (D34): `revisao-lote.yml` abre um issue `revisao-clinica` com checklist; o RG marca e comenta `/validar`; `revisao-validar.yml` aplica `validada`/`revisor` às marcadas e abre PR. O Claude só trata as correções que o RG deixar em comentário.
 - Nada clínico fica validado sem o RG.
 
 ## Objetivo do produto
