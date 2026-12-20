@@ -4,30 +4,30 @@ Para o RG. Nenhum texto clínico foi alterado. Este relatório pede três decis�
 
 ## 1. Casos de referência (tarefa 3.5)
 
-Resultado atual do verificador com os dados das fichas (todas não validadas contra o RCM). Estão fixados em `tests/unit/v2/verificador.test.ts`: se uma ficha mudar, o teste avisa. Pede-se ao RG que marque cada linha como correta ou indique a correção (e a fonte).
+Resultado atual do verificador com os dados das fichas (todas não validadas contra o RCM). Estão fixados em `tests/unit/v2/verificador.test.ts`: se uma ficha mudar, o teste avisa. Aprovados pelo RG a 20-12-2026 («aprovo todos»), tal como estão na tabela.
 
 | # | Associação | Gravidade mais alta mostrada | Consequência registada (ficha de origem) | Duplicação | Aprovado? |
 |---|---|---|---|---|---|
-| 1 | varfarina + ibuprofeno | moderada | ↑ risco hemorrágico (varfarina); ↑ risco hemorrágico GI (ibuprofeno) | — | |
-| 2 | varfarina + amiodarona | grave | ↑ INR marcado: reduzir varfarina 30–50% (amiodarona) | — | |
-| 3 | sinvastatina + claritromicina | grave | rabdomiólise (contraindicado) (sinvastatina) | — | |
-| 4 | sinvastatina + gemfibrozil | grave | rabdomiólise (contraindicado); ↑ risco de rabdomiólise | — | |
-| 5 | ramipril + espironolactona | moderada | hipercaliemia (ramipril) | — | |
-| 6 | sildenafil + dinitrato de isossorbida | grave | hipotensão grave (contraindicado) (sildenafil) | — | |
-| 7 | clopidogrel + omeprazol | moderada | ↓ ativação do clopidogrel: preferir pantoprazol | — | |
-| 8 | metotrexato + cotrimoxazol | grave | mielossupressão grave (evitar); pancitopenia | — | |
-| 9 | linezolida + sertralina | grave | síndrome serotoninérgica | — | |
-| 10 | tramadol + sertralina | grave | síndrome serotoninérgica; ↑ risco de convulsões (tramadol) | — | |
-| 11 | digoxina + amiodarona | grave | ↑ digoxinemia: reduzir digoxina ~50% (amiodarona) | — | |
-| 12 | alopurinol + azatioprina | grave | mielotoxicidade grave: reduzir a dose para 25% ou evitar | — | |
-| 13 | lítio + ibuprofeno | grave (lítio) / moderada (ibuprofeno) | ↑ níveis de lítio | — | |
-| 14 | ramipril + losartan | grave (ramipril) / moderada (losartan) | duplo bloqueio do SRAA: evitar | — | |
-| 15 | apixabano + enoxaparina | grave | não associar anticoagulantes (exceto na transição) | mesma classe (anticoagulante) | |
-| 16 | AAS + clopidogrel | moderada | ↑ risco hemorrágico | mesmo subgrupo ATC B01AC (dupla antiagregação é muitas vezes intencional) | |
-| 17 | ibuprofeno + naproxeno | sem interação registada | — | ATC M01AE; classe aine | |
-| 18 | ramipril + enalapril | sem interação registada | — | ATC C09AA; classe ieca | |
-| 19 | levodopa/carbidopa + levodopa/benserazida | sem interação registada | — | mesma substância (N04BA02) | |
-| 20 | paracetamol + amoxicilina (controlo negativo) | sem interação registada | — | — | |
+| 1 | varfarina + ibuprofeno | moderada | ↑ risco hemorrágico (varfarina); ↑ risco hemorrágico GI (ibuprofeno) | — | ✅ RG 20-12-2026 |
+| 2 | varfarina + amiodarona | grave | ↑ INR marcado: reduzir varfarina 30–50% (amiodarona) | — | ✅ RG 20-12-2026 |
+| 3 | sinvastatina + claritromicina | grave | rabdomiólise (contraindicado) (sinvastatina) | — | ✅ RG 20-12-2026 |
+| 4 | sinvastatina + gemfibrozil | grave | rabdomiólise (contraindicado); ↑ risco de rabdomiólise | — | ✅ RG 20-12-2026 |
+| 5 | ramipril + espironolactona | moderada | hipercaliemia (ramipril) | — | ✅ RG 20-12-2026 |
+| 6 | sildenafil + dinitrato de isossorbida | grave | hipotensão grave (contraindicado) (sildenafil) | — | ✅ RG 20-12-2026 |
+| 7 | clopidogrel + omeprazol | moderada | ↓ ativação do clopidogrel: preferir pantoprazol | — | ✅ RG 20-12-2026 |
+| 8 | metotrexato + cotrimoxazol | grave | mielossupressão grave (evitar); pancitopenia | — | ✅ RG 20-12-2026 |
+| 9 | linezolida + sertralina | grave | síndrome serotoninérgica | — | ✅ RG 20-12-2026 |
+| 10 | tramadol + sertralina | grave | síndrome serotoninérgica; ↑ risco de convulsões (tramadol) | — | ✅ RG 20-12-2026 |
+| 11 | digoxina + amiodarona | grave | ↑ digoxinemia: reduzir digoxina ~50% (amiodarona) | — | ✅ RG 20-12-2026 |
+| 12 | alopurinol + azatioprina | grave | mielotoxicidade grave: reduzir a dose para 25% ou evitar | — | ✅ RG 20-12-2026 |
+| 13 | lítio + ibuprofeno | grave (lítio) / moderada (ibuprofeno) | ↑ níveis de lítio | — | ✅ RG 20-12-2026 |
+| 14 | ramipril + losartan | grave (ramipril) / moderada (losartan) | duplo bloqueio do SRAA: evitar | — | ✅ RG 20-12-2026 |
+| 15 | apixabano + enoxaparina | grave | não associar anticoagulantes (exceto na transição) | mesma classe (anticoagulante) | ✅ RG 20-12-2026 |
+| 16 | AAS + clopidogrel | moderada | ↑ risco hemorrágico | mesmo subgrupo ATC B01AC (dupla antiagregação é muitas vezes intencional) | ✅ RG 20-12-2026 |
+| 17 | ibuprofeno + naproxeno | sem interação registada | — | ATC M01AE; classe aine | ✅ RG 20-12-2026 |
+| 18 | ramipril + enalapril | sem interação registada | — | ATC C09AA; classe ieca | ✅ RG 20-12-2026 |
+| 19 | levodopa/carbidopa + levodopa/benserazida | sem interação registada | — | mesma substância (N04BA02) | ✅ RG 20-12-2026 |
+| 20 | paracetamol + amoxicilina (controlo negativo) | sem interação registada | — | — | ✅ RG 20-12-2026 |
 
 ## 2. Regra das duplicações (tarefa 3.2)
 

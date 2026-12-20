@@ -1,4 +1,4 @@
-// Fase 3: modelo de alerta (3.1), duplicações terapêuticas (3.2) e casos de referência (3.5, por aprovar pelo RG).
+// Fase 3: modelo de alerta (3.1), duplicações terapêuticas (3.2) e casos de referência (3.5, aprovados pelo RG a 20-12-2026).
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import { normalizarAtc, normalizarFicha } from "../../../app/src/services/dados";
@@ -77,7 +77,7 @@ describe("3.2 duplicações terapêuticas", () => {
 
 /**
  * 3.5 Casos de referência: resultado atual do verificador com os dados das fichas.
- * ⛔ Por aprovar pelo RG (docs/revisoes/interacoes-2026-12-11.md). Se uma ficha mudar, o teste avisa.
+ * Aprovados pelo RG a 20-12-2026 (docs/revisoes/interacoes-2026-12-11.md). Se uma ficha mudar, o teste avisa.
  * [ficha 1, ficha 2, gravidade mais alta esperada ou null, motivos de duplicação]
  */
 const CASOS: [string, string, string | null, string[]][] = [
@@ -103,7 +103,7 @@ const CASOS: [string, string, string | null, string[]][] = [
   ["paracetamol", "amoxicilina", null, []],
 ];
 
-describe("3.5 casos de referência (por aprovar pelo RG)", () => {
+describe("3.5 casos de referência (aprovados pelo RG)", () => {
   it.each(CASOS)("%s + %s", (a, b, grav, dup) => {
     const sel = [ficha(a), ficha(b)];
     expect(alertasInteracao(sel)[0]?.gravidade ?? null).toBe(grav);

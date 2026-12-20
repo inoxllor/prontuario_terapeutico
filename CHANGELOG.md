@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Verificador de interações: os 20 casos de referência (tarefa 3.5) foram aprovados pelo RG a 20-12-2026; critério da 3.0 marcado no `ROADMAP.md`. Fica para a 3.0 só a ligação ao RCM em todas as fichas.
 - Versão 3.0: o RG fez o teste manual com leitor de ecrã e o teste no iPhone (instalação como app e uso offline) a 20-12-2026; critérios marcados no `ROADMAP.md`. Contagem de fichas sem ligação ao RCM atualizada (262).
 - Teste da posologia em tabela: a normalização juntava a linha seguinte a um rótulo terminado em «:», o que fazia falhar o texto do tradutor Gemini com «Rótulo:» seguido de lista (perdeu-se a tradução de 19 plantas a 19-12). Passa a comparar linha a linha; novo caso de teste.
 - Tradutor Gemini: as execuções diárias de 17 a 19-12 foram canceladas aos 60 min (o Gemini leva 1–3 min por ficha) e perdiam todo o trabalho sem abrir PR. Novo `--tempo-max` (3600 s no workflow): pára antes do limite e abre o PR com o que traduziu; job com 90 min.
