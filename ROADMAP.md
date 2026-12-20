@@ -16,7 +16,7 @@ Em 17-12-2026 o RG retirou dos critérios da 3.0 o servidor (módulos institucio
 | Dados existentes preservados | `npm run validar`; teste de ida e volta v1 → v2; a v2 lê o esquema v2 com o mesmo texto em todas as fichas (`dados-v2.test.ts`) | ✅ v1 · ✅ v2 (17-12-2026) |
 | Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | 🔄 12 fichas sem ligação ao RCM (20-12-2026; eram 262): 6 validadas redigidas sem RCM e 6 sem medicamento comercializado em Portugal, à espera de decisão do RG ([relatório](docs/revisoes/2026-12-20-ligacoes-rcm.md)) |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ✅ versão, data e autor por ficha (`versoes.json`, mostrados em «Fonte e histórico»); alterações locais registadas; edição base pelo git/CHANGELOG |
-| Verificador de interações validado | Casos de referência aprovados pelo RG passam | 🔄 20 casos propostos e a passar; ⛔ aprovação do RG |
+| Verificador de interações validado | Casos de referência aprovados pelo RG passam | ✅ 20 casos aprovados pelo RG a 20-12-2026 e a passar |
 | Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas, aprovados pelo RG em 2026-12-11) |
 | Testes automatizados essenciais passam | CI verde no `main` | ✅ |
 | Sem vulnerabilidades críticas conhecidas | `npm audit --audit-level=high` no CI; revisão `code-reviewer` | ✅ |
@@ -70,7 +70,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 3.2 | Duplicações terapêuticas (mesmo subgrupo/classe) | ✅ regra (ATC 5.º/4.º nível, lista fechada de classes) · ⛔ RG confirmar a lista de classes | Regra determinística testada |
 | 3.3 | Associações contraindicadas e situações a monitorizar | ⛔ validação clínica | Só a partir de dados documentados |
 | 3.4 | Classificação grave/moderada/ligeira/não determinada | ✅ mapeamento (D15) aplicado no verificador e na monografia · ⛔ 465 pares com gravidade diferente nos dois sentidos para harmonizar | — |
-| 3.5 | Casos de referência validados por profissionais de saúde | 🔄 20 casos propostos e fixados em teste (`docs/revisoes/interacoes-2026-12-11.md`) · ⛔ aprovação do RG | Lista revista pelo RG |
+| 3.5 | Casos de referência validados por profissionais de saúde | ✅ 20 casos fixados em teste (`docs/revisoes/interacoes-2026-12-11.md`), aprovados pelo RG a 20-12-2026 | Lista revista pelo RG |
 
 ## Fase 4 — Calculadoras e comparador
 
