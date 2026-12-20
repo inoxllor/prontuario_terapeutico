@@ -31,7 +31,7 @@ export function lerRota(hash: string): Rota {
     case "calculadoras": return { pagina: "calculadoras", id: p[1] ?? "" };
     case "comparar": return { pagina: "comparar", ids: q.get("ids") ?? "" };
   }
-  // Página inicial (opção B, 20-12-2026): só o endereço vazio ou "#/"; a lista completa está em "#/grupo".
+  // Página inicial (opção B, D35): só o endereço vazio ou "#/"; a lista completa está em "#/grupo".
   return { pagina: "consultar", grupo: 0, subgrupo: "", inicio: true };
 }
 

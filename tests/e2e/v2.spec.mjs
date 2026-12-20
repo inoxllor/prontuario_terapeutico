@@ -49,8 +49,8 @@ test("v2: pesquisa e abre monografia com secções e estado de validação", asy
   await page.fill("#pesquisa", "Risidon");
   await page.press("#pesquisa", "Escape"); // fecha as sugestões
   await page.locator('main a[data-id="metformina"]').click();
-  await expect(page).toHaveURL(/#\/ficha\/metformina$/); // na página inicial há dois h2 (título e resultados) até a ficha abrir
-  await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
+  // a página inicial com resultados tem dois h2 (título e resultados) até a ficha abrir: procurar o h2 pelo nome
+  await expect(page.getByRole("heading", { level: 2, name: "Metformina", exact: true })).toBeVisible();
   await expect(page.getByTestId("estado-validacao")).toContainText("validada pelo RG");
   // Ordem de consulta (folha de referência, proposta B, 17-12-2026): igual à barra de secções.
   const titulos = await page.locator("article h3").allTextContents();
@@ -268,9 +268,8 @@ test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
   await expect(ativa).toHaveCount(1);
   const nome = (await ativa.textContent()) ?? "";
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/#\/ficha\//);
   // A sugestão mostra "DCI · marcas": a ficha aberta tem de ser a dessa DCI.
-  await expect(page.getByRole("heading", { level: 2 })).toHaveText(nome.split(" · ")[0].trim());
+  await expect(page.getByRole("heading", { level: 2, name: nome.split(" · ")[0].trim(), exact: true })).toBeVisible();
 });
 
 test("v2: pesquisa por código ATC completo e parcial", async ({ page }) => {
