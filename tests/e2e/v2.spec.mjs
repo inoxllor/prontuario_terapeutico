@@ -38,7 +38,7 @@ const abrirPosologia = async (page, id) => {
 };
 
 test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async ({ page }) => {
-  const erros = await abrir(page);
+  const erros = await abrir(page, { rota: "#/grupo" });
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "rede");
   await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
   expect(erros).toEqual([]);
@@ -226,7 +226,7 @@ test("v2: ficheiro de fichas em falta avisa lista incompleta", async ({ page }) 
 });
 
 test("v2: navegação por grupo e subgrupo, com DCI da classificação ainda sem ficha", async ({ page }) => {
-  await abrir(page);
+  await abrir(page, { rota: "#/grupo" });
   await page.locator('a[data-grupo="3"]').click();
   await expect(page.getByRole("heading", { level: 2 })).toContainText("3. Aparelho cardiovascular");
   const resumo = page.getByText(/^Subgrupos \(\d+\)$/);
@@ -283,7 +283,7 @@ test("v2: pesquisa por código ATC completo e parcial", async ({ page }) => {
 });
 
 test("v2: filtro por via de administração", async ({ page }) => {
-  await abrir(page);
+  await abrir(page, { rota: "#/grupo" });
   await page.selectOption('select[name="filtro-via"]', "oftálmica");
   const n = parseInt(await page.getByTestId("contagem").textContent());
   expect(n).toBeGreaterThan(0);
@@ -426,7 +426,7 @@ test("v2: comparador de medicamentos (4.3)", async ({ page }) => {
 });
 
 test("v2: aviso clínico visível, estado de validação na lista e navegação sem secções escondidas", async ({ page, isMobile }) => {
-  const erros = await abrir(page);
+  const erros = await abrir(page, { rota: "#/grupo" });
   const aviso = page.getByTestId("aviso-clinico");
   await expect(aviso).toBeVisible();
   await expect(page.getByTestId("aviso-rcm")).toContainText("Nenhuma ficha está validada contra o RCM português em vigor.");
@@ -499,4 +499,33 @@ test("v2: no telemóvel, os alvos de toque têm pelo menos 24×24 px (WCAG 2.5.8
     expect(pequenos, rota).toEqual([]);
     expect(erros).toEqual([]);
   }
+});
+
+test("v2: página inicial limpa (opção B): pesquisa ao centro, aviso, recentes e favoritos, sem a lista completa", async ({ page }) => {
+  const erros = await abrir(page);
+  const inicio = page.getByTestId("inicio");
+  await expect(inicio.getByRole("heading", { name: "Que medicamento procura?" })).toBeVisible();
+  await expect(page.locator("#pesquisa")).toHaveCount(1); // só o campo grande, sem o do cabeçalho
+  await expect(inicio.getByTestId("aviso-clinico")).toBeVisible();
+  await expect(page.getByTestId("aviso-rcm")).toContainText("Nenhuma ficha está validada contra o RCM português em vigor.");
+  await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas têm revisão interna`));
+  await expect(page.locator("a[data-id]")).toHaveCount(0);
+  await expect(page.getByTestId("inicio-recentes")).toHaveCount(0);
+  // vistos recentemente e favoritos
+  await page.goto("./#/ficha/metformina");
+  await page.getByTestId("favorito").click();
+  await page.goto("./#/ficha/sinvastatina");
+  await page.goto("./#/");
+  await expect(page.getByTestId("inicio-recentes").getByRole("link", { name: "Sinvastatina" })).toBeVisible();
+  await expect(page.getByTestId("inicio-favoritos").getByRole("link", { name: /Metformina/ })).toBeVisible();
+  // a pesquisa mostra os resultados por baixo, sem trocar o campo
+  await page.fill("#pesquisa", "J01CA04");
+  await page.press("#pesquisa", "Escape");
+  await expect(page.locator('main a[data-id="amoxicilina"]')).toBeVisible();
+  await expect(page.locator("#pesquisa")).toHaveValue("J01CA04");
+  await page.fill("#pesquisa", "");
+  await page.getByRole("link", { name: /Navegar pelos \d+ grupos farmacoterapêuticos/ }).click();
+  await expect(page).toHaveURL(/#\/grupo$/);
+  await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
+  expect(erros).toEqual([]);
 });

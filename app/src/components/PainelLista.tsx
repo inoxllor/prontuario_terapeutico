@@ -51,7 +51,7 @@ export function PainelLista({ atual, todas, resultados, consulta, via, classific
     <aside aria-label="Lista de fármacos" className="hidden lg:flex flex-col sticky top-4 self-start max-h-[calc(100vh-2rem)] pt-card overflow-hidden" data-testid="painel-lista">
       <div className="px-4 py-3 border-b border-line">
         <p className="text-xs font-bold uppercase tracking-wide text-mut">{titulo}</p>
-        <p className="text-sm text-mut">{lista.length} fármaco(s){via ? ` · via ${via}` : ""} · <a href={q ? "#/" : `#/grupo/${atual.grupo}`} className="text-acc underline">lista completa</a></p>
+        <p className="text-sm text-mut">{lista.length} fármaco(s){via ? ` · via ${via}` : ""} · <a href={q ? "#/grupo" : `#/grupo/${atual.grupo}`} className="text-acc underline">lista completa</a></p>
       </div>
       <ul className="overflow-y-auto divide-y divide-line">
         {lista.slice(0, MAXIMO).map((d) => {
