@@ -223,8 +223,10 @@
   "ped": "6–10 anos: 50–150 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. >10 anos e adolescentes: 150–300 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. <6 anos: segurança não estabelecida.",
   "gr": "Gravidez: avaliação individual benefício/risco; utilizar a menor dose eficaz, sem hormonas tiroideias adicionais, com vigilância materna, fetal e neonatal. Monitorizar função tiroideia a cada 4–6 semanas. A FT refere risco fetal e atravessamento placentário.",
   "tags": "antitiroideu",
-  "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente.",
-  "vias": "PO"
+  "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente. Validada pelo RG em 20-12-2026.",
+  "vias": "PO",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "gliclazida",
@@ -1150,7 +1152,9 @@
   "tags": "antidiabetico-hipo, sulfonilureia",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/50337/FT_50337.html",
-  "fonte": "Ficha técnica Glucolón (AEMPS/CIMA, Espanha, nreg 50337), de 11-12-2021, consultada em 12-12-2026. Confirmar no RCM português."
+  "fonte": "Ficha técnica Glucolón (AEMPS/CIMA, Espanha, nreg 50337), de 11-12-2021, consultada em 12-12-2026. Confirmar no RCM português. Validada pelo RG em 20-12-2026.",
+  "validada": "2026-12-20",
+  "revisor": "RG"
  },
  {
   "id": "testosterona",

@@ -55,10 +55,12 @@
     "tags": "psicadelico, serotoninergico, em-investigacao",
     "vias": "PO",
     "rcm": "https://doi.org/10.1056/NEJMoa2206443",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). NEJM 2022;387:1637–48 (COMP360, fase 2b, PMID 36322843); NEJM 2021;384:1402–11 (psilocibina vs escitalopram, PMID 33852780); J Psychopharmacol 2024 (revisão sistemática de interações, PMID 37982394); Expert Opin Drug Saf 2023 (5-HT2B e valvulopatia, PMID 37581427). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). NEJM 2022;387:1637–48 (COMP360, fase 2b, PMID 36322843); NEJM 2021;384:1402–11 (psilocibina vs escitalopram, PMID 33852780); J Psychopharmacol 2024 (revisão sistemática de interações, PMID 37982394); Expert Opin Drug Saf 2023 (5-HT2B e valvulopatia, PMID 37581427). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM na UE; EMA sem pedido de AIM conhecido. Austrália: prescrição por psiquiatras autorizados desde 07/2023. Chéquia: prescrição em preparação magistral desde 01/01/2026. EUA: COMP360 com 2 ensaios de fase 3 positivos e pedido à FDA previsto (confirmar). Análogo em investigação: CYB003/HLP003 (deuterado, fase 3).",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "mdma",
@@ -116,10 +118,12 @@
     "tags": "psicadelico, entactogeneo, serotoninergico, simpaticomimetico, em-investigacao",
     "vias": "PO",
     "rcm": "https://doi.org/10.1038/s41591-023-02565-4",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Nat Med 2021;27:1025–33 (MAPP1, PMID 33972795); Nat Med 2023;29:2473–80 (MAPP2, PMID 37709999); FDA, carta de resposta completa à Lykos (08/2024); J Psychopharmacol 2024 (interações, PMID 37982394). Protocolos MAPP1/MAPP2 da MAPS. Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Nat Med 2021;27:1025–33 (MAPP1, PMID 33972795); Nat Med 2023;29:2473–80 (MAPP2, PMID 37709999); FDA, carta de resposta completa à Lykos (08/2024); J Psychopharmacol 2024 (interações, PMID 37982394). Protocolos MAPP1/MAPP2 da MAPS. Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM na UE. EUA: FDA recusou a aprovação em 08/2024 (pediu novo ensaio de fase 3). Austrália: prescrição por psiquiatras autorizados para PTSD desde 07/2023.",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "lsd",
@@ -167,10 +171,12 @@
     "tags": "psicadelico, serotoninergico, em-investigacao",
     "vias": "PO, SL",
     "rcm": "https://doi.org/10.1001/jama.2025.13481",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). JAMA 2025 (MM120 na ansiedade generalizada, fase 2b, PMID 40906494); Br J Psychiatry 2024 (LSD na ansiedade, seguimento de 12 meses, PMID 39078038); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). JAMA 2025 (MM120 na ansiedade generalizada, fase 2b, PMID 40906494); Br J Psychiatry 2024 (LSD na ansiedade, seguimento de 12 meses, PMID 39078038); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM em nenhum país. Suíça: uso compassivo limitado autorizado caso a caso.",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "ibogaina",
@@ -223,10 +229,12 @@
     "tags": "psicadelico, qt, em-investigacao",
     "vias": "PO",
     "rcm": "https://doi.org/10.1038/s41591-023-02705-w",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Nat Med 2024 (magnésio-ibogaína em veteranos com TCE, PMID 38182784); NEJM 2009 (QT longo, PMID 19144953); J Emerg Med 2016 (torsade de pointes, PMID 26329675); Addiction 2026 (complicações cardiovasculares, PMID 41560340). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Nat Med 2024 (magnésio-ibogaína em veteranos com TCE, PMID 38182784); NEJM 2009 (QT longo, PMID 19144953); J Emerg Med 2016 (torsade de pointes, PMID 26329675); Addiction 2026 (complicações cardiovasculares, PMID 41560340). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM em nenhum país. Prioridade na Urgência: QT e arritmias.",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "ayahuasca-dmt",
@@ -294,10 +302,12 @@
     "tags": "psicadelico, serotoninergico, imao, em-investigacao",
     "vias": "PO, inalatória, IV",
     "rcm": "https://doi.org/10.1017/S0033291718001356",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Psychol Med 2019 (ayahuasca na depressão resistente, PMID 29903051); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Psychol Med 2019 (ayahuasca na depressão resistente, PMID 29903051); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM. A ficha recebe a etiqueta imao para que o verificador avise com antidepressivos e outros serotoninérgicos.",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "5-meo-dmt",
@@ -335,10 +345,12 @@
     "tags": "psicadelico, serotoninergico, em-investigacao",
     "vias": "inalatória, nasal",
     "rcm": "https://doi.org/10.1001/jamapsychiatry.2026.0096",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Front Pharmacol 2021 (GH001, fase 1, PMID 34912222); Front Psychiatry 2023 (GH001, fase 1/2, PMID 37409159); JAMA Psychiatry 2026 (GH001 vs placebo, PMID 41879760); CNS Drugs 2026 (farmacologia clínica, PMID 42983054). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Front Pharmacol 2021 (GH001, fase 1, PMID 34912222); Front Psychiatry 2023 (GH001, fase 1/2, PMID 37409159); JAMA Psychiatry 2026 (GH001 vs placebo, PMID 41879760); CNS Drugs 2026 (farmacologia clínica, PMID 42983054). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM. GH001 com fase 3 prevista.",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "mescalina",
@@ -376,10 +388,12 @@
     "tags": "psicadelico, simpaticomimetico, em-investigacao",
     "vias": "PO",
     "rcm": "https://doi.org/10.3109/15563650903586745",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Clin Toxicol 2010 (exposições a peiote e mescalina num centro antivenenos, 12 anos, PMID 20170392); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Clin Toxicol 2010 (exposições a peiote e mescalina num centro antivenenos, 12 anos, PMID 20170392); J Psychopharmacol 2024 (interações, PMID 37982394). Consultado a 12-12-2026. A MAPS (organização promotora, não reguladora) serve só de fonte complementar dos protocolos. Validada pelo RG em 20-12-2026.",
     "notas": "Estado regulatório (12-12-2026): sem AIM. Uso religioso legal nos EUA (Native American Church). Ficha sobretudo de toxicologia.",
     "grupo": 22,
-    "sub": "Em investigação (sem AIM)"
+    "sub": "Em investigação (sem AIM)",
+    "validada": "2026-12-20",
+    "revisor": "RG"
   },
   {
     "id": "2c-b-nbome",
@@ -423,8 +437,10 @@
     "tags": "psicadelico, simpaticomimetico, toxicologia",
     "vias": "PO, SL, nasal",
     "rcm": "https://doi.org/10.3109/15563650.2013.802795",
-    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Clin Toxicol 2013 (toxicidade grave por 25I-NBOMe, série de casos, PMID 23731373); Clin Toxicol 2015 (prevalência e toxicidade aguda dos NBOMe, PMID 25658166); Sci Justice 2002 (revisão do 2C-B, PMID 12632938). Consultado a 12-12-2026.",
+    "fonte": "Sem RCM (substância sem AIM em Portugal/UE). Clin Toxicol 2013 (toxicidade grave por 25I-NBOMe, série de casos, PMID 23731373); Clin Toxicol 2015 (prevalência e toxicidade aguda dos NBOMe, PMID 25658166); Sci Justice 2002 (revisão do 2C-B, PMID 12632938). Consultado a 12-12-2026. Validada pelo RG em 20-12-2026.",
     "notas": "Sem estatuto terapêutico. Substâncias controladas em Portugal.",
-    "grupo": 22
+    "grupo": 22,
+    "validada": "2026-12-20",
+    "revisor": "RG"
   }
 ]

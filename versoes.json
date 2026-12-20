@@ -2,16 +2,16 @@
  "descricao": "Versão por ficha publicada (número, data AAAA-MM-DD, autor, hash do conteúdo). Gerado por scripts/versoes.mjs; não editar à mão.",
  "fichas": {
   "2c-b-nbome": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "30c64bc696c0f132"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "26afe2bee32980f7"
   },
   "5-meo-dmt": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b33112d02251552b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "d278135cf63837ff"
   },
   "abacavir": {
    "versao": 3,
@@ -404,10 +404,10 @@
    "hash": "5c268cb878419db1"
   },
   "agnocasto": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "ffc91ed2994a6ccd"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "27c0a43fa992cdb9"
   },
   "agomelatina": {
    "versao": 3,
@@ -428,16 +428,16 @@
    "hash": "623f1185f2c42583"
   },
   "alcachofra": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "6b1f85a7fcac5c87"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "6683e26238e66094"
   },
   "alcacuz": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "7ff1fba940f4d4d0"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "1d244ea005d09304"
   },
   "alcatrao-mineral": {
    "versao": 2,
@@ -494,10 +494,10 @@
    "hash": "3768966e3be734f8"
   },
   "alho": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "ba3e17612849fe4e"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "0717d1092fe04978"
   },
   "alirocumab": {
    "versao": 1,
@@ -614,10 +614,10 @@
    "hash": "18aa1bf4ec06305d"
   },
   "amissulprida": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5bbb88b2eb731d38"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "3d1461b1da25f216"
   },
   "amitriptilina": {
    "versao": 1,
@@ -668,10 +668,10 @@
    "hash": "d1d17ac94e474c5c"
   },
   "ampicilina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "3abad45c4a305c3b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "3cb1540f20697e87"
   },
   "anastrozol": {
    "versao": 1,
@@ -686,10 +686,10 @@
    "hash": "6f6cf047914cc23f"
   },
   "anticorpos-antidigoxina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a647de1e6343ef4a"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "e8e8f2c550a79998"
   },
   "apixabano": {
    "versao": 1,
@@ -704,10 +704,10 @@
    "hash": "a1018f2cc9fa8817"
   },
   "aprepitant": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f02be92cacb33eed"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "e977b061dd179b2d"
   },
   "aripiprazol": {
    "versao": 1,
@@ -716,10 +716,10 @@
    "hash": "b37896e995d248c5"
   },
   "artemeter-lumefantrina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "68814b30b2edd52b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "9ddcbac17f1565af"
   },
   "articaina-adrenalina": {
    "versao": 2,
@@ -788,10 +788,10 @@
    "hash": "28afdf761a21f00e"
   },
   "ayahuasca-dmt": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "58c9b2c3309980d3"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "a2af29b04a2cefd8"
   },
   "azatioprina": {
    "versao": 1,
@@ -824,10 +824,10 @@
    "hash": "82c26d3d0a6eda80"
   },
   "aztreonam": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "ffaaaecd4a8bdc15"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "7044dcbe68ca5cd3"
   },
   "azul-de-metileno": {
    "versao": 1,
@@ -1310,10 +1310,10 @@
    "hash": "d02651607add1662"
   },
   "camomila": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "05e6ef1017c7cea5"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "789ada05957cef4b"
   },
   "candesartan": {
    "versao": 1,
@@ -1478,16 +1478,16 @@
    "hash": "a04503914f045bb1"
   },
   "castanheiro-da-india": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "904143e7acb4a2be"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "08c927ee7dd75536"
   },
   "cefaclor": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "bda3c6251d4d23cf"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "a7961fa4b21105ca"
   },
   "cefadroxil": {
    "versao": 1,
@@ -1496,10 +1496,10 @@
    "hash": "87f1d5bd2532e152"
   },
   "cefditoreno": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "cfeb694d067442e1"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "bbb7ec440f7f6aa3"
   },
   "cefepima": {
    "versao": 1,
@@ -1514,16 +1514,16 @@
    "hash": "15c33114c6267f5c"
   },
   "cefotaxima": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "c1afa44b11114cdf"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "ae0863668fad43d2"
   },
   "cefoxitina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "c400cdde5e5e7c7d"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "986caf286d048e00"
   },
   "cefradina": {
    "versao": 2,
@@ -1688,10 +1688,10 @@
    "hash": "d5892c14eb636167"
   },
   "cimicifuga": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "70554d35c1b8f4be"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "17974aa6f3bf776b"
   },
   "cinarizina": {
    "versao": 1,
@@ -1778,10 +1778,10 @@
    "hash": "fcfbef7954f623fa"
   },
   "clemastina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e5fc56fba09ec534"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "87c24c8e40dc3fe2"
   },
   "clindamicina": {
    "versao": 1,
@@ -1874,10 +1874,10 @@
    "hash": "839ec490fa78eecb"
   },
   "clorazepato-dipotassico": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "798780179dad1732"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "0b17d412c1458a12"
   },
   "cloreto-de-calcio": {
    "versao": 3,
@@ -1970,10 +1970,10 @@
    "hash": "27c78b96d25fa616"
   },
   "cloropromazina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e970a4987572cc8b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "82e21782e3e74676"
   },
   "cloroquina": {
    "versao": 1,
@@ -2060,10 +2060,10 @@
    "hash": "be6a1857373feba3"
   },
   "colistimetato-de-sodio": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "738b993eaf7dd5dc"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "3889264925f30210"
   },
   "complexo-hidroxido": {
    "versao": 1,
@@ -2102,10 +2102,10 @@
    "hash": "1f797195b163cee4"
   },
   "dalteparina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "50e554ff6e5c185c"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "a151a247fb186c48"
   },
   "danazol": {
    "versao": 1,
@@ -2792,10 +2792,10 @@
    "hash": "9ecf76a5dafdb699"
   },
   "equinacea-purpurea": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "78d88c9b90c8a62c"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "139f019adaff6454"
   },
   "ergotamina-paracetamol-beladona-alcaloides-cafeina": {
    "versao": 2,
@@ -2804,10 +2804,10 @@
    "hash": "3b554a637e20c916"
   },
   "eritromicina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a89e18f39eba7547"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "0936324f700beec8"
   },
   "eritromicina-g13": {
    "versao": 3,
@@ -2852,10 +2852,10 @@
    "hash": "b1f9c9332c09e01a"
   },
   "espiramicina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "5eefafe1a0e61bd2"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "078d61a60919255b"
   },
   "espironolactona": {
    "versao": 1,
@@ -3098,10 +3098,10 @@
    "hash": "af6215531788bd96"
   },
   "fenoximetilpenicilina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "e9bf8e32599c13f2"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "79263c957f900381"
   },
   "fentanilo": {
    "versao": 1,
@@ -3452,10 +3452,10 @@
    "hash": "f017d30ca1685d73"
   },
   "garra-do-diabo": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "6c3e36982f5f3327"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "4b988390be4b9451"
   },
   "gemfibrozil": {
    "versao": 1,
@@ -3464,10 +3464,10 @@
    "hash": "66e05fda06173d60"
   },
   "gengibre": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "5d97f71434fc4c88"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "81a49f05e967e2fb"
   },
   "gentamicina": {
    "versao": 1,
@@ -3482,10 +3482,10 @@
    "hash": "89a9438437dbf4c0"
   },
   "ginkgo": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "080173388b453b8b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "cf4e9c0e99f3177a"
   },
   "ginkgo-biloba": {
    "versao": 3,
@@ -3506,10 +3506,10 @@
    "hash": "c0256627c4b89625"
   },
   "glibenclamida": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "9c6887639de55478"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "1f352732d26a45c0"
   },
   "glibenclamida-metformina": {
    "versao": 3,
@@ -3554,10 +3554,10 @@
    "hash": "71ceca583937545a"
   },
   "gluconato-de-calcio": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "292a3f8f83940016"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "8b8889071606cf8a"
   },
   "gluconato-ferroso": {
    "versao": 2,
@@ -3644,10 +3644,10 @@
    "hash": "e9b772ae3fd769e5"
   },
   "hera": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "fe4b8d91ab24329e"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "532e09cd000e28b7"
   },
   "hesperidina-ruscus": {
    "versao": 1,
@@ -3788,10 +3788,10 @@
    "hash": "2b828a86aeda5ce0"
   },
   "hipericao": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8d9a9f136bfebce2"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "28f4bd6365fa1afb"
   },
   "hipromelose": {
    "versao": 3,
@@ -3800,10 +3800,10 @@
    "hash": "16d3891c607efca4"
   },
   "ibogaina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "577858a27101abfc"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "02ae05a0922345ff"
   },
   "ibuprofeno": {
    "versao": 1,
@@ -4154,10 +4154,10 @@
    "hash": "7801843226689d01"
   },
   "lavanda-oleo": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "ecfc763e8a73b31f"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "882187abfb21701f"
   },
   "leflunomida": {
    "versao": 1,
@@ -4328,10 +4328,10 @@
    "hash": "37b4cb50a839ec79"
   },
   "lincomicina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "12940934f31396c3"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "4eebba175d11cc2c"
   },
   "linezolida": {
    "versao": 1,
@@ -4454,16 +4454,16 @@
    "hash": "bce9512dcf6800a0"
   },
   "lsd": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "b7d74e16876ab449"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "9f579680888d6cab"
   },
   "lupulo": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "3a3a62629259a081"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "0ebe16e5f32587c7"
   },
   "lutropina-alfa": {
    "versao": 1,
@@ -4502,10 +4502,10 @@
    "hash": "33e3f564f3e6589d"
   },
   "mdma": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8f021020c0887fac"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "300845a39ee5de9e"
   },
   "mebendazol": {
    "versao": 1,
@@ -4532,10 +4532,10 @@
    "hash": "b02e4bfc41603d85"
   },
   "mefloquina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "Claude (RCM enviado pelo RG)",
-   "hash": "18dd7428d113dd89"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "c5601b8601558c83"
   },
   "megestrol": {
    "versao": 3,
@@ -4550,10 +4550,10 @@
    "hash": "3821647099bcb0f3"
   },
   "melissa": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "0f25abfe451d8705"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "ee42fb61fa604603"
   },
   "meloxicam": {
    "versao": 1,
@@ -4598,10 +4598,10 @@
    "hash": "14a022a4572ef79a"
   },
   "mescalina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a80b4538ed6f89c0"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "91f0a095b780545c"
   },
   "mesilato-de-di-hidroergocristina": {
    "versao": 1,
@@ -4808,10 +4808,10 @@
    "hash": "1d6ed2e758561a2b"
   },
   "minociclina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "2b98b4334aef577b"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "0c938f7eb3fca428"
   },
   "minoxidil": {
    "versao": 3,
@@ -4928,10 +4928,10 @@
    "hash": "6903c26dd01c2d1e"
   },
   "nadroparina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "f8c4b668b1c043ab"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "13966eeb76a21a10"
   },
   "naloxona": {
    "versao": 1,
@@ -4994,10 +4994,10 @@
    "hash": "060821734c0c53aa"
   },
   "neomicina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "bffbb861d46e5325"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "3cf264a2fc6b8ec5"
   },
   "netilmicina-oftalmica": {
    "versao": 1,
@@ -5036,10 +5036,10 @@
    "hash": "2fbd55775357ab2e"
   },
   "nimesulida": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "4cb6daadc0f93a53"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "3259bb7508f0db50"
   },
   "nimodipina": {
    "versao": 1,
@@ -5096,10 +5096,10 @@
    "hash": "ee574d95c5d08d3c"
   },
   "norfloxacina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "879b34e5fc4d7415"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "7d62a2fae99eff49"
   },
   "norfloxacina-g15": {
    "versao": 1,
@@ -5126,10 +5126,10 @@
    "hash": "cd0ff0b46d814a56"
   },
   "ofloxacina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "69d50a4cc52148f9"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "9c825871e9a6d466"
   },
   "ofloxacina-g14": {
    "versao": 2,
@@ -5402,10 +5402,10 @@
    "hash": "13119d8fbad772bd"
   },
   "passiflora": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "c8fc1afad653cb0e"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "25e2ea0cf805348a"
   },
   "patiromero": {
    "versao": 1,
@@ -5432,10 +5432,10 @@
    "hash": "62a5128f3f9325ab"
   },
   "pelargonio": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "7d7c5726364c0afb"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "eb8e5e7052411d77"
   },
   "penciclovir": {
    "versao": 3,
@@ -5528,10 +5528,10 @@
    "hash": "c19ddf6d3c7999e1"
   },
   "pilriteiro": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "e6d50873587ceedb"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "8469ee2d3cc2a18f"
   },
   "pimecrolimus": {
    "versao": 3,
@@ -5642,10 +5642,10 @@
    "hash": "bbfdcdc96c756439"
   },
   "pivmecilinam": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "e090461dbf2d87e0"
+   "versao": 4,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "7a62fb29dd9d640a"
   },
   "plantago-afra": {
    "versao": 2,
@@ -5792,10 +5792,10 @@
    "hash": "4747811032bb7420"
   },
   "propiltiouracilo": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "a281c4036986924b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "588a7171a9b7c152"
   },
   "propiverina": {
    "versao": 3,
@@ -5840,10 +5840,10 @@
    "hash": "e17fb4123582d346"
   },
   "psilocibina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "948905ee19c1205b"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "c62705569459dd15"
   },
   "quetiapina": {
    "versao": 1,
@@ -6002,10 +6002,10 @@
    "hash": "7891ca01adf15c89"
   },
   "rodiola": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "55ed245063feeafc"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "8311ad8f67694635"
   },
   "roflumilaste": {
    "versao": 1,
@@ -6026,10 +6026,10 @@
    "hash": "cd45b29264584f2d"
   },
   "roxitromicina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "c0dbe3921fabd5ff"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "fd1e831735f22821"
   },
   "rufinamida": {
    "versao": 3,
@@ -6140,10 +6140,10 @@
    "hash": "a264ad682b9cbf9d"
   },
   "sene-folha": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "9ab74da71363898e"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "a46bbd5f3e550728"
   },
   "senosido-a-senosido-b": {
    "versao": 2,
@@ -6266,10 +6266,10 @@
    "hash": "315003b6e39bac1c"
   },
   "sucralfato": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "da5ecbeeb2878236"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "8051daa7b449da1c"
   },
   "sugamadex": {
    "versao": 1,
@@ -6464,10 +6464,10 @@
    "hash": "4f0cb7982b6e566a"
   },
   "terbutalina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "286826d5f65e5752"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "7f860378ea7a6784"
   },
   "teriparatida": {
    "versao": 1,
@@ -6584,10 +6584,10 @@
    "hash": "9e4763fd1f6717d2"
   },
   "tiocolquicosido": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "139577b5c1907f2a"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "aaab713c97669e09"
   },
   "tioconazol-g13": {
    "versao": 3,
@@ -6602,10 +6602,10 @@
    "hash": "0e740bdde7b7521a"
   },
   "tirofibano": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "d25c1626a33f4a73"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "2558996d17167849"
   },
   "tirotricina": {
    "versao": 1,
@@ -6800,10 +6800,10 @@
    "hash": "813257925feb964f"
   },
   "uva-ursina": {
-   "versao": 2,
-   "em": "2026-12-19",
-   "autor": "bot gemini-traducao",
-   "hash": "14e7056b76adfb86"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "f4bafe73a0b7bd84"
   },
   "vaccinium-myrtillus": {
    "versao": 2,
@@ -6830,10 +6830,10 @@
    "hash": "ffa7e88d735fdf9c"
   },
   "vacina-encefalite-carraca": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "10cf6b542f083cf3"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "fbcc7e2c96903936"
   },
   "vacina-encefalite-japonesa": {
    "versao": 1,
@@ -6944,10 +6944,10 @@
    "hash": "81ead302a6cd5ea6"
   },
   "valeriana": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "846cf59ab591d027"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "bbec1005f6091545"
   },
   "valeriana-g2": {
    "versao": 3,
@@ -7010,10 +7010,10 @@
    "hash": "d5c66682f16f66f8"
   },
   "vibegrom": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "12ed1cb21f679934"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "eb5a71510a3fe982"
   },
   "vigabatrina": {
    "versao": 3,
