@@ -31,7 +31,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 
 ## Pendentes de validação pelo RG
 
-- Casos de referência clínicos para o verificador de interações (Fase 3).
+- Casos de referência clínicos para o verificador de interações (Fase 3): 20 casos aprovados pelo RG em 2026-12-20 (`docs/revisoes/interacoes-2026-12-11.md`).
 - Fonte para códigos ATC: decidida (D16). Falta rever as escolhas dos códigos (relatório `docs/revisoes/atc-2026-12-11.md`, começar pelas marcadas "manual").
 - Casos de referência clínicos para as calculadoras (Fase 4): testes feitos a partir das tabelas publicadas (`tests/unit/v2/escalas.test.ts`); casos e textos de interpretação aprovados pelo RG em 2026-12-11.
 
