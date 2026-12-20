@@ -11,10 +11,10 @@ Em 17-12-2026 o RG retirou dos critérios da 3.0 o servidor (módulos institucio
 | Critério | Verificação | Estado |
 |---|---|---|
 | A pesquisa funciona corretamente | Testes Playwright de pesquisa (DCI, marca, grupo, ATC, indicação, erros de escrita) | ✅ v2 (ATC incluído) |
-| Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel (incl. alvos de toque ≥24 px); revisão de usabilidade | ✅ automático (Pixel 7, [revisão de 17-12-2026](docs/revisoes/2026-12-17-usabilidade-telemovel.md)) · ⏳ teste manual com leitor de ecrã (TalkBack/VoiceOver) e em iPhone |
-| PWA funciona offline | Teste Playwright offline | ✅ v1 e v2 (testado em Chromium; falta confirmar em iPhone/Safari) |
+| Interface adaptada ao telemóvel | Testes Playwright no perfil telemóvel (incl. alvos de toque ≥24 px); revisão de usabilidade | ✅ automático (Pixel 7, [revisão de 17-12-2026](docs/revisoes/2026-12-17-usabilidade-telemovel.md)) · ✅ teste manual com leitor de ecrã e em iPhone (feito pelo RG, 20-12-2026) |
+| PWA funciona offline | Teste Playwright offline | ✅ v1 e v2 (Chromium; iPhone/Safari, instalação e uso offline confirmados pelo RG a 20-12-2026) |
 | Dados existentes preservados | `npm run validar`; teste de ida e volta v1 → v2; a v2 lê o esquema v2 com o mesmo texto em todas as fichas (`dados-v2.test.ts`) | ✅ v1 · ✅ v2 (17-12-2026) |
-| Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 453/459 sem RCM |
+| Monografias com fontes identificadas | Aviso "sem ligação ao RCM" = 0 | ⏳ 262 fichas sem ligação ao RCM (`npm run validar`, 20-12-2026) |
 | Alterações clínicas rastreáveis | Histórico por ficha (versão, data, autor, fonte) + CHANGELOG | ✅ versão, data e autor por ficha (`versoes.json`, mostrados em «Fonte e histórico»); alterações locais registadas; edição base pelo git/CHANGELOG |
 | Verificador de interações validado | Casos de referência aprovados pelo RG passam | 🔄 20 casos propostos e a passar; ⛔ aprovação do RG |
 | Calculadoras com testes de referência | Cada calculadora com casos de valores publicados | ✅ renal, IMC, CHA₂DS₂-VASc/VA, HAS-BLED, CURB-65, NEWS2 (limites das tabelas publicadas, aprovados pelo RG em 2026-12-11) |
@@ -35,7 +35,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 0.6 | Documentação base (este ficheiro, CHANGELOG, DATA_MODEL, CLINICAL_SAFETY, TESTING, decisões, problemas) | ✅ | Ficheiros criados e ligados no README |
 | 0.7 | Texto da calculadora renal não inferir ausência de ajuste | ✅ | Teste Playwright |
 
-## Fase 1 — Pesquisa, interface e PWA ✅ (falta só teste manual com leitor de ecrã e em iPhone)
+## Fase 1 — Pesquisa, interface e PWA ✅
 
 | # | Tarefa | Estado | Critérios de aceitação |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Fluxo de trabalho por papéis (desenvolvimento, qualidade, revisão clínica): v
 | 1.3b | Vias de administração na posologia (v1 e v2), deduzidas do texto e marcadas como não validadas | ✅ | Paridade v1/v2 em todas as fichas |
 | 1.4 | Pesquisa Fuse.js: DCI, marca, grupo, ATC, indicação; sugestões; filtros | ✅ (ATC desde 2026-12-11) | Encontra "amoxicilna" → amoxicilina; < 50 ms em 459 fichas |
 | 1.5 | Monografia com separadores; favoritos e histórico | ✅ (localStorage; IndexedDB na 1.7) | Persistem após recarregar; navegação por teclado |
-| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ✅ automático (axe, 0 violações); ⏳ teste manual com leitor de ecrã | Contraste ≥ 4,5:1; axe sem violações graves |
+| 1.6 | Temas claro/escuro (12 atuais), acessibilidade WCAG 2.1 AA | ✅ automático (axe, 0 violações); ✅ teste manual com leitor de ecrã (RG, 20-12-2026) | Contraste ≥ 4,5:1; axe sem violações graves |
 | 1.6b | Paridade funcional da v2: grupos/subgrupos, DCI sem ficha, Índices, formulário, exportar/importar, PWA própria | ✅ | Testes de paridade em todas as fichas |
 | 1.7 | Migração automática do localStorage da v1 para IndexedDB | ✅ favoritos, histórico, registo de alterações e cópia das fichas; as fichas do utilizador passam a ter o IndexedDB como fonte na troca (1.8) | Fichas, tema e calculadora preservados |
 | 1.8 | Troca: v2 na raiz, v1 em `/v1/` | ✅ aprovada pelo RG e publicada em 2026-12-10 | Paridade funcional em Playwright |
