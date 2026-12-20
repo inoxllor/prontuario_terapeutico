@@ -515,7 +515,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Glucose: Utilizável; precaução com grandes volumes no parto (hiperglicemia, hiperinsulinemia e acidose fetal) e com ocitocina (hiponatremia). | cloreto de sódio: Utilizável; precaução no parto (vigiar o sódio se associado a ocitocina) e na pré-eclâmpsia.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Glucose: Sem evidência de efeitos adversos no lactente; usar com precaução. | cloreto de sódio: Compatível: sódio e cloreto são componentes naturais do leite materno.",
   "tags": "soro, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Glucose (ficha glucose, validada), cloreto de sódio (ficha cloreto-de-sodio, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Glucose (ficha glucose, validada), cloreto de sódio (ficha cloreto-de-sodio, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Cloreto de Sódio 0,9% p/v e Glucose 5% p/v Viaflo 50 mg/ml + 9 mg/ml solução para perfusão (Infomed, MED ID 35275) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=35275&tipo_doc=rcm"
 },
 {
   "id": "electrolitos",
@@ -537,7 +538,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Ionolyte Associação solução para perfusão (Infomed, MED ID 47138), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Ionolyte Associação solução para perfusão (Infomed, MED ID 47138), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=47138&tipo_doc=rcm"
 },
 {
   "id": "electrolitos-glucose-g12",
@@ -559,7 +561,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Esterofundina A-G Braun Associação solução para perfusão (Infomed, MED ID 3138), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Esterofundina A-G Braun Associação solução para perfusão (Infomed, MED ID 3138), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3138&tipo_doc=rcm"
 },
 {
   "id": "polistireno-sulfonato-de-sodio",
@@ -581,6 +584,7 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Resonium 454 g granulado para solução oral ou retal (Infomed, MED ID 7474), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Resonium 454 g granulado para solução oral ou retal (Infomed, MED ID 7474), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=7474&tipo_doc=rcm"
 }
 ]

@@ -1211,7 +1211,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão (também em mulheres que planeiam engravidar).",
   "al": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Decidir entre manter a amamentação ou o tratamento; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão.",
   "tags": "corticoide-topico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), ácido salicílico (ficha acido-salicilico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), ácido salicílico (ficha acido-salicilico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Diprosalic 0.5 mg/g + 30 mg/g pomada (Infomed, MED ID 2696) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2696&tipo_doc=rcm"
 },
 {
   "id": "betametasona-calcipotriol",
@@ -1233,7 +1234,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão (também em mulheres que planeiam engravidar).",
   "al": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Decidir entre manter a amamentação ou o tratamento; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão.",
   "tags": "corticoide-topico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), calcipotriol (ficha calcipotriol, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), calcipotriol (ficha calcipotriol, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Closalis 0.5 mg/g + 0.05 mg/g gel (Infomed, MED ID 706524) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=706524&tipo_doc=rcm"
 },
 {
   "id": "betametasona-acido-fusidico",
@@ -1255,7 +1257,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão (também em mulheres que planeiam engravidar). | ácido fusídico: Utilizável.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Decidir entre manter a amamentação ou o tratamento; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão. | ácido fusídico: Pode ser utilizado durante a amamentação (exposição sistémica insignificante); evitar a aplicação nas mamas.",
   "tags": "corticoide-topico, antibacteriano-topico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), ácido fusídico (ficha acido-fusidico-topico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), ácido fusídico (ficha acido-fusidico-topico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Fucicort 1 mg/g + 20 mg/g creme (Infomed, MED ID 3702) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3702&tipo_doc=rcm"
 },
 {
   "id": "betametasona-clotrimazol",
@@ -1277,7 +1280,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão (também em mulheres que planeiam engravidar). | clotrimazol: Pode ser utilizado, sob supervisão de profissional de saúde (absorção dérmica abaixo do limite de deteção).",
   "al": "Montado a partir das fichas dos componentes (não revisto). Betametasona: Decidir entre manter a amamentação ou o tratamento; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão. | clotrimazol: Pode ser utilizado; se aplicado na zona do mamilo, lavar bem antes de amamentar.",
   "tags": "corticoide-topico, antifungico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), clotrimazol (ficha clotrimazol-topico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Betametasona (ficha betametasona-topica, validada), clotrimazol (ficha clotrimazol-topico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Flotiran 0.5 mg/g + 10 mg/g creme (Infomed, MED ID 3508) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3508&tipo_doc=rcm"
 },
 {
   "id": "miconazol-hidrocortisona",
@@ -1299,7 +1303,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). hidrocortisona: Evitar no 1.º trimestre; usar só se o benefício justificar o risco; evitar áreas extensas, uso prolongado e oclusão.",
   "al": "Montado a partir das fichas dos componentes (não revisto). hidrocortisona: Decidir entre manter a amamentação ou o tratamento, ponderando os benefícios; não aplicar nas mamas; evitar áreas extensas, uso prolongado e oclusão.",
   "tags": "corticoide-topico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Miconazol (ficha miconazol-g13, não validada), hidrocortisona (ficha hidrocortisona-topica, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Miconazol (ficha miconazol-g13, não validada), hidrocortisona (ficha hidrocortisona-topica, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Daktacort 20 mg/g + 10 mg/g creme (Infomed, MED ID 2316) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2316&tipo_doc=rcm"
 },
 {
   "id": "clindamicina-peroxido-de-benzoilo",
@@ -1489,7 +1494,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Polisulfadê 500 U.I./g + 10000 U.I./g pomada (Infomed, MED ID 6975), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Polisulfadê 500 U.I./g + 10000 U.I./g pomada (Infomed, MED ID 6975), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6975&tipo_doc=rcm"
 },
 {
   "id": "bacitracina-retinol",
@@ -1511,7 +1517,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Bacitracina Zimaia 500 U.I./g + 2000 U.I./g pomada (Infomed, MED ID 767), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Bacitracina Zimaia 500 U.I./g + 2000 U.I./g pomada (Infomed, MED ID 767), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=767&tipo_doc=rcm"
 },
 {
   "id": "sulfadiazina-prata",
@@ -1533,7 +1540,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Silvederma 10 mg/g creme (Infomed, MED ID 30763), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Silvederma 10 mg/g creme (Infomed, MED ID 30763), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=30763&tipo_doc=rcm"
 },
 {
   "id": "econazol-g13",
@@ -1555,7 +1563,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pevaryl 10 mg/g creme (Infomed, MED ID 6834), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pevaryl 10 mg/g creme (Infomed, MED ID 6834), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6834&tipo_doc=rcm"
 },
 {
   "id": "piritiona-zinco",
@@ -1577,7 +1586,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Z.P. Dermil 5 mg/g creme (Infomed, MED ID 9390), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Z.P. Dermil 5 mg/g creme (Infomed, MED ID 9390), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9390&tipo_doc=rcm"
 },
 {
   "id": "benzoato-de-benzilo",
@@ -1599,7 +1609,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Acarilbial 277 mg/ml solução cutânea (Infomed, MED ID 12), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Acarilbial 277 mg/ml solução cutânea (Infomed, MED ID 12), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=12&tipo_doc=rcm"
 },
 {
   "id": "alcatrao-mineral",
@@ -1621,7 +1632,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Tarmed 40 mg/g champô (Infomed, MED ID 31118), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Tarmed 40 mg/g champô (Infomed, MED ID 31118), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=31118&tipo_doc=rcm"
 },
 {
   "id": "peroxido-de-benzoilo",
@@ -1643,7 +1655,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Benzac 5 50 mg/g gel (Infomed, MED ID 940), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Benzac 5 50 mg/g gel (Infomed, MED ID 940), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=940&tipo_doc=rcm"
 },
 {
   "id": "butirato-de-hidrocortisona",
@@ -1665,7 +1678,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Locoid 1 mg/g creme (Infomed, MED ID 5157), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Locoid 1 mg/g creme (Infomed, MED ID 5157), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5157&tipo_doc=rcm"
 },
 {
   "id": "desonida",
@@ -1687,7 +1701,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Zotinar 1 mg/g creme (Infomed, MED ID 9500), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Zotinar 1 mg/g creme (Infomed, MED ID 9500), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9500&tipo_doc=rcm"
 },
 {
   "id": "dexametasona-g13",
@@ -1709,7 +1724,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dexaval 1 mg/g creme (Infomed, MED ID 2484), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dexaval 1 mg/g creme (Infomed, MED ID 2484), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2484&tipo_doc=rcm"
 },
 {
   "id": "dexametasona-clorofenamina",
@@ -1731,7 +1747,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dexaval A 1 mg/g + 10 mg/g creme (Infomed, MED ID 2486), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dexaval A 1 mg/g + 10 mg/g creme (Infomed, MED ID 2486), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2486&tipo_doc=rcm"
 },
 {
   "id": "desonida-neomicina",
@@ -1753,7 +1770,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Zotinar N 1 mg/g + 3 mg/g creme (Infomed, MED ID 9504), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Zotinar N 1 mg/g + 3 mg/g creme (Infomed, MED ID 9504), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9504&tipo_doc=rcm"
 },
 {
   "id": "dexametasona-clioquinol",
@@ -1775,7 +1793,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dexaval V 1 mg/g + 30 mg/g creme (Infomed, MED ID 2491), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dexaval V 1 mg/g + 30 mg/g creme (Infomed, MED ID 2491), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2491&tipo_doc=rcm"
 },
 {
   "id": "dexametasona-clotrimazol",
@@ -1797,7 +1816,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Baycuten 0.4 mg/g + 10 mg/g creme (Infomed, MED ID 814), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Baycuten 0.4 mg/g + 10 mg/g creme (Infomed, MED ID 814), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=814&tipo_doc=rcm"
 },
 {
   "id": "dexametasona-neomicina",
@@ -1819,7 +1839,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dexaval N 1 mg/g + 3500 U.I./g creme (Infomed, MED ID 2488), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dexaval N 1 mg/g + 3500 U.I./g creme (Infomed, MED ID 2488), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2488&tipo_doc=rcm"
 },
 {
   "id": "difluocortolona-isoconazol",
@@ -1841,7 +1862,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Travocort 1 mg/g + 10 mg/g creme (Infomed, MED ID 8658), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Travocort 1 mg/g + 10 mg/g creme (Infomed, MED ID 8658), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8658&tipo_doc=rcm"
 },
 {
   "id": "econazol-triamcinolona",
@@ -1863,7 +1885,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pevisone 10 mg/g + 1 mg/g creme (Infomed, MED ID 6839), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pevisone 10 mg/g + 1 mg/g creme (Infomed, MED ID 6839), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6839&tipo_doc=rcm"
 },
 {
   "id": "dexpantenol",
@@ -1885,7 +1908,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Bepanthene 50 mg/g creme (Infomed, MED ID 949), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Bepanthene 50 mg/g creme (Infomed, MED ID 949), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=949&tipo_doc=rcm"
 },
 {
   "id": "dexpantenol-cloro-hexidina",
@@ -1907,7 +1931,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Bepanthene Plus 50 mg/g + 5 mg/g creme (Infomed, MED ID 950), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Bepanthene Plus 50 mg/g + 5 mg/g creme (Infomed, MED ID 950), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=950&tipo_doc=rcm"
 },
 {
   "id": "oxido-de-zinco",
@@ -1929,7 +1954,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Halibut 150 mg/g pomada (Infomed, MED ID 4129), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Halibut 150 mg/g pomada (Infomed, MED ID 4129), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4129&tipo_doc=rcm"
 },
 {
   "id": "colagenase",
@@ -1951,7 +1977,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Ulcerase 0.6 U/g pomada (Infomed, MED ID 8817), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Ulcerase 0.6 U/g pomada (Infomed, MED ID 8817), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8817&tipo_doc=rcm"
 },
 {
   "id": "clorofenoxamina-g13",
@@ -1973,7 +2000,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Systral 15 mg/g pomada (Infomed, MED ID 8218), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Systral 15 mg/g pomada (Infomed, MED ID 8218), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8218&tipo_doc=rcm"
 },
 {
   "id": "hidrocortisona-acido-fusidico",
@@ -1995,7 +2023,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Fucidine H 10 mg/g + 20 mg/g creme (Infomed, MED ID 9682), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Fucidine H 10 mg/g + 20 mg/g creme (Infomed, MED ID 9682), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9682&tipo_doc=rcm"
 },
 {
   "id": "hidrocortisona-bacitracina-neomicina",
@@ -2041,7 +2070,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Softasept 83 mg/ml + 654.3 mg/ml solução cutânea (Infomed, MED ID 31240), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Álcool isopropílico + Etanol."
+  "fonte": "RCM português de Softasept 83 mg/ml + 654.3 mg/ml solução cutânea (Infomed, MED ID 31240), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Álcool isopropílico + Etanol.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=31240&tipo_doc=rcm"
 },
 {
   "id": "acitretina",
@@ -2063,7 +2093,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Neotigason 10 mg cápsula (Infomed, MED ID 6012), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Neotigason 10 mg cápsula (Infomed, MED ID 6012), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6012&tipo_doc=rcm"
 },
 {
   "id": "difluocortolona",
@@ -2085,7 +2116,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Travocort 1 mg/g + 10 mg/g creme (Infomed, MED ID 8658), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Difluocortolona + Isoconazol. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+  "fonte": "RCM português de Travocort 1 mg/g + 10 mg/g creme (Infomed, MED ID 8658), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Difluocortolona + Isoconazol. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8658&tipo_doc=rcm"
 },
 {
   "id": "acetonido-de-fluocinolona",

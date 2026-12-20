@@ -1372,7 +1372,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a gravidez.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a amamentação (pequenas quantidades no leite).",
   "tags": "antidiarreico, medicina-viajante, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Loperamida (ficha loperamida, validada), simeticone (ficha simeticone, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Loperamida (ficha loperamida, validada), simeticone (ficha simeticone, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Imodium Duoeffect 2 mg + 125 mg comprimido (Infomed, MED ID 41564) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=41564&tipo_doc=rcm"
 },
 {
   "id": "loperamida-simeticone-g6",
@@ -1405,7 +1406,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a gravidez.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Loperamida: Não recomendada durante a amamentação (pequenas quantidades no leite).",
   "tags": "antidiarreico, medicina-viajante, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Loperamida (ficha loperamida, validada), simeticone (ficha simeticone, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Loperamida (ficha loperamida, validada), simeticone (ficha simeticone, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Imodium Duoeffect 2 mg + 125 mg comprimido (Infomed, MED ID 41564) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=41564&tipo_doc=rcm"
 },
 {
   "id": "diclofenac-g6",
@@ -1475,7 +1477,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Mentocaína Mel e Limão 1.2 mg + 0.6 mg pastilha (Infomed, MED ID 619402), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Mentocaína Mel e Limão 1.2 mg + 0.6 mg pastilha (Infomed, MED ID 619402), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=619402&tipo_doc=rcm"
 },
 {
   "id": "benzidamina",
@@ -1497,7 +1500,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Tantum Verde 3 mg pastilha (Infomed, MED ID 32055), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Tantum Verde 3 mg pastilha (Infomed, MED ID 32055), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=32055&tipo_doc=rcm"
 },
 {
   "id": "fluoreto-de-sodio",
@@ -1519,7 +1523,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Duraphat 50 mg/ml suspensão dental (Infomed, MED ID 29766), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Duraphat 50 mg/ml suspensão dental (Infomed, MED ID 29766), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=29766&tipo_doc=rcm"
 },
 {
   "id": "hexetidina",
@@ -1541,7 +1546,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Hextril 1 mg/ml solução bucal (Infomed, MED ID 4235), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Hextril 1 mg/ml solução bucal (Infomed, MED ID 4235), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4235&tipo_doc=rcm"
 },
 {
   "id": "tetracaina-cloro-hexidina",
@@ -1563,7 +1569,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Drill 0.2 mg + 3 mg pastilha (Infomed, MED ID 2852), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Drill 0.2 mg + 3 mg pastilha (Infomed, MED ID 2852), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2852&tipo_doc=rcm"
 },
 {
   "id": "tirotricina-benzocaina",
@@ -1585,7 +1592,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Holflam 1.05 mg + 2.5 mg pastilha (Infomed, MED ID 632382), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Holflam 1.05 mg + 2.5 mg pastilha (Infomed, MED ID 632382), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=632382&tipo_doc=rcm"
 },
 {
   "id": "tirotricina-cloreto-de-cetilpiridinio-oxibuprocaina",
@@ -1607,7 +1615,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Mebocaína Forte 4 mg + 1 mg + 0.2 mg pastilha (Infomed, MED ID 5359), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Mebocaína Forte 4 mg + 1 mg + 0.2 mg pastilha (Infomed, MED ID 5359), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5359&tipo_doc=rcm"
 },
 {
   "id": "carbonato-de-calcio-carbonato-de-magnesio",
@@ -1629,7 +1638,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Rennie Digestif 680 mg + 80 mg comprimido para mastigar (Infomed, MED ID 2591), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Rennie Digestif 680 mg + 80 mg comprimido para mastigar (Infomed, MED ID 2591), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2591&tipo_doc=rcm"
 },
 {
   "id": "carbonato-de-di-hidroxido-de-aluminio-e-sodio-dimeticone",
@@ -1651,7 +1661,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Kompensan Trieffect 340 mg + 30 mg comprimido para chupar (Infomed, MED ID 4825), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Kompensan Trieffect 340 mg + 30 mg comprimido para chupar (Infomed, MED ID 4825), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4825&tipo_doc=rcm"
 },
 {
   "id": "hidroxido-de-aluminio",
@@ -1673,7 +1684,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pepsamar 240 mg comprimido para mastigar (Infomed, MED ID 6778), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pepsamar 240 mg comprimido para mastigar (Infomed, MED ID 6778), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6778&tipo_doc=rcm"
 },
 {
   "id": "hidroxido-de-magnesio",
@@ -1695,7 +1707,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Leite Magnesia Phillips 83 mg/ml suspensão oral (Infomed, MED ID 4950), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Leite Magnesia Phillips 83 mg/ml suspensão oral (Infomed, MED ID 4950), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4950&tipo_doc=rcm"
 },
 {
   "id": "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio",
@@ -1717,7 +1730,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de CitraFleet 10.97 g + 3.5 g + 0.01 g solução oral (Infomed, MED ID 681946), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de CitraFleet 10.97 g + 3.5 g + 0.01 g solução oral (Infomed, MED ID 681946), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=681946&tipo_doc=rcm"
 },
 {
   "id": "citrato-de-sodio-laurilsulfoacetato-de-sodio",
@@ -1739,7 +1753,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Microlax 270 mg/3 ml + 27 mg/3 ml solução retal (Infomed, MED ID 32099), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Microlax 270 mg/3 ml + 27 mg/3 ml solução retal (Infomed, MED ID 32099), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=32099&tipo_doc=rcm"
 },
 {
   "id": "senosido-a-senosido-b",
@@ -1761,7 +1776,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pursennide 12 mg comprimido revestido (Infomed, MED ID 7287), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pursennide 12 mg comprimido revestido (Infomed, MED ID 7287), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=7287&tipo_doc=rcm"
 },
 {
   "id": "cassia-angustifolia-fruto-ispagula-mucilagem-plantago-ovata-sementes",
@@ -1783,7 +1799,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Agiolax Associação granulado (Infomed, MED ID 161), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Agiolax Associação granulado (Infomed, MED ID 161), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=161&tipo_doc=rcm"
 },
 {
   "id": "plantago-afra",
@@ -1805,7 +1822,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Mucofalk 3250 mg granulado (Infomed, MED ID 5797), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Mucofalk 3250 mg granulado (Infomed, MED ID 5797), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5797&tipo_doc=rcm"
 },
 {
   "id": "pancreatina-dimeticone",
@@ -1827,7 +1845,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pankreoflat 172 mg + 80 mg comprimido revestido (Infomed, MED ID 6624), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pankreoflat 172 mg + 80 mg comprimido revestido (Infomed, MED ID 6624), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6624&tipo_doc=rcm"
 },
 {
   "id": "brometo-de-pinaverio",
@@ -1849,7 +1868,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dicetel 50 mg comprimido revestido por película (Infomed, MED ID 2542), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dicetel 50 mg comprimido revestido por película (Infomed, MED ID 2542), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2542&tipo_doc=rcm"
 },
 {
   "id": "lactobacillus-casei",
@@ -1871,7 +1891,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Antibiophilus 250 mg cápsula (Infomed, MED ID 484), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Antibiophilus 250 mg cápsula (Infomed, MED ID 484), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=484&tipo_doc=rcm"
 },
 {
   "id": "pancreatina-dimeticone-g6",
@@ -1893,7 +1914,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Pankreoflat 172 mg + 80 mg comprimido revestido (Infomed, MED ID 6624), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Pankreoflat 172 mg + 80 mg comprimido revestido (Infomed, MED ID 6624), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6624&tipo_doc=rcm"
 },
 {
   "id": "acetonido-de-fluocinolona-lidocaina-subgalhato-de-bismuto",
@@ -1915,7 +1937,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Synalar Rectal Associação pomada retal (Infomed, MED ID 8206), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Synalar Rectal Associação pomada retal (Infomed, MED ID 8206), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8206&tipo_doc=rcm"
 },
 {
   "id": "celulas-vivas-de-levedura-oleo-de-figado-de-tubarao",
@@ -1937,7 +1960,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Sperti Preparacao H 10 mg/g + 30 mg/g pomada retal (Infomed, MED ID 8054), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Sperti Preparacao H 10 mg/g + 30 mg/g pomada retal (Infomed, MED ID 8054), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8054&tipo_doc=rcm"
 },
 {
   "id": "cinchocaina",
@@ -1959,7 +1983,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Nupercainal 10 mg/g pomada retal (Infomed, MED ID 6308), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Nupercainal 10 mg/g pomada retal (Infomed, MED ID 6308), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6308&tipo_doc=rcm"
 },
 {
   "id": "dobesilato-de-calcio-lidocaina",
@@ -1981,7 +2006,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Doxiproct 40 mg/g + 20 mg/g pomada retal (Infomed, MED ID 2821), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Doxiproct 40 mg/g + 20 mg/g pomada retal (Infomed, MED ID 2821), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2821&tipo_doc=rcm"
 },
 {
   "id": "fluocortolona-lidocaina",
@@ -2003,7 +2029,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Ultraproct 1 mg/g + 20 mg/g creme retal (Infomed, MED ID 8853), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Ultraproct 1 mg/g + 20 mg/g creme retal (Infomed, MED ID 8853), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8853&tipo_doc=rcm"
 },
 {
   "id": "policresaleno-cinchocaina",
@@ -2025,7 +2052,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Faktu 50 mg/g + 10 mg/g pomada retal (Infomed, MED ID 3241), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Faktu 50 mg/g + 10 mg/g pomada retal (Infomed, MED ID 3241), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3241&tipo_doc=rcm"
 },
 {
   "id": "prednisolona-cinchocaina",
@@ -2047,7 +2075,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Scheriproct 1.9 mg/g + 5 mg/g pomada retal (Infomed, MED ID 7788), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Scheriproct 1.9 mg/g + 5 mg/g pomada retal (Infomed, MED ID 7788), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=7788&tipo_doc=rcm"
 },
 {
   "id": "tribenosido-lidocaina",
@@ -2069,7 +2098,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Procto-Glyvenol 50 mg/g + 20 mg/g creme retal (Infomed, MED ID 7131), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Procto-Glyvenol 50 mg/g + 20 mg/g creme retal (Infomed, MED ID 7131), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=7131&tipo_doc=rcm"
 },
 {
   "id": "silimarina",
@@ -2091,7 +2121,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Legalon 140 mg cápsula (Infomed, MED ID 4943), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Legalon 140 mg cápsula (Infomed, MED ID 4943), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4943&tipo_doc=rcm"
 },
 {
   "id": "trepibutona",
@@ -2113,7 +2144,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Choliatron 40 mg comprimido (Infomed, MED ID 1714), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Choliatron 40 mg comprimido (Infomed, MED ID 1714), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=1714&tipo_doc=rcm"
 },
 {
   "id": "benzidamina-benzocaina",
@@ -2157,7 +2189,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Mebocaína Forte 4 mg + 1 mg + 0.2 mg pastilha (Infomed, MED ID 5359), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Benzidamina + Cloreto de cetilpiridínio; Tirotricina + Cloreto de cetilpiridínio + Oxibuprocaína. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+  "fonte": "RCM português de Mebocaína Forte 4 mg + 1 mg + 0.2 mg pastilha (Infomed, MED ID 5359), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Benzidamina + Cloreto de cetilpiridínio; Tirotricina + Cloreto de cetilpiridínio + Oxibuprocaína. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5359&tipo_doc=rcm"
 },
 {
   "id": "cloreto-de-zinco",
@@ -2179,7 +2212,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Oratol 25 mg/ml solução para gargarejar (Infomed, MED ID 6470), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Oratol 25 mg/ml solução para gargarejar (Infomed, MED ID 6470), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6470&tipo_doc=rcm"
 },
 {
   "id": "tirotricina",
@@ -2201,7 +2235,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Holflam 1.05 mg + 2.5 mg pastilha (Infomed, MED ID 632382), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Tirotricina + Benzocaína; Tirotricina + Cloreto de cetilpiridínio + Oxibuprocaína. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+  "fonte": "RCM português de Holflam 1.05 mg + 2.5 mg pastilha (Infomed, MED ID 632382), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Tirotricina + Benzocaína; Tirotricina + Cloreto de cetilpiridínio + Oxibuprocaína. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=632382&tipo_doc=rcm"
 },
 {
   "id": "carbonato-de-di-hidroxido",
@@ -2223,7 +2258,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Kompensan 340 mg comprimido para chupar (Infomed, MED ID 4821), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Carbonato de di-hidróxido de alumínio e sódio."
+  "fonte": "RCM português de Kompensan 340 mg comprimido para chupar (Infomed, MED ID 4821), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Carbonato de di-hidróxido de alumínio e sódio.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4821&tipo_doc=rcm"
 },
 {
   "id": "beladona-fenolftaleina-e",
@@ -2245,7 +2281,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Doce Alívio Associação comprimido (Infomed, MED ID 2756), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Beladona + Fenolftaleína e outras associações."
+  "fonte": "RCM português de Doce Alívio Associação comprimido (Infomed, MED ID 2756), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Beladona + Fenolftaleína e outras associações.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2756&tipo_doc=rcm"
 },
 {
   "id": "fosfato-dissodico-fosfato",
@@ -2267,7 +2304,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Cleenema 9.44 g/118 ml + 21.4 g/118 ml solução retal (Infomed, MED ID 2995), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Fosfato dissódico + Fosfato monossódico."
+  "fonte": "RCM português de Cleenema 9.44 g/118 ml + 21.4 g/118 ml solução retal (Infomed, MED ID 2995), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Fosfato dissódico + Fosfato monossódico.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2995&tipo_doc=rcm"
 },
 {
   "id": "clorodiazepoxido-brometo",
@@ -2289,7 +2327,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Librax 5 mg + 2.5 mg comprimido revestido (Infomed, MED ID 5013), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Clorodiazepóxido + Brometo de clidínio."
+  "fonte": "RCM português de Librax 5 mg + 2.5 mg comprimido revestido (Infomed, MED ID 5013), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Clorodiazepóxido + Brometo de clidínio.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5013&tipo_doc=rcm"
 },
 {
   "id": "glucoronamida-acido",
@@ -2311,6 +2350,7 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Guronsan 400 mg + 500 mg + 50 mg comprimido efervescente (Infomed, MED ID 4082), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Glucoronamida + Ácido ascórbico + Cafeína. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 17); confirmar se a indicação corresponde ao subgrupo 6.9.1 do PT."
+  "fonte": "RCM português de Guronsan 400 mg + 500 mg + 50 mg comprimido efervescente (Infomed, MED ID 4082), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Glucoronamida + Ácido ascórbico + Cafeína. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 17); confirmar se a indicação corresponde ao subgrupo 6.9.1 do PT.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4082&tipo_doc=rcm"
 }
 ]

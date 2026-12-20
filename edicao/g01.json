@@ -139,7 +139,9 @@
 "ped": "12,5–25 mg/kg 6/6 h.",
 "gr": "Pode ser usada.",
 "tags": "penicilina, betalactamico",
-"vias": "PO, IV"
+"vias": "PO, IV",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3514&tipo_doc=rcm",
+"fonte": "Ligação ao RCM português de Floxapen 500 mg cápsula (Infomed, MED ID 3514) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM."
 },
 {
 "id": "piperacilina-tazobactam",
@@ -990,7 +992,8 @@
 "fonte": "RCM Furadantina MC 100 mg cápsulas (Amdipharm; Infarmed), data de revisão do texto 09-2025; documento enviado pelo RG em 11-12-2026.",
 "vias": "PO",
 "validada": "2026-12-12",
-"revisor": "RG"
+"revisor": "RG",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3725&tipo_doc=rcm"
 },
 {
 "id": "isoniazida",
@@ -2899,7 +2902,8 @@
 "notas": "Transcrito do RCM: as tabelas por peso saltam de 5–10 kg para 15–20 kg (10–15 kg não indicado) e a tabela de tratamento chama «dose semanal» à dose total do tratamento. Confirmar com o RG.",
 "fonte": "RCM Mephaquin Lactab 250 mg comprimido revestido (Teva Pharma; Infarmed, AIM n.º 2905982, 2906089 e 4506481), aprovado em 21-09-2024; documento enviado pelo RG em 17-12-2026. Validada pelo RG em 20-12-2026.",
 "validada": "2026-12-20",
-"revisor": "RG"
+"revisor": "RG",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=10586&tipo_doc=rcm"
 },
 {
 "id": "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica",
@@ -2921,7 +2925,8 @@
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
 "tags": "rascunho-infomed",
-"fonte": "RCM português de Lentocilin 6.3.3 Associação pó e veículo para suspensão injetável (Infomed, MED ID 4964), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+"fonte": "RCM português de Lentocilin 6.3.3 Associação pó e veículo para suspensão injetável (Infomed, MED ID 4964), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4964&tipo_doc=rcm"
 },
 {
 "id": "benzilpenicilina-potassica",
@@ -2943,7 +2948,8 @@
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
 "tags": "rascunho-infomed",
-"fonte": "RCM português de Penicilina Atral 1 M.U.I. pó para solução injetável (Infomed, MED ID 10476), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+"fonte": "RCM português de Penicilina Atral 1 M.U.I. pó para solução injetável (Infomed, MED ID 10476), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=10476&tipo_doc=rcm"
 },
 {
 "id": "cefradina",
@@ -2965,7 +2971,8 @@
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
 "tags": "rascunho-infomed",
-"fonte": "RCM português de Cefradur 1000 mg comprimido revestido (Infomed, MED ID 1615), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+"fonte": "RCM português de Cefradur 1000 mg comprimido revestido (Infomed, MED ID 1615), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=1615&tipo_doc=rcm"
 },
 {
 "id": "prulifloxacina",
@@ -2987,7 +2994,8 @@
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
 "tags": "rascunho-infomed",
-"fonte": "RCM português de Oliflox 600 mg comprimido revestido por película (Infomed, MED ID 39260), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+"fonte": "RCM português de Oliflox 600 mg comprimido revestido por película (Infomed, MED ID 39260), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=39260&tipo_doc=rcm"
 },
 {
 "id": "flubendazol",
@@ -3009,7 +3017,8 @@
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
 "tags": "rascunho-infomed",
-"fonte": "RCM português de Teniverme 100 mg comprimido (Infomed, MED ID 8355), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+"fonte": "RCM português de Teniverme 100 mg comprimido (Infomed, MED ID 8355), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8355&tipo_doc=rcm"
 },
 {
 "id": "benzilpenicilina-procainica",
@@ -3055,6 +3064,7 @@
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
 "tags": "rascunho-infomed",
-"fonte": "RCM português de Piperacilina + Tazobactam Aurobindo 2000 mg + 250 mg pó para solução para perfusão (Infomed, MED ID 47070), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Piperacilina + Tazobactam. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação."
+"fonte": "RCM português de Piperacilina + Tazobactam Aurobindo 2000 mg + 250 mg pó para solução para perfusão (Infomed, MED ID 47070), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Piperacilina + Tazobactam. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=47070&tipo_doc=rcm"
 }
 ]

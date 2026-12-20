@@ -104,6 +104,11 @@ def escolher(linhas: list[dict]) -> list[dict]:
     return sorted(linhas, key=lambda l: (l.get("generico", "").lower() == "sim", l["nome"], l["forma"], l["dosagem"]))
 
 
+def url_rcm(medid) -> str:
+    """Ligação direta e estável ao PDF do RCM no Infomed (não precisa de sessão)."""
+    return f"https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id={medid}&tipo_doc=rcm"
+
+
 def baixar_rcm(s: Sessao, l: dict, destino: Path) -> dict | None:
     s.ultimo = None
     f, url = s.pagina()
@@ -139,6 +144,7 @@ def criar(novas: list[dict], sec: dict) -> None:
             "ih": PH.format(s="4.2 (insuficiência hepática)"), "ped": PH.format(s="4.2 (população pediátrica)"),
             "gr": PH.format(s="4.6"), "al": PH.format(s="4.6 (amamentação)"),
             "tags": "rascunho-infomed",
+            "rcm": url_rcm(d["medid"]),
             "fonte": (f"RCM português de {d['nome']} (Infomed, MED ID {d['medid']}), consultado em {d['consultado']}. "
                       "Rascunho gerado automaticamente: texto clínico por redigir. Não validado."),
         })
@@ -266,6 +272,8 @@ def main() -> int:
                 novo = dict(f)
                 novo["fonte"] = (f"RCM português de {d['nome']} (Infomed, MED ID {d['medid']}), consultado em {d['consultado']}. "
                                  + (f.get("fonte") or "") + " Texto clínico por redigir a partir do RCM português. Não validado.")
+                if not f.get("rcm"):
+                    novo["rcm"] = url_rcm(d["medid"])
                 txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
                 mudou = True
             if mudou:

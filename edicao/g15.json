@@ -1357,7 +1357,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Dexametasona: Sem estudos adequados. Uso prolongado ou repetido de corticoides na gravidez associado a atraso de crescimento intrauterino; vigiar sinais de insuficiência suprarrenal no recém-nascido. Toxicidade reprodutiva em animais (anomalias fetais em coelhos com dexametasona oftálmica 0,1%). Usar só se necessária.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Dexametasona: Desconhece-se se a dexametasona oftálmica é excretada no leite; é improvável quantidade com efeito clínico no lactente, mas o risco em recém-nascidos/crianças não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento.",
   "tags": "corticoide-oftalmico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Dexametasona (ficha dexametasona-oftalmica, validada), gentamicina (ficha gentamicina-g15, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Dexametasona (ficha dexametasona-oftalmica, validada), gentamicina (ficha gentamicina-g15, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Dexamytrex 0.3 mg/g + 3 mg/g pomada oftálmica (Infomed, MED ID 2479) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2479&tipo_doc=rcm"
 },
 {
   "id": "prednisolona-cloranfenicol",
@@ -1379,7 +1380,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). cloranfenicol: Não utilizar na gravidez, salvo se a situação clínica o exigir (síndrome cinzento e colapso cardiovascular descritos com cloranfenicol sistémico em doses elevadas; toxicidade reprodutiva em animais).",
   "al": "Montado a partir das fichas dos componentes (não revisto). cloranfenicol: O cloranfenicol sistémico é excretado no leite; o risco para o lactente não pode ser excluído. Decidir entre interromper a amamentação ou o tratamento, ponderando o benefício de cada um.",
   "tags": "antibacteriano-oftalmico, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Prednisolona (ficha prednisolona-g15, não validada), cloranfenicol (ficha cloranfenicol-oftalmico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Prednisolona (ficha prednisolona-g15, não validada), cloranfenicol (ficha cloranfenicol-oftalmico, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Predniftalmina 2.5 mg/g + 10 mg/g pomada oftálmica (Infomed, MED ID 7023) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=7023&tipo_doc=rcm"
 },
 {
   "id": "dexametasona-neomicina-g15",
@@ -1401,7 +1403,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dexaval O 1 mg/ml + 5 mg/ml colírio, solução (Infomed, MED ID 2489), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dexaval O 1 mg/ml + 5 mg/ml colírio, solução (Infomed, MED ID 2489), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2489&tipo_doc=rcm"
 },
 {
   "id": "levofloxacina-g15",
@@ -1423,7 +1426,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Levoftal 5 mg/ml colírio, solução (Infomed, MED ID 638725), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Levoftal 5 mg/ml colírio, solução (Infomed, MED ID 638725), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=638725&tipo_doc=rcm"
 },
 {
   "id": "prednisolona-neomicina-sulfacetamida",
@@ -1445,7 +1449,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Meocil 5 mg/g + 5 mg/g + 100 mg/g pomada oftálmica (Infomed, MED ID 5451), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Meocil 5 mg/g + 5 mg/g + 100 mg/g pomada oftálmica (Infomed, MED ID 5451), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5451&tipo_doc=rcm"
 },
 {
   "id": "clotrimazol",
@@ -1467,7 +1472,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Diomicete 10 mg/ml colírio, solução (Infomed, MED ID 2673), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Diomicete 10 mg/ml colírio, solução (Infomed, MED ID 2673), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2673&tipo_doc=rcm"
 },
 {
   "id": "cetorolac",
@@ -1489,7 +1495,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Acular 5 mg/ml colírio, solução (Infomed, MED ID 84), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Acular 5 mg/ml colírio, solução (Infomed, MED ID 84), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=84&tipo_doc=rcm"
 },
 {
   "id": "flurbiprofeno-g15",
@@ -1511,7 +1518,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Edolfene 0.3 mg/ml colírio, solução (Infomed, MED ID 2925), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Edolfene 0.3 mg/ml colírio, solução (Infomed, MED ID 2925), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2925&tipo_doc=rcm"
 },
 {
   "id": "oximetazolina-g15",
@@ -1533,7 +1541,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Alerjon 0.25 mg/ml colírio, solução (Infomed, MED ID 212), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Alerjon 0.25 mg/ml colírio, solução (Infomed, MED ID 212), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=212&tipo_doc=rcm"
 },
 {
   "id": "clonidina-g15",
@@ -1555,7 +1564,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Edolglau 2.5 mg/ml colírio, solução (Infomed, MED ID 2928), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Edolglau 2.5 mg/ml colírio, solução (Infomed, MED ID 2928), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2928&tipo_doc=rcm"
 },
 {
   "id": "retinol",
@@ -1577,7 +1587,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Vitaminoftalmina A 50000 U.I./g pomada oftálmica (Infomed, MED ID 9262), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Vitaminoftalmina A 50000 U.I./g pomada oftálmica (Infomed, MED ID 9262), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9262&tipo_doc=rcm"
 },
 {
   "id": "netilmicina-oftalmica",
@@ -1647,7 +1658,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Allergocrom 20 mg/ml colírio, solução (Infomed, MED ID 710625), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Cromoglicato de sódio."
+  "fonte": "RCM português de Allergocrom 20 mg/ml colírio, solução (Infomed, MED ID 710625), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Cromoglicato de sódio.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=710625&tipo_doc=rcm"
 },
 {
   "id": "prednisolona-neomicina",
@@ -1669,6 +1681,7 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Meocil 5 mg/g + 5 mg/g + 100 mg/g pomada oftálmica (Infomed, MED ID 5451), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Prednisolona + Neomicina + Sulfacetamida (correspondência aceite pelo RG a 18-12-2026)."
+  "fonte": "RCM português de Meocil 5 mg/g + 5 mg/g + 100 mg/g pomada oftálmica (Infomed, MED ID 5451), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Prednisolona + Neomicina + Sulfacetamida (correspondência aceite pelo RG a 18-12-2026).",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5451&tipo_doc=rcm"
 }
 ]

@@ -470,7 +470,8 @@
   "fonte": "EMA, texto harmonizado do Anexo III do procedimento do artigo 107 para nimesulida sistémica, secções 4.1–4.4 (inclui 2.ª linha, posologia, duração máxima e restrições hepáticas/renais); consultado em 16-12-2026: https://www.ema.europa.eu/es/documents/referral/nimesulide-article-107-procedures-annex-iii_es.pdf. Fonte regulamentar europeia, não RCM português específico; posologia provisória até confirmação no RCM PT em vigor. Validada pelo RG em 20-12-2026.",
   "vias": "PO",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "rcm": "https://www.ema.europa.eu/es/documents/referral/nimesulide-article-107-procedures-annex-iii_es.pdf"
  },
  {
   "id": "metotrexato",
@@ -1305,7 +1306,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: 1.º e 2.º trimestres: evitar, salvo estrita necessidade (menor dose e duração); a partir das 20 semanas: risco de oligoâmnios e de constrição do canal arterial; 3.º trimestre: contraindicado. | misoprostol: Contraindicado fora das indicações obstétricas.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Diclofenac: Não administrar durante a amamentação (passa para o leite em pequenas quantidades). | misoprostol: Misoprostol/metabolitos detetados em lactentes; Cytotec não deve ser utilizado durante a amamentação.",
   "tags": "aine, prostaglandina, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Diclofenac (ficha diclofenac, validada), misoprostol (ficha misoprostol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Diclofenac (ficha diclofenac, validada), misoprostol (ficha misoprostol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Arthrotec 50 mg + 0.2 mg comprimido (Infomed, MED ID 555) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=555&tipo_doc=rcm"
 },
 {
   "id": "acido-alendronico-colecalciferol",
@@ -1348,7 +1350,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Não deve ser utilizado na gravidez. | colecalciferol: 400–2000 UI/dia; utilizável.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Ácido alendrónico: Não deve ser utilizado durante a amamentação. | colecalciferol: Pode ser utilizado se necessário; ter em conta a vitamina D que o lactente recebe do leite materno ao prescrever-lhe suplemento. Não substitui a suplementação do recém-nascido.",
   "tags": "bifosfonato, vitamina-d, rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Ácido alendrónico (ficha acido-alendronico, validada), colecalciferol (ficha colecalciferol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Ácido alendrónico (ficha acido-alendronico, validada), colecalciferol (ficha colecalciferol, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM de Adrovance (EMA, informação do medicamento em português; medicamento de autorização centralizada) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM.",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/adrovance-epar-product-information_pt.pdf"
 },
 {
   "id": "acemetacina",
@@ -1370,7 +1373,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Rantudil 60 mg cápsula (Infomed, MED ID 7358), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Rantudil 60 mg cápsula (Infomed, MED ID 7358), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=7358&tipo_doc=rcm"
 },
 {
   "id": "etodolac",
@@ -1392,7 +1396,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Dualgan 300 mg comprimido revestido (Infomed, MED ID 2861), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Dualgan 300 mg comprimido revestido (Infomed, MED ID 2861), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2861&tipo_doc=rcm"
 },
 {
   "id": "acido-hialuronico",
@@ -1414,7 +1419,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Hyalart 20 mg/2 ml solução injetável (Infomed, MED ID 4364), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Hyalart 20 mg/2 ml solução injetável (Infomed, MED ID 4364), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4364&tipo_doc=rcm"
 },
 {
   "id": "condroitina",
@@ -1436,7 +1442,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Structum 500 mg cápsula (Infomed, MED ID 31468), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Structum 500 mg cápsula (Infomed, MED ID 31468), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=31468&tipo_doc=rcm"
 },
 {
   "id": "amilase",
@@ -1458,7 +1465,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Maxilase 200 U.CEIP/ml xarope (Infomed, MED ID 5343), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Maxilase 200 U.CEIP/ml xarope (Infomed, MED ID 5343), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5343&tipo_doc=rcm"
 },
 {
   "id": "etofenamato",
@@ -1480,7 +1488,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Inalgex 100 mg/g gel (Infomed, MED ID 51142), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Inalgex 100 mg/g gel (Infomed, MED ID 51142), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=51142&tipo_doc=rcm"
 },
 {
   "id": "acido-salicilico-mentol-nicotinato-de-benzilo",
@@ -1502,7 +1511,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Bálsamo Analgésico 65 mg/g + 5 mg/g + 10 mg/g creme (Infomed, MED ID 5826), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Bálsamo Analgésico 65 mg/g + 5 mg/g + 10 mg/g creme (Infomed, MED ID 5826), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5826&tipo_doc=rcm"
 },
 {
   "id": "acido-salicilico-salicilato-de-metilo-capsaicina-mentol",
@@ -1524,7 +1534,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Bálsamo Analgésico Sanitas Associação pomada (Infomed, MED ID 795), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Bálsamo Analgésico Sanitas Associação pomada (Infomed, MED ID 795), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=795&tipo_doc=rcm"
 },
 {
   "id": "capsaicina",
@@ -1546,7 +1557,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Hansaplast Emplastro Térmico 4.8 mg emplastro medicamentoso (Infomed, MED ID 35409), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Hansaplast Emplastro Térmico 4.8 mg emplastro medicamentoso (Infomed, MED ID 35409), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=35409&tipo_doc=rcm"
 },
 {
   "id": "picetoprofeno",
@@ -1568,7 +1580,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Picalm 18 mg/g creme (Infomed, MED ID 6849), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Picalm 18 mg/g creme (Infomed, MED ID 6849), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6849&tipo_doc=rcm"
 },
 {
   "id": "salicilato-de-dietilamina",
@@ -1590,7 +1603,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Medalginan 50 mg/g gel (Infomed, MED ID 5373), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Medalginan 50 mg/g gel (Infomed, MED ID 5373), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5373&tipo_doc=rcm"
 },
 {
   "id": "salicilato-de-metilo",
@@ -1612,7 +1626,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Bálsamo Analgésico Basi 61.1 mg/g pomada (Infomed, MED ID 794), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Bálsamo Analgésico Basi 61.1 mg/g pomada (Infomed, MED ID 794), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=794&tipo_doc=rcm"
 },
 {
   "id": "salicilato-de-metilo-mentol",
@@ -1634,7 +1649,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Salonpas Pain Relief 105 mg + 31.5 mg emplastro medicamentoso (Infomed, MED ID 578680), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Salicilato de metilo + Levomentol."
+  "fonte": "RCM português de Salonpas Pain Relief 105 mg + 31.5 mg emplastro medicamentoso (Infomed, MED ID 578680), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Salicilato de metilo + Levomentol.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=578680&tipo_doc=rcm"
 },
 {
   "id": "symphytum-officinale",
@@ -1656,7 +1672,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Elás 350 mg/g creme (Infomed, MED ID 44642), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
+  "fonte": "RCM português de Elás 350 mg/g creme (Infomed, MED ID 44642), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=44642&tipo_doc=rcm"
 },
 {
   "id": "carbonato-de-colcio-colecalciferol",
@@ -1678,7 +1695,8 @@
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
   "tags": "rascunho-infomed",
-  "fonte": "RCM português de Calcitab D 1500 mg + 400 U.I. comprimido orodispersível (Infomed, MED ID 43380), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Carbonato de cálcio + Colecalciferol."
+  "fonte": "RCM português de Calcitab D 1500 mg + 400 U.I. comprimido orodispersível (Infomed, MED ID 43380), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Designação no Infomed: Carbonato de cálcio + Colecalciferol.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=43380&tipo_doc=rcm"
 },
 {
   "id": "salicilato-de-dietilamina-mirtecaina",
