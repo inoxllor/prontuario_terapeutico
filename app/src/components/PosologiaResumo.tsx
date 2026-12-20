@@ -47,7 +47,7 @@ export function PosologiaResumo({
 
   return (
     <section
-      className="mt-4 rounded-xl border border-line bg-bg p-3 md:p-5 shadow-sm"
+      className="mt-1"
       aria-label="Resumo profissional da posologia"
       data-testid="posologia-resumo-profissional"
     >

@@ -2,13 +2,44 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escalaoAplicavel, escaloes } from "../domain/renal";
-import { dividirRotulo, linhasPosologia, type LinhaPosologia } from "../domain/posologia";
+import { dividirRotulo, linhasPosologia, marcarDoses, partirFrases, separarNota, type LinhaPosologia } from "../domain/posologia";
 import { CalculadoraRenal, f0, type FuncaoRenal } from "./CalculadoraRenal";
 
 /**
  * Separador Posologia em tabelas (proposta B). O texto mostrado é o da ficha, apenas dividido em colunas
  * (ver domain/posologia.ts); o escalão renal do doente é destacado a partir da calculadora.
  */
+
+/** Texto da ficha com doses, intervalos e durações a negrito (opção A, 20-12-2026). O texto não muda. */
+export function Doses({ t }: { t: string }) {
+  return <>{marcarDoses(t).map((s, i) => (s.dose ? <b key={i} className="font-semibold text-ink">{s.t}</b> : s.t))}</>;
+}
+
+/** Nota editorial «[… a confirmar]» em destaque, para não se confundir com a dose. */
+function Nota({ t }: { t: string }) {
+  return <p className="mt-2 rounded border-l-4 border-[#D69E00] bg-[color-mix(in_srgb,#D69E00_14%,var(--bg))] px-3 py-1.5 text-[13px] text-ink" data-testid="nota-posologia"><span aria-hidden="true">⚠ </span>{t}</p>;
+}
+
+/** Parágrafo partido nas frases com rótulo («Recém-nascidos: …», «Hemodiálise: …»), em linhas rótulo/dose. */
+function Frases({ t, minusculas = false }: { t: string; minusculas?: boolean }) {
+  const { texto, nota } = separarNota(t);
+  const partes = partirFrases(texto, minusculas).map(dividirRotulo);
+  return (
+    <>
+      {partes.length === 1 && !partes[0]!.rotulo
+        ? <p><Doses t={partes[0]!.texto} /></p>
+        : <dl className="divide-y divide-line">
+            {partes.map((l, i) => (
+              <div key={i} className="py-1 first:pt-0 last:pb-0">
+                {l.rotulo && <dt className="inline text-mut">{l.rotulo}: </dt>}
+                <dd className="inline"><Doses t={l.texto} /></dd>
+              </div>
+            ))}
+          </dl>}
+      {nota && <Nota t={nota} />}
+    </>
+  );
+}
 
 const vazio = <p className="text-mut italic" data-vazio="true">{NAO_DISPONIVEL}</p>;
 const th = "text-left text-xs font-semibold text-mut px-2 py-1.5 border-b border-line";
@@ -31,8 +62,8 @@ function Vias({ ficha }: { ficha: FichaV1 }) {
 
 function Linha({ l }: { l: LinhaPosologia }) {
   return l.rotulo
-    ? <tr><th scope="row" className={`${td} font-normal text-left text-mut w-2/5`}>{l.rotulo}</th><td className={td}>{l.texto}</td></tr>
-    : <tr><td colSpan={2} className={td}>{l.texto}</td></tr>;
+    ? <tr><th scope="row" className={`${td} font-normal text-left text-mut w-2/5`}>{l.rotulo}</th><td className={td}><Frases t={l.texto} /></td></tr>
+    : <tr><td colSpan={2} className={td}><Frases t={l.texto} /></td></tr>;
 }
 
 function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalho?: [string, string] }) {
@@ -94,9 +125,9 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
                 return l.rotulo
                   ? <tr key={i} className={cls} data-ativo={ativo || undefined}>
                       <th scope="row" className={`${td} font-normal text-left ${ativo ? "shadow-[inset_3px_0_var(--acc)] text-ink font-semibold" : "text-mut"}`}>{l.rotulo}{marca}</th>
-                      <td className={td}>{l.texto}</td>
+                      <td className={td}><Doses t={l.texto} /></td>
                     </tr>
-                  : <tr key={i} className={cls} data-ativo={ativo || undefined}><td colSpan={2} className={td}>{l.texto}{marca}</td></tr>;
+                  : <tr key={i} className={cls} data-ativo={ativo || undefined}><td colSpan={2} className={td}><Frases t={l.texto} />{marca}</td></tr>;
               })}
             </tbody>
           </table>
@@ -123,15 +154,29 @@ function Mini({ titulo, children, tom = "bg-bg", teste, nota }: { titulo: string
     </div>
   );
 }
-const valor = (v?: string) => (v ? <p className="font-semibold">{v}</p> : <p className="italic text-mut" data-vazio="true">{NAO_DISPONIVEL}</p>);
+const valor = (v?: string) => (v ? <p><Doses t={v} /></p> : <p className="italic text-mut" data-vazio="true">{NAO_DISPONIVEL}</p>);
+const junta = (l: LinhaPosologia) => (l.rotulo ? `${l.rotulo}: ${l.texto}` : l.texto);
 const mais = (n: number, o: string, os: string) => (n > 0 ? `+${n} ${n === 1 ? o : os} nas tabelas completas` : undefined);
 const VISIVEIS = 4;
 
+/** Dose de uma indicação: sub-situações depois de «; » («…; graves: 1 g 8/8 h») passam a sub-linha. */
+function Dose({ t }: { t: string }) {
+  const { texto, nota } = separarNota(t);
+  const [p, ...resto] = partirFrases(texto, true);
+  return (
+    <>
+      <Doses t={p ?? ""} />
+      {resto.map((r, i) => <span key={i} className="block mt-1 pl-2.5 border-l-2 border-line text-[14.5px]"><Doses t={r} /></span>)}
+      {nota && <Nota t={nota} />}
+    </>
+  );
+}
+
 /** Texto longo recolhido a 3 linhas com botão para ver tudo: o texto completo está sempre no DOM, nada é cortado. */
-function Recolhivel({ texto }: { texto: string }) {
+function Recolhivel({ texto, children }: { texto: string; children?: ReactNode }) {
   const [aberto, setAberto] = useState(false);
   const [longo, setLongo] = useState(false);
-  const ref = useRef<HTMLParagraphElement>(null);
+  const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = ref.current;
     if (!el || aberto) return;
@@ -143,7 +188,7 @@ function Recolhivel({ texto }: { texto: string }) {
   }, [texto, aberto]);
   return (
     <>
-      <p ref={ref} className={aberto ? undefined : "line-clamp-3"}>{texto}</p>
+      <div ref={ref} className={aberto ? undefined : "max-h-[7em] overflow-hidden"}>{children ?? <p>{texto}</p>}</div>
       {longo && <button type="button" className="text-acc underline text-sm min-h-8" aria-expanded={aberto} onClick={() => setAberto((a) => !a)}>{aberto ? "Ver menos" : "Ver tudo"}</button>}
     </>
   );
@@ -183,9 +228,9 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
                 {visiveis.map((l, i) => (
                   <tr key={i} className={`border-b border-line max-md:block max-md:py-2 ${i === 0 ? "bg-soft" : ""}`}>
                     {l.rotulo
-                      ? <><th scope="row" className={`${celula} text-left font-normal md:w-[42%] ${i === 0 ? "text-ink shadow-[inset_4px_0_var(--acc)]" : "text-mut"}`}>{l.rotulo}</th>
-                          <td className={`${celula} font-semibold ${i === 0 ? "max-md:shadow-[inset_4px_0_var(--acc)]" : ""}`}>{l.texto}</td></>
-                      : <td colSpan={2} className={`${celula} font-semibold ${i === 0 ? "shadow-[inset_4px_0_var(--acc)]" : ""}`}>{l.texto}</td>}
+                      ? <><th scope="row" className={`${celula} text-left font-normal text-mut max-md:text-[13px] md:text-[14px] md:w-[36%] ${i === 0 ? "shadow-[inset_4px_0_var(--acc)]" : ""}`}>{l.rotulo}</th>
+                          <td className={`${celula} ${i === 0 ? "max-md:shadow-[inset_4px_0_var(--acc)]" : ""}`}><Dose t={l.texto} /></td></>
+                      : <td colSpan={2} className={`${celula} ${i === 0 ? "shadow-[inset_4px_0_var(--acc)]" : ""}`}><Dose t={l.texto} /></td>}
                   </tr>
                 ))}
               </tbody>
@@ -205,13 +250,13 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
             : estado.r && lista.some((e) => e.min !== null)
               ? <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span>
               : lista.length > 1 ? "Preencha a calculadora (tabelas completas) para destacar o escalão do doente." : null)}>
-          {ir ? (irLinha ? valor(irLinha.texto) : <Recolhivel texto={ir} />) : valor()}
+          {ir ? (irLinha ? valor(irLinha.texto) : <Recolhivel texto={ir}><Frases t={ir} /></Recolhivel>) : valor()}
         </Mini>
-        <Mini titulo="Insuficiência hepática" nota={mais(ih.length - 1, "linha", "linhas")}>{ih[0] ? <Recolhivel texto={ih[0].rotulo ? `${ih[0].rotulo}: ${ih[0].texto}` : ih[0].texto} /> : valor()}</Mini>
+        <Mini titulo="Insuficiência hepática" nota={mais(ih.length - 1, "linha", "linhas")}>{ih[0] ? <Recolhivel texto={junta(ih[0])}><Frases t={junta(ih[0])} /></Recolhivel> : valor()}</Mini>
         <Mini titulo="Gravidez">{gr ? <Recolhivel texto={gr} /> : valor()}</Mini>
       </div>
       <div className="mt-3">
-        <Mini titulo="Pediatria" nota={mais(ped.length - 1, "linha", "linhas")}>{ped[0] ? <Recolhivel texto={ped[0].rotulo ? `${ped[0].rotulo}: ${ped[0].texto}` : ped[0].texto} /> : valor()}</Mini>
+        <Mini titulo="Pediatria" nota={mais(ped.length - 1, "linha", "linhas")}>{ped[0] ? <Recolhivel texto={junta(ped[0])}><Frases t={junta(ped[0])} /></Recolhivel> : valor()}</Mini>
       </div>
       </div>
     </div>

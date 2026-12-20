@@ -126,7 +126,7 @@ body { min-width: 320px; }
 #conteudo :is(input, select, textarea)::placeholder { color: var(--mut); opacity: 0.85; }
 #conteudo :is(input, select, textarea):disabled { cursor: not-allowed; opacity: 0.65; }
 #conteudo table { border-color: var(--line); }
-#conteudo th { color: var(--ink); font-weight: 650; }
+#conteudo th:not([scope="row"]) { color: var(--ink); font-weight: 650; }
 #conteudo td, #conteudo th { border-color: var(--line); }
 #conteudo details > summary { border-radius: var(--pt-radius-md); }
 #conteudo details[open] > summary { color: var(--acc); }
@@ -275,13 +275,7 @@ body { min-width: 320px; }
     font-weight: 800;
     letter-spacing: -.035em;
   }
-  #conteudo article[aria-labelledby] [data-testid="cartoes-posologia"] > [data-testid="cartao-adultos"] {
-    padding: clamp(.85rem, 2vw, 1.2rem);
-    border: 1px solid var(--line);
-    border-radius: .9rem;
-    background: var(--bg);
-    box-shadow: 0 2px 8px rgb(15 23 42 / .035);
-  }
+  /* Opção A (20-12-2026): a tabela de adultos fica diretamente na superfície da posologia, sem caixa própria. */
   #conteudo article[aria-labelledby] [data-testid="cartoes-posologia"] > [data-testid="cartao-adultos"] table tr:first-child {
     background: var(--ficha-accent-wash);
   }
