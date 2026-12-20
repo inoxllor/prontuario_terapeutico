@@ -6,6 +6,12 @@ name: Revisão clínica — validar marcadas
 on:
   issue_comment:
     types: [created]
+  # para repetir um lote cujo /validar chegou antes de o workflow existir ou falhou
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Número do issue do lote"
+        required: true
 
 permissions:
   contents: write
@@ -20,11 +26,13 @@ concurrency:
 jobs:
   validar:
     if: >-
+      (github.event_name == 'workflow_dispatch' && github.actor == 'inoxllor') ||
+      (github.event_name == 'issue_comment' &&
       !github.event.issue.pull_request &&
       contains(github.event.issue.labels.*.name, 'revisao-clinica') &&
       startsWith(github.event.comment.body, '/validar') &&
       github.event.comment.user.login == 'inoxllor' &&
-      github.event.comment.author_association == 'OWNER'
+      github.event.comment.author_association == 'OWNER')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -37,11 +45,12 @@ jobs:
       - name: Ler o lote e aplicar
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ISSUE: ${{ github.event.issue.number }}
+          ISSUE: ${{ github.event.issue.number || github.event.inputs.issue }}
         run: |
           set -euo pipefail
           # o corpo é lido de novo pela API (estado das caixas no momento do comentário), nunca interpolado no shell
           gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}" --jq .body > /tmp/corpo.md
+          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}" --jq '[.labels[].name]|index("revisao-clinica")' | grep -qv null || { echo "Issue sem etiqueta revisao-clinica."; exit 1; }
           grep -q '<!-- revisao-clinica -->' /tmp/corpo.md || { echo "Issue sem marca de lote."; exit 1; }
           node scripts/revisao/aplicar.mjs --corpo /tmp/corpo.md --revisor RG --relatorio /tmp/validacao.json
       - name: Validar dados e testes
@@ -52,7 +61,7 @@ jobs:
       - name: Abrir PR e responder no issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ISSUE: ${{ github.event.issue.number }}
+          ISSUE: ${{ github.event.issue.number || github.event.inputs.issue }}
         run: |
           set -euo pipefail
           python3 - > /tmp/resposta.md <<'PY'

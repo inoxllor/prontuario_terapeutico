@@ -4,7 +4,7 @@
  *
  *   node scripts/revisao/aplicar.mjs --corpo corpo.md --revisor RG [--data AAAA-MM-DD] [--relatorio r.json]
  *
- * Só toca em `validada`, `revisor`, `fonte` (estado de validação), etiquetas rascunho-*/traducao-automatica
+ * Só toca em `validada`, `revisor`, `fonte` (estado de validação), etiquetas de rascunho e traducao-automatica
  * e na marca «; não validado» de marcas/apres. Nunca altera texto clínico.
  */
 import { readFileSync, writeFileSync } from "node:fs";
