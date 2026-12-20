@@ -22,6 +22,7 @@ import { Calculadoras } from "./components/Calculadoras";
 import { Comparador } from "./components/Comparador";
 import { NavegacaoInferior, NavegacaoTopo } from "./components/Navegacao";
 import { AvisoClinico } from "./components/AvisoClinico";
+import { Inicio } from "./components/Inicio";
 
 const CHAVE_MISTURA = "prontuario-v2-interacoes";
 const lerMistura = (): string[] => { try { const v: unknown = JSON.parse(sessionStorage.getItem(CHAVE_MISTURA) || "[]"); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; } catch { return []; } };
@@ -85,6 +86,7 @@ export function App() {
   useEffect(() => { if (ficha && prefsProntas) setHistorico((h) => registarHistorico(h, ficha.id)); }, [ficha, prefsProntas]);
 
   const p = rota.pagina;
+  const inicio = rota.pagina === "consultar" && rota.inicio;
   const recarregarLocais = () => setVersaoLocais((n) => n + 1);
 
   // O título do documento acompanha a rota para orientar utilizadores de leitores de ecrã e separadores.
@@ -110,19 +112,25 @@ export function App() {
       <header className="bg-nav text-white shadow-md">
         <div className="max-w-6xl mx-auto px-4 pt-2 pb-2.5 md:pb-0 md:pt-4 flex flex-wrap md:flex-nowrap items-center gap-x-4 gap-y-2">
           <h1 className="text-[19px] leading-tight md:text-2xl font-bold tracking-tight whitespace-nowrap"><a href="#/" className="inline-block py-0.5 no-underline text-white">Prontuário <span className="text-[#ff6b7d]">Clínico</span></a> <small className="text-xs font-normal text-white/70 align-middle">2.0</small></h1>
-          {pesquisa && <BarraPesquisa valor={consulta} mudar={(v) => { setConsulta(v); if (p !== "consultar") location.hash = "#/"; }} sugerir={(q) => pesquisa.sugerir(q)} abrir={(id) => { location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />}
-          <label className="hidden md:flex text-sm items-center gap-2 shrink-0"><span className="sr-only lg:not-sr-only text-white/80">Tema</span>
+          {pesquisa && !inicio && <BarraPesquisa valor={consulta} mudar={(v) => { setConsulta(v); if (p !== "consultar") location.hash = "#/grupo"; }} sugerir={(q) => pesquisa.sugerir(q)} abrir={(id) => { location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />}
+          <label className="hidden md:flex md:ml-auto text-sm items-center gap-2 shrink-0"><span className="sr-only lg:not-sr-only text-white/80">Tema</span>
             <SeletorTema tema={tema} setTema={setTema} className="rounded-lg bg-nav border border-white/30 px-2 py-1 text-white" />
           </label>
         </div>
         <div className="max-w-6xl mx-auto px-4"><NavegacaoTopo pagina={p} interacoes={mistura.length} /></div>
       </header>
-      <AvisoClinico fichas={fichas} />
-      {carga && <div className={`max-w-6xl mx-auto ${p !== "consultar" && carga.estado === "rede" ? "sr-only" : ""}`}><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
+      {!inicio && <AvisoClinico fichas={fichas} />}
+      {carga && <div className={`max-w-6xl mx-auto ${(p !== "consultar" || inicio) && carga.estado === "rede" ? "sr-only" : ""}`}><EstadoDados carga={{ ...carga, fichas }} editadas={fichas.filter((f) => f.origem !== "base").length} /></div>}
       <main id="conteudo" className={`${p === "ficha" && ficha ? "max-w-[1400px] lg:grid lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-6 lg:items-start" : "max-w-6xl"} mx-auto px-4 py-6 pb-24 md:pb-6`}>
         {erro && <p role="alert" className="rounded-lg bg-aviso p-3">Não foi possível carregar os dados: {erro}</p>}
         {!carga && !erro && <p className="text-mut">A carregar as fichas…</p>}
-        {carga && p === "consultar" && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
+        {inicio && (
+          <Inicio favoritos={favoritos} historico={historico} porId={porId} totalGrupos={carga ? Object.keys(carga.classificacao.grupos).length : 0}
+            aviso={<AvisoClinico fichas={fichas} compacto />}
+            pesquisa={pesquisa ? <BarraPesquisa grande valor={consulta} mudar={setConsulta} sugerir={(q) => pesquisa.sugerir(q)} abrir={(id) => { location.hash = `#/ficha/${encodeURIComponent(id)}`; }} /> : null}
+            resultados={carga && consulta.trim() ? <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={0} subgrupo="" via={via} setVia={setVia} /> : null} />
+        )}
+        {carga && p === "consultar" && !inicio && <Consultar todas={fichas} resultado={resultado} consulta={consulta} classificacao={carga.classificacao} pt={pt} codigo={codigo} grupo={rota.grupo} subgrupo={rota.subgrupo} via={via} setVia={setVia} />}
         {carga && p === "ficha" && ficha && <PainelLista atual={ficha} todas={fichas} resultados={resultado.fichas} consulta={consulta} via={via} classificacao={carga.classificacao} codigo={codigo} />}
         {carga && p === "ficha" && (ficha
           ? <Monografia key={ficha.id} ficha={ficha} classificacao={carga.classificacao} atc={ficha.origem === "novo" ? null : carga.atc} codigo={codigo(ficha)} favorito={favoritos.includes(ficha.id)}

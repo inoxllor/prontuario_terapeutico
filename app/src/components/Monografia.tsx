@@ -174,7 +174,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   return (
     <article aria-labelledby={`${base}-titulo`} className="space-y-4">
       {/* Topo compacto (proposta A, escolhida pelo RG a 13-12-2026): caminho, nome, marcas e apresentações, ações. */}
-      <p className="pt-eyebrow"><a href="#/" className="text-acc underline">← Lista</a>
+      <p className="pt-eyebrow"><a href="#/grupo" className="text-acc underline">← Lista</a>
         <span aria-hidden="true"> · </span><span title={c.grupos[String(d.grupo)]}><b className="text-acc">{d.grupo}</b><span className={codigo ? "hidden md:inline" : undefined}> {c.grupos[String(d.grupo)]}</span></span>{sub && <> › {codigo && <b className="text-acc">{codigo}</b>} {sub}</>}</p>
       {d.grupo === 22 && (
         <p role="note" className="mt-3 rounded-lg border-l-4 border-current bg-aviso text-aviso-ink px-3 py-2 text-sm font-semibold" data-testid="aviso-sem-aim">

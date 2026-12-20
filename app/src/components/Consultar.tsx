@@ -33,12 +33,12 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
   const nav = useRef<HTMLElement>(null);
   // No telemóvel, o índice de grupos desliza na horizontal: mostrar o grupo escolhido.
   useEffect(() => { nav.current?.querySelector('[aria-current="page"]')?.scrollIntoView?.({ block: "nearest", inline: "center" }); }, [grupo]);
-  const ligGrupo = (g: number, s = "") => (g ? `#/grupo/${g}${s ? "/" + s : ""}` : "#/");
+  const ligGrupo = (g: number, s = "") => (g ? `#/grupo/${g}${s ? "/" + s : ""}` : "#/grupo");
 
   return (
     <div className="grid md:grid-cols-[280px_1fr] gap-6">
       <nav ref={nav} aria-label="Grupos farmacoterapêuticos" className="pt-card flex md:flex-col gap-1 overflow-x-auto md:overflow-visible p-2 pb-2 md:pb-2 -mx-4 px-4 md:mx-0 md:px-2">
-        <a href="#/" className={`${botao(!grupo)} shrink-0 no-underline text-ink`} aria-current={!grupo ? "page" : undefined}>Todos <small className="text-mut">{todas.length}</small></a>
+        <a href="#/grupo" className={`${botao(!grupo)} shrink-0 no-underline text-ink`} aria-current={!grupo ? "page" : undefined}>Todos <small className="text-mut">{todas.length}</small></a>
         {Object.entries(c.grupos).map(([g, nome]) => (
           <a key={g} href={ligGrupo(+g)} data-grupo={g} className={`${botao(grupo === +g)} shrink-0 md:shrink no-underline text-ink flex gap-2`} aria-current={grupo === +g ? "page" : undefined}>
             <span className="font-bold text-acc w-6 text-right">{g}</span><span className="whitespace-nowrap md:whitespace-normal">{nome}</span><small className="text-mut ml-auto">{contagem[+g] ?? 0}</small>

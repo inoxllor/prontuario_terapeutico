@@ -1,11 +1,14 @@
-import { useId, useState, type KeyboardEvent } from "react";
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import type { FichaApp } from "../types/medicamento";
 
-interface Props { valor: string; mudar: (v: string) => void; sugerir: (q: string) => FichaApp[]; abrir: (id: string) => void }
+interface Props { valor: string; mudar: (v: string) => void; sugerir: (q: string) => FichaApp[]; abrir: (id: string) => void; grande?: boolean }
 
 /** Campo de pesquisa com sugestões automáticas (combobox acessível: setas, Enter, Escape). */
-export function BarraPesquisa({ valor, mudar, sugerir, abrir }: Props) {
+export function BarraPesquisa({ valor, mudar, sugerir, abrir, grande = false }: Props) {
   const id = useId();
+  const campo = useRef<HTMLInputElement>(null);
+  // Página inicial: no computador o cursor já fica no campo; no telemóvel não, para não abrir o teclado sem pedido.
+  useEffect(() => { if (grande && matchMedia("(pointer: fine)").matches) campo.current?.focus({ preventScroll: true }); }, [grande]);
   const [aberto, setAberto] = useState(false);
   const [ativo, setAtivo] = useState(-1);
   const sugestoes = aberto ? sugerir(valor) : [];
@@ -16,15 +19,20 @@ export function BarraPesquisa({ valor, mudar, sugerir, abrir }: Props) {
     else if (e.key === "Enter" && ativo >= 0 && sugestoes[ativo]) { e.preventDefault(); escolher(sugestoes[ativo]); }
     // Enter sem sugestão escolhida: fecha a lista e o teclado do telemóvel para mostrar os resultados filtrados.
     else if (e.key === "Enter") { setAberto(false); setAtivo(-1); if (matchMedia("(pointer: coarse)").matches) e.currentTarget.blur(); }
-    else if (e.key === "Escape") { setAberto(false); setAtivo(-1); }
+    // Escape com sugestões abertas só as fecha; o campo type="search" apagaria o texto (e os resultados) por omissão.
+    else if (e.key === "Escape") { if (sugestoes.length) e.preventDefault(); setAberto(false); setAtivo(-1); }
   };
   return (
-    <div className="relative w-full">
+    <div className={`relative w-full ${grande ? "text-left" : ""}`}>
       <label htmlFor="pesquisa" className="sr-only">Pesquisar</label>
-      <input id="pesquisa" type="search" role="combobox" aria-expanded={sugestoes.length > 0} aria-controls={`${id}-lista`} aria-autocomplete="list"
+      {grande && <svg aria-hidden="true" className="absolute left-5 top-1/2 -translate-y-1/2 text-mut pointer-events-none" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>}
+      <input ref={campo} id="pesquisa" type="search" role="combobox" aria-expanded={sugestoes.length > 0} aria-controls={`${id}-lista`} aria-autocomplete="list"
         aria-activedescendant={ativo >= 0 ? `${id}-op-${ativo}` : undefined} value={valor} autoComplete="off"
         onChange={(e) => { mudar(e.target.value); setAberto(true); setAtivo(-1); }} onKeyDown={teclas} onFocus={() => setAberto(true)} onBlur={() => setTimeout(() => setAberto(false), 150)}
-        placeholder="DCI, marca, grupo, ATC ou indicação…" className="w-full rounded-lg bg-white text-[#141b2b] px-4 py-2.5 text-base" />
+        placeholder={grande ? "Pesquisar…" : "DCI, marca, grupo, ATC ou indicação…"}
+        // raio em style: a regra global dos campos (fora de camada) sobrepõe-se à classe rounded-full
+        style={grande ? { borderRadius: 9999 } : undefined}
+        className={grande ? "w-full rounded-full border border-line bg-bg text-ink pl-13 pr-5 h-14 text-[17px] shadow-[0_6px_24px_rgba(17,24,39,.08)]" : "w-full rounded-lg bg-white text-[#141b2b] px-4 py-2.5 text-base"} />
       {sugestoes.length > 0 && (
         <ul id={`${id}-lista`} role="listbox" aria-label="Sugestões" className="absolute z-20 left-0 right-0 mt-1 rounded-xl border border-line bg-bg text-ink shadow-lg overflow-hidden">
           {sugestoes.map((f, i) => (
