@@ -11,10 +11,12 @@ Pedido do RG (20-12-2026), para o critério da 3.0 «Monografias com fontes iden
 
 Cada ligação foi descarregada uma vez para confirmar que devolve um PDF. Nenhum texto clínico foi alterado. A ligação não é validação: o RG continua a rever as fichas pelos lotes de revisão clínica.
 
-## Ficam sem ligação (12) — decisão do RG
+## Segunda fase (decisão do RG, 20-12-2026: «Ligar e procurar CIMA/EMA»)
 
-Validadas, redigidas «a partir de informação clínica geral» (não se acrescenta um RCM com que o texto não foi conferido sem o RG decidir):
-tiocolquicosido (fonte EMA/PASS sem PDF de RCM), sucralfato, clemastina, gluconato de cálcio, anticorpos antidigoxina, vacina contra a encefalite da carraça.
+- Validadas redigidas «a partir de informação clínica geral»: ligação ao RCM português no Infomed, com nota na `fonte` de que o texto ainda não foi conferido: tiocolquicosido (Coltramyl, MED ID 2115), sucralfato (Ulcermin, 8820), clemastina (Tavégyl, 8300), gluconato de cálcio (B. Braun 10 %, 39636), vacina contra a encefalite da carraça (FSME-IMMUN 0,5 ml, 37350).
+- Paracetamol + ácido ascórbico: FT espanhola de Efferaldol con vitamina C (CIMA, nreg 49875, FT de 27-03-2026), assinalada como não sendo RCM português.
+- Aliscireno + hidroclorotiazida: RCM de Rasilez HCT (EMA, português).
 
-Sem medicamento comercializado em Portugal no catálogo do Infomed de 17-12-2026:
-tinidazol (já conhecido, sem FT adequada), paracetamol + ácido ascórbico, aliscireno + hidroclorotiazida, ácido acetilsalicílico + dipiridamol, guaifenesina + salbutamol, benzidamina + benzocaína.
+## Ficam sem ligação (5)
+
+Sem medicamento comercializado no Infomed, sem FT na CIMA e sem RCM na EMA: tinidazol (já conhecido), ácido acetilsalicílico + dipiridamol, guaifenesina + salbutamol, benzidamina + benzocaína; e anticorpos antidigoxina (DigiFab, importação/hospitalar, sem RCM no Infomed nem na CIMA).

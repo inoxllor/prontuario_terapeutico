@@ -260,10 +260,11 @@
   "ped": "<16 anos: contraindicado.",
   "gr": "Contraindicado (potencial aneugénico).",
   "tags": "relaxante-muscular",
-  "fonte": "Fonte regulamentar europeia: texto harmonizado de RCM para tiocolquicosido sistémico, anexo 5, secção 4.2 (p. 63), incluído no documento EMA/PASS, versão 2 de 08-08-2016; consultado em 16-12-2026. Confirma os limites oral/IM, a indicação restrita e a idade mínima de 16 anos. Não é confirmação do RCM português atualmente em vigor; posologia provisória, a reconciliar com o RCM PT da apresentação/titular. Validada pelo RG em 20-12-2026.",
+  "fonte": "Fonte regulamentar europeia: texto harmonizado de RCM para tiocolquicosido sistémico, anexo 5, secção 4.2 (p. 63), incluído no documento EMA/PASS, versão 2 de 08-08-2016; consultado em 16-12-2026. Confirma os limites oral/IM, a indicação restrita e a idade mínima de 16 anos. Não é confirmação do RCM português atualmente em vigor; posologia provisória, a reconciliar com o RCM PT da apresentação/titular. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Coltramyl 4 mg comprimido (Infomed, MED ID 2115) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
   "vias": "PO, IM",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2115&tipo_doc=rcm"
  },
  {
   "id": "tizanidina",
@@ -5144,7 +5145,8 @@
   "gr": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Analgésico de primeira escolha; menor dose eficaz pelo menor tempo.",
   "al": "Montado a partir das fichas dos componentes (não revisto). Paracetamol: Excretado em pequenas quantidades no leite materno, sem efeitos adversos descritos nos lactentes; pode ser utilizado durante a amamentação (dose mínima eficaz).",
   "tags": "rascunho-componentes",
-  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Paracetamol (ficha paracetamol, validada), ácido ascórbico (ficha acido-ascorbico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português."
+  "fonte": "Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Paracetamol (ficha paracetamol, validada), ácido ascórbico (ficha acido-ascorbico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação à ficha técnica espanhola de Efferaldol con vitamina C 330 mg/200 mg comprimidos efervescentes (AEMPS/CIMA, nreg 49875, FT de 27-03-2026) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com esta FT. Não é o RCM português nem prova comercialização em Portugal (sem medicamento comercializado no Infomed a 17-12-2026).",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/49875/FT_49875.html"
 },
 {
   "id": "acido-acetilsalicilico-acido",

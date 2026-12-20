@@ -197,10 +197,11 @@
   "ped": "Uso especializado.",
   "gr": "Utilizável.",
   "tags": "catioes",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Ulcermin 1000 mg comprimido (Infomed, MED ID 8820) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
   "vias": "PO",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8820&tipo_doc=rcm"
  },
  {
   "id": "misoprostol",

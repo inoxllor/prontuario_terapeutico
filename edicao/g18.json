@@ -347,10 +347,11 @@
   "ped": "≥1 ano: formulação pediátrica.",
   "gr": "Usar se risco elevado.",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de FSME-IMMUN 0,5 ml suspensão injetável (Infomed, MED ID 37350) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
   "vias": "IM",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=37350&tipo_doc=rcm"
  },
  {
   "id": "vacina-herpes-zoster",
