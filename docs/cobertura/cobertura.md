@@ -1,10 +1,10 @@
-# Cobertura das DCI do Prontuário — 2026-12-19
+# Cobertura das DCI do Prontuário — 2026-12-21
 
 Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.
 
-- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 196; **relevantes: 1112**.
-- Com ficha no grupo: **1083 (97,4 %)**; com ficha só noutro grupo: 23; sem ficha: 6 (5 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1083; validadas: 378 (34,0 % das relevantes).
+- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 194; **relevantes: 1114**.
+- Com ficha no grupo: **1085 (97,4 %)**; com ficha só noutro grupo: 23; sem ficha: 6 (4 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1085; validadas: 412 (37,0 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -12,46 +12,47 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 | Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 124 | 15 | 104 | 95,4 % | 44 | 19 | 3 | 38 | 0 | 3 | 2 | 1 |
-| 2 | 199 | 19 | 179 | 99,4 % | 70 | 5 | 0 | 99 | 5 | 1 | 0 | 0 |
+| 1 | 124 | 15 | 104 | 95,4 % | 63 | 3 | 20 | 18 | 0 | 3 | 2 | 1 |
+| 2 | 199 | 19 | 179 | 99,4 % | 75 | 0 | 0 | 99 | 5 | 1 | 0 | 0 |
 | 3 | 141 | 17 | 124 | 100,0 % | 58 | 0 | 0 | 55 | 11 | 0 | 0 | 0 |
-| 4 | 62 | 8 | 54 | 100,0 % | 20 | 3 | 0 | 29 | 2 | 0 | 0 | 0 |
-| 5 | 51 | 10 | 40 | 97,6 % | 21 | 1 | 0 | 14 | 4 | 1 | 0 | 0 |
-| 6 | 127 | 33 | 91 | 96,8 % | 24 | 1 | 0 | 63 | 3 | 3 | 0 | 0 |
+| 4 | 62 | 8 | 54 | 100,0 % | 23 | 0 | 0 | 29 | 2 | 0 | 0 | 0 |
+| 5 | 51 | 10 | 40 | 97,6 % | 22 | 0 | 0 | 14 | 4 | 1 | 0 | 0 |
+| 6 | 127 | 31 | 93 | 96,9 % | 25 | 0 | 0 | 63 | 5 | 3 | 0 | 0 |
 | 7 | 50 | 7 | 42 | 97,7 % | 15 | 0 | 0 | 26 | 1 | 1 | 0 | 0 |
-| 8 | 95 | 6 | 89 | 100,0 % | 29 | 2 | 0 | 55 | 3 | 0 | 0 | 0 |
-| 9 | 80 | 15 | 64 | 98,5 % | 26 | 2 | 0 | 34 | 2 | 1 | 0 | 0 |
-| 10 | 25 | 2 | 22 | 95,7 % | 9 | 1 | 0 | 12 | 0 | 1 | 0 | 0 |
+| 8 | 95 | 6 | 89 | 100,0 % | 31 | 0 | 0 | 55 | 3 | 0 | 0 | 0 |
+| 9 | 80 | 15 | 64 | 98,5 % | 28 | 0 | 0 | 34 | 2 | 1 | 0 | 0 |
+| 10 | 25 | 2 | 22 | 95,7 % | 10 | 0 | 0 | 12 | 0 | 1 | 0 | 0 |
 | 11 | 40 | 11 | 28 | 96,6 % | 3 | 0 | 0 | 24 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 0 | 4 | 1 | 1 | 0 | 0 |
-| 13 | 125 | 34 | 86 | 94,5 % | 16 | 0 | 0 | 65 | 5 | 2 | 3 | 3 |
+| 13 | 125 | 34 | 86 | 94,5 % | 16 | 0 | 0 | 65 | 5 | 2 | 3 | 2 |
 | 14 | 24 | 2 | 18 | 81,8 % | 3 | 0 | 0 | 15 | 0 | 3 | 1 | 1 |
 | 15 | 79 | 10 | 66 | 95,7 % | 14 | 0 | 0 | 50 | 2 | 3 | 0 | 0 |
 | 16 | 52 | 5 | 45 | 95,7 % | 12 | 0 | 0 | 33 | 0 | 2 | 0 | 0 |
 | 18 | 21 | 2 | 19 | 100,0 % | 8 | 0 | 0 | 11 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 196 | 1083 | 97,4 % | | | | | | 23 | 6 | 5 |
+| **Total** | 1308 | 194 | 1085 | 97,4 % | | | | | | 23 | 6 | 4 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
 | Campo | Fichas | Quem resolve |
 |---|---|---|
-| Marcas por confirmar | 179 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
-| Apresentações por confirmar | 168 | sincronização semanal com o Infomed |
-| Marcas/apresentações do Infomed por rever | 524 | RG (relatório `docs/infomed/sincronizacao.md`) |
-| Texto clínico em falta | 721 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
-| Tradução automática por rever | 3 | RG |
+| Marcas por confirmar | 177 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
+| Apresentações por confirmar | 166 | sincronização semanal com o Infomed |
+| Marcas/apresentações do Infomed por rever | 519 | RG (relatório `docs/infomed/sincronizacao.md`) |
+| Texto clínico em falta | 703 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
+| Tradução automática por rever | 20 | RG |
 | Interações automáticas por rever | 0 | RG |
-| Sem fonte registada | 3 | Claude/RG |
-| Sem validação clínica | 705 | RG |
+| Sem fonte registada | 2 | Claude/RG |
+| Sem validação clínica | 673 | RG |
 
 ## DCI sem ficha, por motivo
 
 | Motivo | N.º |
 |---|---|
 | existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 1 |
-| associação: falta ficha de algum componente com a mesma via | 5 |
+| associação: falta ficha de algum componente com a mesma via | 4 |
+| associação: componentes com ficha mas de outra via | 1 |
 
 <details><summary>Grupo 1 — 2 sem ficha</summary>
 
@@ -63,7 +64,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 <details><summary>Grupo 13 — 3 sem ficha</summary>
 
 - 13.1.2 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 13.6 Acetonido de fluocinolona + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
+- 13.6 Acetonido de fluocinolona + neomicina — associação: componentes com ficha mas de outra via
 - 13.8.6 Cistina + piridoxina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 
 </details>
@@ -74,7 +75,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-## Excluídas da contagem (196)
+## Excluídas da contagem (194)
 
 <details><summary>Grupo 1 — 15 excluídas</summary>
 
@@ -170,9 +171,8 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 6 — 33 excluídas</summary>
+<details><summary>Grupo 6 — 31 excluídas</summary>
 
-- 6.1.1 Benzocaína + cloreto de cetilpiridínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Benzocaína + cloreto de dequalínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Brometo de domifeno — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Cloreto de dequalínio + benzocaína + tripsina — sem medicamento comercializado em Portugal (Infomed)
@@ -188,7 +188,6 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 - 6.2.1 Hidróxido de alumínio + hidróxido de magnésio + dimeticone — sem medicamento comercializado em Portugal (Infomed)
 - 6.2.2.2 Cimetidina — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.1 Cisaprida — sem medicamento comercializado em Portugal (Infomed)
-- 6.3.2.1.2 Bisacodilo + sene — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Cascara + sene e outras — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Docusato de sódio + sorbitol — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Gelatina + glicerol — sem medicamento comercializado em Portugal (Infomed)

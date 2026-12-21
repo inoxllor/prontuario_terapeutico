@@ -1,6 +1,6 @@
-# Sincronização com o Infomed — 18-12-2026
+# Sincronização com o Infomed — 21-12-2026
 
-Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10547 de 10572 linhas, 1660 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
+Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10542 de 10567 linhas, 1660 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
 
 **Nada disto é validação clínica.** Marcas e apresentações escritas nas fichas levam «Infomed, data; não validado». Fichas validadas não são alteradas.
 
@@ -8,13 +8,13 @@ Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, 
 
 | | n.º |
 |---|---|
-| Fichas | 1161 |
-| Com medicamento comercializado (mesma substância e via) | 954 |
-| Sem correspondência no Infomed | 207 |
-| Marcas preenchidas nesta execução | 1 |
-| Apresentações preenchidas nesta execução | 7 |
-| Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 157 |
-| Substâncias comercializadas em Portugal sem ficha | 763 |
+| Fichas | 1191 |
+| Com medicamento comercializado (mesma substância e via) | 958 |
+| Sem correspondência no Infomed | 233 |
+| Marcas preenchidas nesta execução | 518 |
+| Apresentações preenchidas nesta execução | 518 |
+| Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 161 |
+| Substâncias comercializadas em Portugal sem ficha | 755 |
 | DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |
 
 ## Fichas validadas com marcas por rever
@@ -25,7 +25,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Azitromicina** (azitromicina): Zithromax
 - **Ciprofloxacina** (ciprofloxacina): Nivoflox, Quinox
 - **Doxiciclina** (doxiciclina): Actidox 100, Efracea
-- **Paracetamol** (paracetamol): Paramas, Dafalgan 1 g, Doloramol Xpress, Apiretal, Supofen, Nuridol, Holdofeb, Paramolan, Xumadol 1g, Dafalgan 500mg…
+- **Paracetamol** (paracetamol): Paramas, Dafalgan 1 g, Doloramol Xpress, Supofen, Apiretal, Nuridol, Holdofeb, Paramolan, Xumadol 1g, Dafalgan 500mg…
 - **Metamizol magnésico** (metamizol): Dolocalma
 - **Tramadol** (tramadol): Tram-u-ron OD, Travex, Paxilfar, Travex Rapid
 - **Sertralina** (sertralina): Semonic
@@ -39,10 +39,11 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Metoclopramida** (metoclopramida): Metgen
 - **Metformina** (metformina): Glucophage, Stagid
 - **Insulina glargina** (insulina-glargina): Semglee
-- **Ibuprofeno** (ibuprofeno): Spidifen EF, Nurofen, Spidifen, Ib-u-ron, Dimidon, Nurofen Migrxpress, Inflanor, Trifene 400, Nurofen Xpress, Nurofen Morango…
+- **Ibuprofeno** (ibuprofeno): Spidifen, Spidifen EF, Nurofen, Ib-u-ron, Dimidon, Nurofen Migrxpress, Inflanor, Trifene 400, Nurofen Xpress, Nurofen Morango…
 - **Alopurinol** (alopurinol): Zurim
 - **Cetirizina** (cetirizina): Cetix
 - **Amoxicilina** (amoxicilina): Cipamox
+- **Ampicilina** (ampicilina): Hiperbiótico
 - **Cefuroxima** (cefuroxima): Zoref, Zipos
 - **Cefixima** (cefixima): Tricef, Neocef
 - **Ceftriaxona** (ceftriaxona): Kemudin 1g I.V., Kemudin 1g I.M., Betasporina, Kemudin, Betasporina IV
@@ -56,6 +57,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Mebendazol** (mebendazol): Zenteverme, Toloxim
 - **Lidocaína** (lidocaina): Lincaína 2% Braun, Lincaína 1% Braun, Vessatis, Lidonostrum
 - **Ciclobenzaprina** (ciclobenzaprina): Miodia
+- **Tiocolquicosido** (tiocolquicosido): Relmus
 - **Amantadina** (amantadina): Parkadina
 - **Ácido valpróico** (acido-valproico): Orfiril XR, Valproato de sódio Seacross
 - **Oxcarbazepina** (oxcarbazepina): Zigabal, Proaxen
@@ -71,6 +73,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Risperidona** (risperidona): Okedi
 - **Aripiprazol** (aripiprazol): Arpixor
 - **Clozapina** (clozapina): Ozapim
+- **Amissulprida** (amissulprida): Socian
 - **Amitriptilina** (amitriptilina): Adt
 - **Trazodona** (trazodona): Trazone OD, Trazone AC
 - **Fluoxetina** (fluoxetina): Psipax, Digassim
@@ -109,7 +112,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Ambroxol** (ambroxol): Drenoxol, Mucodrenol, Benflux, Benflux Forte, Bronxol, Broncoliber
 - **Dextrometorfano** (dextrometorfano): Toceliv, Diacol, Broncoliber tosse seca, Vicks Xarope Antitussico Mel, Benflux Tosse Seca, Calmarum tosse seca e irritativa
 - **Codeína** (codeina): Toseína
-- **Omeprazol** (omeprazol): Albosan, Proton, Proclor 40 mg cápsulas duras gastrorresistentes, Helant
+- **Omeprazol** (omeprazol): Proton, Albosan, Proclor 40 mg cápsulas duras gastrorresistentes, Helant
 - **Lansoprazol** (lansoprazol): Gastroliber, Ogasto, Monolitum
 - **Domperidona** (domperidona): Vomigastro, Cinet
 - **Macrogol** (macrogol): Casenlax
@@ -133,9 +136,10 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Levonorgestrel + etinilestradiol** (etinilestradiol-levonorgestrel): Seasonique, Trinordiol, Miranova
 - **Progesterona** (progesterona): Cyclogest
 - **Estradiol** (estradiol): Dermestril-Septem 25, Dermestril-Septem 50, Dermestril-Septem 75, Lenzetto, Dermestril 100, Dermestril 25, Dermestril 50, Zumenon, Lenzetto IP
-- **Diclofenac** (diclofenac): Fenil-V Dispersivel, Fenil-V, Olfen Retard, Dagesil, Fenil-V Retard
+- **Diclofenac** (diclofenac): Olfen Retard, Fenil-V Retard, Fenil-V, Fenil-V Dispersivel, Dagesil
 - **Naproxeno** (naproxeno): Actronadol, Reuxen, Ilgesin
 - **Etoricoxib** (etoricoxib): Exxiv, Turox
+- **Nimesulida** (nimesulida): Aulin
 - **Metotrexato** (metotrexato): Nordimet, Methofill, Ledertrexato, Metex, Metex PEN, Fauldexato
 - **Ácido alendrónico** (acido-alendronico): Binosto, Bonasol
 - **Denosumab** (denosumab): Kefdensis, Junod, Osvyrti, Zadenvi, Ponlimsi, Evfraxy, Rolcya, Obodence, Jubbonti, Stoboclo
@@ -285,6 +289,8 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Fosfato dissódico + fosfato (fosfato-dissodico-fosfato, 6.3.2.1.4)
 - Clorodiazepóxido + brometo (clorodiazepoxido-brometo, 6.4)
 - Glucoronamida + ácido (glucoronamida-acido, 6.9.1)
+- Benzocaína + cloreto de cetilpiridínio (benzocaina-cloreto-de-cetilpiridinio, 6.1.1)
+- Bisacodilo + sene (bisacodilo-sene, 6.3.2.1.2)
 - Metilergometrina (metilergometrina, 7.2.1)
 - Terazosina (terazosina, 7.4.2.1)
 - Tolterrodina (tolterrodina, 7.4.2.2)
@@ -382,12 +388,36 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Vacina contra a difteria, (vacina-contra-a-difteria, 18.1)
 - Vacina contra o haemophilus (vacina-contra-o-haemophilus, 18.1)
 - Imunoglobulina humana contra (imunoglobulina-humana-contra, 18.3)
+- Vacina contra o papilomavírus (vacina-papilomavirus, 18.1)
+- Vacina contra o meningococo B (vacina-meningococica-b, 18.1)
 - Ioexol (ioexol, 19.1.1)
 - Oxigénio medicinal (oxigenio, 20.4)
 - Protóxido de azoto + oxigénio (50/50) (oxigenio-protoxido-azoto, 20.4) — há 4 linha(s) noutra via
 - Phleum pratense (phleum-pratense, 20.9) — há 1 linha(s) noutra via
 - Hipericão (Hypericum perforatum L., sumidade florida) (hipericao)
 - Ginkgo (Ginkgo biloba L., folha) (ginkgo)
+- Camomila (Matricaria recutita L., flor) (camomila)
+- Sene (Cassia senna L., folha) (sene-folha)
+- Equinácea (Echinacea purpurea (L.) Moench, parte aérea fresca) (equinacea-purpurea)
+- Gengibre (Zingiber officinale Roscoe, rizoma) (gengibre)
+- Alcaçuz (Glycyrrhiza glabra L., raiz) (alcacuz)
+- Uva-ursina (Arctostaphylos uva-ursi (L.) Spreng., folha) (uva-ursina)
+- Castanheiro-da-índia (Aesculus hippocastanum L., semente) (castanheiro-da-india)
+- Pilriteiro (Crataegus spp., folha e flor) (pilriteiro)
+- Passiflora (Passiflora incarnata L., parte aérea) (passiflora)
+- Melissa (Melissa officinalis L., folha) (melissa)
+- Lúpulo (Humulus lupulus L., flor) (lupulo)
+- Cimicífuga (Cimicifuga racemosa (L.) Nutt., rizoma) (cimicifuga)
+- Alcachofra (Cynara cardunculus L., folha) (alcachofra)
+- Hera (Hedera helix L., folha) (hera)
+- Pelargónio (Pelargonium sidoides DC, raiz) (pelargonio)
+- Rodiola (Rhodiola rosea L., rizoma e raiz) (rodiola)
+- Alho (Allium sativum L., bolbo) (alho)
+- Garra-do-diabo (Harpagophytum procumbens DC, raiz) (garra-do-diabo)
+- Agnocasto (Vitex agnus-castus L., fruto) (agnocasto)
+- Lavanda, óleo essencial (Lavandula angustifolia Mill.) (lavanda-oleo)
+- Curcuma (Curcuma longa L., rizoma) (curcuma)
+- Tomilho (Thymus vulgaris L., parte aérea) (tomilho)
 - Psilocibina (psilocibina)
 - MDMA (midomafetamina) (mdma)
 - LSD (lisergida) (lsd)
@@ -473,7 +503,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **5.1.3.3** Outros anti-inflamatórios: Benralizumab; Mepolizumab; Reslizumab; Tezepelumab
 - **5.1.5** Antiasmáticos de ação profiláctica: Omalizumab
 - **5.2.1** Antitússicos: Cloperastina; Gefapixant
-- **5.2.2** Expetorantes: Dornase alfa; Erdosteína; Hedera helix
+- **5.2.2** Expetorantes: Dornase alfa; Erdosteína
 - **5.2.3** Associações e medicamentos descongestionantes: Desloratadina + Pseudoefedrina; Ibuprofeno + Pseudoefedrina; Óleo essencial de eucalipto + Cânfora + Mentol + Óleo essencial de terebintina
 - **5.3** Tensioactivos (surfactantes) pulmonares: Poractante alfa
 - **6.1.1** De aplicação tópica: Ácido salicílico + Ruibarbo; Álcool diclorobenzílico + Benzidamina; Benzidamina + Cloreto de cetilpiridínio
@@ -487,7 +517,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **6.7** Anti-hemorroidários: Óxido de zinco + Tetracaína
 - **6.9** Medicamentos que atuam no fígado e vias biliares: Maralixibat; Seladelpar
 - **7.1.3** Outros medicamentos tópicos vaginais: Estriol + Lactobacillus acidophilus; Prasterona
-- **7.2** Medicamentos que atuam no útero: Cimicifuga racemosa (rizoma); Mifepristona
+- **7.2** Medicamentos que atuam no útero: Mifepristona
 - **7.2.2** Prostaglandinas: Dinoprostona; Sulprostona
 - **7.2.3** Simpaticomiméticos: Atosibano
 - **7.4.2.1** Medicamentos usados na retenção urinária: Solifenacina + Tansulosina
@@ -506,7 +536,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **8.6** Estimulantes da ovulação e gonadotropinas: Corifolitropina alfa
 - **9.1.3** Derivados do ácido propiónico: Ibuprofeno + Fenilefrina; Naproxeno + Esomeprazol
 - **9.1.9** Inibidores selectivos da Cox 2: Parecoxib
-- **9.1.10** Anti-inflamatórios não esteróides para uso tópico: Salicilato de dietilamina + Mirtecaína; Salicilato de metilo + Levomentol
+- **9.1.10** Anti-inflamatórios não esteróides para uso tópico: Salicilato de metilo + Levomentol
 - **9.6** Medicamentos que atuam no osso e no metabolismo do cálcio: Cinacalcet
 - **9.6.2** Bifosfonatos: Ácido clodrónico; Ácido ibandrónico + Colecalciferol; Pamidronato de sódio
 - **9.6.4** Hormonas e análogos: Abaloparatida
@@ -536,7 +566,6 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **13.1.4** Antivíricos: Aciclovir + Hidrocortisona
 - **13.2.1** Emolientes: Óxido de zinco + Ácido salicílico
 - **13.4.2.1** De aplicação tópica: Clascoterona; Clindamicina + Tretinoína; Trifaroteno
-- **13.5** Corticosteróides de aplicação tópica: Acetonido de fluocinolona
 - **13.6** Associações de antibacterianos, antifúngicos e corticosteróides: Acetonido de fluocinolona + Neomicina
 - **13.7** Adjuvantes da cicatrização: Trolamina
 - **13.8.3** Preparações para verrugas, calos e condilomas: Ácido salicílico + Ácido láctico
@@ -569,9 +598,9 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **16.2.2** Anti-hormonas: Abiraterona
 - **16.2.2.1** Antiestrogénios: Fulvestrant
 - **16.2.2.2** Antiandrogénios: Apalutamida; Darolutamida; Enzalutamida; Relugolix
-- **16.3** Imunomoduladores: Abatacept; Abrocitinib; Alemtuzumab; Amivantamab; Anacinra; Anagrelida; Anifrolumab; Atezolizumab; Avelumab; Bacilo Calmette-Guérin; Baricitinib; Basiliximab; Belantamab mafodotina; Belimumab; Bevacizumab; Blinatumomab; Brentuximab vedotina; Brodalumab; Canacinumab; Cemiplimab; Certolizumab pegol; Cetuximab; Crovalimab; Daratumumab; Datopotamab deruxtecano; Dostarlimab; Dupilumab; Durvalumab; Eculizumab; Efgartigimod alfa; Elranatamab; Enfortumab vedotina; Epcoritamab; Etrasimod; Filgotinib; Fingolimod; Fumarato de dimetilo; Gemtuzumab ozogamicina; Glofitamab; Guselcumab; Icatibant; Imunoglobulina antilinfócitos (coelho); Inotuzumab ozogamicina; Ipilimumab; Isatuximab; Ixecizumab; Lanadelumab; Lebricizumab; Lenalidomida; Loncastuximab tesirina; Miricizumab; Mirvetuximab soravtansina; Mogamulizumab; Mosunetuzumab; Natalizumab; Nivolumab; Obinutuzumab; Ocrelizumab; Ofatumumab; Ozanimod; Panitumumab; Pegcetacoplan; Peginterferão alfa-2a; Peginterferão beta-1a; Pembrolizumab; Pertuzumab; Pertuzumab + Trastuzumab; Pirfenidona; Plerixafor; Polatuzumab vedotina; Pomalidomida; Ponesimod; Ramucirumab; Ravulizumab; Risancizumab; Ritlecitinib; Rituximab; Ropeginterferão alfa-2b; Sacituzumab govitecano; Secucinumab; Serplulimab; Siltuximab; Siponimod; Spesolimab; Tafasitamab; Talidomida; Talquetamab; Tasonermina; Tebentafusp; Teclistamab; Teriflunomida; Tildracizumab; Tislelizumab; Tocilizumab; Tofacitinib; Trastuzumab; Trastuzumab deruxtecano; Trastuzumab emtansina; Tremelimumab; Ublituximab; Upadacitinib; Ustecinumab; Vedolizumab; Zolbetuximab
+- **16.3** Imunomoduladores: Abatacept; Abrocitinib; Alemtuzumab; Amivantamab; Anacinra; Anagrelida; Anifrolumab; Atezolizumab; Avelumab; Bacilo Calmette-Guérin; Baricitinib; Basiliximab; Belantamab mafodotina; Belimumab; Bevacizumab; Blinatumomab; Brentuximab vedotina; Brodalumab; Canacinumab; Cemiplimab; Certolizumab pegol; Cetuximab; Crovalimab; Daratumumab; Datopotamab deruxtecano; Dostarlimab; Dupilumab; Durvalumab; Eculizumab; Efgartigimod alfa; Elranatamab; Enfortumab vedotina; Epcoritamab; Etrasimod; Filgotinib; Fingolimod; Fumarato de dimetilo; Gemtuzumab ozogamicina; Glofitamab; Guselcumab; Icatibant; Imunoglobulina antilinfócitos (coelho); Inotuzumab ozogamicina; Ipilimumab; Isatuximab; Ixecizumab; Lanadelumab; Lebricizumab; Lenalidomida; Loncastuximab tesirina; Miricizumab; Mirvetuximab soravtansina; Mogamulizumab; Mosunetuzumab; Natalizumab; Nivolumab; Obinutuzumab; Ocrelizumab; Ofatumumab; Ozanimod; Panitumumab; Pegcetacoplan; Peginterferão beta-1a; Pembrolizumab; Pertuzumab; Pertuzumab + Trastuzumab; Pirfenidona; Plerixafor; Polatuzumab vedotina; Pomalidomida; Ponesimod; Ramucirumab; Ravulizumab; Risancizumab; Ritlecitinib; Rituximab; Ropeginterferão alfa-2b; Sacituzumab govitecano; Secucinumab; Serplulimab; Siltuximab; Siponimod; Spesolimab; Tafasitamab; Talidomida; Talquetamab; Tasonermina; Tebentafusp; Teclistamab; Teriflunomida; Tildracizumab; Tislelizumab; Tocilizumab; Tofacitinib; Trastuzumab; Trastuzumab deruxtecano; Trastuzumab emtansina; Tremelimumab; Ublituximab; Upadacitinib; Ustecinumab; Vedolizumab; Zolbetuximab
 - **17** Medicamentos usados no tratamento de intoxicações: Andexanet alfa; Cloreto de metiltionina; Deferasirox; Deferriprona; Dexrazoxano; Glucarpidase; Glucoronamida + Ácido ascórbico + Cafeína; Rasburicase; Silibinina
-- **18.1** Vacinas (simples e conjugadas): Vacina adsorvida pneumocócica poliosídica conjugada; Vacina contra a COVID-19 (recombinante, adjuvada); Vacina contra a poliomielite; Vacina contra a tuberculose (BCG); Vacina contra a zona (Herpes zoster); Vacina contra o meningococo; Vacina contra o papilomavírus humano (tipos 6, 11, 16 ,18, 31, 33, 45, 52, 58); Vacina contra o sarampo, a papeira e a rubéola; Vacina contra o vírus Chikungunya (vivo, atenuado); Vacina inactivada contra a encefalite provocada por picada de carraça; Vacina pneumocócica polissacárida conjugada (21-valente); Vacina viva contra a dengue; Vacina viva contra a febre amarela; Vacina viva contra a varicela; Vacina viva contra o rotavírus
+- **18.1** Vacinas (simples e conjugadas): Vacina adsorvida pneumocócica poliosídica conjugada; Vacina contra a COVID-19 (recombinante, adjuvada); Vacina contra a poliomielite; Vacina contra a tuberculose (BCG); Vacina contra a zona (Herpes zoster); Vacina contra o sarampo, a papeira e a rubéola; Vacina contra o vírus Chikungunya (vivo, atenuado); Vacina inactivada contra a encefalite provocada por picada de carraça; Vacina pneumocócica polissacárida conjugada (21-valente); Vacina viva contra a dengue; Vacina viva contra a febre amarela; Vacina viva contra a varicela
 - **18.3** Imunoglobulinas: Imunoglobulina humana normal; Nirsevimab
 - **19.1.1** Produtos iodados: Ésteres de ácidos gordos iodados; Io-hexol; Iobitridol; Iodixanol; Iomeprol; Iopamidol; Iopromida; Ioversol
 - **19.1.2** Produtos baritados: Sulfato de bário
