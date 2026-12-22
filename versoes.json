@@ -20,16 +20,16 @@
    "hash": "6bb9d53bc29f313a"
   },
   "abacavir-lamivudina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "fd9029d0515ac6f4"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "326644e7f7d2e263"
   },
   "abacavir-lamivudina-zidovudina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0d521779da01c150"
+   "versao": 2,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "ee079a11456f70dc"
   },
   "acamprosato": {
    "versao": 1,
@@ -926,16 +926,16 @@
    "hash": "d67e550109fc9e8e"
   },
   "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "ef69c3a542adb65a"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "de86e9dca931edc1"
   },
   "benzilpenicilina-potassica": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "334bd29071491e94"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "a2e59409ee2475b6"
   },
   "benzilpenicilina-procainica": {
    "versao": 1,
@@ -1976,10 +1976,10 @@
    "hash": "82e21782e3e74676"
   },
   "cloroquina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8b472d564e85cd68"
+   "versao": 2,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "484db5dc2155e814"
   },
   "clorotalidona": {
    "versao": 1,
@@ -2690,10 +2690,10 @@
    "hash": "4cec2a20dce6d32a"
   },
   "emtricitabina-tenofovir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "49e84536dd3f05b9"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "9d0e44a5dbb6048a"
   },
   "emulsao-lipidica": {
    "versao": 1,
@@ -4022,10 +4022,10 @@
    "hash": "81eded7ef0c885a8"
   },
   "isoniazida-pirazinamida-rifampicina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "97efafe09af4dabd"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "6bf3bb78e705e7b3"
   },
   "isotretinoina": {
    "versao": 1,
@@ -4112,10 +4112,10 @@
    "hash": "b72177beb899d447"
   },
   "lamivudina-zidovudina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "8521d60ed8cc905b"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "753280c996c26e14"
   },
   "lamotrigina": {
    "versao": 1,
@@ -4400,10 +4400,10 @@
    "hash": "9d45570d2be2bfcd"
   },
   "lopinavir-ritonavir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "d4dffcedefdb061f"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "64b9b8a69d2c9fba"
   },
   "loprazolam": {
    "versao": 3,
@@ -5582,10 +5582,10 @@
    "hash": "a5d42aec98ef353c"
   },
   "pirantel": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "22f81ccc0ea1dfca"
+   "versao": 2,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "4830e58326d38914"
   },
   "pirazinamida": {
    "versao": 1,
@@ -5930,10 +5930,10 @@
    "hash": "ab56f03b9deb0fd5"
   },
   "ribavirina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "257348f5839c52ee"
+   "versao": 2,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "72f3dd9f50ed2bcc"
   },
   "rifamicina": {
    "versao": 2,
@@ -6122,10 +6122,10 @@
    "hash": "35e3d0487bf0c223"
   },
   "secnidazol": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "406989b8be77472f"
+   "versao": 2,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "ac8a1a784b0547a2"
   },
   "selegilina": {
    "versao": 3,
@@ -7082,10 +7082,10 @@
    "hash": "21eab82715737040"
   },
   "zanamivir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "b89dac648b0aebfa"
+   "versao": 4,
+   "em": "2026-12-22",
+   "autor": "bot gemini-traducao",
+   "hash": "2d0f91188d9cec5f"
   },
   "zidovudina": {
    "versao": 4,
