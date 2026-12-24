@@ -51,7 +51,9 @@ export function PainelLista({ atual, todas, resultados, consulta, via, classific
     const a = ativo.current; const ul = a?.closest("ul");
     if (!a || !ul) return;
     const item = a.getBoundingClientRect(); const caixa = ul.getBoundingClientRect();
-    if (item.top < caixa.top || item.bottom > caixa.bottom) ul.scrollTop += item.top - caixa.top - (caixa.height - item.height) / 2;
+    // Com o cabeçalho à vista, o fundo do painel pode ficar abaixo do ecrã.
+    const fundo = Math.min(caixa.bottom, innerHeight);
+    if (item.top < caixa.top || item.bottom > fundo) ul.scrollTop += item.top - caixa.top - (fundo - caixa.top - item.height) / 2;
   }, [atual.id, pc]);
   if (!pc) return null;
   return (

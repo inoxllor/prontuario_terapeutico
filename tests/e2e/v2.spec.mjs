@@ -535,8 +535,9 @@ test("v2: página inicial limpa (opção B): pesquisa ao centro, aviso, recentes
 
 test("v2: abrir uma ficha no PC mantém o cabeçalho à vista e o fármaco visível na lista", async ({ page, isMobile }) => {
   test.skip(isMobile, "o painel da lista só existe no PC");
+  await page.setViewportSize({ width: 1366, height: 900 });
   await abrir(page, { rota: "#/ficha/amoxicilina" });
-  await expect(page.getByTestId("painel-lista").locator('[aria-current="page"]')).toBeInViewport();
+  await expect(page.getByTestId("painel-lista").locator('[aria-current="page"]')).toBeInViewport({ ratio: 1 });
   expect(await page.evaluate(() => scrollY)).toBe(0);
 });
 
