@@ -5,6 +5,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 ## [Por publicar]
 
 - Lista de DCI sem ficha, em todos os grupos (pedido do RG, 24-12-2026; v1 e v2): as DCI com ficha noutro grupo ou com outro nome passam a ter ligação para essa ficha; as que não têm medicamento comercializado em Portugal (`docs/cobertura/`, Infomed) passam para uma nota à parte, sem convite para preencher; em «ainda sem ficha» ficam só as que faltam. A lista acompanha a reconciliação semanal.
+- Correção de apresentação do ajuste renal (v1 e v2): o ponto de «máx.» era lido como fim de frase e a dose ficava numa linha separada do seu escalão («Diálise peritoneal: máx» / «500 mg/dia»). Afetava 20 fichas; na pregabalina e na solifenacina podia destacar um escalão que não era o do doente. Texto das fichas inalterado.
+- Polimento da interface (pedido do RG, 24-12-2026): abrir uma ficha no PC já não esconde o cabeçalho; o filtro dos Índices deixa de sair do cartão no telemóvel; versão no cabeçalho lida do `package.json` (mostrava 2.0); ícones de traço na barra inferior; seta nas secções que abrem e fecham; doses sem quebra a meio e termos com «/» partidos na barra; subsituações das tabelas completas com a dose a negrito; espaçamento de campos e títulos uniforme; plurais por extenso.
 
 ## [3.0.0] — 2026-12-20 — Versão 3.0
 

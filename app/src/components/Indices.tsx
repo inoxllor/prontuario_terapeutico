@@ -33,9 +33,9 @@ export function Indices({ tipo, fichas, classificacao: c, codigo }: Props) {
       </nav>
       <div className="pt-card p-3 grid sm:grid-cols-[minmax(0,1fr)_auto] gap-3 mb-4">
         <label className="sr-only" htmlFor="ix-q">Filtrar</label>
-        <input id="ix-q" type="search" value={consulta} onChange={(e) => setConsulta(e.target.value)} placeholder="Filtrar por fármaco, subgrupo ou texto…" className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
+        <input id="ix-q" type="search" value={consulta} onChange={(e) => setConsulta(e.target.value)} placeholder="Filtrar por fármaco, subgrupo ou texto…" className="w-full min-w-0 rounded-lg border border-line bg-bg px-3 py-2" />
         <label className="sr-only" htmlFor="ix-g">Grupo</label>
-        <select id="ix-g" value={grupo} onChange={(e) => setGrupo(+e.target.value)} className="rounded-lg border border-line bg-bg px-3 py-2">
+        <select id="ix-g" value={grupo} onChange={(e) => setGrupo(+e.target.value)} className="w-full min-w-0 rounded-lg border border-line bg-bg px-3 py-2">
           <option value={0}>Todos os grupos</option>
           {Object.entries(c.grupos).map(([g, n]) => <option key={g} value={g}>{g}. {n}</option>)}
         </select>

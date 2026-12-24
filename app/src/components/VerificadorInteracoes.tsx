@@ -51,7 +51,7 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
         <datalist id="int-dl">{fichas.map((f) => <option key={f.id} value={f.dci} />)}</datalist>
         <button className="min-h-11 rounded-lg bg-acc text-onacc px-4 font-medium">Juntar</button>
       </form>
-      <ul className="flex flex-wrap gap-2 mt-3" aria-label="Fármacos selecionados">
+      <ul className="flex flex-wrap gap-2 mt-3 empty:hidden" aria-label="Fármacos selecionados">
         {selecionadas.map((f) => (
           <li key={f.id}><button type="button" onClick={() => setIds(ids.filter((i) => i !== f.id))} className="min-h-11 rounded-full border border-line bg-soft px-3" aria-label={`Retirar ${f.dci}`}>{f.dci} ✕</button></li>
         ))}

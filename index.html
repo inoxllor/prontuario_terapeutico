@@ -424,7 +424,7 @@ function renal(){const a=num(RV.age),w=num(RV.wt),h=num(RV.ht),F=RV.sex==="F";le
  const k=F?0.7:0.9,al=F?-0.241:-0.302;r.egfr=142*Math.pow(Math.min(sr/k,1),al)*Math.pow(Math.max(sr/k,1),-1.2)*Math.pow(0.9938,a)*(F?1.012:1);
  if(r.bsa)r.egfrAbs=r.egfr*r.bsa/1.73;
  const e=r.egfr;r.st=e>=90?"G1":e>=60?"G2":e>=45?"G3a":e>=30?"G3b":e>=15?"G4":"G5";return r}
-function bands(ir){const segs=String(ir||"").split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map(s=>s.trim()).filter(Boolean);const mTFG=/\b(TFG|eGFR)\b/i.test(ir);
+function bands(ir){const segs=String(ir||"").replace(/((?:^|[\s(])(?:máx|mín|aprox))\.(?=\s)/gi,"$1\u0000").split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map(s=>s.replace(/\u0000/g,".").trim()).filter(Boolean);const mTFG=/\b(TFG|eGFR)\b/i.test(ir);
  return segs.map(t=>{const [lo,hi]=bandLim(t);return {t,lo,hi,tfg:/\b(TFG|eGFR)\b/i.test(t)||mTFG}})}
 /* Limites da condição renal: usa a 1.ª expressão que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). */
 const BAND_P=[[/(\d+)\s*[–-]\s*(\d+)/,m=>[+m[1],+m[2]+0.999]],[/≤\s*(\d+)/,m=>[0,+m[1]+0.999]],[/<\s*(\d+)/,m=>[0,+m[1]-0.001]],[/≥\s*(\d+)/,m=>[+m[1],1e9]],[/>\s*(\d+)/,m=>[+m[1]+0.001,1e9]]];

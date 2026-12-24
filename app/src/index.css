@@ -130,6 +130,14 @@ body { min-width: 320px; }
 #conteudo td, #conteudo th { border-color: var(--line); }
 #conteudo details > summary { border-radius: var(--pt-radius-md); }
 #conteudo details[open] > summary { color: var(--acc); }
+/* summary em flex perde o triângulo do navegador: seta própria, que roda ao abrir. */
+#conteudo summary.flex { list-style: none; }
+#conteudo summary.flex::-webkit-details-marker { display: none; }
+#conteudo summary.flex::before {
+  content: ""; flex: none; width: .5rem; height: .5rem; margin-inline: .25rem .6rem;
+  border: solid var(--mut); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform 160ms ease;
+}
+#conteudo details[open] > summary.flex::before { transform: rotate(45deg); }
 #conteudo :is(.rounded-lg, .rounded-xl, .rounded-2xl) { scroll-margin-block: 1rem; }
 @layer components {
   .pt-page-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .75rem; margin-bottom: 1.25rem; }
@@ -165,7 +173,7 @@ body { min-width: 320px; }
   #conteudo article[aria-labelledby] {
     --ficha-surface: color-mix(in srgb, var(--bg) 88%, var(--soft));
     --ficha-raised: color-mix(in srgb, var(--bg) 94%, white);
-    --ficha-accent-wash: color-mix(in srgb, var(--acc) 8%, var(--bg));
+    --ficha-accent-wash: color-mix(in srgb, var(--acc) 4%, var(--bg));
     gap: 1.15rem;
   }
   #conteudo article[aria-labelledby] > h2 {
@@ -285,7 +293,7 @@ body { min-width: 320px; }
     background: var(--ficha-surface);
     padding: 1rem;
   }
-  #conteudo article[aria-labelledby] [data-testid^="cartao-"] > p:first-child {
+  #conteudo article[aria-labelledby] [data-testid^="cartao-"]:not([data-testid="cartao-adultos"]) > p:first-child {
     letter-spacing: .09em;
     font-size: .68rem;
   }
