@@ -183,7 +183,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       )}
       <h2 id={`${base}-titulo`} className="text-[26px] md:text-[32px] leading-tight font-bold mt-1">{d.dci}</h2>
       {(d.marcas || d.apres) && <p className="text-mut mt-1">{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</p>}
-      <div className="pt-toolbar overflow-x-auto md:flex-wrap md:items-center -mx-4 px-4 md:mx-0 md:px-0 [&>*]:shrink-0">
+      <div className="pt-toolbar overflow-x-auto md:flex-wrap md:items-center -mx-4 px-4 md:mx-0 md:px-2.5 [&>*]:shrink-0">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
         <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>

@@ -133,7 +133,9 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await abrirPosologia(page, "amoxicilina");
   const adultos = page.getByRole("region", { name: "Adultos" });
   await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("500 mg–1 g 8/8 h.");
-  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(6);
+  // Cabeçalho + 4 linhas: «máx. 500 mg/dia» fica na linha da diálise peritoneal, não numa linha solta.
+  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(5);
+  await expect(page.getByTestId("ir").getByRole("row", { name: /Diálise peritoneal/ })).toContainText("máx. 500 mg/dia");
   await abrirPosologia(page, "gentamicina");
   await expect(page.locator("[data-ativo]")).toContainText("20–39");
   await expect(page.locator("[data-ativo]")).toContainText("48/48 h");
@@ -332,7 +334,7 @@ test("v2: importação valida os dados e não executa HTML", async ({ page }) =>
   await abrir(page, { rota: "#/dados" });
   await page.fill("#imp", JSON.stringify([{ id: "teste-xss", dci: "<img src=x onerror=alert(1)>Teste XSS", grupo: 1, rcm: "javascript:alert(3)", int: [["a", "b", 9]] }]));
   await page.getByRole("button", { name: "Importar" }).click();
-  await expect(page.getByTestId("msg-dados")).toContainText("1 fármaco(s) importado(s)");
+  await expect(page.getByTestId("msg-dados")).toContainText("1 fármaco importado");
   await page.goto("./#/ficha/teste-xss");
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("<img src=x onerror=alert(1)>Teste XSS");
   await expect(page.locator("main img")).toHaveCount(0);
@@ -529,4 +531,18 @@ test("v2: página inicial limpa (opção B): pesquisa ao centro, aviso, recentes
   await expect(page).toHaveURL(/#\/grupo$/);
   await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
   expect(erros).toEqual([]);
+});
+
+test("v2: abrir uma ficha no PC mantém o cabeçalho à vista e o fármaco visível na lista", async ({ page, isMobile }) => {
+  test.skip(isMobile, "o painel da lista só existe no PC");
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await abrir(page, { rota: "#/ficha/amoxicilina" });
+  await expect(page.getByTestId("painel-lista").locator('[aria-current="page"]')).toBeInViewport({ ratio: 1 });
+  expect(await page.evaluate(() => scrollY)).toBe(0);
+});
+
+test("v2: o filtro dos Índices cabe no cartão", async ({ page }) => {
+  await abrir(page, { rota: "#/indices/grupo" });
+  const fora = await page.locator("#ix-q, #ix-g").evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().right > e.closest(".pt-card").getBoundingClientRect().right).length);
+  expect(fora).toBe(0);
 });

@@ -4,6 +4,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Correção de apresentação do ajuste renal (v1 e v2): o ponto de «máx.» era lido como fim de frase e a dose ficava numa linha separada do seu escalão («Diálise peritoneal: máx» / «500 mg/dia»). Afetava 20 fichas; na pregabalina e na solifenacina podia destacar um escalão que não era o do doente. Texto das fichas inalterado.
+- Polimento da interface (pedido do RG, 24-12-2026): abrir uma ficha no PC já não esconde o cabeçalho; o filtro dos Índices deixa de sair do cartão no telemóvel; versão no cabeçalho lida do `package.json` (mostrava 2.0); ícones de traço na barra inferior; seta nas secções que abrem e fecham; doses sem quebra a meio e termos com «/» partidos na barra; subsituações das tabelas completas com a dose a negrito; espaçamento de campos e títulos uniforme; plurais por extenso.
+
 ## [3.0.0] — 2026-12-20 — Versão 3.0
 
 Todos os critérios da 3.0 do `ROADMAP.md` cumpridos: testes manuais com leitor de ecrã e no iPhone feitos pelo RG; 20 casos de referência do verificador de interações aprovados pelo RG; ligação ao RCM em todas as fichas exceto 5 sem fonte encontrada, aceites pelo RG como exceção. O servidor (módulos institucionais) fica para as Fases 5–6 (D27). Inclui as alterações abaixo, desde a 2.0.0.

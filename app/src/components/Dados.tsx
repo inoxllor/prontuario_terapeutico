@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { FichaApp } from "../types/medicamento";
+import { contarFarmacos } from "../domain/texto";
 import { importar, paraExportar } from "../services/locais";
 
 /** Exportação e importação das fichas do utilizador (JSON, mesmo formato da v1 e do farmacos.json). */
@@ -9,7 +10,7 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
   const minhas = paraExportar(fichas);
   const json = JSON.stringify(minhas, null, 1);
   const copiar = async () => {
-    try { await navigator.clipboard.writeText(json); setMsg(`${minhas.length} fármaco(s) copiado(s).`); }
+    try { await navigator.clipboard.writeText(json); setMsg(`${contarFarmacos(minhas.length)} ${minhas.length === 1 ? "copiado" : "copiados"}.`); }
     catch { setTexto(json); setMsg("Não foi possível copiar automaticamente: o JSON está na caixa abaixo."); }
   };
   const descarregar = () => {
@@ -20,7 +21,7 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
     URL.revokeObjectURL(a.href);
   };
   const fazerImportacao = () => {
-    try { const n = importar(texto); setMsg(`${n} fármaco(s) importado(s).`); aoImportar(); }
+    try { const n = importar(texto); setMsg(`${contarFarmacos(n)} ${n === 1 ? "importado" : "importados"}.`); aoImportar(); }
     catch (e) { setMsg(`JSON inválido: ${e instanceof Error ? e.message : String(e)}`); }
   };
   const botao = "min-h-11 rounded-lg border border-line px-4";

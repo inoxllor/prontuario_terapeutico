@@ -6,6 +6,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import vm from "node:vm";
 import { categoriaAleitamento, categoriaGravidez, categoriaPediatria, separarGravidez, linhasIndice } from "../../../app/src/domain/indices";
 import { codigoDe, cmpc, dciSemFicha, listaPT } from "../../../app/src/domain/classificacao";
+import { escaloes } from "../../../app/src/domain/renal";
 import { normalizarFicha } from "../../../app/src/services/dados";
 import type { Classificacao, FichaV1 } from "../../../app/src/types/medicamento";
 // @ts-expect-error módulo JavaScript sem tipos
@@ -44,6 +45,10 @@ const c: Classificacao = { grupos: {}, ...PT, revisaoBase: null };
 const pt = listaPT(c);
 
 describe("paridade v1 ↔ v2", () => {
+  it("escalões renais: a mesma divisão do texto em todas as fichas", () => {
+    const bands = vm.runInNewContext(["const BAND_P=[];", trecho("function bands("), "function bandLim(){return [null,null]}", "bands"].join("\n")) as (s?: string) => { t: string }[];
+    for (const d of fichas) expect(escaloes(d.ir).map((e) => e.texto), d.id).toEqual(Array.from(bands(d.ir), (b) => b.t));
+  });
   it("subgrupo de cada ficha", () => {
     for (const d of fichas) expect(codigoDe(d, c, pt), d.id).toBe(v1.codeOf(d));
   });

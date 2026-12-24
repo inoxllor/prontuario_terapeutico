@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef } from "react";
 import type { Classificacao, FichaApp } from "../types/medicamento";
 import { cmpc, dciSemFicha, type EntradaPT } from "../domain/classificacao";
 import { viasDe } from "../domain/vias";
+import { contarFarmacos } from "../domain/texto";
 import { ListaFichas } from "./ListaFichas";
 import type { ResultadoPesquisa } from "../services/pesquisa";
 
@@ -37,7 +38,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
 
   return (
     <div className="grid md:grid-cols-[280px_1fr] gap-6">
-      <nav ref={nav} aria-label="Grupos farmacoterapêuticos" className="pt-card flex md:flex-col gap-1 overflow-x-auto md:overflow-visible p-2 pb-2 md:pb-2 -mx-4 px-4 md:mx-0 md:px-2">
+      <nav ref={nav} aria-label="Grupos farmacoterapêuticos" className="pt-card flex md:flex-col gap-1 overflow-x-auto md:overflow-visible p-2 pb-2 md:pb-2 -mx-4 px-4 md:mx-0 md:px-2 max-md:rounded-none max-md:border-x-0 max-md:shadow-none">
         <a href="#/grupo" className={`${botao(!grupo)} shrink-0 no-underline text-ink`} aria-current={!grupo ? "page" : undefined}>Todos <small className="text-mut">{todas.length}</small></a>
         {Object.entries(c.grupos).map(([g, nome]) => (
           <a key={g} href={ligGrupo(+g)} data-grupo={g} className={`${botao(grupo === +g)} shrink-0 md:shrink no-underline text-ink flex gap-2`} aria-current={grupo === +g ? "page" : undefined}>
@@ -48,7 +49,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
       <section aria-labelledby="titulo-lista" className="min-w-0">
         <h2 id="titulo-lista" className="text-2xl font-semibold tracking-tight">{titulo}</h2>
         <div className="pt-toolbar mt-2 text-sm text-mut">
-          <span data-testid="contagem">{lista.length} fármaco(s)</span>
+          <span data-testid="contagem">{contarFarmacos(lista.length)}</span>
           <label className="flex items-center gap-2">Via
             <select value={via} onChange={(e) => setVia(e.target.value)} className="rounded-lg border border-line bg-bg px-2 py-1 text-ink" name="filtro-via">
               <option value="">Todas</option>

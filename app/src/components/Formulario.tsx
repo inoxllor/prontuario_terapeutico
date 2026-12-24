@@ -11,7 +11,7 @@ interface Props {
   aoGuardar: (id: string) => void;
 }
 
-const campo = "w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
+const campo = "mt-1 w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
 
 /** Formulário para acrescentar ou editar uma ficha, pela ordem obrigatória (igual à v1). Grava neste navegador. */
 export function Formulario({ classificacao: c, ficha, inicial, existentes, aoGuardar }: Props) {
