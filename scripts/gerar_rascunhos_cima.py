@@ -114,10 +114,16 @@ def ficha(r: dict, extra: dict, data: str) -> dict:
         "al": PH.format(s="4.6 (amamentação)"),
         "tags": "rascunho-cima",
     })
+    if r.get("sem_comercializacao_pt"):  # data do catálogo do Infomed consultado (DD-MM-AAAA); D37
+        f["marcas"] = f"Sem medicamento comercializado em Portugal (Infomed, {r['sem_comercializacao_pt']}). Em Espanha: {nome}."
+        f["apres"] = f"Só em Espanha: {nome}."
+        f["fonte"] = fonte.replace(" Confirmar no RCM português.", " Sem RCM português em vigor.")
+        f["notas"] = ("Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, "
+                      f"{data}). A ficha segue a ficha técnica espanhola.")
     if extra["vias"]:
         f["vias"] = ", ".join(extra["vias"])
     f["rcm"] = r["rcm_provisorio"]
-    f["fonte"] = fonte
+    f.setdefault("fonte", fonte)
     return f
 
 

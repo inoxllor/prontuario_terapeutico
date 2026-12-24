@@ -1739,5 +1739,30 @@
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Thrombocid 15 mg/g gel (Infomed, MED ID 8439), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. O medicamento do Infomed está noutro grupo farmacoterapêutico (CFT 3.6); confirmar se a indicação corresponde ao subgrupo 4.3.1.3 do PT.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8439&tipo_doc=rcm"
+},
+{
+  "id": "uroquinase",
+  "dci": "Uroquinase",
+  "grupo": 4,
+  "cod": "4.3.2",
+  "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Em Espanha: UROKINASE TEOFARMA 100.000 UI. POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION.",
+  "apres": "Só em Espanha: UROKINASE TEOFARMA 100.000 UI. POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-cima",
+  "fonte": "Ficha técnica UROKINASE TEOFARMA 100.000 UI. POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 55422), de 24-10-2023, consultada em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "notas": "Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, 24-12-2026). A ficha segue a ficha técnica espanhola.",
+  "vias": "IV",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/55422/FT_55422.html"
 }
 ]

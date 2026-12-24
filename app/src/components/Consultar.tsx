@@ -114,7 +114,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
         {dci.semComercializacao.length > 0 && (
           <section className="mt-8" aria-labelledby="titulo-semcom" data-testid="sem-comercializacao">
             <h3 id="titulo-semcom" className="font-semibold">Sem medicamento comercializado em Portugal <small className="text-mut">{dci.semComercializacao.length}</small></h3>
-            <p className="text-sm text-mut mb-2">DCI da classificação sem medicamento correspondente no Infomed{c.estadoDci?.dataInfomed ? ` (catálogo de ${dataPT(c.estadoDci.dataInfomed)})` : ""}. Não levam ficha enquanto não voltarem a ser comercializadas.</p>
+            <p className="text-sm text-mut mb-2">DCI da classificação sem medicamento correspondente no Infomed{c.estadoDci?.dataInfomed ? ` (catálogo de ${dataPT(c.estadoDci.dataInfomed)})` : ""}. Só levam ficha se forem comercializadas noutro país da União Europeia.</p>
             <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-mut">
               {dci.semComercializacao.map((p) => <li key={p.c + p.n}>{p.n} <small>{p.c}</small></li>)}
             </ul>

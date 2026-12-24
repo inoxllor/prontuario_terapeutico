@@ -1,14 +1,14 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-24",
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 196,
-  "cobertas": 1083,
-  "outroGrupo": 23,
+  "excluidas": 181,
+  "cobertas": 1097,
+  "outroGrupo": 24,
   "semFicha": 6,
   "aConfirmarInfomed": 5,
-  "relevantes": 1112
+  "relevantes": 1127
  },
  "grupos": {
   "1": {
@@ -19,10 +19,10 @@
    "semFicha": 2,
    "aConfirmarInfomed": 1,
    "estados": {
-    "validada": 44,
-    "redigida": 19,
-    "traducao-automatica": 3,
-    "rascunho": 38,
+    "validada": 63,
+    "redigida": 3,
+    "traducao-automatica": 20,
+    "rascunho": 18,
     "rascunho-componentes": 0
    }
   },
@@ -34,8 +34,8 @@
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 70,
-    "redigida": 5,
+    "validada": 75,
+    "redigida": 0,
     "traducao-automatica": 0,
     "rascunho": 99,
     "rascunho-componentes": 5
@@ -43,8 +43,8 @@
   },
   "3": {
    "total": 141,
-   "excluidas": 17,
-   "cobertas": 124,
+   "excluidas": 15,
+   "cobertas": 126,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -52,22 +52,22 @@
     "validada": 58,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 55,
+    "rascunho": 57,
     "rascunho-componentes": 11
    }
   },
   "4": {
    "total": 62,
-   "excluidas": 8,
-   "cobertas": 54,
+   "excluidas": 7,
+   "cobertas": 55,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 20,
-    "redigida": 3,
+    "validada": 23,
+    "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 29,
+    "rascunho": 30,
     "rascunho-componentes": 2
    }
   },
@@ -79,8 +79,8 @@
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 21,
-    "redigida": 1,
+    "validada": 22,
+    "redigida": 0,
     "traducao-automatica": 0,
     "rascunho": 14,
     "rascunho-componentes": 4
@@ -88,16 +88,16 @@
   },
   "6": {
    "total": 127,
-   "excluidas": 33,
-   "cobertas": 91,
+   "excluidas": 31,
+   "cobertas": 93,
    "outroGrupo": 3,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 24,
-    "redigida": 1,
+    "validada": 25,
+    "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 63,
+    "rascunho": 65,
     "rascunho-componentes": 3
    }
   },
@@ -118,31 +118,31 @@
   },
   "8": {
    "total": 95,
-   "excluidas": 6,
-   "cobertas": 89,
+   "excluidas": 4,
+   "cobertas": 91,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 29,
-    "redigida": 2,
+    "validada": 31,
+    "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 55,
+    "rascunho": 57,
     "rascunho-componentes": 3
    }
   },
   "9": {
    "total": 80,
-   "excluidas": 15,
-   "cobertas": 64,
+   "excluidas": 14,
+   "cobertas": 65,
    "outroGrupo": 1,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 26,
-    "redigida": 2,
+    "validada": 28,
+    "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 34,
+    "rascunho": 35,
     "rascunho-componentes": 2
    }
   },
@@ -154,8 +154,8 @@
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 9,
-    "redigida": 1,
+    "validada": 10,
+    "redigida": 0,
     "traducao-automatica": 0,
     "rascunho": 12,
     "rascunho-componentes": 0
@@ -193,8 +193,8 @@
   },
   "13": {
    "total": 125,
-   "excluidas": 34,
-   "cobertas": 86,
+   "excluidas": 29,
+   "cobertas": 91,
    "outroGrupo": 2,
    "semFicha": 3,
    "aConfirmarInfomed": 3,
@@ -202,15 +202,15 @@
     "validada": 16,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 65,
+    "rascunho": 70,
     "rascunho-componentes": 5
    }
   },
   "14": {
    "total": 24,
-   "excluidas": 2,
+   "excluidas": 1,
    "cobertas": 18,
-   "outroGrupo": 3,
+   "outroGrupo": 4,
    "semFicha": 1,
    "aConfirmarInfomed": 1,
    "estados": {
@@ -238,8 +238,8 @@
   },
   "16": {
    "total": 52,
-   "excluidas": 5,
-   "cobertas": 45,
+   "excluidas": 4,
+   "cobertas": 46,
    "outroGrupo": 2,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -247,7 +247,7 @@
     "validada": 12,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 33,
+    "rascunho": 34,
     "rascunho-componentes": 0
    }
   },
@@ -353,10 +353,9 @@
    "dci": "Fenoximetilpenicilina",
    "situacao": "coberta",
    "id": "fenoximetilpenicilina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -374,10 +373,9 @@
    "dci": "Ampicilina",
    "situacao": "coberta",
    "id": "ampicilina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "texto clínico: prec, intx, al",
-    "validação clínica"
+    "texto clínico: prec, intx, al"
    ]
   },
   {
@@ -389,7 +387,6 @@
    "estado": "redigida",
    "porConfirmar": [
     "texto clínico: intx, al",
-    "fonte",
     "validação clínica"
    ]
   },
@@ -413,11 +410,8 @@
    "dci": "Pivmecilinam",
    "situacao": "coberta",
    "id": "pivmecilinam",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -457,12 +451,8 @@
    "dci": "Cefaclor",
    "situacao": "coberta",
    "id": "cefaclor",
-   "estado": "traducao-automatica",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "tradução automática por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -486,11 +476,8 @@
    "dci": "Cefoxitina",
    "situacao": "coberta",
    "id": "cefoxitina",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -507,10 +494,9 @@
    "dci": "Cefditoreno",
    "situacao": "coberta",
    "id": "cefditoreno",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -546,11 +532,8 @@
    "dci": "Cefotaxima",
    "situacao": "coberta",
    "id": "cefotaxima",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -578,10 +561,9 @@
    "dci": "Aztreonam",
    "situacao": "coberta",
    "id": "aztreonam",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -639,11 +621,8 @@
    "dci": "Minociclina",
    "situacao": "coberta",
    "id": "minociclina",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -677,10 +656,9 @@
    "dci": "Neomicina",
    "situacao": "coberta",
    "id": "neomicina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "marcas",
-    "validação clínica"
+    "marcas"
    ]
   },
   {
@@ -718,10 +696,9 @@
    "dci": "Eritromicina",
    "situacao": "coberta",
    "id": "eritromicina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -730,11 +707,8 @@
    "dci": "Espiramicina",
    "situacao": "coberta",
    "id": "espiramicina",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -742,10 +716,9 @@
    "dci": "Roxitromicina",
    "situacao": "coberta",
    "id": "roxitromicina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -810,11 +783,8 @@
    "dci": "Norfloxacina",
    "situacao": "coberta",
    "id": "norfloxacina",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -822,10 +792,9 @@
    "dci": "Ofloxacina",
    "situacao": "coberta",
    "id": "ofloxacina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "marcas",
-    "validação clínica"
+    "marcas"
    ]
   },
   {
@@ -871,12 +840,8 @@
    "dci": "Colistimetato de sódio",
    "situacao": "coberta",
    "id": "colistimetato-de-sodio",
-   "estado": "traducao-automatica",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "tradução automática por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -904,12 +869,10 @@
    "dci": "Lincomicina",
    "situacao": "coberta",
    "id": "lincomicina",
-   "estado": "traducao-automatica",
+   "estado": "validada",
    "porConfirmar": [
     "marcas",
-    "apres",
-    "tradução automática por rever",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -936,11 +899,8 @@
    "dci": "Rifaximina",
    "situacao": "coberta",
    "id": "rifaximina",
-   "estado": "redigida",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -987,11 +947,11 @@
    "dci": "Estreptomicina",
    "situacao": "coberta",
    "id": "estreptomicina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1041,11 +1001,11 @@
    "dci": "Rifamicina",
    "situacao": "coberta",
    "id": "rifamicina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1064,11 +1024,11 @@
    "dci": "Dapsona",
    "situacao": "coberta",
    "id": "dapsona",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1132,10 +1092,10 @@
    "dci": "Atazanavir",
    "situacao": "coberta",
    "id": "atazanavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1145,11 +1105,11 @@
    "dci": "Fosamprenavir",
    "situacao": "coberta",
    "id": "fosamprenavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1188,10 +1148,10 @@
    "dci": "Ritonavir",
    "situacao": "coberta",
    "id": "ritonavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1201,11 +1161,11 @@
    "dci": "Saquinavir",
    "situacao": "coberta",
    "id": "saquinavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1215,11 +1175,11 @@
    "dci": "Tipranavir",
    "situacao": "coberta",
    "id": "tipranavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1229,10 +1189,10 @@
    "dci": "Efavirenz",
    "situacao": "coberta",
    "id": "efavirenz",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1242,10 +1202,10 @@
    "dci": "Nevirapina",
    "situacao": "coberta",
    "id": "nevirapina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1255,10 +1215,10 @@
    "dci": "Abacavir",
    "situacao": "coberta",
    "id": "abacavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1295,11 +1255,11 @@
    "dci": "Adefovir",
    "situacao": "coberta",
    "id": "adefovir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1317,10 +1277,10 @@
    "dci": "Emtricitabina",
    "situacao": "coberta",
    "id": "emtricitabina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1343,10 +1303,10 @@
    "dci": "Entecavir",
    "situacao": "coberta",
    "id": "entecavir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1364,10 +1324,10 @@
    "dci": "Lamivudina",
    "situacao": "coberta",
    "id": "lamivudina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1390,10 +1350,10 @@
    "dci": "Tenofovir",
    "situacao": "coberta",
    "id": "tenofovir",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1403,10 +1363,10 @@
    "dci": "Zidovudina",
    "situacao": "coberta",
    "id": "zidovudina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1416,11 +1376,11 @@
    "dci": "Enfuvirtida",
    "situacao": "coberta",
    "id": "enfuvirtida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1439,10 +1399,10 @@
    "dci": "Brivudina",
    "situacao": "coberta",
    "id": "brivudina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1452,10 +1412,10 @@
    "dci": "Lamivudina",
    "situacao": "coberta",
    "id": "lamivudina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -1615,10 +1575,8 @@
    "dci": "Mefloquina",
    "situacao": "coberta",
    "id": "mefloquina",
-   "estado": "redigida",
-   "porConfirmar": [
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 1,
@@ -1754,10 +1712,9 @@
    "dci": "Tiocolquicosido",
    "situacao": "coberta",
    "id": "tiocolquicosido",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "texto clínico: al",
-    "validação clínica"
+    "texto clínico: al"
    ]
   },
   {
@@ -2162,10 +2119,9 @@
    "dci": "Aprepitant",
    "situacao": "coberta",
    "id": "aprepitant",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -2364,10 +2320,9 @@
    "dci": "Clorazepato dipotássico",
    "situacao": "coberta",
    "id": "clorazepato-dipotassico",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -2587,10 +2542,9 @@
    "dci": "Amissulprida",
    "situacao": "coberta",
    "id": "amissulprida",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -2621,10 +2575,9 @@
    "dci": "Cloropromazina",
    "situacao": "coberta",
    "id": "cloropromazina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -5102,9 +5055,13 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Centela",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "centela-g3",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5195,9 +5152,13 @@
    "grupo": 3,
    "codigo": "3.6",
    "dci": "Oxerrutinas",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "oxerrutinas",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -5715,10 +5676,9 @@
    "dci": "Dalteparina sódica",
    "situacao": "coberta",
    "id": "dalteparina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -5738,10 +5698,9 @@
    "dci": "Nadroparina cálcica",
    "situacao": "coberta",
    "id": "nadroparina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -6003,10 +5962,9 @@
    "dci": "Tirofibano",
    "situacao": "coberta",
    "id": "tirofibano",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -6066,9 +6024,13 @@
    "grupo": 4,
    "codigo": "4.3.2",
    "dci": "Uroquinase",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "uroquinase",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -6250,10 +6212,9 @@
    "dci": "Terbutalina",
    "situacao": "coberta",
    "id": "terbutalina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -7234,10 +7195,9 @@
    "dci": "Sucralfato",
    "situacao": "coberta",
    "id": "sucralfato",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "texto clínico: al",
-    "validação clínica"
+    "texto clínico: al"
    ]
   },
   {
@@ -7454,9 +7414,13 @@
    "grupo": 6,
    "codigo": "6.3.2.1.3",
    "dci": "Ispagula (tegumento) + ispagula (semente)",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "ispagula-tegumento-semente",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7551,9 +7515,13 @@
    "grupo": 6,
    "codigo": "6.3.2.2.1",
    "dci": "Óleo essencial de hortelã",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "oleo-essencial-de-hortela",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -8888,11 +8856,10 @@
    "dci": "Propiltiouracilo",
    "situacao": "coberta",
    "id": "propiltiouracilo",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
     "marcas",
-    "texto clínico: al",
-    "validação clínica"
+    "texto clínico: al"
    ]
   },
   {
@@ -9035,10 +9002,9 @@
    "dci": "Glibenclamida",
    "situacao": "coberta",
    "id": "glibenclamida",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "apres",
-    "validação clínica"
+    "apres"
    ]
   },
   {
@@ -9233,9 +9199,13 @@
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Ciproterona + valerato de estradiol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "ciproterona-valerato-de-estradiol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 8,
@@ -9333,9 +9303,13 @@
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Norgestrel + valerato de estradiol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "norgestrel-valerato-de-estradiol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 8,
@@ -9729,9 +9703,13 @@
    "grupo": 9,
    "codigo": "9.1.1",
    "dci": "Ácido mefenâmico",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "acido-mefenamico",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 9,
@@ -9964,10 +9942,9 @@
    "dci": "Nimesulida",
    "situacao": "coberta",
    "id": "nimesulida",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "texto clínico: al",
-    "validação clínica"
+    "texto clínico: al"
    ]
   },
   {
@@ -10182,10 +10159,9 @@
    "dci": "Nimesulida",
    "situacao": "coberta",
    "id": "nimesulida",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "texto clínico: al",
-    "validação clínica"
+    "texto clínico: al"
    ]
   },
   {
@@ -10628,10 +10604,9 @@
    "dci": "Clemastina",
    "situacao": "coberta",
    "id": "clemastina",
-   "estado": "redigida",
+   "estado": "validada",
    "porConfirmar": [
-    "texto clínico: al",
-    "validação clínica"
+    "texto clínico: al"
    ]
   },
   {
@@ -11742,9 +11717,13 @@
    "grupo": 13,
    "codigo": "13.1.3",
    "dci": "Sulfureto de selénio",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "sulfureto-de-selenio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11906,9 +11885,13 @@
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Óxido de zinco + amido",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "oxido-de-zinco-amido",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -12123,9 +12106,13 @@
    "grupo": 13,
    "codigo": "13.4.2.1",
    "dci": "Eritromicina + acetato de zinco",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "eritromicina-acetato-de-zinco",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -12538,9 +12525,13 @@
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Centela",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "centela",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -12601,9 +12592,13 @@
    "grupo": 13,
    "codigo": "13.7",
    "dci": "Óxido de zinco + talco",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "oxido-de-zinco-talco",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -13094,9 +13089,8 @@
    "grupo": 14,
    "codigo": "14.2",
    "dci": "Dexametasona + neomicina + polimixina b",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "noutro-grupo",
+   "id": "dexametasona-neomicina-polimixina-b"
   },
   {
    "grupo": 14,
@@ -14163,9 +14157,13 @@
    "grupo": 16,
    "codigo": "16.2.1.3",
    "dci": "Buserrelina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "buserrelina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 16,

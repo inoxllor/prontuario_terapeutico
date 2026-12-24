@@ -1390,5 +1390,30 @@
   "tags": "rascunho-ema",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/pegasys-epar-product-information_pt.pdf",
   "fonte": "RCM Pegasys (EMA, AIM centralizada, versão portuguesa: https://www.ema.europa.eu/pt/documents/product-information/pegasys-epar-product-information_pt.pdf), consultado em 19-12-2026. Rascunho: texto clínico por redigir. Não validado."
+},
+{
+  "id": "buserrelina",
+  "dci": "Buserrelina",
+  "grupo": 16,
+  "cod": "16.2.1.3",
+  "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Em Espanha: SUPREFACT DEPOT 9,45 mg IMPLANTE.",
+  "apres": "Só em Espanha: SUPREFACT DEPOT 9,45 mg IMPLANTE.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-cima",
+  "fonte": "Ficha técnica SUPREFACT DEPOT 9,45 mg IMPLANTE (AEMPS/CIMA, Espanha, nreg 62477), de 11-12-2023, consultada em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "notas": "Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, 24-12-2026). A ficha segue a ficha técnica espanhola.",
+  "vias": "SC",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62477/FT_62477.html"
 }
 ]
