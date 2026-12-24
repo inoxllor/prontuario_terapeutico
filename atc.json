@@ -7110,5 +7110,20 @@
   ,"lavanda-oleo": {"codigos": ["N05BX05"], "nomes": ["Lavandulae aetheroleum"], "ema": [], "concordaEma": null, "nota": "Código ATC do índice ATC/DDD da OMS (atcddd.fhi.no), consultado em 19-12-2026."}
   ,"curcuma": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
   ,"tomilho": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Sem código ATC próprio no índice ATC/DDD da OMS (pesquisa em atcddd.fhi.no, 19-12-2026)."}
+  ,"oxerrutinas": {"codigos": ["C05CA04"], "nomes": ["Troxerutina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"uroquinase": {"codigos": ["B01AD04"], "nomes": ["Uroquinasa"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"ispagula-tegumento-semente": {"codigos": ["A06AC01"], "nomes": ["Ispaghula (semillas de psyllium)"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"ciproterona-valerato-de-estradiol": {"codigos": ["G03HB01"], "nomes": ["Ciproterona y estrogeno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"norgestrel-valerato-de-estradiol": {"codigos": ["G03FB01"], "nomes": ["Norgestrel y estrogeno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"acido-mefenamico": {"codigos": ["M01AG01"], "nomes": ["Acido mefenamico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"sulfureto-de-selenio": {"codigos": ["D11AC03"], "nomes": ["Selenio, compuestos con"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"oxido-de-zinco-amido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
+  ,"eritromicina-acetato-de-zinco": {"codigos": ["D10AF52"], "nomes": ["Eritromicina, combinaciones con"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"centela": {"codigos": ["D03AX14"], "nomes": ["Centella asiatica planta medicinal"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"dexametasona-neomicina-polimixina-b": {"codigos": ["S01CA01"], "nomes": ["Dexametasona y antiinfecciosos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"buserrelina": {"codigos": ["L02AE01"], "nomes": ["Buserelina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"oxido-de-zinco-talco": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
+  ,"oleo-essencial-de-hortela": {"codigos": ["A03AX15"], "nomes": ["Menta piperita, aceite esencial de"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"centela-g3": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
  }
 }

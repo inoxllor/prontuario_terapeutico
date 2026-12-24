@@ -295,6 +295,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "a43e697ea1f9b719"
   },
+  "acido-mefenamico": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "9e012191689d62d4"
+  },
   "acido-micofenolico": {
    "versao": 3,
    "em": "2026-12-18",
@@ -1225,6 +1231,12 @@
    "autor": "registo inicial do projeto",
    "hash": "47c812adc5efc782"
   },
+  "buserrelina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "df34fed951295c4a"
+  },
   "buspirona": {
    "versao": 3,
    "em": "2026-12-20",
@@ -1561,6 +1573,18 @@
    "autor": "Claude (ligação ao RCM)",
    "hash": "1fb8d108aa3b782c"
   },
+  "centela": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f51fbfda8860faae"
+  },
+  "centela-g3": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "6c4953bf0689c127"
+  },
   "cetamina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1734,6 +1758,12 @@
    "em": "2026-12-18",
    "autor": "bot reconciliacao-integral",
    "hash": "d1df4a1e5ec485c8"
+  },
+  "ciproterona-valerato-de-estradiol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "10343f2992516c5c"
   },
   "citalopram": {
    "versao": 1,
@@ -2281,6 +2311,12 @@
    "autor": "Claude (ligação ao RCM)",
    "hash": "1c482fd0cee19f06"
   },
+  "dexametasona-neomicina-polimixina-b": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "87b6f82ca9586f4d"
+  },
   "dexametasona-netilmicina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -2808,6 +2844,12 @@
    "em": "2026-12-20",
    "autor": "RG",
    "hash": "0936324f700beec8"
+  },
+  "eritromicina-acetato-de-zinco": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "99d1826093c474e3"
   },
   "eritromicina-g13": {
    "versao": 3,
@@ -4033,6 +4075,12 @@
    "autor": "registo inicial do projeto",
    "hash": "eec62dd60d1c5dc4"
   },
+  "ispagula-tegumento-semente": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d8112e777cbe03c5"
+  },
   "itraconazol": {
    "versao": 1,
    "em": "2026-12-17",
@@ -5107,6 +5155,12 @@
    "autor": "registo inicial do projeto",
    "hash": "6a7d6a9b8d14f8cd"
   },
+  "norgestrel-valerato-de-estradiol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "922e1c0dd650ce28"
+  },
   "nortriptilina": {
    "versao": 3,
    "em": "2026-12-18",
@@ -5154,6 +5208,12 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "cdd28ba966857268"
+  },
+  "oleo-essencial-de-hortela": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "a2349d05b2d1c232"
   },
   "oleo-essencial-de-tomilho-tintura-de-benjoim-tintura": {
    "versao": 2,
@@ -5221,6 +5281,12 @@
    "autor": "registo inicial do projeto",
    "hash": "eb977a3038e0f336"
   },
+  "oxerrutinas": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "bf6d20731297b71a"
+  },
   "oxibuprocaina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -5244,6 +5310,18 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "e621aa9c3c712cca"
+  },
+  "oxido-de-zinco-amido": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d16c07fcdc8a3f27"
+  },
+  "oxido-de-zinco-talco": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "50b7a4e7d485e24e"
   },
   "oxigenio": {
    "versao": 1,
@@ -6319,6 +6397,12 @@
    "autor": "Claude (ligação ao RCM)",
    "hash": "6caa9a688d27d6da"
   },
+  "sulfureto-de-selenio": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "3403a3c7268ab9e0"
+  },
   "sulodexida": {
    "versao": 3,
    "em": "2026-12-18",
@@ -6798,6 +6882,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "813257925feb964f"
+  },
+  "uroquinase": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "51a0497466c75430"
   },
   "uva-ursina": {
    "versao": 3,

@@ -1683,5 +1683,30 @@
   "tags": "rascunho-infomed",
   "fonte": "RCM português de Meocil 5 mg/g + 5 mg/g + 100 mg/g pomada oftálmica (Infomed, MED ID 5451), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Prednisolona + Neomicina + Sulfacetamida (correspondência aceite pelo RG a 18-12-2026).",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5451&tipo_doc=rcm"
+},
+{
+  "id": "dexametasona-neomicina-polimixina-b",
+  "dci": "Dexametasona + neomicina + polimixina b",
+  "grupo": 15,
+  "cod": "15.1.1",
+  "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Em Espanha: MAXITROL 3.500 UI/ML + 6.000 UI/ML + 1 MG/ML COLIRIO EN SUSPENSIÓN.",
+  "apres": "Só em Espanha: MAXITROL 3.500 UI/ML + 6.000 UI/ML + 1 MG/ML COLIRIO EN SUSPENSIÓN.",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-cima",
+  "fonte": "Ficha técnica MAXITROL 3.500 UI/ML + 6.000 UI/ML + 1 MG/ML COLIRIO EN SUSPENSIÓN (AEMPS/CIMA, Espanha, nreg 42610), de 27-03-2025, consultada em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "notas": "Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, 24-12-2026). A ficha segue a ficha técnica espanhola.",
+  "vias": "oftálmica",
+  "rcm": "https://cima.aemps.es/cima/dochtml/ft/42610/FT_42610.html"
 }
 ]
