@@ -85,7 +85,7 @@ describe("paridade v1 ↔ v2", () => {
     const r = separarDci(dciSemFicha(fichas, pt, 6), fichas);
     expect(r.semComercializacao).toEqual([]);
     expect(r.comFicha.find((x) => x.p.n === "Sene")?.fichas.map((f) => f.id)).toContain("sene-folha");
-    expect(r.emFalta.map((p) => p.n)).toContain("Cimetidina");
+    expect(r.emFalta.map((p) => p.n)).toContain("Cisaprida");
   });
   it("ordenação de códigos", () => {
     const cods = Object.keys(PT.subs);

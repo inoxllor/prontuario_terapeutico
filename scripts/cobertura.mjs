@@ -72,7 +72,7 @@ function estado(f) {
   if (f.validada) return "validada";
   if (/traducao-automatica/.test(t)) return "traducao-automatica";
   if (/rascunho-componentes/.test(t)) return "rascunho-componentes";
-  if (/rascunho-(cima|ema|infomed)/.test(t)) return "rascunho";
+  if (/rascunho-(cima|ema|infomed|ue)/.test(t)) return "rascunho";
   return "redigida";
 }
 function porConfirmar(f) {

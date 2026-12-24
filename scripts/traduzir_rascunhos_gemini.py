@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Traduz e resume, com o Gemini, o texto espanhol das FT para as fichas-rascunho.
 
-Só toca em fichas com a etiqueta `rascunho-cima`, `rascunho-ema`, `rascunho-componentes`, `rascunho-infomed` ou `rascunho-hmpc`,
+Só toca em fichas com a etiqueta `rascunho-cima`, `rascunho-ema`, `rascunho-componentes`, `rascunho-infomed`,
+`rascunho-hmpc` ou `rascunho-ue`,
 sem `validada`, cujo campo `pos` ainda é o texto-padrão («Rascunho: consultar a FT/o RCM…»).
 O texto de origem vem dos ficheiros gerados por scripts/gerar_rascunhos_cima.py (FT espanhola),
-scripts/ema/rcm_pt.py (RCM da EMA em português) ou scripts/infomed/rcm.py (RCM português do
+scripts/ema/rcm_pt.py (RCM da EMA em português), scripts/rascunhos_ue.py (RCM francês ou checo) ou scripts/infomed/rcm.py (RCM português do
 Infomed, que prevalece sobre os outros); nos RCM em português só resume.
 
 O resultado é tradução automática: a etiqueta passa a `traducao-automatica`
@@ -84,12 +85,14 @@ def chamar_gemini(prompt: str, chave: str, modelo: str) -> dict:
 ORIGENS = {
     "cima": ("da ficha técnica espanhola (AEMPS/CIMA)", "traduz e resume", "a partir da FT espanhola", "rascunho-cima"),
     "ema": ("do RCM europeu em português (EMA)", "resume", "a partir do RCM da EMA", "rascunho-ema"),
+    "fr": ("do RCM francês (BDPM/ANSM)", "traduz e resume", "a partir do RCM francês", "rascunho-ue"),
+    "cz": ("do RCM checo (SÚKL)", "traduz e resume", "a partir do RCM checo", "rascunho-ue"),
     "infomed": ("do RCM português (Infomed)", "resume", "a partir do RCM português (Infomed)", None),
     "hmpc": ("da monografia da UE de uma planta medicinal (HMPC/EMA, em inglês). Separa sempre «Uso bem estabelecido» de "
              "«Uso tradicional» (este só com base no uso prolongado) e diz a que preparação se refere cada dose",
              "traduz e resume", "a partir da monografia HMPC", "rascunho-hmpc"),
 }
-RASCUNHOS = ("rascunho-cima", "rascunho-ema", "rascunho-componentes", "rascunho-infomed", "rascunho-hmpc")
+RASCUNHOS = ("rascunho-cima", "rascunho-ema", "rascunho-componentes", "rascunho-infomed", "rascunho-hmpc", "rascunho-ue")
 
 
 def e_rascunho(f: dict) -> bool:

@@ -3,18 +3,18 @@
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 181,
-  "cobertas": 1097,
-  "outroGrupo": 24,
+  "excluidas": 148,
+  "cobertas": 1131,
+  "outroGrupo": 23,
   "semFicha": 6,
   "aConfirmarInfomed": 5,
-  "relevantes": 1127
+  "relevantes": 1160
  },
  "grupos": {
   "1": {
    "total": 124,
-   "excluidas": 15,
-   "cobertas": 104,
+   "excluidas": 14,
+   "cobertas": 105,
    "outroGrupo": 3,
    "semFicha": 2,
    "aConfirmarInfomed": 1,
@@ -22,14 +22,14 @@
     "validada": 63,
     "redigida": 3,
     "traducao-automatica": 20,
-    "rascunho": 18,
+    "rascunho": 19,
     "rascunho-componentes": 0
    }
   },
   "2": {
    "total": 199,
-   "excluidas": 19,
-   "cobertas": 179,
+   "excluidas": 13,
+   "cobertas": 185,
    "outroGrupo": 1,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -37,14 +37,14 @@
     "validada": 75,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 99,
+    "rascunho": 105,
     "rascunho-componentes": 5
    }
   },
   "3": {
    "total": 141,
-   "excluidas": 15,
-   "cobertas": 126,
+   "excluidas": 9,
+   "cobertas": 132,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -52,14 +52,14 @@
     "validada": 58,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 57,
+    "rascunho": 63,
     "rascunho-componentes": 11
    }
   },
   "4": {
    "total": 62,
-   "excluidas": 7,
-   "cobertas": 55,
+   "excluidas": 6,
+   "cobertas": 56,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -67,14 +67,14 @@
     "validada": 23,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 30,
+    "rascunho": 31,
     "rascunho-componentes": 2
    }
   },
   "5": {
    "total": 51,
-   "excluidas": 10,
-   "cobertas": 40,
+   "excluidas": 7,
+   "cobertas": 43,
    "outroGrupo": 1,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -82,14 +82,14 @@
     "validada": 22,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 14,
+    "rascunho": 17,
     "rascunho-componentes": 4
    }
   },
   "6": {
    "total": 127,
-   "excluidas": 31,
-   "cobertas": 93,
+   "excluidas": 26,
+   "cobertas": 98,
    "outroGrupo": 3,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -97,14 +97,14 @@
     "validada": 25,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 65,
+    "rascunho": 70,
     "rascunho-componentes": 3
    }
   },
   "7": {
    "total": 50,
-   "excluidas": 7,
-   "cobertas": 42,
+   "excluidas": 5,
+   "cobertas": 44,
    "outroGrupo": 1,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -112,14 +112,14 @@
     "validada": 15,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 26,
+    "rascunho": 28,
     "rascunho-componentes": 1
    }
   },
   "8": {
    "total": 95,
-   "excluidas": 4,
-   "cobertas": 91,
+   "excluidas": 3,
+   "cobertas": 92,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -127,7 +127,7 @@
     "validada": 31,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 57,
+    "rascunho": 58,
     "rascunho-componentes": 3
    }
   },
@@ -148,8 +148,8 @@
   },
   "10": {
    "total": 25,
-   "excluidas": 2,
-   "cobertas": 22,
+   "excluidas": 1,
+   "cobertas": 23,
    "outroGrupo": 1,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -157,14 +157,14 @@
     "validada": 10,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 12,
+    "rascunho": 13,
     "rascunho-componentes": 0
    }
   },
   "11": {
    "total": 40,
-   "excluidas": 11,
-   "cobertas": 28,
+   "excluidas": 10,
+   "cobertas": 29,
    "outroGrupo": 1,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -172,7 +172,7 @@
     "validada": 3,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 24,
+    "rascunho": 25,
     "rascunho-componentes": 1
    }
   },
@@ -193,8 +193,8 @@
   },
   "13": {
    "total": 125,
-   "excluidas": 29,
-   "cobertas": 91,
+   "excluidas": 25,
+   "cobertas": 95,
    "outroGrupo": 2,
    "semFicha": 3,
    "aConfirmarInfomed": 3,
@@ -202,29 +202,29 @@
     "validada": 16,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 70,
+    "rascunho": 74,
     "rascunho-componentes": 5
    }
   },
   "14": {
    "total": 24,
    "excluidas": 1,
-   "cobertas": 18,
-   "outroGrupo": 4,
+   "cobertas": 19,
+   "outroGrupo": 3,
    "semFicha": 1,
    "aConfirmarInfomed": 1,
    "estados": {
     "validada": 3,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 15,
+    "rascunho": 16,
     "rascunho-componentes": 0
    }
   },
   "15": {
    "total": 79,
-   "excluidas": 10,
-   "cobertas": 66,
+   "excluidas": 9,
+   "cobertas": 67,
    "outroGrupo": 3,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -232,7 +232,7 @@
     "validada": 14,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 50,
+    "rascunho": 51,
     "rascunho-componentes": 2
    }
   },
@@ -253,8 +253,8 @@
   },
   "18": {
    "total": 21,
-   "excluidas": 2,
-   "cobertas": 19,
+   "excluidas": 1,
+   "cobertas": 20,
    "outroGrupo": 0,
    "semFicha": 0,
    "aConfirmarInfomed": 0,
@@ -262,7 +262,7 @@
     "validada": 8,
     "redigida": 0,
     "traducao-automatica": 0,
-    "rascunho": 11,
+    "rascunho": 12,
     "rascunho-componentes": 0
    }
   },
@@ -458,9 +458,13 @@
    "grupo": 1,
    "codigo": "1.1.2.2",
    "dci": "Cefeprozil",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "cefeprozil",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 1,
@@ -2471,9 +2475,13 @@
    "grupo": 2,
    "codigo": "2.9.1",
    "dci": "Prazepam",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "prazepam",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -2593,9 +2601,13 @@
    "grupo": 2,
    "codigo": "2.9.2",
    "dci": "Flufenazina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "flufenazina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3016,9 +3028,13 @@
    "grupo": 2,
    "codigo": "2.9.3",
    "dci": "Milnaciprano",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "milnaciprano",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3182,9 +3198,13 @@
    "grupo": 2,
    "codigo": "2.10",
    "dci": "Clorofeniramina + paracetamol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "clorofeniramina-paracetamol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3426,9 +3446,13 @@
    "grupo": 2,
    "codigo": "2.11",
    "dci": "Mesilato de di-hidroergotamina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "di-hidroergotamina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3643,9 +3667,13 @@
    "grupo": 2,
    "codigo": "2.13.1",
    "dci": "Hidrolisado cerebral de porco",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "hidrolisado-cerebral-de-porco",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 2,
@@ -3920,9 +3948,13 @@
    "grupo": 3,
    "codigo": "3.3",
    "dci": "Etilefrina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "etilefrina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4644,9 +4676,13 @@
    "grupo": 3,
    "codigo": "3.4.3",
    "dci": "Isradipina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "isradipina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4735,9 +4771,13 @@
    "grupo": 3,
    "codigo": "3.4.4.2.1",
    "dci": "Acebutolol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "acebutolol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4929,9 +4969,13 @@
    "grupo": 3,
    "codigo": "3.5.1",
    "dci": "Nicorandilo",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "nicorandilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4964,9 +5008,13 @@
    "grupo": 3,
    "codigo": "3.5.2",
    "dci": "Codergocrina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "codergocrina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -4999,9 +5047,13 @@
    "grupo": 3,
    "codigo": "3.5.2",
    "dci": "Naftidrofurilo",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "naftidrofurilo",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 3,
@@ -6049,9 +6101,13 @@
    "grupo": 4,
    "codigo": "4.4.1",
    "dci": "Aprotinina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "aprotinina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 4,
@@ -6109,9 +6165,13 @@
    "grupo": 5,
    "codigo": "5.1.1",
    "dci": "Brometo de ipratrópio + fenoterol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "ipratropio-fenoterol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6230,9 +6290,13 @@
    "grupo": 5,
    "codigo": "5.1.2",
    "dci": "Brometo de ipratrópio + fenoterol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "ipratropio-fenoterol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6374,9 +6438,13 @@
    "grupo": 5,
    "codigo": "5.2.1",
    "dci": "Butamirato",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "butamirato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 5,
@@ -6760,9 +6828,13 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Cloro-hexidina + clorobutanol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "cloro-hexidina-clorobutanol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6802,9 +6874,13 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Fluoreto de sódio + fluorofosfato de sódio",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "fluoreto-de-sodio-fluorofosfato",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -6886,9 +6962,13 @@
    "grupo": 6,
    "codigo": "6.1.1",
    "dci": "Salicilato de colina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "salicilato-de-colina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7036,9 +7116,13 @@
    "grupo": 6,
    "codigo": "6.2.1",
    "dci": "Fosfato de alumínio",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "fosfato-de-aluminio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -7091,9 +7175,13 @@
    "grupo": 6,
    "codigo": "6.2.2.2",
    "dci": "Cimetidina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "cimetidina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 6,
@@ -8166,9 +8254,13 @@
    "grupo": 7,
    "codigo": "7.1.2",
    "dci": "Nifuratel + nistatina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "nifuratel-nistatina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 7,
@@ -8542,9 +8634,13 @@
    "grupo": 7,
    "codigo": "7.4.3",
    "dci": "Ioimbina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "ioimbina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 7,
@@ -9295,9 +9391,13 @@
    "grupo": 8,
    "codigo": "8.5.1.1",
    "dci": "Medroxiprogesterona + valerato de estradiol",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "medroxiprogesterona-valerato-de-estradiol",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 8,
@@ -10681,9 +10781,13 @@
    "grupo": 10,
    "codigo": "10.1.1",
    "dci": "Mequitazina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "mequitazina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 10,
@@ -11225,9 +11329,13 @@
    "grupo": 11,
    "codigo": "11.3.2.1.2",
    "dci": "Aspartato de magnésio + aspartato de potássio",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "aspartato-de-magnesio-aspartato-de-potassio",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 11,
@@ -11454,9 +11562,13 @@
    "grupo": 13,
    "codigo": "13.1.1",
    "dci": "Cetrimida",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "cetrimida",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11819,9 +11931,13 @@
    "grupo": 13,
    "codigo": "13.1.5",
    "dci": "Crotamiton",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "crotamiton",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -11869,9 +11985,13 @@
    "grupo": 13,
    "codigo": "13.2.1",
    "dci": "Óleo de soja",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "oleo-de-soja",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -12001,9 +12121,13 @@
    "grupo": 13,
    "codigo": "13.3.1",
    "dci": "Triamcinolona + ácido",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "triamcinolona-acido-salicilico",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
@@ -13089,8 +13213,13 @@
    "grupo": 14,
    "codigo": "14.2",
    "dci": "Dexametasona + neomicina + polimixina b",
-   "situacao": "noutro-grupo",
-   "id": "dexametasona-neomicina-polimixina-b"
+   "situacao": "coberta",
+   "id": "dexametasona-neomicina-polimixina-b-g14",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 14,
@@ -13158,9 +13287,13 @@
    "grupo": 15,
    "codigo": "15.1.1",
    "dci": "Dexametasona + framicetina",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "dexametasona-framicetina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 15,
@@ -14809,9 +14942,13 @@
    "grupo": 18,
    "codigo": "18.2",
    "dci": "Lisado de colibacilos",
-   "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-18); excluída por decisão do RG de 17-12-2026",
-   "automatica": true
+   "situacao": "coberta",
+   "id": "lisado-de-colibacilos",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 18,

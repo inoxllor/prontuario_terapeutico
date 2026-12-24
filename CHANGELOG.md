@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Mais 33 fichas-rascunho de DCI não comercializadas em Portugal mas comercializadas em França (22, BDPM) ou na Chéquia (11, SÚKL), a partir do RCM desses países (pedido do RG, 24-12-2026; D37). Novo `scripts/rascunhos_ue.py`, que confirma a comercialização antes de criar a ficha; lista em `docs/cobertura/comercializadas-ue.json`; etiqueta `rascunho-ue`, lida pelo tradutor Gemini.
+
 - Fichas para DCI sem medicamento comercializado em Portugal mas comercializadas em Espanha (pedido do RG, 24-12-2026; D37): 15 fichas-rascunho a partir da FT da CIMA (oxerrutinas, uroquinase, ispagula tegumento + semente, ciproterona + valerato de estradiol, norgestrel + valerato de estradiol, ácido mefenâmico, sulfureto de selénio, óxido de zinco + amido, óxido de zinco + talco, óleo essencial de hortelã, eritromicina + acetato de zinco, centela cutânea e oral, dexametasona + neomicina + polimixina B oftálmica e buserrelina). Cada ficha diz que o medicamento não é comercializado em Portugal; texto clínico por traduzir (Gemini) e por validar.
 
 - Lista de DCI sem ficha, em todos os grupos (pedido do RG, 24-12-2026; v1 e v2): as DCI com ficha noutro grupo ou com outro nome passam a ter ligação para essa ficha; as que não têm medicamento comercializado em Portugal (`docs/cobertura/`, Infomed) passam para uma nota à parte, sem convite para preencher; em «ainda sem ficha» ficam só as que faltam. A lista acompanha a reconciliação semanal.

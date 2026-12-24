@@ -739,5 +739,29 @@
   "tags": "rascunho-ema, vacina, vacina-inativada",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/bexsero-epar-product-information_pt.pdf",
   "fonte": "RCM Bexsero e Trumenba (EMA, AIM centralizada, versão portuguesa: https://www.ema.europa.eu/pt/documents/product-information/bexsero-epar-product-information_pt.pdf; https://www.ema.europa.eu/pt/documents/product-information/trumenba-epar-product-information_pt.pdf), consultado em 19-12-2026. Vários medicamentos com esquemas diferentes: a ficha deve distinguir cada um. Rascunho: texto clínico por redigir. Não validado."
+},
+{
+  "id": "lisado-de-colibacilos",
+  "dci": "Lisado de colibacilos",
+  "grupo": 18,
+  "cod": "18.2",
+  "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Na Chéquia: Uro-Vaxom 6 mg cápsulas.",
+  "apres": "Só noutros países da UE (Chéquia: Uro-Vaxom 6 mg cápsulas).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.6 (amamentação).",
+  "tags": "rascunho-ue",
+  "vias": "PO",
+  "fonte": "RCM checo de Uro-Vaxom 6 mg cápsulas (SÚKL, código SÚKL 0560569, SPC185109.pdf), de 05-04-2022, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "notas": "Medicamento não comercializado em Portugal; comercializado na Chéquia (SÚKL, 24-12-2026). A ficha segue o RCM checo."
 }
 ]

@@ -1708,5 +1708,30 @@
   "notas": "Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, 24-12-2026). A ficha segue a ficha técnica espanhola.",
   "vias": "oftálmica",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/42610/FT_42610.html"
+},
+{
+  "id": "dexametasona-framicetina",
+  "dci": "Dexametasona + framicetina",
+  "grupo": 15,
+  "cod": "15.1.1",
+  "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Em França: Frakidex colírio.",
+  "apres": "Só noutros países da UE (França: Frakidex colírio).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6 (amamentação).",
+  "tags": "rascunho-ue",
+  "vias": "oftálmica",
+  "fonte": "RCM francês de Frakidex colírio (BDPM/ANSM, CIS 60814943), de 11-04-2022, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
+  "rcm": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60814943/extrait"
 }
 ]

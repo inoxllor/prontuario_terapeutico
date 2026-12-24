@@ -7125,5 +7125,38 @@
   ,"oxido-de-zinco-talco": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
   ,"oleo-essencial-de-hortela": {"codigos": ["A03AX15"], "nomes": ["Menta piperita, aceite esencial de"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"centela-g3": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
+  ,"prazepam": {"codigos": ["N05BA11"], "nomes": ["Prazepam"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"milnaciprano": {"codigos": ["N06AX17"], "nomes": ["Milnaciprano"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"di-hidroergotamina": {"codigos": ["N02CA01"], "nomes": ["Mesilato de di-hidroergotamina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"clorofeniramina-paracetamol": {"codigos": ["N02BE51"], "nomes": ["Clorofeniramina + paracetamol"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"etilefrina": {"codigos": ["C01CA01"], "nomes": ["Etilefrina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"isradipina": {"codigos": ["C08CA03"], "nomes": ["Isradipina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"acebutolol": {"codigos": ["C07AB04"], "nomes": ["Acebutolol"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"nicorandilo": {"codigos": ["C01DX16"], "nomes": ["Nicorandilo"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"naftidrofurilo": {"codigos": ["C04AX21"], "nomes": ["Naftidrofurilo"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"aprotinina": {"codigos": ["B02AB01"], "nomes": ["Aprotinina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"ipratropio-fenoterol": {"codigos": ["R03AL01"], "nomes": ["Brometo de ipratrópio + fenoterol"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"cloro-hexidina-clorobutanol": {"codigos": ["A01AB03"], "nomes": ["Cloro-hexidina + clorobutanol"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"fluoreto-de-sodio-fluorofosfato": {"codigos": ["A01AA"], "nomes": ["Fluoreto de sódio + fluorofosfato de sódio"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"fosfato-de-aluminio": {"codigos": ["A02AB03"], "nomes": ["Fosfato de alumínio"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"cimetidina": {"codigos": ["A02BA01"], "nomes": ["Cimetidina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"ioimbina": {"codigos": ["G04BE04"], "nomes": ["Ioimbina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"medroxiprogesterona-valerato-de-estradiol": {"codigos": ["G03FA12"], "nomes": ["Medroxiprogesterona + valerato de estradiol"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"mequitazina": {"codigos": ["R06AD07"], "nomes": ["Mequitazina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"cetrimida": {"codigos": ["D08AJ04"], "nomes": ["Cetrimida"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"crotamiton": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por procurar no índice da OMS."}
+  ,"dexametasona-neomicina-polimixina-b-g14": {"codigos": ["S02CA06"], "nomes": ["Dexametasona + neomicina + polimixina b"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"dexametasona-framicetina": {"codigos": ["S01CA01"], "nomes": ["Dexametasona + framicetina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"cefeprozil": {"codigos": ["J01DC10"], "nomes": ["Cefeprozil"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"flufenazina": {"codigos": ["N05AB02"], "nomes": ["Flufenazina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"hidrolisado-cerebral-de-porco": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por procurar no índice da OMS."}
+  ,"codergocrina": {"codigos": ["C04AE01"], "nomes": ["Codergocrina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"butamirato": {"codigos": ["R05DB13"], "nomes": ["Butamirato"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"salicilato-de-colina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por procurar no índice da OMS."}
+  ,"nifuratel-nistatina": {"codigos": ["G01AA51"], "nomes": ["Nifuratel + nistatina"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"aspartato-de-magnesio-aspartato-de-potassio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por procurar no índice da OMS."}
+  ,"oleo-de-soja": {"codigos": ["D02AC"], "nomes": ["Óleo de soja"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"triamcinolona-acido-salicilico": {"codigos": ["D07XB02"], "nomes": ["Triamcinolona + ácido"], "ema": [], "concordaEma": null, "nota": "Código da base nacional de origem; confirmar no índice ATC/DDD da OMS."}
+  ,"lisado-de-colibacilos": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por procurar no índice da OMS."}
  }
 }

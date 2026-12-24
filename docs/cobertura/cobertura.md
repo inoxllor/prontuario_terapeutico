@@ -2,9 +2,9 @@
 
 Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.
 
-- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 181; **relevantes: 1127**.
-- Com ficha no grupo: **1097 (97,3 %)**; com ficha só noutro grupo: 24; sem ficha: 6 (5 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1097; validadas: 412 (36,6 % das relevantes).
+- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 148; **relevantes: 1160**.
+- Com ficha no grupo: **1131 (97,5 %)**; com ficha só noutro grupo: 23; sem ficha: 6 (5 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1131; validadas: 412 (35,5 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -12,26 +12,26 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 | Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 124 | 15 | 104 | 95,4 % | 63 | 3 | 20 | 18 | 0 | 3 | 2 | 1 |
-| 2 | 199 | 19 | 179 | 99,4 % | 75 | 0 | 0 | 99 | 5 | 1 | 0 | 0 |
-| 3 | 141 | 15 | 126 | 100,0 % | 58 | 0 | 0 | 57 | 11 | 0 | 0 | 0 |
-| 4 | 62 | 7 | 55 | 100,0 % | 23 | 0 | 0 | 30 | 2 | 0 | 0 | 0 |
-| 5 | 51 | 10 | 40 | 97,6 % | 22 | 0 | 0 | 14 | 4 | 1 | 0 | 0 |
-| 6 | 127 | 31 | 93 | 96,9 % | 25 | 0 | 0 | 65 | 3 | 3 | 0 | 0 |
-| 7 | 50 | 7 | 42 | 97,7 % | 15 | 0 | 0 | 26 | 1 | 1 | 0 | 0 |
-| 8 | 95 | 4 | 91 | 100,0 % | 31 | 0 | 0 | 57 | 3 | 0 | 0 | 0 |
+| 1 | 124 | 14 | 105 | 95,5 % | 63 | 3 | 20 | 19 | 0 | 3 | 2 | 1 |
+| 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 0 | 105 | 5 | 1 | 0 | 0 |
+| 3 | 141 | 9 | 132 | 100,0 % | 58 | 0 | 0 | 63 | 11 | 0 | 0 | 0 |
+| 4 | 62 | 6 | 56 | 100,0 % | 23 | 0 | 0 | 31 | 2 | 0 | 0 | 0 |
+| 5 | 51 | 7 | 43 | 97,7 % | 22 | 0 | 0 | 17 | 4 | 1 | 0 | 0 |
+| 6 | 127 | 26 | 98 | 97,0 % | 25 | 0 | 0 | 70 | 3 | 3 | 0 | 0 |
+| 7 | 50 | 5 | 44 | 97,8 % | 15 | 0 | 0 | 28 | 1 | 1 | 0 | 0 |
+| 8 | 95 | 3 | 92 | 100,0 % | 31 | 0 | 0 | 58 | 3 | 0 | 0 | 0 |
 | 9 | 80 | 14 | 65 | 98,5 % | 28 | 0 | 0 | 35 | 2 | 1 | 0 | 0 |
-| 10 | 25 | 2 | 22 | 95,7 % | 10 | 0 | 0 | 12 | 0 | 1 | 0 | 0 |
-| 11 | 40 | 11 | 28 | 96,6 % | 3 | 0 | 0 | 24 | 1 | 1 | 0 | 0 |
+| 10 | 25 | 1 | 23 | 95,8 % | 10 | 0 | 0 | 13 | 0 | 1 | 0 | 0 |
+| 11 | 40 | 10 | 29 | 96,7 % | 3 | 0 | 0 | 25 | 1 | 1 | 0 | 0 |
 | 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 0 | 4 | 1 | 1 | 0 | 0 |
-| 13 | 125 | 29 | 91 | 94,8 % | 16 | 0 | 0 | 70 | 5 | 2 | 3 | 3 |
-| 14 | 24 | 1 | 18 | 78,3 % | 3 | 0 | 0 | 15 | 0 | 4 | 1 | 1 |
-| 15 | 79 | 10 | 66 | 95,7 % | 14 | 0 | 0 | 50 | 2 | 3 | 0 | 0 |
+| 13 | 125 | 25 | 95 | 95,0 % | 16 | 0 | 0 | 74 | 5 | 2 | 3 | 3 |
+| 14 | 24 | 1 | 19 | 82,6 % | 3 | 0 | 0 | 16 | 0 | 3 | 1 | 1 |
+| 15 | 79 | 9 | 67 | 95,7 % | 14 | 0 | 0 | 51 | 2 | 3 | 0 | 0 |
 | 16 | 52 | 4 | 46 | 95,8 % | 12 | 0 | 0 | 34 | 0 | 2 | 0 | 0 |
-| 18 | 21 | 2 | 19 | 100,0 % | 8 | 0 | 0 | 11 | 0 | 0 | 0 | 0 |
+| 18 | 21 | 1 | 20 | 100,0 % | 8 | 0 | 0 | 12 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 181 | 1097 | 97,3 % | | | | | | 24 | 6 | 5 |
+| **Total** | 1308 | 148 | 1131 | 97,5 % | | | | | | 23 | 6 | 5 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
@@ -40,11 +40,11 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 | Marcas por confirmar | 179 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
 | Apresentações por confirmar | 168 | sincronização semanal com o Infomed |
 | Marcas/apresentações do Infomed por rever | 515 | RG (relatório `docs/infomed/sincronizacao.md`) |
-| Texto clínico em falta | 715 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
+| Texto clínico em falta | 749 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
 | Tradução automática por rever | 20 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 2 | Claude/RG |
-| Sem validação clínica | 685 | RG |
+| Sem validação clínica | 719 | RG |
 
 ## DCI sem ficha, por motivo
 
@@ -74,12 +74,11 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-## Excluídas da contagem (181)
+## Excluídas da contagem (148)
 
-<details><summary>Grupo 1 — 15 excluídas</summary>
+<details><summary>Grupo 1 — 14 excluídas</summary>
 
 - 1.1.2.1 Cefatrizina — sem medicamento comercializado em Portugal (Infomed)
-- 1.1.2.2 Cefeprozil — sem medicamento comercializado em Portugal (Infomed)
 - 1.1.2.2 Cefonicida — sem medicamento comercializado em Portugal (Infomed)
 - 1.1.2.3 Cefetamet — sem medicamento comercializado em Portugal (Infomed)
 - 1.1.2.3 Cefodizima sódica — sem medicamento comercializado em Portugal (Infomed)
@@ -96,40 +95,28 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 2 — 19 excluídas</summary>
+<details><summary>Grupo 2 — 13 excluídas</summary>
 
 - 2.4 Brometo de distigmina — sem medicamento comercializado em Portugal (Infomed)
 - 2.5.2 Mesilato de di-hidroergocriptina — sem medicamento comercializado em Portugal (Infomed)
 - 2.7 Tropissetrom — sem medicamento comercializado em Portugal (Infomed)
 - 2.9.1 Halazepam — sem medicamento comercializado em Portugal (Infomed)
-- 2.9.1 Prazepam — sem medicamento comercializado em Portugal (Infomed)
-- 2.9.2 Flufenazina — sem medicamento comercializado em Portugal (Infomed)
 - 2.9.3 Amitriptilina + perfenazina — sem medicamento comercializado em Portugal (Infomed)
-- 2.9.3 Milnaciprano — sem medicamento comercializado em Portugal (Infomed)
-- 2.10 Clorofeniramina + paracetamol — sem medicamento comercializado em Portugal (Infomed)
 - 2.10 Flupirtina — sem medicamento comercializado em Portugal (Infomed)
 - 2.10 Paracetamol + mepiramina + cafeína — sem medicamento comercializado em Portugal (Infomed)
-- 2.11 Mesilato de di-hidroergotamina — sem medicamento comercializado em Portugal (Infomed)
 - 2.11 Paracetamol + codeína + buclizina — sem medicamento comercializado em Portugal (Infomed)
 - 2.13.1 Aceglumato de deanol + heptaminol — sem medicamento comercializado em Portugal (Infomed)
 - 2.13.1 Deanol + ácido ascórbico + para-aminobenzoato de magnésio — sem medicamento comercializado em Portugal (Infomed)
 - 2.13.1 Deanol + glicerofosfato de magnésio + hesperidina — sem medicamento comercializado em Portugal (Infomed)
 - 2.13.1 Deanol + gluco-heptonato de cálcio + lisina — sem medicamento comercializado em Portugal (Infomed)
-- 2.13.1 Hidrolisado cerebral de porco — sem medicamento comercializado em Portugal (Infomed)
 - 2.13.1 Piritinol — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
 
-<details><summary>Grupo 3 — 15 excluídas</summary>
+<details><summary>Grupo 3 — 9 excluídas</summary>
 
-- 3.3 Etilefrina — sem medicamento comercializado em Portugal (Infomed)
-- 3.4.3 Isradipina — sem medicamento comercializado em Portugal (Infomed)
 - 3.4.3 Nilvadipina — sem medicamento comercializado em Portugal (Infomed)
-- 3.4.4.2.1 Acebutolol — sem medicamento comercializado em Portugal (Infomed)
 - 3.4.4.2.2 Tertatolol — sem medicamento comercializado em Portugal (Infomed)
-- 3.5.1 Nicorandilo — sem medicamento comercializado em Portugal (Infomed)
-- 3.5.2 Codergocrina — sem medicamento comercializado em Portugal (Infomed)
-- 3.5.2 Naftidrofurilo — sem medicamento comercializado em Portugal (Infomed)
 - 3.6 Cromocarbo dietilamina — sem medicamento comercializado em Portugal (Infomed)
 - 3.6 Troxerrutina + “heparinóide” — sem medicamento comercializado em Portugal (Infomed)
 - 3.7 Ciprofibrato — sem medicamento comercializado em Portugal (Infomed)
@@ -140,26 +127,22 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 4 — 7 excluídas</summary>
+<details><summary>Grupo 4 — 6 excluídas</summary>
 
 - 4.1.2 Cianocobalamina + sais minerais — sem medicamento comercializado em Portugal (Infomed)
 - 4.2 Molgramostim — sem medicamento comercializado em Portugal (Infomed)
 - 4.3.1.1 Parnaparina sódica — sem medicamento comercializado em Portugal (Infomed)
 - 4.3.1.1 Reviparina sódica — sem medicamento comercializado em Portugal (Infomed)
 - 4.3.2 Estreptoquinase — sem medicamento comercializado em Portugal (Infomed)
-- 4.4.1 Aprotinina — sem medicamento comercializado em Portugal (Infomed)
 - 4.4.2 Hemocoagulase — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
 
-<details><summary>Grupo 5 — 10 excluídas</summary>
+<details><summary>Grupo 5 — 7 excluídas</summary>
 
-- 5.1.1 Brometo de ipratrópio + fenoterol — sem medicamento comercializado em Portugal (Infomed)
 - 5.1.1 Procaterol — sem medicamento comercializado em Portugal (Infomed)
-- 5.1.2 Brometo de ipratrópio + fenoterol — sem medicamento comercializado em Portugal (Infomed)
 - 5.1.3.2 Zafirlucaste — sem medicamento comercializado em Portugal (Infomed)
 - 5.1.4 Diprofilina — sem medicamento comercializado em Portugal (Infomed)
-- 5.2.1 Butamirato — sem medicamento comercializado em Portugal (Infomed)
 - 5.2.1 Codeína + feniltoloxamina — sem medicamento comercializado em Portugal (Infomed)
 - 5.2.1 Dextrometorfano + efedrina — sem medicamento comercializado em Portugal (Infomed)
 - 5.2.2 Fenspirida — sem medicamento comercializado em Portugal (Infomed)
@@ -167,7 +150,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 6 — 31 excluídas</summary>
+<details><summary>Grupo 6 — 26 excluídas</summary>
 
 - 6.1.1 Benzocaína + cloreto de cetilpiridínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Benzocaína + cloreto de dequalínio — sem medicamento comercializado em Portugal (Infomed)
@@ -175,15 +158,10 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 - 6.1.1 Cloreto de dequalínio + benzocaína + tripsina — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Cloreto de dequalínio + cinchocaína — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Cloreto de zinco + mentol + salicilato de metilo — sem medicamento comercializado em Portugal (Infomed)
-- 6.1.1 Cloro-hexidina + clorobutanol — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Dectaflúor + fluoreto de sódio + olaflúor — sem medicamento comercializado em Portugal (Infomed)
-- 6.1.1 Fluoreto de sódio + fluorofosfato de sódio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Fusafungina — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Iodeto de tibezónio — sem medicamento comercializado em Portugal (Infomed)
-- 6.1.1 Salicilato de colina — sem medicamento comercializado em Portugal (Infomed)
-- 6.2.1 Fosfato de alumínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.2.1 Hidróxido de alumínio + hidróxido de magnésio + dimeticone — sem medicamento comercializado em Portugal (Infomed)
-- 6.2.2.2 Cimetidina — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.1 Cisaprida — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Bisacodilo + sene — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Cascara + sene e outras — sem medicamento comercializado em Portugal (Infomed)
@@ -203,23 +181,20 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 7 — 7 excluídas</summary>
+<details><summary>Grupo 7 — 5 excluídas</summary>
 
-- 7.1.2 Nifuratel + nistatina — sem medicamento comercializado em Portugal (Infomed)
 - 7.1.3 Cloroquinaldol + promestrieno — sem medicamento comercializado em Portugal (Infomed)
 - 7.1.3 Policresuleno — sem medicamento comercializado em Portugal (Infomed)
 - 7.2.3 Isoxsuprina — sem medicamento comercializado em Portugal (Infomed)
 - 7.4.2.1 Mepartricina — sem medicamento comercializado em Portugal (Infomed)
 - 7.4.2.1 Pygeum africanum + sabal serulata — sem medicamento comercializado em Portugal (Infomed)
-- 7.4.3 Ioimbina — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
 
-<details><summary>Grupo 8 — 4 excluídas</summary>
+<details><summary>Grupo 8 — 3 excluídas</summary>
 
 - 8.1.1 Prolactina — sem medicamento comercializado em Portugal (Infomed)
 - 8.5.1.1 Estradiol + gestodeno — sem medicamento comercializado em Portugal (Infomed)
-- 8.5.1.1 Medroxiprogesterona + valerato de estradiol — sem medicamento comercializado em Portugal (Infomed)
 - 8.5.1.3 Promegestona — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
@@ -243,14 +218,13 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 10 — 2 excluídas</summary>
+<details><summary>Grupo 10 — 1 excluídas</summary>
 
-- 10.1.1 Mequitazina — sem medicamento comercializado em Portugal (Infomed)
 - 10.1.1 Oxatomida — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
 
-<details><summary>Grupo 11 — 11 excluídas</summary>
+<details><summary>Grupo 11 — 10 excluídas</summary>
 
 - 11.3.1.2 Cocarboxilase — sem medicamento comercializado em Portugal (Infomed)
 - 11.3.1.2 Fitina + glutamina + tiamina — sem medicamento comercializado em Portugal (Infomed)
@@ -261,31 +235,26 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 - 11.3.2.1.1 Fosfato tricálcico + colecalciferol — sem medicamento comercializado em Portugal (Infomed)
 - 11.3.2.1.1 Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol — sem medicamento comercializado em Portugal (Infomed)
 - 11.3.2.1.1 Hidrogenofosfato de cálcio + colecalciferol — sem medicamento comercializado em Portugal (Infomed)
-- 11.3.2.1.2 Aspartato de magnésio + aspartato de potássio — sem medicamento comercializado em Portugal (Infomed)
 - 11.3.3 Multivitaminas + sais minerais — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
 
-<details><summary>Grupo 13 — 29 excluídas</summary>
+<details><summary>Grupo 13 — 25 excluídas</summary>
 
-- 13.1.1 Cetrimida — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.1 Cloreto de benzalcónio — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.2 Clioquinol + ácido salicílico — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.2 Retapamulina — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.3 Omoconazol — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.3 Tolnaftato — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.4 Tromantadina — sem medicamento comercializado em Portugal (Infomed)
-- 13.1.5 Crotamiton — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.5 Fenotrina — sem medicamento comercializado em Portugal (Infomed)
 - 13.2.1 Ácido láctico + lecitina de soja — sem medicamento comercializado em Portugal (Infomed)
 - 13.2.1 Ácido salicílico + salicilato — Nome truncado; no Infomed só Ácido salicílico + Salicilato de metilo + Capsaícina + Mentol (Bálsamo Analgésico Sanitas, 9.1.10, já com ficha), que não é queratolítico. Excluída por decisão do RG de 18-12-2026.
 - 13.2.1 Ictiol + óleo de soja — sem medicamento comercializado em Portugal (Infomed)
-- 13.2.1 Óleo de soja — sem medicamento comercializado em Portugal (Infomed)
 - 13.2.1 Óxido de zinco + ácido bórico — sem medicamento comercializado em Portugal (Infomed)
 - 13.2.1 Ureia + ácido láctico — sem medicamento comercializado em Portugal (Infomed)
 - 13.2.3 Ácido bórico + ácido salicílico + óxido de zinco e outras — sem medicamento comercializado em Portugal (Infomed)
 - 13.3.1 Ditranol — sem medicamento comercializado em Portugal (Infomed)
-- 13.3.1 Triamcinolona + ácido — sem medicamento comercializado em Portugal (Infomed)
 - 13.4.2.1 Eritromicina + isotretinoína — sem medicamento comercializado em Portugal (Infomed)
 - 13.5 Probutato de hidrocortisona — sem medicamento comercializado em Portugal (Infomed)
 - 13.6 Betametasona + clioquinol — sem medicamento comercializado em Portugal (Infomed)
@@ -306,9 +275,8 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 15 — 10 excluídas</summary>
+<details><summary>Grupo 15 — 9 excluídas</summary>
 
-- 15.1.1 Dexametasona + framicetina — sem medicamento comercializado em Portugal (Infomed)
 - 15.1.1 Fluorometolona + neomicina — sem medicamento comercializado em Portugal (Infomed)
 - 15.1.1 Neomicina + polimixina b — No Infomed só com fluocinolona em gotas auriculares (Oto-Synalar N, 14.2); sem forma oftálmica. Excluída por decisão do RG de 18-12-2026.
 - 15.1.1 Prednisolona + neomicina + polimixina b — sem medicamento comercializado em Portugal (Infomed)
@@ -330,14 +298,13 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 18 — 2 excluídas</summary>
+<details><summary>Grupo 18 — 1 excluídas</summary>
 
 - 18.1 Vacina viva contra o sarampo — sem medicamento comercializado em Portugal (Infomed)
-- 18.2 Lisado de colibacilos — sem medicamento comercializado em Portugal (Infomed)
 
 </details>
 
-## Com ficha só noutro grupo (24)
+## Com ficha só noutro grupo (23)
 
 Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de um fármaco sistémico): não conta como coberta.
 
@@ -361,7 +328,6 @@ Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de 
 - 14.1.4 Ácido cromoglícico → `acido-cromoglicico-g15`
 - 14.1.4 Cetotifeno → `cetotifeno`
 - 14.2 Dexametasona + neomicina → `dexametasona-neomicina`
-- 14.2 Dexametasona + neomicina + polimixina b → `dexametasona-neomicina-polimixina-b`
 - 15.2.2 Indometacina → `indometacina`
 - 15.4.5 Acetazolamida → `acetazolamida`
 - 15.6.1 Acetilcisteína → `acetilcisteina`
