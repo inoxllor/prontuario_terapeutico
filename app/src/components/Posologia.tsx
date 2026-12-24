@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escalaoAplicavel, escaloes } from "../domain/renal";
@@ -12,7 +12,12 @@ import { CalculadoraRenal, f0, type FuncaoRenal } from "./CalculadoraRenal";
 
 /** Texto da ficha com doses, intervalos e durações a negrito (opção A, 20-12-2026). O texto não muda. */
 export function Doses({ t }: { t: string }) {
-  return <>{marcarDoses(t).map((s, i) => (s.dose ? <b key={i} className="font-semibold text-ink">{s.t}</b> : s.t))}</>;
+  return <>{marcarDoses(t).map((s, i) => (s.dose ? <b key={i} className={`font-semibold text-ink ${s.t.length <= 16 ? "whitespace-nowrap" : ""}`}>{s.t}</b> : s.t))}</>;
+}
+
+/** Rótulo com quebra de linha permitida depois de «/» («amigdalite/faringite»), para não partir palavras ao meio no telemóvel. */
+function Rotulo({ t }: { t: string }) {
+  return <>{t.split("/").map((p, i) => <Fragment key={i}>{i > 0 && <>/<wbr /></>}{p}</Fragment>)}</>;
 }
 
 /** Nota editorial «[… a confirmar]» em destaque, para não se confundir com a dose. */
@@ -62,8 +67,8 @@ function Vias({ ficha }: { ficha: FichaV1 }) {
 
 function Linha({ l }: { l: LinhaPosologia }) {
   return l.rotulo
-    ? <tr><th scope="row" className={`${td} font-normal text-left text-mut w-2/5`}>{l.rotulo}</th><td className={td}><Frases t={l.texto} /></td></tr>
-    : <tr><td colSpan={2} className={td}><Frases t={l.texto} /></td></tr>;
+    ? <tr><th scope="row" className={`${td} font-normal text-left text-mut w-2/5`}><Rotulo t={l.rotulo} /></th><td className={td}><Frases t={l.texto} minusculas /></td></tr>
+    : <tr><td colSpan={2} className={td}><Frases t={l.texto} minusculas /></td></tr>;
 }
 
 function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalho?: [string, string] }) {
@@ -219,7 +224,7 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
         <p className="text-sm text-mut mb-3 flex flex-wrap items-center gap-1.5">
           <span>Via:</span>{vias.vias.length ? vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>) : <span className="italic">{NAO_DISPONIVEL}</span>}
           {vias.deduzidas && <span>(vias não validadas)</span>}
-          <span>· texto da ficha, sem alterações; confirmar sempre no RCM em vigor.</span>
+          <span className="basis-full">Texto da ficha, sem alterações; confirmar sempre no RCM em vigor.</span>
         </p>
         <h4 className="sr-only">Adultos</h4>
         {adultos.length

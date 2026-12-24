@@ -124,11 +124,15 @@ function limites(t: string): Limites {
   return primeiroLimite(t);
 }
 
+/** Ponto de abreviatura, protegido antes de dividir (sem lookbehind: o Safari anterior ao 16.4 não o lê). */
+const ABREVIATURA = /((?:^|[\s(])(?:máx|mín|aprox))\.(?=\s)/gi;
+
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */
 export function escaloes(ir: string | undefined): Escalao[] {
   const txt = String(ir ?? "");
   const tudoTfg = /\b(TFGe?|eGFR)\b/i.test(txt);
-  return txt.split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map((s) => s.trim()).filter(Boolean).map((t) => {
+  // «máx. 500 mg/dia» não é fim de frase: sem esta exceção a dose ficava separada do seu rótulo.
+  return txt.replace(ABREVIATURA, "$1\u0000").split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map((s) => s.replaceAll("\u0000", ".").trim()).filter(Boolean).map((t) => {
     const [min, max] = limites(t);
     return { texto: t, min, max, usaTfg: /\b(TFGe?|eGFR)\b/i.test(t) || tudoTfg };
   });

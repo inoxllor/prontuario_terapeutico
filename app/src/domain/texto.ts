@@ -9,3 +9,6 @@ export const slug = (s: string): string =>
 /** Lista de classes (tags) normalizadas de uma ficha. */
 export const tagsOf = (d: { tags?: string }): string[] =>
   String(d.tags ?? "").split(",").map((t) => norm(t).trim()).filter(Boolean);
+
+/** «1 fármaco», «12 fármacos». */
+export const contarFarmacos = (n: number): string => `${n} ${n === 1 ? "fármaco" : "fármacos"}`;

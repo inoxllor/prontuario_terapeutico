@@ -12,6 +12,7 @@ function usePC(): boolean {
 }
 import { validadaEm } from "../domain/esquema";
 import { viasDe } from "../domain/vias";
+import { contarFarmacos } from "../domain/texto";
 import type { Classificacao, FichaApp } from "../types/medicamento";
 
 interface Props {
@@ -45,13 +46,19 @@ export function PainelLista({ atual, todas, resultados, consulta, via, classific
   if (via) lista = lista.filter((d) => (viasDe(d).vias as string[]).includes(via));
   const ativo = useRef<HTMLAnchorElement>(null);
   const pc = usePC();
-  useEffect(() => { ativo.current?.scrollIntoView({ block: "nearest" }); }, [atual.id, pc]);
+  // Desloca só a lista: scrollIntoView também descia a página e escondia o cabeçalho ao abrir uma ficha.
+  useEffect(() => {
+    const a = ativo.current; const ul = a?.closest("ul");
+    if (!a || !ul) return;
+    const item = a.getBoundingClientRect(); const caixa = ul.getBoundingClientRect();
+    if (item.top < caixa.top || item.bottom > caixa.bottom) ul.scrollTop += item.top - caixa.top - (caixa.height - item.height) / 2;
+  }, [atual.id, pc]);
   if (!pc) return null;
   return (
     <aside aria-label="Lista de fármacos" className="hidden lg:flex flex-col sticky top-4 self-start max-h-[calc(100vh-2rem)] pt-card overflow-hidden" data-testid="painel-lista">
       <div className="px-4 py-3 border-b border-line">
         <p className="text-xs font-bold uppercase tracking-wide text-mut">{titulo}</p>
-        <p className="text-sm text-mut">{lista.length} fármaco(s){via ? ` · via ${via}` : ""} · <a href={q ? "#/grupo" : `#/grupo/${atual.grupo}`} className="text-acc underline">lista completa</a></p>
+        <p className="text-sm text-mut">{contarFarmacos(lista.length)}{via ? ` · via ${via}` : ""} · <a href={q ? "#/grupo" : `#/grupo/${atual.grupo}`} className="text-acc underline">lista completa</a></p>
       </div>
       <ul className="overflow-y-auto divide-y divide-line">
         {lista.slice(0, MAXIMO).map((d) => {

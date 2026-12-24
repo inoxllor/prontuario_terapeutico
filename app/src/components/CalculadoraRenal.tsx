@@ -18,7 +18,7 @@ export function paraDados(v: ValoresV1): DadosRenais {
   };
 }
 
-const campo = "w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
+const campo = "mt-1 w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
 
 export type ValoresRenais = ValoresV1;
 

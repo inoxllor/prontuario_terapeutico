@@ -1,17 +1,18 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Icone, type NomeIcone } from "./Icone";
 import type { Rota } from "../hooks/useRota";
 
-interface Seccao { href: string; nome: string; icone: string; ativa: (p: Rota["pagina"]) => boolean; principal: boolean }
+interface Seccao { href: string; nome: string; icone: NomeIcone; ativa: (p: Rota["pagina"]) => boolean; principal: boolean }
 
 const SECCOES: Seccao[] = [
-  { href: "#/", nome: "Consultar", icone: "⌕", ativa: (p) => p === "consultar" || p === "ficha", principal: true },
-  { href: "#/indices/grupo", nome: "Índices", icone: "☰", ativa: (p) => p === "indices", principal: false },
-  { href: "#/interacoes", nome: "Interações", icone: "⇄", ativa: (p) => p === "interacoes", principal: true },
-  { href: "#/comparar", nome: "Comparar", icone: "▥", ativa: (p) => p === "comparar", principal: false },
-  { href: "#/calculadoras", nome: "Calculadoras", icone: "∑", ativa: (p) => p === "calculadoras", principal: true },
-  { href: "#/favoritos", nome: "Favoritos", icone: "★", ativa: (p) => p === "favoritos", principal: true },
-  { href: "#/novo", nome: "Adicionar", icone: "+", ativa: (p) => p === "novo" || p === "editar", principal: false },
-  { href: "#/dados", nome: "Dados", icone: "⇩", ativa: (p) => p === "dados", principal: false },
+  { href: "#/", nome: "Consultar", icone: "pesquisa", ativa: (p) => p === "consultar" || p === "ficha", principal: true },
+  { href: "#/indices/grupo", nome: "Índices", icone: "lista", ativa: (p) => p === "indices", principal: false },
+  { href: "#/interacoes", nome: "Interações", icone: "trocas", ativa: (p) => p === "interacoes", principal: true },
+  { href: "#/comparar", nome: "Comparar", icone: "colunas", ativa: (p) => p === "comparar", principal: false },
+  { href: "#/calculadoras", nome: "Calculadoras", icone: "calculadora", ativa: (p) => p === "calculadoras", principal: true },
+  { href: "#/favoritos", nome: "Favoritos", icone: "estrela", ativa: (p) => p === "favoritos", principal: true },
+  { href: "#/novo", nome: "Adicionar", icone: "mais", ativa: (p) => p === "novo" || p === "editar", principal: false },
+  { href: "#/dados", nome: "Dados", icone: "descarregar", ativa: (p) => p === "dados", principal: false },
 ];
 
 const rotulo = (s: Seccao, interacoes: number) => (s.href === "#/interacoes" && interacoes ? `${s.nome} (${interacoes})` : s.nome);
@@ -50,11 +51,11 @@ export function NavegacaoInferior({ pagina, interacoes, tema }: { pagina: Rota["
       <div className="flex">
         {SECCOES.filter((s) => s.principal).map((s) => (
           <a key={s.href} href={s.href} className={item(s.ativa(pagina))} aria-current={s.ativa(pagina) ? "page" : undefined}>
-            <span aria-hidden="true" className="text-lg leading-none">{s.icone}</span>{rotulo(s, interacoes)}
+            <Icone nome={s.icone} />{rotulo(s, interacoes)}
           </a>
         ))}
         <button ref={botao} type="button" className={item(maisAtivo || aberto)} aria-expanded={aberto} aria-controls="menu-mais" onClick={() => setAberto((a) => !a)}>
-          <span aria-hidden="true" className="text-lg leading-none">⋯</span>Mais
+          <Icone nome="reticencias" />Mais
         </button>
       </div>
       {/* Depois do botão no DOM: Tab a partir de «Mais» entra no menu (fica visualmente por cima da barra). */}
@@ -63,7 +64,7 @@ export function NavegacaoInferior({ pagina, interacoes, tema }: { pagina: Rota["
           {outras.map((s) => (
             <li key={s.href}>
               <a href={s.href} className={`min-h-12 flex items-center gap-3 px-4 no-underline ${s.ativa(pagina) ? "text-acc font-semibold" : "text-ink"}`} aria-current={s.ativa(pagina) ? "page" : undefined}>
-                <span aria-hidden="true" className="w-5 text-center">{s.icone}</span>{s.nome}
+                <Icone nome={s.icone} />{s.nome}
               </a>
             </li>
           ))}

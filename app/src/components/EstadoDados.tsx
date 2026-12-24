@@ -22,7 +22,7 @@ export function EstadoDados({ carga, editadas = 0 }: { carga: Omit<ResultadoCarg
     <div role="status" data-estado={estado} className={`text-sm px-4 py-2 ${aviso ? "bg-aviso text-aviso-ink font-medium" : "text-mut"}`}>
       {aviso && <span aria-hidden="true">⚠ </span>}
       {msg}{" "}
-      <span className="text-mut hidden sm:inline">· {meta}</span>
+      <span className="text-mut hidden sm:inline">{meta}</span>
     </div>
   );
 }

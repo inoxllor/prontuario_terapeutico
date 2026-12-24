@@ -20,6 +20,10 @@ describe("posologia em tabela", () => {
     expect(dividirRotulo("Tomar às 08:00 e 20:00.").rotulo).toBeNull();
     expect(dividirRotulo("40–90 mg/kg/dia (otite média aguda: 80–90 mg/kg/dia).").rotulo).toBeNull();
   });
+  it("«máx.» não separa a dose do seu rótulo nos escalões renais", () => {
+    const e = escaloes("<10: máximo 500 mg/dia. Diálise peritoneal: máx. 500 mg/dia.").map((x) => dividirRotulo(x.texto));
+    expect(e).toEqual([{ rotulo: "<10", texto: "máximo 500 mg/dia" }, { rotulo: "Diálise peritoneal", texto: "máx. 500 mg/dia." }]);
+  });
   it("divide os escalões renais em limite e ajuste", () => {
     const e = escaloes("ClCr 10–30: máximo 500 mg 12/12 h; <10: máximo 500 mg 24/24 h.").map((x) => dividirRotulo(x.texto));
     expect(e).toEqual([{ rotulo: "ClCr 10–30", texto: "máximo 500 mg 12/12 h" }, { rotulo: "<10", texto: "máximo 500 mg 24/24 h." }]);

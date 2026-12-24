@@ -7,7 +7,7 @@ import { CalculadoraRenal, useFuncaoRenal } from "./CalculadoraRenal";
 
 /** Fase 4: calculadoras clínicas. Os valores ficam só na memória da página (não se guardam dados do doente). */
 
-const campo = "w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
+const campo = "mt-1 w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
 const num = (s: string) => { const n = parseFloat(s.replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const fmt = (x: number, casas = 1) => x.toLocaleString("pt-PT", { maximumFractionDigits: casas, minimumFractionDigits: casas });
 
@@ -157,12 +157,12 @@ export function Calculadoras({ ativa }: { ativa: string }) {
   useEffect(() => { if (ativa) document.getElementById(`calc-${ativa}`)?.scrollIntoView(); }, [ativa]);
   return (
     <div>
-      <h2 className="text-2xl font-semibold">Calculadoras</h2>
-      <p role="note" className="mt-3 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="aviso-calculadoras">
+      <div className="pt-page-heading"><div><p className="pt-eyebrow">Apoio à decisão</p><h2 className="text-2xl font-semibold">Calculadoras</h2></div></div>
+      <p role="note" className="rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="aviso-calculadoras">
         Fórmulas verificadas com as tabelas publicadas; textos de interpretação revistos pelo RG em 11-12-2026. Não substituem o juízo clínico. Os valores das escalas não ficam guardados.
       </p>
       <nav aria-label="Calculadoras" className="mt-4 flex flex-wrap gap-2">
-        {LISTA.map((c) => <a key={c.id} href={`#/calculadoras/${c.id}`} className="min-h-11 flex items-center rounded-lg border border-line px-3 text-sm no-underline">{c.nome}</a>)}
+        {LISTA.map((c) => <a key={c.id} href={`#/calculadoras/${c.id}`} className="min-h-11 flex items-center rounded-lg border border-line px-3 text-sm no-underline text-ink hover:bg-soft">{c.nome}</a>)}
       </nav>
       <div className="mt-6 grid gap-6">
         <div id="calc-renal" className="scroll-mt-4" data-testid="calc-renal-pagina"><CalculadoraRenal estado={renal} /></div>
