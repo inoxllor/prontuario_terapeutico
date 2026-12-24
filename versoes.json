@@ -43,6 +43,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "47729e55db9d1d21"
   },
+  "acebutolol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "c6fe11815169e279"
+  },
   "aceclofenac": {
    "versao": 1,
    "em": "2026-12-17",
@@ -715,6 +721,12 @@
    "autor": "RG",
    "hash": "e977b061dd179b2d"
   },
+  "aprotinina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "3fe76f8586bb8e08"
+  },
   "aripiprazol": {
    "versao": 1,
    "em": "2026-12-17",
@@ -744,6 +756,12 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "099e13ea0eff0d28"
+  },
+  "aspartato-de-magnesio-aspartato-de-potassio": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f3a20730d135ed83"
   },
   "atazanavir": {
    "versao": 4,
@@ -1249,6 +1267,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "8404bea7c5bf3094"
   },
+  "butamirato": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "23e6a4c0c16a2c71"
+  },
   "butilescopolamina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1519,6 +1543,12 @@
    "autor": "registo inicial do projeto",
    "hash": "57821ce942a6153c"
   },
+  "cefeprozil": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "5b0217984df47018"
+  },
   "cefixima": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1639,6 +1669,12 @@
    "autor": "registo inicial do projeto",
    "hash": "762415390f5c6c1d"
   },
+  "cetrimida": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "1965a73010427851"
+  },
   "cetrorrelix": {
    "versao": 1,
    "em": "2026-12-17",
@@ -1710,6 +1746,12 @@
    "em": "2026-12-18",
    "autor": "bot reconciliacao-integral",
    "hash": "d5892c14eb636167"
+  },
+  "cimetidina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "1a33310097f53cad"
   },
   "cimicifuga": {
    "versao": 3,
@@ -1963,6 +2005,12 @@
    "autor": "Claude (ligação ao RCM)",
    "hash": "3788ded3b1b1e308"
   },
+  "cloro-hexidina-clorobutanol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "81edbb96a2aa03eb"
+  },
   "clorobutanol-para": {
    "versao": 2,
    "em": "2026-12-20",
@@ -1980,6 +2028,12 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "799e23a9f616659e"
+  },
+  "clorofeniramina-paracetamol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "25af354293dd722e"
   },
   "clorofenoxamina-g13": {
    "versao": 3,
@@ -2059,6 +2113,12 @@
    "autor": "registo inicial do projeto",
    "hash": "6647699976b152ca"
   },
+  "codergocrina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "399961c07e0b7c99"
+  },
   "colagenase": {
    "versao": 3,
    "em": "2026-12-20",
@@ -2118,6 +2178,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "8176d09a40e9a608"
+  },
+  "crotamiton": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "8ce8eec8795b58af"
   },
   "curcuma": {
    "versao": 1,
@@ -2275,6 +2341,12 @@
    "autor": "Claude (ligação ao RCM)",
    "hash": "d76fc166b34f0cd1"
   },
+  "dexametasona-framicetina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "dea1175884f87030"
+  },
   "dexametasona-g13": {
    "versao": 3,
    "em": "2026-12-20",
@@ -2316,6 +2388,12 @@
    "em": "2026-12-24",
    "autor": "Claude (pedido do RG)",
    "hash": "87b6f82ca9586f4d"
+  },
+  "dexametasona-neomicina-polimixina-b-g14": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "84a2f2b5a3a939ba"
   },
   "dexametasona-netilmicina": {
    "versao": 1,
@@ -2370,6 +2448,12 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "18c61d65fd24d359"
+  },
+  "di-hidroergotamina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "3cda8c5be529a18a"
   },
   "diacereina": {
    "versao": 1,
@@ -2983,6 +3067,12 @@
    "autor": "registo inicial do projeto",
    "hash": "d111db34b5852a8d"
   },
+  "etilefrina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "38c60e77518f6b5b"
+  },
   "etinilestradiol-etonogestrel": {
    "versao": 2,
    "em": "2026-12-20",
@@ -3235,6 +3325,12 @@
    "autor": "registo inicial do projeto",
    "hash": "6faec4e32370047d"
   },
+  "flufenazina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "13a3f5c449ea6491"
+  },
   "flumazenilo": {
    "versao": 1,
    "em": "2026-12-17",
@@ -3270,6 +3366,12 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "7a7dcd105f451f25"
+  },
+  "fluoreto-de-sodio-fluorofosfato": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "d7b0d9b1be84c993"
   },
   "fluorometolona": {
    "versao": 3,
@@ -3414,6 +3516,12 @@
    "em": "2026-12-20",
    "autor": "bot gemini-traducao",
    "hash": "58396d62bad53327"
+  },
+  "fosfato-de-aluminio": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "2eabe8c72dc497cd"
   },
   "fosfato-de-potassio": {
    "versao": 1,
@@ -3769,6 +3877,12 @@
    "autor": "registo inicial do projeto",
    "hash": "f3bad8a18f54bcea"
   },
+  "hidrolisado-cerebral-de-porco": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f8154f55c0828520"
+  },
   "hidromorfona": {
    "versao": 3,
    "em": "2026-12-18",
@@ -4039,6 +4153,18 @@
    "autor": "registo inicial do projeto",
    "hash": "1e4ae2c7238e194a"
   },
+  "ioimbina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "9250610a03922676"
+  },
+  "ipratropio-fenoterol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "b0b104d73e082749"
+  },
   "irbesartan": {
    "versao": 1,
    "em": "2026-12-17",
@@ -4080,6 +4206,12 @@
    "em": "2026-12-24",
    "autor": "Claude (pedido do RG)",
    "hash": "d8112e777cbe03c5"
+  },
+  "isradipina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "cdfd6c3807949116"
   },
   "itraconazol": {
    "versao": 1,
@@ -4393,6 +4525,12 @@
    "autor": "registo inicial do projeto",
    "hash": "45d62597f60a2546"
   },
+  "lisado-de-colibacilos": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "8c290620055ef12d"
+  },
   "lisado-de-escherichia-coli": {
    "versao": 3,
    "em": "2026-12-20",
@@ -4579,6 +4717,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "b02e4bfc41603d85"
   },
+  "medroxiprogesterona-valerato-de-estradiol": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f5e3bcd54b4987c4"
+  },
   "mefloquina": {
    "versao": 3,
    "em": "2026-12-20",
@@ -4638,6 +4782,12 @@
    "em": "2026-12-20",
    "autor": "Claude (ligação ao RCM)",
    "hash": "e3a6f04ce0ff0c0b"
+  },
+  "mequitazina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "7a4b74fce6717997"
   },
   "meropenem": {
    "versao": 1,
@@ -4855,6 +5005,12 @@
    "autor": "registo inicial do projeto",
    "hash": "1d6ed2e758561a2b"
   },
+  "milnaciprano": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "e7cebb215a87aa82"
+  },
   "minociclina": {
    "versao": 4,
    "em": "2026-12-20",
@@ -4981,6 +5137,12 @@
    "autor": "RG",
    "hash": "13966eeb76a21a10"
   },
+  "naftidrofurilo": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "8875ceb645d616fd"
+  },
   "naloxona": {
    "versao": 1,
    "em": "2026-12-17",
@@ -5065,6 +5227,12 @@
    "autor": "bot reconciliacao-integral",
    "hash": "b7ee10527e7c3708"
   },
+  "nicorandilo": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "2b477fa1689bb0f5"
+  },
   "nicotina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -5076,6 +5244,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "badaba1314393f61"
+  },
+  "nifuratel-nistatina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "f6852c17ea1e5912"
   },
   "nilutamida": {
    "versao": 3,
@@ -5202,6 +5376,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "f2ec99fa0f230da3"
+  },
+  "oleo-de-soja": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "97e3011b729b170b"
   },
   "oleo-essencial-de-eucalipto-canfora-mentol-oleo": {
    "versao": 2,
@@ -5785,6 +5965,12 @@
    "autor": "registo inicial do projeto",
    "hash": "1094ce3edbef1035"
   },
+  "prazepam": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "182adf5c5c3a980c"
+  },
   "prednisolona": {
    "versao": 1,
    "em": "2026-12-17",
@@ -6156,6 +6342,12 @@
    "em": "2026-12-18",
    "autor": "bot reconciliacao-integral",
    "hash": "e384e6b616526be9"
+  },
+  "salicilato-de-colina": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "e14131f61fe4ed27"
   },
   "salicilato-de-dietilamina": {
    "versao": 2,
@@ -6810,6 +7002,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "9098d303eada9dab"
+  },
+  "triamcinolona-acido-salicilico": {
+   "versao": 1,
+   "em": "2026-12-24",
+   "autor": "Claude (pedido do RG)",
+   "hash": "7b8c177d629eaf2a"
   },
   "triazolam": {
    "versao": 3,

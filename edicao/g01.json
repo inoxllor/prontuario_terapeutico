@@ -3066,5 +3066,29 @@
 "tags": "rascunho-infomed",
 "fonte": "RCM português de Piperacilina + Tazobactam Aurobindo 2000 mg + 250 mg pó para solução para perfusão (Infomed, MED ID 47070), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Piperacilina + Tazobactam. Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação.",
 "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=47070&tipo_doc=rcm"
+},
+{
+"id": "cefeprozil",
+"dci": "Cefeprozil",
+"grupo": 1,
+"cod": "1.1.2.2",
+"marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Na Chéquia: Cefzil 500 mg comprimidos.",
+"apres": "Só noutros países da UE (Chéquia: Cefzil 500 mg comprimidos).",
+"ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.1.",
+"ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.8.",
+"ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.3.",
+"prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.4.",
+"intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.5.",
+"int": [],
+"pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2.",
+"ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2 (insuficiência renal).",
+"ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2 (insuficiência hepática).",
+"ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.2 (população pediátrica).",
+"gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.6.",
+"al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (Chéquia), secção 4.6 (amamentação).",
+"tags": "rascunho-ue",
+"vias": "PO",
+"fonte": "RCM checo de Cefzil 500 mg comprimidos (SÚKL, código SÚKL 0250966, SPC231042.pdf), de 26-02-2026, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+"notas": "Medicamento não comercializado em Portugal; comercializado na Chéquia (SÚKL, 24-12-2026). A ficha segue o RCM checo."
 }
 ]

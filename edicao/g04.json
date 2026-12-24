@@ -1764,5 +1764,30 @@
   "notas": "Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, 24-12-2026). A ficha segue a ficha técnica espanhola.",
   "vias": "IV",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55422/FT_55422.html"
+},
+{
+  "id": "aprotinina",
+  "dci": "Aprotinina",
+  "grupo": 4,
+  "cod": "4.4.1",
+  "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Em França: Trasylol 500 000 UIK/50 mL.",
+  "apres": "Só noutros países da UE (França: Trasylol 500 000 UIK/50 mL).",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6 (amamentação).",
+  "tags": "rascunho-ue",
+  "vias": "IV",
+  "fonte": "RCM francês de Trasylol 500 000 UIK/50 mL (BDPM/ANSM, CIS 65436166), de 31-07-2024, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
+  "rcm": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65436166/extrait"
 }
 ]

@@ -112,7 +112,7 @@ def main() -> None:
             tags = f.get("tags") or ""
             s = secoes.get(f["id"])
             if (f.get("validada") or f.get("int") or "interacoes-automaticas" in tags
-                    or not re.search(r"rascunho-(cima|ema|infomed)", tags) or not s or not s["secoes"].get("4.5")):
+                    or not re.search(r"rascunho-(cima|ema|infomed|ue)", tags) or not s or not s["secoes"].get("4.5")):
                 continue
             origem = "do RCM europeu em português (EMA)" if s.get("origem") == "ema" else "da ficha técnica espanhola (AEMPS/CIMA)"
             prompt = PROMPT.format(origem=origem, nome=s.get("nome") or f["dci"], dci=f["dci"],
