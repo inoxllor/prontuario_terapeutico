@@ -2,7 +2,7 @@
  * Classificação PT (Despacho n.º 4742/2014; subgrupos e DCI da 11.ª edição do Prontuário).
  * Portado da v1 (codeOf, near, covered, cmpc) sem alterações de comportamento.
  */
-import type { Classificacao, FichaV1 } from "../types/medicamento";
+import type { Classificacao, EstadoDci, FichaV1 } from "../types/medicamento";
 import { norm } from "./texto";
 
 /** DCI normalizada sem parênteses nem espaços duplicados. */
@@ -48,4 +48,27 @@ export function dciSemFicha(fichas: FichaV1[], pt: EntradaPT[], grupo: number, s
     vistos.add(p.k);
     return true;
   });
+}
+
+export interface DciPorSituacao<F> {
+  /** Com ficha noutro grupo, ou no mesmo grupo com outro nome. */
+  comFicha: { p: EntradaPT; fichas: F[] }[];
+  /** Sem ficha e sem medicamento comercializado em Portugal (Infomed). */
+  semComercializacao: EntradaPT[];
+  /** Falta mesmo a ficha. */
+  emFalta: EntradaPT[];
+}
+
+/** Separa as DCI de dciSemFicha pela situação. Ter ficha prevalece sobre não estar comercializada, como em scripts/cobertura.mjs. */
+export function separarDci<F extends FichaV1>(semFicha: EntradaPT[], fichas: F[], estado?: EstadoDci): DciPorSituacao<F> {
+  const r: DciPorSituacao<F> = { comFicha: [], semComercializacao: [], emFalta: [] };
+  for (const p of semFicha) {
+    const id = estado?.correspondencias[p.c]?.[p.n];
+    const corresp = id ? fichas.filter((d) => d.id === id) : [];
+    const com = corresp.length ? corresp : fichas.filter((d) => near(p.k, nd(d.dci)));
+    if (com.length) r.comFicha.push({ p, fichas: com });
+    else if (estado?.semComercializacao[p.c]?.includes(p.n)) r.semComercializacao.push(p);
+    else r.emFalta.push(p);
+  }
+  return r;
 }

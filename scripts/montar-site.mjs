@@ -6,9 +6,10 @@
  *   /v2/    → redireciona para / (mantém ligações e favoritos antigos, incluindo o #…)
  * Os ficheiros das fichas (edicao/, farmacos.json) continuam na raiz do repositório e são a fonte das duas versões.
  */
-import { cpSync, rmSync, mkdirSync, existsSync, writeFileSync } from "node:fs";
+import { cpSync, rmSync, mkdirSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { estadoDci } from "./lib/cobertura.mjs";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(raiz, "_site");
@@ -18,6 +19,11 @@ cpSync(join(raiz, "v2"), site, { recursive: true, filter: (f) => !f.endsWith(".m
 mkdirSync(join(site, "v1"));
 for (const f of ["index.html", "sw.js", "manifest.webmanifest", "farmacos.json", "icons", "edicao"])
   cpSync(join(raiz, f), join(site, "v1", f), { recursive: true });
+// Estado das DCI sem ficha (docs/cobertura/), embutido na v1 como na v2 (classificacao.json).
+const v1 = join(site, "v1", "index.html"), html = readFileSync(v1, "utf8");
+const vazio = /^const ESTADO_DCI=.*$/m;
+if (!vazio.test(html)) { console.error("const ESTADO_DCI não encontrado em index.html."); process.exit(1); }
+writeFileSync(v1, html.replace(vazio, () => `const ESTADO_DCI=${JSON.stringify(estadoDci(raiz))};`));
 cpSync(join(raiz, ".nojekyll"), join(site, ".nojekyll"));
 mkdirSync(join(site, "v2"));
 writeFileSync(join(site, "v2", "index.html"), `<!DOCTYPE html>

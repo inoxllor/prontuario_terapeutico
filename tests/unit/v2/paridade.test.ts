@@ -3,14 +3,17 @@
 import { TOTAL_FICHAS } from "../../total-fichas.mjs";
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import { categoriaAleitamento, categoriaGravidez, categoriaPediatria, separarGravidez, linhasIndice } from "../../../app/src/domain/indices";
-import { codigoDe, cmpc, dciSemFicha, listaPT } from "../../../app/src/domain/classificacao";
+import { codigoDe, cmpc, dciSemFicha, listaPT, separarDci } from "../../../app/src/domain/classificacao";
 import { escaloes } from "../../../app/src/domain/renal";
 import { normalizarFicha } from "../../../app/src/services/dados";
-import type { Classificacao, FichaV1 } from "../../../app/src/types/medicamento";
+import type { Classificacao, EstadoDci, FichaV1 } from "../../../app/src/types/medicamento";
 // @ts-expect-error módulo JavaScript sem tipos
 import { extrairBase, extrairPT } from "../../../scripts/lib/dados.mjs";
+// @ts-expect-error módulo JavaScript sem tipos
+import { estadoDci } from "../../../scripts/lib/cobertura.mjs";
 
 const html = readFileSync(new URL("../../../index.html", import.meta.url), "utf8");
 const linhas = html.split("\n");
@@ -23,17 +26,19 @@ function trecho(inicio: string): string {
   return out.join("\n");
 }
 const PT = extrairPT(html);
+const estado = estadoDci(fileURLToPath(new URL("../../../", import.meta.url))) as EstadoDci;
 const v1 = vm.runInNewContext(
   [
     `const PT=${JSON.stringify(PT)};`,
     trecho("const norm="), trecho("const nd="), trecho("const PTL="), trecho("function codeOf("), trecho("function near("),
-    trecho("function covered("), trecho("function cmpc("), trecho("const ALR="), trecho("function grSplit("), trecho("function catGr("),
+    `const ESTADO_DCI=${JSON.stringify(estado)};`, trecho("function separarDci("), trecho("function covered("), trecho("function cmpc("), trecho("const ALR="), trecho("function grSplit("), trecho("function catGr("),
     trecho("function catGr1("), trecho("function catAl("), trecho("function catPed("),
-    "({codeOf,covered,cmpc,grSplit,catGr,catAl,catPed,PTL})",
+    "({codeOf,covered,separarDci,cmpc,grSplit,catGr,catAl,catPed,PTL})",
   ].join("\n"),
 ) as {
   codeOf: (d: object) => string; covered: (p: object, L: object[]) => boolean; cmpc: (a: string, b: string) => number;
   grSplit: (s: string) => { g: string; a: string }; catGr: (t: string) => string; catAl: (t: string) => string; catPed: (t: string) => string;
+  separarDci: (U: object[], all: object[]) => { com: { p: { n: string }; L: { id: string }[] }[]; sem: { n: string }[]; falta: { n: string }[] };
   PTL: { c: string; n: string; k: string }[];
 };
 
@@ -61,6 +66,26 @@ describe("paridade v1 ↔ v2", () => {
       const unicos = v1Lista.filter((p, i) => v1Lista.findIndex((q) => q.k === p.k) === i);
       expect(dciSemFicha(fichas, pt, g).map((p) => p.n), `grupo ${g}`).toEqual(unicos.map((p) => p.n));
     }
+  });
+  it("situação das DCI sem ficha, em cada grupo", () => {
+    const relatorio = JSON.parse(readFileSync(new URL("../../../docs/cobertura/cobertura.json", import.meta.url), "utf8")).dci as { codigo: string; dci: string; situacao: string }[];
+    const situacao = (p: { c: string; n: string }) => relatorio.find((l) => l.codigo === p.c && l.dci === p.n)?.situacao;
+    for (let g = 1; g <= 22; g++) {
+      const U = dciSemFicha(fichas, pt, g);
+      const a = separarDci(U, fichas, estado), b = v1.separarDci(U, fichas);
+      expect(a.comFicha.map((x) => [x.p.n, x.fichas.map((f) => f.id)]), `grupo ${g}`).toEqual(Array.from(b.com, (x) => [x.p.n, Array.from(x.L, (f) => f.id)]));
+      expect(a.semComercializacao.map((p) => p.n), `grupo ${g}`).toEqual(Array.from(b.sem, (p) => p.n));
+      expect(a.emFalta.map((p) => p.n), `grupo ${g}`).toEqual(Array.from(b.falta, (p) => p.n));
+      expect(a.comFicha.length + a.semComercializacao.length + a.emFalta.length).toBe(U.length);
+      // nenhuma DCI que o relatório de cobertura exclui aparece como estando em falta
+      for (const p of a.emFalta) expect(situacao(p), p.n).not.toBe("excluida");
+    }
+  });
+  it("sem o estado das DCI (cópia local antiga), só separa as que têm ficha noutro grupo", () => {
+    const r = separarDci(dciSemFicha(fichas, pt, 6), fichas);
+    expect(r.semComercializacao).toEqual([]);
+    expect(r.comFicha.find((x) => x.p.n === "Sene")?.fichas.map((f) => f.id)).toContain("sene-folha");
+    expect(r.emFalta.map((p) => p.n)).toContain("Cimetidina");
   });
   it("ordenação de códigos", () => {
     const cods = Object.keys(PT.subs);

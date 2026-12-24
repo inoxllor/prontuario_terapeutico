@@ -247,6 +247,16 @@ test("v2: navegação por grupo e subgrupo, com DCI da classificação ainda sem
   await expect(page.locator('input[name="dci"]')).toHaveValue(new RegExp("^" + dci));
 });
 
+test("v2: DCI com ficha noutro grupo ligam à ficha e as não comercializadas ficam numa nota sem convite", async ({ page }) => {
+  await abrir(page, { rota: "#/grupo/6" });
+  const nota = page.getByTestId("sem-comercializacao");
+  await expect(nota).toContainText("Cimetidina");
+  await expect(nota.locator("a")).toHaveCount(0);
+  await expect(page.getByTestId("pendentes")).toHaveCount(0);
+  await page.getByTestId("com-ficha-noutro").locator('a[href="#/ficha/sene-folha"]').click();
+  await expect(page).toHaveURL(/#\/ficha\/sene-folha$/);
+});
+
 test("v2: índices por gravidez com categorias e filtro", async ({ page }) => {
   await abrir(page, { rota: "#/indices/gravidez" });
   const ix = page.getByTestId("indice-gravidez");
