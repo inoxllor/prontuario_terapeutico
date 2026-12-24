@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Lista de DCI sem ficha, em todos os grupos (pedido do RG, 24-12-2026; v1 e v2): as DCI com ficha noutro grupo ou com outro nome passam a ter ligação para essa ficha; as que não têm medicamento comercializado em Portugal (`docs/cobertura/`, Infomed) passam para uma nota à parte, sem convite para preencher; em «ainda sem ficha» ficam só as que faltam. A lista acompanha a reconciliação semanal.
+
 ## [3.0.0] — 2026-12-20 — Versão 3.0
 
 Todos os critérios da 3.0 do `ROADMAP.md` cumpridos: testes manuais com leitor de ecrã e no iPhone feitos pelo RG; 20 casos de referência do verificador de interações aprovados pelo RG; ligação ao RCM em todas as fichas exceto 5 sem fonte encontrada, aceites pelo RG como exceção. O servidor (módulos institucionais) fica para as Fases 5–6 (D27). Inclui as alterações abaixo, desde a 2.0.0.

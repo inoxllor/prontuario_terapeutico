@@ -51,11 +51,23 @@ export interface InfoVersao {
   pendente: boolean;
 }
 
+/** Estado das DCI da lista PT que não se deduz das fichas (scripts/lib/cobertura.mjs). */
+export interface EstadoDci {
+  /** Data (AAAA-MM-DD) do catálogo do Infomed consultado. */
+  dataInfomed: string | null;
+  /** Código do subgrupo → DCI sem medicamento comercializado em Portugal. */
+  semComercializacao: Record<string, string[]>;
+  /** Código do subgrupo → DCI → id da ficha que a cobre com outro nome. */
+  correspondencias: Record<string, Record<string, string>>;
+}
+
 export interface Classificacao {
   grupos: Record<string, string>;
   subs: Record<string, string>;
   dci: Record<string, string[]>;
   revisaoBase: string | null;
+  /** Ausente em cópias locais anteriores a esta informação. */
+  estadoDci?: EstadoDci;
 }
 
 export const NAO_DISPONIVEL = "Informação não disponível ou não validada.";

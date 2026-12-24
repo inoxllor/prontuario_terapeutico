@@ -13,6 +13,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } fro
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { extrairPT } from "./lib/dados.mjs";
+import { estadoDci } from "./lib/cobertura.mjs";
 import { pacotesPublicados, fichasPublicadas, lerRegisto, versaoDe } from "./lib/versoes.mjs";
 import { paraV2 } from "../app/src/domain/esquema.ts";
 
@@ -22,7 +23,7 @@ mkdirSync(saida, { recursive: true });
 const html = readFileSync(join(raiz, "index.html"), "utf8");
 const G = JSON.parse(html.match(/const G=(\{.*?\});/)[1].replace(/(\d+):/g, '"$1":'));
 const rev = (html.match(/const BASE_REV="([^"]+)"/) || [])[1] || null;
-writeFileSync(join(saida, "classificacao.json"), JSON.stringify({ grupos: G, ...extrairPT(html), revisaoBase: rev }));
+writeFileSync(join(saida, "classificacao.json"), JSON.stringify({ grupos: G, ...extrairPT(html), revisaoBase: rev, estadoDci: estadoDci(raiz) }));
 // Fichas no esquema v2, pelos mesmos nomes de ficheiro (a última ocorrência de um id prevalece, como na v1).
 const registo = lerRegisto(raiz);
 const pacotes = pacotesPublicados(raiz);

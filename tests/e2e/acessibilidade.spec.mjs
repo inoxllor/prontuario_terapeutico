@@ -3,7 +3,7 @@ import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
 const PAGINAS = [
-  ["inicio", ""], ["lista", "#/grupo"], ["grupo", "#/grupo/3"], ["ficha", "#/ficha/metformina"], ["indices", "#/indices/gravidez"],
+  ["inicio", ""], ["lista", "#/grupo"], ["grupo", "#/grupo/3"], ["grupo-dci", "#/grupo/6"], ["ficha", "#/ficha/metformina"], ["indices", "#/indices/gravidez"],
   ["interacoes", "#/interacoes"], ["formulario", "#/novo"], ["dados", "#/dados"], ["favoritos", "#/favoritos"], ["calculadoras", "#/calculadoras"], ["comparar", "#/comparar?ids=ibuprofeno,naproxeno,paracetamol"],
 ];
 

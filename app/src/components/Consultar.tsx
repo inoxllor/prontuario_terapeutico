@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef } from "react";
 import type { Classificacao, FichaApp } from "../types/medicamento";
-import { cmpc, dciSemFicha, type EntradaPT } from "../domain/classificacao";
+import { cmpc, dciSemFicha, separarDci, type EntradaPT } from "../domain/classificacao";
+import { dataPT } from "../domain/datas";
 import { viasDe } from "../domain/vias";
 import { ListaFichas } from "./ListaFichas";
 import type { ResultadoPesquisa } from "../services/pesquisa";
@@ -28,7 +29,10 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
   if (grupo && subgrupo) lista = lista.filter((d) => { const k = codigo(d); return k === subgrupo || k.startsWith(subgrupo + "."); });
   if (via) lista = lista.filter((d) => (viasDe(d).vias as string[]).includes(via));
   const subs = grupo ? Object.keys(c.subs).filter((k) => k.split(".")[0] === String(grupo)).sort(cmpc) : [];
-  const pendentes = grupo && !temConsulta ? dciSemFicha(todas, pt, grupo, subgrupo) : [];
+  const dci = useMemo(
+    () => separarDci(grupo && !temConsulta ? dciSemFicha(todas, pt, grupo, subgrupo) : [], todas, c.estadoDci),
+    [todas, pt, grupo, subgrupo, temConsulta, c],
+  );
   const titulo = temConsulta ? `Resultados para “${consulta.trim()}”` : grupo ? `${grupo}. ${c.grupos[String(grupo)]}` : "Todos os fármacos";
   const nav = useRef<HTMLElement>(null);
   // No telemóvel, o índice de grupos desliza na horizontal: mostrar o grupo escolhido.
@@ -77,17 +81,42 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
           {lista.length === 0 ? <p className="text-mut py-6">Nenhum fármaco encontrado. <a href="#/novo" className="text-acc underline">Adicionar um fármaco novo</a>.</p>
             : <ListaFichas fichas={lista} classificacao={c} codigo={codigo} agruparPorGrupo={!grupo && !temConsulta} />}
         </div>
-        {pendentes.length > 0 && (
+        {dci.comFicha.length > 0 && (
+          <section className="mt-8" aria-labelledby="titulo-outra" data-testid="com-ficha-noutro">
+            <h3 id="titulo-outra" className="font-semibold">DCI deste grupo com ficha noutro local <small className="text-mut">{dci.comFicha.length}</small></h3>
+            <p className="text-sm text-mut mb-2">A ficha está noutro grupo ou tem outro nome. Pode ser de outra forma ou via: confirme na ficha.</p>
+            <ul className="grid gap-1">
+              {dci.comFicha.map(({ p, fichas }) => (
+                <li key={p.c + p.n} className="text-sm">
+                  {p.n} <small className="text-mut">{p.c}</small>:{" "}
+                  {fichas.map((f, i) => (
+                    <span key={f.id}>{i > 0 && "; "}<a href={`#/ficha/${f.id}`} className="inline-block py-1 text-acc underline">{f.dci} (grupo {f.grupo})</a></span>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {dci.emFalta.length > 0 && (
           <section className="mt-8" aria-labelledby="titulo-pend" data-testid="pendentes">
-            <h3 id="titulo-pend" className="font-semibold">DCI da classificação farmacoterapêutica (Despacho 4742/2014) ainda sem ficha <small className="text-mut">{pendentes.length}</small></h3>
+            <h3 id="titulo-pend" className="font-semibold">DCI da classificação farmacoterapêutica (Despacho 4742/2014) ainda sem ficha <small className="text-mut">{dci.emFalta.length}</small></h3>
             <p className="text-sm text-mut mb-2">Toque numa DCI para abrir o formulário já preenchido com a DCI e o subgrupo. Preencher a partir do RCM em vigor.</p>
             <div className="flex flex-wrap gap-2">
-              {pendentes.map((p) => (
+              {dci.emFalta.map((p) => (
                 <a key={p.c + p.n} href={`#/novo?dci=${encodeURIComponent(p.n)}&grupo=${grupo}&cod=${encodeURIComponent(p.c)}`} className="rounded-full border border-dashed border-line px-3 py-1 text-sm no-underline text-ink hover:bg-soft">
                   {p.n} <small className="text-mut">{p.c}</small>
                 </a>
               ))}
             </div>
+          </section>
+        )}
+        {dci.semComercializacao.length > 0 && (
+          <section className="mt-8" aria-labelledby="titulo-semcom" data-testid="sem-comercializacao">
+            <h3 id="titulo-semcom" className="font-semibold">Sem medicamento comercializado em Portugal <small className="text-mut">{dci.semComercializacao.length}</small></h3>
+            <p className="text-sm text-mut mb-2">DCI da classificação sem medicamento correspondente no Infomed{c.estadoDci?.dataInfomed ? ` (catálogo de ${dataPT(c.estadoDci.dataInfomed)})` : ""}. Não levam ficha enquanto não voltarem a ser comercializadas.</p>
+            <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-mut">
+              {dci.semComercializacao.map((p) => <li key={p.c + p.n}>{p.n} <small>{p.c}</small></li>)}
+            </ul>
           </section>
         )}
       </section>
