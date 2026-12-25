@@ -20,16 +20,16 @@
    "hash": "6bb9d53bc29f313a"
   },
   "abacavir-lamivudina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "fd9029d0515ac6f4"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "987ad603296034ad"
   },
   "abacavir-lamivudina-zidovudina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0d521779da01c150"
+   "versao": 2,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "52e1524c5b049c25"
   },
   "acamprosato": {
    "versao": 1,
@@ -950,22 +950,22 @@
    "hash": "d67e550109fc9e8e"
   },
   "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "ef69c3a542adb65a"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "2e4323f0a5bde6a3"
   },
   "benzilpenicilina-potassica": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "334bd29071491e94"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "34d25a80f6562ef6"
   },
   "benzilpenicilina-procainica": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "Claude (pedido do RG)",
-   "hash": "0ef6e552a1ed1787"
+   "versao": 2,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "d8e8e9d68cae9fd4"
   },
   "benzoato-de-benzilo": {
    "versao": 3,
@@ -1568,10 +1568,10 @@
    "hash": "986caf286d048e00"
   },
   "cefradina": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "f47d1b7d6cefbd4a"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "2455ebe035fb3dda"
   },
   "ceftazidima": {
    "versao": 1,
@@ -2060,10 +2060,10 @@
    "hash": "82e21782e3e74676"
   },
   "cloroquina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8b472d564e85cd68"
+   "versao": 2,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "7e597532857cda8a"
   },
   "clorotalidona": {
    "versao": 1,
@@ -2810,10 +2810,10 @@
    "hash": "4cec2a20dce6d32a"
   },
   "emtricitabina-tenofovir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "49e84536dd3f05b9"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "e70f3f681d45d585"
   },
   "emulsao-lipidica": {
    "versao": 1,
@@ -3302,10 +3302,10 @@
    "hash": "3f7ca7ae97ebb07f"
   },
   "flubendazol": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "af0ad1af76306d1a"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "7d47dd05b8c0af9d"
   },
   "flucloxacilina": {
    "versao": 2,
@@ -4190,10 +4190,10 @@
    "hash": "81eded7ef0c885a8"
   },
   "isoniazida-pirazinamida-rifampicina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "97efafe09af4dabd"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "44da2c699a455d1f"
   },
   "isotretinoina": {
    "versao": 1,
@@ -4292,10 +4292,10 @@
    "hash": "b72177beb899d447"
   },
   "lamivudina-zidovudina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "8521d60ed8cc905b"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "dcb8f28c8a14187c"
   },
   "lamotrigina": {
    "versao": 1,
@@ -4586,10 +4586,10 @@
    "hash": "9d45570d2be2bfcd"
   },
   "lopinavir-ritonavir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "d4dffcedefdb061f"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "a771d386f1f64ada"
   },
   "loprazolam": {
    "versao": 3,
@@ -5810,10 +5810,10 @@
    "hash": "36d41b245b8faef3"
   },
   "piperacilina": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "b0271e901dece980"
+   "versao": 3,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "2a9a28b320afbb6d"
   },
   "piperacilina-tazobactam": {
    "versao": 1,
@@ -5840,10 +5840,10 @@
    "hash": "a5d42aec98ef353c"
   },
   "pirantel": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "22f81ccc0ea1dfca"
+   "versao": 2,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "55bc228222931b07"
   },
   "pirazinamida": {
    "versao": 1,
@@ -6092,10 +6092,10 @@
    "hash": "e19e1cc6ca707ff2"
   },
   "prulifloxacina": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "463b9103b6e04c5f"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "bf19f88beb5d5a4a"
   },
   "pseudoefedrina-triprolidina": {
    "versao": 3,
@@ -6194,10 +6194,10 @@
    "hash": "ab56f03b9deb0fd5"
   },
   "ribavirina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "257348f5839c52ee"
+   "versao": 2,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "a5725a0e568d9290"
   },
   "rifamicina": {
    "versao": 2,
@@ -6392,10 +6392,10 @@
    "hash": "35e3d0487bf0c223"
   },
   "secnidazol": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "406989b8be77472f"
+   "versao": 2,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "fe96ab3dd01263f3"
   },
   "selegilina": {
    "versao": 3,
@@ -7370,10 +7370,10 @@
    "hash": "21eab82715737040"
   },
   "zanamivir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "b89dac648b0aebfa"
+   "versao": 4,
+   "em": "2026-12-25",
+   "autor": "bot gemini-traducao",
+   "hash": "34f11a8a3780f3b2"
   },
   "zidovudina": {
    "versao": 4,
