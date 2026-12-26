@@ -1851,6 +1851,11 @@
     "sedativo",
     "sedação aditiva",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Esquizofrenia: iniciar 10 mg/dia; intervalo 5–20 mg/dia (aumentos acima da dose inicial só após reavaliação, a intervalos ≥24 h).\nEpisódio maníaco: iniciar 15 mg 1×/dia em monoterapia ou 10 mg/dia em associação; prevenção de recorrências: 10 mg/dia (ou a dose do episódio agudo).\nAgitação IM (≤3 dias consecutivos): 10 mg (5 ou 7,5 mg conforme a situação clínica); 2.ª injeção de 5–10 mg após 2 h; máx. 3 injeções/24 h e 20 mg/dia (todas as formulações). Idosos (>60 anos): 2,5–5 mg, 2.ª injeção de 2,5–5 mg após 2 h. Idosos ≥65 anos por via oral: considerar 5 mg inicial se os fatores clínicos o justificarem.",
@@ -1858,8 +1863,8 @@
   "ih": "Considerar dose inicial de 5 mg; IH moderada (cirrose, Child-Pugh A ou B): iniciar com 5 mg e aumentar apenas com precaução.",
   "ped": "Não recomendada em <18 anos (sem dados de segurança e eficácia; maior aumento de peso e alterações lipídicas e da prolactina em adolescentes).",
   "gr": "Sem estudos adequados e bem controlados em grávidas: usar só se os benefícios justificarem os riscos fetais. Recém-nascidos expostos no 3.º trimestre: risco de sintomas extrapiramidais e/ou de privação (agitação, hipertonia, hipotonia, tremor, sonolência, dificuldade respiratória ou alimentar); monitorizar.",
-  "tags": "antipsicotico, sedativo, anticolinergico",
-  "fonte": "RCM Zyprexa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+  "tags": "antipsicotico, sedativo, anticolinergico, qt",
+  "fonte": "RCM Zyprexa (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Excretada no leite materno (exposição média do lactente 1,8% da dose materna, mg/kg); as doentes devem ser avisadas para não amamentar.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/zyprexa-epar-product-information_pt.pdf",
   "vias": "PO, IM",
@@ -2237,6 +2242,11 @@
     "sedativo",
     "sedação aditiva",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "15 mg ao deitar; aumentar até 30–45 mg.",
@@ -2244,8 +2254,8 @@
   "ih": "Depuração pode estar diminuída; precaução, sobretudo na IH grave (não investigada).",
   "ped": "Não recomendada.",
   "gr": "Dados limitados sem aumento de malformações; precaução; risco potencial de HPPN não excluído; se usada até ao parto, vigiar o recém-nascido (abstinência).",
-  "tags": "antidepressivo, serotoninergico, sedativo",
-  "fonte": "Ficha técnica Rexer 30 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61017), de 28-04-2021, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "antidepressivo, serotoninergico, sedativo, qt",
+  "fonte": "Ficha técnica Rexer 30 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61017), de 28-04-2021, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Excretada no leite em quantidades muito pequenas; decidir continuar/interromper o aleitamento ou o tratamento pesando benefícios.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61017/FT_61017.html",
   "vias": "PO",
@@ -2445,6 +2455,11 @@
     "flecainida",
     "↑ níveis de flecainida",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Depressão: 20 mg/dia; se resposta insuficiente, aumentar gradualmente até máx. 60 mg/dia.\nPOC: 20 mg/dia; se resposta insuficiente após 2 semanas, até 60 mg/dia.\nBulimia: 60 mg/dia.\nIdosos: precaução ao aumentar; em geral não exceder 40 mg/dia (máx. 60 mg/dia).",
@@ -2452,8 +2467,8 @@
   "ih": "Reduzir dose ou frequência (ex.: dias alternados).",
   "ped": "≥8 anos (iniciar e supervisionar por especialista): 10 mg/dia; após 1–2 semanas até 20 mg/dia; crianças de baixo peso: podem bastar doses mais baixas; reavaliar a necessidade aos 6 meses.",
   "gr": "Usar só se necessária; exposição no 1.º trimestre associada a aumento de defeitos cardiovasculares (cerca de 2/100 vs 1/100); risco de HPPN e de síndrome de abstinência neonatal no fim da gravidez.",
-  "tags": "isrs, serotoninergico, inibidor-cyp2d6",
-  "fonte": "Ficha técnica Fluoxetina Cinfa 20 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63499), de 30-09-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "isrs, serotoninergico, inibidor-cyp2d6, qt",
+  "fonte": "Ficha técnica Fluoxetina Cinfa 20 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 63499), de 30-09-2026, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Fluoxetina e norfluoxetina excretam-se no leite; descritas reações adversas em lactentes: considerar interromper o aleitamento; se mantido, usar a dose mais baixa eficaz.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63499/FT_63499.html",
   "vias": "PO",
@@ -2497,6 +2512,11 @@
     "anticoagulante",
     "↑ risco hemorrágico",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Depressão major: 20 mg/dia de manhã com alimento; se resposta insuficiente, aumentar 10 mg de cada vez até máx. 50 mg/dia.\nPOC: iniciar 20 mg/dia, aumentar 10 mg por semana até 40 mg/dia (recomendada); máx. 60 mg/dia.\nPerturbação de pânico: iniciar 10 mg/dia, aumentar 10 mg até 40 mg/dia (recomendada); máx. 60 mg/dia.\nAnsiedade social, ansiedade generalizada e PSPT: 20 mg/dia; máx. 50 mg/dia.\nIdosos: máx. 40 mg/dia.\nSuspensão gradual (reduzir 10 mg por semana).",
@@ -2504,8 +2524,8 @@
   "ih": "Limitar à dose mais baixa.",
   "ped": "Não recomendada.",
   "gr": "Usar só se estritamente indicado, ponderando alternativas; exposição no 1.º trimestre associada a malformações cardiovasculares (<2% vs ~1% na população geral); evitar suspensão brusca; vigiar o recém-nascido no 3.º trimestre.",
-  "tags": "isrs, serotoninergico, inibidor-cyp2d6, anticolinergico",
-  "fonte": "Ficha técnica Motivan 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 59535), de 18-12-2025, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "isrs, serotoninergico, inibidor-cyp2d6, anticolinergico, qt",
+  "fonte": "Ficha técnica Motivan 20 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 59535), de 18-12-2025, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Excretada em pequenas quantidades no leite (níveis séricos nos lactentes indetetáveis ou muito baixos); pode considerar-se manter o aleitamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59535/FT_59535.html",
   "vias": "PO",
@@ -2544,6 +2564,11 @@
     "anticoagulante",
     "↑ risco hemorrágico",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Depressão major: 75 mg/dia (LP, 1×/dia); aumentar, a intervalos ≥2 semanas (≥4 dias se justificado), até máx. 375 mg/dia.\nAnsiedade generalizada: 75 mg/dia; máx. 225 mg/dia.\nAnsiedade social: 75 mg/dia; máx. 225 mg/dia.\nPânico: 37,5 mg/dia durante 7 dias, depois 75 mg/dia; máx. 225 mg/dia.\nSuspensão gradual durante ≥1–2 semanas.",
@@ -2551,8 +2576,8 @@
   "ih": "Ligeira a moderada: considerar reduzir 50%; grave: precaução e considerar reduzir >50%; individualizar a dose.",
   "ped": "Não recomendada.",
   "gr": "Usar só se necessária.",
-  "tags": "irsn, serotoninergico",
-  "fonte": "Ficha técnica Vandral Retard 150 mg cápsulas duras de libertação prolongada (AEMPS/CIMA, Espanha, nreg 62402), de 16-05-2024, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "irsn, serotoninergico, qt",
+  "fonte": "Ficha técnica Vandral Retard 150 mg cápsulas duras de libertação prolongada (AEMPS/CIMA, Espanha, nreg 62402), de 16-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Venlafaxina e O-desmetilvenlafaxina excretam-se no leite; descritos choro, irritabilidade e alterações do sono no lactente; risco não excluído: decidir continuar/interromper o aleitamento ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62402/FT_62402.html",
   "vias": "PO",
@@ -2653,6 +2678,11 @@
     "teofilina",
     "↓ níveis de lítio",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Doença bipolar (mania e profilaxia): 400 mg/dia à noite (200 mg em idosos; não consta do RCM; confirmar); ajustar a cada 5–7 dias pela litemia (não consta do RCM; confirmar); dose habitual 1–4 comprimidos LM de 400 mg/dia (litemia 0,7–1,2 mEq/L; intervalo terapêutico 0,5–1,2; mínima eficaz 0,5–0,8; não exceder 1,5).\nDepressão resistente (potenciação): doses guiadas pela litemia.\nLitemia 1–2×/semana no início, depois cada 1–2 meses, colhida ~12 h após a última toma. Mudança de formulação = novo tratamento. Comprimidos inteiros, com as refeições. Retirada gradual.",
@@ -2660,8 +2690,8 @@
   "ih": "Sem ajuste.",
   "ped": "Sem experiência em crianças (RCM); uso especializado ≥12 anos (não consta do RCM; confirmar).",
   "gr": "Contraindicado na gravidez, sobretudo no 1.º trimestre (teratogenicidade: anomalia de Ebstein, malformações cardiovasculares, bócio neonatal); contraceção apropriada; se o tratamento for considerado essencial, vigiar litemia (função renal muda na gravidez e bruscamente no parto) e ajustar a dose; suspender perto do parto e reiniciar alguns dias depois; vigiar toxicidade no recém-nascido (hipotonia).",
-  "tags": "litio, estabilizador-humor",
-  "fonte": "Ficha técnica Plenur 400 mg comprimidos de libertação modificada (AEMPS/CIMA, Espanha, nreg 48932), de 16-04-2025, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "litio, estabilizador-humor, qt",
+  "fonte": "Ficha técnica Plenur 400 mg comprimidos de libertação modificada (AEMPS/CIMA, Espanha, nreg 48932), de 16-04-2025, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Contraindicado durante o aleitamento; o lítio passa para o leite (efeitos graves possíveis no lactente): decidir entre interromper o aleitamento ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48932/FT_48932.html",
   "vias": "PO",
@@ -3056,6 +3086,11 @@
     "suxametonio",
     "prolongamento do bloqueio",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "5 mg ao deitar; após 4–6 semanas, 10 mg.",
@@ -3063,8 +3098,8 @@
   "ih": "Ligeira a moderada: aumentar a dose de acordo com a tolerabilidade individual; grave: sem dados.",
   "ped": "Não recomendado em crianças.",
   "gr": "Não usar na gravidez, salvo se estritamente necessário (toxicidade peri/pós-natal em animais; risco humano desconhecido).",
-  "tags": "anticolinesterasico, bradicardizante",
-  "fonte": "Ficha técnica Aricept 10 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61870), de 13-09-2024, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "anticolinesterasico, bradicardizante, qt",
+  "fonte": "Ficha técnica Aricept 10 mg comprimidos revestidos por película (AEMPS/CIMA, Espanha, nreg 61870), de 13-09-2024, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Não amamentar (desconhece-se a excreção no leite humano).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61870/FT_61870.html",
   "vias": "PO",
@@ -3098,6 +3133,11 @@
     "suxametonio",
     "prolongamento do bloqueio",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Oral: 1,5 mg 2×/dia com as refeições; aumentar para 3, 4,5 e 6 mg 2×/dia com intervalos ≥2 semanas conforme a tolerância (dose eficaz 3–6 mg 2×/dia; máx. 6 mg 2×/dia); se interrupção >3 dias, reiniciar com 1,5 mg 2×/dia.\nTransdérmico (apenas Alzheimer): 4,6 mg/24 h; após ≥4 semanas, 9,5 mg/24 h (dose eficaz recomendada); 13,3 mg/24 h só após ≥6 meses com 9,5 mg/24 h e deterioração cognitiva/funcional significativa; um sistema cada 24 h; se interrupção >3 dias, reiniciar com 4,6 mg/24 h.",
@@ -3105,8 +3145,8 @@
   "ih": "Ligeira a moderada: sem ajuste de dose; titular conforme a tolerabilidade. Grave: não estudada; cápsulas/solução oral utilizáveis com monitorização apropriada; adesivo: precaução especial na titulação.",
   "ped": "Sem utilização relevante na população pediátrica.",
   "gr": "Não usar na gravidez, a menos que seja claramente necessário (sem dados clínicos).",
-  "tags": "anticolinesterasico, bradicardizante",
-  "fonte": "RCM Exelon (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
+  "tags": "anticolinesterasico, bradicardizante, qt",
+  "fonte": "RCM Exelon (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Excretada no leite em animais; não amamentar durante o tratamento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/exelon-epar-product-information_pt.pdf",
   "vias": "PO, transdérmica",
@@ -3568,14 +3608,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/82446/FT_82446.html",
   "fonte": "RCM português de Atomoxetina Generis 10 mg cápsula (Infomed, MED ID 619907), consultado em 17-12-2026. Ficha técnica ATOMOXETINA CINFA 80 MG CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 82446), de 14-09-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado."
@@ -3760,14 +3806,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/44275/FT_44275.html",
   "fonte": "RCM português de Nozinan 25 mg/1 ml solução injetável (Infomed, MED ID 6293), consultado em 17-12-2026. Ficha técnica SINOGAN 100 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 44275), de 10-09-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado."
@@ -3784,14 +3836,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/107395041/FT_107395041.html",
   "fonte": "Ficha técnica INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA (AEMPS/CIMA, Espanha, nreg 107395041), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -3808,14 +3866,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes. Depressão do sistema nervoso central e estados comatosos. Doentes com síndromas depressivos ou síndroma de Parkinson. Síndroma congénito de prolongamento do intervalo QT ou história familiar deste síndroma, e história de arritmias cardíacas ou Torsades de Pointes. Prolongamento do intervalo QT adquirido, associado à utilização concomitante de fármacos conhecidos por prolongarem o intervalo QT, hipocaliémia ou hipomagnesémia conhecida, ou bradicárdia clinicamente significativa. Administração simultânea de fármacos inibidores do CYP 3A4 (como antimicóticos azóis, inibidores da protease antiviral, antibióticos macrólidos e nefazodona) e inibidores do CYP 2D6 (como a quinidina). Utilização concomitante com inibidores da recaptação de serotonina (tais como sertralina, paroxetina, citalopram e escitalopram).",
   "prec": "Mortalidade aumentada em doentes idosos com demência. Monitorização cardíaca obrigatória com ECG antes de iniciar e regularmente ao longo do tratamento devido ao risco de prolongamento do intervalo QT e arritmias ventriculares. Risco de tromboembolismo venoso. Risco de Síndrome Maligna dos Neurolépticos. Risco de discinésia tardia em tratamentos prolongados. Administração cuidadosa em doentes com história de convulsões. Surgimento de sintomas extrapiramidais. Genotipagem do CYP2D6 recomendada para doses iguais ou superiores a 4 mg/dia em adultos e idosos ou 0,05 mg/kg/dia em pediatria. Administração com precaução em doentes com doença hepática. Suspensão gradual do tratamento para evitar sintomas de abstinência aguda. Cuidados na regulação da temperatura corporal.",
   "intx": "Inibidores do CYP3A4 e CYP2D6: aumento acentuado dos níveis plasmáticos e risco de prolongamento do intervalo QT; contraindicada a associação. Fármacos que provocam prolongamento do intervalo QT (antiarrítmicos de Classe IA e III, antidepressivos tricíclicos, alguns tetracíclicos, outros antipsicóticos, anti-histamínicos, cisapride, bepridil, halofantrina e esparfloxacina): risco de prolongamento do intervalo QT; contraindicada a associação. Medicamentos que causam alterações eletrolíticas e diuréticos (em particular os que causam hipocaliémia): evitar a utilização concomitante. Sumo de toranja: inibe o metabolismo e deve ser evitado. Inibidores da recaptação de serotonina (sertralina, citalopram, paroxetina, escitalopram): aumento dos níveis de pimozida e/ou do intervalo QT; contraindicada a associação. Levodopa: Orap Forte pode alterar o efeito antiparkinsónico da levodopa.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT, torsade de pointes: contraindicado",
+      3
+    ]
+  ],
   "pos": "Doentes com esquizofrenia crónica (Adultos): 2 a 4 mg, via oral, uma vez por dia (de manhã), com aumentos semanais de 2 a 4 mg até efeito terapêutico satisfatório ou efeitos adversos excessivos; dose média de manutenção de 6 mg por dia (variando habitualmente entre 2 a 12 mg diários), com uma dose máxima diária de 20 mg.\nMetabolizadores fracos do CYP2D6 (Adultos e idosos): dose máxima de 4 mg/dia para doses iguais ou superiores a 4 mg/ml, sem aumentar antes dos 14 dias.\nPopulação Pediátrica: metade da dose referida para adultos. Metabolizadores fracos do CYP2D6 (Doentes pediátricos): dose não superior a 0,05 mg/kg/dia (com um máximo de 4 mg/dia) para doses iguais ou superiores a 0,05 mg/kg/dia, sem aumentar antes dos 14 dias.",
   "ir": "Sem recomendações específicas na FT.",
   "ih": "A FT não indica.",
   "ped": "A dose recomendada é metade da dose referida para adultos. A experiência da administração deste fármaco a doentes pediátricos com menos de 3 anos de idade é muito limitada.",
   "gr": "A segurança da administração de pimozida durante a gravidez não foi estabelecida. Os estudos em animais revelaram toxicidade reprodutiva. Não deve ser administrado a mulheres com possibilidade de engravidarem, particularmente durante o primeiro trimestre de gravidez, exceto se os benefícios para a mãe se sobrepusessem aos potenciais riscos para o feto. Recém-nascidos expostos a antipsicóticos no terceiro trimestre estão em risco de reações adversas (sintomas extrapiramidais, sintomas de abstinência, agitação, hipertonia, hipotonia, tremor, sonolência, dificuldade respiratória ou perturbações da alimentação), exigindo monitorização cuidadosa.",
   "al": "Orap Forte pode ser excretado através do leite materno. No caso de ser essencial a administração de Orap Forte, a amamentação deverá ser interrompida.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49504/FT_49504.html",
   "fonte": "RCM português de Orap Forte 4 mg comprimido (Infomed, MED ID 6466), consultado em 17-12-2026. Ficha técnica ORAP FUERTE 4 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 49504), de 13-10-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3832,14 +3896,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT, torsade de pointes: contraindicado",
+      3
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61584/FT_61584.html",
   "fonte": "Ficha técnica SERDOLECT 12 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 61584), de 14-09-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -3856,14 +3926,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes. Tumores prolactino-dependentes associados, como por exemplo, tumores da hipófise (prolactinomas) e cancro da mama. Feocromocitoma. Associação com levodopa ou medicamentos antiparkinsónicos (incluindo ropinirol). Porfiria aguda.",
   "prec": "Risco de Síndrome Maligna dos Neurolépticos (SMN). Precaução em doentes com doença de Parkinson. Monitorização da glicémia em doentes com diabetes mellitus ou fatores de risco. Monitorização rigorosa em doentes com antecedentes de epilepsia. Precaução em doentes idosos e crianças. Risco de prolongamento do intervalo QT e arritmias ventriculares graves. Precaução em doentes com fatores de risco de AVC, tromboembolismo venoso, história de cancro da mama, hipertensão, glaucoma, ileus, estenose digestiva congénita, retenção urinária ou hiperplasia da próstata. Doentes idosos com psicose relacionada com demência têm risco aumentado de morte. Vigiar discrasias sanguíneas e infeções inexplicáveis. Contém lactose.",
   "intx": "Levodopa, medicamentos antiparkinsónicos (incluindo ropinirol): antagonismo recíproco dos efeitos; contraindicado. Álcool: potenciação dos efeitos sedativos dos neurolépticos; evitar ingestão de bebidas alcoólicas e medicamentos com álcool. Medicamentos que prolongam o intervalo QT ou induzem torsades de pointes (indutores de bradicardia, hipocaliémia, antiarrítmicos da classe Ia e III, e outros): risco de arritmia; associação não recomendada e corrigir hipocaliémia. Medicamentos anti-hipertensores: efeito anti-hipertensor e risco de aumento de hipotensão ortostática; ter em atenção. Depressores do SNC (narcóticos, analgésicos, anti-histamínicos sedativos H1, barbitúricos, benzodiazepinas, ansiolíticos, clonidina e derivados): depressão adicional; ter em atenção. Antiácidos e sucralfato: diminuição da absorção da sulpirida; administrar sulpirida pelo menos duas horas antes. Lítio: aumenta o risco de reações adversas extrapiramidais; descontinuar ambos aos primeiros sinais de neurotoxicidade.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT, torsade de pointes: contraindicado",
+      3
+    ]
+  ],
   "pos": "Estados depressivos com lentificação, abulia e apragmatismo: 100 a 200 mg por dia, via oral, divididos em tomadas, regular pelo médico. Sintomas deficitários das psicoses: 100 a 200 mg por dia (2 a 4 cápsulas), via oral, regular pelo médico. Psicoses com ideias delirantes ou alucinações: 600 a 1200 mg por dia (Dogmatil Forte, 3 a 6 comprimidos por dia), via oral, podendo ir em certos casos até 2000 mg por dia (10 comprimidos por dia).",
   "ir": "Em caso de insuficiência renal a dose deve ser reduzida.",
   "ih": "Sem recomendações específicas na FT.",
   "ped": "População pediátrica: É aconselhável a solução oral, em média 5 mg/Kg/dia, dividida em 3 ou 4 tomas. A eficácia e segurança da sulpirida não foram completamente estudadas, pelo que deve ter-se particular atenção aquando da prescrição a crianças.",
   "gr": "A utilização de sulpirida não é recomendada durante a gravidez e em mulheres com potencial para engravidar que não utilizam métodos contracetivos eficazes, a menos que os benefícios justifiquem os potenciais riscos. Recém-nascidos expostos a antipsicóticos no terceiro trimestre estão em risco de reações adversas, incluindo sintomas extrapiramidais e/ou de abstinência, exigindo monitorização cuidadosa.",
   "al": "A sulpirida é excretada no leite materno em quantidades elevadas, nalguns casos muito acima do valor aceitável de 10% da dose ajustada ao peso materno. Deve ser tomada uma decisão sobre a descontinuação da amamentação ou a abstenção da terapêutica com sulpirida, tendo em conta o benefício da amamentação para a criança e o benefício da terapêutica para a mulher.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48558/FT_48558.html",
   "fonte": "RCM português de Dogmatil 50 mg cápsula (Infomed, MED ID 2762), consultado em 18-12-2026. Ficha técnica DOGMATIL FUERTE 200 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 48558), de 27-09-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3880,14 +3956,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes. Prolongamento conhecido do intervalo QT. Síndrome do intervalo QT longo congénito. Enfarte agudo do miocárdio recente. Insuficiência cardíaca descompensada. Arritmias tratadas com medicamentos antiarrítmicos das classes IA e III. Terapêutica concomitante com medicamentos que prolongam o intervalo QT, tais como antiarrítmicos de Classe IA e III, trióxido de arsénio, halofantrina, acetato de levometadil, mesoridazina, tioridazina, pimozida, esparfloxacina, gatifloxacina, moxifloxacina, mesilato de dolasetron, mefloquina, sertindol ou cisaprida.",
   "prec": "Não exceder a dose máxima recomendada devido ao prolongamento do intervalo QT relacionado com a dose e falta de confirmação de perfil de segurança acima de 160 mg/dia (ou acima de 160 mg/dia para crianças com peso ≥45 kg e 80 mg/dia para crianças com peso <45 kg). Necessidade de precaução na utilização concomitante com outros medicamentos de ação central e com o álcool. Risco de síndrome da serotonina em combinação com medicamentos serotoninérgicos como os ISRS. Monitorização cuidadosa de recém-nascidos expostos a antipsicóticos no terceiro trimestre de gravidez por risco de sintomas extrapiramidais e/ou de abstinência.",
   "intx": "Medicamentos que prolongam o intervalo QT (antiarrítmicos de classe IA e III, trióxido de arsénio, halofantrina, acetato de levometadil, mesoridazina, tioridazina, pimozida, esparfloxacina, gatifloxacina, moxifloxacina, mesilato de dolasetron, mefloquina, sertindol, cisaprida): efeito aditivo e prolongamento do intervalo QT; não deverá ser administrada concomitantemente. Medicamentos de ação central e álcool: precaução na utilização concomitante. Indutores da CYP3A4 e p-gp (carbamazepina, rifampicina, hipericão/Erva de S. João): diminuição das concentrações de ziprasidona (a carbamazepina diminui a exposição em aproximadamente 35%). Medicamentos serotoninérgicos (ex: ISRS): risco de síndrome da serotonina; monitorizar sintomas.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT, torsade de pointes: contraindicado",
+      3
+    ]
+  ],
   "pos": "Tratamento agudo da esquizofrenia e dos episódios de mania da perturbação bipolar (adultos): 40 mg, duas vezes ao dia, via oral, com intervalo de 12 horas, podendo ser ajustada até um máximo de 80 mg duas vezes ao dia (máximo 160 mg/dia); a dose máxima pode ser atingida ao 3º dia; na terapêutica de manutenção da esquizofrenia, administrar a dose efetiva mais baixa, podendo 20 mg duas vezes ao dia ser suficiente. Tratamento agudo da mania bipolar (doentes pediátricos 10 a 17 anos): dose única de 20 mg no dia 1, administrada com alimentos; depois, administrar dividida em duas doses diárias, titulada durante 1-2 semanas para o intervalo alvo de 120-160 mg/dia para doentes com peso ≥45 kg, ou 60-80 mg/dia para doentes com peso <45 kg; doseamento posterior ajustado com base no estado clínico dentro do intervalo 80-160 mg/dia para doentes com peso ≥45 kg, ou 40-80 mg/dia para doentes com peso <45 kg. As cápsulas devem ser administradas com alimentos e engolidas inteiras, sem mastigar, esmagar ou abrir.",
   "ir": "Não é necessário qualquer ajuste de dose nos doentes com compromisso da função renal.",
   "ih": "Nos doentes com insuficiência hepática devem ser consideradas doses mais baixas.",
   "ped": "Segurança e eficácia em doentes pediátricos com esquizofrenia não estabelecidas. Em crianças e adolescentes com 10-17 anos, indicada para episódios de mania ou mistos na perturbação bipolar conforme posologia própria.",
   "gr": "Não se recomenda a administração de ziprasidona durante a gravidez, a não ser que o benefício esperado compense o risco potencial para o feto. Os recém-nascidos expostos a antipsicóticos durante o terceiro trimestre de gravidez estão em risco de reações adversas como sintomas extrapiramidais e/ou de abstinência, pelo que devem ser monitorizados cuidadosamente. Zeldox não deve ser utilizado durante a gravidez a menos que seja claramente necessário, e a descontinuação não deve ser abrupta.",
   "al": "As doentes devem ser aconselhadas a não amamentar se estiverem a receber ziprasidona. Se o tratamento for necessário, deverá interromper-se o aleitamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/80958/FT_80958.html",
   "fonte": "RCM português de Zeldox 60 mg cápsula (Infomed, MED ID 33213), consultado em 18-12-2026. Ficha técnica ZIPRASIDONA CINFA 20 MG CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 80958), de 03-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3904,14 +3986,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes mencionados na secção 6.1. Colapso circulatório, nível de consciência diminuído devido a qualquer causa (ex. intoxicação com álcool, barbitúricos ou opiáceos), coma.",
   "prec": "Risco de síndrome maligna dos neurolépticos. Utilizar com precaução em doentes com síndrome cerebral orgânica, convulsões e doença hepática avançada. Pode modificar a resposta à insulina e glucose sendo necessário o ajuste da terapêutica antidiabética em doentes diabéticos. Pode causar prolongamento QT, devendo ser usado com precaução em indivíduos suscetíveis e com história de perturbações cardiovasculares; evitar tratamento concomitante com outros antipsicóticos. Notificação de casos de tromboembolismo venoso. Utilizar com precaução em doentes com fatores de risco para AVC. Idosos com demência têm um risco ligeiramente aumentado de morte; o medicamento não está indicado para o tratamento de perturbações de comportamento relacionadas com demência.",
   "intx": "Álcool: pode aumentar o efeito sedativo; atitude: precaução.\nBarbitúricos e outros depressores do SNC: pode aumentar o efeito; atitude: precaução.\nFármacos anti-hipertensores: o efeito pode ser aumentado ou reduzido, sendo o efeito anti-hipertensor da guanetidina e compostos similares reduzido; atitude: precaução.\nLítio: aumenta o risco de neurotoxicidade e o intervalo QT; atitude: precaução e evitar.\nAntidepressivos tricíclicos: inibem mutuamente o metabolismo; atitude: precaução.\nLevodopa e fármacos adrenérgicos: pode reduzir o efeito; atitude: precaução.\nMetoclopramida e piperazina: aumenta os riscos de perturbações extrapiramidais; atitude: precaução.\nInibidores da CYP2D6: pode levar à diminuição da depuração do zuclopentixol; atitude: precaução.\nFármacos que prolongam significativamente o intervalo QT (antiarrítmicos de classe Ia e III, tioridazina, eritromicina, terfenadina, astemizole, gatifloxacina, moxifloxacina, cisaprida, lítio): exacerbação do prolongamento QT; atitude: coadministração deve ser evitada.\nFármacos causadores de distúrbios eletrolíticos (tiazidas): hipocaliemia que pode aumentar o risco de prolongamento QT e arritmias malignas; atitude: utilizar com precaução.\nFármacos que aumentam a concentração plasmática de acetato de zuclopentixol: atitude: utilizar com precaução.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Tratamento inicial de psicoses agudas, mania e exacerbações de psicoses crónicas: 50 a 150 mg, intramuscular, repetida com um intervalo de 2 a 3 dias se necessário (inscrição adicional possível 24 a 48 horas após a primeira), com duração máxima de duas semanas, dose máxima acumulada de 400 mg e máximo de quatro injeções por tratamento; dose máxima por injeção em idosos: 100 mg.\nMudança para zuclopentixol oral (após tratamento com 100 mg de acetato de zuclopentixol): 40 mg diários 2 a 3 dias após a última injeção, podendo ser aumentada 10 mg a 20 mg a cada 2 a 3 dias para 75 mg ou mais diários.\nMudança para decanoato de zuclopentixol: 200-400 mg administrados concomitantemente com a última injeção de 100 mg de acetato de zuclopentixol, repetidos de 2 em 2 semanas.",
   "ir": "Cisordinol Acutard pode ser administrado nas doses habituais a doentes com função renal diminuída.",
   "ih": "Os doentes com função hepática comprometida devem receber metade das dosagens recomendadas e, se possível, é recomendada a determinação dos níveis séricos.",
   "ped": "Cisordinol Acutard não é recomendado em crianças devido à ausência de experiência clínica.",
   "gr": "Acetato de zuclopentixol não deve ser administrado durante a gravidez a menos que os benefícios esperados para a doente compensem os riscos teóricos para o feto. Os recém-nascidos expostos a antipsicóticos durante o terceiro trimestre de gravidez estão em risco de reações adversas, incluindo sintomas extrapiramidais e/ou sintomas de abstinência, exigindo monitorização cuidadosa.",
   "al": "O aleitamento pode ser mantido durante a terapêutica com o acetato de zuclopentixol se for considerado de importância clínica, uma vez que a concentração no leite materno é baixa e não é provável que afete a criança (dose inferior a 1% da dose materna corrigida relativamente ao peso), mas é recomendada a observação da criança, particularmente nas primeiras 4 semanas após o nascimento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60875/FT_60875.html",
   "fonte": "RCM português de Cisordinol Acutard 50 mg/1 ml solução injetável (Infomed, MED ID 1840), consultado em 18-12-2026. Ficha técnica CLOPIXOL ACUFASE 50 mg/ml SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 60875), de 09-10-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3928,14 +4016,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes ou sensibilidade cruzada aos antidepressivos tricíclicos do grupo das dibenzazepinas. Administração em combinação com, ou no período de 14 dias antes ou após tratamento com um inibidor da MAO, bem como tratamento concomitante com inibidores seletivos e reversíveis da MAO-A (como a moclobemida). Enfarte do miocárdio recente. Síndrome congénita do intervalo QT prolongado.",
   "prec": "Aumento do risco de ideação suicida, autoagressividade e suicídio em adultos jovens e doentes com perturbações psiquiátricas, exigindo monitorização rigorosa em particular na fase inicial ou alteração posológica. Precaução em doentes com perturbações cardiovasculares, insuficiência cardiovascular, perturbações da condução ou arritmias, com recomendação de monitorização cardíaca e ECG. Risco de prolongamento do intervalo QTc e Torsades de Pointes, devendo ser evitada a hipocaliemia prévia e a coadministração com fármacos que prolongam o QTc ou agentes serotonérgicos. Risco de síndrome serotoninérgica com agentes serotonérgicos. Diminuição do limiar convulsivo, exigindo extrema precaução em epilepsia ou fatores predisponentes. Propriedades anticolinérgicas exigem precaução em glaucoma de ângulo fechado, retenção urinária, obstipação crónica ou utilizadores de lentes de contacto. Risco de hipotensão postural, crises hipertensivas em feocromocitoma ou neuroblastoma, e precaução em hipertiroidismo. Afeta significativamente a capacidade de conduzir e utilizar máquinas.",
   "intx": "Inibidores da MAO: risco de crises hipertensivas e síndrome serotoninérgica; contraindicado associar ou respeitar 14 dias de intervalo. Diuréticos: originam hipocaliemia que aumenta o risco de QTc longo e Torsades de Pointes; tratar hipocaliemia antes da administração. Antiarrítmicos (quinidina, propafenona): inibidores potentes do CYP2D6 não devem ser usados com tricíclicos. ISRS (fluoxetina, paroxetina, sertralina, fluvoxamina): aumentam concentrações plasmáticas de clomipramina e efeitos serotoninérgicos; respeitar washout de 2 a 3 semanas para a fluoxetina. Agentes serotoninérgicos (ISRS, IRSNa, tricíclicos, lítio, buprenorfina/opioides): risco de síndrome serotoninérgica. Terbinafina: acréscimo da exposição ou acumulação de clomipramina; pode requerer ajuste de dose. Cimetidina: pode aumentar concentrações plasmáticas; reduzir a dose de tricíclicos. Contraceptivos orais (doses elevadas, 50 mcg/dia): monitorizar resposta e ajustar dose se necessário. Neurolépticos: níveis plasmáticos aumentados, limiar convulsivo diminuído; tioridazina pode produzir arritmias graves. Metilfenidato: pode aumentar concentrações plasmáticas; pode ser necessária redução de dose. Valproato: aumento dos níveis plasmáticos de clomipramina e desmetilclomipramina. Toranja, sumo de toranja ou sumo de arando: aumento das concentrações plasmáticas. Rifampicina e anticonvulsivantes (barbituratos, carbamazepina, fenobarbital, fenitoína): diminuem as concentrações plasmáticas e a eficácia. Fumar cigarros: diminuição das concentrações plasmáticas no estado estacionário. Colestipol e colestiramina: diminuem níveis plasmáticos; administrar clomipramina pelo menos 2 horas antes ou 4-6 horas após a resina. Erva de São João (Hypericum perforatum): diminui as concentrações plasmáticas. Agentes anticolinérgicos: potenciação de efeitos sobre o olho, SNC, intestinos e bexiga. Bloqueadores adrenérgicos neuronais (guanetidina, betanidina, reserpina, clonidina, alfa-metildopa): diminuição ou abolição dos efeitos anti-hipertensivos. Depressores do SNC (álcool, barbitúricos, benzodiazepinas, anestésicos): potenciação dos efeitos depressores. Fármacos simpaticomiméticos (adrenalina, noradrenalina, isoprenalina, efedrina, fenilefrina): potenciação dos efeitos cardiovasculares. Anticoagulantes cumarínicos (varfarina): monitorização cuidadosa da protrombina plasmática.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Depressão, síndromes obsessivo-compulsivas e fobias (adultos): dose inicial de 50-75 mg/dia (1 comprimido de libertação prolongada de 75 mg 1x/dia à hora de deitar, de preferência à noite); aumentar gradualmente para 100-150 mg (2 comprimidos de libertação prolongada de 75 mg) durante a primeira semana; dose de manutenção ajustada para 50-100 mg (1 comprimido de libertação prolongada de 75 mg). Crises de pânico, agorafobia (adultos): iniciar com 1 comprimido revestido de 10 mg/dia, posologia diária varia entre 25 e 100 mg, podendo ser aumentada até 150 mg se necessário. Catalepsia associada a narcolepsia (adultos): dose diária de 25-75 mg. Condições dolorosas crónicas (adultos): 10-150 mg/dia, individualizada. População geriátrica (idade >= 65 anos): dose inicial de 10 mg/dia, aumentada para um nível ótimo de 30-75 mg por dia alcançado após 10 dias e mantida até ao final do tratamento. Síndromes obsessivo-compulsivas (crianças e adolescentes): dose inicial de 25 mg/dia, aumentada gradualmente durante as primeiras 2 semanas até um máximo diário de 3 mg/kg ou 100 mg (o que for inferior), e posteriormente até um máximo diário de 3 mg/kg ou 200 mg (o que for inferior). Enurese noturna (crianças 5-8 anos): 20-30 mg diários. Enurese noturna (crianças 9-12 anos): 25-50 mg diários. Enurese noturna (crianças > 12 anos): 25-75 mg diários.",
   "ir": "Anafranil deve ser utilizado com precaução em doentes com compromisso renal.",
   "ih": "Anafranil deve ser utilizado com precaução em doentes com compromisso hepático.",
   "ped": "Não se recomenda a utilização de Anafranil em crianças e adolescentes (0-17 anos de idade) no tratamento de estados depressivos, fobias, ataques de pânico, cataplexia acompanhada de narcolepsia e condições dolorosas crónicas. Não existem dados disponíveis em crianças com menos de 5 anos de idade para enurese noturna.",
   "gr": "Anafranil deve ser evitado durante a gravidez, exceto em caso de os benefícios previstos justificarem os potenciais riscos para o feto. Os recém-nascidos cujas mães tenham sido submetidas a tratamento com antidepressivos tricíclicos até ao termo apresentaram sintomas de abstinência (dispneia, letargia, cólicas, irritabilidade, hipotensão ou hipertensão e tremores/espasmos/convulsões). Para evitar tais sintomas, deve proceder-se ao desmame gradual pelo menos 7 semanas antes da data prevista para o termo.",
   "al": "Uma vez que a substância ativa passa ao leite materno, o tratamento com Anafranil deve ser gradualmente retirado, ou deve-se proceder ao desmame da criança, caso a doente se encontre a amamentar.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO, IV, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49656/FT_49656.html",
   "fonte": "RCM português de Anafranil 75 mg comprimido de libertação prolongada (Infomed, MED ID 408), consultado em 18-12-2026. Ficha técnica ANAFRANIL 10 MG COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 49656), de 26-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3952,14 +4046,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes ou sensibilidade cruzada aos antidepressivos tricíclicos do grupo das dibenzazepinas. Administração em combinação ou no período de 14 dias antes ou após o tratamento com inibidores da MAO, bem como terapêutica concomitante com inibidores reversíveis e seletivos da MAO-A, como a moclobemida. Enfarte do miocárdio recente, insuficiência cardíaca, perturbações da condução e da história de perturbações da condução. Glaucoma. Porfiria. Hiperplasia da próstata, estenose pilórica e outras estenoses dos sistemas gastrointestinal e génito-urinário. Doenças do fígado. Confirmação ou suspeita de gravidez. Amamentação. Doentes com idade inferior a 18 anos de idade quando o Tofranil é indicado para depressão.",
   "prec": "Risco de suicídio e ideação suicida, especialmente nas fases iniciais do tratamento ou em doentes com menos de 25 anos. Risco de eventos cardiovasculares, prolongamento do intervalo QTc, taquicardia e hipotensão ortostática, exigindo monitorização cardíaca e ECG em doentes com doença cardiovascular ou idosos. Risco de síndrome serotoninérgica quando associado a outros agentes serotoninérgicos. Diminuição do limiar convulsivo, exigindo extremo cuidado em doentes com epilepsia. Efeitos anticolinérgicos com precaução em glaucoma de ângulo fechado, retenção urinária, obstipação crónica ou uso de lentes de contacto. Monitorização hematológica periódica devido a raros casos de agranulocitose e depressão medular. Evitar a suspensão abrupta do tratamento para prevenir sintomas de descontinuação.",
   "intx": "Inibidores da MAO: risco de crises hipertensivas, hiperpirexia, mioclonias, agitação, convulsoes, delírio e coma; não administrar pelo menos 2 semanas após a suspensão. ISRS e outros agentes serotoninérgicos: efeitos aditivos e risco de síndrome serotoninérgica, além de aumento de concentrações plasmáticas por inibição do CYP2D6 ou CYP1A2. Depressores do SNC: potenciação dos efeitos do álcool e de outras substâncias depressoras centrais. Neurolépticos: aumento dos níveis plasmáticos, descida do limiar das convulsões e risco de arritmias cardíacas graves com tioridazina. Antifúngico oral (terbinafina): aumento da exposição e acumulação de imipramina e desipramina. Bloqueadores neuronais adrenérgicos: diminuição ou anulação dos efeitos anti-hipertensivos de guanetidina, betanidina, reserpina, clonidina e a-metil-dopa. Anticoagulantes: potenciação dos efeitos anticoagulantes dos fármacos cumarínicos. Fármacos anticolinérgicos: potenciação dos efeitos no olho, SNC, intestino e bexiga. Fármacos simpaticomiméticos: potenciação dos efeitos cardiovasculares e facilitação de hipotensão e arritmias com L-dopa. Indutores das enzimas hepáticas: aceleração do metabolismo e diminuição das concentrações plasmáticas de imipramina.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Depressão e síndromes depressivas (doentes em ambulatório): iniciar o tratamento com 25 mg 1 a 3x/dia, via oral, aumentando a dose diária gradualmente até aos 150-200 mg no final da primeira semana e mantendo até clara melhoria; dose de manutenção geralmente 50-100 mg/dia.\nDepressão e síndromes depressivas (doentes hospitalizados): iniciar o tratamento com 25 mg 3x/dia, via oral, aumentando em 25 mg/dia até 200 mg; em casos graves até 100 mg 3x/dia; dose de manutenção geralmente 100 mg/dia.\nAtaques de pânico: inicialmente um comprimido de 10 mg/dia, via oral, aumentando dependendo da tolerância até resposta desejada (dose diária entre 75 mg e 150 mg, podendo ir a 200 mg se necessário); não suspender durante 6 meses e reduzir lentamente.\nEstados dolorosos crónicos: dose individualizada de 25-300 mg/dia, via oral; geralmente suficiente 25-75 mg/dia.\nDoentes idosos: iniciar o tratamento com 1 comprimido de 10 mg/dia, via oral, aumentando gradualmente para 30-50 mg/dia alcançada após cerca de 10 dias.\nEnurese noturna: dose recomendada de 1,7 mg/Kg/dia, via oral, em toma única após a refeição da noite (ou às 16:00 h se urinam ao princípio da noite); dose inicial em 5-8 anos: 2 a 3 comprimidos de 10 mg; 9-12 anos: 1-2 comprimidos de 25 mg; mais de 12 anos: 1-3 comprimidos de 25 mg; continuar durante 1-3 meses após resposta e reduzir gradualmente.",
   "ir": "Os antidepressivos tricíclicos devem ser usados com precaução em doentes com doença renal avançada. A dose deve ser reduzida.",
   "ih": "Os antidepressivos tricíclicos devem ser usados com precaução em doentes com doença hepática. A dose deve ser reduzida.",
   "ped": "Não se recomenda a utilização de Tofranil em crianças e adolescentes (0-17 anos de idade) no tratamento da depressão, crises de pânico, estados dolorosos crónicos e terrores noturnos. Na enurese noturna, contraindicado/não recomendado em crianças com menos de 5 anos de idade por falta de experiência.",
   "gr": "O tratamento com Tofranil deve ser evitado durante a gravidez, a menos que os benefícios esperados justifiquem o potencial risco para o feto, pois a imipramina pode causar perturbações do desenvolvimento. Recém-cuidados cujas mães tomaram antidepressivos tricíclicos até ao parto apresentaram sintomas de abstinência (dispneia, letargia, cólicas, irritabilidade, hipotensão ou hipertensão, tremor ou espasmos), pelo que deve, se possível, ser gradualmente retirado pelo menos 7 semanas antes da data prevista para o parto.",
   "al": "Dado que a imipramina e o seu metabolito desmetilimipramina passam para o leite materno em pequenas quantidades, deve suspender-se, gradualmente, o tratamento com Tofranil ou aconselhar-se a mãe a cessar a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/40366/FT_40366.html",
   "fonte": "RCM português de Tofranil 10 mg comprimido revestido (Infomed, MED ID 8526), consultado em 18-12-2026. Ficha técnica TOFRANIL 10 mg COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 40366), de 15-09-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3976,14 +4076,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/51648/FT_51648.html",
   "fonte": "Ficha técnica LUDIOMIL 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 51648), de 15-09-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -4000,14 +4106,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes mencionados na secção 6.1. Mania. Doença hepática grave. Uso concomitante de mianserina com inibidores da monoaminaoxidase (IMAO).",
   "prec": "Utilização em crianças e adolescentes com idade inferior a 18 anos. Suicídio/ideação suicida ou agravamento da situação clínica. Depressão da medula óssea (granulocitopenia ou agranulocitose). Precipitação de hipomania em pessoas suscetíveis com doença depressiva bipolar. Precauções ao tratar doentes com diabetes, doença cardíaca, insuficiência hepática ou insuficiência renal. Prolongamento do intervalo QT e arritmias ventriculares (incluindo Torsades de Pointes). Glaucoma com ângulo estreito ou sintomas indicativos de hipertrofia prostática. Icterícia. Convulsões (epilepsia).",
   "intx": "Álcool: pode potenciar a ação depressora sobre o sistema nervoso central; evitar a toma de bebidas alcoólicas.\nInibidores da MAO (como moclobemida, tranilcipromina e linezolida): não deve ser administrada concomitantemente ou dentro de duas semanas após a suspensão; esperar cerca de duas semanas antes de iniciar IMAO após mianserina.\nAnti-hipertensores (betanidina, clonidina, metildopa, guanetidina, propanolol, isolados ou com hidralazina): não há interação, mas é aconselhável vigiar a pressão arterial.\nAntiepiléticos indutores do CYP3A4 (fenitoína, carbamazepina): pode resultar na diminuição dos níveis plasmáticos de mianserina; considerar ajuste posológico.\nDerivados cumarínicos (varfarina): pode afetar o metabolismo, necessitando de vigilância clínica.\nMedicamentos que prolongam o intervalo QTc (alguns antipsicóticos e antibióticos): aumenta o risco de prolongamento do intervalo QT e/ou arritmias ventriculares.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "População adulta: Dose inicial recomendada de 30 mg por dia, via oral, com um pouco de água e engolidos sem mastigar, podendo ser aumentada gradualmente em intervalos de poucos dias; dose diária eficaz habitualmente entre 60 e 90 mg. A dose diária pode ser tomada em doses repartidas ou, preferencialmente, numa dose única à noite.\nPopulação idosa: Dose inicial de 30 mg por dia, via oral, com um pouco de água e engolidos sem mastigar, podendo ser aumentada gradualmente em intervalos de poucos dias; uma dose inferior à habitualmente utilizada em adultos pode ser suficiente.",
   "ir": "Ao tratar doentes com insuficiência renal, deverão ser tomadas as precauções habituais e as dosagens de qualquer outra terapêutica concomitante devem ser mantidas sob vigilância.",
   "ih": "Em doentes com alterações da função hepática dever-se-á considerar o ajustamento da dose. Doença hepática grave está contraindicada.",
   "ped": "Tolvon não deve ser utilizado em crianças e adolescentes com idade inferior a 18 anos.",
   "gr": "Os benefícios do uso de Tolvon durante a gravidez deverão ser ponderados em relação aos possíveis riscos para o feto.",
   "al": "Os benefícios do uso de Tolvon durante o aleitamento deverão ser ponderados em relação aos possíveis riscos para o recém-nascido.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54407/FT_54407.html",
   "fonte": "RCM português de Tolvon 30 mg comprimido revestido (Infomed, MED ID 8540), consultado em 18-12-2026. Ficha técnica LANTANON 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 54407), de 29-04-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4024,14 +4136,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48462/FT_48462.html",
   "fonte": "RCM português de Norterol 25 mg comprimido revestido (Infomed, MED ID 6247), consultado em 18-12-2026. Ficha técnica NORFENAZIN 10 MG COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 48462), de 24-07-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado."
@@ -4072,14 +4190,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/40115/FT_40115.html",
   "fonte": "Ficha técnica SURMONTIL 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 40115), de 03-07-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -4240,14 +4364,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes. Depuração da creatinina inferior a 9 ml/min. Compromisso hepático grave (pontuação superior a 9 na escala de Child-Pugh). Doentes que apresentem simultaneamente compromisso renal e hepático significativos.",
   "prec": "O diagnóstico de demência do tipo Alzheimer deve ser feito por especialistas e o tratamento iniciado sob supervisão médica com um prestador de cuidados. Interromper ao primeiro sinal de erupção cutânea devido a reações cutâneas graves (síndrome Stevens-Johnson e pustulose exantematosa aguda generalizada). Monitorizar o peso dos doentes. Precaução em cardiopatias (bradicardia, bloqueios auriculoventriculares, doença do nódulo sinusal, prolongamento QTc, doença cardiovascular), doenças gastrointestinais com risco de úlcera péptica (não recomendado em obstrução ou recuperação de cirurgia gastrointestinal), doenças do sistema nervoso (convulsões, sintomas extrapiramidais, doença cerebrovascular), doenças respiratórias (asma grave, DPOC, infeção pulmonar ativa), obstrução do fluxo urinário ou recuperação de cirurgia à bexiga, e potenciação do relaxamento muscular tipo succinilcolina na anestesia. Contém sacarose.",
   "intx": "Outros colinomiméticos: administrar simultaneamente não deve; evitar associação. Medicação anticolinérgica: antagoniza o efeito; monitorizar na interrupção abrupta. Medicamentos que reduzem significativamente a frequência cardíaca (digoxina, bloqueadores beta, bloqueadores dos canais de cálcio, amiodarona) e indutores de torsades de pointes: interação farmacodinâmica com risco de bradicardia ou torsades de pointes; ter especial precaução, considerar ECG. Succinilcolina: potenciasse o relaxamento muscular durante a anestesia; precaução. Inhibidores potentes do CYP2D6 (paroxetina, quinidina, fluoxetina) ou do CYP3A4 (cetoconazol, eritromicina, ritonavir): aumentam a biodisponibilidade da galantamina e reações adversas colinéricas; considerar redução da dose de manutenção com base na tolerabilidade.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Demência de tipo Alzheimer ligeira a moderadamente grave: 8 mg/dia, oral, de manhã, durante 4 semanas. A dose de manutenção inicial é de 16 mg/dia durante pelo menos 4 semanas; pode ser considerado um aumento até 24 mg/dia a nível individual após avaliação, sendo a dose reduzida para 16 mg/dia em doentes que não mostram aumento de resposta ou não toleram 24 mg/dia. As cápsulas devem ser engolidas inteiras com líquidos, uma vez por dia, de manhã, preferencialmente com alimentos, sem mastigar ou fragmentar.",
   "ir": "ClCr ≥9 ml/min: não necessita de ajuste de dose; ClCr <9 ml/min: contraindicado.",
   "ih": "Compromisso hepático ligeiro: não é necessário o ajuste da dose. Compromisso hepático moderado (pontuação 7-9 na escala Child-Pugh): iniciar com 8 mg cápsulas de libertação prolongada uma vez por dia, de preferência de manhã, durante 1 semana, continuando depois com 8 mg uma vez por dia durante 4 semanas; as doses diárias não devem exceder 16 mg. Compromisso hepático grave (pontuação superior a 9 na escala de Child-Pugh): contraindicado.",
   "ped": "A utilização de galantamina na população pediátrica não se considera relevante.",
   "gr": "Não estão disponíveis dados clínicos sobre gravidezes expostas à galantamina. Os estudos em animais revelam toxicidade reprodutiva. Deve ter-se precaução na prescrição a mulheres grávidas.",
   "al": "Não se sabe se a galantamina é excretada no leite humano e não existem estudos em mulheres a amamentar. As mulheres que estiverem a tomar galantamina não devem amamentar.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77289/FT_77289.html",
   "fonte": "RCM português de Reminyl 16 mg cápsula de libertação prolongada (Infomed, MED ID 39224), consultado em 18-12-2026. Ficha técnica GALANTAMINA CINFA 16 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG (AEMPS/CIMA, Espanha, nreg 77289), de 16-07-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -5534,14 +5664,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
-  "tags": "rascunho-infomed",
+  "tags": "rascunho-infomed, qt",
   "fonte": "RCM português de Tercian 100 mg comprimido revestido (Infomed, MED ID 8391), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8391&tipo_doc=rcm"
 },
@@ -5557,14 +5693,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes mencionados na secção 6.1. Colapso circulatório, nível de consciência diminuído devido a qualquer causa (ex. intoxicação por álcool, barbitúricos ou opiáceos), coma.",
   "prec": "Possibilidade de desenvolvimento de síndrome maligna dos neurolépticos. Utilizar com precaução em doentes com síndrome cerebral orgânica, convulsões e doença hepática avançada. Não recomendado na gama posológica inferior em doentes excitáveis ou hiperativos devido ao efeito ativador. Pode modificar as respostas à insulina e à glicose, requerendo ajuste da terapêutica antidiabética em doentes diabéticos. Risco de prolongamento QT e arritmias malignas, devendo ser usado com precaução em indivíduos suscetíveis e com perturbações cardiovasculares, evitando tratamento concomitante com outros antipsicóticos. Notificação de tromboembolismo venoso (TEV), leucopenia, neutropenia e agranulocitose. Precaução com combinações mielosupressivas. Em idosos com demência, risco aumentado de efeitos adversos cerebrovasculares e mortalidade aumentada; não está indicado para perturbações de comportamento relacionadas com demência.",
   "intx": "Álcool, barbitúricos e outros depressores do SNC: acentuação dos efeitos sedativos; atitude: utilizar com precaução.\nAnti-hipertensores: o efeito anti-hipertensor da guanetidina e compostos de ação semelhante é reduzido; atitude: monitorizar.\nLítio: aumenta o risco de neurotoxicidade; atitude: evitar lítio.\nAntidepressivos tricíclicos: inibem mutuamente o metabolismo; atitude: monitorizar.\nLevodopa e fármacos adrenérgicos: decanoato de flupentixol pode reduzir o seu efeito; atitude: monitorizar.\nMetoclopramida e piperazina: aumenta o risco de perturbações extrapiramidais; atitude: monitorizar.\nFármacos que prolongam o intervalo QT (antiarrítmicos de classe Ia e III, alguns antipsicóticos, macrólidos, anti-histamínicos, quinolonas, cisaprida, lítio): exacerbação do prolongamento QT; atitude: a coadministração deve ser evitada.\nTiazidas e fármacos causadores de distúrbios eletrolíticos ou que aumentam a concentração plasmática de decanoato de flupentixol: aumentam o risco de prolongamento QT e arritmias; atitude: utilizar com precaução.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Tratamento de manutenção da esquizofrenia em doentes calmos: 20-60 mg de Fluanxol Retard, via intramuscular, de 2-2 a 4-4 semanas.\nTratamento de manutenção da esquizofrenia em doentes moderadamente agitados: Fluanxol Retard 50-200 mg, via intramuscular, de 2-2 a 4-4 semanas, após 15-30 mg de Fluanxol por dia, por via oral, numa primeira fase.\nModo de administração: o decanoato de flupentixol é administrado através de injeção intramuscular no quadrante superior externo da região glútea. Volumes de injeção excedendo os 2 ml devem ser distribuídos por dois locais de injeção.",
   "ir": "Flupentixol pode ser administrado nas doses habituais a doentes com a função renal diminuída.",
   "ih": "É aconselhável precaução quanto à dose a administrar e, se possível, deve proceder-se à determinação dos níveis séricos respetivos.",
   "ped": "Decanoato de flupentixol não é recomendado em crianças devido à ausência de experiência clínica.",
   "gr": "Decanoato de flupentixol não deve ser administrado durante a gravidez a menos que os benefícios esperados para o doente compensem os riscos teóricos para o feto. Recém-nascidos expostos a antipsicóticos durante o terceiro trimestre de gravidez estão em risco de reações adversas, incluindo sintomas extrapiramidais e/ou sintomas de privação, exigindo cuidadosa monitorização.",
   "al": "Atendendo a que o flupentixol é encontrado no leite materno em concentrações baixas, não é provável que afete a criança quando utilizadas as doses terapêuticas (dose ingerida inferior a 0,5% da dose materna diária corrigida relativamente ao peso). A amamentação pode ser mantida se clinicamente importante, recomendando-se vigilância da criança, particularmente durante as primeiras 4 semanas após o parto.",
-  "tags": "rascunho-infomed, traducao-automatica",
+  "tags": "rascunho-infomed, traducao-automatica, qt",
   "fonte": "RCM português de Fluanxol Retard 100 mg/1 ml solução injetável (Infomed, MED ID 30428), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=30428&tipo_doc=rcm"
 },
@@ -5580,14 +5722,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
-  "tags": "rascunho-infomed",
+  "tags": "rascunho-infomed, qt",
   "fonte": "RCM português de Bunil 25 mg comprimido revestido por película (Infomed, MED ID 1274), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=1274&tipo_doc=rcm"
 },
@@ -5603,14 +5751,20 @@
   "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes mencionados na secção 6.1. Zoleptil não deve ser usado em doentes em estados de intoxicação aguda por depressores do SNC, incluindo o álcool. Zoleptil não deve ser utilizado em doentes com gota aguda. Lactantes que tomam Zoleptil não devem amamentar.",
   "prec": "Aumento da mortalidade em doentes idosos com demência e fatores de risco para acidente vascular cerebral. Risco de crises convulsivas, sendo desaconselhada a administração de doses totais diárias superiores a 300 mg e em doentes com antecedentes pessoais ou familiares próximos com epilepsia. Prolongamento do intervalo QT e risco de arritmias, exigindo ECG e controlo de eletrólitos antes do início e em cada aumento de dose. Risco de tromboembolismo venoso. Síndrome Neurolético Maligno, exigindo descontinuação imediata. Hipotensão ortostática e precaução em patologia cardiovascular grave. Monitorização de glóbulos brancos em caso de suspeita de redução. Precaução e monitorização em disfunção hepática. Risco de aumento de peso. Precaução na suspensão abrupta devido a sintomas de privação e recorrência de sintomas. Precaução em doentes com hipertrofia prostática, retenção urinária, glaucoma de ângulo fechado, íleus paralítico, história de gota ou hiperuricemia (contraindicado na gota aguda), nefrolitíase, perturbações da termorregulação, doença de Parkinson e feocromocitoma ou neuroblastoma. Contém glucose, sacarose e lactose.",
   "intx": "Outros medicamentos depressores do SNC: efeito depressor aditivo; administrar com precaução. Outros antipsicóticos em altas doses: redução adicional do limiar da crise convulsiva; médico deve estar consciente. Agentes hipotensores, incluindo anestésicos: risco de hipotensão por propriedades bloqueadoras a1; precaução. Adrenalina: queda da pressão arterial por efeito nos recetores a-adrenérgicos; administração simultânea pode levar a queda tensional. a-metildopa, guanetidina e clonidina: efeitos podem ser teoricamente reduzidos. Fluoxetina ou diazepam: aumento das concentrações plasmáticas de zotepina e norzotepina; recomenda-se precaução na prescrição simultânea.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Esquizofrenia: 75 a 300 mg por dia, via oral, em doses repartidas com ou sem alimentos, com dose inicial de 25 mg três vezes ao dia e ajustes com intervalos de quatro dias até um máximo recomendado de 100 mg três vezes ao dia; dose máxima recomendada de 300 mg por dia.\nDoentes idosos e com disfunção hepática e/ou renal estabelecida: 25 mg duas vezes ao dia inicialmente, com titulação gradual até um máximo de 75 mg duas vezes ao dia.",
   "ir": "Em doentes com disfunção renal estabelecida, a dose inicial deve ser reduzida para 25 mg duas vezes ao dia, com titulação gradual até um máximo de 75 mg duas vezes ao dia. A FT não indica.",
   "ih": "Em doentes com disfunção hepática estabelecida, a dose inicial deve ser reduzida para 25 mg duas vezes ao dia, com titulação gradual até um máximo de 75 mg duas vezes ao dia. Recomenda-se uma monitorização semanal dos testes de função hepática pelo menos nos primeiros 3 meses de terapia.",
   "ped": "Não se recomenda a administração de Zoleptil a crianças (com menos de 18 anos de idade).",
   "gr": "Zoleptil não deve ser usado durante a gravidez, a menos que os benefícios para a mãe ultrapassem o potencial risco para o bebé. Mulheres em idade fértil devem utilizar adequada contraceção enquanto estiverem a tomar Zoleptil. Os recém-nascidos expostos a antipsicóticos durante o terceiro trimestre de gravidez estão em risco de reações adversas, incluindo sintomas extrapiramidais e/ou de abstinência, exigindo monitorização cuidadosa.",
   "al": "Existem evidências de excreção no leite de ratos e notificação de caso que sugere secreção idêntica em humanos; lactantes que tomam Zoleptil não devem amamentar.",
-  "tags": "rascunho-infomed, traducao-automatica",
+  "tags": "rascunho-infomed, traducao-automatica, qt",
   "fonte": "RCM português de Zoleptil 100 mg comprimido revestido (Infomed, MED ID 9815), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9815&tipo_doc=rcm"
 },

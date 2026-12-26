@@ -26,6 +26,12 @@ def do_ramo(ramo: str, caminho: str) -> str | None:
     return r.stdout if r.returncode == 0 else None
 
 
+def juntar_tags(main: str, ramo: str) -> str:
+    """Etiquetas do ramo mais as que entretanto entraram na main (p. ex. `qt`, D43)."""
+    lista = [x.strip() for x in f"{ramo or ''},{main or ''}".split(",") if x.strip()]
+    return ", ".join(dict.fromkeys(lista))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--ramo", required=True)
@@ -48,6 +54,7 @@ def main() -> None:
                 recusadas.append(f["id"])
                 continue
             novo = {**f, **{c: n[c] for c in (*CAMPOS, "tags", "fonte") if c in n}}
+            novo["tags"] = juntar_tags(f.get("tags", ""), n.get("tags", ""))
             txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
             juntas.append(f["id"])
         json.loads(txt)

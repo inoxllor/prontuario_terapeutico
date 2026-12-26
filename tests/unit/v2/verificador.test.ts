@@ -50,11 +50,32 @@ describe("3.1 modelo de alerta", () => {
 describe("contraindicações do RCM: arteméter + lumefantrina (26-12-2026)", () => {
   // um exemplo por grupo contraindicado: QT, neuroléptico, tricíclico, CYP2D6 e indutor forte do CYP3A4
   for (const id of ["amiodarona", "fluconazol", "haloperidol", "olanzapina", "pimozida", "amitriptilina", "clomipramina", "metoprolol", "flecainida", "rifampicina", "hipericao"])
-    it(`com ${id}: alerta grave, sem alertas repetidos da mesma ficha`, () => {
-      const alertas = alertasInteracao([ficha("artemeter-lumefantrina"), ficha(id)]);
-      expect(alertas[0]?.gravidade).toBe("grave");
-      expect(ficha("artemeter-lumefantrina").int.filter((i) => alertas.some((a) => a.consequencia.valor === i[1]))).toHaveLength(1);
+    it(`com ${id}: alerta grave`, () => {
+      expect(alertasInteracao([ficha("artemeter-lumefantrina"), ficha(id)])[0]?.gravidade).toBe("grave");
     });
+});
+
+describe("etiqueta qt (D43)", () => {
+  const comEtiqueta = [...porId.values()].filter((f) => (f.tags ?? "").split(",").some((t) => t.trim() === "qt"));
+  it("dois fármacos com a etiqueta dão sempre alerta, por qualquer ordem", () => {
+    expect(comEtiqueta.length).toBeGreaterThanOrEqual(90);
+    const falhas: string[] = [];
+    comEtiqueta.forEach((a, n) => comEtiqueta.slice(n + 1).forEach((b) => {
+      if (!alertasInteracao([a, b]).length || !alertasInteracao([b, a]).length) falhas.push(`${a.id} + ${b.id}`);
+    }));
+    expect(falhas).toEqual([]);
+  });
+  it("gravidade 3 quando a fonte de um dos dois contraindica a associação", () => {
+    for (const id of ["ziprasidona", "pimozida", "sertindol", "sulpirida", "saquinavir", "efavirenz", "mequitazina", "mizolastina"])
+      expect(alertasInteracao([ficha(id), ficha("ofloxacina")])[0]?.gravidade, id).toBe("grave");
+    expect(alertasInteracao([ficha("sertralina"), ficha("donepezilo")])[0]?.gravidade).toBe("moderada");
+  });
+  it("diuréticos que causam hipocaliemia avisam sem levar a etiqueta", () => {
+    for (const id of ["furosemida", "xipamida", "perindopril-indapamida", "losartan-hidroclorotiazida"]) {
+      expect(comEtiqueta.map((f) => f.id)).not.toContain(id);
+      expect(alertasInteracao([ficha(id), ficha("ofloxacina")]).some((a) => /hipocaliemia/.test(a.consequencia.valor ?? "")), id).toBe(true);
+    }
+  });
 });
 
 describe("3.2 duplicações terapêuticas", () => {

@@ -917,6 +917,11 @@
 "litio",
 "↑ litemia",
 2
+],
+[
+"qt",
+"prolongamento aditivo do QT; vigiar",
+2
 ]
 ],
 "pos": "Anaeróbios: 500 mg 8/8 h oral ou IV, habitualmente 7–10 dias (IV: dose de carga 15 mg/kg opcional; máximo 1500 mg/dia).\nTricomoníase: 2 g dose única ou 400 mg 12/12 h, 5–7 dias (tratar o parceiro).\nVaginose bacteriana: 400 mg 12/12 h, 5–7 dias, ou 2 g dose única; 500 mg 12/12 h, 7 dias (não consta do RCM; confirmar).\nAmebíase: 400–800 mg 8/8 h, 5–10 dias.\nGiardíase: 2 g/dia, 3 dias, ou 400 mg 8/8 h, 5 dias, ou 500 mg 12/12 h, 7–10 dias.",
@@ -924,9 +929,9 @@
 "ih": "Doença grave: reduzir a dose para metade.",
 "ped": "Anaeróbios: >8 semanas a 12 anos 20–30 mg/kg/dia numa toma ou 7,5 mg/kg 8/8 h (até 40 mg/kg/dia nas infeções graves), 7–10 dias; <8 semanas 15 mg/kg/dia numa toma ou 7,5 mg/kg 12/12 h. Giardíase, amebíase e tricomoníase: doses por idade/peso conforme o RCM.",
 "gr": "Atravessa a placenta e não há dados suficientes de segurança: avaliar cuidadosamente o risco/benefício. (Ficha atual: evitar doses únicas altas no 1.º trimestre; não consta do RCM, confirmar.)",
-"tags": "",
+"tags": "qt",
 "al": "Excretado no leite materno; evitar a administração desnecessária durante a amamentação.",
-"fonte": "Ficha técnica Flagyl 250 mg comprimidos revestidos (oral) e Metronidazol B. Braun 5 mg/ml solução para perfusão (IV) (AEMPS/CIMA, Espanha, nreg 35034 e 59662), de 01-08-2025 e 27-05-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Flagyl 250 mg comprimidos revestidos (oral) e Metronidazol B. Braun 5 mg/ml solução para perfusão (IV) (AEMPS/CIMA, Espanha, nreg 35034 e 59662), de 01-08-2025 e 27-05-2025, consultadas em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/35034/FT_35034.html",
 "vias": "PO, IV, vaginal",
 "validada": "2026-12-12",
@@ -2008,17 +2013,17 @@
 "Redução da absorção de ofloxacina; administrar com intervalo mínimo de 2 h.",1],["furosemida",
 "Possível aumento dos níveis plasmáticos/efeitos adversos por interação na eliminação renal.",1],["varfarina",
 "Possível aumento do INR/risco hemorrágico; monitorizar coagulação.",2],["glibenclamida",
-"Possível aumento do efeito hipoglicemiante; monitorizar glicemia.",2]],
+"Possível aumento do efeito hipoglicemiante; monitorizar glicemia.",2], ["qt", "prolongamento aditivo do QT; vigiar", 2]],
 "pos":"Adultos — pneumonia da comunidade ou exacerbação de DPOC: 200–400 mg 2×/dia, 7–10 dias.\nInfeções não complicadas da pele/tecidos moles: 400 mg 2×/dia, 10 dias.\nCistite aguda não complicada: 200 mg 2×/dia, 3 dias.\nProstatite bacteriana: 200 mg 2×/dia, 10–28 dias.\nCervicite/uretrite não gonocócica: 200 mg 2×/dia ou 400 mg 1×/dia, 7 dias.\nEpididimite não gonocócica: 200 mg 2×/dia, 14 dias.\nInfeções gastrointestinais (p. ex. diarreia do viajante): 200 mg 2×/dia, 3 dias.\nDoença inflamatória pélvica: 400 mg 2×/dia, 14 dias, em associação com outro antibacteriano.\nA FT indica que doses diárias até 400 mg podem ser administradas numa toma; doses superiores devem ser divididas em duas tomas. Utilizar apenas nas indicações e condições restritivas descritas na FT.",
 "ir":"A primeira dose é a mesma que na função renal normal. Manutenção: ClCr 20–50 mL/min: 100–200 mg/dia; ClCr <20 mL/min: 100 mg/dia; hemodiálise ou diálise peritoneal: 100 mg/dia. A FT recomenda controlo das concentrações séricas em insuficiência renal/hemodiálise.",
 "ih":"Insuficiência hepática grave: não exceder 400 mg/dia.",
 "ped":"Contraindicada em crianças e adolescentes em fase de crescimento, segundo a FT consultada.",
 "gr":"Contraindicada durante a gravidez, segundo a FT consultada.",
 "al":"Contraindicada durante a amamentação; interromper a amamentação durante o tratamento, segundo a FT consultada.",
-"tags":"fluoroquinolona, antibiotico",
+"tags":"fluoroquinolona, antibiotico, qt",
 "vias":"PO",
 "rcm":"https://cima.aemps.es/cima/dochtml/ft/59653/FT_59653.html",
-"fonte":"Ficha técnica OFLOVIR 200 mg comprimidos revestidos por película, AEMPS/CIMA (Espanha), n.º de registo 59653; documento indicado na API CIMA como datado de 20-06-2025; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor. Validada pelo RG em 20-12-2026.",
+"fonte":"Ficha técnica OFLOVIR 200 mg comprimidos revestidos por película, AEMPS/CIMA (Espanha), n.º de registo 59653; documento indicado na API CIMA como datado de 20-06-2025; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor. Validada pelo RG em 20-12-2026. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
 "notas":"Ficha provisória baseada exclusivamente na apresentação oral de ofloxacina 200 mg descrita na FT CIMA. A correspondência não confirma AIM/comercialização em Portugal. As restrições de utilização de fluoroquinolonas, indicações, população e ajustes por função renal/hepática devem ser confirmados no RCM português em vigor. Revisão clínica pendente.",
 "validada":"2026-12-20",
 "revisor":"RG"},
@@ -2256,14 +2261,20 @@
 "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
 "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
 "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-"int": [],
+"int": [
+[
+"qt",
+"prolongamento aditivo do QT, torsade de pointes: contraindicado",
+3
+]
+],
 "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
 "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
 "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
 "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
 "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-"tags": "rascunho-cima",
+"tags": "rascunho-cima, qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/96026002/FT_96026002.html",
 "fonte": "Ficha técnica INVIRASE 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 96026002), consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -2304,14 +2315,20 @@
 "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes. Compromisso hepático grave. Utilização concomitante com terfenadina, astemizol, cisaprida, midazolam, triazolam, pimozida, bepridilo ou alcaloides da cravagem de centeio. Utilização concomitante com elbasvir/grazoprevir. Utilização concomitante com hipericão. Utilização concomitante com medicamentos com risco conhecido de Torsade de Pointes.",
 "prec": "Não utilizar em monoterapia. Risco de erupção cutânea grave (interromper se ocorrer erupção cutânea grave com vesículas, descamação, envolvimento das mucosas ou febre). Reações adversas psiquiátricas (depressão grave, ideação suicida, psicose). Sintomas do sistema nervoso (tonturas, insónia, sonolência, incapacidade de concentração, sonhos anómalos) que habitualmente se resolvem nas primeiras 2 a 4 semanas. Cautela em doentes com história de crises convulsivas. Monitorização hepática em doentes com disfunção hepática. Prolongamento do intervalo QTc.",
 "intx": "Voriconazol: dose de manutenção de voriconazol aumentada para 400 mg de 12 em 12 horas e dose de efavirenz reduzida em 50% (300 mg uma vez por dia); Rifampicina: considerar aumento da dose de efavirenz para 800 mg/dia em doentes com peso igual ou superior a 50 kg; Darunavir/ritonavir: usar esquema de 600/100 mg duas vezes por dia com precaução; Lopinavir/ritonavir: aumentar dose dos comprimidos para 500/125 mg duas vezes por dia; Hipericão: utilização concomitante contraindicada.",
-"int": [],
+"int": [
+[
+"qt",
+"prolongamento aditivo do QT, torsade de pointes: contraindicado",
+3
+]
+],
 "pos": "Adultos e adolescentes com peso superior a 40 kg: 600 mg por via oral, uma vez por dia, em associação com outros medicamentos antirretrovirais, com o estômago vazio e de preferência ao deitar. Com voriconazol: voriconazol 400 mg cada 12 horas e efavirenz 300 mg uma vez por dia (redução de 50%); retomar a dose inicial de efavirenz quando o voriconazol terminar. Com rifampicina, em doentes com 50 kg ou mais: pode considerar-se efavirenz 800 mg/dia.",
 "ir": "Não foi estudado na insuficiência renal; menos de 1% da dose é excretada inalterada na urina, pelo que o impacto na eliminação deverá ser mínimo. O RCM não indica ajuste.",
 "ih": "Os doentes com doença hepática ligeira podem ser tratados com a dose recomendada normalmente, com monitorização cuidadosa de reações adversas relacionadas com a dose, especialmente sintomas do sistema nervoso. Contraindicado em compromisso hepático grave.",
 "ped": "Os comprimidos revestidos por película de efavirenz não são indicados para crianças com menos de 40 kg de peso. A segurança e eficácia em crianças com idade inferior a 3 meses ou com peso inferior a 3,5 kg não foram estabelecidas.",
 "gr": "Efavirenz não deve ser utilizado durante a gravidez, a menos que o estado clínico da doente exija este tratamento. As mulheres com potencial para engravidar devem fazer um teste de gravidez antes de iniciar o tratamento e utilizar contraceção de barreira em associação com outros métodos contracetivos, bem como durante 12 semanas após a interrupção.",
 "al": "A amamentação deve ser descontinuada durante o tratamento com efavirenz. Recomenda-se que as mulheres que vivem com VIH não amamentem os seus filhos, de modo a evitar a transmissão do VIH.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/79191/FT_79191.html",
 "fonte": "RCM português de Efavirenz Aurobindo 600 mg comprimido revestido por película (Infomed, MED ID 574500), consultado em 17-12-2026. Ficha técnica EFAVIRENZ AUROVITAS 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 79191), de 29-04-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir do RCM português (Infomed); não revisto por humano. Campos ir, pos corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
@@ -2664,14 +2681,20 @@
 "ci": "Hipersensibilidade à cloroquina, a 4-aminoquinoleínas ou aos excipientes. Retinopatia ou deterioração do campo visual. Perturbações do sistema hematopoético. Défice de glicose-6-fosfato desidrogenase (anemia hemolítica, favismo). Miastenia grave. Gravidez e amamentação (exceto no tratamento e profilaxia a curto prazo do paludismo). Coadministração com medicamentos contraindicados na secção 4.5.",
 "prec": "Realizar exame oftalmológico antes e a cada 3 meses durante tratamento prolongado; suspender ao primeiro sinal de retinopatia (perda de perceção do vermelho). Realizar controlo hematológico antes e a cada 2 meses em tratamentos prolongados. Monitorização médica regular em doentes com epilepsia. Não administrar a doentes com psoríase ou porfiria. Risco de hipoglicemia grave e potencialmente fatal com perda de consciência; monitorizar glicemia em caso de sintomas. Risco de prolongamento do intervalo QTc e arritmias ventriculares graves; usar com precaução em caso de prolongamento de QT documentado, insuficiência cardíaca, enfarte do miocárdio, bradicardia (< 50 bpm), arritmias ventriculares prévias, hipomagnesemia ou hipocaliemia não corrigidas, ou com fármacos que prolongam o QT; não exceder as doses recomendadas; suspender o fármaco e realizar ECG se surgirem arritmias. Risco de miocardiopatia e insuficiência cardíaca potencialmente fatal; suspender se surgirem sintomas. Risco de perturbações psiquiátricas e comportamento suicida mesmo sem antecedentes. Não recomendado com ClCr < 10 ml/min. Profilaxia a longo prazo não recomendada em crianças.",
 "intx": "Antiácidos e caulino: redução da absorção da cloroquina; administrar com intervalo de pelo menos 4 horas. Vacina da raiva de células diploides humanas (HDCV): redução da resposta imune por via intradérmica; administrar a vacina por via intramuscular. Fenilbutazona: aumento do risco de dermatite esfoliativa; evitar associação. Probenecida: aumento do risco de sensibilização; precaução. Corticosteroides: acentuação de miopatias e miocardiopatias; precaução. Fármacos hepatotóxicos (isoniazida, amiodarona, carbamazepina, fenitoína, fenotiazinas, cetoconazol) e IMAO (fenelzina, tranilcipromina, isocarboxazida, selegilina): risco acrescido de toxicidade; associação não recomendada. Digoxina: aumento das concentrações de digoxina com risco de intoxicação em uso prolongado; monitorizar. Metotrexato: potenciação da ação de antagonistas do ácido fólico; precaução. Neostigmina e piridostigmina: cloroquina antagoniza o seu efeito; precaução. Ciclosporina: aumento súbito das concentrações de ciclosporina; monitorizar. Ampicilina: redução da sua absorção gastrointestinal; administrar ampicilina pelo menos 2 horas após a cloroquina. Cimetidina: redução da excreção de cloroquina; precaução. Mefloquina e bupropiom: aumento do risco de convulsões; precaução. Metronidazol: relato de reação distónica aguda; precaução. Penicilamina: aumento do potencial de efeitos adversos renais, hematológicos graves e reações cutâneas; precaução. Pirimetamina/sulfadoxina: aumento considerável do risco de reações cutâneas; precaução. Praziquantel: redução das concentrações plasmáticas de praziquantel; precaução. Fármacos que prolongam o intervalo QT (antiarrítmicos classes IA e III, antidepressivos tricíclicos, antipsicóticos, macrólidos incluindo azitromicina): aumento do risco de arritmias ventriculares; usar com precaução. Halofantrina: aumento do risco arrítmico grave; não coadministrar.",
-"int": [],
+"int": [
+[
+"qt",
+"prolongamento aditivo do QT; vigiar",
+2
+]
+],
 "pos": "Profilaxia do paludismo: dose inicial de 310 mg (2 comprimidos) uma semana antes de entrar na zona palúdica, ou 4 comprimidos divididos em duas tomas com intervalo de 6 horas se iniciada ao viajar; manutenção de 310 mg (2 comprimidos), via oral, uma vez por semana no mesmo dia, mantida por 4 semanas após sair da zona, com duração máxima de 6 anos.\nTratamento do paludismo: 620 mg (4 comprimidos) no 1.º e 2.º dia, e 310 mg (2 comprimidos) no 3.º dia, via oral, dose total de 25 mg/kg distribuída em 3 dias.\nArtrite reumatoide e espondilite: 155 mg (1 comprimido), via oral, 1 vez ao dia (máximo de 2,5 mg/kg/dia), duração máxima de 2 anos (reavaliar às 4-12 semanas e suspender se sem melhoria aos 6 meses).\nLúpus eritematoso: 465 mg (3 comprimidos), via oral, 1 vez ao dia nos primeiros 10 dias, continuando com 155 mg (1 comprimido) ao dia durante 3 a 5 semanas.\nActinodermatose: 155 mg (1 comprimido), via oral, 1 vez ao dia durante várias semanas, passando a 155 mg (1 comprimido) 2 a 3 dias por semana.\nRosácea: 465 mg (3 comprimidos), via oral, 1 vez ao dia durante os primeiros 10 dias, 310 mg (2 comprimidos) ao dia nos 10 dias seguintes, e 155 mg (1 comprimido) ao dia durante meses.\nLamblíase: 465 mg (3 comprimidos), via oral, 1 vez ao dia durante 5 dias consecutivos.\nSarcoidose: 155-310 mg (1 a 2 comprimidos), via oral, 1 vez ao dia durante 3 ou 6 meses.\nAmebíase extraintestinal: 465 mg (3 comprimidos) ao dia na 1.ª semana, 310 mg (2 comprimidos) ao dia na 2.ª semana e 155 mg (1 comprimido) ao dia na 3.ª semana, via oral.\nDose máxima acumulada no adulto: 100 g de cloroquina base. Instruções de administração: ingerir os comprimidos inteiros ou partidos, com um pouco de água, após as principais refeições.",
 "ir": "Insuficiência renal ligeira a moderada: pode requerer ajuste da dose; ClCr < 10 ml/min: não recomendado por falta de dados.",
 "ih": "Insuficiência hepática ligeira a moderada: pode requerer ajuste da dose.",
 "ped": "Profilaxia do paludismo: dose inicial de 5 mg/kg uma semana antes da viagem, ou 10 mg/kg divididos em 2 doses com intervalo de 6 horas ao viajar; manutenção de 5 mg/kg/semana no mesmo dia. Profilaxia a longo prazo não recomendada em crianças.\nTratamento do paludismo: dose total de 25 mg/kg distribuída por 3 dias (10 mg/kg no 1.º e 2.º dia, e 5 mg/kg no 3.º dia).\nArtrite reumatoide, lúpus eritematoso, actinodermatose, rosácea e lamblíase: 2,5 mg/kg/dia por via oral (na lamblíase, se recidiva, repetir após pausa de 8 a 10 dias).\nAmebíase extraintestinal: 10 mg/kg/dia durante 2 dias, seguidos de 5 mg/kg/dia durante 14 a 28 dias.",
 "gr": "A cloroquina atravessa a barreira placentária e pode provocar malformações fetais, estando contraindicada durante toda a gravidez, com exceção do tratamento e profilaxia do paludismo após avaliação ponderada do benefício/risco face à gravidade da infeção. Deve excluir-se a gravidez antes de iniciar o tratamento e utilizar contraceção eficaz durante a terapêutica e até 3 meses após a sua interrupção (inclusive na profilaxia).",
 "al": "Cerca de 2% a 4% da dose de cloroquina passa para o leite materno. Como precaução, a amamentação deve ser interrompida durante a administração (contraindicado, exceto no tratamento e profilaxia a curto prazo do paludismo).",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, qt",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/15797/FT_15797.html",
 "fonte": "Ficha técnica RESOCHIN 155 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 15797), de 16-03-2022, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 25-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2904,10 +2927,10 @@
 "ped": "Profilaxia (5 mg/kg/semana): 5–10 kg ⅛ comp.; 15–20 kg ¼; 20–30 kg ½; 30–45 kg ¾ (dose exata <10 kg preparada pelo farmacêutico). Tratamento (20–25 mg/kg no total): 5–10 kg ½–1 comp.; 15–20 kg 1–2; 20–30 kg 2–3 (2 ou 2+1); 30–45 kg 3–4 (2+1 ou 2+2). Experiência limitada <3 meses ou <5 kg; dose pediátrica extrapolada da do adulto.",
 "gr": "Teratogénica em animais, sem efeito embriotóxico ou teratogénico na larga experiência clínica em profilaxia. Desaconselhar viagem a zonas endémicas a grávidas ou a quem deseje engravidar; a profilaxia pode ser considerada em qualquer trimestre, estritamente nas indicações. Tratamento na gravidez limitado à malária aguda não complicada quando a quinina está contraindicada ou há P. falciparum resistente à quinina. Gravidez não planeada sob profilaxia não é indicação para interrupção. Contraceção até 3 meses após a última dose.",
 "al": "Passa em pequenas quantidades para o leite; evitar durante a amamentação, por precaução (consultar normas locais e internacionais).",
-"tags": "medicina-viajante",
+"tags": "medicina-viajante, qt",
 "vias": "PO",
 "notas": "Transcrito do RCM: as tabelas por peso saltam de 5–10 kg para 15–20 kg (10–15 kg não indicado) e a tabela de tratamento chama «dose semanal» à dose total do tratamento. Confirmar com o RG.",
-"fonte": "RCM Mephaquin Lactab 250 mg comprimido revestido (Teva Pharma; Infarmed, AIM n.º 2905982, 2906089 e 4506481), aprovado em 21-09-2024; documento enviado pelo RG em 17-12-2026. Validada pelo RG em 20-12-2026.",
+"fonte": "RCM Mephaquin Lactab 250 mg comprimido revestido (Teva Pharma; Infarmed, AIM n.º 2905982, 2906089 e 4506481), aprovado em 21-09-2024; documento enviado pelo RG em 17-12-2026. Validada pelo RG em 20-12-2026. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
 "validada": "2026-12-20",
 "revisor": "RG",
 "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=10586&tipo_doc=rcm"

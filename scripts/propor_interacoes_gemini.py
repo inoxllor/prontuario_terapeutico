@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Propõe, com o Gemini, as interações estruturadas (`int`) das fichas-rascunho a partir da secção 4.5.
 
-Só toca em fichas `rascunho-cima`/`rascunho-ema`/`rascunho-infomed` sem `validada` e com `int` vazio que tenham o
+Só toca em fichas `rascunho-cima`/`rascunho-ema`/`rascunho-infomed` sem `validada` e com `int` vazio (ou só com o alerta `qt`, D43) que tenham o
 texto da FT/RCM guardado (ficheiros .json.gz de docs/revisoes/cima, docs/revisoes/ema e docs/revisoes/infomed; o RCM português prevalece).
 O Gemini só pode usar alvos do vocabulário do projeto: etiquetas de classe já usadas nas
 fichas ou DCI/ids de fichas existentes. O script volta a verificar cada alvo e descarta os
@@ -10,7 +10,7 @@ que não existem, para que o verificador de interações os consiga cruzar.
 Resultado sempre por validar: etiqueta `interacoes-automaticas` e nota na `fonte`.
 Gravidade: 3 = evitar/contraindicado, 2 = ajustar dose ou vigiar, 1 = menor.
 
-Variáveis: GEMINI_API_KEY (obrigatória), GEMINI_MODEL (predefinição gemini-flash-latest).
+Variáveis: ver scripts/modelos_ia.py (pelo menos uma chave).
 Uso: python3 scripts/propor_interacoes_gemini.py --secoes docs/revisoes/cima/*.json.gz [--limite 30]
 """
 from __future__ import annotations
@@ -19,7 +19,6 @@ import argparse
 import collections
 import gzip
 import json
-import os
 import re
 import sys
 import time
@@ -29,7 +28,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
-from traduzir_rascunhos_gemini import chamar_gemini  # noqa: E402
+from modelos_ia import Esgotado, Modelos, cadeia  # noqa: E402
 
 PROMPT = """És um farmacêutico a estruturar interações medicamentosas para um prontuário em português de Portugal.
 Abaixo está a secção 4.5 (interações) {origem} de {nome} ({dci}).
@@ -47,6 +46,23 @@ Responde só com um objeto JSON {{"int": [[alvo, efeito, gravidade], ...]}} (lis
 
 SECÇÃO 4.5:
 {texto}"""
+
+
+def so_alerta_qt(lista: list) -> bool:
+    """Verdadeiro se `int` está vazio ou só tem o alerta `qt` posto por decisão do RG (D43): a ficha continua por preencher."""
+    return all(str(i[0]).strip() == "qt" for i in lista or [])
+
+
+def juntar_int(atuais: list, novas: list) -> list:
+    """Interações propostas, conservando o alerta `qt` da ficha (a proposta não o repete nem altera)."""
+    if not atuais:
+        return novas
+    out = []
+    for alvos, efeito, grav in novas:
+        resto = [x.strip() for x in alvos.split(",") if x.strip() != "qt"]
+        if resto:
+            out.append([", ".join(resto), efeito, grav])
+    return [*atuais, *out]
 
 
 def norm(s: str) -> str:
@@ -86,11 +102,10 @@ def main() -> None:
     ap.add_argument("--intervalo", type=float, default=7.0)
     ap.add_argument("--relatorio", default="")
     a = ap.parse_args()
-    chave = os.environ.get("GEMINI_API_KEY")
-    if not chave:
+    fila = cadeia()
+    if not fila:
         raise SystemExit("GEMINI_API_KEY em falta")
-    modelo = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
-    reserva = os.environ.get("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest")
+    modelos, modelo, sem_modelo = Modelos(fila), fila[0].nome, False
     secoes: dict = {}
     for c in sorted(a.secoes, key=lambda c: "infomed" in c):
         with gzip.open(RAIZ / c, "rt", encoding="utf-8") as fh:
@@ -100,7 +115,7 @@ def main() -> None:
     hoje = date.today().strftime("%d-%m-%Y")
     feitos, falhas, descartados = [], [], []
     for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
-        if len(feitos) >= a.limite:
+        if len(feitos) >= a.limite or sem_modelo:
             break
         txt = p.read_text(encoding="utf-8")
         m = re.search(r"\{\n( *)\"", txt)
@@ -111,7 +126,7 @@ def main() -> None:
                 break
             tags = f.get("tags") or ""
             s = secoes.get(f["id"])
-            if (f.get("validada") or f.get("int") or "interacoes-automaticas" in tags
+            if (f.get("validada") or not so_alerta_qt(f.get("int")) or "interacoes-automaticas" in tags
                     or not re.search(r"rascunho-(cima|ema|infomed|ue)", tags) or not s or not s["secoes"].get("4.5")):
                 continue
             origem = "do RCM europeu em português (EMA)" if s.get("origem") == "ema" else "da ficha técnica espanhola (AEMPS/CIMA)"
@@ -119,17 +134,15 @@ def main() -> None:
                                    classes=", ".join(classes), dcis=", ".join(sorted(dcis)),
                                    texto=s["secoes"]["4.5"][:15000])
             try:
-                try:
-                    r = chamar_gemini(prompt, chave, modelo)
-                except Exception:  # noqa: BLE001
-                    r = chamar_gemini(prompt, chave, reserva)
+                r, modelo = modelos.pedir(prompt)
                 lst = r.get("int") if isinstance(r, dict) else None
                 if not isinstance(lst, list):
                     raise ValueError("resposta sem lista int")
             except Exception as e:  # noqa: BLE001
                 falhas.append({"id": f["id"], "erro": str(e)[:300]})
                 print(f"falhou: {f['id']}: {e}", flush=True)
-                if "429" in str(e):
+                if isinstance(e, Esgotado):  # nenhum modelo com quota: guardar o que está feito
+                    sem_modelo = True
                     break
                 time.sleep(a.intervalo)
                 continue
@@ -148,7 +161,7 @@ def main() -> None:
                 falhas.append({"id": f["id"], "erro": "formato da ficha no ficheiro não reconhecido"})
                 continue
             novo = dict(f)
-            novo["int"] = novas
+            novo["int"] = juntar_int(f.get("int") or [], novas)
             novo["tags"] = tags + ", interacoes-automaticas"
             novo["fonte"] = (f.get("fonte") or "") + (f" Interações estruturadas propostas automaticamente ({modelo}, {hoje}) "
                                                        "a partir da secção 4.5; não validadas.")

@@ -116,14 +116,14 @@
   "ci": "Hipersensibilidade.",
   "prec": "Tomar 1 h antes ou 2 h após alimentos ou sumos de fruta (↓ absorção ~30%). Prolongamento do QT notificado: precaução com arritmias, hipocaliemia, hipomagnesemia, hipocalcemia, QT longo, bradicardia significativa ou fármacos que prolongam o QT. Não usar em <2 anos ou <15 kg.",
   "intx": "Sumo de toranja e alimentos reduzem absorção; inibidores da gp-P na IR.",
-  "int": [],
+  "int": [["qt", "prolongamento aditivo do QT; vigiar", 2]],
   "pos": "20 mg 1×/dia em jejum.",
   "ir": "Sem ajuste (evitar com inibidores da gp-P em IR moderada/grave).",
   "ih": "Sem ajuste.",
   "ped": "6–11 anos (≥20 kg): 10 mg.",
   "gr": "Evitar.",
-  "tags": "anti-histaminico",
-  "fonte": "Ficha técnica Ibis 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 73029), de 06-05-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "anti-histaminico, qt",
+  "fonte": "Ficha técnica Ibis 20 mg comprimidos (AEMPS/CIMA, Espanha, nreg 73029), de 06-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Excretada no leite em animais (sem dados em humanos): decidir entre manter/suspender a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/73029/FT_73029.html",
   "vias": "PO",
@@ -405,14 +405,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT, torsade de pointes: contraindicado",
+      3
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61658/FT_61658.html",
   "fonte": "Ficha técnica MIZOLEN 10 mg COMPRIMIDOS DE LIBERACION MODIFICADA (AEMPS/CIMA, Espanha, nreg 61658), de 10-10-2022, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -570,14 +576,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
-  "tags": "rascunho-infomed",
+  "tags": "rascunho-infomed, qt",
   "fonte": "RCM português de Prometazina Basi 50 mg/2 ml solução injetável (Infomed, MED ID 589147), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=589147&tipo_doc=rcm"
 },
@@ -616,14 +628,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT, torsade de pointes: contraindicado",
+      3
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6 (amamentação).",
-  "tags": "rascunho-ue",
+  "tags": "rascunho-ue, qt",
   "vias": "PO",
   "fonte": "RCM francês de Primalan 5 mg comprimidos (BDPM/ANSM, CIS 63209974), de 23-05-2024, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",

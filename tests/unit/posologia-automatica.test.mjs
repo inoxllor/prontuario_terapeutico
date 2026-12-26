@@ -11,6 +11,20 @@ const verificar = (campos, s42, extra = {}) => py(`from verificar_posologia impo
 print(json.dumps(verificar(D["c"], D["s"])))`, { c: campos, s: { "4.1": "Tratamento da hipertensão arterial em adultos.", "4.2": s42, ...extra } });
 const ok = { ind: "Hipertensão em adultos.", pos: "Adultos: 10 mg, via oral, uma vez por dia.", ir: "Sem recomendações específicas na FT.", ih: "Sem recomendações específicas na FT.", ped: "Não recomendado." };
 
+describe("etiqueta qt nos bots (D43)", () => {
+  it("o PR das posologias não perde etiquetas que entraram na main", () => {
+    expect(py(`from juntar_pendentes import juntar_tags
+print(json.dumps(juntar_tags("rascunho-cima, qt", "rascunho-cima, traducao-automatica")))`)).toBe("rascunho-cima, traducao-automatica, qt");
+  });
+  it("uma ficha só com o alerta qt continua na fila das interações, e o alerta é preservado", () => {
+    expect(py(`from propor_interacoes_gemini import so_alerta_qt, juntar_int
+qt = [["qt", "x", 3]]
+print(json.dumps([so_alerta_qt([]), so_alerta_qt(qt), so_alerta_qt(qt + [["imao", "y", 3]]),
+  juntar_int(qt, [["qt", "z", 1], ["qt, imao", "w", 2]]), juntar_int([], [["qt", "z", 1]])]))`))
+      .toEqual([true, true, false, [["qt", "x", 3], ["imao", "w", 2]], [["qt", "z", 1]]]);
+  });
+});
+
 describe("verificar_posologia", () => {
   it("aceita um resumo fiel", () => {
     expect(verificar(ok, "Adultos: 10 mg por via oral, uma vez por dia.").erros).toEqual([]);

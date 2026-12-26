@@ -741,6 +741,11 @@
     "prostaglandina",
     "potenciação do efeito uterino",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Indução ou estimulação do parto: perfusão IV (10 UI em 1000 mL = 10 mUI/mL), inicial 1–4 mUI/min, aumentos de 1–2 mUI/min com intervalos ≥20 min; máximo recomendado 20 mUI/min (em raros casos mais, com solução mais concentrada, ex.: 10 UI em 500 mL).\nHPP prevenção: 5 UI IV em infusão lenta (>5 min) ou 5–10 UI IM após a expulsão da placenta.\nHPP tratamento: 5 UI IV em infusão (>5 min) ou 5–10 UI IM, seguidas de perfusão de 5–20 UI em 500 mL de diluente com eletrólitos, ao ritmo necessário para controlar a atonia.",
@@ -748,8 +753,8 @@
   "ih": "Sem estudos na insuficiência hepática.",
   "ped": "Não aplicável.",
   "gr": "Uso obstétrico.",
-  "tags": "ocitocico",
-  "fonte": "Ficha técnica Syntocinon 10 UI/ml (AEMPS/CIMA, Espanha, nreg 39393), de 20-07-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "ocitocico, qt",
+  "fonte": "Ficha técnica Syntocinon 10 UI/ml (AEMPS/CIMA, Espanha, nreg 39393), de 20-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/39393/FT_39393.html",
   "al": "Excretada em pequenas quantidades no leite; improvável que cause efeitos no recém-nascido (inativada no tubo digestivo).",
   "vias": "IV, IM",
@@ -778,6 +783,11 @@
     "bradicardizante",
     "bradicardia",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Varizes esofagogástricas: bólus IV cada 4 h conforme o peso (<50 kg 1 mg; 50–70 kg 1,5 mg; >70 kg 2 mg); continuar até controlo da hemorragia ou no máximo 48 h; as doses seguintes podem baixar para 1 mg cada 4 h se surgirem reações adversas.\nSíndrome hepatorrenal tipo 1: 1 mg cada 4–6 h; aumentar até máximo 12 mg/dia (2 mg cada 4–6 h) se a creatinina não baixar ≥25% ao fim de 2 dias; suspender se creatinina <133 µmol/L (<1,5 mg/dL) ou ao fim de 14 dias sem resposta; alternativa: perfusão contínua de 2 mg/24 h até 12 mg/24 h, com albumina (não consta do RCM; confirmar).",
@@ -785,8 +795,8 @@
   "ih": "Indicação.",
   "ped": "Não estabelecida.",
   "gr": "Contraindicada.",
-  "tags": "vasopressor",
-  "fonte": "Ficha técnica Glypressin 1 mg solución inyectable (AEMPS/CIMA, Espanha, nreg 72359), de 08-07-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "vasopressor, qt",
+  "fonte": "Ficha técnica Glypressin 1 mg solución inyectable (AEMPS/CIMA, Espanha, nreg 72359), de 08-07-2026, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/72359/FT_72359.html",
   "al": "Sem dados sobre a passagem para o leite; não se pode excluir risco para o lactente; decidir pesando benefício da amamentação e do tratamento.",
   "vias": "IV",
@@ -2808,14 +2818,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-ema",
+  "tags": "rascunho-ema, qt",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ketoconazole-esteve-epar-product-information_pt.pdf",
   "fonte": "RCM Ketoconazole Esteve (previously Ketoconazole HRA) (EMA, AIM centralizada, versão portuguesa), consultado em 17-12-2026. Indicação autorizada: só síndrome de Cushing endógena (não é antifúngico sistémico). Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
 },
