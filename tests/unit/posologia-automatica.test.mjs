@@ -36,6 +36,13 @@ describe("verificar_posologia", () => {
     expect(v.omitidas).toEqual(["24 M.U.I."]);
     expect(v.tabela_perdida).toBe(true);
   });
+  it("vê as contraindicações da 4.3 e recusa termos ambíguos e remissões", () => {
+    const f = "Adultos: 10 mg por dia, via oral.";
+    expect(verificar(ok, f, { "4.3": "Hepatite aguda ou doença hepática grave." }).erros.join()).toMatch(/^ih: .*4\.3 contraindica/);
+    expect(verificar(ok, f, { "4.3": "Hipersensibilidade à substância ativa." }).erros).toEqual([]);
+    expect(verificar({ ...ok, ped: "Não recomendado/Contraindicado em <12 anos" }, f).erros.join()).toMatch(/ambíguo/);
+    expect(verificar({ ...ok, ped: "Epilepsia: ver posologia por peso na FT." }, f).erros.join()).toMatch(/remete para a fonte/);
+  });
   it("recusa um resumo sem nenhuma das doses da fonte", () => {
     expect(verificar({ ...ok, pos: "Conforme a indicação." }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/faltam 1 das 1 doses/);
   });

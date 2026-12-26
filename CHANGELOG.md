@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Conferência das posologias mais exigente (26-12-2026; D38): recusa «sem recomendações» na insuficiência renal ou hepática quando a secção 4.3 a contraindica, «Não recomendado/Contraindicado» sem escolher o termo e remissões para a FT. Encontradas na revisão das primeiras 80 fichas; 30 voltam à fila. Zanamivir: texto pediátrico corrigido (não validado).
+
 - Reconciliação (pedido do RG, 26-12-2026; D40): dados do #140 passados para a versão atual — marcas e apresentações do Infomed (21-12-2026, não validadas) em 518 fichas não validadas e 28 RCM portugueses; fontes novas para saquinavir, peginterferão alfa-2b, ácido alendrónico + colecalciferol e aliscireno + hidroclorotiazida. A reconciliação semanal passa a manter um só PR. Nenhuma ficha validada alterada; nenhum texto clínico alterado.
 
 - Reservas para quando o Gemini ficar sem quota (pedido do RG, 26-12-2026; D39): cadeia Gemini → Gemma 4 → OpenRouter → Groq, com a mesma conferência com a fonte, e segunda execução diária. OpenRouter e Groq precisam de chave nos segredos do repositório. Nenhuma ficha alterada.

@@ -32,6 +32,13 @@ VAZIO = re.compile(r"^\W*((a|o)\s+(ft|rcm|fonte|monografia)\s+n[ãa]o\s+(indica|
 FALTA = r"(insufici[eê]nci\w*|compromisso|disfun[çc][ãa]o|disfunci[óo]n|afe[çc][ãa]o|alteraci[óo]n\w*|deterioro|insuffisance|fun[çc][ãa]o|funci[óo]n|impairment|impaired)"
 RENAL = re.compile(FALTA + r"\s+(\w+\s+){0,3}(renal|r[ée]nale|renais|renales)|renal\s+(impairment|insufficiency)|(depura[çc][ãa]o|clearance|aclaramiento|clairance|clearence)\s+(\w+\s+){0,2}(creatinina|cr[ée]atinine|kreatininu)|\bClCr\b|hemodi[áa]lis|funkc[eí]\s+ledvin", re.I)
 HEPAT = re.compile(FALTA + r"\s+(\w+\s+){0,3}(hep[áa]tic|h[ée]patique)|hepatic\s+(impairment|insufficiency)|Child[\s-]*Pugh|funkc[eí]\s+jater", re.I)
+# Na 4.3 basta a doença do órgão («hepatite aguda», «doença hepática»): é contraindicação, não ajuste.
+CI_ORGAO = {
+    "ir": RENAL,
+    "ih": re.compile(HEPAT.pattern + r"|(doen[çc]a|enfermedad|patologia|perturba[çc][ãa]o|maladie|les[ãa]o)\s+(\w+\s+){0,2}(hep[áa]tic|h[ée]patique)|\bhepatite\s+(aguda|cr[óo]nica|ativa)|\bhepatitis\s+(aguda|cr[óo]nica|activa)|hepatopat|cirrose|cirrosis", re.I),
+}
+AMBIGUO = re.compile(r"n[ãa]o recomendad[oa]\s*/\s*contraindicad", re.I)
+REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
 ESTRANGEIRO = re.compile(r"\b(tratamiento|niños|infecci[óo]n|enfermedad|dosis\s+(diaria|recomendada|de)|años|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+)\b", re.I)
 
@@ -118,6 +125,17 @@ def verificar(campos: dict, secoes: dict) -> dict:
             m = rx.search(s42)
             if m:
                 erros.append(f"{c}: diz que a fonte não tem recomendações, mas a 4.2 refere: «{s42[max(0, m.start() - 30):m.start() + 260].strip()}»")
+            else:
+                s43 = _limpar(secoes.get("4.3"))
+                m = CI_ORGAO[c].search(s43)
+                if m:
+                    erros.append(f"{c}: diz que não há recomendações, mas a 4.3 contraindica: «{s43[max(0, m.start() - 60):m.start() + 160].strip()}»")
+    for c in DOSE:
+        t = str(campos.get(c) or "")
+        if AMBIGUO.search(t):
+            erros.append(f"{c}: «Não recomendado/Contraindicado» é ambíguo; usar só o termo da fonte")
+        if REMISSAO.search(t):
+            erros.append(f"{c}: remete para a fonte em vez de dar a dose («{REMISSAO.search(t).group(0)}»)")
     if DIALISE.search(s42) and not DIALISE.search(" ".join(str(campos.get(c) or "") for c in DOSE + ("ci",))):
         m = DIALISE.search(s42)
         erros.append(f"ir: a 4.2 refere diálise e a ficha não: «{s42[max(0, m.start() - 120):m.start() + 160].strip()}»")
