@@ -181,6 +181,32 @@ def criar(novas: list[dict], sec: dict) -> None:
     p.write_text(txt, encoding="utf-8")
 
 
+def registar_fonte(feitos: dict) -> None:
+    """Regista em `fonte` e `rcm` das fichas o RCM português guardado."""
+    for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
+        txt = p.read_text(encoding="utf-8")
+        m = re.search(r"\{\n( *)\"", txt)
+        k = len(m.group(1)) if m else 0
+        mudou = False
+        for f in json.loads(txt):
+            d = feitos.get(f["id"])
+            if not d or f.get("validada") or f"MED ID {d['medid']})" in (f.get("fonte") or ""):
+                continue
+            antigo = json.dumps(f, ensure_ascii=False, indent=k)
+            if antigo not in txt:
+                continue
+            novo = dict(f)
+            novo["fonte"] = (f"RCM português de {d['nome']} (Infomed, MED ID {d['medid']}), consultado em {d['consultado']}. "
+                             + (f.get("fonte") or "") + " Texto clínico por redigir a partir do RCM português. Não validado.")
+            if not f.get("rcm"):
+                novo["rcm"] = url_rcm(d["medid"])
+            txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
+            mudou = True
+        if mudou:
+            json.loads(txt)
+            p.write_text(txt, encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sinc", required=True)
@@ -274,28 +300,7 @@ def main() -> int:
         json.dump(guardado, g, ensure_ascii=False, separators=(",", ":"))
 
     if a.aplicar and feitos and not a.novas:
-        for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
-            txt = p.read_text(encoding="utf-8")
-            m = re.search(r"\{\n( *)\"", txt)
-            k = len(m.group(1)) if m else 0
-            mudou = False
-            for f in json.loads(txt):
-                d = feitos.get(f["id"])
-                if not d:
-                    continue
-                antigo = json.dumps(f, ensure_ascii=False, indent=k)
-                if antigo not in txt:
-                    continue
-                novo = dict(f)
-                novo["fonte"] = (f"RCM português de {d['nome']} (Infomed, MED ID {d['medid']}), consultado em {d['consultado']}. "
-                                 + (f.get("fonte") or "") + " Texto clínico por redigir a partir do RCM português. Não validado.")
-                if not f.get("rcm"):
-                    novo["rcm"] = url_rcm(d["medid"])
-                txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
-                mudou = True
-            if mudou:
-                json.loads(txt)
-                p.write_text(txt, encoding="utf-8")
+        registar_fonte(feitos)
     print(json.dumps({"alvos": len(alvos), "rcm": len(feitos), "falhas": len(falhas)}))
     return 0
 

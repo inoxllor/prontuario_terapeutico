@@ -119,3 +119,11 @@ describe("lotes de revisão", () => {
     expect(camposPorEscrever(f)).toEqual([]);
   });
 });
+
+describe("fontes (D40)", () => {
+  it("aceita uma 4.1 curta e recusa uma 4.2 vazia", () => {
+    const tem = (s) => py("from verificar_posologia import tem_fonte\nprint(json.dumps(tem_fonte(D)))", s);
+    expect(tem({ "4.1": "Anticoncepción oral", "4.2": "Un comprimido diario durante 28 días." })).toBe(true);
+    expect(tem({ "4.1": "Anticoncepción oral", "4.2": "" })).toBe(false);
+  });
+});
