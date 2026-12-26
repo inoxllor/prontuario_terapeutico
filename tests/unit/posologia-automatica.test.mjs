@@ -48,18 +48,22 @@ describe("tradutor", () => {
   const simular = (respostas) => py(`import traduzir_rascunhos_gemini as t
 r = [json.loads(x) if isinstance(x, str) else x for x in D["r"]]
 pedidos = []
-def falso(prompt, chave, modelo):
-    pedidos.append(modelo)
-    x = r.pop(0)
-    if x is None: raise t.Esgotado("HTTP 503")
-    return {**{c: "Texto." for c in t.CAMPOS}, **x}
-t.chamar_gemini = falso
-m = t.Modelos("k", "principal", "reserva")
+class Falso:
+    def __init__(self, nome): self.nome, self.intervalo, self.max_chars = nome, 0, D.get("max", {}).get(nome, 10**6)
+    def pedir(self, prompt):
+        pedidos.append(self.nome)
+        x = r.pop(0)
+        if isinstance(x, dict) and x.get("falha"): raise t.Esgotado(x["falha"])
+        return {**{c: "Texto." for c in t.CAMPOS}, **x}
+m = t.Modelos([Falso(n) for n in D.get("cadeia", ["principal", "reserva"])])
 out = []
 for _ in range(D["n"]):
-    c, modelo, v = t.redigir("p", D["s"], m)
+    try: c, modelo, v = t.redigir("p" * 100, D["s"], m)
+    except Exception as e:
+        out.append({"excecao": type(e).__name__}); continue
     out.append({"pos": c["pos"], "modelo": modelo, "erros": v["erros"], "nota": t.nota_conferencia(v)})
 print(json.dumps({"out": out, "pedidos": pedidos}))`, respostas);
+  const F = { falha: "HTTP 503" }, DIA = { falha: "DEFINITIVO HTTP 429 PerDay" };
   const s = { "4.1": "Tratamento da hipertensão arterial em adultos.", "4.2": "Adultos: 10 mg por via oral, uma vez por dia." };
 
   it("pede uma correção quando a conferência falha e fica com a melhor resposta", () => {
@@ -70,13 +74,41 @@ print(json.dumps({"out": out, "pedidos": pedidos}))`, respostas);
     expect(simular({ n: 1, s, r: [{ ...ok, pos: "10 mg; máximo 100 mg." }, { ...ok, pos: "10 mg; máximo 100 mg." }] }).out[0].erros).toHaveLength(1);
   });
   it("põe de lado o modelo principal depois de 2 falhas seguidas e regista o modelo que respondeu", () => {
-    const r = simular({ n: 3, s, r: [null, ok, null, ok, ok] });
+    const r = simular({ n: 3, s, r: [F, ok, F, ok, ok] });
     expect(r.out.map((x) => x.modelo)).toEqual(["reserva", "reserva", "reserva"]);
     expect(r.pedidos).toEqual(["principal", "reserva", "principal", "reserva", "reserva"]);
+  });
+  it("sem quota no dia, percorre a cadeia toda e só para quando não resta nenhum modelo", () => {
+    const r = simular({ n: 3, s, cadeia: ["gemini", "lite", "gemma", "openrouter"], r: [DIA, DIA, DIA, ok, DIA] });
+    expect(r.out[0].modelo).toBe("openrouter");
+    expect(r.out[1].excecao).toBe("Esgotado");
+    expect(r.out[2].excecao).toBe("Esgotado");
+    expect(r.pedidos).toEqual(["gemini", "lite", "gemma", "openrouter", "openrouter"]);
+  });
+  it("adia a ficha se só restarem modelos onde ela não cabe", () => {
+    const r = simular({ n: 1, s, cadeia: ["gemini", "groq"], max: { groq: 10 }, r: [DIA] });
+    expect(r.out[0].excecao).toBe("NaoCabe");
   });
   it("mostra em nota as doses que ficaram de fora", () => {
     const f = { ...s, "4.2": s["4.2"] + " Dose máxima: 40 mg por dia." };
     expect(simular({ n: 1, s: f, r: [ok, ok] }).out[0].nota).toMatch(/\[Conferir na fonte: .*40 mg.*\]$/);
+  });
+});
+
+describe("modelos_ia", () => {
+  it("as reservas externas só entram com chave e as variáveis vazias contam como ausentes", () => {
+    const c = (env) => py(`from modelos_ia import cadeia
+print(json.dumps([m.nome for m in cadeia(D)]))`, env);
+    expect(c({ GEMINI_API_KEY: "x", GEMINI_MODEL: "", OPENROUTER_API_KEY: "", GROQ_API_KEY: "" })).toEqual(["gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it"]);
+    expect(c({ OPENROUTER_API_KEY: "x", OPENROUTER_MODEL: "a/b:free", GROQ_API_KEY: "y" })).toEqual(["OpenRouter: a/b:free", "Groq: openai/gpt-oss-120b"]);
+    expect(c({})).toEqual([]);
+  });
+  it("escolhe modelos gratuitos com contexto suficiente e lê JSON com texto à volta", () => {
+    expect(py(`from modelos_ia import escolher_openrouter, ler_json
+print(json.dumps([escolher_openrouter(D["m"]), ler_json(D["t"])]))`, {
+      m: [{ id: "z-ai/glm-5.3", context_length: 1e6 }, { id: "z-ai/glm-5.3:free", context_length: 1e6 }, { id: "google/gemma-4-31b-it:free", context_length: 262144 }, { id: "nvidia/nemotron-3-ultra:free", context_length: 8000 }],
+      t: "<think>{x}</think>Aqui está:\n```json\n{\"pos\": \"10 mg\"}\n```",
+    })).toEqual([["z-ai/glm-5.3:free", "google/gemma-4-31b-it:free"], { pos: "10 mg" }]);
   });
 });
 
