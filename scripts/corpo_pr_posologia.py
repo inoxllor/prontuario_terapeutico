@@ -29,11 +29,13 @@ def main() -> None:
     r = json.loads(Path(ap.parse_args().relatorio).read_text(encoding="utf-8"))
     fs = pendentes()
     nota = [f["id"] for f in fs if "[Conferir na fonte:" in f["pos"]]
+    prec = [f["id"] for f in fs if any("(por precaução:" in str(v) for v in f.values())]
     cod = lambda ids: ", ".join(f"`{i}`" for i in ids) or "nenhuma"  # noqa: E731
     print("Resumos feitos por IA (modelos gratuitos) a partir da fonte guardada e conferidos com ela sem IA "
           "(`scripts/verificar_posologia.py`). **Não validados:** a conferência apanha erros frequentes, não prova que a ficha está certa.\n")
-    print(f"**{len(fs)} fichas neste PR.** Este PR vai acumulando fichas até ser integrado; não é preciso integrá-lo todos os dias.\n")
+    print(f"**{len(fs)} fichas neste PR.** Vai acumulando fichas até ser integrado; com o segredo `BOT_TOKEN`, integra-se sozinho quando os testes passam (D41).\n")
     print(f"- **Rever primeiro** ({len(nota)}), com doses da fonte fora do resumo ou tabela ilegível: {cod(nota)}")
+    print(f"- **Opção mais restritiva por precaução** ({len(prec)}), a fonte não era clara: {cod(prec)}")
     print(f"- **Precisam de uma pessoa** ({len(r['para_revisao_humana'])}), recusadas 3 vezes na conferência: {cod(r['para_revisao_humana'])}")
     print(f"- **Sem fonte guardada** ({len(r['sem_fonte'])}): {cod(r['sem_fonte'])}")
     print(f"- Na fila para as próximas execuções: {r['por_fazer']}")

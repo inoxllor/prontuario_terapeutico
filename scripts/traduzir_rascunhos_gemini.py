@@ -30,7 +30,7 @@ from datetime import date
 from pathlib import Path
 
 from modelos_ia import Esgotado, Modelos, NaoCabe, cadeia
-from verificar_posologia import ler_secoes, tem_fonte, verificar
+from verificar_posologia import AMBIGUO, ler_secoes, tem_fonte, verificar
 
 RAIZ = Path(__file__).resolve().parent.parent
 TENTATIVAS = RAIZ / "docs" / "cobertura" / "posologia-tentativas.json"
@@ -53,6 +53,7 @@ Abaixo estão secções {origem} de {nome}.
 Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. Regras:
 - Usa só informação presente no texto. Não acrescentes doses, indicações, interações ou dados que lá não estejam.
 - Mantém números, unidades, intervalos e limites exatamente como na fonte.
+- Se o texto for claro, segue-o. Se for ambíguo ou se contradisser (por exemplo, a 4.2 admite o que a 4.3 contraindica), escolhe sempre a opção mais protetora para o doente (contraindicado antes de não recomendado, não recomendado antes de precaução, a dose máxima mais baixa) e acrescenta logo a seguir «(por precaução: » com o motivo em poucas palavras e «)».
 - Se a secção for omissa para um campo, escreve «A FT não indica.».
 - Texto clínico conciso, sem markdown, sem referências a «esta ficha técnica».
 Campos:
@@ -81,6 +82,7 @@ ORIGENS = {
              "«Uso tradicional» (este só com base no uso prolongado) e diz a que preparação se refere cada dose",
              "traduz e resume", "a partir da monografia HMPC", "rascunho-hmpc"),
 }
+AMBIGUO_TERMO = re.compile(AMBIGUO.pattern + r"\w*", re.I)
 RASCUNHOS = ("rascunho-cima", "rascunho-ema", "rascunho-componentes", "rascunho-infomed", "rascunho-hmpc", "rascunho-ue")
 
 
@@ -111,7 +113,19 @@ def redigir(prompt: str, secoes: dict, modelos: Modelos, intervalo: float = 0) -
             v2 = verificar(r2, secoes)
             if not completo(r) or (len(v2["erros"]), len(v2["omitidas"])) <= (len(v["erros"]), len(v["omitidas"])):
                 r, m, v = r2, m2, v2
+        if completo(r) and any(AMBIGUO.search(r[c]) for c in ("pos", "ir", "ih", "ped")):
+            r = defensivo(r)
+            v = verificar(r, secoes)
     return r, m, v
+
+
+def defensivo(r: dict) -> dict:
+    """D42: se, depois da correção, a ficha ainda disser «Não recomendado/Contraindicado», fica a opção mais restritiva."""
+    out = dict(r)
+    for c in ("pos", "ir", "ih", "ped"):
+        if AMBIGUO.search(out[c]):
+            out[c] = AMBIGUO_TERMO.sub("Contraindicado", out[c]).rstrip() + " (por precaução: o resumo não permitiu distinguir de «não recomendado»)"
+    return out
 
 
 def nota_conferencia(v: dict) -> str:
