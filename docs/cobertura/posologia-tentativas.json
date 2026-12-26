@@ -1,8 +1,50 @@
 {
+ "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio": {
+  "data": "26-12-2026",
+  "erros": [
+   "ir: não diz que é contraindicado, mas a 4.3 contraindica: «mplo, doença de Crohn e colite ulcerosa. Em doentes com uma função renal gravemente diminuída, pode ocorrer acumulação de magnésio no plasma. Nestes casos deve ser utilizada outra preparação.»"
+  ],
+  "n": 1
+ },
+ "eletriptano": {
+  "data": "26-12-2026",
+  "erros": [
+   "ir: números que não estão na fonte: 4.3"
+  ],
+  "n": 1
+ },
+ "felodipina-ramipril": {
+  "data": "26-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "hidroclorotiazida-amilorida": {
+  "data": "26-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
  "lovastatina": {
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "paracetamol-cafeina": {
+  "data": "26-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 130"
+  ],
+  "n": 1
+ },
+ "sulfato-ferroso-acido-folico": {
+  "data": "26-12-2026",
+  "erros": [
+   "pos: faltam 4 das 4 doses da secção 4.2: 80 mg, 0,350 mg, 160 mg, 0,700 mg"
   ],
   "n": 1
  },

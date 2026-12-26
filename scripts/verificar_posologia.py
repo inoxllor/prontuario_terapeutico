@@ -46,6 +46,10 @@ DIZ_CI = re.compile(r"contraindic|contra-indic|n[ãa]o\s+(deve\w*\s+(ser\s+)?)?(
 AMBIGUO = re.compile(r"n[ãa]o recomendad[oa]\s*/\s*contraindicad", re.I)
 # Modelo de formato do pedido copiado para a ficha (fluvastatina, PR 162).
 MODELO = re.compile(r"\bClCr\s+a\s*[–-]\s*b\b|<\s*c\s*:|<idade>|Indicação: dose, via|:\s*ajuste\s*(;|\.?\s*$)", re.I)
+# D42: a marca só serve para dúvidas da própria fonte; o tradutor chegou a pô-la em contraindicações claras.
+PRECAUCAO = re.compile(r"\(por precaução, dúvida na fonte:[^)]*\)", re.I)
+MARCA_ANTIGA = re.compile(r"\(por precaução:", re.I)
+CLCR_SEM_NUMERO = re.compile(r"\bClCr\s+(grave|ligeir|moderad|agud|cr[óo]nic)", re.I)
 REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
 ESTRANGEIRO = re.compile(r"\b(tratamiento|niños|infecci[óo]n|enfermedad|dosis\s+(diaria|recomendada|de)|años|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+)\b", re.I)
@@ -133,7 +137,7 @@ def verificar(campos: dict, secoes: dict) -> dict:
             erros.append(f"{c}: vazio ou «não indica», mas a fonte tem a secção")
     tudo = numeros(" ".join(_limpar(v) for v in secoes.values()))
     for c in ("ind",) + DOSE:
-        fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$|\(por precaução:[^)]*\)", "", str(campos.get(c) or ""))) - tudo)
+        fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$|\(por precaução, dúvida na fonte:[^)]*\)|\b(secç(ão|ões)|a|na|da|à|pela)\s+4\.[1-9]\b(?!\s*(mg|g|ml|µg|UI))", "", str(campos.get(c) or ""))) - tudo)
         if fora:
             erros.append(f"{c}: números que não estão na fonte: {', '.join(fora)}")
     for c, rx in (("ir", RENAL), ("ih", HEPAT)):
@@ -143,8 +147,14 @@ def verificar(campos: dict, secoes: dict) -> dict:
                 erros.append(f"{c}: diz que a fonte não tem recomendações, mas a 4.2 refere: «{s42[max(0, m.start() - 30):m.start() + 260].strip()}»")
     for c in ("ir", "ih"):
         ex = contraindica_orgao(c, _limpar(secoes.get("4.3")))
-        if ex and not DIZ_CI.search(str(campos.get(c) or "")):
+        if ex and not DIZ_CI.search(re.sub(r"\([^)]*\)", " ", str(campos.get(c) or ""))):
             erros.append(f"{c}: não diz que é contraindicado, mas a 4.3 contraindica: «{ex}»")
+    for c, v in campos.items():
+        t = str(v or "") if isinstance(v, str) else ""
+        if MARCA_ANTIGA.search(t) or (PRECAUCAO.search(t) and OMISSO.search(t)):
+            erros.append(f"{c}: «por precaução» só se usa, com o formato pedido, quando a própria fonte é ambígua ou se contradiz; se é clara, escrever só o que diz")
+    if CLCR_SEM_NUMERO.search(str(campos.get("ir") or "")):
+        erros.append("ir: «ClCr» só com valores; para graus escrever «Insuficiência renal ligeira/moderada/grave»")
     for c in DOSE:
         t = str(campos.get(c) or "")
         if AMBIGUO.search(t):

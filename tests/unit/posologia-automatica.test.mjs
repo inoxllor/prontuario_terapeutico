@@ -63,6 +63,13 @@ describe("verificar_posologia", () => {
     expect(verificar({ ...ok, ir: "Grave: contraindicado. Restantes: precaução." }, f, { "4.3": "Insuficiência renal grave." }).erros).toEqual([]);
     expect(verificar({ ...ok, ir }, f, { "4.3": "Administração conjunta de colchicina em doentes com insuficiência renal." }).erros).toEqual([]);
   });
+  it("D42: recusa a marca de precaução mal usada e a contraindicação só entre parênteses", () => {
+    const f = "Adultos: 10 mg por dia, via oral.", m = "(por precaução, dúvida na fonte: a 4.2 e a 4.3 não coincidem)";
+    expect(verificar({ ...ok, ih: `Contraindicado ${m}.` }, f, { "4.3": "Insuficiência hepática grave." }).erros).toEqual([]);
+    expect(verificar({ ...ok, ih: "Contraindicado (por precaução: contraindicação na 4.3)." }, f).erros.join()).toMatch(/^ih: «por precaução»/);
+    expect(verificar({ ...ok, ih: "Usar com cuidado (contraindicado se grave)." }, f, { "4.3": "Insuficiência hepática grave." }).erros.join()).toMatch(/^ih: não diz que é contraindicado/);
+    expect(verificar({ ...ok, ir: "ClCr grave: contraindicado." }, f).erros.join()).toMatch(/^ir: «ClCr» só com valores/);
+  });
   it("recusa o modelo de formato copiado do pedido", () => {
     expect(verificar({ ...ok, ir: "ClCr a–b: ajuste; <c: ajuste" }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/^ir: tem o modelo de formato/);
   });
@@ -119,7 +126,7 @@ print(json.dumps({"out": out, "pedidos": pedidos}))`, respostas);
     const x = { ...ok, pos: "10 mg por dia. Idosos: não recomendado/contraindicado." };
     const r = simular({ n: 1, s, r: [x, x] }).out[0];
     expect(r.erros).toEqual([]);
-    expect(r.pos).toMatch(/^10 mg por dia\. Idosos: Contraindicado\. \(por precaução: /);
+    expect(r.pos).toMatch(/^10 mg por dia\. Idosos: Contraindicado\. \(por precaução, dúvida na fonte: /);
   });
   it("devolve os erros se a correção também falhar", () => {
     expect(simular({ n: 1, s, r: [{ ...ok, pos: "10 mg; máximo 100 mg." }, { ...ok, pos: "10 mg; máximo 100 mg." }] }).out[0].erros).toHaveLength(1);

@@ -38,7 +38,7 @@ MAX_TENTATIVAS = 3
 CAMPOS = {
     "ind": ("4.1", "Indicações autorizadas, uma frase por indicação."),
     "pos": ("4.2", "Posologia de adultos: uma linha por indicação no formato «Indicação: dose, via, intervalo, duração». Incluir TODAS as indicações com dose própria (também as graves ou especiais), doses máximas e instruções de administração. Se a dose variar por peso ou função, uma linha por escalão. Nas associações de dose fixa, dar a dose em comprimidos (ou outra unidade) como na fonte, sem trocar por mg de um só componente. Incluir condições que têm de se cumprir antes da primeira dose (intervalos, substituição de outro fármaco)."),
-    "ir": ("4.2", "Ajuste na insuficiência renal no formato «ClCr a–b: ajuste; <c: ajuste». Incluir hemodiálise e diálise peritoneal, se referidas. Se a fonte disser que não é preciso ajuste, escrever isso; se disser que não há dados ou que não é recomendado, escrever isso. Se a 4.3 contraindicar nesta situação, dizê-lo. Só se nem a 4.2 nem a 4.3 falarem de função renal: «Sem recomendações específicas na FT.»"),
+    "ir": ("4.2", "Ajuste na insuficiência renal no formato «ClCr a–b: ajuste; <c: ajuste», com os valores da fonte; se ela só der graus, «Insuficiência renal ligeira/moderada/grave: ajuste». Incluir hemodiálise e diálise peritoneal, se referidas. Se a fonte disser que não é preciso ajuste, escrever isso; se disser que não há dados ou que não é recomendado, escrever isso. Se a 4.3 contraindicar nesta situação, dizê-lo. Só se nem a 4.2 nem a 4.3 falarem de função renal: «Sem recomendações específicas na FT.»"),
     "ih": ("4.2", "Ajuste na insuficiência hepática, por gravidade ou Child-Pugh. Se a fonte disser que não é preciso ajuste, que não há dados ou que não é recomendado, escrever isso. Se a 4.3 contraindicar nesta situação, dizê-lo. Só se nem a 4.2 nem a 4.3 falarem de função hepática: «Sem recomendações específicas na FT.»"),
     "ped": ("4.2", "Posologia pediátrica por idade/peso, com a dose por escalão. Se não houver dose, escrever «Não recomendado em <idade>» ou «Contraindicado em <idade>», só o termo que a fonte usa. Não remeter para a FT."),
     "ci": ("4.3", "Contraindicações."),
@@ -53,7 +53,7 @@ Abaixo estão secções {origem} de {nome}.
 Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. Regras:
 - Usa só informação presente no texto. Não acrescentes doses, indicações, interações ou dados que lá não estejam.
 - Mantém números, unidades, intervalos e limites exatamente como na fonte.
-- Se o texto for claro, segue-o. Se for ambíguo ou se contradisser (por exemplo, a 4.2 admite o que a 4.3 contraindica), escolhe sempre a opção mais protetora para o doente (contraindicado antes de não recomendado, não recomendado antes de precaução, a dose máxima mais baixa) e acrescenta logo a seguir «(por precaução: » com o motivo em poucas palavras e «)».
+- Se o texto for claro, segue-o. Se for ambíguo ou se contradisser (por exemplo, a 4.2 admite o que a 4.3 contraindica), escolhe sempre a opção mais protetora para o doente (contraindicado antes de não recomendado, não recomendado antes de precaução, a dose máxima mais baixa) e acrescenta logo a seguir «(por precaução, dúvida na fonte: <o que não bate certo>)». Usa esta marca só quando a própria fonte é ambígua ou se contradiz: uma contraindicação ou recomendação clara escreve-se sem marca, e «Contraindicado» nunca vai só entre parênteses.
 - Se a secção for omissa para um campo, escreve «A FT não indica.».
 - Texto clínico conciso, sem markdown, sem referências a «esta ficha técnica».
 Campos:
@@ -124,7 +124,7 @@ def defensivo(r: dict) -> dict:
     out = dict(r)
     for c in ("pos", "ir", "ih", "ped"):
         if AMBIGUO.search(out[c]):
-            out[c] = AMBIGUO_TERMO.sub("Contraindicado", out[c]).rstrip() + " (por precaução: o resumo não permitiu distinguir de «não recomendado»)"
+            out[c] = AMBIGUO_TERMO.sub("Contraindicado", out[c]).rstrip() + " (por precaução, dúvida na fonte: «não recomendado» ou «contraindicado»)"
     return out
 
 
