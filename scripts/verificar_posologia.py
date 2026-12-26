@@ -12,6 +12,8 @@ fora, texto por traduzir, fonte vazia). A validação continua a ser do RG.
 
 Auditoria das fichas já publicadas:
   python3 scripts/verificar_posologia.py [--json saida.json] [--ids a,b]
+Gate dos PRs (D41), sai com erro se um resumo automático novo ou alterado falhar:
+  python3 scripts/verificar_posologia.py --desde HEAD^1
 """
 from __future__ import annotations
 
@@ -19,6 +21,7 @@ import argparse
 import gzip
 import json
 import re
+import subprocess
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -37,6 +40,9 @@ CI_ORGAO = {
     "ir": RENAL,
     "ih": re.compile(HEPAT.pattern + r"|(doen[çc]a|enfermedad|patologia|perturba[çc][ãa]o|maladie|les[ãa]o)\s+(\w+\s+){0,2}(hep[áa]tic|h[ée]patique)|\bhepatite\s+(aguda|cr[óo]nica|ativa)|\bhepatitis\s+(aguda|cr[óo]nica|activa)|hepatopat|cirrose|cirrosis", re.I),
 }
+# D42: «insuficiência renal» numa contraindicação de uso conjunto («colchicina em doentes com…») não é do próprio fármaco.
+CONJUNTO = re.compile(r"colchicin|al[ie]s[qk]u?iren|concomitante|conjunta|co-?administ|associad[oa]\s+(a|com)\b", re.I)
+DIZ_CI = re.compile(r"contraindic|contra-indic|n[ãa]o\s+(deve\w*\s+(ser\s+)?)?(administrad|administrar|utilizar|utilizad|usar|usad|tomar)", re.I)
 AMBIGUO = re.compile(r"n[ãa]o recomendad[oa]\s*/\s*contraindicad", re.I)
 REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
@@ -106,6 +112,14 @@ def tabela_perdida(s42: str) -> bool:
     return bool(refs) and any(len(re.findall(r"\d", s[m.end():m.end() + 500])) < 8 for m in refs) and "[Tabela transcrita" not in s
 
 
+def contraindica_orgao(campo: str, s43: str) -> str:
+    """Excerto da 4.3 que contraindica o próprio fármaco na insuficiência renal (ir) ou hepática (ih); "" se não houver."""
+    for m in CI_ORGAO[campo].finditer(s43):
+        if not CONJUNTO.search(s43[max(0, m.start() - 120):m.start()]):
+            return s43[max(0, m.start() - 60):m.start() + 160].strip()
+    return ""
+
+
 def verificar(campos: dict, secoes: dict) -> dict:
     erros: list[str] = []
     s42 = _limpar(secoes.get("4.2"))
@@ -117,7 +131,7 @@ def verificar(campos: dict, secoes: dict) -> dict:
             erros.append(f"{c}: vazio ou «não indica», mas a fonte tem a secção")
     tudo = numeros(" ".join(_limpar(v) for v in secoes.values()))
     for c in ("ind",) + DOSE:
-        fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$", "", str(campos.get(c) or ""))) - tudo)
+        fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$|\(por precaução:[^)]*\)", "", str(campos.get(c) or ""))) - tudo)
         if fora:
             erros.append(f"{c}: números que não estão na fonte: {', '.join(fora)}")
     for c, rx in (("ir", RENAL), ("ih", HEPAT)):
@@ -125,11 +139,10 @@ def verificar(campos: dict, secoes: dict) -> dict:
             m = rx.search(s42)
             if m:
                 erros.append(f"{c}: diz que a fonte não tem recomendações, mas a 4.2 refere: «{s42[max(0, m.start() - 30):m.start() + 260].strip()}»")
-            else:
-                s43 = _limpar(secoes.get("4.3"))
-                m = CI_ORGAO[c].search(s43)
-                if m:
-                    erros.append(f"{c}: diz que não há recomendações, mas a 4.3 contraindica: «{s43[max(0, m.start() - 60):m.start() + 160].strip()}»")
+    for c in ("ir", "ih"):
+        ex = contraindica_orgao(c, _limpar(secoes.get("4.3")))
+        if ex and not DIZ_CI.search(str(campos.get(c) or "")):
+            erros.append(f"{c}: não diz que é contraindicado, mas a 4.3 contraindica: «{ex}»")
     for c in DOSE:
         t = str(campos.get(c) or "")
         if AMBIGUO.search(t):
@@ -166,12 +179,29 @@ def ler_secoes(raiz: Path = RAIZ) -> dict:
     return out
 
 
+def alteradas(ref: str, raiz: Path = RAIZ) -> set[str]:
+    """Resumos automáticos por validar que mudaram desde `ref`. Os textos validados pelo RG não entram."""
+    out: set[str] = set()
+    for p in sorted((raiz / "edicao").glob("g[0-9][0-9].json")):
+        r = subprocess.run(["git", "show", f"{ref}:edicao/{p.name}"], capture_output=True, text=True, cwd=raiz, encoding="utf-8", check=True)
+        antes = {f["id"]: f for f in json.loads(r.stdout)}
+        out |= {f["id"] for f in json.loads(p.read_text(encoding="utf-8"))
+                if "traducao-automatica" in (f.get("tags") or "") and not f.get("validada") and f != antes.get(f["id"])}
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", default="")
     ap.add_argument("--ids", default="")
+    ap.add_argument("--desde", default="", help="só os resumos automáticos alterados desde esta revisão git; sai com erro se algum falhar")
     a = ap.parse_args()
     ids = set(filter(None, a.ids.split(",")))
+    if a.desde:
+        ids = alteradas(a.desde)
+        if not ids:
+            print("Nenhum resumo automático alterado.")
+            return
     sec, res = ler_secoes(), {}
     for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
         for f in json.loads(p.read_text(encoding="utf-8")):
@@ -187,6 +217,8 @@ def main() -> None:
                       "com_doses_omitidas": sum(bool(r["omitidas"]) for r in res.values())}))
     if a.json:
         Path(a.json).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    if a.desde and any(r["erros"] for r in res.values()):
+        raise SystemExit("Há resumos automáticos que falham a conferência com a fonte.")
 
 
 if __name__ == "__main__":

@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2  # HEAD^1 é a base do PR
       - uses: actions/setup-node@v7
         with:
           node-version: 22
@@ -51,6 +53,9 @@ jobs:
           '
       - name: Validar estrutura das fichas
         run: npm run validar
+      - name: Conferir com a fonte os resumos automáticos alterados no PR
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/verificar_posologia.py --desde HEAD^1
       - name: Verificação TypeScript
         run: npx tsc --noEmit
       - name: Testes unitários (Vitest)

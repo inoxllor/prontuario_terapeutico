@@ -43,8 +43,29 @@ describe("verificar_posologia", () => {
     expect(verificar({ ...ok, ped: "Não recomendado/Contraindicado em <12 anos" }, f).erros.join()).toMatch(/ambíguo/);
     expect(verificar({ ...ok, ped: "Epilepsia: ver posologia por peso na FT." }, f).erros.join()).toMatch(/remete para a fonte/);
   });
+  it("D42: a 4.3 prevalece quando o ajuste não diz que é contraindicado, exceto em uso conjunto", () => {
+    const f = "Adultos: 10 mg por dia, via oral. Insuficiência renal: precaução.", ir = "Recomenda-se precaução.";
+    expect(verificar({ ...ok, ir }, f, { "4.3": "Insuficiência renal grave." }).erros.join()).toMatch(/^ir: .*4\.3 contraindica/);
+    expect(verificar({ ...ok, ir: "Grave: contraindicado. Restantes: precaução." }, f, { "4.3": "Insuficiência renal grave." }).erros).toEqual([]);
+    expect(verificar({ ...ok, ir }, f, { "4.3": "Administração conjunta de colchicina em doentes com insuficiência renal." }).erros).toEqual([]);
+  });
   it("recusa um resumo sem nenhuma das doses da fonte", () => {
     expect(verificar({ ...ok, pos: "Conforme a indicação." }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/faltam 1 das 1 doses/);
+  });
+  it("o gate dos PRs (D41) só apanha resumos automáticos por validar que mudaram", () => {
+    const ids = py(`import tempfile, subprocess
+from pathlib import Path
+from verificar_posologia import alteradas
+d = Path(tempfile.mkdtemp()); (d / "edicao").mkdir()
+g = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=d, check=True, capture_output=True)
+esc = lambda fs: (d / "edicao/g01.json").write_text(json.dumps(fs))
+base = [{"id": i, "pos": "x", "tags": "traducao-automatica"} for i in ("igual", "mudou", "validada")] + [{"id": "humana", "pos": "x", "tags": ""}]
+esc(base); g("init"); g("add", "."); g("commit", "-m", "x")
+for f in base[1:]: f["pos"] = "y"
+base[2]["validada"] = "2026-12-26"
+esc(base + [{"id": "nova", "pos": "z", "tags": "rascunho-cima, traducao-automatica"}])
+print(json.dumps(sorted(alteradas("HEAD", d))))`);
+    expect(ids).toEqual(["mudou", "nova"]);
   });
   it("lê milhares e colunas de tabela", () => {
     expect(verificar({ ...ok, pos: "Peso < 65 kg: 800 mg/dia; dose máxima 1200 mg." }, "Peso (kg) Dose < 65 800 mg. Dose máxima 1.200 mg por dia.")).toMatchObject({ erros: [], omitidas: [] });
@@ -76,6 +97,12 @@ print(json.dumps({"out": out, "pedidos": pedidos}))`, respostas);
   it("pede uma correção quando a conferência falha e fica com a melhor resposta", () => {
     const r = simular({ n: 1, s, r: [{ ...ok, pos: "100 mg por dia." }, ok] });
     expect(r.out[0]).toMatchObject({ pos: ok.pos, erros: [], nota: "" });
+  });
+  it("D42: se o termo continuar ambíguo, fica o mais restritivo, assinalado", () => {
+    const x = { ...ok, pos: "10 mg por dia. Idosos: não recomendado/contraindicado." };
+    const r = simular({ n: 1, s, r: [x, x] }).out[0];
+    expect(r.erros).toEqual([]);
+    expect(r.pos).toMatch(/^10 mg por dia\. Idosos: Contraindicado\. \(por precaução: /);
   });
   it("devolve os erros se a correção também falhar", () => {
     expect(simular({ n: 1, s, r: [{ ...ok, pos: "10 mg; máximo 100 mg." }, { ...ok, pos: "10 mg; máximo 100 mg." }] }).out[0].erros).toHaveLength(1);

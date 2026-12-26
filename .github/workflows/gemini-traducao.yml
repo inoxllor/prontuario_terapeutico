@@ -2,15 +2,22 @@ name: Tradução das fichas-rascunho (Gemini)
 
 # Traduz e resume para pt-PT o texto espanhol das FT (etiqueta rascunho-cima) e resume o
 # RCM em português da EMA (rascunho-ema) e abre um PR para revisão (PR-Agent + RG). Tradução automática,
-# nunca validada: o merge é sempre do RG.
+# nunca validada.
+#
+# D41: com o segredo BOT_TOKEN, o PR integra-se sozinho (squash) quando o check «testes» passa; esse check
+# volta a conferir com a fonte as fichas do PR. As que falham ficam como rascunho. Sem o segredo, o GitHub
+# não corre os checks dos PRs abertos por bots sem aprovação manual, e o merge fica para o RG.
 #
 # D38: há um só PR, no ramo gemini/posologia, que vai acumulando fichas até o RG o integrar. Cada
 # execução parte da main, traz as fichas que já esperam nesse PR e continua a fila; assim não
 # refaz o mesmo trabalho nem abre um PR por dia. Cada resumo é conferido com a fonte antes de entrar.
 on:
   schedule:
+    # Várias voltas: apanham as horas de sobrecarga; sem quota, a execução acaba depressa.
     - cron: "0 5 * * *"
-    - cron: "0 19 * * *"  # segunda volta: apanha os dias em que os modelos estavam sobrecarregados
+    - cron: "0 9 * * *"  # a quota diária do Gemini recomeça à meia-noite do Pacífico (07:00 ou 08:00 UTC)
+    - cron: "0 14 * * *"
+    - cron: "0 19 * * *"
   # Quando a main muda, refaz só o ramo pendente (sem chamar modelos), para o PR não ficar em conflito.
   push:
     branches: [main]
@@ -24,7 +31,7 @@ on:
       limite:
         description: "N.º máximo de fichas nesta execução"
         required: false
-        default: "80"
+        default: "160"
 
 env:
   RAMO: gemini/posologia
@@ -44,6 +51,9 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Os pushes feitos com o GITHUB_TOKEN não iniciam os checks do PR nem a publicação do site.
+          token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
@@ -73,9 +83,9 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           GRUPO: ${{ github.event.inputs.grupo }}
-          LIMITE: ${{ github.event_name == 'push' && '0' || github.event.inputs.limite || '80' }}
+          LIMITE: ${{ github.event_name == 'push' && '0' || github.event.inputs.limite || '160' }}
         run: |
-          ARGS="--limite $LIMITE --tempo-max 3600 --relatorio /tmp/traducao.json"
+          ARGS="--limite $LIMITE --tempo-max 4200 --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
           python3 -u scripts/traduzir_rascunhos_gemini.py $ARGS
       - name: Validar
@@ -85,7 +95,8 @@ jobs:
           npm test -- --run
       - name: Abrir PR
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          AUTOMERGE: ${{ secrets.BOT_TOKEN != '' }}
         run: |
           if [ -z "$(git status --porcelain edicao docs/cobertura)" ]; then echo "Nada de novo."; exit 0; fi
           # A main pode ter mudado durante a execução: o push seguinte volta a refazer o ramo.
@@ -107,4 +118,8 @@ jobs:
           else
             gh pr create --base main --head "$RAMO" --title "Posologias por rever (Gemini, conferidas com a fonte)" --body-file /tmp/corpo.md
           fi
-          gh workflow run testes.yml --ref "$RAMO"
+          if [ "$AUTOMERGE" = "true" ]; then
+            gh pr merge "$RAMO" --auto --squash
+          else
+            gh workflow run testes.yml --ref "$RAMO"
+          fi
