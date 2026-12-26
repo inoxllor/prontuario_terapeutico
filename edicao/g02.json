@@ -260,11 +260,12 @@
   "ped": "<16 anos: contraindicado.",
   "gr": "Contraindicado (potencial aneugénico).",
   "tags": "relaxante-muscular",
-  "fonte": "Fonte regulamentar europeia: texto harmonizado de RCM para tiocolquicosido sistémico, anexo 5, secção 4.2 (p. 63), incluído no documento EMA/PASS, versão 2 de 08-08-2016; consultado em 16-12-2026. Confirma os limites oral/IM, a indicação restrita e a idade mínima de 16 anos. Não é confirmação do RCM português atualmente em vigor; posologia provisória, a reconciliar com o RCM PT da apresentação/titular. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Coltramyl 4 mg comprimido (Infomed, MED ID 2115) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
+  "fonte": "Fonte regulamentar europeia: texto harmonizado de RCM para tiocolquicosido sistémico, anexo 5, secção 4.2 (p. 63), incluído no documento EMA/PASS, versão 2 de 08-08-2016; consultado em 16-12-2026. Confirma os limites oral/IM, a indicação restrita e a idade mínima de 16 anos. Não é confirmação do RCM português atualmente em vigor; posologia provisória, a reconciliar com o RCM PT da apresentação/titular. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Coltramyl 4 mg comprimido (Infomed, MED ID 2115) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Coltramyl 4 mg comprimido (Infomed, MED ID 2115). Não validado quanto a este campo.",
   "vias": "PO, IM",
   "validada": "2026-12-20",
   "revisor": "RG",
-  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2115&tipo_doc=rcm"
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2115&tipo_doc=rcm",
+  "al": "Contraindicado: passa para o leite materno."
  },
  {
   "id": "tizanidina",
@@ -380,11 +381,12 @@
   "ped": "1–12 anos: 1–2 mg/kg IV; <1 ano: 2 mg/kg IV (lactentes e crianças pequenas são mais resistentes). Considerar atropina prévia (não consta da FT consultada; confirmar).",
   "gr": "Usado em cesariana.",
   "tags": "bloqueador-neuromuscular",
-  "fonte": "Ficha técnica Suxametónio Ethypharm 50 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 84088), de 20-08-2025, consultada em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Ficha técnica Suxametónio Ethypharm 50 mg/ml solução injetável e para perfusão (AEMPS/CIMA, Espanha, nreg 84088), de 20-08-2025, consultada em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir da FT SUXAMETONIO ETHYPHARM 50 MG/ML SOLUCION INYECTABLE Y PARA PERFUSIÓN EFG (AEMPS/CIMA, Espanha, nreg 84088). Não validado quanto a este campo.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84088/FT_84088.html",
   "vias": "IV, IM",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Desconhece-se se passa para o leite. Pela hidrólise plasmática rápida, não se esperam efeitos no lactente."
  },
  {
   "id": "piridostigmina",
@@ -1375,11 +1377,12 @@
   "ped": "Cinetose 5–12 anos: metade da dose do adulto.",
   "gr": "Evitar.",
   "tags": "antivertiginoso, anti-histaminico, sedativo, medicina-viajante",
-  "fonte": "Ficha técnica Stugeron 75 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 53025), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Ficha técnica Stugeron 75 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 53025), de 31-08-2026, consultada em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Stugeron 25 mg comprimido (Infomed, MED ID 8114). Não validado quanto a este campo.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53025/FT_53025.html",
   "vias": "PO",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Não recomendada: sem dados sobre a passagem para o leite."
  },
  {
   "id": "dimenidrinato",

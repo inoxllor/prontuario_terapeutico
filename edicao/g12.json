@@ -198,11 +198,12 @@
   "ped": "0,5 mL/kg de gluconato 10% (máx. 20 mL) IV lento.",
   "gr": "Utilizável.",
   "tags": "calcio",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Gluconato de Cálcio 10% B. Braun 94 mg/ml solução injetável (Infomed, MED ID 39636) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Gluconato de Cálcio 10% B. Braun 94 mg/ml solução injetável (Infomed, MED ID 39636) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Gluconato de Cálcio 10% B. Braun 94 mg/ml solução injetável (Infomed, MED ID 39636). Não validado quanto a este campo.",
   "vias": "IV",
   "validada": "2026-12-20",
   "revisor": "RG",
-  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=39636&tipo_doc=rcm"
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=39636&tipo_doc=rcm",
+  "al": "O cálcio passa para o leite. Decidir entre suspender a amamentação ou o tratamento, ponderando o benefício para a criança e para a mãe."
  },
  {
   "id": "sulfato-de-magnesio",
@@ -271,11 +272,12 @@
   "ped": "0,15–0,3 mmol/kg em 6 h.",
   "gr": "Não recomendado no RCM (dados limitados): evitar na gravidez e em mulheres em idade fértil sem contraceção eficaz; usar apenas se indispensável.",
   "tags": "potassio",
-  "fonte": "Ficha técnica Fosfato dipotásico 1 M Fresenius Kabi 174,2 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 63546), de 29-05-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Ficha técnica Fosfato dipotásico 1 M Fresenius Kabi 174,2 mg/ml solução injetável (AEMPS/CIMA, Espanha, nreg 63546), de 29-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Fosfato Monopotássico Braun 136.13 mg/ml concentrado para solução para perfusão (Infomed, MED ID 3635). Não validado quanto a este campo.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63546/FT_63546.html",
   "vias": "IV",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "RCM do fosfato monopotássico: desconhece-se se os fosfatos passam para o leite; administrar só se o benefício compensar o risco. A FT do fosfato dipotássico não indica."
  },
  {
   "id": "albumina-humana",

@@ -71,11 +71,12 @@
   "ped": "IM 0,025 mg/kg/dia em 2 tomas (uso especializado).",
   "gr": "Usar só se necessária.",
   "tags": "anti-histaminico, sedativo, anticolinergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Tavégyl 1 mg comprimido (Infomed, MED ID 8300) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Tavégyl 1 mg comprimido (Infomed, MED ID 8300) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Tavégyl 1 mg comprimido (Infomed, MED ID 8300). Não validado quanto a este campo.",
   "vias": "PO, IV, IM",
   "validada": "2026-12-20",
   "revisor": "RG",
-  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8300&tipo_doc=rcm"
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8300&tipo_doc=rcm",
+  "al": "Não administrar durante o aleitamento."
  },
  {
   "id": "desloratadina",

@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Precauções, interações e aleitamento preenchidos em 31 fichas validadas que os tinham vazios (pedido do RG, 26-12-2026), a partir do RCM português ou da FT citada. Campos novos por rever pelo RG, assinalados na `fonte`; doses e restantes campos inalterados. Relatório e contradições encontradas em `docs/revisoes/2026-12-26-campos-em-falta-31-fichas.md`.
+
 - Revisão clínica por lotes (D34): uma ficha só entra num lote, e só pode ser validada, com texto também em precauções, interações, gravidez e aleitamento (antes estes quatro campos não eram verificados); ao validar, a frase «não revisto por humano» sai também dos resumos feitos a partir de RCM em português. Nenhuma ficha alterada.
 
 - Mais 33 fichas-rascunho de DCI não comercializadas em Portugal mas comercializadas em França (22, BDPM) ou na Chéquia (11, SÚKL), a partir do RCM desses países (pedido do RG, 24-12-2026; D37). Novo `scripts/rascunhos_ue.py`, que confirma a comercialização antes de criar a ficha; lista em `docs/cobertura/comercializadas-ue.json`; etiqueta `rascunho-ue`, lida pelo tradutor Gemini.
