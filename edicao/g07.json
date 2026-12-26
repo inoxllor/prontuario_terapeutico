@@ -331,6 +331,11 @@
     "anticolinergico",
     "efeitos anticolinérgicos aditivos",
     2
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "5 mg 1×/dia; aumentar a 10 mg se necessário.",
@@ -338,8 +343,8 @@
   "ih": "Moderada: máx. 5 mg/dia; grave: contraindicada.",
   "ped": "Segurança e eficácia não estabelecidas: não deve ser utilizada em crianças.",
   "gr": "Sem dados clínicos em grávidas; estudos em animais sem efeitos nocivos diretos. Prescrever com precaução.",
-  "tags": "anticolinergico, antimuscarinico-urinario",
-  "fonte": "Ficha técnica Vesicare 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 66258), de 22-07-2022, consultada em 11-12-2026. Confirmar no RCM português.",
+  "tags": "anticolinergico, antimuscarinico-urinario, qt",
+  "fonte": "Ficha técnica Vesicare 5 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 66258), de 22-07-2022, consultada em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Evitar durante a amamentação (sem dados em humanos; excretada no leite em ratinhos com atraso de desenvolvimento das crias).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66258/FT_66258.html",
   "vias": "PO",
@@ -961,14 +966,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77250/FT_77250.html",
   "fonte": "Ficha técnica TOLTERODINA NEO CINFA 4 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG (AEMPS/CIMA, Espanha, nreg 77250), de 26-09-2020, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
@@ -985,14 +996,20 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "prolongamento aditivo do QT; vigiar",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
   "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
   "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
   "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, qt",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/82923/FT_82923.html",
   "fonte": "Ficha técnica SARILEN 10 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG (AEMPS/CIMA, Espanha, nreg 82923), de 14-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."

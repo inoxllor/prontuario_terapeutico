@@ -78,6 +78,11 @@
     "digoxina",
     "↑ discreto dos níveis de digoxina",
     1
+   ],
+   [
+    "qt",
+    "prolongamento aditivo do QT; vigiar",
+    2
    ]
   ],
   "pos": "Arritmias supraventriculares: iniciar 50 mg 12/12 h; aumentar 50 mg 12/12 h a cada 3–5 dias até máximo 300 mg/dia.\nArritmias ventriculares: iniciar 100 mg 12/12 h; aumentar 50 mg 12/12 h a cada 3–5 dias até máximo 400 mg/dia.\nReversão de FA paroxística/recente: 300 mg oral em dose única, doente deitado (esquema por peso 200/300 mg e formulação LP 100–200 mg 1×/dia: não constam do RCM consultado; confirmar).\nIV: bólus 2 mg/kg em ≥10 min (máx. 150 mg; mais lento, <30 min, se TV persistente ou IC), com ECG contínuo; perfusão: 2 mg/kg em 30 min, depois 1,5 mg/kg/h na 1.ª hora e 0,1–0,25 mg/kg/h; máximo 600 mg nas primeiras 24 h.\nIdosos, IC prévia ou ClCr ≤35: dose inicial máxima 50 mg 12/12 h.",
@@ -85,8 +90,8 @@
   "ih": "Evitar em doença hepática grave; se necessária, doses baixas com vigilância.",
   "ped": "Dados limitados em crianças; uso sob supervisão de cardiologista com experiência em arritmias pediátricas (a dose por superfície corporal não consta do RCM consultado; confirmar).",
   "gr": "Atravessa a placenta; dados limitados; usar apenas se o benefício superar o risco.",
-  "tags": "antiarritmico, antiarritmico-ic, cyp2d6",
-  "fonte": "Fichas técnicas Apocard 100mg Comprimidos (nreg 57532), de 07-06-2025; Apocard 10mg/Ml Solucion Inyectable (nreg 57514), de 06-06-2025 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português.",
+  "tags": "antiarritmico, antiarritmico-ic, cyp2d6, qt",
+  "fonte": "Fichas técnicas Apocard 100mg Comprimidos (nreg 57532), de 07-06-2025; Apocard 10mg/Ml Solucion Inyectable (nreg 57514), de 06-06-2025 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
   "al": "Excreta-se no leite (concentrações no lactente 5–10× inferiores às terapêuticas); usar apenas se o benefício superar o risco.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57532/FT_57532.html",
   "vias": "PO, IV",
@@ -2687,7 +2692,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3215,7 +3226,13 @@
   "ci": "Hipersensibilidade às substâncias ativas, a qualquer um dos excipientes, a qualquer outro inibidor da ECA ou a qualquer outro fármaco derivado das sulfonamidas. História de angioedema associado a tratamento anterior com inibidor da ECA. Edema angioneurótico hereditário/idiopático. Compromisso renal grave (depuração da creatinina <30 ml/min). Compromisso hepático grave. Segundo e terceiro trimestres de gravidez. Uso concomitante com medicamentos contendo aliscireno em doentes com diabetes mellitus ou compromisso renal (TGF < 60 ml/min/1,73 m2). No uso concomitante com sacubitril / valsartan, o captopril não deve ser iniciado antes de 36 horas após a última dose de sacubitril / valsartan.",
   "prec": "Risco de hipotensão, especialmente em doentes com depleção de sódio e/ou volume. Risco de angioedema associado a inibidores da ECA e inibidores de mTOR. Risco de hipercaliemia, particularmente em doentes com insuficiência renal ou diabetes mellitus. Risco de neutropenia/agranulocitose em doentes com doença vascular do colagénio ou terapêutica imunossupressora. Monitorização da glicemia em doentes diabéticos. As tiazidas podem causar desequilíbrio hidro-eletrolítico e afetar o metabolismo lipídico e úrico.",
   "intx": "Sacubitril / valsartan: aumenta o risco de angioedema; contraindicado. Aliscireno: aumenta o risco de hipotensão, hipercaliemia e função renal diminuída; contraindicado em doentes com diabetes ou compromisso renal e não recomendado no geral. Diuréticos poupadores de potássio, suplementos de potássio ou substitutos do sal contendo potássio: risco de hipercaliemia; não recomendado. Lítio: toxicidade aumentada; não recomendado. AINEs: aumento do potássio sérico e diminuição da função renal, com possível insuficiência renal aguda.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Adultos: dose habitual de manutenção é 50 mg + 25 mg, uma vez por dia, de manhã. Compromisso renal com depuração da creatinina entre 30 e 80 ml/min: dose inicial usual é de 25 mg + 12,5 mg, uma vez por dia, de manhã. Populações especiais (doentes com depleção de sal e/ou de volume, idosos e diabéticos): dose inicial usual é 25 mg + 12,5 mg, uma vez por dia.",
   "ir": "ClCr 30–80 ml/min: dose inicial de 25 mg + 12,5 mg, uma vez por dia; <30 ml/min: contraindicado.",
   "ih": "A associação captopril + hidroclorotiazida está contraindicada em doentes com compromisso hepático grave.",
@@ -3239,7 +3256,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3263,7 +3286,13 @@
   "ci": "- Hipersensibilidade às substâncias ativas ou a qualquer um dos excipientes\n- Compromisso renal grave (valores de depuração da creatinina iguais ou inferiores a 30 ml/min)\n- Anúria\n- História de edema angioneurótico relacionado com tratamento prévio com um inibidor da enzima de conversão da angiotensina (ECA)\n- Angiedema hereditário ou idiopático\n- Hipersensibilidade a outros derivados sulfonamídicos\n- Segundo e terceiro trimestres de gravidez\n- Compromisso hepático grave\n- O uso concomitante de Renidur com medicamentos contendo aliscireno é contraindicado em doentes com diabetes mellitus ou compromisso renal (TFG < 60 ml/min/1,73 m2)\n- O uso concomitante com sacubitril/valsartan devido ao risco aumentado de angiedema (não administrar no espaço de 36 horas após mudar para ou de sacubitril/valsartan)",
   "prec": "Risco de hipotensão sintomática, especialmente em doentes com depleção salina/hipovolemia (suspender terapêutica diurética 2-3 dias antes). Necessidade de titulação prévia em doentes com insuficiência renal (ClCr entre 30 e 80 ml/min). Risco de hipercaliemia. Não recomendado o duplo bloqueio do SRAA. Risco de angiedema. Monitorização da função renal, eletrólitos e glicemia em diabéticos.",
   "intx": "Outra terapêutica anti-hipertensora/Nitratos/Vasodilatadores/Antidepressivos tricíclicos/Antipsicóticos/Anestésicos/Narcóticos/Álcool: potencias efeitos hipotensores; atitude: monitorizar pressão arterial.\nLítio: aumentos reversíveis nas concentrações séricas e toxicidade; atitude: não é geralmente recomendada a associação, monitorizar valores séricos.\nAINEs (incluindo inibidores COX-2): redução do efeito anti-hipertensor e diurético, aumento do potássio sérico e deterioração da função renal; atitude: monitorizar função renal e potássio.\nDiuréticos poupadores de potássio, suplementos de potássio, substitutos do sal contendo potássio, heparina, trimetoprim/cotrimoxazol: aumentos significativos no potássio sérico; atitude: usar com precaução e monitorizar potássio.\nAntidiabéticos (insulina, antidiabéticos orais): risco de hipoglicemia; atitude: monitorizar rigorosamente.\nInibidores da neprilisina (sacubitril, racecadotril) / Inibidores do mTOR (temsirolímus, sirolímus, everolímus): risco acrescido de angiedema; atitude: evitar uso concomitante ou respeitar intervalo de 36h com sacubitril/valsartan.\nColestiramina e Resinas de Colestipol: diminuição da absorção da hidroclorotiazida; atitude: espaçar tomas.\nFármacos que aumentam o intervalo QT (quinidina, procainamida, amiodarona, sotalol): risco de torsades de pointes; atitude: monitorizar.\nGlicosídeos digitálicos: hipocaliemia sensibiliza para efeitos tóxicos; atitude: monitorizar eletrólitos.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Hipertensão: 1 comprimido (contendo 20 mg de maleato de enalapril e 12,5 mg de hidroclorotiazida), via oral, uma vez por dia. Se for necessário, a posologia pode ser aumentada para 2 comprimidos administrados uma vez por dia.",
   "ir": "ClCr <= 30 ml/min: Contraindicado; ClCr > 30 e < 80 ml/min: Renidur só deve ser administrado após titulação dos componentes individuais; dose inicial de maleato de enalapril, quando usado isoladamente, na insuficiência renal ligeira é de 5 a 10 mg.",
   "ih": "Compromisso hepático grave: Contraindicado; As tiazidas devem ser usadas com precaução em doentes com insuficiência hepática ou com doença hepática progressiva.",
@@ -3311,7 +3340,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3335,7 +3370,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3383,7 +3424,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3407,7 +3454,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3431,7 +3484,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3479,7 +3538,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3503,7 +3568,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3527,7 +3598,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3551,7 +3628,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
@@ -3575,7 +3658,13 @@
   "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
   "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
   "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
-  "int": [],
+  "int": [
+    [
+      "qt",
+      "hipocaliemia ↑ risco de torsade",
+      2
+    ]
+  ],
   "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
   "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
   "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",

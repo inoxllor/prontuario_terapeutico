@@ -64,6 +64,9 @@ export function validarFicha(f, PT) {
     if (!VIAS.includes(v)) erros.push(`via desconhecida: ${v} (usar: ${VIAS.join(", ")})`);
   if (f.rcm && !/^https:\/\//.test(f.rcm)) erros.push("rcm deve começar por https://");
   if (f.ir && /\d/.test(f.ir) && !/(ClCr|TFG|eGFR)/i.test(f.ir)) avisos.push("ir com números mas sem ClCr/TFG (a calculadora não destaca o escalão)");
+  // D43: sem o alerta na própria ficha, dois fármacos com a etiqueta qt podem ser associados sem aviso.
+  const alvos = Array.isArray(f.int) ? f.int.flatMap((x) => String(x?.[0] ?? "").split(",").map((a) => a.trim())) : [];
+  if (String(f.tags ?? "").split(",").some((x) => x.trim() === "qt") && !alvos.includes("qt")) erros.push("etiqueta qt sem alerta qt em int");
   if (JSON.stringify(f).includes("(confirmar)")) avisos.push("contém \"(confirmar)\"");
   if (!f.rcm) avisos.push("sem ligação ao RCM");
   if (!f.al) avisos.push("sem aleitamento (al)");

@@ -25,6 +25,10 @@ describe("extração do index.html", () => {
 });
 
 describe("validarFicha", () => {
+  it("recusa a etiqueta qt sem alerta qt na própria ficha (D43)", () => {
+    expect(validarFicha({ ...valida(), tags: "isrs, qt" }, PT).erros).toEqual(["etiqueta qt sem alerta qt em int"]);
+    expect(validarFicha({ ...valida(), tags: "isrs, qt", int: [["qt, antipsicotico", "efeito", 2]] }, PT).erros).toEqual([]);
+  });
   it("aceita uma ficha completa", () => {
     expect(validarFicha(valida(), PT).erros).toEqual([]);
   });
