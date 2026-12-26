@@ -18,20 +18,18 @@ traduzir, pede-se uma correção. Se os erros continuarem, a ficha fica como ras
 registada em docs/cobertura/posologia-tentativas.json (à terceira sai da fila, para revisão humana).
 Doses da fonte que mesmo assim fiquem de fora vão numa nota no fim de `pos`.
 
-Variáveis: GEMINI_API_KEY (obrigatória), GEMINI_MODEL (predefinição gemini-flash-latest).
+Variáveis: ver scripts/modelos_ia.py (pelo menos uma chave: GEMINI_API_KEY, OPENROUTER_API_KEY ou GROQ_API_KEY).
 """
 from __future__ import annotations
 
 import argparse
 import json
-import os
 import re
 import time
-import urllib.error
-import urllib.request
 from datetime import date
 from pathlib import Path
 
+from modelos_ia import Esgotado, Modelos, NaoCabe, cadeia
 from verificar_posologia import ler_secoes, tem_fonte, verificar
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -73,66 +71,6 @@ RESPOSTA ANTERIOR:
 {anterior}"""
 
 
-class Esgotado(Exception):
-    """O modelo não responde (quota ou sobrecarga): passar ao de reserva."""
-
-
-def chamar_gemini(prompt: str, chave: str, modelo: str) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
-    corpo = json.dumps({
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
-    }).encode()
-    ultimo = ""
-    for tent in range(2):
-        req = urllib.request.Request(url, data=corpo, headers={"content-type": "application/json", "x-goog-api-key": chave})
-        try:
-            print(f"  pedido ao {modelo} (tentativa {tent + 1})", flush=True)
-            with urllib.request.urlopen(req, timeout=120) as r:
-                d = json.load(r)
-            return json.loads(d["candidates"][0]["content"]["parts"][0]["text"])
-        except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 503):
-                raise
-            ultimo = f"HTTP {e.code} " + e.read().decode(errors="replace")[:600]
-            if "PerDay" in ultimo:  # quota do dia: esperar não adianta
-                break
-        except (TimeoutError, urllib.error.URLError) as e:
-            ultimo = str(e)
-        if tent == 0:
-            time.sleep(30)
-    raise Esgotado(ultimo[:400])
-
-
-class Modelos:
-    """Usa o modelo principal enquanto responder. Depois de 2 falhas seguidas (ou da quota do dia), fica
-    pelo de reserva até ao fim: insistir em cada ficha gastava cerca de 3 minutos e quase toda a execução."""
-
-    def __init__(self, chave: str, principal: str, reserva: str):
-        self.chave, self.fila, self.falhas = chave, [m for m in (principal, reserva) if m], 0
-
-    def pedir(self, prompt: str) -> tuple[dict, str]:
-        while self.fila:
-            m = self.fila[0]
-            try:
-                r = chamar_gemini(prompt, self.chave, m)
-                self.falhas = 0
-                return r, m
-            except Esgotado as e:
-                self.falhas += 1
-                print(f"  {m} sem resposta: {e}", flush=True)
-                if self.falhas >= 2 or "PerDay" in str(e):
-                    self.fila.pop(0)
-                    self.falhas = 0
-                    print(f"  {m} posto de lado nesta execução", flush=True)
-                elif len(self.fila) > 1:
-                    try:
-                        return chamar_gemini(prompt, self.chave, self.fila[1]), self.fila[1]
-                    except Esgotado as e2:
-                        print(f"  {self.fila[1]} sem resposta: {e2}", flush=True)
-        raise Esgotado("nenhum modelo disponível")
-
-
 ORIGENS = {
     "cima": ("da ficha técnica espanhola (AEMPS/CIMA)", "traduz e resume", "a partir da FT espanhola", "rascunho-cima"),
     "ema": ("do RCM europeu em português (EMA)", "resume", "a partir do RCM da EMA", "rascunho-ema"),
@@ -165,7 +103,10 @@ def redigir(prompt: str, secoes: dict, modelos: Modelos, intervalo: float = 0) -
         if v["omitidas"]:
             prob.append("- doses da secção 4.2 que faltam em pos/ir/ih/ped (incluir se forem doses a administrar): " + ", ".join(v["omitidas"]))
         time.sleep(intervalo)
-        r2, m2 = modelos.pedir(prompt + CORRIGIR.format(problemas="\n".join(prob), anterior=json.dumps(r, ensure_ascii=False)))
+        try:
+            r2, m2 = modelos.pedir(prompt + CORRIGIR.format(problemas="\n".join(prob), anterior=json.dumps(r, ensure_ascii=False)))
+        except (NaoCabe, ValueError):
+            r2, m2 = {}, ""
         if completo(r2):
             v2 = verificar(r2, secoes)
             if not completo(r) or (len(v2["erros"]), len(v2["omitidas"])) <= (len(v["erros"]), len(v["omitidas"])):
@@ -215,13 +156,13 @@ def main() -> None:
     print(json.dumps({"na_fila": len(fila), "sem_fonte": len(sem_fonte), "para_revisao_humana": len(paradas)}), flush=True)
     if a.fila:
         return
-    chave = os.environ.get("GEMINI_API_KEY")
-    if not chave:
-        raise SystemExit("GEMINI_API_KEY em falta")
-    modelos = Modelos(chave, os.environ.get("GEMINI_MODEL") or "gemini-flash-latest",
-                      os.environ.get("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest"))
+    fila_modelos = cadeia()
+    if not fila_modelos:
+        raise SystemExit("Nenhuma chave de modelo (GEMINI_API_KEY, OPENROUTER_API_KEY ou GROQ_API_KEY)")
+    print("modelos: " + " → ".join(m.nome for m in fila_modelos), flush=True)
+    modelos = Modelos(fila_modelos)
     inicio = time.monotonic()
-    feitos, falhas, avisos, usados = [], [], {}, {}
+    feitos, falhas, avisos, usados, adiadas = [], [], {}, {}, []
     for _, _, _, p, f, s in fila:
         if len(feitos) >= a.limite:
             break
@@ -240,8 +181,13 @@ def main() -> None:
             r, modelo, v = redigir(prompt, s["secoes"], modelos, a.intervalo)
         except Esgotado as e:
             print(f"quota esgotada: {e}", flush=True)
-            falhas.append({"id": f["id"], "erro": "quota do Gemini esgotada"})
+            falhas.append({"id": f["id"], "erro": "todos os modelos sem quota ou sem resposta"})
             break
+        except NaoCabe:
+            # Só restam modelos pequenos: a ficha espera pela próxima execução, sem contar como tentativa.
+            print(f"adiada (demasiado grande para os modelos disponíveis): {f['id']}", flush=True)
+            adiadas.append(f["id"])
+            continue
         except Exception as e:  # noqa: BLE001
             falhas.append({"id": f["id"], "erro": str(e)[:400]})
             print(f"falhou: {f['id']}: {e}", flush=True)
@@ -280,7 +226,7 @@ def main() -> None:
     if tent or TENTATIVAS.exists():
         TENTATIVAS.write_text(json.dumps(dict(sorted(tent.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     paradas = sorted(i for i, t in tent.items() if t["n"] >= MAX_TENTATIVAS)
-    res = {"modelos": usados, "traduzidas": feitos, "falhas": falhas, "avisos": avisos, "por_fazer": len(fila) - len(feitos),
+    res = {"modelos": usados, "modelos_sem_quota": modelos.saidas, "adiadas": adiadas, "traduzidas": feitos, "falhas": falhas, "avisos": avisos, "por_fazer": len(fila) - len(feitos),
            "sem_fonte": sem_fonte, "para_revisao_humana": paradas}
     if a.relatorio:
         Path(a.relatorio).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")

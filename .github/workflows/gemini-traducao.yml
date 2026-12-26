@@ -10,6 +10,7 @@ name: Tradução das fichas-rascunho (Gemini)
 on:
   schedule:
     - cron: "0 5 * * *"
+    - cron: "0 19 * * *"  # segunda volta: apanha os dias em que os modelos estavam sobrecarregados
   workflow_dispatch:
     inputs:
       grupo:
@@ -58,10 +59,15 @@ jobs:
             git fetch --depth=1 origin "+refs/heads/$RAMO:refs/remotes/origin/$RAMO"
             python3 scripts/juntar_pendentes.py --ramo "origin/$RAMO"
           fi
-      - name: Traduzir com o Gemini
+      - name: Resumir com o Gemini ou com as reservas
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          # Reservas facultativas (scripts/modelos_ia.py): sem o segredo, o serviço é ignorado.
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           GRUPO: ${{ github.event.inputs.grupo }}
           LIMITE: ${{ github.event.inputs.limite || '80' }}
         run: |
