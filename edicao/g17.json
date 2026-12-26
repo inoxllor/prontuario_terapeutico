@@ -139,11 +139,12 @@
   "ped": "Mesma dose por kg.",
   "gr": "Utilizável (risco vital).",
   "tags": "antidoto",
-  "fonte": "Ficha técnica Intralipid 200 mg/ml (AEMPS/CIMA, Espanha, nreg 43165), de 30-09-2019, consultada em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Ficha técnica Intralipid 200 mg/ml (AEMPS/CIMA, Espanha, nreg 43165), de 30-09-2019, consultada em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir da FT INTRALIPID 200 mg/ml EMULSION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 43165). Campo revisto e aprovado pelo RG em 26-12-2026. Decisão do RG (26-12-2026): aleitamento com a indicação de que a fonte se refere à nutrição parentérica.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/43165/FT_43165.html",
   "vias": "IV",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Sem efeitos adversos notificados na nutrição parentérica (FT do Intralipid); sem dados como antídoto."
  },
  {
   "id": "sugamadex",
@@ -270,10 +271,11 @@
   "ped": "Dose por cálculo.",
   "gr": "Utilizável em risco vital.",
   "tags": "antidoto",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do rótulo do DigiFab nos EUA (DailyMed, secção 8.2), por não haver RCM no Infomed, FT na CIMA nem RCM na EMA. Campo revisto e aprovado pelo RG em 26-12-2026. Decisão do RG (26-12-2026): aceite o rótulo dos EUA como fonte do aleitamento.",
   "vias": "IV",
   "validada": "2026-12-20",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Desconhece-se se passa para o leite; usar com precaução e só se clinicamente necessário (rótulo do DigiFab, EUA)."
  },
  {
   "id": "azul-de-metileno",

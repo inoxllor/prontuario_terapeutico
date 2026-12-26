@@ -223,11 +223,12 @@
   "ped": "6–10 anos: 50–150 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. >10 anos e adolescentes: 150–300 mg/dia inicialmente, dose única ou dividida; manutenção conforme resposta. <6 anos: segurança não estabelecida.",
   "gr": "Gravidez: avaliação individual benefício/risco; utilizar a menor dose eficaz, sem hormonas tiroideias adicionais, com vigilância materna, fetal e neonatal. Monitorizar função tiroideia a cada 4–6 semanas. A FT refere risco fetal e atravessamento placentário.",
   "tags": "antitiroideu",
-  "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente. Validada pelo RG em 20-12-2026.",
+  "fonte": "Fonte regulamentar alternativa (não CIMA): HPRA, Summary of Product Characteristics, Propylthiouracil 50 mg tablets, revisão de 23-11-2026, secção 4.2 (adultos, pediatria e ajustes renal/hepático), secções 4.4 e 4.6 (monitorização, hepatotoxicidade e gravidez/lactação): https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf. Pesquisa CIMA por propiltiouracilo sem FT específica identificada em 17-12-2026. A FT HPRA não suporta os esquemas de crise tirotóxica, preparação para tiroidectomia ou profilaxia por contraste; estes usos ficam fora da posologia ativa. Fonte estrangeira, não confirma AIM/comercialização em Portugal; revisão clínica pendente. Validada pelo RG em 20-12-2026. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do SmPC irlandês (HPRA) já citado, secção 4.6. Campo revisto e aprovado pelo RG em 26-12-2026.",
   "vias": "PO",
   "validada": "2026-12-20",
   "revisor": "RG",
-  "rcm": "https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf"
+  "rcm": "https://assets.hpra.ie/products/Human/29676/Licence_PA22902-001-001_23112026083940.pdf",
+  "al": "Passa para o leite (cerca de 10% da concentração sérica), mas não impede a amamentação. Usar a menor dose eficaz e vigiar de perto o desenvolvimento e a função tiroideia do lactente."
  },
  {
   "id": "gliclazida",
@@ -716,11 +717,12 @@
   "ped": "Enurese ≥5 anos: 120–240 µg ao deitar.",
   "gr": "Dados limitados sem efeitos adversos na gravidez; usar com precaução.",
   "tags": "antidiuretico",
-  "fonte": "Ficha técnica Wetirin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65911), de 12-11-2026; Ficha técnica Minurin Flas 120 microgramos (AEMPS/CIMA, Espanha, nreg 68268), de 27-11-2026; Ficha técnica Minurin 4 microgramos/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 61413), de 23-09-2026; Ficha técnica Nictur 360 microgramos/ml solución oral (AEMPS/CIMA, Espanha, nreg 78876), de 04-11-2024, consultadas em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Ficha técnica Wetirin 0,1 mg comprimidos (AEMPS/CIMA, Espanha, nreg 65911), de 12-11-2026; Ficha técnica Minurin Flas 120 microgramos (AEMPS/CIMA, Espanha, nreg 68268), de 27-11-2026; Ficha técnica Minurin 4 microgramos/ml solución inyectable (AEMPS/CIMA, Espanha, nreg 61413), de 23-09-2026; Ficha técnica Nictur 360 microgramos/ml solución oral (AEMPS/CIMA, Espanha, nreg 78876), de 04-11-2024, consultadas em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir da FT WETIRIN 0,1 mg COMPRIMIDOS; MINURIN FLAS 120 microgramos LIOFILIZADO ORAL; MINURIN 4 MICROGRAMOS/ML SOLUCIÓN INYECTABLE; NICTUR 360 MICROGRAMOS/ML SOLUCION ORAL (AEMPS/CIMA, Espanha, nreg 65911, 68268, 61413, 78876). Campo revisto e aprovado pelo RG em 26-12-2026. Decisão do RG (26-12-2026): aleitamento com a forma injetável segundo a FT espanhola; o RCM português do DDAVP injetável é omisso.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65911/FT_65911.html",
   "vias": "PO, IV, nasal",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Formas orais: a quantidade que passa para o leite é inferior à necessária para afetar a diurese do lactente (dados com 300 µg por via nasal); na solução oral, decidir entre suspender a amamentação ou o tratamento. Injetável: a FT espanhola recomenda substituir a amamentação por leite artificial."
  },
  {
   "id": "ocitocina",

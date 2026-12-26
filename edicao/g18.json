@@ -221,11 +221,12 @@
   "ped": "≥9 meses (6–9 meses só se risco elevado inevitável).",
   "gr": "Vacina viva atenuada: não administrar na gravidez, salvo se claramente necessário (viagem inadiável para zona de alto risco), após avaliação benefício-risco; dados limitados sem efeitos adversos.",
   "tags": "vacina, vacina-viva, medicina-viajante",
-  "fonte": "Ficha técnica Stamaril (AEMPS/CIMA, Espanha, nreg 65098), de 13-12-2024, consultada em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Ficha técnica Stamaril (AEMPS/CIMA, Espanha, nreg 65098), de 13-12-2024, consultada em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Stamaril 1000 U/0.5 ml pó e veículo para suspensão injetável (Infomed, MED ID 37487). Campo revisto e aprovado pelo RG em 26-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65098/FT_65098.html",
   "vias": "IM, SC",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Não administrar, exceto se claramente necessário (p. ex. surto) e se o benefício superar o risco, incluindo o da criança (risco provável de transmissão do vírus vacinal). Se for necessária, interromper a amamentação durante pelo menos 2 semanas após a vacinação."
  },
  {
   "id": "vacina-raiva",
@@ -347,11 +348,12 @@
   "ped": "≥1 ano: formulação pediátrica.",
   "gr": "Usar se risco elevado.",
   "tags": "vacina, vacina-inativada, medicina-viajante",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de FSME-IMMUN 0,5 ml suspensão injetável (Infomed, MED ID 37350) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de FSME-IMMUN 0,5 ml suspensão injetável (Infomed, MED ID 37350) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de FSME-IMMUN 0,5 ml suspensão injetável (Infomed, MED ID 37350). Campo revisto e aprovado pelo RG em 26-12-2026.",
   "vias": "IM",
   "validada": "2026-12-20",
   "revisor": "RG",
-  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=37350&tipo_doc=rcm"
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=37350&tipo_doc=rcm",
+  "al": "Desconhece-se se passa para o leite. Administrar só se for urgente obter proteção e após avaliação cuidadosa do benefício-risco."
  },
  {
   "id": "vacina-herpes-zoster",

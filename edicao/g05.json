@@ -616,11 +616,12 @@
   "ped": "<2 anos: contraindicada. 2–5 anos: 125 mg (2,5 mL de xarope 50 mg/mL) cada 6–12 h; 6–12 anos: 250 mg (5 mL) 3×/dia. Sachês de 750 mg: ≥12 anos.",
   "gr": "Evitar durante a gravidez (ausência de dados experimentais/estudos adequados em grávidas).",
   "tags": "mucolitico",
-  "fonte": "Fichas técnicas Pectox 50 mg/mL solução oral (nreg 51909, de 28-05-2022) e Cinfamucol carbocisteína 750 mg solução oral em sachês (nreg 78816, de 27-04-2026) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "Fichas técnicas Pectox 50 mg/mL solução oral (nreg 51909, de 28-05-2022) e Cinfamucol carbocisteína 750 mg solução oral em sachês (nreg 78816, de 27-04-2026) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português. Campo aleitamento acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Finatux 50 mg/ml xarope (Infomed, MED ID 3414). Campo revisto e aprovado pelo RG em 26-12-2026.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/51909/FT_51909.html",
   "vias": "PO",
   "validada": "2026-12-12",
-  "revisor": "RG"
+  "revisor": "RG",
+  "al": "Não recomendada, por falta de dados sobre a passagem para o leite; pela baixa toxicidade, o RCM considera desprezível o risco potencial para a criança."
  },
  {
   "id": "ambroxol",

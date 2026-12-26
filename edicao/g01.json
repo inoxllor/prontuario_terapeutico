@@ -83,8 +83,8 @@
 "ind": "Meningite por Listeria, endocardite por enterococo, infeções por microrganismos sensíveis.",
 "ea": "Diarreia, exantema, hipersensibilidade, nefrite intersticial, colite por C. difficile.",
 "ci": "Hipersensibilidade a beta-lactâmicos.",
-"prec": "",
-"intx": "",
+"prec": "Investigar hipersensibilidade prévia a penicilinas ou cefalosporinas; suspender se houver reação alérgica. Pode causar exantema maculopapular não alérgico na mononucleose (EBV), na infeção por CMV, na leucemia linfoblástica e com alopurinol. Não recomendada na mononucleose (FT espanhola). Diarreia durante ou após o tratamento: considerar colite por C. difficile. Superinfeção: suspender e substituir. Insuficiência renal: ajustar a dose. Doses elevadas: manter hidratação e débito urinário (risco de cristalúria) e vigiar o cateter em doentes algaliados. Tratamento prolongado: vigiar função renal, hepática e hematopoiética. Glicosúria: usar métodos enzimáticos. Contém sódio (32,90 mg por 500 mg; 65,80 mg por 1 g).",
+"intx": "Alopurinol: ↑ incidência de exantema. Probenecida: ↑ e prolonga os níveis de ampicilina; associação não recomendada. Metotrexato: ↓ excreção, possível ↑ da toxicidade. Anticoagulantes: possível ↑ do tempo de protrombina; vigiar. Contracetivos orais: possível ↓ da eficácia; usar método alternativo.",
 "int": [
 [
 "alopurinol",
@@ -101,13 +101,14 @@
 "ir": "ClCr >30 mL/min: sem ajuste. ClCr ≤30 mL/min: reduzir a dose. A FT CIMA consultada apresenta valores numéricos incompletos para 20–30 e <20 mL/min; indica, como regra geral na insuficiência renal grave, não exceder 1 g de 8/8 h. Não manter intervalos numéricos mais específicos sem fonte adequada para a apresentação.",
 "ih": "Sem ajuste.",
 "ped": "IV: recém-nascidos <7 dias: 30 mg/kg 12/12 h; 7–21 dias: 30 mg/kg 8/8 h; 21–28 dias: 30 mg/kg 6/6 h (pode duplicar em infeção grave). Crianças 1 mês–12 anos: 25 mg/kg (máx. 1 g) 6/6 h; em infeção grave, 50 mg/kg (máx. 2 g) 6/6 h. Meningite bacteriana: pode aumentar até 400 mg/kg/dia IV. Profilaxia da endocardite: 50 mg/kg IV em dose única, 30–60 min antes do procedimento. Seguir recomendações específicas por indicação.",
-"gr": "Pode ser usada.",
+"gr": "Usar quando claramente necessário (RCM); a experiência clínica sugere baixo risco (FT espanhola).",
 "tags": "penicilina, betalactamico",
 "vias": "IV",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/89096/FT_89096.html",
-"fonte": "Ficha técnica Ampicilina Antibiotice 500 mg e 1 g pó para solução injetável/perfusão (AEMPS/CIMA, Espanha; registos 89096/89095), secções 4.1–4.4; texto revisto em 12-2025, consultado em 17-12-2026. Fonte principal de trabalho CIMA; a secção renal contém campos numéricos incompletos, assinalados na posologia. Não confirma AIM ou comercialização em Portugal. Validada pelo RG em 20-12-2026.",
+"fonte": "Ficha técnica Ampicilina Antibiotice 500 mg e 1 g pó para solução injetável/perfusão (AEMPS/CIMA, Espanha; registos 89096/89095), secções 4.1–4.4; texto revisto em 12-2025, consultado em 17-12-2026. Fonte principal de trabalho CIMA; a secção renal contém campos numéricos incompletos, assinalados na posologia. Não confirma AIM ou comercialização em Portugal. Validada pelo RG em 20-12-2026. Campos precauções, interações e aleitamento acrescentados com IA (Claude, 26-12-2026) a partir do RCM português de Hiperbiótico 1000 mg pó para solução injetável (Infomed, MED ID 4261). Campos revistos e aprovados pelo RG em 26-12-2026. Decisão do RG (26-12-2026): gravidez e aviso na mononucleose a partir do RCM do Hiperbiótico e da FT espanhola já citada (nreg 89096).",
 "validada": "2026-12-20",
-"revisor": "RG"
+"revisor": "RG",
+"al": "Passa para o leite em quantidades vestigiais; usar com precaução."
 },
 {
 "id": "flucloxacilina",
@@ -190,7 +191,7 @@
 "ind": "Faringoamigdalite, infeções da pele e tecidos moles, ITU.",
 "ea": "Náuseas, vómitos, diarreia, dispepsia, dor abdominal, prurido, exantema, urticária (frequentes); candidiose; eosinofilia, neutropenia, trombocitopenia (raras, uso prolongado); anemia hemolítica imune; colite pseudomembranosa; colestase/↑ transaminases; nefrite intersticial; SJS e eritema multiforme; doença do soro; anafilaxia.",
 "ci": "Hipersensibilidade a cefalosporinas ou excipientes; antecedentes de reações graves a penicilinas ou a outro beta-lactâmico. Cápsulas de 500 mg: crianças ≥6 anos <40 kg com insuficiência renal ou em hemodiálise.",
-"prec": "",
+"prec": "Não indicado na meningite (não penetra no LCR). Precaução em alergias graves ou asma; possível reação cruzada com penicilinas e outros beta-lactâmicos (5–10%). Suspender se houver reação alérgica. Insuficiência renal: ajustar a dose. Precaução em prematuros e recém-nascidos e em antecedentes de doença gastrointestinal, sobretudo colite. Diarreia durante ou após o tratamento: considerar colite pseudomembranosa; não usar antiperistálticos. Tratamento prolongado: vigiar hemograma, função renal e hepática e sobreinfeção. Diurese forçada: ↓ níveis. Pode positivar o teste de Coombs e dar falsos positivos de glicosúria com métodos de redução do cobre. As cápsulas de 500 mg contêm lactose.",
 "intx": "Evitar bacteriostáticos (tetraciclina, eritromicina, sulfonamidas, cloranfenicol): antagonismo. Evitar com aminoglicosídeos, polimixina B, colistina ou diuréticos de ansa em dose alta (↑ nefrotoxicidade). Anticoagulantes/antiagregantes: controlar coagulação. Probenecida: ↑ níveis. Colestiramina: ↓ biodisponibilidade.",
 "int": [],
 "pos": "Faringoamigdalite: 1 g 1×/dia, 10 dias.\nITU não complicada: 1 g 12/12 h.\nInfeções não complicadas da pele e tecidos moles: 1 g 12/12 h.",
@@ -201,7 +202,7 @@
 "tags": "betalactamico, cefalosporina",
 "al": "Excretado no leite em baixas concentrações: possível sensibilização, diarreia ou candidíase no lactente; vigiar.",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/55730/FT_55730.html",
-"fonte": "Ficha técnica Duracef 500 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 55730), de 22-05-2024, consultada em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Duracef 500 mg cápsulas duras (AEMPS/CIMA, Espanha, nreg 55730), de 22-05-2024, consultada em 11-12-2026. Confirmar no RCM português. Campo precauções acrescentado com IA (Claude, 26-12-2026) a partir da FT DURACEF 500 MG CÁPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 55730). Campo revisto e aprovado pelo RG em 26-12-2026.",
 "vias": "PO",
 "validada": "2026-12-12",
 "revisor": "RG"
@@ -248,7 +249,7 @@
 "ind": "Sinusite aguda; faringite/amigdalite; otite média; bronquite aguda e exacerbação de bronquite crónica; pneumonia; ITU não complicada (incl. pielonefrite aguda não complicada). [Gonorreia não consta na FT espanhola: confirmar no RCM PT antes de manter]",
 "ea": "Diarreia, fezes moles (frequentes); dor abdominal, náuseas, vómitos, cefaleia, exantema, urticária; ↑ reversível de enzimas hepáticas; eosinofilia; colite associada a antibióticos; reações cutâneas graves (NET, SJS, DRESS); anemia hemolítica, pancitopenia; hepatite; nefrite intersticial; encefalopatia.",
 "ci": "Hipersensibilidade a cefixima, outras cefalosporinas, cefamicinas ou excipientes. Precaução (não contraindicação formal) em anafilaxia prévia a penicilinas.",
-"prec": "",
+"prec": "Precaução na alergia a penicilinas ou outros beta-lactâmicos (alergia cruzada); suspender de imediato se houver hipersensibilidade grave ou anafilaxia. Insuficiência renal: reduzir a dose. Diarreia durante ou após o tratamento: considerar colite pseudomembranosa e suspender; antiperistálticos contraindicados. Encefalopatia, sobretudo em idosos, insuficiência renal grave ou doença do SNC: considerar suspender. Uso prolongado: sobrecrescimento de microrganismos não sensíveis. A FT espanhola acrescenta: reações cutâneas graves (SJS, NET, DRESS), anemia hemolítica, insuficiência renal aguda e convulsões (suspender); vigiar a função renal com diuréticos ou nefrotóxicos; não recomendada em recém-nascidos e lactentes até 6 meses.",
 "intx": "Aminoglicosídeos, colistina, polimixina, cloranfenicol, diuréticos potentes (furosemida, ácido etacrínico): ↑ risco de lesão renal. Nifedipina: ↑ biodisponibilidade (sem ajuste). Cumarínicos: ↑ tempo de protrombina, monitorizar. Falsos positivos de cetonas/glicose urinárias (métodos redutores) e de Coombs.",
 "int": [
 [
@@ -265,7 +266,7 @@
 "tags": "betalactamico, cefalosporina",
 "al": "Não se sabe se é excretada no leite; não recomendada, salvo se o benefício superar o risco.",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/60469/FT_60469.html",
-"fonte": "Ficha técnica Denvar 400 mg cápsulas (nreg 60469, 13-05-2026; suspensão nreg 59733, 13-05-2026) (AEMPS/CIMA, Espanha, nreg 60469), de 13-05-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Denvar 400 mg cápsulas (nreg 60469, 13-05-2026; suspensão nreg 59733, 13-05-2026) (AEMPS/CIMA, Espanha, nreg 60469), de 13-05-2026, consultada em 11-12-2026. Confirmar no RCM português. Campo precauções acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Neocef 400 mg comprimido revestido (Infomed, MED ID 9597) e da FT DENVAR 400 mg CAPSULAS (AEMPS/CIMA, Espanha, nreg 60469). Campo revisto e aprovado pelo RG em 26-12-2026.",
 "vias": "PO",
 "validada": "2026-12-12",
 "revisor": "RG"
@@ -317,7 +318,7 @@
 "ind": "Pneumonia nosocomial; infeções broncopulmonares na fibrose quística; meningite bacteriana; otite média supurativa crónica; otite externa maligna; ITU, pele e tecidos moles e intra-abdominais complicadas; infeções osteoarticulares; peritonite associada a DPCA; bacteriemia associada; neutropenia febril; profilaxia perioperatória na RTU da próstata. Espetro restrito a Gram-negativos aeróbios: associar outros antibacterianos quando necessário.",
 "ea": "Diarreia, flebite, eosinofilia; neurotoxicidade (encefalopatia, convulsões) na insuficiência renal.",
 "ci": "Hipersensibilidade a cefalosporinas; anafilaxia a penicilinas.",
-"prec": "",
+"prec": "Investigar hipersensibilidade prévia a beta-lactâmicos; suspender de imediato se for grave. Reações cutâneas graves (SJS, NET, DRESS, PEGA): suspender e não voltar a administrar. Espetro limitado: não usar isolada sem agente sensível documentado ou muito provável (sobretudo bacteriemia, meningite, infeções da pele, tecidos moles, osso e articulações); é hidrolisada por várias ESBL. Insuficiência renal: reduzir a dose e vigiar (sequelas neurológicas se não for reduzida). Vigiar a função renal com aminoglicosídeos ou diuréticos potentes. Diarreia: considerar colite por C. difficile; não usar antiperistálticos. Uso prolongado: sobrecrescimento de microrganismos não sensíveis. Pode positivar o teste de Coombs. Contém sódio (52 mg por 1 g; 104 mg por 2 g).",
 "intx": "Doses altas com nefrotóxicos: pode alterar a função renal. Cloranfenicol: antagonismo in vitro. Estudos de interação só com probenecida e furosemida.",
 "int": [
 [
@@ -334,7 +335,7 @@
 "tags": "betalactamico, cefalosporina",
 "al": "Excretada no leite em pequenas quantidades; sem efeitos previstos no lactente a doses terapêuticas: pode ser usada.",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/71574/FT_71574.html",
-"fonte": "Ficha técnica Ceftazidima Kabi 1 g (AEMPS/CIMA, Espanha, nreg 71574), de 20-11-2025, consultada em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Ceftazidima Kabi 1 g (AEMPS/CIMA, Espanha, nreg 71574), de 20-11-2025, consultada em 11-12-2026. Confirmar no RCM português. Campo precauções acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Alfagem 1000 mg pó para solução injetável ou para perfusão (Infomed, MED ID 706925). Campo revisto e aprovado pelo RG em 26-12-2026.",
 "vias": "IV",
 "validada": "2026-12-12",
 "revisor": "RG"
@@ -656,7 +657,7 @@
 "ea": "Náuseas, diarreia, tonturas; QT longo; hepatotoxicidade; efeitos de classe das quinolonas.",
 "ci": "Hipersensibilidade à moxifloxacina, a outras quinolonas ou aos excipientes; gravidez e aleitamento; idade <18 anos; antecedentes de tendinopatia por quinolonas; QT longo congénito ou adquirido documentado; alterações eletrolíticas (hipocaliemia não corrigida); bradicardia clinicamente relevante; IC clinicamente relevante com FE reduzida; antecedentes de arritmias sintomáticas; uso simultâneo de outros fármacos que prolonguem o QT; insuficiência hepática grave (Child-Pugh C) ou transaminases >5× LSN.",
 "prec": "ECG se fatores de risco. Alertas de segurança das quinolonas.",
-"intx": "",
+"intx": "Contraindicada com fármacos que prolongam o QTc: antiarrítmicos das classes IA e III, antipsicóticos (fenotiazinas, pimozida, sertindol, haloperidol, sultoprida), antidepressivos tricíclicos, alguns antimicrobianos (saquinavir, eritromicina IV, pentamidina, antimaláricos, sobretudo halofantrina), alguns anti-histamínicos (terfenadina, astemizol, mizolastina), cisaprida, vincamina IV, bepridilo, difemanil. Fármacos que baixam o potássio (diuréticos da ansa e tiazídicos, laxantes em dose elevada, corticosteroides, anfotericina B) ou causam bradicardia: precaução. Antiácidos com magnésio ou alumínio, sucralfato, ferro, zinco, didanosina: separar cerca de 6 horas. Carvão ativado: ↓ absorção (>80%); não associar, exceto na sobredosagem. Anticoagulantes orais: possível ↑ INR; vigiar com maior frequência.",
 "int": [
 [
 "qt",
@@ -682,7 +683,7 @@
 "tags": "quinolona, qt",
 "al": "Contraindicada (pequenas quantidades passam para o leite; risco de lesão da cartilagem articular em crescimento).",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/81027/FT_81027.html",
-"fonte": "Ficha técnica Moxifloxacino Normon 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 81027), de 09-12-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Moxifloxacino Normon 400 mg comprimidos recubiertos con película (AEMPS/CIMA, Espanha, nreg 81027), de 09-12-2026, consultada em 11-12-2026. Confirmar no RCM português. Campo interações acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Avelox 400 mg comprimido revestido por película (Infomed, MED ID 19258). Campo revisto e aprovado pelo RG em 26-12-2026.",
 "vias": "PO, IV",
 "validada": "2026-12-12",
 "revisor": "RG"
@@ -1453,7 +1454,7 @@
 "ea": "Muito frequentes: cefaleias, ↑ ligeiro a moderado das enzimas hepáticas; frequentes: tonturas, dor abdominal, náuseas, vómitos, febre, alopecia reversível; pouco frequentes: leucopenia, hipersensibilidade, hepatite; muito raros: pancitopenia, anemia aplástica, agranulocitose, eritema multiforme, SSJ.",
 "ci": "Hipersensibilidade. Gravidez ou suspeita de gravidez.",
 "prec": "Tomar com as refeições (preferir refeição gorda nas parasitoses tecidulares: não consta da secção 4.2 consultada; confirmar). Transaminases e hemograma antes de cada ciclo e de 2 em 2 semanas (suspender se enzimas >2× LSN ou citopenia significativa). Mulheres em idade fértil: teste de gravidez negativo antes de cada ciclo e contraceção eficaz durante e até 1 mês após. Neurocisticercose: corticoides (1.ª semana) e anticonvulsivantes; pesquisar lesões retinianas.",
-"intx": "",
+"intx": "Cimetidina, praziquantel, dexametasona: ↑ níveis do metabolito ativo. Ritonavir, fenitoína, carbamazepina, fenobarbital: possível ↓ dos níveis do metabolito ativo e da eficácia, sobretudo nas infeções sistémicas por helmintas; vigiar a resposta e ponderar outra dose ou outro tratamento.",
 "int": [
 [
 "dexametasona",
@@ -1468,7 +1469,7 @@
 "gr": "Contraindicado.",
 "tags": "",
 "al": "Sem dados suficientes sobre a excreção no leite: não usar durante a amamentação.",
-"fonte": "Ficha técnica Eskazole 400 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60407), de 02-12-2026, consultada em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Eskazole 400 mg comprimidos (AEMPS/CIMA, Espanha, nreg 60407), de 02-12-2026, consultada em 11-12-2026. Confirmar no RCM português. Campo interações acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Zentel 400 mg comprimido (Infomed, MED ID 9424). Campo revisto e aprovado pelo RG em 26-12-2026.",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/60407/FT_60407.html",
 "vias": "PO",
 "validada": "2026-12-12",
@@ -1517,11 +1518,11 @@
 "ea": "Frequentes: ↑ transaminases, leucopenia, dor abdominal, diarreia, náuseas, vómitos, anorexia, tonturas, vertigens, tremor, sonolência; raros: encefalopatia (sobretudo com microfilarémia de Loa loa elevada); reação de Mazzotti na oncocercose; reações cutâneas graves (SSJ/NET).",
 "ci": "Hipersensibilidade à ivermectina ou aos excipientes.",
 "prec": "Dose única com água, em jejum; nada de comida 2 h antes e depois. <15 kg: segurança não determinada. Zonas endémicas de Loa loa: medidas especiais antes do tratamento (microfilarémia elevada ↑ risco de efeitos graves). Imunodeprimidos: eficácia/posologia na estrongiloidíase não determinadas. Suspender e não reiniciar perante SSJ/NET. Não associar a dietilcarbamazina em tratamento em massa (África).",
-"intx": "",
+"intx": "O RCM não descreve interações (não foram realizados estudos).",
 "int": [
 [
 "varfarina",
-"possível ↑ INR",
+"possível ↑ INR (não consta do RCM)",
 1
 ]
 ],
@@ -1532,7 +1533,7 @@
 "gr": "Usar só em casos estritamente necessários (≈300 grávidas sem efeitos adversos no 1.º trimestre; toxicidade reprodutiva em animais).",
 "tags": "",
 "al": "Menos de 2% da dose passa para o leite; segurança em recém-nascidos não determinada; só se o benefício superar o risco para o lactente.",
-"fonte": "Ficha técnica Ivercare 3 mg comprimidos EFG (AEMPS/CIMA, Espanha, nreg 86297), de 08-01-2025, consultada em 11-12-2026. Confirmar no RCM português.",
+"fonte": "Ficha técnica Ivercare 3 mg comprimidos EFG (AEMPS/CIMA, Espanha, nreg 86297), de 08-01-2025, consultada em 11-12-2026. Confirmar no RCM português. Campo interações acrescentado com IA (Claude, 26-12-2026) a partir do RCM português de Ivergalen 3 mg comprimido (Infomed, MED ID 690044). Campo revisto e aprovado pelo RG em 26-12-2026. Decisão do RG (26-12-2026): mantida a interação com a varfarina, que não consta do RCM.",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/86297/FT_86297.html",
 "vias": "PO",
 "validada": "2026-12-12",
