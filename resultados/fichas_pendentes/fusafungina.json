@@ -1,0 +1,39 @@
+{
+  "id": "fusafungina",
+  "dci": "Fusafungina",
+  "grupo": 6,
+  "cod": "6.1.1",
+  "marcas": "",
+  "apres": "",
+  "ind": "Informação não disponível ou não validada.",
+  "ea": "Informação não disponível ou não validada.",
+  "ci": "Informação não disponível ou não validada.",
+  "prec": "Informação não disponível ou não validada.",
+  "intx": "",
+  "int": [],
+  "pos": "Informação não disponível ou não validada.",
+  "ir": "Informação não disponível ou não validada.",
+  "ih": "Informação não disponível ou não validada.",
+  "ped": "Informação não disponível ou não validada.",
+  "gr": "Informação não disponível ou não validada.",
+  "al": "Informação não disponível ou não validada.",
+  "tags": "",
+  "vias": "",
+  "rcm": "",
+  "fonte": "",
+  "notas": "Template gerado automaticamente. Campos clínicos não preenchidos. Estado da fonte: sem_cima. Preencher e validar apenas após confirmação no RCM (preferência Infomed).",
+  "_workflow": {
+    "estado": "nao-validada",
+    "revisao_clinica": "pendente",
+    "estado_fonte": "sem_cima",
+    "gerado_em": "2026-12-26T12:07:39+0000",
+    "origem_inventario": "",
+    "cima_nregistros": [],
+    "cima_nome_escolhido": "",
+    "manifesto": {
+      "pagina_infomed": null,
+      "pdf_local": null,
+      "capturado_em": null
+    }
+  }
+}
