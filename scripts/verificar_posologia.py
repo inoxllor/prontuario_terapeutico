@@ -85,8 +85,8 @@ def doses(s: str) -> dict[str, str]:
 
 
 def tem_fonte(secoes: dict) -> bool:
-    """Sem 4.1 e 4.2 não há o que resumir."""
-    return all(len((secoes.get(s) or "").strip()) >= 20 for s in ("4.1", "4.2"))
+    """Sem 4.1 e 4.2 não há o que resumir. A 4.1 pode ser só «Anticoncepción oral»."""
+    return len((secoes.get("4.1") or "").strip()) >= 8 and len((secoes.get("4.2") or "").strip()) >= 20
 
 
 TABELA = re.compile(r"tabla siguiente|siguiente tabla|tabla \d|tabela seguinte|seguinte tabela|tabela \d|tabela abaixo|quadro seguinte|tableau (?:ci-dessous|suivant)", re.I)

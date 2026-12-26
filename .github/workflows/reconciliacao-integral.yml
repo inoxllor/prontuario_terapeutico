@@ -10,11 +10,16 @@ name: Reconciliação integral e cobertura
 #     novas a partir do RCM português (rascunho-infomed), marcas e apresentações das fichas não
 #     validadas («Infomed, data; não validado») e RCM português das fichas-rascunho
 #  6. triagem do que falta (motivo de cada DCI) e relatório de cobertura por grupo
+# Há um só PR, no ramo bot/reconciliacao (D40): cada execução refaz o ramo a partir da main e aproveita
+# os RCM que já lá estavam, em vez de abrir um PR por semana que depois entra em conflito.
 # Se o Infomed falhar, os outros passos seguem e o relatório usa o último catálogo guardado.
 on:
   schedule:
     - cron: "0 3 * * 1"
   workflow_dispatch:
+
+env:
+  RAMO: bot/reconciliacao
 
 permissions:
   contents: write
@@ -42,6 +47,16 @@ jobs:
       - run: |
           sudo apt-get install -y -qq poppler-utils >/dev/null
           pip install -q -r requirements-bot.txt openpyxl
+      - name: Aproveitar os RCM do PR por integrar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          PR=$(gh pr list --head "$RAMO" --base main --state open --json number --jq '.[0].number // empty')
+          echo "PR=$PR" >> "$GITHUB_ENV"
+          if [ -n "$PR" ]; then
+            git fetch --depth=1 origin "+refs/heads/$RAMO:refs/remotes/origin/$RAMO"
+            python3 scripts/infomed/juntar_rcm.py --ramo "origin/$RAMO"
+          fi
       - name: 1–2. CIMA
         run: |
           HOJE=$(date +%d-%m-%Y); DIA=$(date +%Y-%m-%d)
@@ -59,6 +74,9 @@ jobs:
           node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
           python3 -u scripts/ema/rcm_pt.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx --data "$(date +%d-%m-%Y)" \
             --secoes-saida "docs/revisoes/ema/$(date +%Y-%m-%d)-secoes-ema.json.gz" --relatorio /tmp/ema.json --aplicar
+      - name: 4b. PDF oficial das fichas sem texto guardado
+        continue-on-error: true
+        run: python3 -u scripts/secoes_pdf.py --aplicar
       - name: 5. Infomed (catálogo, fichas novas, marcas, apresentações e RCM português)
         continue-on-error: true
         run: |
@@ -92,13 +110,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$(git status --porcelain edicao docs/cobertura docs/infomed)" ]; then echo "Nada novo."; exit 0; fi
-          RAMO="bot/reconciliacao-${{ github.run_id }}"
           git config user.name "reconciliacao-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
           git add edicao atc.json versoes.json tests/total-fichas.mjs docs/cobertura docs/revisoes/cima docs/revisoes/ema docs/infomed docs/revisoes/infomed
           git commit -m "data(cobertura): reconciliação integral $(date +%Y-%m-%d)"
-          git push origin "$RAMO"
+          if git rev-parse -q --verify "refs/remotes/origin/$RAMO" >/dev/null; then
+            git push --force-with-lease="$RAMO:$(git rev-parse "refs/remotes/origin/$RAMO")" origin "$RAMO"
+          else
+            git push --force origin "$RAMO"
+          fi
           python3 - > /tmp/corpo.md <<'PY'
           import json
           c = json.load(open('/tmp/cobertura.json'))
@@ -119,7 +140,12 @@ jobs:
           print("- Relatório por grupo e campos por confirmar: `docs/cobertura/cobertura.md`; motivos: `docs/cobertura/triagem.md`.")
           print("\nA validação completa é iniciada automaticamente no workflow `testes.yml` para este ramo.")
           PY
-          gh pr create --base main --head "$RAMO" --title "Reconciliação integral e cobertura ($(date +%Y-%m-%d))" --body-file /tmp/corpo.md
+          TITULO="Reconciliação integral e cobertura ($(date +%Y-%m-%d))"
+          if [ -n "$PR" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$PR" -f title="$TITULO" -F body=@/tmp/corpo.md --silent
+          else
+            gh pr create --base main --head "$RAMO" --title "$TITULO" --body-file /tmp/corpo.md
+          fi
           # workflow_dispatch é permitido mesmo quando a chamada usa GITHUB_TOKEN.
           # O ref do ramo garante que o checkout e todos os testes incidem no PR recém-criado.
           gh workflow run testes.yml --ref "$RAMO"

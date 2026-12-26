@@ -4,12 +4,16 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Reconciliação (pedido do RG, 26-12-2026; D40): dados do #140 passados para a versão atual — marcas e apresentações do Infomed (21-12-2026, não validadas) em 518 fichas não validadas e 28 RCM portugueses; fontes novas para saquinavir, peginterferão alfa-2b, ácido alendrónico + colecalciferol e aliscireno + hidroclorotiazida. A reconciliação semanal passa a manter um só PR. Nenhuma ficha validada alterada; nenhum texto clínico alterado.
+
 - Reservas para quando o Gemini ficar sem quota (pedido do RG, 26-12-2026; D39): cadeia Gemini → Gemma 4 → OpenRouter → Groq, com a mesma conferência com a fonte, e segunda execução diária. OpenRouter e Groq precisam de chave nos segredos do repositório. Nenhuma ficha alterada.
 
 - Posologias em falta (pedido do RG, 26-12-2026; D38): o tradutor Gemini passa a acumular as fichas num só PR (`gemini/posologia`) em vez de refazer as mesmas todos os dias, confere cada resumo com a fonte (`scripts/verificar_posologia.py`) e recusa os que têm doses fora da fonte, «sem recomendações» indevidas, diálise esquecida ou fonte vazia. Quando a quota do modelo principal acaba, usa logo o de reserva. O Infomed procura primeiro as fichas sem nenhuma fonte.
 - Correções a partir da mesma fonte, não validadas: **entecavir** (o ajuste renal dizia «A FT não indica»; passa a ter os escalões da FT, cuja tabela só existe como imagem), zidovudina (diálise), efavirenz (doses com voriconazol e rifampicina), lamivudina (1.ª dose e crianças na insuficiência renal) e campos de insuficiência renal ou hepática que diziam «sem recomendações» em mais 9 fichas do grupo 1. Dapsona e saquinavir voltam a rascunho: a fonte guardada não tem texto. Mais 16 fichas do grupo 1 com posologia, entre elas a benzilpenicilina potássica com todas as indicações do RCM.
 
 - Revisão clínica por lotes (D34): uma ficha só entra num lote, e só pode ser validada, com texto também em precauções, interações, gravidez e aleitamento (antes estes quatro campos não eram verificados); ao validar, a frase «não revisto por humano» sai também dos resumos feitos a partir de RCM em português. Nenhuma ficha alterada.
+
+- Correção clínica pedida pelo RG (26-12-2026), por rever: arteméter + lumefantrina passa a ter as contraindicações do RCM português (fármacos que prolongam o QT, substratos do CYP2D6, doença cardíaca, alterações eletrolíticas) e o verificador dá gravidade 3 nessas associações (antes 2 no QT e nada no CYP2D6); ligação ao RCM substituída. Clemastina: contraindicada na gravidez, no aleitamento e, nos comprimidos, em crianças <6 anos. Doses inalteradas.
 
 - Mais 33 fichas-rascunho de DCI não comercializadas em Portugal mas comercializadas em França (22, BDPM) ou na Chéquia (11, SÚKL), a partir do RCM desses países (pedido do RG, 24-12-2026; D37). Novo `scripts/rascunhos_ue.py`, que confirma a comercialização antes de criar a ficha; lista em `docs/cobertura/comercializadas-ue.json`; etiqueta `rascunho-ue`, lida pelo tradutor Gemini.
 

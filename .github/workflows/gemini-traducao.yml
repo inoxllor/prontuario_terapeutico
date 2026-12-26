@@ -11,6 +11,10 @@ on:
   schedule:
     - cron: "0 5 * * *"
     - cron: "0 19 * * *"  # segunda volta: apanha os dias em que os modelos estavam sobrecarregados
+  # Quando a main muda, refaz só o ramo pendente (sem chamar modelos), para o PR não ficar em conflito.
+  push:
+    branches: [main]
+    paths: ["edicao/**", "versoes.json"]
   workflow_dispatch:
     inputs:
       grupo:
@@ -69,7 +73,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           GRUPO: ${{ github.event.inputs.grupo }}
-          LIMITE: ${{ github.event.inputs.limite || '80' }}
+          LIMITE: ${{ github.event_name == 'push' && '0' || github.event.inputs.limite || '80' }}
         run: |
           ARGS="--limite $LIMITE --tempo-max 3600 --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
@@ -84,6 +88,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$(git status --porcelain edicao docs/cobertura)" ]; then echo "Nada de novo."; exit 0; fi
+          # A main pode ter mudado durante a execução: o push seguinte volta a refazer o ramo.
           git config user.name "gemini-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
