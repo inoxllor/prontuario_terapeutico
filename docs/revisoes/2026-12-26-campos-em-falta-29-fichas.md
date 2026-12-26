@@ -1,24 +1,24 @@
 # Campos em falta em 29 fichas validadas (26-12-2026)
 
-Pedido do RG (26-12-2026), na sequência do PR #152. Das 31 fichas identificadas, arteméter + lumefantrina e clemastina são tratadas no PR #156, com a correção das contraindicações. Só foram escritos campos que estavam vazios (`prec`, `intx`, `al`) e acrescentada a proveniência em `fonte`; nenhum outro texto clínico, interação estruturada (`int`) ou dose foi alterado. **Os campos novos não foram revistos por humano.** `validada` e `revisor` ficam como estavam; a `fonte` de cada ficha diz que campos não estão validados.
+Pedido do RG (26-12-2026), na sequência do PR #152. Das 31 fichas identificadas, arteméter + lumefantrina e clemastina são tratadas no PR #156, com a correção das contraindicações. Só foram escritos campos que estavam vazios (`prec`, `intx`, `al`) e acrescentada a proveniência em `fonte`; além disso, só mudaram os pontos decididos pelo RG (abaixo). Nenhuma dose foi alterada. **Os campos novos não foram revistos por humano.** `validada` e `revisor` ficam como estavam; a `fonte` de cada ficha diz que campos não estão validados.
 
 Fonte: RCM português do Infomed quando havia um adequado à ficha; se não, a FT que a ficha já cita. Texto das secções usadas em `docs/revisoes/{infomed,cima,ue}/2026-12-26-secoes-campos-em-falta.json.gz`.
 
-## Para o RG decidir
+## Decisões do RG (26-12-2026)
 
-Contradições entre a ficha atual e a fonte agora lida. Nada disto foi alterado.
-
-- **Sulfassalazina, gravidez:** `gr` diz «Utilizável (com ácido fólico 5 mg)»; o RCM diz só se estritamente necessário e não indica essa dose na secção 4.6.
-- **Sucralfato, gravidez:** `gr` diz «Utilizável»; o RCM limita a situações estritamente necessárias.
-- **Gluconato de cálcio, gravidez:** `gr` diz «Utilizável»; o RCM diz não usar, exceto se a situação clínica o exigir, com vigilância da calcemia.
-- **Ampicilina, gravidez:** `gr` diz «Pode ser usada»; o RCM do Hiperbiótico diz só quando claramente necessário. A FT espanhola é mais permissiva.
-- **Ampicilina, mononucleose:** o RCM português diz que o exantema não contraindica uso futuro; a FT espanhola não recomenda ampicilina na mononucleose. O texto segue o RCM português.
-- **Ivermectina + varfarina:** a interação está em `int` (gravidade 1), mas não consta do RCM do Ivergalen.
-- **Ácido ursodesoxicólico, aleitamento:** o RCM do Ursofalk é tranquilizador; a FT espanhola do Ursobilane manda interromper a amamentação. Nota deixada no campo.
-- **Fosfato de potássio, aleitamento:** a FT citada (sal dipotássico) é omissa; usou-se o RCM do sal monopotássico, identificado no texto.
-- **Desmopressina injetável, aleitamento:** a recomendação de leite artificial vem da FT espanhola; o RCM português do DDAVP injetável é omisso.
-- **Emulsão lipídica:** a informação do Intralipid refere-se à nutrição parentérica, não ao uso como antídoto.
-- **Anticorpos antidigoxina:** sem RCM no Infomed, FT na CIMA nem RCM na EMA; usou-se o rótulo dos EUA. Se o RG não aceitar esta fonte, retirar o campo.
+| Ficha | Ponto | Decisão |
+|---|---|---|
+| Sulfassalazina | Gravidez | Seguir o RCM; manter o ácido fólico 5 mg, com a indicação de que não consta do RCM |
+| Sucralfato | Gravidez | Seguir o RCM |
+| Gluconato de cálcio | Gravidez | Seguir o RCM |
+| Ampicilina | Gravidez | Juntar o RCM português e a FT espanhola |
+| Ampicilina | Mononucleose | Acrescentar o aviso da FT espanhola |
+| Ivermectina | Varfarina | Manter o alerta (gravidade 1), a dizer que não consta do RCM |
+| Ácido ursodesoxicólico | Aleitamento | Só o RCM português |
+| Desmopressina injetável | Aleitamento | Manter a FT espanhola, identificada |
+| Anticorpos antidigoxina | Aleitamento | Aceitar o rótulo dos EUA, identificado |
+| Fosfato de potássio | Aleitamento | Aceitar o RCM do sal monopotássico, identificado |
+| Emulsão lipídica | Aleitamento | Dizer que a fonte se refere à nutrição parentérica |
 
 ## Fichas
 
