@@ -27,6 +27,13 @@
   ],
   "n": 1
  },
+ "loprazolam": {
+  "data": "26-12-2026",
+  "erros": [
+   "ih: não diz que é contraindicado, mas a 4.3 contraindica: «o na criança -Miastenia gravis -Síndrome de apneia no sono -Insuficiência hepática grave -Durante o primeiro trimestre da gravidez -Doentes com idade inferior a 18 anos»"
+  ],
+  "n": 1
+ },
  "lovastatina": {
   "data": "26-12-2026",
   "erros": [
@@ -38,6 +45,13 @@
   "data": "26-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 130"
+  ],
+  "n": 1
+ },
+ "paracetamol-propifenazona-cafeina": {
+  "data": "26-12-2026",
+  "erros": [
+   "ir: não diz que é contraindicado, mas a 4.3 contraindica: «o hepática (por ex. abuso crónico do álcool ou hepatite); - insuficiência da função renal; -síndroma de Gilbert (icterícia benigna flutuante, secundária à deficiência em glucuronil- transferase); - disfunção hematopoiéti»"
   ],
   "n": 1
  },
@@ -59,6 +73,13 @@
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "valproato-semisodico": {
+  "data": "26-12-2026",
+  "erros": [
+   "ih: não diz que é contraindicado, mas a 4.3 contraindica: «a qualquer um dos excipientes mencionados na secção 6.1. - Doença hepática (aguda ou crónica) ou disfunção significativa. - Antecedentes pessoais ou familiares de hepatite grave, nomeadamente medicamentosa. - Porfiria h»"
   ],
   "n": 1
  }
