@@ -30,7 +30,7 @@ def main() -> None:
     fs = pendentes()
     nota = [f["id"] for f in fs if "[Conferir na fonte:" in f["pos"]]
     cod = lambda ids: ", ".join(f"`{i}`" for i in ids) or "nenhuma"  # noqa: E731
-    print("Resumos feitos pelo Gemini a partir da fonte guardada e conferidos com ela sem IA "
+    print("Resumos feitos por IA (modelos gratuitos) a partir da fonte guardada e conferidos com ela sem IA "
           "(`scripts/verificar_posologia.py`). **Não validados:** a conferência apanha erros frequentes, não prova que a ficha está certa.\n")
     print(f"**{len(fs)} fichas neste PR.** Este PR vai acumulando fichas até ser integrado; não é preciso integrá-lo todos os dias.\n")
     print(f"- **Rever primeiro** ({len(nota)}), com doses da fonte fora do resumo ou tabela ilegível: {cod(nota)}")
@@ -38,6 +38,10 @@ def main() -> None:
     print(f"- **Sem fonte guardada** ({len(r['sem_fonte'])}): {cod(r['sem_fonte'])}")
     print(f"- Na fila para as próximas execuções: {r['por_fazer']}")
     print(f"- Modelos usados nesta execução: {', '.join(f'{m} ({n})' for m, n in r['modelos'].items()) or 'nenhum'}")
+    if r.get("modelos_sem_quota"):
+        print("- Modelos que ficaram sem resposta: " + "; ".join(r["modelos_sem_quota"]))
+    if r.get("adiadas"):
+        print(f"- Adiadas por só restarem modelos pequenos: {len(r['adiadas'])}")
     print("\n<details><summary>Fichas deste PR</summary>\n\n" + cod(f["id"] for f in fs) + "\n\n</details>")
 
 
