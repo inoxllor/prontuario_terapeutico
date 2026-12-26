@@ -1,21 +1,12 @@
-# Campos em falta em 31 fichas validadas (26-12-2026)
+# Campos em falta em 29 fichas validadas (26-12-2026)
 
-Pedido do RG (26-12-2026), na sequência do PR #152. Só foram escritos campos que estavam vazios (`prec`, `intx`, `al`) e acrescentada a proveniência em `fonte`; nenhum outro texto clínico, interação estruturada (`int`) ou dose foi alterado. **Os campos novos não foram revistos por humano.** `validada` e `revisor` ficam como estavam; a `fonte` de cada ficha diz que campos não estão validados.
+Pedido do RG (26-12-2026), na sequência do PR #152. Das 31 fichas identificadas, arteméter + lumefantrina e clemastina são tratadas no PR #156, com a correção das contraindicações. Só foram escritos campos que estavam vazios (`prec`, `intx`, `al`) e acrescentada a proveniência em `fonte`; nenhum outro texto clínico, interação estruturada (`int`) ou dose foi alterado. **Os campos novos não foram revistos por humano.** `validada` e `revisor` ficam como estavam; a `fonte` de cada ficha diz que campos não estão validados.
 
 Fonte: RCM português do Infomed quando havia um adequado à ficha; se não, a FT que a ficha já cita. Texto das secções usadas em `docs/revisoes/{infomed,cima,ue}/2026-12-26-secoes-campos-em-falta.json.gz`.
 
 ## Para o RG decidir
 
 Contradições entre a ficha atual e a fonte agora lida. Nada disto foi alterado.
-
-### Prioritárias
-
-1. **Arteméter + lumefantrina, QT.** O RCM (Fluminoc, 4.3 e 4.5; o do Airalam diz o mesmo) contraindica fármacos que prolongam o QTc. Na ficha, `int` tem `qt` com gravidade 2 (vigiar) e `ci` não refere esta associação. Proposta: gravidade 3 e completar `ci`.
-2. **Arteméter + lumefantrina, CYP2D6 e outras contraindicações.** O RCM contraindica também substratos do CYP2D6 (flecainida, metoprolol, imipramina, amitriptilina, clomipramina), arritmias sintomáticas, bradicardia relevante, insuficiência cardíaca com fração de ejeção reduzida, hipocaliemia e hipomagnesemia. Faltam em `ci` e `int`.
-3. **Clemastina, gravidez.** `gr` diz «Usar só se necessária»; o RCM do Tavégyl diz que não deve ser administrada durante a gravidez.
-4. **Arteméter + lumefantrina, ligação.** O `rcm` (FT do Riamet na CIMA, registo 63764) devolve erro 404. Alternativa: https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=586193&tipo_doc=rcm
-
-### Outras
 
 - **Sulfassalazina, gravidez:** `gr` diz «Utilizável (com ácido fólico 5 mg)»; o RCM diz só se estritamente necessário e não indica essa dose na secção 4.6.
 - **Sucralfato, gravidez:** `gr` diz «Utilizável»; o RCM limita a situações estritamente necessárias.
@@ -40,7 +31,6 @@ Contradições entre a ficha atual e a fonte agora lida. Nada disto foi alterado
 | `moxifloxacina` | `intx` | RCM PT Avelox 400 mg comprimido revestido por película (MED ID 19258) |
 | `albendazol` | `intx` | RCM PT Zentel 400 mg comprimido (MED ID 9424) |
 | `ivermectina` | `intx` | RCM PT Ivergalen 3 mg comprimido (MED ID 690044) |
-| `artemeter-lumefantrina` | `intx`, `al` | RCM PT Fluminoc 20 mg + 120 mg comprimido (MED ID 586193) |
 | `tiocolquicosido` | `al` | RCM PT Coltramyl 4 mg comprimido (MED ID 2115) |
 | `suxametonio` | `al` | FT CIMA nreg 84088 |
 | `cinarizina` | `al` | RCM PT Stugeron 25 mg comprimido (MED ID 8114) |
@@ -55,7 +45,6 @@ Contradições entre a ficha atual e a fonte agora lida. Nada disto foi alterado
 | `propiltiouracilo` | `al` | SmPC HPRA (já citado) |
 | `desmopressina` | `al` | FT CIMA nreg 65911, 68268, 61413, 78876 |
 | `nimesulida` | `al` | RCM PT Aulin 100 mg comprimido (MED ID 713) |
-| `clemastina` | `al` | RCM PT Tavégyl 1 mg comprimido (MED ID 8300) |
 | `gluconato-de-calcio` | `al` | RCM PT Gluconato de Cálcio 10% B. Braun 94 mg/ml solução injetável (MED ID 39636) |
 | `fosfato-de-potassio` | `al` | RCM PT Fosfato Monopotássico Braun 136.13 mg/ml concentrado para solução para perfusão (MED ID 3635) |
 | `leuprorrelina` | `al` | RCM PT Eligard 22.5 mg pó e solvente para solução injetável (MED ID 38818) |

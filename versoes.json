@@ -20,16 +20,16 @@
    "hash": "6bb9d53bc29f313a"
   },
   "abacavir-lamivudina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "fd9029d0515ac6f4"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "987ad603296034ad"
   },
   "abacavir-lamivudina-zidovudina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "0d521779da01c150"
+   "versao": 2,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "775db06d1b04581b"
   },
   "acamprosato": {
    "versao": 1,
@@ -188,10 +188,10 @@
    "hash": "5791337d72bec028"
   },
   "acido-acetilsalicilico-paracetamol-acido-ascorbico": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "c7a1ce030eb3fb42"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "2dea52bf40509e13"
   },
   "acido-alendronico": {
    "versao": 1,
@@ -398,10 +398,10 @@
    "hash": "41fac93468d5202b"
   },
   "adefovir": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "3b7a5cff2605ebc1"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "00cc895720dda8da"
   },
   "adenosina": {
    "versao": 1,
@@ -650,16 +650,16 @@
    "hash": "f4a13697806c7900"
   },
   "amlodipina-valsartan": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "9b4e832c0f0fa8da"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "b09197c1f47b7c20"
   },
   "amlodipina-valsartan-g3": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "6ce6b183f90d8525"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "137e8df3595a5661"
   },
   "amorolfina": {
    "versao": 3,
@@ -734,10 +734,10 @@
    "hash": "b37896e995d248c5"
   },
   "artemeter-lumefantrina": {
-   "versao": 3,
-   "em": "2026-12-26",
-   "autor": "Claude",
-   "hash": "85603bd629ff7ba5"
+   "versao": 2,
+   "em": "2026-12-20",
+   "autor": "RG",
+   "hash": "9ddcbac17f1565af"
   },
   "articaina-adrenalina": {
    "versao": 3,
@@ -764,10 +764,10 @@
    "hash": "f3a20730d135ed83"
   },
   "atazanavir": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "1f94d3e33fce3a11"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "e6cd5550aab263d7"
   },
   "atenolol": {
    "versao": 1,
@@ -776,10 +776,10 @@
    "hash": "cd976f449cf57f26"
   },
   "atenolol-clorotalidona": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "5e73bb39445faa8b"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "465d008f30ffccdb"
   },
   "atomoxetina": {
    "versao": 3,
@@ -950,22 +950,22 @@
    "hash": "d67e550109fc9e8e"
   },
   "benzilpenicilina-benzatinica-benzilpenicilina-potassica-benzilpenicilina-procainica": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "ef69c3a542adb65a"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "4c8963ab6b9aebdb"
   },
   "benzilpenicilina-potassica": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "334bd29071491e94"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "ee7e582edba0a2a8"
   },
   "benzilpenicilina-procainica": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "Claude (pedido do RG)",
-   "hash": "0ef6e552a1ed1787"
+   "versao": 2,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "291cefba833e035a"
   },
   "benzoato-de-benzilo": {
    "versao": 3,
@@ -992,28 +992,28 @@
    "hash": "66b29a6afb9c8ce9"
   },
   "betametasona-acido-fusidico": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "f52fbe7f9136e773"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "37ec1f58398e7d53"
   },
   "betametasona-acido-salicilico": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "de94f4b9d96f2f21"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "fd88024014016839"
   },
   "betametasona-calcipotriol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "9595e8923e19bc10"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "cee7e3e3317738af"
   },
   "betametasona-clotrimazol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "d379b71cc225a0a9"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d10bd3e26872c802"
   },
   "betametasona-gentamicina": {
    "versao": 3,
@@ -1130,10 +1130,10 @@
    "hash": "f4e40d15a54486d3"
   },
   "brivudina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "1f222c21a0993dd9"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "9126b19fe56ae0d1"
   },
   "bromazepam": {
    "versao": 3,
@@ -1148,16 +1148,16 @@
    "hash": "04e8d969e3c0798f"
   },
   "brometo-de-ipratropio-salbutamol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "b11fcaf87734ddd2"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "14774d09bfdc61d7"
   },
   "brometo-de-ipratropio-salbutamol-g5": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "c1a523d4074ec912"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "60662b365cc23f19"
   },
   "brometo-de-otilonio": {
    "versao": 1,
@@ -1424,10 +1424,10 @@
    "hash": "a15065ed40cc95ff"
   },
   "carbocisteina-sobrerol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "347f3c697e20f21c"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "e498df416f665a55"
   },
   "carbomero": {
    "versao": 3,
@@ -1448,10 +1448,10 @@
    "hash": "610424b1ca9e384a"
   },
   "carbonato-de-calcio-colecalciferol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "3c96a563044fa439"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "f79e9f3c1c003e2f"
   },
   "carbonato-de-calcio-lactogluconato-de-calcio": {
    "versao": 3,
@@ -1568,10 +1568,10 @@
    "hash": "986caf286d048e00"
   },
   "cefradina": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "f47d1b7d6cefbd4a"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d3260d9b36aeda34"
   },
   "ceftazidima": {
    "versao": 2,
@@ -1850,10 +1850,10 @@
    "hash": "fcfbef7954f623fa"
   },
   "clemastina": {
-   "versao": 4,
-   "em": "2026-12-26",
-   "autor": "Claude",
-   "hash": "6fbf441844cafb44"
+   "versao": 3,
+   "em": "2026-12-20",
+   "autor": "Claude (ligação ao RCM)",
+   "hash": "19192c781788e0f3"
   },
   "clindamicina": {
    "versao": 1,
@@ -2060,10 +2060,10 @@
    "hash": "82e21782e3e74676"
   },
   "cloroquina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "8b472d564e85cd68"
+   "versao": 2,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "7e597532857cda8a"
   },
   "clorotalidona": {
    "versao": 1,
@@ -2228,10 +2228,10 @@
    "hash": "64945dc8b97bef14"
   },
   "dapsona": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "c40c129ea5e8c46e"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d4b5439d4ec7c208"
   },
   "daptomicina": {
    "versao": 1,
@@ -2360,10 +2360,10 @@
    "hash": "7e002b6cf34dbae8"
   },
   "dexametasona-gentamicina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "fa6b775e1a9d8f99"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "733851c3d5ff04ac"
   },
   "dexametasona-gentamicina-tetrizolina": {
    "versao": 1,
@@ -2492,10 +2492,10 @@
    "hash": "1286981b68554134"
   },
   "diclofenac-misoprostol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "2be64c75a3073d56"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d12495572fa7baf3"
   },
   "didrogesterona": {
    "versao": 3,
@@ -2726,10 +2726,10 @@
    "hash": "706e99cc8fb43ac7"
   },
   "dutasterida-tansulosina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "10645f78d5b96fec"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "44745b1536d8ff67"
   },
   "ebastina": {
    "versao": 1,
@@ -2762,10 +2762,10 @@
    "hash": "fc31251144a50fe8"
   },
   "efavirenz": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "46085982ccee1350"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "bd750ee9b6126579"
   },
   "electrolitos": {
    "versao": 3,
@@ -2804,16 +2804,16 @@
    "hash": "d8612d140d2e26f5"
   },
   "emtricitabina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "4cec2a20dce6d32a"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "79138766264a4f58"
   },
   "emtricitabina-tenofovir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "49e84536dd3f05b9"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d07c8a36965abfe1"
   },
   "emulsao-lipidica": {
    "versao": 2,
@@ -2834,22 +2834,22 @@
    "hash": "d6f951830694bc56"
   },
   "enalapril-lercanidipina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "275b671b6fc4f833"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "ee9f1baec084973e"
   },
   "enalapril-lercanidipina-g3": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "49154eb3d740d79b"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "c7bbbd47d3807d38"
   },
   "enfuvirtida": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "24a0d4c39ad252a1"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "6af731138da8a6eb"
   },
   "enoxaparina": {
    "versao": 1,
@@ -2864,10 +2864,10 @@
    "hash": "c82039a50a19ba46"
   },
   "entecavir": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "79bd8bee67a21b2e"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "1134c504b3de367c"
   },
   "epinastina": {
    "versao": 1,
@@ -2936,10 +2936,10 @@
    "hash": "99d1826093c474e3"
   },
   "eritromicina-g13": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "a3513fd77abb9fbb"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "30c8912e6f6e860c"
   },
   "ertapenem": {
    "versao": 1,
@@ -3014,10 +3014,10 @@
    "hash": "2c646c3693d9d102"
   },
   "estradiol-levonorgestrel": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "21ca42028dfce750"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "a4527eadc9ab15bd"
   },
   "estradiol-nomegestrol": {
    "versao": 3,
@@ -3188,10 +3188,10 @@
    "hash": "51990c908d56a9eb"
   },
   "felodipina-ramipril": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "26c8c98fd0148b8e"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "c3175b951e976e3f"
   },
   "fenilefrina": {
    "versao": 1,
@@ -3302,10 +3302,10 @@
    "hash": "3f7ca7ae97ebb07f"
   },
   "flubendazol": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "af0ad1af76306d1a"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "7d47dd05b8c0af9d"
   },
   "flucloxacilina": {
    "versao": 2,
@@ -3512,10 +3512,10 @@
    "hash": "5f8a7ea8933176f4"
   },
   "fosamprenavir": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "58396d62bad53327"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d938d6474db7c75f"
   },
   "fosfato-de-aluminio": {
    "versao": 1,
@@ -3662,10 +3662,10 @@
    "hash": "1f352732d26a45c0"
   },
   "glibenclamida-metformina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "e688f120b332d8ef"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "5d6fa89738cf1801"
   },
   "glicerol": {
    "versao": 3,
@@ -3734,10 +3734,10 @@
    "hash": "df16e5baaea22ec6"
   },
   "glucose-cloreto-de-sodio": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "8ee3f2935f2394fc"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "1eb87b368c069704"
   },
   "glucose-g11": {
    "versao": 3,
@@ -3830,10 +3830,10 @@
    "hash": "c32d5fd95fe347e0"
   },
   "hidroclorotiazida-espironolactona": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "36d05f63233ef13b"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "0890815f52c46af1"
   },
   "hidroclorotiazida-triamtereno": {
    "versao": 3,
@@ -4190,10 +4190,10 @@
    "hash": "81eded7ef0c885a8"
   },
   "isoniazida-pirazinamida-rifampicina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "97efafe09af4dabd"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "ab8c9815b515a7c0"
   },
   "isotretinoina": {
    "versao": 1,
@@ -4262,10 +4262,10 @@
    "hash": "a276ea570c03b1fe"
   },
   "lactobacillus-acidophilus": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "2f9305535684b3ef"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "54cba0dbe0550eaa"
   },
   "lactobacillus-casei": {
    "versao": 3,
@@ -4280,22 +4280,22 @@
    "hash": "f12c9b0e01e92627"
   },
   "lamivudina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "6b3f86db59e221ee"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "4ddb71d2956e0935"
   },
   "lamivudina-g1": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "b72177beb899d447"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "bb2866de470f2458"
   },
   "lamivudina-zidovudina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "8521d60ed8cc905b"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "0cf4d5facd482f90"
   },
   "lamotrigina": {
    "versao": 1,
@@ -4478,10 +4478,10 @@
    "hash": "9dc8992996670953"
   },
   "lidocaina-adrenalina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "1bc2f523f90a83e4"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "df46d058abb1afcc"
   },
   "lidocaina-g13": {
    "versao": 3,
@@ -4574,22 +4574,22 @@
    "hash": "29a6bf3a81791b82"
   },
   "loperamida-simeticone": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "79646957a5946938"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "4a717853030fddd1"
   },
   "loperamida-simeticone-g6": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "9d45570d2be2bfcd"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "7cb8e3025824a79f"
   },
   "lopinavir-ritonavir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "d4dffcedefdb061f"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "5256b0a72f5693da"
   },
   "loprazolam": {
    "versao": 3,
@@ -4778,10 +4778,10 @@
    "hash": "c8a6af796665d3f5"
   },
   "mepivacaina-adrenalina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "e3a6f04ce0ff0c0b"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "94e659c5fbaa41c9"
   },
   "mequitazina": {
    "versao": 1,
@@ -4904,10 +4904,10 @@
    "hash": "cb2be0dabd1aa76b"
   },
   "metilprednisolona-lidocaina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "bbacf8afbc6b17fb"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "df43594e9c1ddb26"
   },
   "metoclopramida": {
    "versao": 1,
@@ -4988,10 +4988,10 @@
    "hash": "9c00944838a672e7"
   },
   "miconazol-hidrocortisona": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "18ce2efd7bf0f9a9"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "139ded1c4546239d"
   },
   "midazolam": {
    "versao": 1,
@@ -5222,10 +5222,10 @@
    "hash": "5d1a446c0a8b2b85"
   },
   "nicergolina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "b7ee10527e7c3708"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "9f57d779d9330b1d"
   },
   "nicorandilo": {
    "versao": 1,
@@ -5636,10 +5636,10 @@
    "hash": "b3bdc0018999d952"
   },
   "paracetamol-tiocolquicosido": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "b7d1e43811d252ca"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "9d5aebb6bae770d1"
   },
   "parafina-liquida": {
    "versao": 3,
@@ -5720,16 +5720,16 @@
    "hash": "b4ba4c57a000af84"
   },
   "perindopril-amlodipina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "7fd7ffb47ed9c90b"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "7d696c5f620ad449"
   },
   "perindopril-amlodipina-g3": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "d58b00b564c9213b"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "ee14661982fe8961"
   },
   "perindopril-indapamida": {
    "versao": 3,
@@ -5810,10 +5810,10 @@
    "hash": "36d41b245b8faef3"
   },
   "piperacilina": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "b0271e901dece980"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "cbf49db71c27b47b"
   },
   "piperacilina-tazobactam": {
    "versao": 1,
@@ -5984,10 +5984,10 @@
    "hash": "b209e96c4721a770"
   },
   "prednisolona-cloranfenicol": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "4855b56be6119cc8"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "ae56d567b42abef9"
   },
   "prednisolona-g15": {
    "versao": 3,
@@ -6092,10 +6092,10 @@
    "hash": "e19e1cc6ca707ff2"
   },
   "prulifloxacina": {
-   "versao": 3,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "463b9103b6e04c5f"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "f1e91b6cbbdc0e15"
   },
   "pseudoefedrina-triprolidina": {
    "versao": 3,
@@ -6200,10 +6200,10 @@
    "hash": "257348f5839c52ee"
   },
   "rifamicina": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "5f3beea626f8ddee"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "c422aa49981b1d6c"
   },
   "rifampicina": {
    "versao": 1,
@@ -6236,10 +6236,10 @@
    "hash": "2123648cbae2306d"
   },
   "ritonavir": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "ebe2040c62a354c6"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "51c616e176b32576"
   },
   "rivaroxabano": {
    "versao": 1,
@@ -6308,10 +6308,10 @@
    "hash": "ffd29edde64eb44e"
   },
   "ruscogenina-trimebutina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "43c950ad54bd9134"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "39ed29785ddb1816"
   },
   "saccharomyces-boulardii": {
    "versao": 1,
@@ -6380,10 +6380,10 @@
    "hash": "79c5911648f95975"
   },
   "saquinavir": {
-   "versao": 2,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "d965f4a3b8d9fbbb"
+   "versao": 3,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "db20637e35fc5393"
   },
   "saxagliptina": {
    "versao": 3,
@@ -6392,10 +6392,10 @@
    "hash": "35e3d0487bf0c223"
   },
   "secnidazol": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "406989b8be77472f"
+   "versao": 2,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "fe96ab3dd01263f3"
   },
   "selegilina": {
    "versao": 3,
@@ -6488,10 +6488,10 @@
    "hash": "d11f7b77f40a6634"
   },
   "sinvastatina-ezetimiba": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "1b8e8d62e965ce23"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "e3bc48adbd897953"
   },
   "sirolimus": {
    "versao": 3,
@@ -6584,10 +6584,10 @@
    "hash": "83d80e2e00c0ac1a"
   },
   "sulfato-ferroso-acido-folico": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "Claude (ligação ao RCM)",
-   "hash": "6caa9a688d27d6da"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "d536b6fa4445594f"
   },
   "sulfureto-de-selenio": {
    "versao": 1,
@@ -6704,10 +6704,10 @@
    "hash": "569e752d3146b87d"
   },
   "tenofovir": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "b9b6b4cecaca8e25"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "94c36dfaa57ae2f6"
   },
   "tenoxicam": {
    "versao": 3,
@@ -7028,10 +7028,10 @@
    "hash": "131e0e19e6005020"
   },
   "trimebutina": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "42cd5af7b76545c2"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "9b40144760269638"
   },
   "trimetazidina": {
    "versao": 1,
@@ -7370,16 +7370,16 @@
    "hash": "21eab82715737040"
   },
   "zanamivir": {
-   "versao": 3,
-   "em": "2026-12-18",
-   "autor": "bot reconciliacao-integral",
-   "hash": "b89dac648b0aebfa"
+   "versao": 4,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "e51211db65341e1b"
   },
   "zidovudina": {
-   "versao": 4,
-   "em": "2026-12-20",
-   "autor": "bot gemini-traducao",
-   "hash": "6ba5fef7b4898c73"
+   "versao": 5,
+   "em": "2026-12-26",
+   "autor": "Claude",
+   "hash": "e98d07c30bc6ce93"
   },
   "ziprasidona": {
    "versao": 3,

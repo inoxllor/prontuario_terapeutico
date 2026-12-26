@@ -3,6 +3,10 @@ name: Tradução das fichas-rascunho (Gemini)
 # Traduz e resume para pt-PT o texto espanhol das FT (etiqueta rascunho-cima) e resume o
 # RCM em português da EMA (rascunho-ema) e abre um PR para revisão (PR-Agent + RG). Tradução automática,
 # nunca validada: o merge é sempre do RG.
+#
+# D38: há um só PR, no ramo gemini/posologia, que vai acumulando fichas até o RG o integrar. Cada
+# execução parte da main, traz as fichas que já esperam nesse PR e continua a fila; assim não
+# refaz o mesmo trabalho nem abre um PR por dia. Cada resumo é conferido com a fonte antes de entrar.
 on:
   schedule:
     - cron: "0 5 * * *"
@@ -15,7 +19,10 @@ on:
       limite:
         description: "N.º máximo de fichas nesta execução"
         required: false
-        default: "40"
+        default: "80"
+
+env:
+  RAMO: gemini/posologia
 
 permissions:
   contents: write
@@ -40,14 +47,25 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm ci
+      - name: Trazer as fichas que esperam merge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Só se o PR estiver aberto: um PR fechado sem merge é uma recusa.
+          PR=$(gh pr list --head "$RAMO" --base main --state open --json number --jq '.[0].number // empty')
+          echo "PR=$PR" >> "$GITHUB_ENV"
+          if [ -n "$PR" ]; then
+            git fetch --depth=1 origin "+refs/heads/$RAMO:refs/remotes/origin/$RAMO"
+            python3 scripts/juntar_pendentes.py --ramo "origin/$RAMO"
+          fi
       - name: Traduzir com o Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GRUPO: ${{ github.event.inputs.grupo }}
-          LIMITE: ${{ github.event.inputs.limite || '40' }}
+          LIMITE: ${{ github.event.inputs.limite || '80' }}
         run: |
-          ARGS="--secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz docs/revisoes/infomed/*.json.gz docs/revisoes/ue/*.json.gz 2>/dev/null) --limite $LIMITE --tempo-max 3600 --relatorio /tmp/traducao.json"
+          ARGS="--limite $LIMITE --tempo-max 3600 --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
           python3 -u scripts/traduzir_rascunhos_gemini.py $ARGS
       - name: Validar
@@ -59,23 +77,23 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -z "$(git status --porcelain edicao)" ]; then echo "Nada traduzido."; exit 0; fi
-          RAMO="gemini/traducao-${{ github.run_id }}"
+          if [ -z "$(git status --porcelain edicao docs/cobertura)" ]; then echo "Nada de novo."; exit 0; fi
           git config user.name "gemini-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
-          git add edicao versoes.json
-          git commit -m "data(rascunhos): tradução automática Gemini de $(python3 -c "import json;print(len(json.load(open('/tmp/traducao.json'))['traduzidas']))") fichas"
-          git push origin "$RAMO"
-          python3 - > /tmp/corpo.md <<'PY'
-          import json
-          r = json.load(open('/tmp/traducao.json'))
-          print("Tradução e resumo automáticos (pt-PT) do texto espanhol das FT da CIMA, feitos pelo Gemini (" + r["modelo"] + ").\n")
-          print("**Não validado.** Confirmar cada campo contra a FT ligada na ficha antes de aceitar. Fichas marcadas `traducao-automatica`.\n")
-          print("Fichas: " + ", ".join("`" + i + "`" for i in r["traduzidas"]))
-          if r["falhas"]:
-              print("\nFalhas: " + ", ".join(f["id"] + " (" + f["erro"] + ")" for f in r["falhas"]))
-          print("\nA validação completa é iniciada automaticamente em `testes.yml` para este ramo.")
-          PY
-          gh pr create --base main --head "$RAMO" --title "Tradução automática de fichas-rascunho (Gemini)" --body-file /tmp/corpo.md
+          git add edicao versoes.json docs/cobertura
+          git commit -m "data(rascunhos): posologias resumidas pelo Gemini e conferidas com a fonte"
+          # O ramo é refeito a partir da main em cada execução; as fichas pendentes já foram trazidas acima.
+          # O lease recusa o push se alguém tiver alterado o ramo entretanto.
+          if git rev-parse -q --verify "refs/remotes/origin/$RAMO" >/dev/null; then
+            git push --force-with-lease="$RAMO:$(git rev-parse "refs/remotes/origin/$RAMO")" origin "$RAMO"
+          else
+            git push --force origin "$RAMO"
+          fi
+          python3 scripts/corpo_pr_posologia.py --relatorio /tmp/traducao.json > /tmp/corpo.md
+          if [ -n "$PR" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$PR" -F body=@/tmp/corpo.md --silent
+          else
+            gh pr create --base main --head "$RAMO" --title "Posologias por rever (Gemini, conferidas com a fonte)" --body-file /tmp/corpo.md
+          fi
           gh workflow run testes.yml --ref "$RAMO"

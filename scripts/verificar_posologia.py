@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Confere uma ficha resumida por IA com o texto da fonte guardada (secções 4.x). Não usa IA.
+
+Não prova que a ficha está certa: apanha os erros que se repetiram nos resumos do Gemini
+(dose que não está na fonte, «sem recomendações» quando a fonte as tem, doses que ficaram de
+fora, texto por traduzir, fonte vazia). A validação continua a ser do RG.
+
+`verificar(campos, secoes)` devolve {"erros": [...], "omitidas": [...]}:
+- erros: a ficha não pode ser aceite como está;
+- omitidas: doses da secção 4.2 que não aparecem em pos/ir/ih/ped. Podem ser omissões legítimas
+  de um resumo; quem chama decide (o tradutor pede correção e depois põe-nas em nota na ficha).
+
+Auditoria das fichas já publicadas:
+  python3 scripts/verificar_posologia.py [--json saida.json] [--ids a,b]
+"""
+from __future__ import annotations
+
+import argparse
+import gzip
+import json
+import re
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+DOSE = ("pos", "ir", "ih", "ped")
+
+# «Sem recomendações», «A FT não indica»: a ficha diz que a fonte nada refere.
+OMISSO = re.compile(r"^\W*(sem recomenda[çc][õo]es|(a|o)\s+(ft|rcm|fonte|monografia)\s+n[ãa]o\s+(indica|refere|menciona)|n[ãa]o\s+(indicad|referid|especificad|dispon[íi]ve))", re.I)
+VAZIO = re.compile(r"^\W*((a|o)\s+(ft|rcm|fonte|monografia)\s+n[ãa]o\s+(indica|refere|menciona)|sem\s+(dados|informa[çc][ãa]o))[^.]*\.?\s*$", re.I)
+# A fonte trata o assunto (pt, es, fr, cs, en). Exige o órgão junto de «insuficiência/compromisso/…»
+# para não confundir «children» com Child-Pugh nem «hepatite» com insuficiência hepática.
+FALTA = r"(insufici[eê]nci\w*|compromisso|disfun[çc][ãa]o|disfunci[óo]n|afe[çc][ãa]o|alteraci[óo]n\w*|deterioro|insuffisance|fun[çc][ãa]o|funci[óo]n|impairment|impaired)"
+RENAL = re.compile(FALTA + r"\s+(\w+\s+){0,3}(renal|r[ée]nale|renais|renales)|renal\s+(impairment|insufficiency)|(depura[çc][ãa]o|clearance|aclaramiento|clairance|clearence)\s+(\w+\s+){0,2}(creatinina|cr[ée]atinine|kreatininu)|\bClCr\b|hemodi[áa]lis|funkc[eí]\s+ledvin", re.I)
+HEPAT = re.compile(FALTA + r"\s+(\w+\s+){0,3}(hep[áa]tic|h[ée]patique)|hepatic\s+(impairment|insufficiency)|Child[\s-]*Pugh|funkc[eí]\s+jater", re.I)
+DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
+ESTRANGEIRO = re.compile(r"\b(tratamiento|niños|infecci[óo]n|enfermedad|dosis\s+(diaria|recomendada|de)|años|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+)\b", re.I)
+
+# dose = número (ou intervalo) seguido de unidade de quantidade de fármaco
+NUM = r"\d+(?:[.,\s\u00a0\u202f]\d{3})*(?:[.,]\d+)?"
+DOSES = re.compile(rf"({NUM})(?:\s*(?:[-–—]|a|to|à|e|y)\s*({NUM}))?\s*(mg|g|mcg|µg|μg|ug|microgramas?|microgramos?|UI|U\.\s?I\.?|M\.\s?U\.\s?I\.?|MUI)(?![A-Za-zÀ-ÿ]|\s?/\s?d?[lL]\b)")
+
+
+def _norm(x: str) -> str:
+    x = re.sub(r"[\s\u00a0\u202f]", "", x)
+    if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", x):  # separador de milhares: 1.000 = 1000
+        # «0.018» e «0,125» são decimais, não milhares
+        if not x.startswith("0"):
+            return re.sub(r"[.,]", "", x)
+    x = x.replace(",", ".")
+    if x.count(".") > 1:
+        cab, dec = x.rsplit(".", 1)
+        x = cab.replace(".", "") + "." + dec
+    if "." in x:
+        x = x.rstrip("0").rstrip(".")
+    return x
+
+
+def numeros(s: str) -> set[str]:
+    """Todos os números; «65 800» conta como 65, 800 e 65800 (nas tabelas são colunas, noutros textos milhares)."""
+    s = str(s)
+    junto = re.sub(r"(?<=\d)[ \u00a0\u202f](?=\d{3}(?!\d))", "", s)
+    return {_norm(x) for t in (s, junto) for x in re.findall(r"\d+(?:[.,]\d+)*", t)}
+
+
+def _limpar(s: str) -> str:
+    s = re.sub(r"APROVADO EM\s+[\d-]+\s+INFARMED", " ", str(s or ""))
+    s = re.sub(r"\((?:ver|véase|voir|see)[^)]*\)", " ", s, flags=re.I)
+    return re.sub(r"\s+", " ", s)
+
+
+def doses(s: str) -> dict[str, str]:
+    """{número normalizado: texto como está na fonte} das quantidades de fármaco."""
+    out: dict[str, str] = {}
+    for m in DOSES.finditer(_limpar(s)):
+        for n in (m.group(1), m.group(2)):
+            if not n:
+                continue
+            partes = n.split()
+            # «65 800 mg» numa tabela é «65 | 800 mg»; «240 000 UI» é um só número
+            if len(partes) == 2 and partes[1] != "000":
+                n = partes[1]
+            if _norm(n).strip("0."):
+                out.setdefault(_norm(n), f"{n.strip()} {m.group(3)}")
+    return out
+
+
+def tem_fonte(secoes: dict) -> bool:
+    """Sem 4.1 e 4.2 não há o que resumir."""
+    return all(len((secoes.get(s) or "").strip()) >= 20 for s in ("4.1", "4.2"))
+
+
+TABELA = re.compile(r"tabla siguiente|siguiente tabla|tabla \d|tabela seguinte|seguinte tabela|tabela \d|tabela abaixo|quadro seguinte|tableau (?:ci-dessous|suivant)", re.I)
+
+
+def tabela_perdida(s42: str) -> bool:
+    """A 4.2 remete para uma tabela que não ficou no texto (na fonte é uma imagem, como no entecavir)."""
+    s = _limpar(s42)
+    refs = list(TABELA.finditer(s))
+    return bool(refs) and any(len(re.findall(r"\d", s[m.end():m.end() + 500])) < 8 for m in refs) and "[Tabela transcrita" not in s
+
+
+def verificar(campos: dict, secoes: dict) -> dict:
+    erros: list[str] = []
+    s42 = _limpar(secoes.get("4.2"))
+    if not tem_fonte(secoes):
+        erros.append("fonte sem texto nas secções 4.1 ou 4.2")
+        return {"erros": erros, "omitidas": []}
+    for c in ("ind", "pos"):
+        if not str(campos.get(c) or "").strip() or VAZIO.search(str(campos.get(c))):
+            erros.append(f"{c}: vazio ou «não indica», mas a fonte tem a secção")
+    tudo = numeros(" ".join(_limpar(v) for v in secoes.values()))
+    for c in ("ind",) + DOSE:
+        fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$", "", str(campos.get(c) or ""))) - tudo)
+        if fora:
+            erros.append(f"{c}: números que não estão na fonte: {', '.join(fora)}")
+    for c, rx in (("ir", RENAL), ("ih", HEPAT)):
+        if OMISSO.search(str(campos.get(c) or "")):
+            m = rx.search(s42)
+            if m:
+                erros.append(f"{c}: diz que a fonte não tem recomendações, mas a 4.2 refere: «{s42[max(0, m.start() - 30):m.start() + 260].strip()}»")
+    if DIALISE.search(s42) and not DIALISE.search(" ".join(str(campos.get(c) or "") for c in DOSE + ("ci",))):
+        m = DIALISE.search(s42)
+        erros.append(f"ir: a 4.2 refere diálise e a ficha não: «{s42[max(0, m.start() - 120):m.start() + 160].strip()}»")
+    for c, v in campos.items():
+        m = ESTRANGEIRO.search(str(v or "")) if c in ("ind", "ea", "ci", "prec", "intx", "gr", "al") + DOSE else None
+        if m:
+            erros.append(f"{c}: texto por traduzir («{m.group(0)}»)")
+    na_ficha = numeros(" ".join(str(campos.get(c) or "") for c in DOSE))
+    da_fonte = doses(secoes.get("4.2", ""))
+    omitidas = [t for n, t in da_fonte.items() if n not in na_ficha]
+    if da_fonte and (len(omitidas) == len(da_fonte) or (len(omitidas) >= 4 and len(omitidas) > len(da_fonte) / 2)):
+        erros.append(f"pos: faltam {len(omitidas)} das {len(da_fonte)} doses da secção 4.2: {', '.join(omitidas[:12])}")
+    return {"erros": erros, "omitidas": omitidas, "tabela_perdida": tabela_perdida(secoes.get("4.2", ""))}
+
+
+def ler_secoes(raiz: Path = RAIZ) -> dict:
+    """Secções por id; o RCM português (Infomed) prevalece (D31)."""
+    out: dict = {}
+    for p in sorted((raiz / "docs" / "revisoes").glob("*/*.json.gz"), key=lambda c: ("infomed" in str(c), str(c))):
+        with gzip.open(p, "rt", encoding="utf-8") as fh:
+            d = json.load(fh)
+        if isinstance(d, dict):
+            for i, v in d.items():
+                if isinstance(v, dict) and isinstance(v.get("secoes"), dict):
+                    if i in out and tem_fonte(out[i]["secoes"]) and not tem_fonte(v["secoes"]):
+                        continue
+                    out[i] = v
+    return out
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--json", default="")
+    ap.add_argument("--ids", default="")
+    a = ap.parse_args()
+    ids = set(filter(None, a.ids.split(",")))
+    sec, res = ler_secoes(), {}
+    for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
+        for f in json.loads(p.read_text(encoding="utf-8")):
+            if ids and f["id"] not in ids:
+                continue
+            if not ids and "traducao-automatica" not in (f.get("tags") or ""):
+                continue
+            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}))
+            res[f["id"]] = r
+            if r["erros"] or r["omitidas"]:
+                print(f"{f['id']}: " + " | ".join(r["erros"] + ([f"doses da 4.2 fora da ficha: {', '.join(r['omitidas'])}"] if r["omitidas"] else [])))
+    print(json.dumps({"conferidas": len(res), "com_erros": sum(bool(r["erros"]) for r in res.values()),
+                      "com_doses_omitidas": sum(bool(r["omitidas"]) for r in res.values())}))
+    if a.json:
+        Path(a.json).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
