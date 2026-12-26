@@ -49,6 +49,9 @@ describe("verificar_posologia", () => {
     expect(verificar({ ...ok, ir: "Grave: contraindicado. Restantes: precaução." }, f, { "4.3": "Insuficiência renal grave." }).erros).toEqual([]);
     expect(verificar({ ...ok, ir }, f, { "4.3": "Administração conjunta de colchicina em doentes com insuficiência renal." }).erros).toEqual([]);
   });
+  it("recusa o modelo de formato copiado do pedido", () => {
+    expect(verificar({ ...ok, ir: "ClCr a–b: ajuste; <c: ajuste" }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/^ir: tem o modelo de formato/);
+  });
   it("recusa um resumo sem nenhuma das doses da fonte", () => {
     expect(verificar({ ...ok, pos: "Conforme a indicação." }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/faltam 1 das 1 doses/);
   });

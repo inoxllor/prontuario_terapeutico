@@ -44,6 +44,8 @@ CI_ORGAO = {
 CONJUNTO = re.compile(r"colchicin|al[ie]s[qk]u?iren|concomitante|conjunta|co-?administ|associad[oa]\s+(a|com)\b", re.I)
 DIZ_CI = re.compile(r"contraindic|contra-indic|n[ãa]o\s+(deve\w*\s+(ser\s+)?)?(administrad|administrar|utilizar|utilizad|usar|usad|tomar)", re.I)
 AMBIGUO = re.compile(r"n[ãa]o recomendad[oa]\s*/\s*contraindicad", re.I)
+# Modelo de formato do pedido copiado para a ficha (fluvastatina, PR 162).
+MODELO = re.compile(r"\bClCr\s+a\s*[–-]\s*b\b|<\s*c\s*:|<idade>|Indicação: dose, via|:\s*ajuste\s*(;|\.?\s*$)", re.I)
 REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
 ESTRANGEIRO = re.compile(r"\b(tratamiento|niños|infecci[óo]n|enfermedad|dosis\s+(diaria|recomendada|de)|años|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+)\b", re.I)
@@ -147,6 +149,8 @@ def verificar(campos: dict, secoes: dict) -> dict:
         t = str(campos.get(c) or "")
         if AMBIGUO.search(t):
             erros.append(f"{c}: «Não recomendado/Contraindicado» é ambíguo; usar só o termo da fonte")
+        if MODELO.search(t):
+            erros.append(f"{c}: tem o modelo de formato em vez do conteúdo («{MODELO.search(t).group(0)}»)")
         if REMISSAO.search(t):
             erros.append(f"{c}: remete para a fonte em vez de dar a dose («{REMISSAO.search(t).group(0)}»)")
     if DIALISE.search(s42) and not DIALISE.search(" ".join(str(campos.get(c) or "") for c in DOSE + ("ci",))):
