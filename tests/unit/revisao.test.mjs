@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { idsMarcados, idsNoLote, validar, editarFicha, revisavel, corpoLote } from "../../scripts/revisao/lib.mjs";
+import { idsMarcados, idsNoLote, validar, editarFicha, revisavel, motivoNaoRevisavel, corpoLote } from "../../scripts/revisao/lib.mjs";
 
 const base = {
   id: "x", dci: "X", grupo: 1, cod: "1.1", marcas: "M [Infomed, 18-12-2026; não validado]", apres: "A",
-  ind: "i", ea: "e", ci: "c", pos: "1 g/dia", ir: "ClCr <30: 500 mg", ih: "sem ajuste", ped: "não", tags: "rascunho-cima, traducao-automatica, betalactamico",
+  ind: "i", ea: "e", ci: "c", pos: "1 g/dia", ir: "ClCr <30: 500 mg", ih: "sem ajuste", ped: "não", prec: "p", intx: "n", gr: "g", al: "a", tags: "rascunho-cima, traducao-automatica, betalactamico",
   rcm: "https://exemplo", fonte: "Ficha técnica X (AEMPS/CIMA). Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini, 17-12-2026) a partir da FT espanhola; não revisto por humano.",
 };
 
@@ -21,7 +21,7 @@ describe("revisão clínica por lotes (D34)", () => {
     expect(n.fonte).toBe("Ficha técnica X (AEMPS/CIMA). Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini, 17-12-2026) a partir da FT espanhola. Validada pelo RG em 20-12-2026.");
     expect(n.tags).toBe("betalactamico");
     expect(n.marcas).toBe("M [Infomed, 18-12-2026]");
-    for (const c of ["ind", "ea", "ci", "pos", "ir", "ih", "ped", "apres"]) expect(n[c]).toBe(base[c]);
+    for (const c of ["ind", "ea", "ci", "pos", "ir", "ih", "ped", "prec", "intx", "gr", "al", "apres"]) expect(n[c]).toBe(base[c]);
   });
 
   it("recusa rascunhos por escrever e fichas sem fonte", () => {
@@ -29,6 +29,22 @@ describe("revisão clínica por lotes (D34)", () => {
     expect(revisavel({ ...base, pos: "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2." })).toBe(false);
     expect(revisavel({ ...base, fonte: "" })).toBe(false);
     expect(revisavel({ ...base, validada: "2026-12-12", revisor: "RG" })).toBe(false);
+  });
+
+  it("recusa fichas sem precauções, interações, gravidez ou aleitamento", () => {
+    for (const c of ["prec", "intx", "gr", "al"]) {
+      const semCampo = { ...base };
+      delete semCampo[c];
+      for (const f of [semCampo, { ...base, [c]: "" }, { ...base, [c]: "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6." }]) {
+        expect(revisavel(f)).toBe(false);
+        expect(motivoNaoRevisavel(f)).toBe(`campos por escrever: ${c}`);
+      }
+    }
+  });
+
+  it("retira «não revisto por humano» também dos resumos sem tradução", () => {
+    const f = { ...base, fonte: "RCM português de X (Infomed, MED ID 1). Texto resumido automaticamente (gemini, 17-12-2026) a partir do RCM português (Infomed); não revisto por humano." };
+    expect(validar(f, "2026-12-20", "RG").fonte).toBe("RCM português de X (Infomed, MED ID 1). Texto resumido automaticamente (gemini, 17-12-2026) a partir do RCM português (Infomed). Validada pelo RG em 20-12-2026.");
   });
 
   for (const [nome, ser] of [

@@ -12,7 +12,7 @@ export const SITE = "https://inoxllor.github.io/prontuario_terapeutico/";
 export const MARCA_LOTE = "<!-- revisao-clinica -->";
 
 /** Campos que têm de ter texto escrito para a ficha poder ser revista. */
-export const CAMPOS_CLINICOS = ["ind", "ea", "ci", "pos", "ir", "ih", "ped"];
+export const CAMPOS_CLINICOS = ["ind", "ea", "ci", "prec", "intx", "pos", "ir", "ih", "ped", "gr", "al"];
 
 const MARCADOR_VAZIO = /^\s*$|Informação não disponível|por redigir|consultar a FT/i;
 
@@ -55,7 +55,7 @@ function origem(f) {
 /** Corpo do issue de um lote. `fichas` = [{ficha, ficheiro}]. */
 export function corpoLote(fichas, titulo) {
   const L = [MARCA_LOTE, `# ${titulo}`, "",
-    "Para cada ficha: abrir no site, comparar com a fonte e confirmar **indicações, posologia (adulto, IR, IH, crianças), contraindicações, reações adversas, gravidez/aleitamento, marcas e apresentações**.",
+    "Para cada ficha: abrir no site, comparar com a fonte e confirmar **indicações, posologia (adulto, IR, IH, crianças), contraindicações, precauções, interações, reações adversas, gravidez/aleitamento, marcas e apresentações**.",
     "", "- Marcar a caixa só das fichas revistas e corretas.",
     "- Para corrigir uma ficha, deixá-la por marcar e escrever um comentário com o `id` e a correção.",
     "- No fim, comentar **`/validar`**. O bot aplica a validação às fichas marcadas e abre um PR. Pode repetir-se várias vezes no mesmo lote.",
@@ -92,7 +92,7 @@ export function validar(f, dataIso, revisor) {
     .replace(/\s*Texto clínico por redigir[^.]*\./g, "")
     .replace(/\s*Revisão clínica pendente\./g, "")
     .replace(/\s*Não validad[ao][^.]*\./g, "")
-    .replace(/(Texto traduzido e resumido automaticamente[^;]*); não revisto por humano\./g, "$1.")
+    .replace(/(Texto (?:traduzido e )?resumido automaticamente[^;]*); não revisto por humano\./g, "$1.")
     .trim();
   n.fonte = `${fonte}${fonte ? " " : ""}Validada pelo ${revisor} em ${dataPt(dataIso)}.`;
   for (const c of ["marcas", "apres"]) if (typeof n[c] === "string") n[c] = n[c].replace(/; não validado\]/g, "]");
