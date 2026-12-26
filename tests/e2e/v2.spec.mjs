@@ -62,7 +62,9 @@ test("v2: pesquisa e abre monografia com secções e estado de validação", asy
 });
 
 test("v2: campos vazios mostram o aviso obrigatório", async ({ page }) => {
-  await abrir(page, { rota: "#/ficha/clemastina" });
+  // ficha local sem texto (semVias): o teste não depende de haver fichas publicadas com campos vazios
+  await semVias(page);
+  await abrir(page, { rota: "#/ficha/metoclopramida" });
   const sec = page.locator('section[data-secao="pop"]');
   await expect(sec.locator('[data-vazio="true"]').first()).toHaveText("Informação não disponível ou não validada.");
 });

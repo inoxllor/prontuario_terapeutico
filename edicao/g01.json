@@ -1589,18 +1589,23 @@
 "apres": "comp. 20/120 mg",
 "ind": "Tratamento da malária aguda não complicada por Plasmodium falciparum em adultos, crianças e lactentes com peso ≥5 kg. Não indicado para malária grave nem para profilaxia.",
 "ea": "Cefaleias, tonturas, distúrbios GI, artralgias, QT longo.",
-"ci": "Malária grave; QT longo; associação com indutores fortes do CYP3A4.",
+"ci": "Hipersensibilidade às substâncias ativas ou a excipientes. Malária grave (definição da OMS). QT longo congénito, história familiar de QT longo congénito ou de morte súbita, ou outra situação que prolongue o QTc. Arritmias sintomáticas, bradicardia clinicamente relevante ou insuficiência cardíaca congestiva com fração de ejeção do ventrículo esquerdo reduzida. Alterações eletrolíticas (p. ex. hipocaliemia, hipomagnesemia). Associação com fármacos que prolongam o QTc, com fármacos metabolizados pelo CYP2D6 (p. ex. flecainida, metoprolol, imipramina, amitriptilina, clomipramina) ou com indutores fortes do CYP3A4 (rifampicina, carbamazepina, fenitoína, hipericão).",
 "prec": "Tomar com refeição gorda ou leite. Repetir a dose se vomitar até 1 h.",
-"intx": "",
+"intx": "Fármacos que prolongam o QTc (antiarrítmicos das classes IA e III, neurolépticos, antidepressivos, certos macrólidos, fluoroquinolonas, antifúngicos imidazólicos e triazólicos, terfenadina, astemizol, cisaprida, flecainida): contraindicados. Fármacos metabolizados pelo CYP2D6 (p. ex. metoprolol, imipramina, amitriptilina, clomipramina): contraindicados. Indutores fortes do CYP3A4 (rifampicina, carbamazepina, fenitoína, hipericão): contraindicados; não administrar durante pelo menos 1 mês após o tratamento, salvo se forem críticos. Outros antimaláricos: não associar, salvo se não houver alternativa; após halofantrina, esperar pelo menos 1 mês; quinina: vigiar o ECG; mefloquina prévia: ↓ lumefantrina, tomar com alimentos. Inibidores do CYP3A4: ↑ exposição, precaução (com cetoconazol, sem ajuste da dose). Antirretrovirais (inibidores da protease, efavirenz, nevirapina): possível ↓ eficácia ou prolongamento do QT; precaução. Contracetivos hormonais: possível ↓ eficácia; usar método não hormonal durante 1 mês. Sumo de toranja: ↑ exposição ao arteméter; precaução.",
 "int": [
 [
-"qt",
-"prolongamento do QT",
-2
+"qt, antipsicotico, antidepressivo-triciclico, pimozida, levomepromazina",
+"prolongamento do QT, risco de torsade de pointes: contraindicado",
+3
+],
+[
+"cyp2d6, imipramina, clomipramina, nortriptilina, dosulepina, trimipramina",
+"inibição do CYP2D6 (↑ níveis do outro fármaco): contraindicado",
+3
 ],
 [
 "indutor-forte",
-"↓ eficácia: evitar",
+"↓ níveis e eficácia do antimalárico: contraindicado",
 3
 ]
 ],
@@ -1611,10 +1616,11 @@
 "gr": "Evitar no 1.º trimestre se houver alternativa.",
 "tags": "qt",
 "vias": "PO",
-"rcm": "https://cima.aemps.es/cima/pdfs/es/ft/63764/FT_63764.html.pdf",
-"fonte": "Ficha técnica Riamet 20 mg/120 mg comprimidos (AEMPS/CIMA, Espanha; registo 63764), secções 4.1–4.2; consultada em 17-12-2026. Fonte principal de trabalho CIMA; correspondência de substâncias, concentração e forma oral. Não confirma AIM ou comercialização em Portugal. Validada pelo RG em 20-12-2026.",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=586193&tipo_doc=rcm",
+"fonte": "Ficha técnica Riamet 20 mg/120 mg comprimidos (AEMPS/CIMA, Espanha; registo 63764), secções 4.1–4.2; consultada em 17-12-2026. Fonte principal de trabalho CIMA; correspondência de substâncias, concentração e forma oral. Não confirma AIM ou comercialização em Portugal. Validada pelo RG em 20-12-2026. Contraindicações corrigidas e interações e aleitamento preenchidos com IA (Claude, 26-12-2026) a partir do RCM português de Fluminoc 20 mg + 120 mg comprimido (Infomed, MED ID 586193), a pedido do RG; ligação ao RCM substituída (a FT do Riamet na CIMA deixou de responder). A posologia continua a ser a da FT do Riamet. Não validado quanto a estes campos.",
 "validada": "2026-12-20",
-"revisor": "RG"
+"revisor": "RG",
+"al": "Não amamentar durante o tratamento. Não reiniciar até pelo menos 1 semana após a última dose (semivida da lumefantrina 4 a 6 dias), salvo se o benefício compensar o risco."
 },
 {
 "id": "fenoximetilpenicilina",
