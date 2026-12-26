@@ -99,6 +99,17 @@ def secoes(pdf: Path) -> dict:
     return out
 
 
+def com_fonte() -> set:
+    """ids com texto da secção 4.2 em qualquer ficheiro de secções (CIMA, EMA, UE, Infomed)."""
+    ids = set()
+    for p in (RAIZ / "docs" / "revisoes").glob("*/*.json.gz"):
+        with gzip.open(p, "rt", encoding="utf-8") as fh:
+            d = json.load(fh)
+        if isinstance(d, dict):
+            ids |= {i for i, v in d.items() if isinstance(v, dict) and ((v.get("secoes") or {}).get("4.2") or "").strip()}
+    return ids
+
+
 def escolher(linhas: list[dict]) -> list[dict]:
     """Candidatos por ordem: marca de referência (não genérico) antes de genéricos; depois por nome."""
     return sorted(linhas, key=lambda l: (l.get("generico", "").lower() == "sim", l["nome"], l["forma"], l["dosagem"]))
@@ -179,6 +190,7 @@ def main() -> int:
     ap.add_argument("--intervalo", type=float, default=4.0)
     ap.add_argument("--aplicar", action="store_true", help="regista o RCM em `fonte` das fichas (e cria as novas)")
     ap.add_argument("--novas", action="store_true", help="criar fichas para as DCI do PT sem ficha")
+    ap.add_argument("--so-sem-fonte", action="store_true", help="só fichas sem secção 4.2 guardada de nenhuma fonte")
     ap.add_argument("--relatorio", default="")
     a = ap.parse_args()
 
@@ -201,6 +213,11 @@ def main() -> int:
                     or not RASCUNHO.search(f.get("pos") or "")):
                 continue
             alvos.append((p, f, r))
+    # Primeiro as fichas sem nenhuma fonte: sem texto da 4.2 o tradutor não as pode preencher.
+    tem = com_fonte()
+    alvos.sort(key=lambda t: t[1]["id"] in tem)
+    if a.so_sem_fonte:
+        alvos = [t for t in alvos if t[1]["id"] not in tem]
     if a.novas:
         for x in json.loads(Path(a.sinc).read_text(encoding="utf-8")).get("novasPossiveis", []):
             if x["id_sugerido"] in existentes or x["id_sugerido"] in guardado:

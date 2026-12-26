@@ -16,9 +16,13 @@ export const CAMPOS_CLINICOS = ["ind", "ea", "ci", "prec", "intx", "pos", "ir", 
 
 const MARCADOR_VAZIO = /^\s*$|Informação não disponível|por redigir|consultar a FT/i;
 
+/** «A FT não indica.» em indicações ou posologia quer dizer que a fonte guardada estava vazia (dapsona, saquinavir). */
+const FONTE_VAZIA = /^\W*[ao]\s+(ft|rcm|fonte|monografia)\s+não\s+(indica|refere|menciona)[^.]*\.?\s*$/i;
+
 /** Lista de campos clínicos ainda sem texto (rascunho por escrever). */
 export function camposPorEscrever(f) {
-  return CAMPOS_CLINICOS.filter((c) => MARCADOR_VAZIO.test(String(f[c] ?? "")));
+  return CAMPOS_CLINICOS.filter((c) => MARCADOR_VAZIO.test(String(f[c] ?? ""))
+    || ((c === "ind" || c === "pos") && FONTE_VAZIA.test(String(f[c] ?? ""))));
 }
 
 /** Pode ir para revisão: não validada, com fonte e com texto em todos os campos clínicos. */

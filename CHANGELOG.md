@@ -4,6 +4,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Posologias em falta (pedido do RG, 26-12-2026; D38): o tradutor Gemini passa a acumular as fichas num só PR (`gemini/posologia`) em vez de refazer as mesmas todos os dias, confere cada resumo com a fonte (`scripts/verificar_posologia.py`) e recusa os que têm doses fora da fonte, «sem recomendações» indevidas, diálise esquecida ou fonte vazia. Quando a quota do modelo principal acaba, usa logo o de reserva. O Infomed procura primeiro as fichas sem nenhuma fonte.
+- Correções a partir da mesma fonte, não validadas: **entecavir** (o ajuste renal dizia «A FT não indica»; passa a ter os escalões da FT, cuja tabela só existe como imagem), zidovudina (diálise), efavirenz (doses com voriconazol e rifampicina), lamivudina (1.ª dose e crianças na insuficiência renal) e campos de insuficiência renal ou hepática que diziam «sem recomendações» em mais 9 fichas do grupo 1. Dapsona e saquinavir voltam a rascunho: a fonte guardada não tem texto. Mais 16 fichas do grupo 1 com posologia, entre elas a benzilpenicilina potássica com todas as indicações do RCM.
+
 - Revisão clínica por lotes (D34): uma ficha só entra num lote, e só pode ser validada, com texto também em precauções, interações, gravidez e aleitamento (antes estes quatro campos não eram verificados); ao validar, a frase «não revisto por humano» sai também dos resumos feitos a partir de RCM em português. Nenhuma ficha alterada.
 
 - Mais 33 fichas-rascunho de DCI não comercializadas em Portugal mas comercializadas em França (22, BDPM) ou na Chéquia (11, SÚKL), a partir do RCM desses países (pedido do RG, 24-12-2026; D37). Novo `scripts/rascunhos_ue.py`, que confirma a comercialização antes de criar a ficha; lista em `docs/cobertura/comercializadas-ue.json`; etiqueta `rascunho-ue`, lida pelo tradutor Gemini.
