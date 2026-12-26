@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Revisão clínica por lotes (D34): uma ficha só entra num lote, e só pode ser validada, com texto também em precauções, interações, gravidez e aleitamento (antes estes quatro campos não eram verificados); ao validar, a frase «não revisto por humano» sai também dos resumos feitos a partir de RCM em português. Nenhuma ficha alterada.
+
 - Mais 33 fichas-rascunho de DCI não comercializadas em Portugal mas comercializadas em França (22, BDPM) ou na Chéquia (11, SÚKL), a partir do RCM desses países (pedido do RG, 24-12-2026; D37). Novo `scripts/rascunhos_ue.py`, que confirma a comercialização antes de criar a ficha; lista em `docs/cobertura/comercializadas-ue.json`; etiqueta `rascunho-ue`, lida pelo tradutor Gemini.
 
 - Fichas para DCI sem medicamento comercializado em Portugal mas comercializadas em Espanha (pedido do RG, 24-12-2026; D37): 15 fichas-rascunho a partir da FT da CIMA (oxerrutinas, uroquinase, ispagula tegumento + semente, ciproterona + valerato de estradiol, norgestrel + valerato de estradiol, ácido mefenâmico, sulfureto de selénio, óxido de zinco + amido, óxido de zinco + talco, óleo essencial de hortelã, eritromicina + acetato de zinco, centela cutânea e oral, dexametasona + neomicina + polimixina B oftálmica e buserrelina). Cada ficha diz que o medicamento não é comercializado em Portugal; texto clínico por traduzir (Gemini) e por validar.
