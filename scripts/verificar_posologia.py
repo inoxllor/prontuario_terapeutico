@@ -50,6 +50,8 @@ MODELO = re.compile(r"\bClCr\s+a\s*[–-]\s*b\b|<\s*c\s*:|<idade>|Indicação: d
 PRECAUCAO = re.compile(r"\(por precaução, dúvida na fonte:[^)]*\)", re.I)
 MARCA_ANTIGA = re.compile(r"\(por precaução:", re.I)
 CLCR_SEM_NUMERO = re.compile(r"\bClCr\s+(grave|ligeir|moderad|agud|cr[óo]nic)", re.I)
+# Cirílico, hebraico, árabe, indianos, chinês, japonês e coreano; o grego (α, β, µ) é legítimo.
+OUTRO_ALFABETO = re.compile(r"[\u0400-\u052f\u0590-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
 ESTRANGEIRO = re.compile(r"\b(tratamiento|niños|infecci[óo]n|enfermedad|dosis\s+(diaria|recomendada|de)|años|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+)\b", re.I)
@@ -151,6 +153,9 @@ def verificar(campos: dict, secoes: dict) -> dict:
             erros.append(f"{c}: não diz que é contraindicado, mas a 4.3 contraindica: «{ex}»")
     for c, v in campos.items():
         t = str(v or "") if isinstance(v, str) else ""
+        m = OUTRO_ALFABETO.search(t)
+        if m:
+            erros.append(f"{c}: caracteres de outro alfabeto («{t[max(0, m.start() - 10):m.end() + 10]}»)")
         if MARCA_ANTIGA.search(t) or (PRECAUCAO.search(t) and OMISSO.search(t)):
             erros.append(f"{c}: «por precaução» só se usa, com o formato pedido, quando a própria fonte é ambígua ou se contradiz; se é clara, escrever só o que diz")
     if CLCR_SEM_NUMERO.search(str(campos.get("ir") or "")):

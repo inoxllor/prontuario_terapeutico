@@ -70,6 +70,11 @@ describe("verificar_posologia", () => {
     expect(verificar({ ...ok, ih: "Usar com cuidado (contraindicado se grave)." }, f, { "4.3": "Insuficiência hepática grave." }).erros.join()).toMatch(/^ih: não diz que é contraindicado/);
     expect(verificar({ ...ok, ir: "ClCr grave: contraindicado." }, f).erros.join()).toMatch(/^ir: «ClCr» só com valores/);
   });
+  it("recusa caracteres de outro alfabeto (nortriptilina, PR 165), mas aceita letras gregas", () => {
+    const f = "Adultos: 10 mg por dia, via oral.";
+    expect(verificar({ ...ok, ea: "Raros: ac اینacatisia." }, f).erros.join()).toMatch(/^ea: caracteres de outro alfabeto/);
+    expect(verificar({ ...ok, ea: "Interferão β; bloqueadores α." }, f).erros).toEqual([]);
+  });
   it("recusa o modelo de formato copiado do pedido", () => {
     expect(verificar({ ...ok, ir: "ClCr a–b: ajuste; <c: ajuste" }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/^ir: tem o modelo de formato/);
   });
