@@ -1,6 +1,6 @@
 # Campos em falta em 29 fichas validadas (26-12-2026)
 
-Pedido do RG (26-12-2026), na sequência do PR #152. Das 31 fichas identificadas, arteméter + lumefantrina e clemastina são tratadas no PR #156, com a correção das contraindicações. Só foram escritos campos que estavam vazios (`prec`, `intx`, `al`) e acrescentada a proveniência em `fonte`; além disso, só mudaram os pontos decididos pelo RG (abaixo). Nenhuma dose foi alterada. **Os campos novos não foram revistos por humano.** `validada` e `revisor` ficam como estavam; a `fonte` de cada ficha diz que campos não estão validados.
+Pedido do RG (26-12-2026), na sequência do PR #152. Das 31 fichas identificadas, arteméter + lumefantrina e clemastina são tratadas no PR #156, com a correção das contraindicações. Só foram escritos campos que estavam vazios (`prec`, `intx`, `al`) e acrescentada a proveniência em `fonte`; além disso, só mudaram os pontos decididos pelo RG (abaixo). Nenhuma dose foi alterada. **O RG reviu e aprovou os textos das 29 fichas em 26-12-2026, um a um.** A aprovação abrange só os campos novos e os pontos decididos; `validada` e `revisor` ficam como estavam.
 
 Fonte: RCM português do Infomed quando havia um adequado à ficha; se não, a FT que a ficha já cita. Texto das secções usadas em `docs/revisoes/{infomed,cima,ue}/2026-12-26-secoes-campos-em-falta.json.gz`.
 
