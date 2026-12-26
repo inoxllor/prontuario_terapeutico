@@ -29,7 +29,7 @@ def main() -> None:
     r = json.loads(Path(ap.parse_args().relatorio).read_text(encoding="utf-8"))
     fs = pendentes()
     nota = [f["id"] for f in fs if "[Conferir na fonte:" in f["pos"]]
-    prec = [f["id"] for f in fs if any("(por precaução:" in str(v) for v in f.values())]
+    prec = [f["id"] for f in fs if any("(por precaução, dúvida na fonte:" in str(v) for v in f.values())]
     cod = lambda ids: ", ".join(f"`{i}`" for i in ids) or "nenhuma"  # noqa: E731
     print("Resumos feitos por IA (modelos gratuitos) a partir da fonte guardada e conferidos com ela sem IA "
           "(`scripts/verificar_posologia.py`). **Não validados:** a conferência apanha erros frequentes, não prova que a ficha está certa.\n")
