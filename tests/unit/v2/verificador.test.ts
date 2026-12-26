@@ -47,6 +47,16 @@ describe("3.1 modelo de alerta", () => {
   });
 });
 
+describe("contraindicações do RCM: arteméter + lumefantrina (26-12-2026)", () => {
+  // um exemplo por grupo contraindicado: QT, neuroléptico, tricíclico, CYP2D6 e indutor forte do CYP3A4
+  for (const id of ["amiodarona", "fluconazol", "haloperidol", "olanzapina", "pimozida", "amitriptilina", "clomipramina", "metoprolol", "flecainida", "rifampicina", "hipericao"])
+    it(`com ${id}: alerta grave, sem alertas repetidos da mesma ficha`, () => {
+      const alertas = alertasInteracao([ficha("artemeter-lumefantrina"), ficha(id)]);
+      expect(alertas[0]?.gravidade).toBe("grave");
+      expect(ficha("artemeter-lumefantrina").int.filter((i) => alertas.some((a) => a.consequencia.valor === i[1]))).toHaveLength(1);
+    });
+});
+
 describe("3.2 duplicações terapêuticas", () => {
   it("mesma substância (ATC de 5.º nível)", () => {
     const d = duplicacoes([sintetica("a"), sintetica("b")], atcSint({ a: ["N04BA02"], b: ["N04BA02"] }));

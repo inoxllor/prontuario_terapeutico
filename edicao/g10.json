@@ -50,7 +50,7 @@
   "apres": "comp. 1 mg; sol. inj. 2 mg/2 mL",
   "ind": "Reações alérgicas agudas, incluindo adjuvante na anafilaxia (após adrenalina); urticária; prurido.",
   "ea": "Sonolência, tonturas, boca seca; hipotensão com IV rápida; excitação paradoxal em crianças.",
-  "ci": "Porfíria; recém-nascidos.",
+  "ci": "Hipersensibilidade à clemastina ou a excipientes. Gravidez e aleitamento. Porfiria. Recém-nascidos; nos comprimidos, crianças <6 anos (RCM).",
   "prec": "IV lenta (2–3 min). Não substitui adrenalina na anafilaxia.",
   "intx": "Depressores do SNC, álcool, anticolinérgicos, IMAO.",
   "int": [
@@ -69,13 +69,14 @@
   "ir": "Precaução.",
   "ih": "Precaução.",
   "ped": "IM 0,025 mg/kg/dia em 2 tomas (uso especializado).",
-  "gr": "Usar só se necessária.",
+  "gr": "Contraindicada (RCM): não administrar durante a gravidez.",
   "tags": "anti-histaminico, sedativo, anticolinergico",
-  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Tavégyl 1 mg comprimido (Infomed, MED ID 8300) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM.",
+  "fonte": "Redigida a partir de informação clínica geral; confirmar no RCM em vigor (Infomed) antes de prescrever. Validada pelo RG em 20-12-2026. Ligação ao RCM português de Tavégyl 1 mg comprimido (Infomed, MED ID 8300) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM. Contraindicações, gravidez e aleitamento corrigidos com IA (Claude, 26-12-2026) a partir do RCM português de Tavégyl 1 mg comprimido (Infomed, MED ID 8300), a pedido do RG. Não validado quanto a estes campos.",
   "vias": "PO, IV, IM",
   "validada": "2026-12-20",
   "revisor": "RG",
-  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8300&tipo_doc=rcm"
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=8300&tipo_doc=rcm",
+  "al": "Não administrar durante o aleitamento."
  },
  {
   "id": "desloratadina",
