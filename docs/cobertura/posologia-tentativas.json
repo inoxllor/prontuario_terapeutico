@@ -6,10 +6,24 @@
   ],
   "n": 1
  },
+ "benazepril-hidroclorotiazida": {
+  "data": "27-12-2026",
+  "erros": [
+   "ir: não diz que é contraindicado, mas a 4.3 contraindica: «eurótico asociados con otros inhibidores de la ECA. Anuria, insuficiencia renal (aclaramiento de creatinina ? 30 mL/min) o hepática graves. Hipokalemia refractaria, hiponatremia e hiperuricemia sintomática. Segundo y ter»"
+  ],
+  "n": 1
+ },
  "eletriptano": {
   "data": "26-12-2026",
   "erros": [
    "ir: números que não estão na fonte: 4.3"
+  ],
+  "n": 1
+ },
+ "epoetina-beta": {
+  "data": "27-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «tes adultos y pediátricos con insuficiencia renal crónica Los síntomas de la anemia y sus secuelas pueden variar en función de la edad, el sexo, y el grado de anemia. Por ello es necesario que el médico realice un seguimiento de la evoluc"
   ],
   "n": 1
  },
@@ -20,10 +34,24 @@
   ],
   "n": 1
  },
+ "glibenclamida-metformina": {
+  "data": "27-12-2026",
+  "erros": [
+   "ir: números que não estão na fonte: 2000, 3000"
+  ],
+  "n": 1
+ },
  "hidroclorotiazida-amilorida": {
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "imunoglobulina-humana-contra": {
+  "data": "27-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «axia da hepatite B em doentes hemodialisados: 8 a 12 UI/kg de peso (máximo 500 UI), de 2 em 2 meses até que se verifique uma seroconversão para o Anti-HBs após a vacinação. • Prevenção da hepatite B em recém-nascidos de mães portadoras do"
   ],
   "n": 1
  },
@@ -41,6 +69,13 @@
   ],
   "n": 1
  },
+ "nifuratel-nistatina": {
+  "data": "27-12-2026",
+  "erros": [
+   "pos: faltam 2 das 2 doses da secção 4.2: 2,5 g, 200 mg"
+  ],
+  "n": 1
+ },
  "paracetamol-cafeina": {
   "data": "26-12-2026",
   "erros": [
@@ -52,6 +87,13 @@
   "data": "26-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «o hepática (por ex. abuso crónico do álcool ou hepatite); - insuficiência da função renal; -síndroma de Gilbert (icterícia benigna flutuante, secundária à deficiência em glucuronil- transferase); - disfunção hematopoiéti»"
+  ],
+  "n": 1
+ },
+ "rabeprazol": {
+  "data": "27-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 6, 8"
   ],
   "n": 1
  },
@@ -80,6 +122,21 @@
   "data": "26-12-2026",
   "erros": [
    "ih: não diz que é contraindicado, mas a 4.3 contraindica: «a qualquer um dos excipientes mencionados na secção 6.1. - Doença hepática (aguda ou crónica) ou disfunção significativa. - Antecedentes pessoais ou familiares de hepatite grave, nomeadamente medicamentosa. - Porfiria h»"
+  ],
+  "n": 1
+ },
+ "valsartan-hidroclorotiazida": {
+  "data": "27-12-2026",
+  "erros": [
+   "ind: texto por traduzir («Tratamiento»)",
+   "pos: texto por traduzir («tratamiento»)"
+  ],
+  "n": 1
+ },
+ "vildagliptina": {
+  "data": "27-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Enfermedad»)"
   ],
   "n": 1
  }

@@ -45,6 +45,13 @@ describe("verificar_posologia", () => {
     expect(verificar({ ...ok, ind: "Tratamiento de la hipertensión." }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/por traduzir/);
     expect(verificar({ ...ok, ir: "ClCr < 30 ml/min: 10 mg." }, "10 mg por dia. ClCr < 30 ml/min: 10 mg. Hemodiálise: 10 mg após a sessão.").erros.join()).toMatch(/diálise/);
   });
+  it("recusa restos de espanhol e francês, mas aceita português parecido", () => {
+    const fonte = "Adultos: 10 mg por via oral, uma vez por dia.";
+    for (const ea of ["Frequentes: estreñimiento.", "Frequentes: Mareo, náuseas.", "erupción cutânea", "10 mg/día", "vómitos y náuseas", "Frequentes: Céphalées."])
+      expect(verificar({ ...ok, ea }, fonte).erros.join(), ea).toMatch(/ea: texto por traduzir/);
+    for (const ea of ["Pouco frequentes: micção dolorosa, agravá-las, tonturas.", "Serogrupos C, W-135 e Y: sem interferência.", "Diarreia, cefaleia, sangramento, dores."])
+      expect(verificar({ ...ok, ea }, fonte).erros, ea).toEqual([]);
+  });
   it("assinala doses da fonte que ficaram de fora e tabelas ilegíveis", () => {
     const v = verificar(ok, "Dose normal: 10 mg por dia. Endocardite: 24 M.U.I./dia. Ajustar conforme a tabela seguinte. Via oral.");
     expect(v.omitidas).toEqual(["24 M.U.I."]);
