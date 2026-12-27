@@ -54,7 +54,11 @@ CLCR_SEM_NUMERO = re.compile(r"\bClCr\s+(grave|ligeir|moderad|agud|cr[óo]nic)",
 OUTRO_ALFABETO = re.compile(r"[\u0400-\u052f\u0590-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
-ESTRANGEIRO = re.compile(r"\b(tratamiento|niños|infecci[óo]n|enfermedad|dosis\s+(diaria|recomendada|de)|años|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+)\b", re.I)
+ESTRANGEIRO = re.compile(
+    r"\b(tratamiento|niños|infecci[óo]n|enfermedad\w*|dosis|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+"
+    # Restos de espanhol e de francês dentro de frases já traduzidas (PR de 27-12): terminações e palavras que o português não tem.
+    r"|\w+(?:ión|ciones|miento|mientos)|mareos?|margen|embarazos?|\w*ñ\w*|días?|sangre|vejiga|riesgos?|dolor|mujer(?:es)?|(?:in|poco\s+)?frecuentes?|trastornos?|sequedad|diarrea|cefaleas?"
+    r"|(?<!-)(?:el|los|del)|(?-i:y)|con|\w+ées?|fréquent\w*|chez|avec|céphal\w+)\b(?!-)", re.I)
 
 # dose = número (ou intervalo) seguido de unidade de quantidade de fármaco
 NUM = r"\d+(?:[.,\s\u00a0\u202f]\d{3})*(?:[.,]\d+)?"

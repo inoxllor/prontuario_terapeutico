@@ -52,6 +52,7 @@ PROMPT = """És um farmacêutico a preparar uma ficha de prontuário em portugu�
 Abaixo estão secções {origem} de {nome}.
 Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. Regras:
 - Usa só informação presente no texto. Não acrescentes doses, indicações, interações ou dados que lá não estejam.
+- Escreve tudo em português de Portugal: nenhuma palavra em espanhol, francês ou checo, nem nas listas de efeitos adversos (estreñimiento → obstipação, erupción → erupção, mareos → tonturas, mg/día → mg/dia).
 - Mantém números, unidades, intervalos e limites exatamente como na fonte.
 - Se o texto for claro, segue-o. Se for ambíguo ou se contradisser (por exemplo, a 4.2 admite o que a 4.3 contraindica), escolhe sempre a opção mais protetora para o doente (contraindicado antes de não recomendado, não recomendado antes de precaução, a dose máxima mais baixa) e acrescenta logo a seguir «(por precaução, dúvida na fonte: <o que não bate certo>)». Usa esta marca só quando a própria fonte é ambígua ou se contradiz: uma contraindicação ou recomendação clara escreve-se sem marca, e «Contraindicado» nunca vai só entre parênteses.
 - Se a secção for omissa para um campo, escreve «A FT não indica.».
