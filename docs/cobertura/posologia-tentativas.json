@@ -13,6 +13,23 @@
   ],
   "n": 1
  },
+ "dapoxetina": {
+  "data": "27-12-2026",
+  "erros": [
+   "ind: texto por traduzir («Tratamiento»)",
+   "pos: texto por traduzir («Eyaculación»)",
+   "ir: texto por traduzir («precaución»)",
+   "ih: texto por traduzir («pacientes con»)",
+   "ped: texto por traduzir («años»)",
+   "ci: texto por traduzir («los»)",
+   "prec: texto por traduzir («con»)",
+   "intx: texto por traduzir («reacciones»)",
+   "ea: texto por traduzir («frecuentes»)",
+   "gr: texto por traduzir («mujeres»)",
+   "al: texto por traduzir («mujeres»)"
+  ],
+  "n": 1
+ },
  "eletriptano": {
   "data": "26-12-2026",
   "erros": [
@@ -55,6 +72,13 @@
   ],
   "n": 1
  },
+ "lenograstim": {
+  "data": "27-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
  "loprazolam": {
   "data": "26-12-2026",
   "erros": [
@@ -66,6 +90,13 @@
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "miconazol": {
+  "data": "27-12-2026",
+  "erros": [
+   "prec: texto por traduzir («Notificación»)"
   ],
   "n": 1
  },
@@ -90,10 +121,65 @@
   ],
   "n": 1
  },
+ "promestrieno": {
+  "data": "27-12-2026",
+  "erros": [
+   "ind: texto por traduzir («trastornos»)",
+   "pos: texto por traduzir («Trastornos»)",
+   "ih: texto por traduzir («Enfermedad»)",
+   "al: texto por traduzir («el»)"
+  ],
+  "n": 1
+ },
+ "proteinosuccinilato-de-ferro": {
+  "data": "27-12-2026",
+  "erros": [
+   "ind: texto por traduzir («embarazo»)"
+  ],
+  "n": 1
+ },
+ "quinapril": {
+  "data": "27-12-2026",
+  "erros": [
+   "ir: não diz que é contraindicado, mas a 4.3 contraindica: «én está contraindicado en pacientes con diabetes mellitus o insuficiencia renal (TFG <60 ml/min/1,73 m 2 ) .»"
+  ],
+  "n": 1
+ },
  "rabeprazol": {
   "data": "27-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 6, 8"
+  ],
+  "n": 1
+ },
+ "ramipril-hidroclorotiazida": {
+  "data": "27-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
+ "reboxetina": {
+  "data": "27-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Sensación»)"
+  ],
+  "n": 1
+ },
+ "ribavirina": {
+  "data": "27-12-2026",
+  "erros": [
+   "ind: texto por traduzir («los»)",
+   "ir: texto por traduzir («aclaramiento»)",
+   "prec: texto por traduzir («Trastornos»)",
+   "ea: texto por traduzir («alteración»)"
+  ],
+  "n": 1
+ },
+ "saquinavir": {
+  "data": "27-12-2026",
+  "erros": [
+   "ea: texto por traduzir («sangre»)"
   ],
   "n": 1
  },
@@ -103,6 +189,16 @@
    "pos: faltam 4 das 4 doses da secção 4.2: 80 mg, 0,350 mg, 160 mg, 0,700 mg"
   ],
   "n": 1
+ },
+ "tolterrodina": {
+  "n": 1,
+  "data": "27-12-2026",
+  "erros": [
+   "ind: texto por traduzir («vejiga»)",
+   "pos: texto por traduzir («vejiga»)",
+   "prec: texto por traduzir («vejiga»)",
+   "ea: texto por traduzir («sequedad»)"
+  ]
  },
  "tramadol-paracetamol": {
   "data": "26-12-2026",
@@ -115,6 +211,13 @@
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "triamcinolona": {
+  "data": "27-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Poco frecuentes»)"
   ],
   "n": 1
  },
