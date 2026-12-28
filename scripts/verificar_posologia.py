@@ -68,7 +68,7 @@ LEXICO = [(re.compile(r"\b" + a + r"(?!\w)"), b) for a, b in (
     (r"um tentempié", "uma refeição ligeira"), (r"comida principal", "refeição principal"),
     (r"de edad", "de idade"), (r"fosa nasal", "fossa nasal"), (r"fosas nasais", "fossas nasais"),
     # «Lactante» em português é a mãe que amamenta; em espanhol é o bebé. Só se troca onde o contexto é o bebé.
-    (r"(no|do|o|ao|criança) lactante", r"\1 lactente"), (r"lactantes (e crianças|\(\d)", r"lactentes \1"),
+    (r"(no|do|o|ao|criança) lactante", r"\1 lactente"), (r"lactantes( e crianças|, crianças| ?\(\d| de \d)", r"lactentes\1"), (r"Lactantes( de \d| ?\(\d)", r"Lactentes\1"),
     (r"((?:neonatos|crianças|[Rr]ecém-nascidos?) (?:e|ou)) lactante(s?)", r"\1 lactente\2"),
     (r"aminotransferasa", "aminotransferase"), (r"cancro de mama", "cancro da mama"), (r"falha renal aguda", "insuficiência renal aguda"),
 )]
@@ -112,6 +112,20 @@ def numeros(s: str) -> set[str]:
     s = str(s)
     junto = re.sub(r"(?<=\d)[ \u00a0\u202f](?=\d{3}(?!\d))", "", s)
     return {_norm(x) for t in (s, junto) for x in re.findall(r"\d+(?:[.,]\d+)*", t)}
+
+
+# «Seis semanas» na fonte e «6 semanas» na ficha é fiel (rabeprazol, 28-12). O «um» fica de fora por ser também artigo.
+EXTENSO = {n: str(i) for i, ns in enumerate((
+    "dos dois duas deux", "tres três trois", "cuatro quatro quatre", "cinco cinq", "seis six", "siete sete sept", "ocho oito huit",
+    "nueve nove neuf", "diez dez dix", "once onze", "doce doze douze"), 2) for n in ns.split()}
+
+
+def por_extenso(s: str) -> set[str]:
+    # «dos» só é número em espanhol: exige-se que venha antes de um substantivo contável.
+    return {EXTENSO[m[1].lower()] for m in re.finditer(
+        r"\b(" + "|".join(EXTENSO) + r")\b(?=\s+(?:(?:o|a|ou|à|y|e|et)\s+\w+\s+)?(?:d[ií]as?|jours?|semanas?|semaines?|mes(?:es)?|mois|a[ñn]os?|anos?|ans?|horas?|heures?"
+        r"|veces|vezes|fois|tomas?|dosis|doses?|prises?|comprimid\w+|comprimés?|gotas?|gouttes?|c[aá]psulas?|aplica\w+|minutos?|minutes?)\b)", s, re.I)} | {
+        EXTENSO[m[1].lower()] for m in re.finditer(r"\b(?:a|o|ou|à|y|e|et)\s+(" + "|".join(EXTENSO) + r")\s+(?:d[ií]as?|jours?|semanas?|semaines?|mes(?:es)?|mois|horas?|heures?)\b", s, re.I)}
 
 
 def _limpar(s: str) -> str:
@@ -168,7 +182,7 @@ def verificar(campos: dict, secoes: dict) -> dict:
     for c in ("ind", "pos"):
         if not str(campos.get(c) or "").strip() or VAZIO.search(str(campos.get(c))):
             erros.append(f"{c}: vazio ou «não indica», mas a fonte tem a secção")
-    tudo = numeros(" ".join(_limpar(v) for v in secoes.values()))
+    tudo = numeros(" ".join(_limpar(v) for v in secoes.values())) | por_extenso(" ".join(str(v or "") for v in secoes.values()))
     for c in ("ind",) + DOSE:
         fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$|\(por precaução, dúvida na fonte:[^)]*\)|\b(secç(ão|ões)|a|na|da|à|pela)\s+4\.[1-9]\b(?!\s*(mg|g|ml|µg|UI))", "", str(campos.get(c) or ""))) - tudo)
         if fora:

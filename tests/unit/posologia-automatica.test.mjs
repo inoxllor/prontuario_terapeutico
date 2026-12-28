@@ -32,6 +32,11 @@ describe("verificar_posologia", () => {
   it("recusa uma dose que não está na fonte", () => {
     expect(verificar({ ...ok, pos: "Adultos: 100 mg por dia." }, "Adultos: 10 mg por via oral, uma vez por dia.").erros.join()).toMatch(/pos: números que não estão na fonte: 100/);
   });
+  it("aceita em algarismos uma duração que a fonte dá por extenso, mas não uma inventada", () => {
+    const fonte = "20 mg una vez al día durante un período de cuatro a ocho semanas; gástrica: seis semanas.";
+    expect(verificar({ ...ok, pos: "Refluxo: 20 mg uma vez por dia, 4 a 8 semanas. Úlcera gástrica: 6 semanas." }, fonte).erros).toEqual([]);
+    expect(verificar({ ...ok, pos: "Refluxo: 20 mg uma vez por dia, 12 semanas." }, fonte).erros.join()).toMatch(/números que não estão na fonte: 12/);
+  });
   it("recusa «sem recomendações» quando a fonte fala da função renal ou hepática", () => {
     const e = verificar(ok, "Dose de 10 mg por dia. Insuficiencia renal: ajustar si aclaramiento de creatinina < 50. Compromisso hepático: não é necessário ajuste.").erros;
     expect(e.some((x) => x.startsWith("ir:"))).toBe(true);
@@ -94,7 +99,7 @@ print(json.dumps(normalizar(D["t"])))`, { t: "infarto; 1 remendo do envase prév
       .toBe("enfarte; 1 adesivo da embalagem anterior, 850 mg de cloridrato de metformina; contracetivo");
     expect(py(`from verificar_posologia import normalizar
 print(json.dumps(normalizar(D["t"])))`, { t: "Lactantes (3-23 meses) e lactantes (3-23 meses); efeitos no lactante; mães lactantes; ratos lactantes" }))
-      .toBe("Lactantes (3-23 meses) e lactentes (3-23 meses); efeitos no lactente; mães lactantes; ratos lactantes");
+      .toBe("Lactentes (3-23 meses) e lactentes (3-23 meses); efeitos no lactente; mães lactantes; ratos lactantes");
   });
   it("o gate dos PRs (D41) só apanha resumos automáticos por validar que mudaram", () => {
     const ids = py(`import tempfile, subprocess
