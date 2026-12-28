@@ -1,10 +1,10 @@
-# Cobertura das DCI do Prontuário — 2026-12-24
+# Cobertura das DCI do Prontuário — 2026-12-28
 
 Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.
 
-- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 148; **relevantes: 1160**.
-- Com ficha no grupo: **1131 (97,5 %)**; com ficha só noutro grupo: 23; sem ficha: 6 (5 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1131; validadas: 412 (35,5 % das relevantes).
+- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 146; **relevantes: 1162**.
+- Com ficha no grupo: **1133 (97,5 %)**; com ficha só noutro grupo: 23; sem ficha: 6 (4 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1133; validadas: 412 (35,5 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -12,46 +12,47 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 | Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 124 | 14 | 105 | 95,5 % | 63 | 3 | 20 | 19 | 0 | 3 | 2 | 1 |
-| 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 0 | 105 | 5 | 1 | 0 | 0 |
-| 3 | 141 | 9 | 132 | 100,0 % | 58 | 0 | 0 | 63 | 11 | 0 | 0 | 0 |
-| 4 | 62 | 6 | 56 | 100,0 % | 23 | 0 | 0 | 31 | 2 | 0 | 0 | 0 |
-| 5 | 51 | 7 | 43 | 97,7 % | 22 | 0 | 0 | 17 | 4 | 1 | 0 | 0 |
-| 6 | 127 | 26 | 98 | 97,0 % | 25 | 0 | 0 | 70 | 3 | 3 | 0 | 0 |
-| 7 | 50 | 5 | 44 | 97,8 % | 15 | 0 | 0 | 28 | 1 | 1 | 0 | 0 |
-| 8 | 95 | 3 | 92 | 100,0 % | 31 | 0 | 0 | 58 | 3 | 0 | 0 | 0 |
-| 9 | 80 | 14 | 65 | 98,5 % | 28 | 0 | 0 | 35 | 2 | 1 | 0 | 0 |
-| 10 | 25 | 1 | 23 | 95,8 % | 10 | 0 | 0 | 13 | 0 | 1 | 0 | 0 |
-| 11 | 40 | 10 | 29 | 96,7 % | 3 | 0 | 0 | 25 | 1 | 1 | 0 | 0 |
-| 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 0 | 4 | 1 | 1 | 0 | 0 |
-| 13 | 125 | 25 | 95 | 95,0 % | 16 | 0 | 0 | 74 | 5 | 2 | 3 | 3 |
-| 14 | 24 | 1 | 19 | 82,6 % | 3 | 0 | 0 | 16 | 0 | 3 | 1 | 1 |
-| 15 | 79 | 9 | 67 | 95,7 % | 14 | 0 | 0 | 51 | 2 | 3 | 0 | 0 |
-| 16 | 52 | 4 | 46 | 95,8 % | 12 | 0 | 0 | 34 | 0 | 2 | 0 | 0 |
-| 18 | 21 | 1 | 20 | 100,0 % | 8 | 0 | 0 | 12 | 0 | 0 | 0 | 0 |
+| 1 | 124 | 14 | 105 | 95,5 % | 63 | 3 | 36 | 3 | 0 | 3 | 2 | 1 |
+| 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 102 | 8 | 0 | 1 | 0 | 0 |
+| 3 | 141 | 9 | 132 | 100,0 % | 58 | 0 | 66 | 7 | 1 | 0 | 0 | 0 |
+| 4 | 62 | 6 | 56 | 100,0 % | 23 | 0 | 28 | 3 | 2 | 0 | 0 | 0 |
+| 5 | 51 | 7 | 43 | 97,7 % | 22 | 0 | 20 | 0 | 1 | 1 | 0 | 0 |
+| 6 | 127 | 24 | 100 | 97,1 % | 25 | 0 | 68 | 4 | 3 | 3 | 0 | 0 |
+| 7 | 50 | 5 | 44 | 97,8 % | 15 | 0 | 25 | 4 | 0 | 1 | 0 | 0 |
+| 8 | 95 | 3 | 92 | 100,0 % | 31 | 0 | 20 | 40 | 1 | 0 | 0 | 0 |
+| 9 | 80 | 14 | 65 | 98,5 % | 28 | 0 | 17 | 19 | 1 | 1 | 0 | 0 |
+| 10 | 25 | 1 | 23 | 95,8 % | 10 | 0 | 5 | 8 | 0 | 1 | 0 | 0 |
+| 11 | 40 | 10 | 29 | 96,7 % | 3 | 0 | 13 | 13 | 0 | 1 | 0 | 0 |
+| 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 4 | 1 | 0 | 1 | 0 | 0 |
+| 13 | 125 | 25 | 95 | 95,0 % | 16 | 0 | 32 | 47 | 0 | 2 | 3 | 2 |
+| 14 | 24 | 1 | 19 | 82,6 % | 3 | 0 | 7 | 9 | 0 | 3 | 1 | 1 |
+| 15 | 79 | 9 | 67 | 95,7 % | 14 | 0 | 13 | 40 | 0 | 3 | 0 | 0 |
+| 16 | 52 | 4 | 46 | 95,8 % | 12 | 0 | 2 | 32 | 0 | 2 | 0 | 0 |
+| 18 | 21 | 1 | 20 | 100,0 % | 8 | 0 | 7 | 5 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 148 | 1131 | 97,5 % | | | | | | 23 | 6 | 5 |
+| **Total** | 1308 | 146 | 1133 | 97,5 % | | | | | | 23 | 6 | 4 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
 | Campo | Fichas | Quem resolve |
 |---|---|---|
-| Marcas por confirmar | 179 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
-| Apresentações por confirmar | 168 | sincronização semanal com o Infomed |
-| Marcas/apresentações do Infomed por rever | 515 | RG (relatório `docs/infomed/sincronizacao.md`) |
-| Texto clínico em falta | 749 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
-| Tradução automática por rever | 20 | RG |
+| Marcas por confirmar | 177 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
+| Apresentações por confirmar | 166 | sincronização semanal com o Infomed |
+| Marcas/apresentações do Infomed por rever | 519 | RG (relatório `docs/infomed/sincronizacao.md`) |
+| Texto clínico em falta | 284 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
+| Tradução automática por rever | 465 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 2 | Claude/RG |
-| Sem validação clínica | 719 | RG |
+| Sem validação clínica | 721 | RG |
 
 ## DCI sem ficha, por motivo
 
 | Motivo | N.º |
 |---|---|
 | existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 1 |
-| associação: falta ficha de algum componente com a mesma via | 5 |
+| associação: falta ficha de algum componente com a mesma via | 4 |
+| associação: componentes com ficha mas de outra via | 1 |
 
 <details><summary>Grupo 1 — 2 sem ficha</summary>
 
@@ -63,7 +64,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 <details><summary>Grupo 13 — 3 sem ficha</summary>
 
 - 13.1.2 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 13.6 Acetonido de fluocinolona + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
+- 13.6 Acetonido de fluocinolona + neomicina — associação: componentes com ficha mas de outra via
 - 13.8.6 Cistina + piridoxina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
 
 </details>
@@ -74,7 +75,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-## Excluídas da contagem (148)
+## Excluídas da contagem (146)
 
 <details><summary>Grupo 1 — 14 excluídas</summary>
 
@@ -150,9 +151,8 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 6 — 26 excluídas</summary>
+<details><summary>Grupo 6 — 24 excluídas</summary>
 
-- 6.1.1 Benzocaína + cloreto de cetilpiridínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Benzocaína + cloreto de dequalínio — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Brometo de domifeno — sem medicamento comercializado em Portugal (Infomed)
 - 6.1.1 Cloreto de dequalínio + benzocaína + tripsina — sem medicamento comercializado em Portugal (Infomed)
@@ -163,7 +163,6 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 - 6.1.1 Iodeto de tibezónio — sem medicamento comercializado em Portugal (Infomed)
 - 6.2.1 Hidróxido de alumínio + hidróxido de magnésio + dimeticone — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.1 Cisaprida — sem medicamento comercializado em Portugal (Infomed)
-- 6.3.2.1.2 Bisacodilo + sene — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Cascara + sene e outras — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Docusato de sódio + sorbitol — sem medicamento comercializado em Portugal (Infomed)
 - 6.3.2.1.2 Gelatina + glicerol — sem medicamento comercializado em Portugal (Infomed)

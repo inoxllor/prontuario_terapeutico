@@ -1,6 +1,6 @@
-# Sincronização com o Infomed — 21-12-2026
+# Sincronização com o Infomed — 28-12-2026
 
-Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10542 de 10567 linhas, 1660 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
+Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, só medicamentos **autorizados e comercializados** (10536 de 10561 linhas, 1659 substâncias ou associações). Acesso automático autorizado pelo Infarmed (confirmado pelo RG a 17-12-2026). Gerado por `scripts/infomed/sincronizar.mjs`.
 
 **Nada disto é validação clínica.** Marcas e apresentações escritas nas fichas levam «Infomed, data; não validado». Fichas validadas não são alteradas.
 
@@ -8,20 +8,20 @@ Fonte: catálogo do Infomed (Infarmed) por classificação farmacoterapêutica, 
 
 | | n.º |
 |---|---|
-| Fichas | 1237 |
-| Com medicamento comercializado (mesma substância e via) | 958 |
-| Sem correspondência no Infomed | 279 |
-| Marcas preenchidas nesta execução | 518 |
-| Apresentações preenchidas nesta execução | 518 |
-| Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 161 |
+| Fichas | 1239 |
+| Com medicamento comercializado (mesma substância e via) | 957 |
+| Sem correspondência no Infomed | 282 |
+| Marcas preenchidas nesta execução | 517 |
+| Apresentações preenchidas nesta execução | 517 |
+| Fichas validadas com marcas do Infomed que a ficha não refere (para o RG) | 163 |
 | Substâncias comercializadas em Portugal sem ficha | 755 |
-| DCI do PT sem medicamento comercializado (proposta de exclusão) | 326 |
+| DCI do PT sem medicamento comercializado (proposta de exclusão) | 327 |
 
 ## Fichas validadas com marcas por rever
 
 Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `marcas`:
 
-- **Amoxicilina + ácido clavulânico** (amoxicilina-clavulanico): Betamox Plus 400, Betamox Plus, Betamox
+- **Amoxicilina + ácido clavulânico** (amoxicilina-clavulanico): Betamox Plus 400, Betamox, Betamox Plus
 - **Azitromicina** (azitromicina): Zithromax
 - **Ciprofloxacina** (ciprofloxacina): Nivoflox, Quinox
 - **Doxiciclina** (doxiciclina): Actidox 100, Efracea
@@ -29,23 +29,23 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Metamizol magnésico** (metamizol): Dolocalma
 - **Tramadol** (tramadol): Tram-u-ron OD, Travex, Paxilfar, Travex Rapid
 - **Sertralina** (sertralina): Semonic
-- **Lorazepam** (lorazepam): Lorsedal, Ansilor
+- **Lorazepam** (lorazepam): Ansilor, Lorsedal
 - **Levetiracetam** (levetiracetam): Lovos, Laurak
 - **Furosemida** (furosemida): Entix
-- **Rosuvastatina** (rosuvastatina): Visacor 5 mg, Visacor 10 mg, Visacor 20 mg
+- **Rosuvastatina** (rosuvastatina): Visacor 10 mg, Visacor 5 mg, Visacor 20 mg
 - **Ácido acetilsalicílico (dose antiagregante)** (acido-acetilsalicilico): Migraspirina
 - **Salbutamol** (salbutamol): Ventilan-Inalador
-- **Pantoprazol** (pantoprazol): Kairol, Apton 40 mg, Pantoc 40 mg, Pantoc IV, Pantoc, Apton
+- **Pantoprazol** (pantoprazol): Apton 40 mg, Pantoc, Apton, Kairol, Pantoc 40 mg, Pantoc IV
 - **Metoclopramida** (metoclopramida): Metgen
 - **Metformina** (metformina): Glucophage, Stagid
 - **Insulina glargina** (insulina-glargina): Semglee
-- **Ibuprofeno** (ibuprofeno): Spidifen, Spidifen EF, Nurofen, Ib-u-ron, Dimidon, Nurofen Migrxpress, Inflanor, Trifene 400, Nurofen Xpress, Nurofen Morango…
+- **Ibuprofeno** (ibuprofeno): Spidifen EF, Nurofen, Ib-u-ron, Brufenact, Nurofen Migrxpress, Inflanor, Spidifen, Trifene 400, Nurofen Xpress, Dimidon…
 - **Alopurinol** (alopurinol): Zurim
 - **Cetirizina** (cetirizina): Cetix
 - **Amoxicilina** (amoxicilina): Cipamox
 - **Ampicilina** (ampicilina): Hiperbiótico
 - **Cefuroxima** (cefuroxima): Zoref, Zipos
-- **Cefixima** (cefixima): Tricef, Neocef
+- **Cefixima** (cefixima): Neocef, Tricef
 - **Ceftriaxona** (ceftriaxona): Kemudin 1g I.V., Kemudin 1g I.M., Betasporina, Kemudin, Betasporina IV
 - **Ceftazidima** (ceftazidima): Alfagem
 - **Cefepima** (cefepima): Ilipim IP
@@ -68,7 +68,7 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Cinarizina** (cinarizina): Cinon Forte
 - **Dimenidrinato** (dimenidrinato): Viabom, Vomidrine, Nauzer
 - **Metilfenidato** (metilfenidato): Atexam
-- **Diazepam** (diazepam): Bialzepam, Bialzepam Retard, Unisedil
+- **Diazepam** (diazepam): Bialzepam, Unisedil, Bialzepam Retard
 - **Quetiapina** (quetiapina): Zenexel, Quetamed
 - **Risperidona** (risperidona): Okedi
 - **Aripiprazol** (aripiprazol): Arpixor
@@ -76,13 +76,14 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Amissulprida** (amissulprida): Socian
 - **Amitriptilina** (amitriptilina): Adt
 - **Trazodona** (trazodona): Trazone OD, Trazone AC
-- **Fluoxetina** (fluoxetina): Psipax, Digassim
+- **Fluoxetina** (fluoxetina): Digassim, Psipax
 - **Paroxetina** (paroxetina): Dropax
-- **Venlafaxina** (venlafaxina): Zarelix, Milven, Genexin
+- **Venlafaxina** (venlafaxina): Milven, Genexin, Zarelix
 - **Duloxetina** (duloxetina): Dulxetenon
 - **Lítio** (litio): Plenur
-- **Fentanilo** (fentanilo): Breakyl, Vellofent, Fentanest
+- **Fentanilo** (fentanilo): Vellofent, Breakyl, Fentanest
 - **Oxicodona** (oxicodona): Olbete
+- **Buprenorfina** (buprenorfina): Ramatrix
 - **Naltrexona** (naltrexona): Destoxican
 - **Adenosina** (adenosina): Adenoscan
 - **Noradrenalina** (noradrenalina): Mykronor, L-Noradrenalina Braun
@@ -94,17 +95,18 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Nimodipina** (nimodipina): Brainox, Modina, Sobrepina
 - **Propranolol** (propranolol): Hemangiol
 - **Metildopa** (metildopa): Aldomet, Aldomet Forte
-- **Nitroglicerina** (nitroglicerina): Epinitril 5, Epinitril 10, Plastranit, Gtn
+- **Nitroglicerina** (nitroglicerina): Epinitril 10, Epinitril 5, Plastranit, Gtn
 - **Dinitrato de isossorbida** (dinitrato-de-isossorbida): Flindix, Flindix Retard
 - **Mononitrato de isossorbida** (mononitrato-de-isossorbida): Monopront, Monopront Retard
 - **Diosmina** (diosmina): Venex 900, Thrombovarix, Flabien, Venex, Venex Forte
-- **Fenofibrato** (fenofibrato): Catalip 267 Micronizado, Catalip
+- **Fenofibrato** (fenofibrato): Catalip, Catalip 267 Micronizado
 - **Sulfato ferroso** (sulfato-ferroso): Ferro-Tardyferon
 - **Ácido fólico** (acido-folico): Enser, Balfolic, Ellyfol
 - **Cianocobalamina** (cianocobalamina): Permadoze Oral
+- **Filgrastim** (filgrastim): Zefylti
 - **Brometo de tiotrópio** (brometo-de-tiotropio): Gregal, Braltus
 - **Beclometasona (inalada)** (beclometasona-inalada): Beclotaide Forte, Beclotaide
-- **Fluticasona + salmeterol** (fluticasona-salmeterol): Seffalair Spiromax, Seretaide Inalador, Airflusal Forspiro, Maizar Diskus, Brisomax Diskus, Seretaide Diskus, Salflumix Easyhaler
+- **Fluticasona + salmeterol** (fluticasona-salmeterol): Seffalair Spiromax, Seretaide Inalador, Seretaide Diskus, Airflusal Forspiro, Salflumix Easyhaler, Brisomax Diskus, Maizar Diskus
 - **Budesonida + formoterol** (budesonida-formoterol): BiResp Spiromax, Gibiter Easyhaler, Bufomix Easyhaler
 - **Beclometasona + formoterol** (beclometasona-formoterol): Forobex
 - **Teofilina** (teofilina): Unicontin
@@ -112,9 +114,9 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Ambroxol** (ambroxol): Drenoxol, Mucodrenol, Benflux, Benflux Forte, Bronxol, Broncoliber
 - **Dextrometorfano** (dextrometorfano): Toceliv, Diacol, Broncoliber tosse seca, Vicks Xarope Antitussico Mel, Benflux Tosse Seca, Calmarum tosse seca e irritativa
 - **Codeína** (codeina): Toseína
-- **Omeprazol** (omeprazol): Proton, Albosan, Proclor 40 mg cápsulas duras gastrorresistentes, Helant
+- **Omeprazol** (omeprazol): Albosan, Proclor 40 mg cápsulas duras gastrorresistentes, Proton, Helant
 - **Lansoprazol** (lansoprazol): Gastroliber, Ogasto, Monolitum
-- **Domperidona** (domperidona): Vomigastro, Cinet
+- **Domperidona** (domperidona): Cinet, Vomigastro
 - **Macrogol** (macrogol): Casenlax
 - **Bisacodilo** (bisacodilo): Bekunis Laxante Bisacodil, Moderlax, Normalax, Aero-OM Laxante
 - **Loperamida** (loperamida): Aero-OM antidiarreico
@@ -133,22 +135,22 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Terlipressina** (terlipressina): Glypressine
 - **Octreotido** (octreotido): Sandostatina Lar
 - **Testosterona** (testosterona): Sustenon
-- **Levonorgestrel + etinilestradiol** (etinilestradiol-levonorgestrel): Seasonique, Trinordiol, Miranova
+- **Levonorgestrel + etinilestradiol** (etinilestradiol-levonorgestrel): Seasonique, Miranova, Trinordiol
 - **Progesterona** (progesterona): Cyclogest
 - **Estradiol** (estradiol): Dermestril-Septem 25, Dermestril-Septem 50, Dermestril-Septem 75, Lenzetto, Dermestril 100, Dermestril 25, Dermestril 50, Zumenon, Lenzetto IP
-- **Diclofenac** (diclofenac): Olfen Retard, Fenil-V Retard, Fenil-V, Fenil-V Dispersivel, Dagesil
+- **Diclofenac** (diclofenac): Fenil-V, Olfen Retard, Fenil-V Retard, Fenil-V Dispersivel, Dagesil
 - **Naproxeno** (naproxeno): Actronadol, Reuxen, Ilgesin
 - **Etoricoxib** (etoricoxib): Exxiv, Turox
 - **Nimesulida** (nimesulida): Aulin
-- **Metotrexato** (metotrexato): Nordimet, Methofill, Ledertrexato, Metex, Metex PEN, Fauldexato
+- **Metotrexato** (metotrexato): Nordimet, Ledertrexato, Methofill, Metex, Metex PEN, Fauldexato
 - **Ácido alendrónico** (acido-alendronico): Binosto, Bonasol
-- **Denosumab** (denosumab): Kefdensis, Junod, Osvyrti, Zadenvi, Ponlimsi, Evfraxy, Rolcya, Obodence, Jubbonti, Stoboclo
+- **Denosumab** (denosumab): Kefdensis, Junod, Osvyrti, Zadenvi, Stoboclo, Ponlimsi, Evfraxy, Rolcya, Obodence, Jubbonti
 - **Colecalciferol** (colecalciferol): Deltius, Molinar, Aldexina, Vitamina D Alter, Thorens, Pravid, Fedivelle, Tredivit, Devik, Vigantol…
 - **Teriparatida** (teriparatida): Sondelbay
 - **Bilastina** (bilastina): Lergonix, Astrilax, Astrilax Odis
 - **Rupatadina** (rupatadina): Rinialer
 - **Mometasona (nasal)** (mometasona-nasal): Zenayr Rinus
-- **Fluticasona (nasal)** (fluticasona-nasal): Vibrocil Anti-Alergias, Flutaide
+- **Fluticasona (nasal)** (fluticasona-nasal): Flutaide, Vibrocil Anti-Alergias
 - **Carbonato de cálcio** (carbonato-de-calcio): Calcioral
 - **Glucose** (glucose): Soro Glucosado a 10% B.Braun, Soro Glucosado Isotónico
 - **Albumina humana** (albumina-humana): Alburex 5, Alburex 20
@@ -169,11 +171,11 @@ Não alteradas. Marcas comercializadas no Infomed que não aparecem no campo `ma
 - **Cloranfenicol (oftálmico)** (cloranfenicol-oftalmico): Micetinoftalmina
 - **Moxifloxacina (oftálmica)** (moxifloxacina-oftalmica): Moflok
 - **Aciclovir (pomada oftálmica)** (aciclovir-oftalmico): Cicloviral, Aciclosina, Lipovir
-- **Dexametasona (oftálmica)** (dexametasona-oftalmica): Dexavit, Ronic, Demax
+- **Dexametasona (oftálmica)** (dexametasona-oftalmica): Ronic, Demax, Dexavit
 - **Cetotifeno (oftálmico)** (cetotifeno-oftalmico): Zabak, Lidinafree, Lidina
 - **Latanoprost** (latanoprost): Tanolux, Enicilfree, Lifog, Catiolanze
-- **Timolol (oftálmico)** (timolol-oftalmico): Timabak, Timogel, Timoglau, Timolen Forte
-- **Dorzolamida** (dorzolamida): Dimaz, Dorcil
+- **Timolol (oftálmico)** (timolol-oftalmico): Timogel, Timoglau, Timolen Forte
+- **Dorzolamida** (dorzolamida): Dorcil, Dimaz
 - **Tropicamida** (tropicamida): Minims Tropicamida
 - **Leuprorrelina** (leuprorrelina): Camcevi
 - **Azatioprina** (azatioprina): Azafalk
@@ -315,6 +317,8 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Fosfato de alumínio (fosfato-de-aluminio, 6.2.1)
 - Cimetidina (cimetidina, 6.2.2.2)
 - Salicilato de colina (salicilato-de-colina, 6.1.1)
+- Benzocaína + cloreto de cetilpiridínio (benzocaina-cloreto-de-cetilpiridinio, 6.1.1)
+- Bisacodilo + sene (bisacodilo-sene, 6.3.2.1.2)
 - Metilergometrina (metilergometrina, 7.2.1)
 - Terazosina (terazosina, 7.4.2.1)
 - Tolterrodina (tolterrodina, 7.4.2.2)
@@ -343,6 +347,7 @@ Sem linha com a mesma substância (sem sais) e uma via da ficha. Pode ser medica
 - Diacereína (diacereina, 9.4)
 - Calcitonina de salmão (calcitonina-de-salmao, 9.6.1)
 - Ácido niflúmico (acido-niflumico, 9.1.1)
+- Condroitina (condroitina, 9.4)
 - Etofenamato (etofenamato, 9.1.1) — há 8 linha(s) noutra via
 - Ácido salicílico + mentol + nicotinato de benzilo (acido-salicilico-mentol-nicotinato-de-benzilo, 9.1.10) — há 1 linha(s) noutra via
 - Ácido salicílico + salicilato de metilo + capsaícina + mentol (acido-salicilico-salicilato-de-metilo-capsaicina-mentol, 9.1.10) — há 1 linha(s) noutra via
@@ -545,7 +550,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **5** Aparelho respiratório: Deutivacaftor + Tezacaftor + Vanzacaftor; Ivacaftor; Ivacaftor + Tezacaftor + Elexacaftor; Lumacaftor + Ivacaftor; Tezacaftor + Ivacaftor
 - **5.1** Antiasmáticos e broncodilatadores: Beclometasona + Formoterol + Brometo de glicopirrónio; Brometo de glicopirrónio + Formoterol; Brometo de glicopirrónio + Indacaterol; Brometo de umeclidínio + Vilanterol; Budesonida + Formoterol + Brometo de glicopirrónio; Furoato de fluticasona + Brometo de umeclidínio + Vilanterol; Furoato de fluticasona + Vilanterol; Mometasona + Indacaterol + Brometo de glicopirrónio; Olodaterol + Brometo de tiotrópio
 - **5.1.1** Agonistas adrenérgicos beta: Brometo de aclidínio + Formoterol; Fluticasona + Formoterol; Olodaterol
-- **5.1.2** Antagonistas colinérgicos: Brometo de aclidínio; Brometo de glicopirrónio; Brometo de umeclidínio
+- **5.1.2** Antagonistas colinérgicos: Brometo de aclidínio; Brometo de umeclidínio
 - **5.1.3.3** Outros anti-inflamatórios: Benralizumab; Mepolizumab; Reslizumab; Tezepelumab
 - **5.1.5** Antiasmáticos de ação profiláctica: Omalizumab
 - **5.2.1** Antitússicos: Cloperastina; Gefapixant
@@ -617,6 +622,7 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **13.8.3** Preparações para verrugas, calos e condilomas: Ácido salicílico + Ácido láctico
 - **13.8.5** Imunomoduladores de uso tópico: Efluornitina
 - **13.8.6** Produtos para as unhas: Cistina + Piridoxina
+- **13.8.7** Outros: Brometo de glicopirrónio
 - **14.1.1** Descongestionantes: Ácido acetilsalicílico + Pseudoefedrina; Óleo essencial de Tomilho + Tintura de Benjoim + Tintura de Eucalipto; Xilometazolina + Brometo de ipratrópio; Xilometazolina + Dexpantenol
 - **14.1.2** Corticosteróides: Azelastina + Fluticasona
 - **14.2** Produtos para aplicação no ouvido: Acetonido de fluocinolona + Ciprofloxacina; Acetonido de fluocinolona + Neomicina + Polimixina B; Clorobutanol + Para-diclorobenzeno + Benzocaína; Dexametasona + Ciprofloxacina; Dexametasona + Ofloxacina
@@ -637,10 +643,10 @@ Por subgrupo do Infomed (classificação farmacoterapêutica).
 - **16.1.2** Citotóxicos relacionados com alquilantes: Carboplatina; Dacarbazina; Temozolomida
 - **16.1.3** Antimetabolitos: Azacitidina; Citarabina; Cladribina; Decitabina; Gemcitabina; Mercaptopurina; Nelarabina; Pemetrexedo; Pentostatina; Raltitrexedo; Trifluridina + Tipiracilo
 - **16.1.4** Inibidores da topoisomerase I: Irinotecano; Topotecano
-- **16.1.6** Citotóxicos que se intercalam no ADN: Bleomicina; Doxorrubicina; Epirrubicina; Idarrubicina; Mitomicina; Mitoxantrona
+- **16.1.6** Citotóxicos que se intercalam no ADN: Doxorrubicina; Epirrubicina; Idarrubicina; Mitomicina; Mitoxantrona
 - **16.1.7** Citotóxicos que interferem com a tubulina: Cabazitaxel; Docetaxel; Paclitaxel; Vinblastina; Vincristina; Vinorrelbina
 - **16.1.8** Inibidores das tirosinacinases: Abemaciclib; Acalabrutinib; Afatinib; Alectinib; Asciminib; Axitinib; Binimetinib; Bosutinib; Brigatinib; Cabozantinib; Capmatinib; Ceritinib; Cobimetinib; Crizotinib; Dabrafenib; Dasatinib; Encorafenib; Entrectinib; Erdafitinib; Fruquintinib; Gefitinib; Gilteritinib; Ibrutinib; Imatinib; Larotrectinib; Lazertinib; Lenvatinib; Lorlatinib; Midostaurina; Momelotinib; Nilotinib; Nintedanib; Osimertinib; Palbociclib; Pazopanib; Pemigatinib; Pirtobrutinib; Ponatinib; Quizartinib; Regorafenib; Ribociclib; Ripretinib; Ruxolitinib; Selpercatinib; Selumetinib; Sunitinib; Tepotinib; Trametinib; Tucatinib; Vandetanib; Vemurafenib; Zanubrutinib
-- **16.1.9** Outros citotóxicos: Ácido 5-aminolevulínico; Alpelisib; Aminolevulinato de metilo; Axicabtagene ciloleucel; Belzutifano; Bexaroteno; Bortezomib; Brexucabtagene autoleucel; Capivasertib; Carfilzomib; Ciltacabtagene autoleucel; Dicloreto de rádio (223Ra); Eribulina; Erlotinib; Idelalisib; Inavolisib; Ivosidenib; Ixazomib; Lutécio (177Lu) vipivotido tetraxetano; Mitotano; Niraparib; Niraparib + Abiraterona; Olaparib; Oxodotreótido de lutécio (177Lu); Pegaspargase; Sorafenib; Sotorasib; Talazoparib; Tisagenlecleucel; Trióxido de arsénio; Venetoclax; Vismodegib; Vorasidenib
+- **16.1.9** Outros citotóxicos: Ácido 5-aminolevulínico; Alpelisib; Aminolevulinato de metilo; Axicabtagene ciloleucel; Belzutifano; Bexaroteno; Bortezomib; Brexucabtagene autoleucel; Capivasertib; Carfilzomib; Ciltacabtagene autoleucel; Crisantaspase; Dicloreto de rádio (223Ra); Eribulina; Erlotinib; Idelalisib; Inavolisib; Ivosidenib; Ixazomib; Lutécio (177Lu) vipivotido tetraxetano; Mitotano; Niraparib; Niraparib + Abiraterona; Olaparib; Oxodotreótido de lutécio (177Lu); Pegaspargase; Sorafenib; Sotorasib; Talazoparib; Tisagenlecleucel; Trióxido de arsénio; Venetoclax; Vismodegib; Vorasidenib
 - **16.2.2** Anti-hormonas: Abiraterona
 - **16.2.2.1** Antiestrogénios: Fulvestrant
 - **16.2.2.2** Antiandrogénios: Apalutamida; Darolutamida; Enzalutamida; Relugolix
@@ -891,6 +897,7 @@ Proposta para `docs/cobertura/excluidas.json` (motivo «sem medicamento autoriza
 - 9.1.10: Salicilato de glicol + mentol
 - 9.1.10: Salicilato de metilo + mentol
 - 9.2: Aurotiomalato de sódio
+- 9.4: Condroitina
 - 9.4: Diacereína
 - 9.5: Bromelaína
 - 9.5: Quimotripsina + tripsina
