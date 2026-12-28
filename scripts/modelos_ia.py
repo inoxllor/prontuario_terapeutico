@@ -135,7 +135,11 @@ def cadeia(env=os.environ) -> list:
 
 class Modelos:
     """Usa o primeiro modelo da cadeia que responda. Ao fim de 2 falhas seguidas, ou logo que a quota do dia
-    acabe, o modelo sai até ao fim da execução: insistir em cada ficha gastava cerca de 3 minutos."""
+    acabe, o modelo sai até ao fim da execução: insistir em cada ficha gastava cerca de 3 minutos.
+    O último modelo da fila aguenta 6 falhas, com esperas maiores: a sobrecarga (HTTP 503) costuma passar em
+    minutos e, a 28-12, duas seguidas acabaram a execução ainda com quota."""
+
+    ESPERA = 60.0
 
     def __init__(self, fila: list):
         self.fila, self.falhas, self.ultimo, self.saidas = list(fila), {}, {}, {}
@@ -143,10 +147,13 @@ class Modelos:
     def _falhou(self, m, motivo: str) -> None:
         self.falhas[m.nome] = self.falhas.get(m.nome, 0) + 1
         print(f"  {m.nome} sem resposta: {motivo}", flush=True)
-        if self.falhas[m.nome] >= 2 or motivo.startswith("DEFINITIVO"):
+        ultimo = len(self.fila) == 1
+        if self.falhas[m.nome] >= (6 if ultimo else 2) or motivo.startswith("DEFINITIVO"):
             self.fila.remove(m)
             self.saidas[m.nome] = motivo.removeprefix("DEFINITIVO ")[:200]
             print(f"  {m.nome} posto de lado nesta execução", flush=True)
+        elif ultimo:
+            time.sleep(min(self.ESPERA * self.falhas[m.nome], 180))
 
     def pedir(self, prompt: str) -> tuple[dict, str]:
         grande = erro = None

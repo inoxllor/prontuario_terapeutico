@@ -54,6 +54,27 @@ CLCR_SEM_NUMERO = re.compile(r"\bClCr\s+(grave|ligeir|moderad|agud|cr[óo]nic)",
 OUTRO_ALFABETO = re.compile(r"[\u0400-\u052f\u0590-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 REMISSAO = re.compile(r"\b(ver|consultar)\s+(a\s+|as\s+)?(posologia|doses?|tabelas?)\b[^.;]{0,60}\b(na|no|da|do)\s+(FT|RCM|fonte)\b", re.I)
 DIALISE = re.compile(r"di[áa]l[iy]s|dial[ií]tic|dializad|dialyz", re.I)
+# Falsos amigos que os modelos deixam ao traduzir do espanhol: troca direta, sem mudar o sentido nem o género gramatical do artigo.
+LEXICO = [(re.compile(r"\b" + a + r"\b"), b) for a, b in (
+    (r"infarto", "enfarte"), (r"Infarto", "Enfarte"), (r"infartos", "enfartes"), (r"enfarte de miocárdio", "enfarte do miocárdio"),
+    (r"trombosis", "trombose"), (r"Trombosis", "Trombose"), (r"hidrocloruro", "cloridrato"), (r"hidrocloridrato", "cloridrato"),
+    (r"inhibidor", "inibidor"), (r"inhibidores", "inibidores"), (r"anticoncecional", "contracetivo"), (r"anticoncecionais", "contracetivos"),
+    (r"anticonceivo", "contracetivo"), (r"anticonceivos", "contracetivos"),
+    (r"envase prévio", "envase anterior"), (r"envase sucessivo", "envase seguinte"),
+    (r"do envase", "da embalagem"), (r"no envase", "na embalagem"), (r"um novo envase", "uma nova embalagem"), (r"novo envase", "nova embalagem"),
+    (r"o envase", "a embalagem"), (r"ao envase", "à embalagem"), (r"[Cc]ada envase", "cada embalagem"),
+    (r"um remendo", "um adesivo"), (r"remendo", "adesivo"), (r"remendos", "adesivos"),
+    (r"aminotransferasa", "aminotransferase"), (r"cancro de mama", "cancro da mama"), (r"falha renal aguda", "insuficiência renal aguda"),
+)]
+
+
+def normalizar(t: str) -> str:
+    """Troca palavras isoladas do léxico; nunca toca em números nem em unidades."""
+    for er, por in LEXICO:
+        t = er.sub(por, t)
+    return t
+
+
 ESTRANGEIRO = re.compile(
     r"\b(tratamiento|niños|infecci[óo]n|enfermedad\w*|dosis|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+"
     # Restos de espanhol e de francês dentro de frases já traduzidas (PR de 27-12): terminações e palavras que o português não tem.
