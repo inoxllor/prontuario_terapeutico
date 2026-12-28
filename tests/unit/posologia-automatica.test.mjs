@@ -88,6 +88,11 @@ describe("verificar_posologia", () => {
   it("recusa um resumo sem nenhuma das doses da fonte", () => {
     expect(verificar({ ...ok, pos: "Conforme a indicação." }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/faltam 1 das 1 doses/);
   });
+  it("normaliza falsos amigos do espanhol sem tocar nos números", () => {
+    expect(py(`from verificar_posologia import normalizar
+print(json.dumps(normalizar(D["t"])))`, { t: "infarto; 1 remendo do envase prévio, 850 mg de hidrocloruro de metformina; anticoncecional" }))
+      .toBe("enfarte; 1 adesivo da embalagem anterior, 850 mg de cloridrato de metformina; contracetivo");
+  });
   it("o gate dos PRs (D41) só apanha resumos automáticos por validar que mudaram", () => {
     const ids = py(`import tempfile, subprocess
 from pathlib import Path
@@ -172,6 +177,23 @@ print(json.dumps([len(ids) - len(set(ids)), sorted(set(ids) - fichas)]))`)).toEq
 });
 
 describe("modelos_ia", () => {
+  it("uma sobrecarga passageira não tira o último modelo; ao fim de 6 falhas seguidas tira", () => {
+    const correr = (falhas) => py(`import modelos_ia as M
+class F:
+    nome, max_chars, intervalo, n = "lite", 10**6, 0, 0
+    def pedir(self, _):
+        self.n += 1
+        if self.n <= D["f"]: raise M.Esgotado("HTTP 503")
+        return {"ok": 1}
+M.Modelos.ESPERA = 0
+m, out = M.Modelos([F()]), []
+for _ in range(7):
+    try: m.pedir("x"); out.append("ok")
+    except Exception as e: out.append(type(e).__name__)
+print(json.dumps(out))`, { f: falhas });
+    expect(correr(3)).toEqual(["ValueError", "ValueError", "ValueError", "ok", "ok", "ok", "ok"]);
+    expect(correr(9)).toEqual([...Array(5).fill("ValueError"), "Esgotado", "Esgotado"]);
+  });
   it("as reservas externas só entram com chave e as variáveis vazias contam como ausentes", () => {
     const c = (env) => py(`from modelos_ia import cadeia
 print(json.dumps([m.nome for m in cadeia(D)]))`, env);
