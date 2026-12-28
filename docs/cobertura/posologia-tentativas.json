@@ -1,15 +1,24 @@
 {
  "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio": {
-  "data": "26-12-2026",
+  "data": "28-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «mplo, doença de Crohn e colite ulcerosa. Em doentes com uma função renal gravemente diminuída, pode ocorrer acumulação de magnésio no plasma. Nestes casos deve ser utilizada outra preparação.»"
   ],
-  "n": 1
+  "n": 2
  },
  "benazepril-hidroclorotiazida": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «eurótico asociados con otros inhibidores de la ECA. Anuria, insuficiencia renal (aclaramiento de creatinina ? 30 mL/min) o hepática graves. Hipokalemia refractaria, hiponatremia e hiperuricemia sintomática. Segundo y ter»"
+  ],
+  "n": 2
+ },
+ "bimatoprost-timolol": {
+  "data": "28-12-2026",
+  "erros": [
+   "prec: texto por traduzir («pestañas»)",
+   "intx: texto por traduzir («betabloqueamiento»)",
+   "ea: texto por traduzir («sequedad»)"
   ],
   "n": 1
  },
@@ -21,12 +30,28 @@
   ],
   "n": 1
  },
+ "ciclofosfamida": {
+  "data": "28-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Frecuentes»)"
+  ],
+  "n": 1
+ },
+ "ciprofloxacina-g15": {
+  "data": "28-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «ntes de edad avanzada. Uso en insuficiencia hepática y renal No se han realizado estudios con este medicamento en pacientes con disfunción hepática o renal. Vía oftálmica. Si se emplea más de un medicamento por vía oftálmica, las aplicaci",
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «ntes de edad avanzada. Uso en insuficiencia hepática y renal No se han realizado estudios con este medicamento en pacientes con disfunción hepática o renal. Vía oftálmica. Si se emplea más de un medicamento por vía oftálmica, las aplicaci",
+   "pos: texto por traduzir («margen»)"
+  ],
+  "n": 1
+ },
  "clindamicina-peroxido-de-benzoilo": {
   "data": "28-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
   ],
-  "n": 1
+  "n": 2
  },
  "cloreto-de-calcio": {
   "data": "28-12-2026",
@@ -68,9 +93,17 @@
   "n": 1
  },
  "epoetina-beta": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
-   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «tes adultos y pediátricos con insuficiencia renal crónica Los síntomas de la anemia y sus secuelas pueden variar en función de la edad, el sexo, y el grado de anemia. Por ello es necesario que el médico realice un seguimiento de la evoluc"
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «tes adultos y pediátricos con insuficiencia renal crónica Los síntomas de la anemia y sus secuelas pueden variar en función de la edad, el sexo, y el grado de anemia. Por ello es necesario que el médico realice un seguimiento de la evoluc",
+   "ea: texto por traduzir («derivación»)"
+  ],
+  "n": 2
+ },
+ "exemestano": {
+  "data": "28-12-2026",
+  "erros": [
+   "intx: texto por traduzir («margen»)"
   ],
   "n": 1
  },
@@ -84,19 +117,19 @@
  "flurbiprofeno-g9": {
   "data": "28-12-2026",
   "erros": [
-   "ci: texto por traduzir («embarazo»)",
-   "intx: texto por traduzir («ulceración»)",
-   "ea: texto por traduzir («cefalea»)",
+   "ci: texto por traduzir («trastornos»)",
+   "intx: texto por traduzir («recaptación»)",
+   "ea: texto por traduzir («sensación»)",
    "gr: texto por traduzir («embarazo»)"
   ],
-  "n": 1
+  "n": 2
  },
  "glibenclamida-metformina": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
    "ir: números que não estão na fonte: 2000, 3000"
   ],
-  "n": 1
+  "n": 2
  },
  "hidroclorotiazida-amilorida": {
   "data": "26-12-2026",
@@ -156,11 +189,11 @@
   "n": 1
  },
  "paracetamol-cafeina": {
-  "data": "26-12-2026",
+  "data": "28-12-2026",
   "erros": [
-   "pos: números que não estão na fonte: 130"
+   "ih: não diz que é contraindicado, mas a 4.3 contraindica: «Paracetamol está contraindicado nas seguintes situações: - Doença hepática grave - Hipersensibilidade às substâncias ativas ou a qualquer um dos excipientes mencionados na secção 6.1. - Crianças com idade inferior a 12»"
   ],
-  "n": 1
+  "n": 2
  },
  "paracetamol-propifenazona-cafeina": {
   "data": "26-12-2026",
@@ -180,11 +213,11 @@
   "n": 1
  },
  "proteinosuccinilato-de-ferro": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
-   "ind: texto por traduzir («embarazo»)"
+   "gr: texto por traduzir («embarazo»)"
   ],
-  "n": 1
+  "n": 2
  },
  "quinapril": {
   "data": "27-12-2026",
@@ -194,18 +227,28 @@
   "n": 1
  },
  "rabeprazol": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 6, 8"
   ],
-  "n": 1
+  "n": 2
  },
  "ramipril-hidroclorotiazida": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
-   "ea: texto por traduzir («Poco frecuentes»)"
+   "ind: texto por traduzir («Tratamiento»)",
+   "pos: texto por traduzir («Hipertensión»)",
+   "ir: texto por traduzir («aclaramiento»)",
+   "ih: texto por traduzir («y»)",
+   "ped: texto por traduzir («niños»)",
+   "ci: texto por traduzir («los»)",
+   "prec: texto por traduzir («Riesgo»)",
+   "intx: texto por traduzir («riesgo»)",
+   "ea: texto por traduzir («frecuentes»)",
+   "gr: texto por traduzir («el»)",
+   "al: texto por traduzir («el»)"
   ],
-  "n": 1
+  "n": 2
  },
  "reboxetina": {
   "data": "27-12-2026",
@@ -231,10 +274,25 @@
   ],
   "n": 1
  },
+ "somatropina": {
+  "data": "28-12-2026",
+  "erros": [
+   "intx: texto por traduzir («substitución»)",
+   "ea: texto por traduzir («sangre»)"
+  ],
+  "n": 1
+ },
  "sulfato-ferroso-acido-folico": {
   "data": "26-12-2026",
   "erros": [
    "pos: faltam 4 das 4 doses da secção 4.2: 80 mg, 0,350 mg, 160 mg, 0,700 mg"
+  ],
+  "n": 1
+ },
+ "tafluprost": {
+  "data": "28-12-2026",
+  "erros": [
+   "prec: texto por traduzir («pigmentación»)"
   ],
   "n": 1
  },
@@ -246,28 +304,25 @@
   "n": 1
  },
  "tolterrodina": {
-  "data": "27-12-2026",
+  "data": "28-12-2026",
   "erros": [
-   "ind: texto por traduzir («vejiga»)",
-   "pos: texto por traduzir («vejiga»)",
-   "prec: texto por traduzir («vejiga»)",
    "ea: texto por traduzir («sequedad»)"
   ],
-  "n": 1
+  "n": 2
  },
  "tramadol-paracetamol": {
-  "data": "26-12-2026",
+  "data": "28-12-2026",
   "erros": [
    "ir: a 4.2 refere diálise e a ficha não: «essário, os intervalos entre as doses devem ser prolongados em função das necessidades do doente. Insuficiência renal / diálise Em doentes com insuficiência renal a eliminação do tramadol encontra-se prolongada. Nestes doentes o prolongamento do intervalo ent"
   ],
-  "n": 1
+  "n": 2
  },
  "trandolapril": {
-  "data": "26-12-2026",
+  "data": "28-12-2026",
   "erros": [
    "resposta sem todos os campos"
   ],
-  "n": 1
+  "n": 2
  },
  "tretinoina": {
   "data": "28-12-2026",
@@ -308,9 +363,8 @@
  "xilometazolina": {
   "data": "28-12-2026",
   "erros": [
-   "pos: texto por traduzir («solución»)",
-   "ped: texto por traduzir («solución»)"
+   "ea: texto por traduzir («Poco frecuentes»)"
   ],
-  "n": 1
+  "n": 2
  }
 }
