@@ -155,6 +155,12 @@ print(json.dumps({"out": out, "pedidos": pedidos}))`, respostas);
     expect(r.out[2].excecao).toBe("Esgotado");
     expect(r.pedidos).toEqual(["gemini", "lite", "gemma", "openrouter", "openrouter"]);
   });
+  it("D44: a lista de uso corrente só tem ids de fichas existentes, sem repetidos", () => {
+    expect(py(`import glob
+ids = json.load(open("docs/cobertura/uso-corrente.json"))["ids"]
+fichas = {f["id"] for p in glob.glob("edicao/g*.json") for f in json.load(open(p))}
+print(json.dumps([len(ids) - len(set(ids)), sorted(set(ids) - fichas)]))`)).toEqual([0, []]);
+  });
   it("adia a ficha se só restarem modelos onde ela não cabe", () => {
     const r = simular({ n: 1, s, cadeia: ["gemini", "groq"], max: { groq: 10 }, r: [DIA] });
     expect(r.out[0].excecao).toBe("NaoCabe");

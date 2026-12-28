@@ -34,6 +34,7 @@ from verificar_posologia import AMBIGUO, ler_secoes, tem_fonte, verificar
 
 RAIZ = Path(__file__).resolve().parent.parent
 TENTATIVAS = RAIZ / "docs" / "cobertura" / "posologia-tentativas.json"
+USO_CORRENTE = RAIZ / "docs/cobertura/uso-corrente.json"
 MAX_TENTATIVAS = 3
 CAMPOS = {
     "ind": ("4.1", "Indicações autorizadas, uma frase por indicação."),
@@ -151,6 +152,7 @@ def main() -> None:
     a = ap.parse_args()
     secoes = ler_secoes(RAIZ)
     tent = json.loads(TENTATIVAS.read_text(encoding="utf-8")) if TENTATIVAS.exists() else {}
+    correntes = set(json.loads(USO_CORRENTE.read_text(encoding="utf-8"))["ids"])
     hoje = date.today().strftime("%d-%m-%Y")
 
     textos, fila, sem_fonte, paradas = {}, [], [], []
@@ -165,11 +167,12 @@ def main() -> None:
             elif tent.get(f["id"], {}).get("n", 0) >= MAX_TENTATIVAS:
                 paradas.append(f["id"])
             else:
-                fila.append((tent.get(f["id"], {}).get("n", 0), s.get("origem") != "infomed", f["grupo"], p, f, s))
-    # Menos tentativas primeiro (uma ficha difícil não prende a fila); depois as que têm RCM português.
-    fila.sort(key=lambda x: x[:3])
+                fila.append((f["id"] not in correntes, tent.get(f["id"], {}).get("n", 0), s.get("origem") != "infomed", f["grupo"], p, f, s))
+    # Uso corrente primeiro (pedido do RG, 28-12-2026); depois menos tentativas (uma ficha difícil não prende a fila); depois as que têm RCM português.
+    fila.sort(key=lambda x: x[:4])
     print(json.dumps({"na_fila": len(fila), "sem_fonte": len(sem_fonte), "para_revisao_humana": len(paradas)}), flush=True)
     if a.fila:
+        print("uso corrente por fazer: " + ", ".join(f["id"] for corrente, *_, f, _ in fila if not corrente))
         return
     fila_modelos = cadeia()
     if not fila_modelos:
@@ -178,7 +181,7 @@ def main() -> None:
     modelos = Modelos(fila_modelos)
     inicio = time.monotonic()
     feitos, falhas, avisos, usados, adiadas = [], [], {}, {}, []
-    for _, _, _, p, f, s in fila:
+    for *_, p, f, s in fila:
         if len(feitos) >= a.limite:
             break
         if a.tempo_max and time.monotonic() - inicio > a.tempo_max:
