@@ -13,6 +13,29 @@
   ],
   "n": 1
  },
+ "carteolol": {
+  "data": "28-12-2026",
+  "erros": [
+   "intx: texto por traduzir («Trastornos»)",
+   "gr: texto por traduzir («embarazo»)"
+  ],
+  "n": 1
+ },
+ "clindamicina-peroxido-de-benzoilo": {
+  "data": "28-12-2026",
+  "erros": [
+   "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
+ "cloreto-de-calcio": {
+  "data": "28-12-2026",
+  "erros": [
+   "intx: texto por traduzir («excreción»)",
+   "ea: texto por traduzir («hipohidratación»)"
+  ],
+  "n": 1
+ },
  "dapoxetina": {
   "data": "27-12-2026",
   "erros": [
@@ -27,6 +50,13 @@
    "ea: texto por traduzir («frecuentes»)",
    "gr: texto por traduzir («mujeres»)",
    "al: texto por traduzir («mujeres»)"
+  ],
+  "n": 1
+ },
+ "dexametasona-neomicina-polimixina-b-g14": {
+  "data": "28-12-2026",
+  "erros": [
+   "ea: texto por traduzir («indéterminée»)"
   ],
   "n": 1
  },
@@ -48,6 +78,16 @@
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "flurbiprofeno-g9": {
+  "data": "28-12-2026",
+  "erros": [
+   "ci: texto por traduzir («embarazo»)",
+   "intx: texto por traduzir («ulceración»)",
+   "ea: texto por traduzir («cefalea»)",
+   "gr: texto por traduzir («embarazo»)"
   ],
   "n": 1
  },
@@ -76,6 +116,14 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
+ "lidocaina-prilocaina": {
+  "data": "28-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «dosis única en pacientes con insuficiencia hepática Insuficiencia renal No es necesaria una reducción de la dosis en pacientes con función renal restringida. Forma de administración Uso cutáneo La membrana protectora del tubo se perfora p",
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «pacientes de edad avanzada . Insuficiencia hepática No es necesaria una reducción de una dosis única en pacientes con insuficiencia hepática Insuficiencia renal No es necesaria una reducción de la dosis en pacientes con función renal rest"
   ],
   "n": 1
  },
@@ -190,6 +238,13 @@
   ],
   "n": 1
  },
+ "terbinafina-g13": {
+  "data": "28-12-2026",
+  "erros": [
+   "ea: texto por traduzir («pigmentación»)"
+  ],
+  "n": 1
+ },
  "tolterrodina": {
   "data": "27-12-2026",
   "erros": [
@@ -211,6 +266,13 @@
   "data": "26-12-2026",
   "erros": [
    "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
+ "tretinoina": {
+  "data": "28-12-2026",
+  "erros": [
+   "gr: texto por traduzir («embarazo»)"
   ],
   "n": 1
  },
@@ -240,6 +302,14 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Enfermedad»)"
+  ],
+  "n": 1
+ },
+ "xilometazolina": {
+  "data": "28-12-2026",
+  "erros": [
+   "pos: texto por traduzir («solución»)",
+   "ped: texto por traduzir («solución»)"
   ],
   "n": 1
  }

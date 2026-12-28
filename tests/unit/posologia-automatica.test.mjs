@@ -92,6 +92,9 @@ describe("verificar_posologia", () => {
     expect(py(`from verificar_posologia import normalizar
 print(json.dumps(normalizar(D["t"])))`, { t: "infarto; 1 remendo do envase prévio, 850 mg de hidrocloruro de metformina; anticoncecional" }))
       .toBe("enfarte; 1 adesivo da embalagem anterior, 850 mg de cloridrato de metformina; contracetivo");
+    expect(py(`from verificar_posologia import normalizar
+print(json.dumps(normalizar(D["t"])))`, { t: "Lactantes (3-23 meses) e lactantes (3-23 meses); efeitos no lactante; mães lactantes; ratos lactantes" }))
+      .toBe("Lactantes (3-23 meses) e lactentes (3-23 meses); efeitos no lactente; mães lactantes; ratos lactantes");
   });
   it("o gate dos PRs (D41) só apanha resumos automáticos por validar que mudaram", () => {
     const ids = py(`import tempfile, subprocess
