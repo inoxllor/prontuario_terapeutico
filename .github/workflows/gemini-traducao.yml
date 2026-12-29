@@ -62,16 +62,20 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm ci
-      - name: Trazer as fichas que esperam merge
+      - name: Trazer as fichas que esperam merge e libertar as novas (D56)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LIMITE: ${{ github.event_name == 'push' && '0' || github.event.inputs.limite || '160' }}
         run: |
           # Só se o PR estiver aberto: um PR fechado sem merge é uma recusa.
           PR=$(gh pr list --head "$RAMO" --base main --state open --json number --jq '.[0].number // empty')
           echo "PR=$PR" >> "$GITHUB_ENV"
           if [ -n "$PR" ]; then
             git fetch --depth=1 origin "+refs/heads/$RAMO:refs/remotes/origin/$RAMO"
+            python3 scripts/fichas_em_espera.py --libertar "$LIMITE" --ramo "origin/$RAMO"
             python3 scripts/juntar_pendentes.py --ramo "origin/$RAMO"
+          else
+            python3 scripts/fichas_em_espera.py --libertar "$LIMITE"
           fi
       - name: Resumir com o Gemini ou com as reservas
         env:
@@ -88,6 +92,10 @@ jobs:
           ARGS="--limite $LIMITE --tempo-max 4200 --relatorio /tmp/traducao.json"
           if [ -n "$GRUPO" ]; then ARGS="$ARGS --grupo $GRUPO"; fi
           python3 -u scripts/traduzir_rascunhos_gemini.py $ARGS
+      - name: Devolver à lista de espera as fichas novas sem texto (D56)
+        run: |
+          python3 scripts/fichas_em_espera.py --devolver
+          node scripts/atualizar-total-fichas.mjs
       - name: Validar
         run: |
           VERSOES_AUTOR="bot gemini-traducao" node scripts/versoes.mjs --atualizar
@@ -103,7 +111,7 @@ jobs:
           git config user.name "gemini-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
-          git add edicao versoes.json docs/cobertura
+          git add edicao atc.json versoes.json docs/cobertura tests/total-fichas.mjs
           git commit -m "data(rascunhos): posologias resumidas pelo Gemini e conferidas com a fonte"
           # O ramo é refeito a partir da main em cada execução; as fichas pendentes já foram trazidas acima.
           # O lease recusa o push se alguém tiver alterado o ramo entretanto.

@@ -5,32 +5,32 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 ## Medicamentos comercializados em Portugal
 
 - Substâncias e associações com medicamento comercializado (Infomed, 2026-12-21): **1662**.
-- Com ficha: **933 (56,1 %)**; com indicações e posologia preenchidas: 911 (54,8 %).
-- Sem ficha: **729** (557 substâncias e 172 associações), listadas no fim.
+- Com ficha: **954 (57,4 %)**; com indicações e posologia preenchidas: 944 (56,8 %).
+- Sem ficha: **708** (550 substâncias e 158 associações), listadas no fim.
 
 Esta é a medida principal (D52). A correspondência é por nome e conservadora: uma ficha com um nome muito diferente do Infomed pode aparecer como em falta (corrige-se em `docs/cobertura/nomes-infomed.json`). Inclui meios de diagnóstico, gases medicinais e soluções.
 
 | Grupo do Infomed | Substâncias | Com ficha | % | Com indicações e posologia | Sem ficha |
 |---|---|---|---|---|---|
-| 1. Medicamentos anti-infeciosos | 144 | 88 | 61,1 % | 85 | 56 |
-| 2. Sistema nervoso central | 260 | 187 | 71,9 % | 181 | 73 |
-| 3. Aparelho cardiovascular | 185 | 121 | 65,4 % | 118 | 64 |
-| 4. Sangue | 91 | 48 | 52,7 % | 48 | 43 |
-| 5. Aparelho respiratório | 67 | 36 | 53,7 % | 35 | 31 |
-| 6. Aparelho digestivo | 90 | 76 | 84,4 % | 76 | 14 |
-| 7. Aparelho geniturinário | 43 | 36 | 83,7 % | 35 | 7 |
-| 8. Hormonas e medicamentos usados no tratamento das doenças endócrinas | 109 | 79 | 72,5 % | 77 | 30 |
-| 9. Aparelho locomotor | 61 | 48 | 78,7 % | 48 | 13 |
+| 1. Medicamentos anti-infeciosos | 144 | 88 | 61,1 % | 87 | 56 |
+| 2. Sistema nervoso central | 260 | 189 | 72,7 % | 186 | 71 |
+| 3. Aparelho cardiovascular | 185 | 122 | 65,9 % | 120 | 63 |
+| 4. Sangue | 91 | 49 | 53,8 % | 49 | 42 |
+| 5. Aparelho respiratório | 67 | 37 | 55,2 % | 37 | 30 |
+| 6. Aparelho digestivo | 90 | 78 | 86,7 % | 78 | 12 |
+| 7. Aparelho geniturinário | 43 | 36 | 83,7 % | 36 | 7 |
+| 8. Hormonas e medicamentos usados no tratamento das doenças endócrinas | 109 | 80 | 73,4 % | 80 | 29 |
+| 9. Aparelho locomotor | 61 | 49 | 80,3 % | 49 | 12 |
 | 10. Medicação antialérgica | 17 | 16 | 94,1 % | 16 | 1 |
-| 11. Nutrição e metabolismo | 61 | 20 | 32,8 % | 20 | 41 |
-| 12. Corretivos da volémia e das alterações electrolíticas | 19 | 10 | 52,6 % | 10 | 9 |
-| 13. Medicamentos usados em afeções cutâneas | 72 | 60 | 83,3 % | 59 | 12 |
-| 14. Medicamentos usados em afeções otorrinolaringológicas | 16 | 9 | 56,3 % | 9 | 7 |
+| 11. Nutrição e metabolismo | 61 | 21 | 34,4 % | 21 | 40 |
+| 12. Corretivos da volémia e das alterações electrolíticas | 19 | 12 | 63,2 % | 12 | 7 |
+| 13. Medicamentos usados em afeções cutâneas | 72 | 62 | 86,1 % | 62 | 10 |
+| 14. Medicamentos usados em afeções otorrinolaringológicas | 16 | 10 | 62,5 % | 10 | 6 |
 | 15. Medicamentos usados em afeções oculares | 50 | 33 | 66,0 % | 32 | 17 |
-| 16. Medicamentos antineoplásicos e imunomoduladores | 263 | 33 | 12,5 % | 29 | 230 |
-| 17. Medicamentos usados no tratamento de intoxicações | 18 | 8 | 44,4 % | 8 | 10 |
-| 18. Vacinas e imunoglobulinas | 38 | 20 | 52,6 % | 20 | 18 |
-| 19. Meios de diagnóstico | 44 | 2 | 4,5 % | 2 | 42 |
+| 16. Medicamentos antineoplásicos e imunomoduladores | 263 | 33 | 12,5 % | 30 | 230 |
+| 17. Medicamentos usados no tratamento de intoxicações | 18 | 10 | 55,6 % | 10 | 8 |
+| 18. Vacinas e imunoglobulinas | 38 | 23 | 60,5 % | 23 | 15 |
+| 19. Meios de diagnóstico | 44 | 3 | 6,8 % | 3 | 41 |
 | 20. Outros produtos | 14 | 3 | 21,4 % | 3 | 11 |
 
 ## Lista do Prontuário Terapêutico (Despacho 4742/2014)
@@ -48,7 +48,7 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 | Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 124 | 15 | 105 | 96,3 % | 63 | 3 | 36 | 3 | 0 | 3 | 1 | 1 |
-| 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 106 | 4 | 0 | 1 | 0 | 0 |
+| 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 107 | 3 | 0 | 1 | 0 | 0 |
 | 3 | 141 | 9 | 132 | 100,0 % | 58 | 0 | 74 | 0 | 0 | 0 | 0 | 0 |
 | 4 | 62 | 6 | 56 | 100,0 % | 23 | 0 | 30 | 2 | 1 | 0 | 0 | 0 |
 | 5 | 51 | 7 | 43 | 97,7 % | 22 | 0 | 20 | 0 | 1 | 1 | 0 | 0 |
@@ -59,10 +59,10 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 | 10 | 25 | 1 | 23 | 95,8 % | 10 | 0 | 13 | 0 | 0 | 1 | 0 | 0 |
 | 11 | 40 | 10 | 29 | 96,7 % | 3 | 0 | 25 | 1 | 0 | 1 | 0 | 0 |
 | 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 5 | 0 | 0 | 1 | 0 | 0 |
-| 13 | 125 | 26 | 97 | 98,0 % | 18 | 0 | 77 | 2 | 0 | 2 | 0 | 0 |
+| 13 | 125 | 26 | 97 | 98,0 % | 18 | 0 | 79 | 0 | 0 | 2 | 0 | 0 |
 | 14 | 24 | 1 | 20 | 87,0 % | 4 | 0 | 16 | 0 | 0 | 3 | 0 | 0 |
 | 15 | 79 | 9 | 67 | 95,7 % | 14 | 0 | 51 | 2 | 0 | 3 | 0 | 0 |
-| 16 | 52 | 4 | 46 | 95,8 % | 12 | 0 | 30 | 4 | 0 | 2 | 0 | 0 |
+| 16 | 52 | 4 | 46 | 95,8 % | 12 | 0 | 31 | 3 | 0 | 2 | 0 | 0 |
 | 18 | 21 | 1 | 20 | 100,0 % | 8 | 0 | 10 | 2 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -75,8 +75,8 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 | Marcas por confirmar | 175 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
 | Apresentações por confirmar | 164 | sincronização semanal com o Infomed |
 | Marcas/apresentações do Infomed por rever | 518 | RG (relatório `docs/infomed/sincronizacao.md`) |
-| Texto clínico em falta | 41 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
-| Tradução automática por rever | 690 | RG |
+| Texto clínico em falta | 37 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
+| Tradução automática por rever | 694 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 2 | Claude/RG |
 | Sem validação clínica | 719 | RG |
@@ -325,7 +325,7 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 
 </details>
 
-## Comercializados em Portugal sem ficha (729)
+## Comercializados em Portugal sem ficha (708)
 
 Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
@@ -390,7 +390,7 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>2. Sistema nervoso central — 73</summary>
+<details><summary>2. Sistema nervoso central — 71</summary>
 
 - 2.1 Desflurano (1)
 - 2.1 Sevoflurano (3)
@@ -424,13 +424,11 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 2.9.2 Tetrabenazina (2)
 - 2.9.3 Desvenlafaxina (1)
 - 2.9.3 Escetamina (1)
-- 2.10 Ácido acetilsalicílico + Ácido ascórbico (1)
 - 2.10 Ácido acetilsalicílico + Paracetamol + Cafeína (1)
 - 2.10 Ácido acetilsalicílico + Pseudoefedrina (1)
 - 2.10 Delta-9-tetrahidrocanabinol (THC PFV) + Canabidiol (CBD PFV), Prep de Fármacos Vegetais, ext Cannabis sativa (4)
 - 2.10 Delta-9-tetrahidrocanabinol (THC) + Canabidiol (CBD), flor de Cannabis sativa (3)
 - 2.10 Ibuprofeno + Paracetamol (5)
-- 2.10 Paracetamol + Bromofeniramina + Cafeína + Ácido ascórbico (1)
 - 2.10 Paracetamol + Fenilefrina + Guaifenesina (3)
 - 2.10 Paracetamol + Feniramina + Ácido ascórbico (1)
 - 2.11 Atogepant (1)
@@ -468,7 +466,7 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>3. Aparelho cardiovascular — 64</summary>
+<details><summary>3. Aparelho cardiovascular — 63</summary>
 
 - 3.1.2 Levossimendano (3)
 - 3.1.2 Milrinona (1)
@@ -518,7 +516,6 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 3.5 Papaverina (1)
 - 3.5 Regadenosona (1)
 - 3.5.1 Vericiguat (1)
-- 3.6 Hesperidina + Ruscus aculeatus + Ácido ascórbico (2)
 - 3.6 Lauromacrogol 400 (1)
 - 3.6 Protoaescigenina (1)
 - 3.7 Ácido acetilsalicílico + Atorvastatina + Ramipril (1)
@@ -537,7 +534,7 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>4. Sangue — 43</summary>
+<details><summary>4. Sangue — 42</summary>
 
 - 4 Hemina (1)
 - 4.1.1 Derisomaltose férrica (1)
@@ -569,7 +566,6 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 4.4.2 Factor IX da coagulação humana (2)
 - 4.4.2 Factor VIII da coagulação humana + Factor de Von Willebrand humano (3)
 - 4.4.2 Factor XIII da coagulação humana (1)
-- 4.4.2 Factores de coagulação do sangue (4)
 - 4.4.2 Fibrinogénio humano (1)
 - 4.4.2 Lonoctocog alfa (1)
 - 4.4.2 Marstacimab (1)
@@ -585,7 +581,7 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>5. Aparelho respiratório — 31</summary>
+<details><summary>5. Aparelho respiratório — 30</summary>
 
 - 5 Deutivacaftor + Tezacaftor + Vanzacaftor (1)
 - 5 Ivacaftor (1)
@@ -616,23 +612,20 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 5.2.2 Erdosteína (1)
 - 5.2.3 Desloratadina + Pseudoefedrina (1)
 - 5.2.3 Ibuprofeno + Pseudoefedrina (2)
-- 5.2.3 Óleo essencial de eucalipto + Cânfora + Mentol + Óleo essencial de terebintina (1)
 - 5.3 Poractante alfa (1)
 
 </details>
 
-<details><summary>6. Aparelho digestivo — 14</summary>
+<details><summary>6. Aparelho digestivo — 12</summary>
 
 - 6.1.1 Ácido salicílico + Ruibarbo (1)
 - 6.1.1 Álcool diclorobenzílico + Benzidamina (1)
 - 6.1.1 Benzidamina + Cloreto de cetilpiridínio (6)
 - 6.2.1 Hidróxido de alumínio + Hidróxido de magnésio + Simeticone (1)
-- 6.3.2.1.4 Fosfato dissódico + Fosfato monossódico (3)
 - 6.3.2.1.4 Macrogol + Bicarbonato de sódio + Cloreto de potássio + Cloreto de sódio (4)
 - 6.3.2.1.4 Sulfato de magnésio + Sulfato de potássio + Sulfato de sódio (1)
 - 6.3.2.2.3 Floroglucinol + Simeticone (1)
 - 6.3.3 Linaclotida (1)
-- 6.4 Clorodiazepóxido + Brometo de clidínio (1)
 - 6.7 Óxido de zinco + Tetracaína (1)
 - 6.8 Cromoglicato de sódio (2)
 - 6.9 Maralixibat (1)
@@ -652,7 +645,7 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>8. Hormonas e medicamentos usados no tratamento das doenças endócrinas — 30</summary>
+<details><summary>8. Hormonas e medicamentos usados no tratamento das doenças endócrinas — 29</summary>
 
 - 8.1 Tirotropina (1)
 - 8.1.1 Mecassermina (1)
@@ -664,7 +657,6 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 8.3 Ésteres de ácidos gordos iodados (1)
 - 8.3 Iodeto de potássio (2)
 - 8.4.1.2 Insulina aspártico (solúvel + protamina) (2)
-- 8.4.1.2 Insulina humana (solúvel + isofânica) (2)
 - 8.4.1.2 Insulina lispro (solúvel + protamina) (4)
 - 8.4.2 Alogliptina (1)
 - 8.4.2 Canagliflozina (1)
@@ -687,12 +679,11 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>9. Aparelho locomotor — 13</summary>
+<details><summary>9. Aparelho locomotor — 12</summary>
 
 - 9.1.3 Ibuprofeno + Fenilefrina (1)
 - 9.1.3 Naproxeno + Esomeprazol (2)
 - 9.1.9 Parecoxib (2)
-- 9.1.10 Salicilato de metilo + Levomentol (1)
 - 9.6 Cinacalcet (2)
 - 9.6.2 Ácido clodrónico (1)
 - 9.6.2 Ácido ibandrónico + Colecalciferol (1)
@@ -711,7 +702,7 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>11. Nutrição e metabolismo — 41</summary>
+<details><summary>11. Nutrição e metabolismo — 40</summary>
 
 - 11.2.1.1 Alanina-Glutamina (1)
 - 11.2.1.1 Aminoácidos + Electrólitos (2)
@@ -722,7 +713,6 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 11.2.2.3 Multivitaminas + Ácido fólico (3)
 - 11.3.1 Tocofersolano (1)
 - 11.3.1.2 Benfotiamina (1)
-- 11.3.1.3 Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol (1)
 - 11.3.2 Selenito de sódio (1)
 - 11.3.3 Ácido fólico + Cianocobalamina + Iodo (1)
 - 11.4.1 Ácido carglúmico (3)
@@ -757,11 +747,9 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>12. Corretivos da volémia e das alterações electrolíticas — 9</summary>
+<details><summary>12. Corretivos da volémia e das alterações electrolíticas — 7</summary>
 
 - 12.1.2 Citrato de sódio (2)
-- 12.2.2 Fosfato monopotássico (1)
-- 12.2.8 Cloreto de cálcio + Cloreto de potássio + Cloreto de sódio + Lactato de sódio (3)
 - 12.2.8 Cloreto de potássio + Cloreto de sódio (2)
 - 12.3.1 Icodextrina (1)
 - 12.5 Citrato de sódio + Cloreto de sódio (1)
@@ -771,10 +759,9 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>13. Medicamentos usados em afeções cutâneas — 12</summary>
+<details><summary>13. Medicamentos usados em afeções cutâneas — 10</summary>
 
 - 13.1.1 Álcool isopropílico + Álcool propílico + Etilsulfato de mecetrónio (1)
-- 13.1.1 Álcool isopropílico + Etanol (1)
 - 13.1.1 Cloro-hexidina + Álcool isopropílico (2)
 - 13.1.1 Octenidina + Fenoxietanol (1)
 - 13.1.4 Aciclovir + Hidrocortisona (1)
@@ -783,18 +770,16 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 - 13.4.2.1 Clindamicina + Tretinoína (1)
 - 13.4.2.1 Trifaroteno (1)
 - 13.7 Trolamina (1)
-- 13.8.3 Ácido salicílico + Ácido láctico (1)
 - 13.8.5 Efluornitina (1)
 
 </details>
 
-<details><summary>14. Medicamentos usados em afeções otorrinolaringológicas — 7</summary>
+<details><summary>14. Medicamentos usados em afeções otorrinolaringológicas — 6</summary>
 
 - 14.1.1 Xilometazolina + Brometo de ipratrópio (1)
 - 14.1.1 Xilometazolina + Dexpantenol (3)
 - 14.1.2 Azelastina + Fluticasona (5)
 - 14.2 Acetonido de fluocinolona + Ciprofloxacina (1)
-- 14.2 Clorobutanol + Para-diclorobenzeno + Benzocaína (1)
 - 14.2 Dexametasona + Ciprofloxacina (1)
 - 14.2 Dexametasona + Ofloxacina (2)
 
@@ -1057,47 +1042,41 @@ Por subgrupo do Infomed; entre parênteses, o número de medicamentos.
 
 </details>
 
-<details><summary>17. Medicamentos usados no tratamento de intoxicações — 10</summary>
+<details><summary>17. Medicamentos usados no tratamento de intoxicações — 8</summary>
 
 - 17 Andexanet alfa (1)
-- 17 Cloreto de metiltionina (1)
 - 17 Deferasirox (6)
 - 17 Deferriprona (1)
 - 17 Dexrazoxano (1)
 - 17 Glucarpidase (1)
-- 17 Glucoronamida + Ácido ascórbico + Cafeína (1)
 - 17 Levofolinato dissódico (1)
 - 17 Rasburicase (1)
 - 17 Silibinina (1)
 
 </details>
 
-<details><summary>18. Vacinas e imunoglobulinas — 18</summary>
+<details><summary>18. Vacinas e imunoglobulinas — 15</summary>
 
 - 18.1 Vacina contra a COVID-19 (recombinante, adjuvada) (1)
-- 18.1 Vacina contra a difteria, o tétano e a tosse convulsa (2)
 - 18.1 Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite (2)
 - 18.1 Vacina contra a difteria, o tétano, a tosse convulsa, a poliomielite e o haemophilus tipo b (2)
 - 18.1 Vacina contra a difteria,o tétano,a tosse convulsa,a hepatite B,a poliomielite e o haemophilus tipo b (3)
 - 18.1 Vacina contra a hepatite A e a hepatite B (1)
 - 18.1 Vacina contra a poliomielite (1)
 - 18.1 Vacina contra a tuberculose (BCG) (1)
-- 18.1 Vacina contra o meningococo (6)
 - 18.1 Vacina contra o sarampo, a papeira e a rubéola (2)
 - 18.1 Vacina contra o vírus Chikungunya (vivo, atenuado) (2)
 - 18.1 Vacina pneumocócica polissacárida conjugada (21-valente) (1)
 - 18.1 Vacina viva contra a dengue (1)
 - 18.1 Vacina viva contra a varicela (2)
-- 18.3 Imunoglobulina humana contra a hepatite B (5)
 - 18.3 Imunoglobulina humana contra o citomegalovírus (1)
 - 18.3 Imunoglobulina humana normal (9)
 - 18.3 Nirsevimab (1)
 
 </details>
 
-<details><summary>19. Meios de diagnóstico — 42</summary>
+<details><summary>19. Meios de diagnóstico — 41</summary>
 
-- 19.1.1 Io-hexol (4)
 - 19.1.1 Iobitridol (1)
 - 19.1.1 Iodixanol (2)
 - 19.1.1 Iomeprol (3)

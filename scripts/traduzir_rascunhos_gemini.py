@@ -29,6 +29,7 @@ import time
 from datetime import date
 from pathlib import Path
 
+from fichas_em_espera import ler as em_espera
 from modelos_ia import Esgotado, Modelos, NaoCabe, cadeia
 from verificar_posologia import AMBIGUO, ler_secoes, normalizar, tem_fonte, verificar
 
@@ -159,6 +160,8 @@ def main() -> None:
     a = ap.parse_args()
     secoes = ler_secoes(RAIZ)
     tent = json.loads(TENTATIVAS.read_text(encoding="utf-8")) if TENTATIVAS.exists() else {}
+    # Fichas novas (D56): depois das que já estavam no site, pela ordem da lista de espera.
+    ordem = {e["ficha"]["id"]: n for n, e in enumerate(em_espera(), 1)}
     correntes = set(json.loads(USO_CORRENTE.read_text(encoding="utf-8"))["ids"])
     hoje = date.today().strftime("%d-%m-%Y")
 
@@ -174,9 +177,9 @@ def main() -> None:
             elif tent.get(f["id"], {}).get("n", 0) >= MAX_TENTATIVAS:
                 paradas.append(f["id"])
             else:
-                fila.append((f["id"] not in correntes, tent.get(f["id"], {}).get("n", 0), s.get("origem") != "infomed", f["grupo"], p, f, s))
-    # Uso corrente primeiro (pedido do RG, 28-12-2026); depois menos tentativas (uma ficha difícil não prende a fila); depois as que têm RCM português.
-    fila.sort(key=lambda x: x[:4])
+                fila.append((f["id"] not in correntes, f["id"] in ordem, tent.get(f["id"], {}).get("n", 0), ordem.get(f["id"], 0), s.get("origem") != "infomed", f["grupo"], p, f, s))
+    # Uso corrente primeiro (pedido do RG, 28-12-2026); as fichas novas no fim; depois menos tentativas (uma ficha difícil não prende a fila); depois as que têm RCM português.
+    fila.sort(key=lambda x: x[:6])
     print(json.dumps({"na_fila": len(fila), "sem_fonte": len(sem_fonte), "para_revisao_humana": len(paradas)}), flush=True)
     if a.fila:
         print("uso corrente por fazer: " + ", ".join(f["id"] for corrente, *_, f, _ in fila if not corrente))
