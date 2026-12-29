@@ -1458,5 +1458,28 @@
   "notas": "Medicamento não comercializado em Portugal; comercializado em Espanha (CIMA/AEMPS, 24-12-2026). A ficha segue a ficha técnica espanhola.",
   "vias": "SC",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62477/FT_62477.html"
+},
+{
+  "id": "vedolizumab",
+  "dci": "Vedolizumab",
+  "grupo": 16,
+  "cod": "16.3",
+  "marcas": "Entyvio [Infomed, 21-12-2026; não validado]",
+  "apres": "Pó para concentrado para solução para perfusão 300 mg; Solução injetável em caneta pré-cheia 108 mg/0.68 ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6 (amamentação).",
+  "tags": "rascunho-ema",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/entyvio-epar-product-information_pt.pdf",
+  "fonte": "RCM Entyvio (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
 }
 ]

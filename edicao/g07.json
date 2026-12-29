@@ -1331,5 +1331,28 @@
   "vias": "vaginal",
   "fonte": "RCM checo de Macmiror Complex cápsulas vaginais (SÚKL, código SÚKL 0092490, SPC140442.pdf), de 10-04-2019, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir do RCM checo; não revisto por humano.",
   "notas": "Medicamento não comercializado em Portugal; comercializado na Chéquia (SÚKL, 24-12-2026). A ficha segue o RCM checo."
+},
+{
+  "id": "mifepristona",
+  "dci": "Mifepristona",
+  "grupo": 7,
+  "cod": "7.2",
+  "marcas": "Mifegyne [Infomed, 21-12-2026; não validado]",
+  "apres": "Comprimido 200 mg [Infomed, 21-12-2026; não validado]",
+  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.1.",
+  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.8.",
+  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.3.",
+  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.4.",
+  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.5.",
+  "int": [],
+  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2.",
+  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência renal).",
+  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (insuficiência hepática).",
+  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.2 (população pediátrica).",
+  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6.",
+  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM português (Infomed), secção 4.6 (amamentação).",
+  "tags": "rascunho-infomed",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=45813&tipo_doc=rcm",
+  "fonte": "RCM português de Mifegyne 200 mg comprimido (Infomed, MED ID 45813), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
 }
 ]
