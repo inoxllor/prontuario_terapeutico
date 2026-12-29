@@ -1204,11 +1204,11 @@
   "cod": "16.2.1.3",
   "marcas": "Decapeptyl, Decapeptyl 0,1 mg, Decapeptyl LP, Decapeptyl LP 11,25 mg [Infomed, 21-12-2026; não validado]",
   "apres": "Pó e solvente para solução injetável 0.1 mg/ml; Pó e veículo para suspensão injetável 3.75 mg/2 ml, 11.25 mg/2 ml, 22.5 mg/2 ml [Infomed, 21-12-2026; não validado]",
-  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
-  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
-  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
-  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
-  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "ind": "Tratamento do cancro da próstata localmente avançado hormono-dependente ou metastásico. Redução pré-operatória do tamanho do mioma para reduzir os sintomas de hemorragia e dor em mulheres com miomas uterinos sintomáticos. Endometriose sintomática confirmada por laparoscopia, quando pela sua extensão está indicada a supressão da hormonogénese ovárica, uma vez que o tratamento cirúrgico não está indicado como primeira medida. Tratamento da puberdade precoce central confirmada (raparigas com menos de 9 anos e rapazes com menos de 10 anos).",
+  "ea": "Muito frequentes: afrontamentos, impotência e diminuição da líbido (em homens), hemorragia/manchado, suores, secura vaginal, dispareunia, dor de cabeça, alterações de humor (em mulheres), astenia, dor óssea, disúria, disfunção erétil, cansaço, reação e irritabilidade no local de injeção.\nFrequentes: nasofaringite, diminuição do apetite, aumento do apetite, gota, diabetes mellitus, distúrbios do sono, insónia, tonturas, parestesia, alteração da visão, visão turva, acúfenos, vertigem, embolia, hipertensão, hipotensão, agravamento da asma, dispneia, ortopneia, epistaxis, náuseas, dor abdominal alta, secura de boca, dor abdominal, obstipação, diarreia, vómitos, distensão abdominal, flatulência, gastralgia, hiperhidrose, hipotricose, alopecia, acne, prurido, exantema, angioedema, urticária, púrpura, mialgia, artralgia, dor de costas, dor musculosquelética, dor nas extremidades, espasmos musculares, fraqueza muscular, ginecomastia, atrofia testicular, dor mamária, dor testicular, ausência de ejaculação, astenia, eritema e inflamação no local de injeção, edema, dor, calafrios, dor torácica, doença semelhante à gripe, pirexia, mal-estar geral, elevações de enzimas hepáticas e LDH, ganho ou perda de peso.\nGraves: reação anafilática, apoplexia hipofisária, compressão da medula espinal, obstrução uretral, hipertensão intracraniana idiopática (pseudotumor cerebri), prolongamento QT.",
+  "ci": "Hipersensibilidade conhecida à triptorelina, poli-(d,l láctido coglicólido), dextrano, ou a qualquer um dos excipientes. Hipersensibilidade à hormona libertadora de gonadotropinas (GnRH) ou a qualquer outro análogo de GnRH. Gravidez. Período de amamentação.",
+  "prec": "Risco de diminuição da densidade mineral óssea e fraturas. Possibilidade de apoplexias hipofisárias por adenoma hipofisário não diagnosticado. Risco de depressão e alterações de humor. Pioramento transitório inicial dos sintomas no cancro da próstata (exacerbação tumoral), dor metastásica, compressão da medula espinal ou obstrução urinária. Possível prolongamento do intervalo QT. Alterações metabólicas e risco cardiovascular. Em mulheres, necessidade de excluir gravidez antes de iniciar e uso de anticonceção não hormonal durante o primeiro mês e até ao restabelecimento da menstruação ou até ser estabelecido outro método anticoncetivo. Hipertensão intracraniana idiopática em doentes pediátricos.",
+  "intx": "Medicamentos que afetam a secreção hipofisária de gonadotropinas: vigilar o estado hormonal; usar com precaução. Medicamentos que prolongam o intervalo QT ou indutores de Torsade de pointes (antiarrítmicos classe IA e III, metadona, moxifloxacina, antipsicóticos): avaliar a relação benefício-risco antes de iniciar.",
   "int": [
     [
       "qt",
@@ -1216,16 +1216,16 @@
       2
     ]
   ],
-  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
-  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
-  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
-  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
-  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
-  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima, qt",
+  "pos": "Tratamento do cancro da próstata localmente avançado hormono-dependente ou metastásico: 3,75 mg de triptorelina (1 seringa) SC ou IM a cada 4 semanas, via subcutânea ou intramuscular profunda. Início: a cada 4 semanas. Máx.: 3,75 mg a cada 4 semanas.\nRedução pré-operatória do tamanho do mioma e endometriose sintomática: 3,75 mg de triptorelina (1 seringa) SC ou IM a cada 4 semanas, via subcutânea ou intramuscular profunda. Início: dentro dos primeiros cinco dias do ciclo. Máx.: 3,75 mg a cada 4 semanas.\nTratamento da pubertad precoce central: Peso < 20 kg: 1,875 mg (meia dose) SC ou IM; Peso 20-30 kg: 2,5 mg (2/3 da dose) SC ou IM; Peso > 30 kg: 3,75 mg (dose completa) SC ou IM, via subcutânea ou intramuscular profunda. Início: nos dias 0, 14 e 28, e posteriormente a cada 4 semanas (ou a cada 3 semanas se o efeito for insuficiente). Máx.: 3,75 mg por administração.",
+  "ir": "De acordo com os dados atuais, não é necessária a redução ou extensão dos intervalos de dosagem para os doentes que apresentam a função renal alterada.",
+  "ih": "Sem recomendações específicas na FT.",
+  "ped": "Tratamento da puberdade precoce central confirmada (raparigas com menos de 9 anos e rapazes com menos de 10 anos).",
+  "gr": "Triptorelina 3,75 mg pó e solvente para suspensão injetável não deve ser utilizado durante a gravidez. Antes do tratamento deve realizar-se um exame meticuloso às mulheres em idade fértil para excluir uma possível gravidez.",
+  "al": "Desconhece-se se a triptorelina é excretada no leite materno humano. Devido às possíveis reações adversas da triptorelina no lactente, deve descontinuar-se a amamentação antes e durante a sua administração.",
+  "tags": "rascunho-cima, traducao-automatica, qt",
   "vias": "IM, SC",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64530/FT_64530.html",
-  "fonte": "Ficha técnica GONAPEPTYL DEPOT 3,75 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE (AEMPS/CIMA, Espanha, nreg 64530), de 26-11-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+  "fonte": "Ficha técnica GONAPEPTYL DEPOT 3,75 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE (AEMPS/CIMA, Espanha, nreg 64530), de 26-11-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir da FT espanhola; não revisto por humano."
 },
 {
   "id": "acetato-de-glatiramero",

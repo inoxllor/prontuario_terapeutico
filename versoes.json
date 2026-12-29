@@ -338,16 +338,16 @@
    "hash": "c9f62649781defcd"
   },
   "acido-salicilico-acido": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "bot reconciliacao-integral",
-   "hash": "c3a3745c730d24b0"
+   "versao": 2,
+   "em": "2026-12-29",
+   "autor": "bot gemini-traducao",
+   "hash": "876a3f17ad4aaa48"
   },
   "acido-salicilico-fluorouracilo": {
-   "versao": 4,
-   "em": "2026-12-26",
-   "autor": "Claude",
-   "hash": "f9b71e0c8785bd75"
+   "versao": 5,
+   "em": "2026-12-29",
+   "autor": "bot gemini-traducao",
+   "hash": "ab97bce17e336420"
   },
   "acido-salicilico-mentol-nicotinato-de-benzilo": {
    "versao": 4,
@@ -1424,10 +1424,10 @@
    "hash": "3e4398359117d34c"
   },
   "carbetocina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "c093761e17b18b42"
+   "autor": "bot gemini-traducao",
+   "hash": "8550b0457438603b"
   },
   "carbimazol": {
    "versao": 3,
@@ -1550,10 +1550,10 @@
    "hash": "c098ccd6109e8c59"
   },
   "cefazolina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "e4384f6010bdd9d5"
+   "autor": "bot gemini-traducao",
+   "hash": "c5ca1da954e998aa"
   },
   "cefditoreno": {
    "versao": 3,
@@ -3320,10 +3320,10 @@
    "hash": "c3e58641309df8d8"
   },
   "finerenona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "3c357967c9eb6312"
+   "autor": "bot gemini-traducao",
+   "hash": "86afc530238607f8"
   },
   "fitomenadiona": {
    "versao": 2,
@@ -3452,10 +3452,10 @@
    "hash": "04636fac8754203b"
   },
   "flurbiprofeno-9-1-10": {
-   "versao": 4,
-   "em": "2026-12-26",
-   "autor": "Claude",
-   "hash": "3a96a25b9acc9cc3"
+   "versao": 5,
+   "em": "2026-12-29",
+   "autor": "bot gemini-traducao",
+   "hash": "145562e4574598a3"
   },
   "flurbiprofeno-g15": {
    "versao": 7,
@@ -5066,10 +5066,10 @@
    "hash": "43e3bcc81884a167"
   },
   "mifepristona": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "2c77be55b7eaee0e"
+   "autor": "bot gemini-traducao",
+   "hash": "2d0863494f7b77e0"
   },
   "milnaciprano": {
    "versao": 5,
@@ -5498,10 +5498,10 @@
    "hash": "aa3dbbf260aeb444"
   },
   "omalizumab": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "a5ea5b61b4ab1824"
+   "autor": "bot gemini-traducao",
+   "hash": "30867898363c3293"
   },
   "omega-3": {
    "versao": 1,
@@ -5840,10 +5840,10 @@
    "hash": "f3a2bddfc5c50176"
   },
   "petidina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "a997ae26124d28ed"
+   "autor": "bot gemini-traducao",
+   "hash": "54fffc6022d08af9"
   },
   "phleum-pratense": {
    "versao": 5,
@@ -6266,22 +6266,22 @@
    "hash": "6a5ba0778767cae8"
   },
   "reboxetina": {
-   "versao": 1,
-   "em": "2026-12-17",
-   "autor": "registo inicial do projeto",
-   "hash": "5a6b4fe5c09ba8bf"
+   "versao": 2,
+   "em": "2026-12-29",
+   "autor": "bot gemini-traducao",
+   "hash": "2071960b6f88c1bd"
   },
   "remdesivir": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "436242c6e5222834"
+   "autor": "bot gemini-traducao",
+   "hash": "fdc9cbff9ecf02a2"
   },
   "remifentanilo": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "b7d9a314cb5fc6d0"
+   "autor": "bot gemini-traducao",
+   "hash": "5a8f6f70406d27f5"
   },
   "reteplase": {
    "versao": 4,
@@ -7148,10 +7148,10 @@
    "hash": "69213d642b2fe6c0"
   },
   "triptorrelina": {
-   "versao": 5,
-   "em": "2026-12-26",
-   "autor": "Claude",
-   "hash": "044a1f3aefae2e8f"
+   "versao": 6,
+   "em": "2026-12-29",
+   "autor": "bot gemini-traducao",
+   "hash": "55adca04496619f9"
   },
   "tropicamida": {
    "versao": 1,
@@ -7166,10 +7166,10 @@
    "hash": "efa93a4aae72e977"
   },
   "ulipristal": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "b4aa61b29c6015d9"
+   "autor": "bot gemini-traducao",
+   "hash": "9a3efdf7cb8a9ec0"
   },
   "umeclidinio-vilanterol": {
    "versao": 2,
@@ -7472,10 +7472,10 @@
    "hash": "c00c7214f3ea6f99"
   },
   "vortioxetina": {
-   "versao": 1,
+   "versao": 2,
    "em": "2026-12-29",
-   "autor": "Claude",
-   "hash": "c0aa805acdcfe81e"
+   "autor": "bot gemini-traducao",
+   "hash": "a7b9b41a02ead331"
   },
   "xilometazolina": {
    "versao": 8,

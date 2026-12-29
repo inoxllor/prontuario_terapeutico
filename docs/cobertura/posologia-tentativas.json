@@ -7,26 +7,18 @@
   "n": 3
  },
  "acido-niflumico": {
+  "n": 2,
   "data": "29-12-2026",
   "erros": [
-   "ind: texto por traduzir («trastornos»)",
-   "pos: texto por traduzir («Tratamiento»)"
-  ],
-  "n": 1
- },
- "acido-salicilico-acido": {
-  "data": "29-12-2026",
-  "erros": [
-   "ea: texto por traduzir («descamación»)"
-  ],
-  "n": 1
+   "resposta sem todos os campos"
+  ]
  },
  "apraclonidina": {
+  "n": 2,
   "data": "29-12-2026",
   "erros": [
-   "ea: texto por traduzir («blanqueamiento»)"
-  ],
-  "n": 1
+   "pos: números que não estão na fonte: 0.5"
+  ]
  },
  "benazepril-hidroclorotiazida": {
   "data": "28-12-2026",
@@ -118,12 +110,22 @@
   ],
   "n": 3
  },
- "everolimus": {
+ "estramustina": {
+  "n": 1,
   "data": "29-12-2026",
   "erros": [
-   "intx: texto por traduzir («del»)"
-  ],
-  "n": 1
+   "ih: não diz que é contraindicado, mas a 4.3 contraindica: «o a alguno de los excipientes incluidos en la sección 6.1. Enfermedad hepática grave. Enfermedad cardiovascular grave: isquémica, tromboembólica o complicaciones relacionadas con la retención de líquidos.»"
+  ]
+ },
+ "everolimus": {
+  "n": 2,
+  "data": "29-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «necesario ajustar la dosis . Insuficiencia renal No es necesario ajustar la dosis . Insuficiencia hepática Insuficiencia hepática leve (Child ‑ Pugh A) – la dosis recomendada es de 7,5 mg diarios. Insuficiencia hepática moderada (Child ‑ ",
+   "ind: texto por traduzir («Tratamiento»)",
+   "prec: texto por traduzir («radiación»)",
+   "ea: texto por traduzir («cefalea»)"
+  ]
  },
  "exemestano": {
   "data": "28-12-2026",
@@ -198,6 +200,13 @@
    "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «pacientes de edad avanzada . Insuficiencia hepática No es necesaria una reducción de una dosis única en pacientes con insuficiencia hepática Insuficiencia renal No es necesaria una reducción de la dosis en pacientes con función renal rest"
   ],
   "n": 1
+ },
+ "lisdexanfetamina": {
+  "n": 1,
+  "data": "29-12-2026",
+  "erros": [
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «são dialisáveis. Doentes com compromisso hepático Não foram efetuados estudos em doentes com compromisso hepático. Crianças com menos de 6 anos de idade Elvanse não deve ser utilizado em crianças com menos de 6 anos de idade. A segurança "
+  ]
  },
  "loprazolam": {
   "data": "29-12-2026",
@@ -282,13 +291,6 @@
   ],
   "n": 3
  },
- "reboxetina": {
-  "data": "27-12-2026",
-  "erros": [
-   "ea: texto por traduzir («Sensación»)"
-  ],
-  "n": 1
- },
  "ribavirina": {
   "data": "27-12-2026",
   "erros": [
@@ -308,12 +310,11 @@
   "n": 2
  },
  "sirolimus": {
+  "n": 2,
   "data": "29-12-2026",
   "erros": [
-   "prec: texto por traduzir («riesgo»)",
-   "ea: texto por traduzir («cefalea»)"
-  ],
-  "n": 1
+   "pos: texto por traduzir («dosis»)"
+  ]
  },
  "somatropina": {
   "data": "28-12-2026",
@@ -383,13 +384,6 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
-  ],
-  "n": 1
- },
- "triptorrelina": {
-  "data": "29-12-2026",
-  "erros": [
-   "ea: texto por traduzir («sequedad»)"
   ],
   "n": 1
  },
