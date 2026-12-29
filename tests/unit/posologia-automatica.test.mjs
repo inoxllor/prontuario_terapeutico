@@ -181,6 +181,10 @@ print(json.dumps({"out": out, "pedidos": pedidos}))`, respostas);
     expect(r.out.map((x) => x.modelo)).toEqual(["reserva", "reserva", "reserva"]);
     expect(r.pedidos).toEqual(["principal", "reserva", "principal", "reserva", "reserva"]);
   });
+  it("com todos os modelos sobrecarregados, não tira nenhum ao fim de 2 falhas", () => {
+    const r = simular({ n: 3, s, r: [F, F, F, F, ok] });
+    expect(r.out[2].modelo).toBe("principal");
+  });
   it("sem quota no dia, percorre a cadeia toda e só para quando não resta nenhum modelo", () => {
     const r = simular({ n: 3, s, cadeia: ["gemini", "lite", "gemma", "openrouter"], r: [DIA, DIA, DIA, ok, DIA] });
     expect(r.out[0].modelo).toBe("openrouter");

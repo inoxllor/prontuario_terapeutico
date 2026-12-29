@@ -142,13 +142,16 @@ class Modelos:
     ESPERA = 60.0
 
     def __init__(self, fila: list):
-        self.fila, self.falhas, self.ultimo, self.saidas = list(fila), {}, {}, {}
+        self.fila, self.falhas, self.ultimo, self.saidas, self.respondeu = list(fila), {}, {}, {}, set()
 
     def _falhou(self, m, motivo: str) -> None:
         self.falhas[m.nome] = self.falhas.get(m.nome, 0) + 1
         print(f"  {m.nome} sem resposta: {motivo}", flush=True)
         ultimo = len(self.fila) == 1
-        if self.falhas[m.nome] >= (6 if ultimo else 2) or motivo.startswith("DEFINITIVO"):
+        # Sobrecarga (503) não é falta de quota: a 29-12, duas seguidas tiraram o único modelo com quota e perdeu-se a
+        # execução. Só se tira depressa quando outro modelo da fila está a responder.
+        paciencia = ultimo or ("HTTP 503" in motivo and not any(x.nome in self.respondeu for x in self.fila if x is not m))
+        if self.falhas[m.nome] >= (6 if paciencia else 2) or motivo.startswith("DEFINITIVO"):
             self.fila.remove(m)
             self.saidas[m.nome] = motivo.removeprefix("DEFINITIVO ")[:200]
             print(f"  {m.nome} posto de lado nesta execução", flush=True)
@@ -169,6 +172,7 @@ class Modelos:
                 print(f"  pedido a {m.nome}", flush=True)
                 r = m.pedir(prompt)
                 self.falhas[m.nome] = 0
+                self.respondeu.add(m.nome)
                 return r, m.nome
             except NaoCabe:
                 grande = m
