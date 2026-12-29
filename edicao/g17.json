@@ -173,7 +173,7 @@
   "pos": "Reversão de rotina: 2 mg/kg IV (bólus em 10 s) se reaparecimento de T2; 4 mg/kg se recuperação ≥1–2 PTC.\nReversão imediata após rocurónio 1,2 mg/kg: 16 mg/kg (3 min após).\nRecorrência de bloqueio: repetir 4 mg/kg.\nReadministração de bloqueador: após ≤4 mg/kg, 5 min (rocurónio 1,2 mg/kg) ou 4 h (rocurónio 0,6 mg/kg ou vecurónio 0,1 mg/kg); após 16 mg/kg, 24 h.",
   "ir": "ClCr 30–79: mesma dose que no adulto sem compromisso renal (espera de 24 h para reutilizar rocurónio 0,6 mg/kg ou vecurónio 0,1 mg/kg após reversão de rotina); <30 (incluindo diálise): não recomendado.",
   "ih": "Sem estudos. Compromisso ligeiro a moderado: sem ajuste (eliminação sobretudo renal). Precaução em compromisso grave ou com coagulopatia.",
-  "ped": "Nascimento–17 anos, só rocurónio e reversão de rotina: 2 mg/kg (reaparecimento de T2) ou 4 mg/kg (≥1–2 PTC). Reversão imediata não estudada. Bridion 100 mg/ml pode ser diluído a 10 mg/ml.",
+  "ped": "Nascimento–17 anos, só rocurónio e reversão de rotina: 2 mg/kg (reaparecimento de T2) ou 4 mg/kg (≥1–2 PTC). Reversão imediata não estudada. A solução de 100 mg/ml pode ser diluído a 10 mg/ml.",
   "gr": "Sem dados clínicos; estudos em animais sem efeitos nefastos. Administrar com precaução.",
   "tags": "antidoto",
   "fonte": "RCM Bridion (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
@@ -319,7 +319,7 @@
   "ind": "Hipertermia maligna; off-label: síndrome maligno dos neurolépticos, hipertermia grave por fármacos simpaticomiméticos.",
   "ea": "Fraqueza muscular, flebite, hepatotoxicidade (uso oral prolongado), sonolência.",
   "ci": "Hipersensibilidade ao dantroleno ou a excipientes; na hipertermia maligna com risco de vida o benefício sobrepõe-se, em regra, ao risco (não consta do RCM; confirmar).",
-  "prec": "Reconstituição: Agilus, 20 ml de água por frasco (volume final 22,6 ml); Dantrium, 60 ml por frasco (não consta do RCM do Agilus; confirmar). Ter stock onde se usam halogenados ou suxametónio. Via IV exclusiva: evitar extravasamento (pH 9,5; necrose) e injeção intra-arterial. Precaução na hipercaliemia. Hidroxipropilbetadex: hipoacusia (reavaliar o diagnóstico se >10 mg/kg). Lesão hepática no uso oral prolongado.",
+  "prec": "Reconstituição: frasco de 120 mg, 20 ml de água por frasco (volume final 22,6 ml); frasco de 20 mg, 60 ml por frasco (não consta do RCM do Agilus; confirmar). Ter stock onde se usam halogenados ou suxametónio. Via IV exclusiva: evitar extravasamento (pH 9,5; necrose) e injeção intra-arterial. Precaução na hipercaliemia. Hidroxipropilbetadex: hipoacusia (reavaliar o diagnóstico se >10 mg/kg). Lesão hepática no uso oral prolongado.",
   "intx": "Antagonistas do cálcio (verapamilo, diltiazem): hipercaliemia e colapso cardiovascular/insuficiência cardíaca; associação não recomendada. Relaxantes neuromusculares não despolarizantes (vecurónio): potenciação do efeito.",
   "int": [
    [
@@ -334,7 +334,7 @@
    ]
   ],
   "pos": "Hipertermia maligna: 2,5 mg/kg IV em bólus rápido; repetir 1 mg/kg até controlo (até 10 mg/kg ou mais).",
-  "ir": "Sem ajuste de dose definido; o excipiente hidroxipropilbetadex do Agilus acumula-se na insuficiência renal (risco de hipoacusia): precaução.",
+  "ir": "Sem ajuste de dose definido; o excipiente hidroxipropilbetadex (frasco de 120 mg) acumula-se na insuficiência renal (risco de hipoacusia): precaução.",
   "ih": "Sem ajuste em agudo.",
   "ped": "Igual ao adulto por kg.",
   "gr": "Dados limitados; descritas atonia uterina puerperal e síndrome do recém-nascido hipotónico com dantroleno IV (cesariana); atravessa a placenta. Utilizável em risco vital.",

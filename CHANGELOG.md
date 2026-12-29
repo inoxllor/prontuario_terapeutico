@@ -4,6 +4,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Princípio ativo em vez da marca** nos textos clínicos de 314 fichas não validadas e 42 validadas (regra do RG, D51), sem mudar doses. O tradutor e a verificação automática passam a recusar marcas. «Cardiopatias» passa a «doença cardíaca».
+- **Cinco decisões do RG em fichas validadas** (29-12-2026): cloreto de potássio IV com máx. 10 mEq/h por via periférica e 20 mEq/h por via central, com ECG contínuo acima de 10; adrenalina na anafilaxia repetida após 5 min; colquicina no acesso de gota com 1 mg e 0,5 mg 1 h depois (máx. 2 mg em 24 h); ceftriaxona 1 g IM na gonorreia não complicada; fenitoína com carga de 18 mg/kg.
+- Texto clínico escrito em 10 fichas que ainda não o tinham: citrulina, dapoxetina, dexametasona + gentamicina + tetrizolina, imunoglobulina humana contra a hepatite B, lenograstim, lisado de colibacilos, loprazolam, paracetamol + propifenazona + cafeína, saquinavir e tetracosactido. Por validar.
 - Pesquisa por indicação (D50): «asma» sugere os fármacos com asma nas indicações, com a frase da ficha à vista, e já não o Ringer lactato (por causa de «plasma»). Os resultados mostram primeiro o nome, depois a indicação. Vale para a v2 e a v1 (na v1, só a lista de resultados). Nenhum texto de ficha alterado.
 - Quatro falhas de segurança do programa corrigidas na v2 e na v1 (simulação de consulta de 29-12-2026; D49). Nenhum texto de ficha alterado:
   - o escalão renal já não confunde idade, peso, dose, percentagem ou creatinina com a ClCr (na enoxaparina, um doente com ClCr 117 via a regra de ≥75 anos) e lê intervalos como «30-<50» e «≥50 a <80»;

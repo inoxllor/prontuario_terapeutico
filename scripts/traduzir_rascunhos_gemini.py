@@ -57,6 +57,8 @@ Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. 
 - Mantém números, unidades, intervalos e limites exatamente como na fonte.
 - Se o texto for claro, segue-o. Se for ambíguo ou se contradisser (por exemplo, a 4.2 admite o que a 4.3 contraindica), escolhe sempre a opção mais protetora para o doente (contraindicado antes de não recomendado, não recomendado antes de precaução, a dose máxima mais baixa) e acrescenta logo a seguir «(por precaução, dúvida na fonte: <o que não bate certo>)». Usa esta marca só quando a própria fonte é ambígua ou se contradiz: uma contraindicação ou recomendação clara escreve-se sem marca, e «Contraindicado» nunca vai só entre parênteses.
 - Se a secção for omissa para um campo, escreve «A FT não indica.».
+- Em todos os campos, usa sempre o PRINCÍPIO ATIVO e nunca a marca comercial, mesmo que a fonte use a marca: «Aplicar Pevaryl 10 mg/g creme» → «Aplicar econazol 10 mg/g creme»; «Coveram está indicado em…» → começar logo pela indicação. Associações: os princípios ativos separados por « + ». Se a marca distinguir formas ou doses, escreve a forma e a dosagem.
+- Pessoas com doença do coração: «utentes com doença cardíaca», nunca «cardiopatas» nem «cardiopatias».
 - NORMA da posologia (pos, ir, ih, ped), para consulta rápida e igual em todas as fichas:
   · «Indicação: dose por toma ou por dia, via, frequência, duração. Início: … Máx.: …», sempre por esta ordem. Indicação com maiúscula inicial. Se a fonte não der dose inicial ou máxima, omitir esse campo, sem deduzir.
   · Titulação, casos graves, duração e administração em frases curtas à parte, com rótulo («Ajuste da dose: …», «Idosos: …», «Administração: …»). Nada de texto corrido copiado da fonte.

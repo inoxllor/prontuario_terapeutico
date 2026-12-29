@@ -24,6 +24,8 @@ import re
 import subprocess
 from pathlib import Path
 
+from marcas import encontrar
+
 RAIZ = Path(__file__).resolve().parent.parent
 DOSE = ("pos", "ir", "ih", "ped")
 
@@ -254,6 +256,8 @@ def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
             erros.append(f"{c}: tem o modelo de formato em vez do conteúdo («{MODELO.search(t).group(0)}»)")
         if REMISSAO.search(t):
             erros.append(f"{c}: remete para a fonte em vez de dar a dose («{REMISSAO.search(t).group(0)}»)")
+    for c, m in encontrar(campos, nome).items():
+        erros.append(f"{c}: tem a marca comercial em vez do princípio ativo: {', '.join(m)}. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem")
     if DIALISE.search(s42) and not DIALISE.search(" ".join(str(campos.get(c) or "") for c in DOSE + ("ci",))):
         m = DIALISE.search(s42)
         erros.append(f"ir: a 4.2 refere diálise e a ficha não: «{s42[max(0, m.start() - 120):m.start() + 160].strip()}»")
