@@ -304,3 +304,15 @@ print(json.dumps(trocar(D, json.loads(D)[1], {"pos": "y"})))`, txt)).toBe(txt.re
     expect(norma(t, true)).toBe(t);
   });
 });
+
+describe("nome da fonte com a dosagem", () => {
+  const nome = (f, s) => py(`from verificar_posologia import nome_completo
+print(json.dumps(nome_completo(D["f"], D["s"])))`, { f, s });
+  const f = { dci: "Pravastatina + Fenofibrato", apres: "Cápsula 40 mg + 160 mg [Infomed, 21-12-2026; não validado]" };
+  it("junta DCI e apresentações quando o RCM só traz a marca", () => {
+    expect(nome(f, { nome: "Pravafenix" })).toBe("Pravafenix (Pravastatina + Fenofibrato; apresentações: Cápsula 40 mg + 160 mg)");
+  });
+  it("não mexe no nome que já tem a dosagem", () => {
+    expect(nome(f, { nome: "Pravafenix 40 mg cápsulas" })).toBe("Pravafenix 40 mg cápsulas");
+  });
+});

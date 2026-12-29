@@ -18,7 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from traduzir_rascunhos_gemini import CAMPOS, RAIZ, TENTATIVAS, e_rascunho  # noqa: E402
-from verificar_posologia import ler_secoes, verificar  # noqa: E402
+from verificar_posologia import ler_secoes, nome_completo, verificar  # noqa: E402
 
 
 def do_ramo(ramo: str, caminho: str) -> str | None:
@@ -50,7 +50,7 @@ def main() -> None:
             if not n or not e_rascunho(f):
                 continue
             antigo = json.dumps(f, ensure_ascii=False, indent=k)
-            if antigo not in txt or verificar(n, secoes.get(f["id"], {}).get("secoes", {}), secoes.get(f["id"], {}).get("nome") or "")["erros"]:
+            if antigo not in txt or verificar(n, secoes.get(f["id"], {}).get("secoes", {}), nome_completo(f, secoes.get(f["id"], {})))["erros"]:
                 recusadas.append(f["id"])
                 continue
             novo = {**f, **{c: n[c] for c in (*CAMPOS, "tags", "fonte") if c in n}}

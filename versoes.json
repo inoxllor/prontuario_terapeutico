@@ -175,6 +175,12 @@
    "autor": "Claude",
    "hash": "0b26fc4185065b82"
   },
+  "acido-acetilsalicilico-atorvastatina-ramipril": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "e2dd8dff233bd7d6"
+  },
   "acido-acetilsalicilico-cafeina": {
    "versao": 10,
    "em": "2026-12-29",
@@ -661,6 +667,18 @@
    "autor": "Claude",
    "hash": "3d95be68ce27aff8"
   },
+  "amlodipina-atorvastatina": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "4628b2bd90e78162"
+  },
+  "amlodipina-candesartan": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "8c1c8549d07bf9c7"
+  },
   "amlodipina-olmesartan": {
    "versao": 7,
    "em": "2026-12-29",
@@ -678,6 +696,12 @@
    "em": "2026-12-29",
    "autor": "Claude",
    "hash": "1a0f271627f96a4b"
+  },
+  "amlodipina-telmisartan-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "302dc1adaf2ce5ff"
   },
   "amlodipina-valsartan": {
    "versao": 9,
@@ -835,6 +859,12 @@
    "autor": "Claude",
    "hash": "29f1406b0a15c613"
   },
+  "atorvastatina-ezetimiba": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "a5970cfa6c2cc7c7"
+  },
   "atovaquona-proguanil": {
    "versao": 2,
    "em": "2026-12-29",
@@ -882,6 +912,12 @@
    "em": "2026-12-29",
    "autor": "Claude",
    "hash": "214d654807556044"
+  },
+  "azilsartan-medoxomilo-clorotalidona": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "a7d242471b3c4d4e"
   },
   "azitromicina": {
    "versao": 2,
@@ -4171,6 +4207,12 @@
    "autor": "registo inicial do projeto",
    "hash": "7ef9f5cdc645b1fb"
   },
+  "indapamida-amlodipina": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "1026a5b3e19b02e7"
+  },
   "indobufeno": {
    "versao": 6,
    "em": "2026-12-29",
@@ -5359,6 +5401,18 @@
    "autor": "registo inicial do projeto",
    "hash": "6ebe446da9adc043"
   },
+  "nebivolol-amlodipina": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "3ca0ebaeb4d56aea"
+  },
+  "nebivolol-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "9ecf3fa307b74e95"
+  },
   "nedocromil": {
    "versao": 3,
    "em": "2026-12-29",
@@ -5923,6 +5977,12 @@
    "autor": "Claude",
    "hash": "8b2623bc43d9b009"
   },
+  "perindopril-indapamida-amlodipina": {
+   "versao": 2,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "cfbee0f4c430cd76"
+  },
   "permetrina": {
    "versao": 1,
    "em": "2026-12-17",
@@ -6091,6 +6151,12 @@
    "autor": "Claude",
    "hash": "c941eb8c49a8f8b4"
   },
+  "pitavastatina-ezetimiba": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "908fee80eaf75340"
+  },
   "pivmecilinam": {
    "versao": 4,
    "em": "2026-12-20",
@@ -6156,6 +6222,12 @@
    "em": "2026-12-17",
    "autor": "registo inicial do projeto",
    "hash": "1094ce3edbef1035"
+  },
+  "pravastatina-fenofibrato": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "a4af0f69007d5fcc"
   },
   "prazepam": {
    "versao": 5,
@@ -6283,6 +6355,12 @@
    "autor": "Claude",
    "hash": "dac91d9952f958bd"
   },
+  "protoaescigenina": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "a432313ce186c048"
+  },
   "prulifloxacina": {
    "versao": 7,
    "em": "2026-12-29",
@@ -6342,6 +6420,24 @@
    "em": "2026-12-29",
    "autor": "Claude",
    "hash": "3358898ef14e5630"
+  },
+  "ramipril-amlodipina": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "caa16abd7ffdbff2"
+  },
+  "ramipril-amlodipina-hidroclorotiazida": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "5aa0a366ac24ca90"
+  },
+  "ramipril-bisoprolol": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "e933c6f969869241"
   },
   "ramipril-hidroclorotiazida": {
    "versao": 7,
@@ -6493,17 +6589,59 @@
    "autor": "registo inicial do projeto",
    "hash": "cd45b29264584f2d"
   },
+  "rosuvastatina-acido-acetilsalicilico": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "6e6aefa2e46d958d"
+  },
+  "rosuvastatina-amlodipina": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "273b0a8c6ba8c700"
+  },
   "rosuvastatina-amlodipina-perindopril": {
    "versao": 1,
    "em": "2026-12-29",
    "autor": "Claude",
    "hash": "8aa912988b3881c7"
   },
+  "rosuvastatina-ezetimiba": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "3b5dcbe069710f13"
+  },
+  "rosuvastatina-fenofibrato": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "eed7ca58db103b70"
+  },
   "rosuvastatina-perindopril": {
    "versao": 1,
    "em": "2026-12-29",
    "autor": "Claude",
    "hash": "cee790909e0ff4ae"
+  },
+  "rosuvastatina-perindopril-indapamida": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "97d22f1efe4ccb25"
+  },
+  "rosuvastatina-ramipril": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "b674a5817401fb36"
+  },
+  "rosuvastatina-valsartan": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "f9250aac6c753452"
   },
   "rotigotina": {
    "versao": 1,
@@ -7554,6 +7692,12 @@
    "em": "2026-12-29",
    "autor": "Claude",
    "hash": "2c1a00d95dfe35f3"
+  },
+  "vericiguat": {
+   "versao": 1,
+   "em": "2026-12-29",
+   "autor": "Claude",
+   "hash": "9bbb2a0ca3261523"
   },
   "vibegrom": {
    "versao": 2,
