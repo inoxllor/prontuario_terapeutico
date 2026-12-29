@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fichas_em_espera import ler as em_espera  # noqa: E402
 from traduzir_rascunhos_gemini import RAIZ  # noqa: E402
 
 
@@ -38,6 +39,7 @@ def main() -> None:
     print(f"- **Opção mais restritiva por precaução** ({len(prec)}), a fonte não era clara: {cod(prec)}")
     print(f"- **Precisam de uma pessoa** ({len(r['para_revisao_humana'])}), recusadas 3 vezes na conferência: {cod(r['para_revisao_humana'])}")
     print(f"- **Sem fonte guardada** ({len(r['sem_fonte'])}): {cod(r['sem_fonte'])}")
+    print(f"- Fichas novas ainda em espera (D56, entram quando tiverem texto): {len(em_espera())}")
     print(f"- Na fila para as próximas execuções: {r['por_fazer']}")
     print(f"- Modelos usados nesta execução: {', '.join(f'{m} ({n})' for m, n in r['modelos'].items()) or 'nenhum'}")
     if r.get("modelos_sem_quota"):

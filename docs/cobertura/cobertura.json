@@ -13,65 +13,65 @@
  "comercializados": {
   "catalogo": "2026-12-21",
   "total": 1662,
-  "comFicha": 933,
-  "comTexto": 911,
-  "semFicha": 729,
-  "semFichaSimples": 557,
-  "semFichaAssociacao": 172,
+  "comFicha": 954,
+  "comTexto": 944,
+  "semFicha": 708,
+  "semFichaSimples": 550,
+  "semFichaAssociacao": 158,
   "grupos": {
    "1": {
     "total": 144,
     "comFicha": 88,
-    "comTexto": 85,
+    "comTexto": 87,
     "semFicha": 56
    },
    "2": {
     "total": 260,
-    "comFicha": 187,
-    "comTexto": 181,
-    "semFicha": 73
+    "comFicha": 189,
+    "comTexto": 186,
+    "semFicha": 71
    },
    "3": {
     "total": 185,
-    "comFicha": 121,
-    "comTexto": 118,
-    "semFicha": 64
+    "comFicha": 122,
+    "comTexto": 120,
+    "semFicha": 63
    },
    "4": {
     "total": 91,
-    "comFicha": 48,
-    "comTexto": 48,
-    "semFicha": 43
+    "comFicha": 49,
+    "comTexto": 49,
+    "semFicha": 42
    },
    "5": {
     "total": 67,
-    "comFicha": 36,
-    "comTexto": 35,
-    "semFicha": 31
+    "comFicha": 37,
+    "comTexto": 37,
+    "semFicha": 30
    },
    "6": {
     "total": 90,
-    "comFicha": 76,
-    "comTexto": 76,
-    "semFicha": 14
+    "comFicha": 78,
+    "comTexto": 78,
+    "semFicha": 12
    },
    "7": {
     "total": 43,
     "comFicha": 36,
-    "comTexto": 35,
+    "comTexto": 36,
     "semFicha": 7
    },
    "8": {
     "total": 109,
-    "comFicha": 79,
-    "comTexto": 77,
-    "semFicha": 30
+    "comFicha": 80,
+    "comTexto": 80,
+    "semFicha": 29
    },
    "9": {
     "total": 61,
-    "comFicha": 48,
-    "comTexto": 48,
-    "semFicha": 13
+    "comFicha": 49,
+    "comTexto": 49,
+    "semFicha": 12
    },
    "10": {
     "total": 17,
@@ -81,27 +81,27 @@
    },
    "11": {
     "total": 61,
-    "comFicha": 20,
-    "comTexto": 20,
-    "semFicha": 41
+    "comFicha": 21,
+    "comTexto": 21,
+    "semFicha": 40
    },
    "12": {
     "total": 19,
-    "comFicha": 10,
-    "comTexto": 10,
-    "semFicha": 9
+    "comFicha": 12,
+    "comTexto": 12,
+    "semFicha": 7
    },
    "13": {
     "total": 72,
-    "comFicha": 60,
-    "comTexto": 59,
-    "semFicha": 12
+    "comFicha": 62,
+    "comTexto": 62,
+    "semFicha": 10
    },
    "14": {
     "total": 16,
-    "comFicha": 9,
-    "comTexto": 9,
-    "semFicha": 7
+    "comFicha": 10,
+    "comTexto": 10,
+    "semFicha": 6
    },
    "15": {
     "total": 50,
@@ -112,26 +112,26 @@
    "16": {
     "total": 263,
     "comFicha": 33,
-    "comTexto": 29,
+    "comTexto": 30,
     "semFicha": 230
    },
    "17": {
     "total": 18,
-    "comFicha": 8,
-    "comTexto": 8,
-    "semFicha": 10
+    "comFicha": 10,
+    "comTexto": 10,
+    "semFicha": 8
    },
    "18": {
     "total": 38,
-    "comFicha": 20,
-    "comTexto": 20,
-    "semFicha": 18
+    "comFicha": 23,
+    "comTexto": 23,
+    "semFicha": 15
    },
    "19": {
     "total": 44,
-    "comFicha": 2,
-    "comTexto": 2,
-    "semFicha": 42
+    "comFicha": 3,
+    "comTexto": 3,
+    "semFicha": 41
    },
    "20": {
     "total": 14,
@@ -759,13 +759,6 @@
     "produtos": 1
    },
    {
-    "dci": "Ácido acetilsalicílico + Ácido ascórbico",
-    "cft": [
-     "2.10"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Ácido acetilsalicílico + Paracetamol + Cafeína",
     "cft": [
      "2.10"
@@ -802,13 +795,6 @@
      "9.1.3"
     ],
     "produtos": 5
-   },
-   {
-    "dci": "Paracetamol + Bromofeniramina + Cafeína + Ácido ascórbico",
-    "cft": [
-     "2.10"
-    ],
-    "produtos": 1
    },
    {
     "dci": "Paracetamol + Fenilefrina + Guaifenesina",
@@ -1418,13 +1404,6 @@
     "produtos": 1
    },
    {
-    "dci": "Hesperidina + Ruscus aculeatus + Ácido ascórbico",
-    "cft": [
-     "3.6"
-    ],
-    "produtos": 2
-   },
-   {
     "dci": "Lauromacrogol 400",
     "cft": [
      "3.6"
@@ -1743,14 +1722,6 @@
     "produtos": 1
    },
    {
-    "dci": "Factores de coagulação do sangue",
-    "cft": [
-     "4.4.2",
-     "20.2"
-    ],
-    "produtos": 4
-   },
-   {
     "dci": "Fibrinogénio humano",
     "cft": [
      "4.4.2"
@@ -2041,13 +2012,6 @@
     "produtos": 2
    },
    {
-    "dci": "Óleo essencial de eucalipto + Cânfora + Mentol + Óleo essencial de terebintina",
-    "cft": [
-     "5.2.3"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Poractante alfa",
     "cft": [
      "5.3"
@@ -2083,13 +2047,6 @@
     "produtos": 1
    },
    {
-    "dci": "Fosfato dissódico + Fosfato monossódico",
-    "cft": [
-     "6.3.2.1.4"
-    ],
-    "produtos": 3
-   },
-   {
     "dci": "Macrogol + Bicarbonato de sódio + Cloreto de potássio + Cloreto de sódio",
     "cft": [
      "6.3.2.1.4"
@@ -2115,13 +2072,6 @@
     "dci": "Linaclotida",
     "cft": [
      "6.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Clorodiazepóxido + Brometo de clidínio",
-    "cft": [
-     "6.4"
     ],
     "produtos": 1
    },
@@ -2271,13 +2221,6 @@
    },
    {
     "dci": "Insulina aspártico (solúvel + protamina)",
-    "cft": [
-     "8.4.1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Insulina humana (solúvel + isofânica)",
     "cft": [
      "8.4.1.2"
     ],
@@ -2439,13 +2382,6 @@
     "produtos": 2
    },
    {
-    "dci": "Salicilato de metilo + Levomentol",
-    "cft": [
-     "9.1.10"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Cinacalcet",
     "cft": [
      "9.6",
@@ -2580,13 +2516,6 @@
     "dci": "Benfotiamina",
     "cft": [
      "11.3.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol",
-    "cft": [
-     "11.3.1.3"
     ],
     "produtos": 1
    },
@@ -2816,21 +2745,6 @@
     "produtos": 2
    },
    {
-    "dci": "Fosfato monopotássico",
-    "cft": [
-     "12.2.2",
-     "12.2.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cloreto de cálcio + Cloreto de potássio + Cloreto de sódio + Lactato de sódio",
-    "cft": [
-     "12.2.8"
-    ],
-    "produtos": 3
-   },
-   {
     "dci": "Cloreto de potássio + Cloreto de sódio",
     "cft": [
      "12.2.8"
@@ -2874,13 +2788,6 @@
    },
    {
     "dci": "Álcool isopropílico + Álcool propílico + Etilsulfato de mecetrónio",
-    "cft": [
-     "13.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Álcool isopropílico + Etanol",
     "cft": [
      "13.1.1"
     ],
@@ -2944,13 +2851,6 @@
     "produtos": 1
    },
    {
-    "dci": "Ácido salicílico + Ácido láctico",
-    "cft": [
-     "13.8.3"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Efluornitina",
     "cft": [
      "13.8.5"
@@ -2981,13 +2881,6 @@
    },
    {
     "dci": "Acetonido de fluocinolona + Ciprofloxacina",
-    "cft": [
-     "14.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Clorobutanol + Para-diclorobenzeno + Benzocaína",
     "cft": [
      "14.2"
     ],
@@ -4753,13 +4646,6 @@
     "produtos": 1
    },
    {
-    "dci": "Cloreto de metiltionina",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Deferasirox",
     "cft": [
      "17"
@@ -4782,13 +4668,6 @@
    },
    {
     "dci": "Glucarpidase",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Glucoronamida + Ácido ascórbico + Cafeína",
     "cft": [
      "17"
     ],
@@ -4821,13 +4700,6 @@
      "18.1"
     ],
     "produtos": 1
-   },
-   {
-    "dci": "Vacina contra a difteria, o tétano e a tosse convulsa",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 2
    },
    {
     "dci": "Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite",
@@ -4872,13 +4744,6 @@
     "produtos": 1
    },
    {
-    "dci": "Vacina contra o meningococo",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 6
-   },
-   {
     "dci": "Vacina contra o sarampo, a papeira e a rubéola",
     "cft": [
      "18.1"
@@ -4914,13 +4779,6 @@
     "produtos": 2
    },
    {
-    "dci": "Imunoglobulina humana contra a hepatite B",
-    "cft": [
-     "18.3"
-    ],
-    "produtos": 5
-   },
-   {
     "dci": "Imunoglobulina humana contra o citomegalovírus",
     "cft": [
      "18.3"
@@ -4940,13 +4798,6 @@
      "18.3"
     ],
     "produtos": 1
-   },
-   {
-    "dci": "Io-hexol",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 4
    },
    {
     "dci": "Iobitridol",
@@ -5341,8 +5192,8 @@
    "estados": {
     "validada": 75,
     "redigida": 0,
-    "traducao-automatica": 106,
-    "rascunho": 4,
+    "traducao-automatica": 107,
+    "rascunho": 3,
     "rascunho-componentes": 0
    }
   },
@@ -5506,8 +5357,8 @@
    "estados": {
     "validada": 18,
     "redigida": 0,
-    "traducao-automatica": 77,
-    "rascunho": 2,
+    "traducao-automatica": 79,
+    "rascunho": 0,
     "rascunho-componentes": 0
    }
   },
@@ -5551,8 +5402,8 @@
    "estados": {
     "validada": 12,
     "redigida": 0,
-    "traducao-automatica": 30,
-    "rascunho": 4,
+    "traducao-automatica": 31,
+    "rascunho": 3,
     "rascunho-componentes": 0
    }
   },
@@ -8183,11 +8034,11 @@
    "dci": "Reboxetina",
    "situacao": "coberta",
    "id": "reboxetina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -18120,11 +17971,11 @@
    "dci": "Ácido salicílico + ácido",
    "situacao": "coberta",
    "id": "acido-salicilico-acido",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -18134,10 +17985,10 @@
    "dci": "Ácido salicílico + fluorouracilo",
    "situacao": "coberta",
    "id": "acido-salicilico-fluorouracilo",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -19575,10 +19426,10 @@
    "dci": "Triptorrelina",
    "situacao": "coberta",
    "id": "triptorrelina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },

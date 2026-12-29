@@ -33,6 +33,7 @@ Regras de sessão:
 
 Automação gratuita já ligada (D26):
 - `gemini-traducao.yml` (4 vezes por dia, e manual; D38, D39; merge automático com o segredo `BOT_TOKEN`, D41): o Gemini, ou uma das reservas gratuitas de `scripts/modelos_ia.py` se ele ficar sem quota, resume as fichas-rascunho com fonte guardada; `scripts/verificar_posologia.py` confere cada uma com a fonte e recusa as que falham; tudo se acumula num só PR (`gemini/posologia`), marcado `traducao-automatica`. O Claude só trata as recusadas 3 vezes (`docs/cobertura/posologia-tentativas.json`), as sem fonte e as dúvidas do RG. Auditoria das publicadas: `python3 scripts/verificar_posologia.py`; fila: `python3 scripts/traduzir_rascunhos_gemini.py --fila`.
+- Fichas novas (D56): `scripts/fontes_comercializados.py` guarda o RCM das substâncias comercializadas sem ficha e escreve `docs/cobertura/em-espera.json`; o tradutor liberta-as por ordem (`scripts/fichas_em_espera.py`) e só entram em `edicao/` já com texto. Não acrescentar rascunhos vazios à mão.
 - `pr-agent.yml`: revisor grátis (PR-Agent da Qodo com Gemini) em cada PR; comandos `/review`, `/ask`, `/improve` nos comentários.
 - `cima-alteracoes.yml` (semanal): issue com as fichas cuja FT mudou na CIMA; `ema-novidades.yml` (mensal): novidades da EMA.
 - `reconciliacao-integral.yml` (semanal, prioridade, D29): reconciliar → CIMA → associações por componentes (`rascunho-componentes`) → RCM em português da EMA (`rascunho-ema`) → Infomed (D31) → triagem → relatório `docs/cobertura/cobertura.md`, num só PR (`bot/reconciliacao`, D40).

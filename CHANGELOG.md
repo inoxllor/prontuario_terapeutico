@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Substâncias comercializadas em Portugal sem ficha** (pedido do RG, D56): fonte em português guardada e lista de espera por prioridade (uso corrente, hospitalar, especialidade, diagnóstico e gases, oncologia). Cada ficha só entra no site quando o tradutor já escreveu o texto e a conferência com a fonte passou. 21 das 729 já tinham ficha com outro nome.
 - 17 fichas novas de medicamentos comercializados em Portugal que faltavam (pedido do RG): carbetocina, cefazolina, dexmedetomidina, finerenona, inclisiran, isoprenalina, lisdexanfetamina, mifepristona, neostigmina, nirmatrelvir + ritonavir, omalizumab, petidina, remdesivir, remifentanilo, ulipristal, vedolizumab e vortioxetina. O texto clínico é resumido pelo tradutor a partir da fonte guardada (RCM português; na neostigmina, ficha técnica espanhola). Por validar.
 
 - **Melhorias da simulação de consulta** (v2, D53; nenhum texto de ficha alterado):
