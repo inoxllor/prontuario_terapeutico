@@ -1249,7 +1249,7 @@
   "prec": "Deve estabelecer-se a causa antes de iniciar o tratamento em caso de deficiência de ferro ou anemia, devendo o tratamento ser supervisionado por um médico. Contém parahidroxibenzoato de propilo sal de sódio e parahidroxibenzoato de metilo sal de sódio, que podem produzir reações alérgicas. Contém sorbitol, podendo provocar malestar gastrointestinal e ligeiro efeito laxante. Contém propilenoglicol, cuja administração conjunta com etanol pode provocar reações adversas graves em recém-nascidos. Contém sódio.",
   "intx": "Tetraciclinas, quinolonas, micofenolato de mofetil, bifosfonatos, penicilamina, hormonas tiroideias, levodopa, carbidopa, alfa-metildopa: redução da absorção ou biodisponibilidade; distanciar a administração como mínimo 2 horas. Ácido ascórbico: a absorção do ferro pode ser incrementada. Antiácidos, colestiramina, inibidores da bomba de protões: redução da absorção do ferro. Cloranfenicol: pode atrasar a resposta terapêutica ao tratamento com ferro. Alimentos vegetais, leite, café e chá (fosfatos, fitatos e oxalatos): inibição da absorção do ferro; espaciar a administração pelo menos 2 horas.",
   "int": [],
-  "pos": "Adultos - Estados carenciais de ferro e anemia ferropénica: 1 a 2 ampolas bebíveis por dia, equivalentes a 40-80 mg de Fe 3+ , via oral, intervalo segundo critério médico, preferencialmente antes das refeições, com duração do tratamento até repor as reservas de ferro corporal. Crianças - Estados carenciais de ferro e anemia ferropénica: 1,5 ml de solução/kg de peso/dia, equivalentes a 4 mg de Fe 3+ /kg/dia, via oral, repartido em duas tomas, preferencialmente antes das refeições, com duração do tratamento até repor as reservas de ferro corporal.",
+  "pos": "Adultos - Estados carenciais de ferro e anemia ferropénica: 40–80 mg de Fe 3+ (1 a 2 ampolas bebíveis) PO, intervalo segundo critério médico, com duração do tratamento até repor as reservas de ferro corporal. Início: … Máx.: …\nCrianças - Estados carenciais de ferro e anemia ferropénica: 4 mg de Fe 3+ /kg/dia (1,5 ml de solução/kg de peso/dia) PO, repartido em duas tomas, com duração do tratamento até repor as reservas de ferro corporal. Início: … Máx.: …",
   "ir": "A FT não indica.",
   "ih": "Contraindicado em caso de cirrose hepática devida a hemocromatose.",
   "ped": "Administrar 1,5 ml de solução/kg de peso/dia (equivalente a 4 mg de Fe 3+ /kg/dia), repartido em duas tomas, preferencialmente antes das refeições.",
@@ -1258,7 +1258,7 @@
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59598/FT_59598.html",
-  "fonte": "Ficha técnica LACTOFERRINA 40 MG SOLUCIÓN ORAL (AEMPS/CIMA, Espanha, nreg 59598), de 14-06-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica LACTOFERRINA 40 MG SOLUCIÓN ORAL (AEMPS/CIMA, Espanha, nreg 59598), de 14-06-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano. Posologia normalizada (gemini-flash-lite-latest, 29-12-2026)."
 },
 {
   "id": "eptifibatido",

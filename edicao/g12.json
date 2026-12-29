@@ -481,16 +481,16 @@
   "prec": "Usar com precaução em doentes tratados com glicósidos digitálicos. Considerar comorbilidades que afetam o metabolismo e a excreção do cálcio. Corrigir a hipocalcemia antes de iniciar a anticoagulação com citrato. Monitorizar regularmente o cálcio iónico sistémico, o equilíbrio eletrolítico e ácido-base. Evitar a extravasação ou perfusão acidental para os tecidos perivasculares, pois pode causar necrose e descamação graves. Utilizar uma bomba dedicada para a perfusão de cálcio.",
   "intx": "Soluções de perfusão ou medicamentos adicionais de cálcio: considerar a administração para a posologia; Outras substâncias ou soluções: não adicionar a Calrecia nem usar o mesmo lúmen do cateter venoso central em paralelo (incompatível com fosfato inorgânico, carbonatos, antibióticos de tetraciclina, ceftriaxona, entre outros); Glicósidos digitálicos: podem mostrar sinais de intoxicação digitálica após a administração de cálcio; Diuréticos tiazídicos: diminuem a excreção urinária de cálcio, requerendo precaução.",
   "int": [],
-  "pos": "Substituição renal contínua, diálise prolongada de baixa eficiência e plasmaférese terapêutica: dose adequada para manter a concentração sistémica de cálcio ionizado dentro do intervalo desejado (objetivo não inferior a 0,9 mmol/l), via perfusão no circuito extracorporal sanguíneo ou acesso venoso central independente, com uma dose máxima recomendada de 3 l/dia, não se destinando a uso crónico.",
+  "pos": "Substituição renal contínua, diálise prolongada de baixa eficiência e plasmaférese terapêutica: dose adequada para manter a concentração sistémica de cálcio ionizado dentro do intervalo desejado (objetivo não inferior a 0,9 mmol/l), via perfusão no circuito extracorporal sanguíneo ou acesso venoso central independente, com uma dose máxima recomendada de 3 l/dia, não se destinando a uso crónico. [A fonte não indica a dosagem por unidade]",
   "ir": "A FT não indica.",
   "ih": "A FT não indica.",
-  "ped": "A posologia em crianças é a mesma que nos adultos.",
+  "ped": "A posologia em crianças é a mesma que nos adultos. [A fonte não indica a dosagem por unidade]",
   "gr": "Não deve utilizar-se durante a gravidez a não ser que a situação clínica da mulher requeira terapia de substituição renal contínua, diálise prolongada de baixa eficiência ou plasmaférese terapêutica.",
   "al": "Pode usar-se durante a amamentação a menos que apareça outra preocupação pela situação clínica da mãe.",
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "IV",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/83899/FT_83899.html",
-  "fonte": "Ficha técnica CALRECIA 100 MMOL/L SOLUCION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 83899), de 29-02-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica CALRECIA 100 MMOL/L SOLUCION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 83899), de 29-02-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano. Posologia normalizada (gemini-flash-lite-latest, 29-12-2026)."
 },
 {
   "id": "glucose-cloreto-de-sodio",

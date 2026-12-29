@@ -679,7 +679,7 @@
   "prec": "Avaliar cuidadosamente os riscos e benefícios pelo menos anualmente no tratamento de sintomas pós-menopáusicos. Exame médico e seguimento antes de iniciar e durante o tratamento. Supervisão estreita em situações como leiomioma, endometriose, fatores de risco tromboembólico ou de tumores dependentes de estrogénios, hipertensão, distúrbios hepáticos, diabetes mellitus, colelitíase, enxaqueca ou cefaleia grave, lúpus eritematoso sistémico, antecedentes de hiperplasia endometrial, epilepsia, asma e otosclerose. Interromper imediatamente o tratamento se surgir contraindicação, icterícia, deterioração da função hepática, aumento significativo da pressão arterial, nova aparição de cefaleia do tipo enxaquecoso, gravidez ou hiperplasia endometrial. Vigiar cuidadosamente doentes com disfunção cardíaca ou renal devido a retenção de líquidos. Monitorizar hipertrigliceridemia pré-existente.",
   "intx": "Espermicidas: todos os tratamentos vaginais locais podem inativar os contracetivos espermicidas locais; não se recomenda o uso concomitante.",
   "int": [],
-  "pos": "Perturbações atróficas da vulva, do vestíbulo e do anel vaginal: 1 a 2 aplicações ao dia, via vaginal, sendo aconselhável que uma das doses seja administrada à noite, antes de deitar (equivalente a 10-20 mg de promestrieno por dia), com duração média de 3 semanas; utilizar a menor dose efetiva durante o menor tempo possível no início e continuação de sintomas pós-menopáusicos.",
+  "pos": "Perturbações atróficas da vulva, do vestíbulo e do anel vaginal: 10 mg a 20 mg (1 a 2 aplicações) PO, 1×/dia. Início: … Máx.: …\nAdministração: via vaginal, sendo aconselhável que uma das doses seja administrada à noite, antes de deitar (equivalente a 10-20 mg de promestrieno por dia), com duração média de 3 semanas; utilizar a menor dose efetiva durante o menor tempo possível no início e continuação de sintomas pós-menopáusicos.",
   "ir": "Sem recomendações específicas na FT.",
   "ih": "Contraindicado em caso de doença hepática aguda ou antecedentes de doença hepática quando os valores da função hepática não tenham voltado à normalidade.",
   "ped": "Não indicado em crianças.",
@@ -688,7 +688,7 @@
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "vaginal",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55594/FT_55594.html",
-  "fonte": "Ficha técnica COLPOTROFIN 10 mg/g CREMA VAGINAL (AEMPS/CIMA, Espanha, nreg 55594), de 18-04-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica COLPOTROFIN 10 mg/g CREMA VAGINAL (AEMPS/CIMA, Espanha, nreg 55594), de 18-04-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano. Posologia normalizada (gemini-flash-lite-latest, 29-12-2026)."
 },
 {
   "id": "clindamicina-g7",
@@ -973,7 +973,7 @@
       2
     ]
   ],
-  "pos": "Bexiga hiperativa (adultos, incluindo idosos; cápsula de libertação prolongada): 4 mg 1×/dia PO. Se efeitos adversos incómodos, reduzir para 2 mg 1×/dia.\nReavaliar o efeito ao fim de 2–3 meses.\nModo de tomar: engolir a cápsula inteira, com ou sem alimentos.",
+  "pos": "Bexiga hiperativa (adultos, incluindo idosos; cápsula de libertação prolongada): 4 mg PO, 1×/dia. Início: … Máx.: …\nIdosos: …\nDuração: reavaliar o efeito ao fim de 2–3 meses.\nAdministração: engolir a cápsula inteira, com ou sem alimentos.\nAjuste da dose: Se efeitos adversos incómodos, reduzir para 2 mg 1×/dia.",
   "ir": "TFG <30: 2 mg 1×/dia; restantes graus: precaução.",
   "ih": "Insuficiência hepática: 2 mg 1×/dia.",
   "ped": "Não recomendado (eficácia não demonstrada).",
@@ -982,7 +982,7 @@
   "tags": "rascunho-cima, qt, traducao-automatica",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77250/FT_77250.html",
-  "fonte": "Ficha técnica TOLTERODINA NEO CINFA 4 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG (AEMPS/CIMA, Espanha, nreg 77250), de 26-09-2020, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8 da ficha técnica espanhola. Não validado."
+  "fonte": "Ficha técnica TOLTERODINA NEO CINFA 4 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG (AEMPS/CIMA, Espanha, nreg 77250), de 26-09-2020, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8 da ficha técnica espanhola. Não validado. Posologia normalizada (gemini-flash-lite-latest, 29-12-2026)."
 },
 {
   "id": "vardenafil",
