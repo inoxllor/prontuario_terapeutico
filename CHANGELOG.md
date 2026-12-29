@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Últimas 9 fichas sem texto**, escritas pelo Claude a partir da fonte guardada, por validar: ácido niflúmico, apraclonidina, estramustina, everolímus, inclisiran, neostigmina, nirmatrelvir + ritonavir, sirolímus e vedolizumab. O everolímus separa as doses de transplante das de oncologia (a fonte guardada só tinha a oncologia, e os comprimidos indicados na ficha são os do transplante). Nirmatrelvir + ritonavir passa a cruzar no verificador com os fármacos contraindicados ou a evitar segundo o RCM. Ácido niflúmico: a fonte contradiz-se (1500 e 1000 mg/dia); ficou 1000 mg/dia.
 - **Primeiro lote das fichas novas** (D56): 24 substâncias e associações comercializadas em Portugal, mais o texto de ribavirina, dexmedetomidina, lisdexanfetamina e isoprenalina. Resumo do Gemini, com a posologia comparada pelo Claude com a secção 4.2; corrigidas 20 fichas antes de publicar (entre outras, ribavirina com a dose diária escrita como dose por toma e rosuvastatina + amlodipina + perindopril com duas doses trocadas). Por validar.
 - A conferência automática recusa a dose do dia inteiro escrita como dose por toma, e o tradutor abre outro PR quando o anterior é junto a meio da execução.
 - **Adrenalina** (validada): a linha da crise aguda de asma não tinha a dose; passa a ter 0,3–0,5 mg IM ou SC, da ficha técnica já citada, com aprovação do RG (29-12-2026).
