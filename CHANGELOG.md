@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Budesonida + formoterol** (validada): posologia em µg, incluindo a MART, a partir do RCM português do Gibiter Easyhaler 160/4,5 enviado pelo RG (29-12-2026). Doses inalteradas; o RCM confirma as da dosagem 160/4,5 e não se transpõe para 80/4,5 nem 320/9. Acrescentados, por decisão do RG, quatro pontos do mesmo RCM: segunda dose de manutenção na MART, limite de 6 inalações de uma só vez, MART não recomendada com inibidores potentes do CYP3A4 e lactose.
+
 - Mais 77 posologias longas encurtadas (não validadas), uma linha por indicação e com os números da fonte. **Ispagula (Cenat)**: a dose para a obesidade (10 g 3×/dia) não estava na FT e saiu; fica o máximo de 15 g/dia. Associações para a hipertensão com uma linha por dosagem.
 
 - Nova forma da posologia (D48) também nas fichas validadas, por escolha do RG (29-12-2026): 201 fichas mudam só de escrita e continuam validadas; em 12 delas a dose passa a mg ou µg, calculada a partir da dosagem da própria ficha. «8/8 h» passa a «cada 8 h» em todas. Ficam sem dosagem, por confirmar no RCM, budesonida + formoterol (MART) e beclometasona + formoterol (asma e DPOC).

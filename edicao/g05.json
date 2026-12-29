@@ -331,8 +331,8 @@
   "apres": "pó p/ inalação 80/4,5, 160/4,5, 320/9 µg",
   "ind": "Asma (≥12 anos) quando é apropriada associação CI + LABA: doentes não controlados com CI e SABA a pedido, ou já controlados com CI + LABA; manutenção, ou manutenção e alívio (MART). DPOC (adultos ≥18 anos): tratamento sintomático com VEMS <70% do normal (pós-broncodilatador) e história de exacerbações apesar de broncodilatadores. Alívio anti-inflamatório isolado na asma ligeira: não consta do RCM do Symbicort Turbuhaler consultado; confirmar.",
   "ea": "Candidíase oral, disfonia, cefaleia, tremor, palpitações; pneumonia em doentes com DPOC sob corticoide inalado.",
-  "ci": "Hipersensibilidade.",
-  "prec": "Na asma ligeira, usar 160/4,5 em SOS como alívio anti-inflamatório (GINA). Bochechar após uso.",
+  "ci": "Hipersensibilidade. Contém lactose, com vestígios de proteínas do leite.",
+  "prec": "Na asma ligeira, usar 160/4,5 em SOS como alívio anti-inflamatório (GINA). Bochechar após uso. Com inibidores potentes do CYP3A4, MART não recomendada.",
   "intx": "Inibidores potentes do CYP3A4; bloqueadores beta.",
   "int": [
    [
@@ -346,13 +346,13 @@
     2
    ]
   ],
-  "pos": "Manutenção (≥18 anos): 160/4,5 µg, 1–2 inalações 2×/dia (alguns doentes até 4 inalações 2×/dia); 12–17 anos: 1–2 inalações 2×/dia.\nMART (≥12 anos): 2 inalações/dia de manutenção + 1 inalação em SOS (outra se persistirem sintomas após minutos); habitualmente máx. 8 inalações/dia, até 12 temporariamente.\nAsma ligeira: 160 µg + 4,5 µg (1 inalação) em SOS (não consta do RCM; confirmar).\nDPOC (adultos): 160/4,5 µg 2 inalações 2×/dia ou 320/9 µg 1 inalação 2×/dia.",
+  "pos": "Asma, manutenção (≥18 anos; 160/4,5 µg): 160–320 µg + 4,5–9 µg (1–2 inalações) 2×/dia. Máx.: 640 µg + 18 µg (4 inalações) 2×/dia, em alguns doentes.\nAsma, manutenção (12–17 anos; 160/4,5 µg): 160–320 µg + 4,5–9 µg (1–2 inalações) 2×/dia.\nAsma, MART (≥12 anos; 160/4,5 µg): 320 µg + 9 µg/dia (2 inalações) de manutenção + 160 µg + 4,5 µg (1 inalação) em SOS; outra se persistirem sintomas após minutos. Máx. habitual: 1280 µg + 36 µg/dia (8 inalações); até 1920 µg + 54 µg/dia (12 inalações) temporariamente. Em alguns doentes, manutenção de 320 µg + 9 µg (2 inalações) 2×/dia. Não mais de 960 µg + 27 µg (6 inalações) de uma só vez.\nAsma ligeira: 160 µg + 4,5 µg (1 inalação) em SOS (não consta do RCM; confirmar).\nDPOC (adultos): 320 µg + 9 µg 2×/dia (2 inalações de 160/4,5 µg ou 1 de 320/9 µg).",
   "ir": "Sem dados na insuficiência renal.",
   "ih": "Sem dados na insuficiência hepática; budesonida e formoterol são eliminados sobretudo por metabolismo hepático: exposição maior na cirrose hepática grave.",
-  "ped": "6–11 anos: 80/4,5 µg, 2 inalações 2×/dia; 12–17 anos: 1–2 inalações 2×/dia (160/4,5). <6 anos: não recomendado. MART: não recomendado <12 anos.",
+  "ped": "6–11 anos (80/4,5 µg): 160 µg + 9 µg (2 inalações) 2×/dia; 12–17 anos (160/4,5 µg): 160–320 µg + 4,5–9 µg (1–2 inalações) 2×/dia. <6 anos: não recomendado. MART: não recomendado <12 anos.",
   "gr": "Sem dados clínicos com a associação; budesonida inalada sem teratogenicidade (≈2000 gestações expostas); dados insuficientes com formoterol. Usar só se os benefícios superarem os riscos potenciais, com a dose mínima eficaz de budesonida.",
   "tags": "corticoide-inalado, beta2, laba",
-  "fonte": "Fichas técnicas Symbicort Turbuhaler 160/4,5 µg (nreg 63958, de 13-04-2023) e Symbicort Turbuhaler 80/4,5 µg (nreg 63956) e Forte 320/9 µg (nreg 65044) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português.",
+  "fonte": "RCM português de Gibiter Easyhaler 160/4,5 µg (Infarmed, 04-09-2020), enviado pelo RG em 29-12-2026: confirma as doses da dosagem 160/4,5. Dosagens 80/4,5 e 320/9: fichas técnicas Symbicort Turbuhaler 160/4,5 µg (nreg 63958, de 13-04-2023) e Symbicort Turbuhaler 80/4,5 µg (nreg 63956) e Forte 320/9 µg (nreg 65044) (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português.",
   "al": "Budesonida é excretada no leite materno, sem efeitos esperados no lactente com doses terapêuticas; desconhece-se para o formoterol (pequenas quantidades no leite de rata): usar na amamentação só se o benefício superar o risco.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63958/FT_63958.html",
   "vias": "inalatória",
