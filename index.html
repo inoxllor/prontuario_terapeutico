@@ -353,12 +353,22 @@ function refresh(){M=all();renderIdx();route();fillDl();stat()}
 function stat(){const n=Object.keys(M).length,u=Object.values(M).filter(d=>d._user).length;$("#stat").textContent=n+" fármacos · "+u+" acrescentados ou editados · "+(db?"gravação partilhada ativa":"gravação apenas neste navegador")+" · edição base revista em "+dmy(BASE_REV);$("#dstat").textContent=$("#stat").textContent}
 function renderIdx(){const c={};for(const d of Object.values(M))c[d.grupo]=(c[d.grupo]||0)+1;let h=`<button data-g="0" aria-pressed="${grp==0}"><span class="num">·</span>Todos<small>${Object.keys(M).length}</small></button>`;for(const g in G)h+=`<button data-g="${g}" aria-pressed="${grp==g}"><span class="num">${g}</span>${esc(G[g])}<small>${c[g]||""}</small></button>`;$("#idx").innerHTML=h}
 function hay(d){return norm([d.dci,d.marcas,d.sub,G[d.grupo],d.ind,d.tags].join(" "))}
+// Pesquisa por indicação (D50): palavras inteiras do campo «Indicações»; mesma lógica da v2 (app/src/domain/indicacao.ts), com teste de paridade.
+const IND_V=new Set("a ao as o os e em de da do das dos com por para no na nos nas".split(" "));
+const IND_N=/\bnao (?:se )?(?:usar|deve|recomendad|constam?\b|substitui|iniciar|(?:esta )?indicad[oa]s? (?:em|para|no|na|nos|nas)\b)|contraindicad|ineficaz/;
+const indRaiz=p=>{const s=p.replace(/[cp](?=[ct])/g,"").replace(/oes$/,"ao").replace(/ais$/,"al");return s.length>3?s.replace(/s$/,""):s};
+const indPal=s=>norm(s).split(/[^a-z0-9]+/).filter(p=>p&&!IND_V.has(p)).map(indRaiz);
+function indDoc(d){const P=[];let pos=0;for(const t of String(d.ind||"").split(/[.;\n]/)){P.push({t,pos});pos+=t.length+1}return P.filter((p,i)=>!IND_N.test(norm(p.t))&&!/^\s*nao constam?\b/.test(norm(P[i+1]?.t))).map(p=>({...p,w:indPal(p.t)}))}
+const indCmp=(a,b)=>{for(let i=0;i<4;i++)if(a[i]!==b[i])return a[i]-b[i];return 0};
+function indHit(d,q){if(!q.length)return null;let m=null;for(const s of indDoc(d)){if(!q.every(x=>s.w.includes(x)))continue;const seg=s.w.some((_,k)=>q.every((x,i)=>s.w[k+i]===x));let pos=s.pos;for(const x of norm(s.t).split(/([^a-z0-9]+)/)){if(indRaiz(x)===q[0])break;pos+=x.length}const o=[seg?0:1,pos<60?0:pos<200?1:2,d.validada?0:1,pos];if(!m||indCmp(o,m)<0)m=o}return m}
+const iniPal=(t,w)=>w.every(p=>{for(let i=t.indexOf(p);i>=0;i=t.indexOf(p,i+1))if(!i||!/[a-z0-9]/.test(t[i-1]))return true;return false});
+/** L já ordenada por grupo: primeiro o nome (DCI ou marca), depois a indicação, depois o resto. */
+function procura(L,c){const w=norm(c).trim().split(/\s+/),q=indPal(c),A=new Map;for(const d of L){const a=indHit(d,q);if(a)A.set(d.id,a)}const I=L.filter(d=>A.has(d.id)||iniPal(hay(d),w));const R=I.length?I:L.filter(d=>{const h=hay(d);return w.every(x=>h.includes(x))});const N=new Map(R.map(d=>[d.id,iniPal(norm(d.dci)+" "+norm(d.marcas),w)?0:A.has(d.id)?1:2]));return R.sort((a,b)=>N.get(a.id)-N.get(b.id)||(N.get(a.id)===1?indCmp(A.get(a.id),A.get(b.id)):0))}
 function renderList(){
  const q=norm($("#q").value).trim();let L=Object.values(M);for(const d of L)d._c=codeOf(d);
  if(grp)L=L.filter(d=>d.grupo==grp);
  if(grp&&sg)L=L.filter(d=>d._c===sg||d._c.startsWith(sg+"."));
- if(q){const w=q.split(/\s+/);L=L.filter(d=>{const h=hay(d);return w.every(x=>h.includes(x))})}
- L.sort((a,b)=>(a.grupo-b.grupo)||cmpc(a._c,b._c)||a.dci.localeCompare(b.dci,"pt"));
+ L.sort((a,b)=>(a.grupo-b.grupo)||cmpc(a._c,b._c)||a.dci.localeCompare(b.dci,"pt"));if(q)L=procura(L,q);
  const t=q?`Resultados para “${esc($("#q").value.trim())}”`:grp?`${grp}. ${esc(G[grp])}`:"Todos os fármacos";
  let h=`<div class="list"><h2>${t}</h2>`;
  if(grp&&!q){const cs=Object.keys(PT.subs).filter(c=>c.split(".")[0]==String(grp));if(cs.length)h+=`<div class="subs"><button data-sg="" aria-pressed="${!sg}">Todos os subgrupos</button>${cs.map(c=>`<button data-sg="${c}" aria-pressed="${sg===c}"><span class="num">${c}</span> ${esc(PT.subs[c])}</button>`).join("")}</div>`;if(sg)h+=`<h3 style="font-size:17px;margin:16px 0 4px"><span class="num" style="color:var(--acc)">${sg}</span> ${esc(PT.subs[sg]||"")}</h3>`}
