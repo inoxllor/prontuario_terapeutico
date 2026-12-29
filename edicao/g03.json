@@ -184,7 +184,7 @@
   "ih": "Sem ajuste.",
   "ped": "Eficácia e segurança não estabelecidas em <18 anos.",
   "gr": "Atravessa a placenta; usar apenas se o benefício superar o risco para o feto; os betabloqueantes reduzem a perfusão placentar; vigiar o recém-nascido 48–72 h (bradicardia, hipoglicemia, hipotensão).",
-  "tags": "betabloqueante, antiarritmico, qt, bradicardizante",
+  "tags": "betabloqueante, antiarritmico, qt, bradicardizante, anti-hipertensor",
   "fonte": "Ficha técnica Sotapor 80mg Comprimidos (AEMPS/CIMA, Espanha, nreg 62001), de 19-11-2022, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Excreta-se no leite; descritas hipoglicemia e bradicardia em lactentes com alguns betabloqueantes; decidir interromper a amamentação ou o tratamento.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62001/FT_62001.html",
@@ -241,7 +241,7 @@
   "ih": "Iniciar com dose baixa.",
   "ped": "Eficácia e segurança não estabelecidas; não deve ser utilizado em crianças.",
   "gr": "Não recomendado na gravidez nem em mulheres em idade fértil sem contraceção eficaz (toxicidade reprodutiva em animais).",
-  "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4",
+  "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4, anti-hipertensor",
   "fonte": "Ficha técnica Masdil 60Mg Comprimidos (AEMPS/CIMA, Espanha, nreg 55285), de 03-03-2025, consultada em 11-12-2026. Confirmar no RCM português.",
   "al": "Passa para o leite em baixas concentrações; evitar a amamentação (alimentação alternativa se o uso for essencial).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55285/FT_55285.html",
@@ -303,7 +303,7 @@
   "ih": "Reduzir dose (cerca de 30% da habitual) em cirrose.",
   "ped": "Oral (≥6 anos): máximo 10 mg/kg/dia em várias tomas. IV (uso especializado, com ECG contínuo): 0–1 ano 0,1–0,2 mg/kg (0,75–2 mg) em bólus ≥2 min; 1–15 anos 0,1–0,3 mg/kg (2–5 mg; máximo 5 mg); repetir a mesma dose aos 30 min se resposta inadequada.",
   "gr": "Preferível evitar na gravidez (dados insuficientes; atravessa a placenta).",
-  "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4, inibidor-pgp",
+  "tags": "antagonista-calcio, bradicardizante, inibidor-cyp3a4, inibidor-pgp, anti-hipertensor",
   "fonte": "Fichas técnicas Manidon 80mg Comprimidos Con Cubierta Pelicular (nreg 50891), de 24-06-2024; Manidon 2,5mg/Ml Solucion Inyectable (nreg 39784), de 24-06-2024 (AEMPS/CIMA, Espanha), consultadas em 11-12-2026. Confirmar no RCM português.",
   "al": "Excreta-se no leite (0,1–1% da dose materna); pode ser compatível com a amamentação, mas só administrar se o tratamento for essencial para a mãe (reações graves possíveis no lactente).",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/50891/FT_50891.html",
@@ -1493,7 +1493,7 @@
   "ih": "IH ligeira a moderada: precaução; cirrose e IH grave aumentam a biodisponibilidade: ajustar a dose à PA ou suspender (ex.: 30 mg cada 4 h, não consta do RCM; confirmar); IH grave: contraindicada na PO.",
   "ped": "Via oral: não recomendado <18 anos (experiência insuficiente); IV: segurança e eficácia não estabelecidas <18 anos.",
   "gr": "Oral: não indicado na gravidez (sem dados clínicos; estudos em animais não excluem efeitos no desenvolvimento embrionário). IV: ponderar risco/benefício conforme a gravidade.",
-  "tags": "antagonista-calcio, di-hidropiridina, substrato-cyp3a4",
+  "tags": "antagonista-calcio, di-hidropiridina, substrato-cyp3a4, anti-hipertensor",
   "fonte": "Fichas técnicas Nimodipino Stadafarma 30 mg comprimidos (AEMPS/CIMA, Espanha, nreg 84780), de 01-10-2024, e Nimodipino Altan 0,2 mg/mL solução para perfusão (nreg 67042), de 19-06-2025, consultadas em 11-12-2026. Confirmar no RCM português.",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84780/FT_84780.html",
   "al": "Excretado no leite materno em concentrações da ordem das plasmáticas: aconselha-se suspender a amamentação durante o tratamento.",
@@ -2705,7 +2705,7 @@
   "ped": "Não recomendado em crianças e adolescentes.",
   "gr": "Contraindicado durante a gravidez. Não se dispõe de dados suficientes em grávidas. Os diuréticos tiazídicos atravessam a placenta e podem causar alterações eletrolíticas, hipoglucemia, anemia hemolítica e trombocitopenia no feto ou recém-nascido. Nunca devem ser utilizados para tratar o edema fisiológico da gravidez, pois podem provocar isquemia fetoplacentária e risco para o desenvolvimento fetal.",
   "al": "Contraindicado durante a amamentação, uma vez que não se sabe com certeza se a xipamida passa para o leite materno.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, diuretico-tiazida, diuretico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/55797/FT_55797.html",
   "fonte": "Ficha técnica DIUREX 20 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 55797), de 03-05-2023, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2729,7 +2729,7 @@
   "ped": "Não recomendado em pacientes pediátricos menores de sete anos de idade ou em pacientes pediátricos maiores de sete anos de idade que não possam tragar comprimidos, ou para aqueles em que a dose calculada (mg/kg) não se corresponde com a concentração de comprimidos disponível. Pacientes pediátricos com hipertensão (idade 7–16 anos, peso >= 25kg): dose inicial recomendada de 0,2 mg/kg (até um máximo de 10 mg) 1×/dia.",
   "gr": "Não se recomenda o uso durante o primeiro trimestre da gravidez. Está contraindicado o uso durante o segundo e terceiro trimestre da gravidez. Quando se diagnostique uma gravidez, deverá interromper-se imediatamente o tratamento.",
   "al": "Não se recomenda o uso durante a amamentação de recém-nascidos prematuros e durante as primeiras semanas após o parto. Em crianças de mais idade, o uso pode considerar-se se necessário para a mãe e se se vigilar o aparecimento de efeitos adversos no filho.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59553/FT_59553.html",
   "fonte": "Ficha técnica CIBACEN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 59553), de 19-10-2021, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2753,7 +2753,7 @@
   "ped": "Não recomendado em crianças.",
   "gr": "Não se recomenda o uso durante o primeiro trimestre. Está contraindicado durante o segundo e o terceiro trimestres devido a fetotoxicidade e toxicidade neonatal.",
   "al": "Não se recomenda o uso durante a amamentação por falta de informação e por serem preferíveis tratamentos alternativos com melhor perfil de segurança estabelecido.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59330/FT_59330.html",
   "fonte": "Ficha técnica INOCAR 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 59330), de 06-05-2021, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2777,7 +2777,7 @@
   "ped": "A utilização neste grupo etário não é recomendada.",
   "gr": "O uso de inibidores da ECA não é recomendada durante o primeiro trimestre de gravidez e está contraindicado durante o segundo e terceiro trimestres de gravidez, estando associado a danos fetais e neonatais e a morte. Quando é diagnosticada a gravidez, o tratamento deve ser interrompido imediatamente e, se apropriado, iniciada terapêutica alternativa.",
   "al": "O fosinopril é detetável no leite materno. A terapêutica com fosinopril não está recomendada durante o aleitamento, devendo interromper-se a amamentação ou o medicamento, sendo preferíveis terapêuticas alternativas cujo perfil de segurança esteja estabelecido, particularmente em recém-nascidos e pré-termo.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/83239/FT_83239.html",
   "fonte": "RCM português de Fositen 20 mg comprimido (Infomed, MED ID 3646), consultado em 21-12-2026. Ficha técnica FOSINOPRIL AUROVITAS 20 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 83239), de 28-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -2801,7 +2801,7 @@
   "ped": "Não recomendado em crianças.",
   "gr": "Não é recomendada durante o primeiro trimestre de gravidez. É contraindicada durante o segundo e terceiro trimestres de gravidez. A terapêutica deve ser imediatamente interrompida se a gravidez for diagnosticada, mudando para terapêutica alternativa (exceto se a continuação for essencial).",
   "al": "Não se recomenda a utilização durante a amamentação, dando-se preferência a tratamentos alternativos com perfis de segurança melhor estabelecidos, especialmente durante a amamentação de recém-nascido ou bebé prematuro.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63426/FT_63426.html",
   "fonte": "RCM português de Cardipril 10 mg comprimido (Infomed, MED ID 8266), consultado em 21-12-2026. Ficha técnica HIPERTENE 10 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 63426), de 06-07-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -2825,7 +2825,7 @@
   "ped": "Não se pode fazer nenhuma recomendação posológica.",
   "gr": "Não se recomenda o seu uso durante o primeiro trimestre da gravidez. Contraindicado durante o segundo e terceiro trimestres da gravidez devido a fetotoxicidade e toxicidade neonatal. O tratamento deve ser interrompido imediatamente após a deteção de gravidez.",
   "al": "O quinapril passa para o leite materno em concentrações muito baixas. Não se recomenda o seu uso durante a amamentação em neonatos prematuros nem nas primeiras semanas após o parto devido ao risco potencial e falta de experiência clínica; pode ser considerado em crianças maiores se o tratamento for necessário para a mãe e não se observem efeitos adversos na criança.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66560/FT_66560.html",
   "fonte": "Ficha técnica QUINAPRIL NORMON 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 66560), de 14-03-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2849,7 +2849,7 @@
   "ped": "Segurança e eficácia não estabelecidas.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º. Mudar de tratamento ao planear a gravidez e suspender logo que diagnosticada.",
   "al": "Não recomendado; preferir alternativas, sobretudo no recém-nascido ou pré-termo.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59984/FT_59984.html",
   "fonte": "RCM português de Gopten 0.5 mg cápsula (Infomed, MED ID 4051), consultado em 21-12-2026. Ficha técnica GOPTEN 0,5 mg CAPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 59984), de 21-06-2024, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8 do RCM português. Não validado."
@@ -2873,7 +2873,7 @@
   "ped": "Não recomendado em crianças e adolescentes com idade inferior a 18 anos.",
   "gr": "O uso de inibidores da ECA não é recomendado durante o primeiro trimestre de gravidez e é contraindicado durante o segundo e terceiro trimestres. As doentes que planeiem engravidar devem mudar para tratamentos alternativos, e a gravidez diagnosticada impõe a interrupção imediata do tratamento.",
   "al": "A FT não indica.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62679/FT_62679.html",
   "fonte": "RCM português de Zofenil 30 mg comprimido revestido por película (Infomed, MED ID 10245), consultado em 21-12-2026. Ficha técnica ZOFENIL 30 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 62679), de 31-08-2021, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -2897,7 +2897,7 @@
   "ped": "Eprosartan não é recomendado para em crianças ou adolescentes devido à ausência de dados de eficácia e segurança.",
   "gr": "A administração de bloqueadores dos recetores da angiotensina II não é recomendada durante o primeiro trimestre de gravidez e está contraindicada durante o segundo e terceiro trimestres de gravidez.",
   "al": "A terapêutica com eprosartan não está recomendada durante o aleitamento e são preferíveis terapêuticas alternativas cujo perfil de segurança durante o aleitamento esteja estabelecido, particularmente em recém-nascidos e pré-termo.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64578/FT_64578.html",
   "fonte": "RCM português de Teveten 600 mg comprimido revestido por película (Infomed, MED ID 18515), consultado em 21-12-2026. Ficha técnica FUTURAN 600 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 64578), de 27-01-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -2921,7 +2921,7 @@
   "ped": "Moxonidina não é recomendada para administração a crianças e adolescentes com menos de 18 anos, devido à falta de dados de segurança e eficácia.",
   "gr": "A moxonidina não deve ser administrada na gravidez, exceto se for claramente necessário.",
   "al": "Moxonidina é segregada no leite materno, pelo que não deve ser utilizada durante o aleitamento; se a terapêutica for considerada absolutamente necessária, deve-se interromper o aleitamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61156/FT_61156.html",
   "fonte": "RCM português de Moxon 0.2 mg comprimido revestido (Infomed, MED ID 31282), consultado em 21-12-2026. Ficha técnica MOXON 0,2 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 61156), de 11-07-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3041,7 +3041,7 @@
   "ped": "Crianças e adolescentes com hipercolesterolemia familiar heterozigótica com 9 ou mais anos de idade: dose inicial recomendada é 20 mg (uma cápsula). Ajustes posológicos devem ser feitos com intervalos de 6 semanas. A dose máxima diária administrada é de 80 mg quer com Fluvastatina Generis cápsulas 40 mg 2×/dia ou com 80 mg (um comprimido) 1×/dia. O uso de fluvastatina em associação com o ácido nicotínico, colestiramina ou fibratos em crianças e adolescentes não foi estudado.",
   "gr": "Contraindicada durante a gravidez. Mulheres em idade fértil devem utilizar contraceção eficaz. Se uma doente engravidar enquanto toma Fluvastatina Generis, deve interromper a terapêutica.",
   "al": "Contraindicada em mulheres a amamentar. É provável que a fluvastatina seja excretada no leite humano com base na informação pré-clínica.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, estatina",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64692/FT_64692.html",
   "fonte": "RCM português de Fluvastatina Generis 80 mg comprimido de libertação prolongada (Infomed, MED ID 45154), consultado em 21-12-2026. Ficha técnica DIGARIL PROLIB 80 mg COMPRIMIDOS DE LIBERACION PROLONGADA (AEMPS/CIMA, Espanha, nreg 64692), de 09-04-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3065,7 +3065,7 @@
   "ped": "A segurança e eficácia da utilização da lovastatina em crianças não foram estabelecidas.",
   "gr": "Contraindicado durante a gravidez. A lovastatina deve ser utilizada em mulheres em idade fértil somente se for extremamente improvável que venham a engravidar. Se a doente engravidar, o tratamento deve ser interrompido.",
   "al": "As mulheres a tomar lovastatina não devem amamentar os seus bebés.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, estatina",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63360/FT_63360.html",
   "fonte": "RCM português de Lovastatina Azevedos 20 mg comprimido (Infomed, MED ID 56524), consultado em 21-12-2026. Ficha técnica LOVASTATINA CINFA 20 mg COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 63360), de 22-05-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3089,7 +3089,7 @@
   "ped": "Crianças com idade inferior a 6 anos: A segurança e eficácia de pitavastatina em crianças com idade inferior a 6 anos não foram estabelecidas. Não existem dados disponíveis.",
   "gr": "Contraindicado durante a gravidez. As mulheres com potencial para engravidar têm de utilizar métodos contracetivos eficazes durante o tratamento. Se a doente estiver a planear engravidar, o tratamento deve ser interrompido pelo menos um mês antes da conceção. Se engravidar durante a utilização de pitavastatina, o tratamento tem de ser imediatamente descontinuado.",
   "al": "Contraindicado durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, estatina",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/73037/FT_73037.html",
   "fonte": "RCM português de Alipza 1 mg comprimido revestido por película (Infomed, MED ID 51253), consultado em 21-12-2026. Ficha técnica LIVAZO 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 73037), de 13-01-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3161,7 +3161,7 @@
   "ped": "Não recomendado em população pediátrica.",
   "gr": "Há dados limitados relativos ao uso em mulheres grávidas. Os diuréticos podem provocar diminuição da perfusão placentária e crescimento intrauterino retardado, não sendo recomendados como tratamento standard para hipertensão ou edemas na gravidez. Não deve utilizar-se durante a gravidez, a não ser que o benefício potencial justifique o risco potencial.",
   "al": "A canrenona e as tiazidas excretam-se no leite materno; as tiazidas podem inibir a produção de leite e afetar o lactente. Não deve utilizar-se durante a amamentação; deve decidir-se entre interromper a amamentação ou interromper/absté-se do tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, k-poupador, diuretico-tiazida, diuretico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53308/FT_53308.html",
   "fonte": "Ficha técnica ALDACTACINE 25 mg/15 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 53308), de 14-02-2025, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3185,7 +3185,7 @@
   "ped": "Não recomendado em crianças e adolescentes com idade inferior a 18 anos.",
   "gr": "A hidroclorotiazida atravessa a barreira placentária. A sua administração durante o segundo e terceiro trimestres pode comprometer a perfusão fetoplacentária e causar efeitos fetais e neonatais como icterícia, distúrbios no equilíbrio eletrolítico, depressão da medula óssea e trombocitopenia. Não deve ser administrada no edema gestativo, hipertensão da gravidez, pré-eclampsia ou hipertensão essencial, exceto em raras situações sem alternativa.",
   "al": "A hidroclorotiazida é excretada no leite materno em pequenas quantidades (desconhece-se a excreção da amilorida). Doses elevadas que provocam diurese intensa podem inibir a produção de leite. A utilização durante o aleitamento não é recomendada; caso seja utilizada, as doses devem ser mantidas tão baixas quanto possível.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, k-poupador, diuretico-tiazida, diuretico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/53265/FT_53265.html",
   "fonte": "RCM português de Amilorida + Hidroclorotiazida Generis 50 mg + 5 mg comprimido (Infomed, MED ID 619044), consultado em 21-12-2026. Ficha técnica AMERIDE 5 mg/50 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 53265), de 02-01-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3209,7 +3209,7 @@
   "ped": "Não recomendado em crianças.",
   "gr": "Não se recomenda o uso de inibidores da ECA durante o primeiro trimestre da gravidez e está contraindicado durante o segundo e terceiro trimestre da gravidez. Quando se diagnostique uma gravidez, deverá interromper-se imediatamente o tratamento com inibidores da ECA. A hidroclorotiazida não deve ser utilizada para o edema gestacional, hipertensão gestacional ou pré-eclâmpsia, nem para a hipertensão essencial em mulheres grávidas salvo em situações especiais.",
   "al": "Não se recomenda o uso deste medicamento durante a amamentação de recém-nascidos prematuros e durante as primeiras semanas após o parto, nem durante a amamentação em geral. No caso de uma criança de mais idade, o uso pode considerar-se se necessário para a mãe e se se vigilar o aparecimento de efeitos adversos na criança, empregando as doses mais baixas possíveis.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65860/FT_65860.html",
   "fonte": "Ficha técnica CIBADREX 10 mg / 12,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 65860), de 25-03-2022, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3239,7 +3239,7 @@
   "ped": "Não há indicação relevante para a utilização de Captopril + Hidroclorotiazida Generis em crianças.",
   "gr": "Não é recomendada durante o primeiro trimestre de gravidez e está contraindicada durante o segundo e terceiro trimestres de gravidez.",
   "al": "Não está recomendada durante o aleitamento de crianças pré-termo e nas primeiras semanas após o nascimento, nem durante o aleitamento em geral.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63129/FT_63129.html",
   "fonte": "RCM português de Captopril + Hidroclorotiazida Generis 50 mg + 25 mg comprimido (Infomed, MED ID 6236), consultado em 21-12-2026. Ficha técnica CAPTOPRIL / HIDROCLOROTIAZIDA NORMON 50 mg/25 mg COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 63129), de 21-08-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3269,7 +3269,7 @@
   "ped": "Não recomendado em crianças e adolescentes menores de 18 anos.",
   "gr": "A utilização de inibidores da ECA como o cilazapril não é recomendada durante o primeiro trimestre da gravidez e é contraindicada durante o segundo e terceiro trimestres. A hidroclorotiazida não deve ser utilizada no edema gestativo, hipertensão da gravidez ou pré-eclampsia, nem no tratamento da hipertensão essencial em mulheres grávidas, exceto nas raras situações em que não pode ser utilizada outra terapêutica.",
   "al": "O medicamento não é recomendado durante o amamentação, sendo preferíveis terapêuticas alternativas com melhores perfis de segurança estabelecidos, especialmente na amamentação de recém-nascidos ou bebés pré-termo. A hidroclorotiazida é excretada no leite humano em pequenas quantidades e o seu uso não é recomendado; se utilizado, as doses devem ser mantidas tão baixas quanto possível.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60649/FT_60649.html",
   "fonte": "RCM português de Cilazapril + Hidroclorotiazida Generis 5 mg + 12.5 mg comprimido revestido por película (Infomed, MED ID 47626), consultado em 21-12-2026. Ficha técnica INHIBACE PLUS 5 mg/12,5mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 60649), de 20-07-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3299,7 +3299,7 @@
   "ped": "A segurança e eficácia de enalapril + hidroclorotiazida em crianças não foram estabelecidas.",
   "gr": "A administração de inibidores da ECA não é recomendada durante o primeiro trimestre de gravidez e é contraindicada durante o segundo e terceiro trimestres. A hidroclorotiazida não deve ser administrada no edema gestativo, hipertensão da gravidez, pré-eclampsia ou hipertensão essencial, exceto raras exceções. Quando diagnosticada gravidez, o tratamento deve ser interrompido imediatamente.",
   "al": "A utilização de enalapril + hidroclorotiazida não está recomendada durante o aleitamento (especialmente de crianças pré-termo e nas primeiras semanas de vida) devido ao risco hipotético de efeitos cardiovasculares e renais e insuficiente experiência clínica.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59286/FT_59286.html",
   "fonte": "RCM português de Renidur 20 mg + 12.5 mg comprimido (Infomed, MED ID 7438), consultado em 21-12-2026. Ficha técnica CO-RENITEC 20 mg/12,5 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 59286), de 03-08-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3323,7 +3323,7 @@
   "ped": "Não recomendado em indivíduos menores de 18 anos",
   "gr": "Não é recomendada durante o primeiro trimestre de gravidez. Está contraindicada durante o segundo e terceiro trimestres de gravidez.",
   "al": "A FT não indica.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61529/FT_61529.html",
   "fonte": "RCM português de Fositen Plus 20 mg + 12.5 mg comprimido (Infomed, MED ID 3647), consultado em 21-12-2026. Ficha técnica FOSITENS PLUS 20 mg / 12,5 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 61529), de 10-03-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3353,7 +3353,7 @@
   "ped": "Não recomendado em crianças.",
   "gr": "Não se recomenda o uso de IECAs durante o primeiro trimestre da gravidez. Contraindicado durante o segundo e terceiro trimestre da gravidez por induzir fetotoxicidade humana e toxicidade neonatal. A hidroclorotiazida não deve ser empregada para edema gestacional, hipertensão gestacional ou pré-eclampsia, nem para hipertensão essencial em mulheres grávidas salvo em situações especiais.",
   "al": "Não se recomenda o uso de lisinopril/hidroclorotiazida durante a amamentação. A hidroclorotiazida excreta-se em pequenas quantidades no leite materno e altas doses podem inibir a produção de leite. Se for utilizado durante a amamentação, as doses devem ser as mais baixas possíveis.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/76944/FT_76944.html",
   "fonte": "Ficha técnica LISINOPRIL/HIDROCLOROTIAZIDA CINFA 20 MG/12, 5 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 76944), de 10-12-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3383,7 +3383,7 @@
   "ped": "Não recomendado em crianças e adolescentes.",
   "gr": "Não recomendado durante o primeiro trimestre de gravidez. Contraindicado durante o segundo e terceiro trimestres de gravidez.",
   "al": "Não recomendado durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62407/FT_62407.html",
   "fonte": "Ficha técnica BIPRETERAX 4 mg/1,25 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 62407), de 26-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3407,7 +3407,7 @@
   "ped": "Não recomendado em crianças.",
   "gr": "Contraindicado no segundo e terceiro trimestres da gravidez (induz fetotoxicidade e toxicidad neonatal). Não se recomenda o seu uso durante o primeiro trimestre. Deve ser interrompido imediatamente se se diagnosticar gravidez.",
   "al": "Não se recomenda o uso durante a amamentação. No caso de recém-nascidos e prematuros, está contraindicado devido ao hipotético risco de efeitos cardiovasculares e renais.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60439/FT_60439.html",
   "fonte": "Ficha técnica LIDALTRIN DIU 20 mg/12,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 60439), de 11-04-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3437,7 +3437,7 @@
   "ped": "<18 anos: não recomendado.",
   "gr": "Contraindicado no 2.º e 3.º trimestres; não recomendado no 1.º. Suspender logo que a gravidez seja diagnosticada.",
   "al": "Contraindicado.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ieca, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/90450/FT_90450.html",
   "fonte": "Ficha técnica RAMIPRIL/HIDROCLOROTIAZIDA NORMON 2,5 MG/12,5 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 90450), de 03-10-2025, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8 da ficha técnica espanhola. Não validado."
@@ -3467,7 +3467,7 @@
   "ped": "Não recomendado em crianças e adolescentes menores de 18 anos.",
   "gr": "O uso de ARA-II não é recomendado durante o primeiro trimestre e está contraindicado durante o segundo e terceiro trimestres. A hidroclorotiazida não deve ser utilizada para o edema gestacional, hipertensão gestacional ou pré-eclâmpsia, nem para a hipertensão essencial exceto em situações especiais. Se houver gravidez, interromper o tratamento imediatamente.",
   "al": "Não é recomendado o uso da associação durante a amamentação, sendo preferíveis tratamentos alternativos com melhor perfil de segurança estabelecido.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77092/FT_77092.html",
   "fonte": "Ficha técnica CANDESARTAN CILEXETILO/HIDROCLOROTIAZIDA NORMON 16 MG/12.5 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 77092), de 22-03-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3497,7 +3497,7 @@
   "ped": "Não recomendado em crianças e adolescentes menores de 18 anos.",
   "gr": "Não se recomenda o uso de bloqueadores dos receptores da angiotensina II durante o primeiro trimestre da gravidez e está contraindicado durante o segundo e terceiro trimestres. A hidroclorotiazida não deve ser usada no edema gestacional, hipertensão gestacional ou pré-eclampsia, nem para a hipertensão essencial em grávidas, exceto em raras ocasiões. Se for diagnosticada gravidez, o tratamento deve ser interrompido imediatamente e substituído por uma alternativa adequada.",
   "al": "Não se recomenda o uso de eprosartan + hidroclorotiazida durante a amamentação, sendo preferível um tratamento alternativo com um perfil de segurança melhor estabelecido, em particular enquanto se amamenta um recém-nascido ou prematuro.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66568/FT_66568.html",
   "fonte": "Ficha técnica FUTURAN PLUS 600 mg/12,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 66568), de 03-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3521,7 +3521,7 @@
   "ped": "Não recomendado em crianças e adolescentes.",
   "gr": "Contraindicado durante o segundo e terceiro trimestres. Não recomendado durante o primeiro trimestre. Deve ser interrompido imediatamente após o diagnóstico de gravidez, mudando para uma alternativa terapêutica adequada.",
   "al": "Não recomendado durante o período de amamentação, sendo preferível mudar para um tratamento com perfil de segurança mais conhecido, especialmente em recém-nascidos ou prematuros.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/72312/FT_72312.html",
   "fonte": "Ficha técnica IRBESARTAN/HIDROCLOROTIAZIDA CINFA 150 mg/12,5 mg COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 72312), de 05-05-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3551,7 +3551,7 @@
   "ped": "Não recomendado em crianças e adolescentes (< 18 anos).",
   "gr": "Não recomendado durante o primeiro trimestre. Contraindicado durante o segundo e terceiro trimestres.",
   "al": "Não recomendado durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61600/FT_61600.html",
   "fonte": "Ficha técnica COZAAR PLUS 50 mg/12,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 61600), de 13-03-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3581,7 +3581,7 @@
   "ped": "Não recomendado em crianças e adolescentes com menos de 18 anos.",
   "gr": "Não se recomenda o uso durante o primeiro trimestre da gravidez. Está contraindicado durante o segundo e terceiro trimestre da gravidez.",
   "al": "Não se recomenda o uso durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/67748/FT_67748.html",
   "fonte": "Ficha técnica IXIA PLUS 20 mg/12,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 67748), de 26-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3611,7 +3611,7 @@
   "ped": "Não recomendado em pacientes menores de 18 anos.",
   "gr": "Não se recomenda durante o primeiro trimestre e está contraindicado durante o segundo e terceiro trimestres da gravidez. A exposição a bloqueantes dos receptores da angiotensina II no segundo e terceiro trimestres induz fetotoxicidade e toxicidade neonatal.",
   "al": "Recomenda-se não administrar durante a amamentação e são preferíveis tratamentos alternativos com perfiles de segurança mais conhecidos, especialmente em recém-nascidos ou prematuros, uma vez que a hidroclorotiazida se excreta no leite materno em pequenas quantidades e doses altas podem inibir a produção de leite.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/02213002/FT_02213002.html",
   "fonte": "Ficha técnica MICARDISPLUS 40 mg/12,5 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 02213002), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3641,7 +3641,7 @@
   "ped": "Não recomendado em menores de 18 anos.",
   "gr": "Não se recomenda o uso de antagonistas dos recetores da angiotensina II (ARA II) durante o primeiro trimestre da gravidez. O uso de ARA II está contraindicado durante o segundo e terceiro trimestres da gravidez. A hidroclorotiazida atravessa a placenta e o seu uso no segundo e terceiro trimestres pode comprometer a perfusão placentária fetal, originando icterícia, alterações eletrolíticas e trombocitopenia. Quando se diagnostique uma gravidez, o tratamento deve ser interrompido imediatamente.",
   "al": "Não existe informação relativa à utilização de valsartana durante a amamentação. A hidroclorotiazida excreta-se no leite materno. Recomenda-se não administrar o medicamento durante o período de amamentação, preferindo mudar para um tratamento com perfil de segurança mais conhecido, especialmente em recém-nascidos ou prematuros.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, ara, diuretico-tiazida, diuretico, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/66526/FT_66526.html",
   "fonte": "Ficha técnica CO-DIOVAN FORTE 160 mg/25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 66526), de 12-05-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3671,7 +3671,7 @@
   "ped": "Não recomendado em população pediátrica.",
   "gr": "O bisoprolol reduz a perfusão placentária, associada a atraso no crescimento, morte intrauterina, aborto ou parto prematuro, podendo causar hipoglucemia e bradicardia no feto e recém-nascido. A hidroclorotiazida atravessa a placenta e, no segundo e terceiro trimestre, pode causar diminuição da perfusão feto-placentaria, ictericia, alteração do equilibrio electrolítico e trombocitopenia; não deve ser usada para edema gestacional, hipertensão gestacional ou pré-eclampsia, nem para hipertensão essencial, excepto em situações raras.",
   "al": "Contraindicado em mulheres a amamentar.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, diuretico-tiazida, diuretico, betabloqueante, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/85018/FT_85018.html",
   "fonte": "Ficha técnica BISOPROLOL/HIDROCLOROTIAZIDA AUROVITAS 10 MG/25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 85018), de 09-04-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3695,7 +3695,7 @@
   "ped": "Não recomendado em menores de 18 anos.",
   "gr": "Antes de ser empregue durante a gravidez, deverão ponderar-se os potenciais benefícios para a mãe face à possibilidade de efeitos adversos no feto ou neonatos, considerando a possibilidade de causar relaxamento do músculo uterino a termo.",
   "al": "Antes de ser empregue durante a amamentação, deverão ponderar-se os potenciais benefícios para a mãe face à possibilidade de efeitos adversos no lactente, visto que os dados em animais mostram que o lacidipino ou os seus metabolitos se excretam no leite.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59897/FT_59897.html",
   "fonte": "Ficha técnica LACIMEN 4 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 59897), de 15-11-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3719,7 +3719,7 @@
   "ped": "Não recomendado em crianças e adolescentes de menos de 18 anos de idade.",
   "gr": "Contraindicado durante a gravidez.",
   "al": "Contraindicado o seu uso durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, anti-hipertensor",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58172/FT_58172.html",
   "fonte": "Ficha técnica NITRENDIPINO STADA 20 mg COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 58172), de 18-07-2018, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -4401,7 +4401,7 @@
   "ped": "Contraindicado em crianças desde o nascimento até atingirem os 2 anos de idade. Não deve ser utilizado em crianças desde os 2 até aos 6 anos de idade. A utilização de aliscireno não é recomendada em crianças com 6–17 anos de idade.",
   "gr": "O aliscireno não deve ser utilizado durante o primeiro trimestre de gravidez ou em mulheres que planeiem engravidar, e é contraindicado durante o segundo e terceiro trimestres. Se for detetada gravidez durante a terapêutica, o tratamento deve ser interrompido em conformidade.",
   "al": "O aliscireno não deve ser usado durante a amamentação.",
-  "tags": "rascunho-ema, traducao-automatica",
+  "tags": "rascunho-ema, traducao-automatica, anti-hipertensor",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/rasilez-epar-product-information_pt.pdf",
   "fonte": "RCM Rasilez (EMA, AIM centralizada, versão portuguesa), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM da EMA; não revisto por humano."
 },
@@ -4514,7 +4514,7 @@
   "ped": "Não se recomenda a prescrição de hidroclorotiazida + triamtereno a crianças, uma vez que não existem dados suficientes relativos à utilização do fármaco neste grupo etário.",
   "gr": "A hidroclorotiazida atravessa a barreira placentária; a sua administração durante o segundo e terceiro trimestres pode comprometer a perfusão fetoplacentária e causar efeitos fetais e neonatais (icterícia, distúrbios eletrolíticos, trombocitopenia). Não deve ser administrada no edema gestativo, hipertensão da gravidez ou pré-eclampsia. Não deve ser administrada na hipertensão essencial em mulheres grávidas, exceto nas raras situações em que não pode ser utilizada outra alternativa terapêutica.",
   "al": "As tiazidas e o triamtereno podem ser excretados para o leite materno. Se a utilização de hidroclorotiazida + triamtereno for indispensável, o aleitamento deve ser interrompido.",
-  "tags": "rascunho-infomed, traducao-automatica",
+  "tags": "rascunho-infomed, traducao-automatica, diuretico-tiazida, diuretico",
   "fonte": "RCM português de Dyazide 25 mg + 50 mg comprimido (Infomed, MED ID 2893), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2893&tipo_doc=rcm"
 },
@@ -4629,7 +4629,7 @@
   "ped": "Não recomendado em crianças e adolescentes com idade inferior a 18 anos.",
   "gr": "Amlodipina + olmesartan não é recomendado durante o primeiro trimestre de gravidez e está contraindicado durante o segundo e terceiro trimestres. A administração de antagonistas dos recetores da angiotensina (ARA) não deve ser iniciada durante a gravidez. Nas doentes que planeiem engravidar, o tratamento deve ser alterado para anti-hipertensores alternativos com perfil de segurança estabelecido, a não ser que a manutenção seja essencial. Quando diagnosticada a gravidez, o tratamento deve ser interrompido imediatamente e iniciada terapêutica alternativa se apropriado.",
   "al": "Durante o aleitamento, a terapêutica com amlodipina + olmesartan não está recomendada e são preferíveis terapêuticas alternativas cujo perfil de segurança durante o aleitamento esteja estabelecido, particularmente em recém-nascidos ou lactentes pré-termo. A amlodipina é excretada no leite humano (proporção da dose materna recebida estimada com intervalo interquartil de 3 a 7%, máximo de 15%; efeito em lactentes desconhecido) e o olmesartan é excretado no leite de ratos lactantes (desconhece-se no leite humano).",
-  "tags": "rascunho-infomed, traducao-automatica",
+  "tags": "rascunho-infomed, traducao-automatica, anti-hipertensor",
   "fonte": "RCM português de Zolnor 5 mg + 20 mg comprimido revestido por película (Infomed, MED ID 45297), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Nome truncado na lista do PT; designação no Infomed: Amlodipina + Olmesartan medoxomilo. Texto resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=45297&tipo_doc=rcm"
 },
@@ -4796,7 +4796,7 @@
   "ped": "Contraindicado em crianças.",
   "gr": "A utilização da isradipina é desaconselhada durante a gravidez.",
   "al": "Por medida de precaução, convém evitar, se possível, a administração deste medicamento a mulheres a amamentar.",
-  "tags": "rascunho-ue, traducao-automatica",
+  "tags": "rascunho-ue, traducao-automatica, anti-hipertensor",
   "vias": "PO",
   "fonte": "RCM francês de Icaz LP 5 mg cápsulas de libertação prolongada (BDPM/ANSM, CIS 65664910), de 19-08-2026, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM francês; não revisto por humano.",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
@@ -4821,7 +4821,7 @@
   "ped": "Sem posologia pediátrica no RCM.",
   "gr": "Não deve ser administrado durante o primeiro trimestre a menos que o tratamento seja considerado essencial (usar a dose mais baixa). Os beta-bloquantes no final da gravidez podem aumentar o risco de bradicardia, hipoglicemia e complicações cardíacas ou pulmonares no feto e recém-nascido, exigindo vigilância nas primeiras 3 a 5 dias de vida.",
   "al": "Contraindicado devido a passagem importante para o leite e aos riscos de hipoglicemia e bradicardia no recém-nascido.",
-  "tags": "rascunho-ue, traducao-automatica",
+  "tags": "rascunho-ue, traducao-automatica, betabloqueante, anti-hipertensor",
   "vias": "PO",
   "fonte": "RCM francês de Acebutolol Viatris 400 mg comprimidos (BDPM/ANSM, CIS 62500717), de 16-04-2026, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM francês; não revisto por humano. Posologia normalizada (Claude, 29-12-2026).",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",

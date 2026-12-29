@@ -1,0 +1,239 @@
+{
+ "_fonte": "Tabela «Reference Set DDI» (lista de alta prioridade da ONC, EUA) de «Evaluating drug-drug interaction information in NDF-RT and DrugBank», J Biomed Semantics 2015, PMC4426554, CC BY 4.0: https://europepmc.org/article/PMC/PMC4426554",
+ "_nota": "Retirados os IMAO da linha das estatinas, que no artigo parecem um erro de cópia da linha dos IMAO.",
+ "grupos": [
+  {
+   "grupo": "Amphetamine and derivatives – MAO inhibitors",
+   "a": [
+    "Dexmethylphenidate",
+    "Dextroamphetamine",
+    "Methylphenidate",
+    "Lisdexamfetamine",
+    "Phendimetrazine",
+    "Pseudoephedrine",
+    "Amphetamine",
+    "Benzphetamine",
+    "Diethylproprion",
+    "Phentermine",
+    "Atomoxetine",
+    "Methamphetamine"
+   ],
+   "b": [
+    "Tranylcypromine",
+    "Phenelzine",
+    "Isocarboxazid",
+    "Procarbazine",
+    "Selegiline"
+   ]
+  },
+  {
+   "grupo": "Atazanavir – Proton pump inhibitors (PPIs)",
+   "a": [
+    "Atazanavir"
+   ],
+   "b": [
+    "Omeprazole",
+    "Lansoprazole",
+    "Pantoprazole",
+    "Rabeprazole",
+    "Esmoprazole"
+   ]
+  },
+  {
+   "grupo": "Fluoxetine - MOA inhibitors",
+   "a": [
+    "Fluoxetine",
+    "Paroxetine",
+    "Citalopram",
+    "Escitalopram",
+    "Sertraline",
+    "Fluvoxamine",
+    "Duloxetine",
+    "Nefazodone",
+    "Desvenlafaxine",
+    "Milnacipran",
+    "Venlafaxine"
+   ],
+   "b": [
+    "Tranylcypromine",
+    "Phenelzine",
+    "Isocarboxazid",
+    "Procarbazine",
+    "Selegiline"
+   ]
+  },
+  {
+   "grupo": "Irinotecan – Ketoconazole",
+   "a": [
+    "Irinotecan"
+   ],
+   "b": [
+    "Ritonavir",
+    "Nelfinavir",
+    "Atazanavir",
+    "Indinavir",
+    "Saquinavir",
+    "Amprenavir",
+    "Darunavir",
+    "Lopinavir",
+    "Tipranavir",
+    "Fosamprenavir",
+    "Clarithromycin",
+    "Erythromycin",
+    "Telithromycin",
+    "Amiodarone",
+    "Verapamil",
+    "Diltiazem",
+    "Ketoconazole",
+    "Itraconazole",
+    "Fluconazole",
+    "Voriconazole",
+    "Nefazodone",
+    "Aprepitant",
+    "Cimetidine"
+   ]
+  },
+  {
+   "grupo": "Narcotic analgesics – MAO inhibitors",
+   "a": [
+    "Meperidine",
+    "Methadone",
+    "Tapentadol",
+    "Fentanyl",
+    "Tramadol",
+    "Dextromethorphan"
+   ],
+   "b": [
+    "Tranylcypromine",
+    "Phenelzine",
+    "Isocarboxazid",
+    "Procarbazine",
+    "Selegiline"
+   ]
+  },
+  {
+   "grupo": "Ramelteon-fluvoxamine",
+   "a": [
+    "Ramelteon"
+   ],
+   "b": [
+    "Fluvoxamine",
+    "Amiodarone",
+    "Ticlopidine",
+    "Ciprofloxacin"
+   ]
+  },
+  {
+   "grupo": "Rifampin – ritonavir",
+   "a": [
+    "Bosentan",
+    "Rifapentine",
+    "Carbamazepine",
+    "Rifabutin",
+    "Rifampin",
+    "St. John’s wort"
+   ],
+   "b": [
+    "Ritonavir",
+    "Nelfinavir",
+    "Atazanavir",
+    "Indinavir",
+    "Saquinavir",
+    "Amprenavir",
+    "Darunavir",
+    "Lopinavir",
+    "Tipranavir",
+    "Fosamprenavir"
+   ]
+  },
+  {
+   "grupo": "HMG Co-A reductase inhibitors – protease inhibitors",
+   "a": [
+    "Simvastatin",
+    "Lovastatin"
+   ],
+   "b": [
+    "Ritonavir",
+    "Nelfinavir",
+    "Atazanavir",
+    "Indinavir",
+    "Saquinavir",
+    "Amprenavir",
+    "Darunavir",
+    "Lopinavir",
+    "Tipranavir",
+    "Clarithromycin",
+    "Erythromycin",
+    "Telithromycin",
+    "Amiodarone",
+    "Verapamil",
+    "Diltiazem"
+   ]
+  },
+  {
+   "grupo": "Telithromycin – ergot alkaloids and derivatives",
+   "a": [
+    "Ritonavir",
+    "Nelfinavir",
+    "Atazanavir",
+    "Indinavir",
+    "Saquinavir",
+    "Amprenavir",
+    "Darunavir",
+    "Lopinavir",
+    "Tipranavir",
+    "Clarithromycin",
+    "Erythromycin",
+    "Telithromycin",
+    "Ketoconazole",
+    "Itraconazole",
+    "Voriconazole"
+   ],
+   "b": [
+    "Ergotamine",
+    "Methylergonovine",
+    "Dihydroergotamine",
+    "Ergonovine"
+   ]
+  },
+  {
+   "grupo": "Tizanidine – ciprofloxacin",
+   "a": [
+    "Tizanidine"
+   ],
+   "b": [
+    "Fluvoxamine",
+    "Amiodarone",
+    "Ticlopidine",
+    "Ciprofloxacin",
+    "Mexiletine",
+    "Propafenone",
+    "Zileuton"
+   ]
+  },
+  {
+   "grupo": "Tranylcypromine – procarbazine",
+   "a": [
+    "Tranylcypromine"
+   ],
+   "b": [
+    "Procarbazine"
+   ]
+  },
+  {
+   "grupo": "Triptans – MAO inhibitors",
+   "a": [
+    "Sumatriptan",
+    "Zolmitriptan",
+    "Rizatriptan"
+   ],
+   "b": [
+    "Tranylcypromine",
+    "Phenelzine",
+    "Isocarboxazid",
+    "Moclobamide",
+    "Methylene blue"
+   ]
+  }
+ ]
+}

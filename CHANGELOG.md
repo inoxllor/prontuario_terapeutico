@@ -5,6 +5,11 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 ## [Por publicar]
 
 - **Substâncias comercializadas em Portugal sem ficha** (pedido do RG, D56): fonte em português guardada e lista de espera por prioridade (uso corrente, hospitalar, especialidade, diagnóstico e gases, oncologia). Cada ficha só entra no site quando o tradutor já escreveu o texto e a conferência com a fonte passou. 21 das 729 já tinham ficha com outro nome. Fonte guardada para 703 das 708; o tradutor aguenta melhor a sobrecarga dos modelos gratuitos.
+- **Verificador de interações: pares contraindicados deixam de passar em silêncio** (v2 e v1; simulação de interações graves, D57). Em 721 pares proibidos pela secção 4.3 dos documentos oficiais ou por uma lista publicada, 59 não tinham aviso nenhum (ex.: vardenafil + nitroglicerina). Correções:
+  - 144 fichas recebem as etiquetas de classe em falta (AINE, IECA, IMAO, nitratos…), a partir do código ATC; nenhum texto clínico muda;
+  - só a lista de uma ficha validada, com mais do que a entrada automática do QT, permite dizer «sem interações registadas»;
+  - nas associações conta cada componente;
+  - a v2 cita a frase da ficha quando as contraindicações, interações ou precauções nomeiam o outro fármaco ou a classe dele.
 - As interações propostas automaticamente passam a ser conferidas com a secção 4.5 (alvo, sentido do efeito e gravidade) antes de entrarem num PR (D55). O PR 166 foi fechado por ter erros clínicos; nenhuma interação dele chegou ao site.
 
 - Texto clínico escrito em 15 fichas que ainda não o tinham (resumo do Gemini, revisto pelo Claude com a fonte): ácido salicílico + ácido láctico, ácido salicílico + fluorouracilo, carbetocina, cefazolina, finerenona, flurbiprofeno (garganta), mifepristona, omalizumab, petidina, reboxetina, remdesivir, remifentanilo, triptorrelina, ulipristal e vortioxetina. Por validar. A verificação passa a recusar rótulos vazios («Máx.: …»).

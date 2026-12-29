@@ -1,7 +1,8 @@
 import { useMemo } from "react";
 import { NAO_DISPONIVEL, type DadosAtc, type FichaV1 } from "../types/medicamento";
-import { alertasInteracao, duplicacoes, paresPorVerificar, textoInteracoes, textoMotivo, type AlertaInteracaoV2 } from "../domain/verificador";
+import { alertasInteracao, duplicacoes, mencoesPorPar, paresPorVerificar, textoInteracoes, textoMotivo, type AlertaInteracaoV2 } from "../domain/verificador";
 import type { Campo, GravidadeV2 } from "../domain/esquema";
+import type { Mencao } from "../domain/mencoes";
 import { nomesDistintos } from "../domain/nomes";
 import { JuntarFarmaco } from "./JuntarFarmaco";
 
@@ -26,6 +27,26 @@ function Alerta({ a }: { a: AlertaInteracaoV2 }) {
   );
 }
 
+const CAMPO: Record<Mencao["campo"], string> = { ci: "Contraindicações", intx: "Interações", prec: "Precauções" };
+
+/** O texto de uma ficha nomeia o outro fármaco ou a classe dele: cita-se a frase, sem a interpretar. */
+function Referidos({ mencoes }: { mencoes: Mencao[] }) {
+  return (
+    <div className="mt-2 rounded-lg border-2 border-line px-3 py-2" data-testid="referidos">
+      <p className="font-semibold">O texto das fichas refere esta associação</p>
+      <ul className="mt-1 space-y-2">
+        {mencoes.map((m) => (
+          <li key={m.de.id + m.sobre.id}>
+            <b>{m.de.dci} + {m.sobre.dci}</b>: em <span className={m.campo === "ci" ? "sev s3" : "font-semibold"}>{CAMPO[m.campo]}</span> da ficha de <a href={`#/ficha/${encodeURIComponent(m.de.id)}`} className="text-acc underline">{m.de.dci}</a>:
+            <q className="block pl-3 border-l-4 border-line mt-1">{m.frase}</q>
+          </li>
+        ))}
+      </ul>
+      <p className="text-sm text-mut mt-1">Procura automática pelo nome ou pela classe. Ler a ficha e confirmar no RCM.</p>
+    </div>
+  );
+}
+
 /** Uma ficha sem lista de interações não permite concluir nada: diz-se isso e mostra-se o texto das fichas, sem alterações. */
 function NaoVerificado({ pares }: { pares: [FichaV1, FichaV1][] }) {
   const fichas = [...new Set(pares.flat())];
@@ -33,7 +54,7 @@ function NaoVerificado({ pares }: { pares: [FichaV1, FichaV1][] }) {
     <div className="mt-2" data-testid="nao-verificado">
       <div role="note" className="rounded-lg bg-aviso text-aviso-ink px-3 py-2">
         <p className="font-semibold">Não foi possível verificar: {pares.map(([a, b]) => `${a.dci} + ${b.dci}`).join("; ")}</p>
-        <p className="text-sm">Falta a lista de interações em pelo menos uma das fichas. Ler o texto de cada ficha e confirmar no RCM.</p>
+        <p className="text-sm">Pelo menos uma das fichas não tem a lista de interações revista. Ler o texto de cada ficha e confirmar no RCM.</p>
       </div>
       {fichas.map((f) => (
         <section key={f.id} className="mt-3 text-sm" aria-label={`Texto da ficha de ${f.dci}`}>
@@ -55,6 +76,7 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
   const alertas = useMemo(() => alertasInteracao(selecionadas), [selecionadas]);
   const dup = useMemo(() => duplicacoes(selecionadas, atc), [selecionadas, atc]);
 
+  const referidos = useMemo(() => mencoesPorPar(selecionadas, alertas), [selecionadas, alertas]);
   const porVerificar = useMemo(() => paresPorVerificar(selecionadas, alertas), [selecionadas, alertas]);
 
   return (
@@ -71,8 +93,9 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
           <>
             <h3 className="pt-section-heading font-semibold">Interações registadas</h3>
             {alertas.length === 0
-              ? porVerificar.length === 0 && <p className="font-medium">Sem interações registadas entre estes fármacos.</p>
+              ? porVerificar.length === 0 && referidos.length === 0 && <p className="font-medium">Sem interações registadas entre estes fármacos.</p>
               : <ul className="divide-y divide-line">{alertas.map((a, n) => <Alerta key={n} a={a} />)}</ul>}
+            {referidos.length > 0 && <Referidos mencoes={referidos} />}
             {porVerificar.length > 0 && <NaoVerificado pares={porVerificar} />}
             <h3 className="pt-section-heading font-semibold mt-4">Possível duplicação terapêutica</h3>
             <div data-testid="duplicacoes">

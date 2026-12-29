@@ -15,7 +15,8 @@
 import type { DadosAtc, FichaV1 } from "../types/medicamento";
 import { GRAVIDADE_V1, type Campo, type Fonte, type GravidadeV2 } from "./esquema";
 import { interacoesDeAcom } from "./interacoes";
-import { tagsOf } from "./texto";
+import { mencoes, type Mencao } from "./mencoes";
+import { norm, tagsOf } from "./texto";
 
 export interface AlertaInteracaoV2 {
   tipo: "interacao";
@@ -116,6 +117,12 @@ export function textoMotivo(m: MotivoDuplicacao): string {
 }
 
 /**
+ * Só uma lista revista por uma pessoa permite dizer «sem interações registadas» (D57). A lista de uma ficha por validar,
+ * ou só com a entrada automática do QT, está incompleta: tratá-la como completa calava pares contraindicados.
+ */
+export const temListaRevista = (f: FichaV1): boolean => !!f.validada && (f.int ?? []).some((i) => norm(i[0]).trim() !== "qt");
+
+/**
  * Pares sem alerta em que pelo menos uma das fichas não tem lista de interações (`int`), só texto corrido ou nada.
  * Nestes não se pode dizer «sem interações»: a interface mostra que não foi possível verificar e o texto das fichas.
  */
@@ -123,9 +130,20 @@ export function paresPorVerificar(fichas: FichaV1[], alertas: AlertaInteracaoV2[
   const comAlerta = new Set(alertas.map((x) => [x.a.id, x.b.id].sort().join("|")));
   const out: [FichaV1, FichaV1][] = [];
   fichas.forEach((a, i) => fichas.slice(i + 1).forEach((b) => {
-    if (a.id !== b.id && !(a.int?.length && b.int?.length) && !comAlerta.has([a.id, b.id].sort().join("|"))) out.push([a, b]);
+    if (a.id !== b.id && !(temListaRevista(a) && temListaRevista(b)) && !comAlerta.has([a.id, b.id].sort().join("|"))) out.push([a, b]);
   }));
   return out;
+}
+
+/** Frases das fichas que nomeiam o outro fármaco, nos pares sem alerta grave (ou sem nenhum, se não for contraindicação). */
+export function mencoesPorPar(fichas: FichaV1[], alertas: AlertaInteracaoV2[]): Mencao[] {
+  const par = (x: FichaV1, y: FichaV1) => [x.id, y.id].sort().join("|");
+  const graves = new Set(alertas.filter((x) => x.gravidade === "grave").map((x) => par(x.a, x.b)));
+  const todos = new Set(alertas.map((x) => par(x.a, x.b)));
+  return fichas.flatMap((a, i) => fichas.slice(i + 1).flatMap((b) => {
+    const k = par(a, b);
+    return a.id === b.id || graves.has(k) ? [] : mencoes(a, b).filter((m) => m.campo === "ci" || !todos.has(k));
+  }));
 }
 
 /** Texto das interações da ficha (lista e texto corrido), sem alterações; vazio se não houver. */
