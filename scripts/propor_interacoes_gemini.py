@@ -7,6 +7,8 @@ O Gemini só pode usar alvos do vocabulário do projeto: etiquetas de classe já
 fichas ou DCI/ids de fichas existentes. O script volta a verificar cada alvo e descarta os
 que não existem, para que o verificador de interações os consiga cruzar.
 
+Cada proposta traz uma citação da 4.5, conferida sem IA por scripts/verificar_interacoes.py (D55).
+
 Resultado sempre por validar: etiqueta `interacoes-automaticas` e nota na `fonte`.
 Gravidade: 3 = evitar/contraindicado, 2 = ajustar dose ou vigiar, 1 = menor.
 
@@ -29,11 +31,12 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
 from modelos_ia import Esgotado, Modelos, cadeia  # noqa: E402
+from verificar_interacoes import conferir  # noqa: E402
 
 PROMPT = """És um farmacêutico a estruturar interações medicamentosas para um prontuário em português de Portugal.
 Abaixo está a secção 4.5 (interações) {origem} de {nome} ({dci}).
 Extrai SÓ as interações clinicamente relevantes que o texto descreve. Para cada uma devolve
-[alvo, efeito, gravidade]:
+[alvo, efeito, gravidade, citação]:
 - alvo: UMA ou mais entradas separadas por vírgula, escolhidas EXCLUSIVAMENTE desta lista de classes
   {classes}
   ou o nome em português (DCI, minúsculas, sem sal) de um fármaco desta lista de DCI existentes:
@@ -42,7 +45,10 @@ Extrai SÓ as interações clinicamente relevantes que o texto descreve. Para ca
 - efeito: frase curta em pt-PT com o efeito e a atitude («↑ concentração de X; vigiar/ajustar dose»),
   fiel ao texto; não acrescentes dados que lá não estejam.
 - gravidade: 3 se o texto diz contraindicado/evitar/não usar; 2 se manda ajustar dose, vigiar ou usar com precaução; 1 se menor.
-Responde só com um objeto JSON {{"int": [[alvo, efeito, gravidade], ...]}} (lista vazia se nada servir).
+- citação: a frase ou frases da secção 4.5 que provam o alvo, o sentido do efeito e a gravidade, copiadas à letra, na língua original.
+Cuidado com o sentido: «os níveis aumentam quando se interrompe X» significa que X os DIMINUI. O efeito de uma associação
+(«lopinavir / ritonavir») não é o efeito de um só componente: nesse caso omite. Sem citação clara, omite a interação.
+Responde só com um objeto JSON {{"int": [[alvo, efeito, gravidade, citação], ...]}} (lista vazia se nada servir).
 
 SECÇÃO 4.5:
 {texto}"""
@@ -113,7 +119,7 @@ def main() -> None:
     classes, dcis = vocabulario()
     permitidos = set(classes) | set(dcis)
     hoje = date.today().strftime("%d-%m-%Y")
-    feitos, falhas, descartados = [], [], []
+    feitos, falhas, descartados, recusadas, provas = [], [], [], [], []
     for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
         if len(feitos) >= a.limite or sem_modelo:
             break
@@ -148,14 +154,19 @@ def main() -> None:
                 continue
             novas = []
             for item in lst:
-                if not (isinstance(item, list) and len(item) == 3 and isinstance(item[1], str) and item[2] in (1, 2, 3)):
+                # conferência sem IA com a secção 4.5 (D55): na dúvida, a interação não entra
+                certo, motivo = conferir(item, s["secoes"]["4.5"], f["dci"])
+                if not certo:
+                    recusadas.append({"id": f["id"], "proposta": item, "motivo": motivo})
                     continue
+                citacao, item = item[3], certo
                 alvos = [x.strip() for x in str(item[0]).split(",") if x.strip()]
                 bons = [x if x in classes else dcis[norm(x)] for x in alvos if x in classes or norm(x) in dcis]
                 bons = [x for x in bons if norm(x) != norm(f["dci"])]
                 descartados += [{"id": f["id"], "alvo": x} for x in alvos if x not in classes and norm(x) not in dcis]
                 if bons:
                     novas.append([", ".join(dict.fromkeys(bons)), item[1].strip(), item[2]])
+                    provas.append({"id": f["id"], "int": novas[-1], "citacao": citacao.strip()})
             antigo = json.dumps(f, ensure_ascii=False, indent=k)
             if antigo not in txt:
                 falhas.append({"id": f["id"], "erro": "formato da ficha no ficheiro não reconhecido"})
@@ -173,10 +184,11 @@ def main() -> None:
         if mudou:
             json.loads(txt)
             p.write_text(txt, encoding="utf-8")
-    res = {"modelo": modelo, "fichas": feitos, "falhas": falhas, "alvos_descartados": descartados}
+    res = {"modelo": modelo, "fichas": feitos, "falhas": falhas, "alvos_descartados": descartados,
+           "recusadas": recusadas, "provas": provas}
     if a.relatorio:
         Path(a.relatorio).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({"fichas": len(feitos), "falhas": len(falhas), "descartados": len(descartados)}))
+    print(json.dumps({"fichas": len(feitos), "falhas": len(falhas), "descartados": len(descartados), "recusadas": len(recusadas)}))
 
 
 if __name__ == "__main__":

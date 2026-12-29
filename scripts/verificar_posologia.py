@@ -47,7 +47,7 @@ CONJUNTO = re.compile(r"colchicin|al[ie]s[qk]u?iren|concomitante|conjunta|co-?ad
 DIZ_CI = re.compile(r"contraindic|contra-indic|n[ãa]o\s+(deve\w*\s+(ser\s+)?)?(administrad|administrar|utilizar|utilizad|usar|usad|tomar)", re.I)
 AMBIGUO = re.compile(r"n[ãa]o recomendad[oa]\s*/\s*contraindicad", re.I)
 # Modelo de formato do pedido copiado para a ficha (fluvastatina, PR 162).
-MODELO = re.compile(r"\bClCr\s+a\s*[–-]\s*b\b|<\s*c\s*:|<idade>|Indicação: dose, via|:\s*ajuste\s*(;|\.?\s*$)", re.I)
+MODELO = re.compile(r"\bClCr\s+a\s*[–-]\s*b\b|<\s*c\s*:|<idade>|Indicação: dose, via|(?:Início|Máx\.|Duração|Ajuste(?: da dose)?):\s*(?:…|\.\.\.|A fonte não)|:\s*ajuste\s*(;|\.?\s*$)", re.I)
 # D42: a marca só serve para dúvidas da própria fonte; o tradutor chegou a pô-la em contraindicações claras.
 PRECAUCAO = re.compile(r"\(por precaução, dúvida na fonte:[^)]*\)", re.I)
 MARCA_ANTIGA = re.compile(r"\(por precaução:", re.I)
