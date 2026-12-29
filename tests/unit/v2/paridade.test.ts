@@ -53,7 +53,7 @@ const pt = listaPT(c);
 
 interface BandaV1 { t: string; lo: number | null; hi: number | null; tfg: boolean; cont: boolean }
 const renalV1 = vm.runInNewContext([
-  ...["function bands(", "const BAND_COND=", "function bandFora(", "function bandHits(", "const BAND_P=", "const BAND_UN=", "function bandLim0(", "const BAND_KW=", "function bandKw(", "function bandLim("].map(trecho),
+  ...["function bands(", "const BAND_COND=", "function bandFora(", "function bandHits(", "function bandEm(", "const BAND_P=", "const BAND_UN=", "function bandLim0(", "const BAND_KW=", "function bandKw(", "function bandLim("].map(trecho),
   "({bands,bandHits})",
 ].join("\n")) as { bands: (s?: string) => BandaV1[]; bandHits: (B: BandaV1[], r: { cg: number; egfr: number }) => { b: BandaV1 }[] };
 

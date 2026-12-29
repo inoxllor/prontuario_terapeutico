@@ -4,12 +4,14 @@ import {
   type Escala,
 } from "../domain/escalas";
 import { calcularDosePeso } from "../domain/dosePeso";
+import { AJUDA_NUMERO, lerNumero } from "../domain/numero";
 import { CalculadoraRenal, useFuncaoRenal } from "./CalculadoraRenal";
 
 /** Fase 4: calculadoras clínicas. Os valores ficam só na memória da página (não se guardam dados do doente). */
 
 const campo = "mt-1 w-full rounded-lg border border-line bg-bg px-3 py-2 text-base";
-const num = (s: string) => { const n = parseFloat(s.replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
+const num = (s: string) => lerNumero(s);
+const numDose = (s: string) => lerNumero(s, true);
 const fmt = (x: number, casas = 1) => x.toLocaleString("pt-PT", { maximumFractionDigits: casas, minimumFractionDigits: casas });
 
 const LISTA = [
@@ -43,11 +45,12 @@ function Cartao({ escala, titulo, children }: { escala?: Escala; titulo: string;
 function Caixa({ label, valor, mudar, nome }: { label: string; valor: boolean; mudar: (v: boolean) => void; nome: string }) {
   return <label className="flex items-start gap-2 min-h-11 py-1"><input type="checkbox" name={nome} checked={valor} onChange={(e) => mudar(e.target.checked)} className="mt-1 size-5 shrink-0" /> <span>{label}</span></label>;
 }
-function Numero({ label, valor, mudar, nome }: { label: string; valor: string; mudar: (v: string) => void; nome: string }) {
-  return <label className="text-sm">{label}<input className={campo} inputMode="decimal" name={nome} value={valor} onChange={(e) => mudar(e.target.value)} /></label>;
+function Numero({ label, valor, mudar, nome, ler = num }: { label: string; valor: string; mudar: (v: string) => void; nome: string; ler?: (s: string) => number }) {
+  const mau = valor.trim() !== "" && Number.isNaN(ler(valor));
+  return <label className="text-sm">{label}<input className={campo} inputMode="decimal" name={nome} value={valor} aria-invalid={mau || undefined} onChange={(e) => mudar(e.target.value)} />{mau && <span className="block mt-1 text-xs font-medium" data-testid="numero-mau">{AJUDA_NUMERO}</span>}</label>;
 }
 function Resultado({ children, vazio }: { children: ReactNode; vazio?: boolean }) {
-  return <div className="pt-card-muted mt-4 p-3 md:p-4" aria-live="polite" data-testid="resultado">{vazio ? <p className="text-mut text-sm">Preencha os campos obrigatórios.</p> : children}</div>;
+  return <div className="pt-card-muted mt-4 p-3 md:p-4" aria-live="polite" data-testid="resultado">{vazio ? <p className="text-mut text-sm">Preencha os campos obrigatórios. Se já estão preenchidos, confirme os valores e as unidades.</p> : children}</div>;
 }
 const Criterios = ({ itens }: { itens: string[] }) => itens.length ? <ul className="text-sm mt-1 list-disc pl-5">{itens.map((c) => <li key={c}>{c}</li>)}</ul> : null;
 
@@ -58,8 +61,10 @@ function CalcDosePeso() {
   const [d, setD] = useState({ peso: "", dosePorKg: "", unidade: "mg", base: "", tomas: "", maxToma: "", maxDia: "", conc: "" });
   const set = (k: keyof typeof d) => (v: string) => setD((o) => ({ ...o, [k]: v }));
   const u = d.unidade;
-  const r = d.base === "toma" || d.base === "dia"
-    ? calcularDosePeso({ peso: num(d.peso), dosePorKg: num(d.dosePorKg), base: d.base, tomasPorDia: num(d.tomas), maxToma: num(d.maxToma), maxDia: num(d.maxDia), concentracao: num(d.conc) })
+  // Um máximo escrito que não se lê não pode passar por «sem máximo».
+  const mau = [d.maxToma, d.maxDia, d.conc].some((x) => x.trim() && !(numDose(x) > 0));
+  const r = !mau && (d.base === "toma" || d.base === "dia")
+    ? calcularDosePeso({ peso: num(d.peso), dosePorKg: numDose(d.dosePorKg), base: d.base, tomasPorDia: num(d.tomas), maxToma: numDose(d.maxToma), maxDia: numDose(d.maxDia), concentracao: numDose(d.conc) })
     : null;
   return (
     <section id="calc-dose-peso" aria-labelledby="t-dose-peso" className="pt-card p-4 md:p-5 scroll-mt-4" data-testid="calc-dose-peso">
@@ -70,13 +75,13 @@ function CalcDosePeso() {
       <p className="text-sm text-mut mb-3">Escreva a dose e o máximo que leu na ficha ou no RCM. A calculadora só faz a conta: não lê a ficha nem escolhe a dose.</p>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <Numero label="Peso (kg)" nome="dp-peso" valor={d.peso} mudar={set("peso")} />
-        <Numero label={`Dose (${u}/kg)`} nome="dp-dose" valor={d.dosePorKg} mudar={set("dosePorKg")} />
+        <Numero label={`Dose (${u}/kg)`} nome="dp-dose" valor={d.dosePorKg} mudar={set("dosePorKg")} ler={numDose} />
         <label className="text-sm">Unidade<select className={campo} name="dp-unidade" value={u} onChange={(e) => set("unidade")(e.target.value)}><option>mg</option><option>µg</option><option>UI</option></select></label>
         <label className="text-sm">Esta dose é<select className={campo} name="dp-base" value={d.base} onChange={(e) => set("base")(e.target.value)}><option value="">Escolher…</option><option value="toma">por toma</option><option value="dia">por dia (total)</option></select></label>
         <Numero label="Tomas por dia" nome="dp-tomas" valor={d.tomas} mudar={set("tomas")} />
-        <Numero label={`Máximo por toma (${u})`} nome="dp-max-toma" valor={d.maxToma} mudar={set("maxToma")} />
-        <Numero label={`Máximo por dia (${u})`} nome="dp-max-dia" valor={d.maxDia} mudar={set("maxDia")} />
-        <Numero label={`Concentração (${u}/mL, opcional)`} nome="dp-conc" valor={d.conc} mudar={set("conc")} />
+        <Numero label={`Máximo por toma (${u})`} nome="dp-max-toma" valor={d.maxToma} mudar={set("maxToma")} ler={numDose} />
+        <Numero label={`Máximo por dia (${u})`} nome="dp-max-dia" valor={d.maxDia} mudar={set("maxDia")} ler={numDose} />
+        <Numero label={`Concentração (${u}/mL, opcional)`} nome="dp-conc" valor={d.conc} mudar={set("conc")} ler={numDose} />
       </div>
       <Resultado vazio={!r}>{r && <>
         <p><span className="text-2xl font-bold" data-testid="valor">{dose(r.toma)}</span> {u} por toma, {num(d.tomas)}×/dia · <b>{dose(r.dia)}</b> {u} por dia{r.volume !== null && <> · <b data-testid="volume">{dose(r.volume)}</b> mL por toma</>}</p>

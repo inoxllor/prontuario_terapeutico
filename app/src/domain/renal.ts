@@ -45,11 +45,25 @@ export interface ResultadoRenal {
 
 export const UMOL_POR_MG = 88.4;
 
+/** Creatinina em mg/dL, altura em cm e peso em kg fora destes limites são quase sempre um erro de unidade ou de escrita (D58). */
+export const LIMITES_RENAIS = { creatinina: [0.1, 30], altura: [120, 250], peso: [20, 400] } as const;
+const foraDe = (x: number, [min, max]: readonly [number, number]) => x > 0 && (x < min || x > max);
+
+/** O que confirmar quando um valor não é possível num adulto; null se não houver nada a apontar. */
+export function valorImplausivel(d: DadosRenais): string | null {
+  const mg = d.unidade === "umol" ? d.creatinina / UMOL_POR_MG : d.creatinina;
+  if (foraDe(mg, LIMITES_RENAIS.creatinina)) return `Creatinina de ${d.creatinina.toLocaleString("pt-PT")} ${d.unidade === "umol" ? "µmol/L" : "mg/dL"} não é possível: confirme o valor e a unidade.`;
+  if (d.altura !== undefined && foraDe(d.altura, LIMITES_RENAIS.altura)) return "Altura fora do possível num adulto: escreva em centímetros (ex.: 170).";
+  if (foraDe(d.peso, LIMITES_RENAIS.peso)) return "Peso fora do possível num adulto: confirme o valor em quilogramas.";
+  return null;
+}
+
 export function calcularRenal(d: DadosRenais): ResultadoRenal | null {
   const { idade: a, peso: w, altura: h } = d;
   const F = d.sexo === "F";
   const scrReal = d.unidade === "umol" ? d.creatinina / UMOL_POR_MG : d.creatinina;
   if (!(a >= 18 && a <= 120 && w > 0 && scrReal > 0 && Number.isFinite(a) && Number.isFinite(w) && Number.isFinite(scrReal))) return null;
+  if (valorImplausivel(d)) return null;
   const scr = d.arredondar && scrReal < 1 ? 1 : scrReal;
   const cgCom = (peso: number) => ((140 - a) * peso) / (72 * scr) * (F ? 0.85 : 1);
 
@@ -170,6 +184,13 @@ export interface EscalaoDoDoente { escalao: Escalao; valor: number; usaTfg: bool
  * segmentos que continuam um escalão). Lista vazia NÃO significa que não haja ajuste. Igual a `bandHits` da v1.
  */
 export function escaloesAplicaveis(lista: Escalao[], r: Pick<ResultadoRenal, "cg" | "tfge">): EscalaoDoDoente[] {
+  const n = regrasEm(lista, r, 0);
+  if (n.length) return n;
+  // «<30: …; >30: …»: o valor exato (30) não está em nenhum; fica no de menor função renal (opção defensiva, D58).
+  const abaixo = regrasEm(lista, r, -1);
+  return abaixo.length && regrasEm(lista, r, 1).length ? abaixo : [];
+}
+function regrasEm(lista: Escalao[], r: Pick<ResultadoRenal, "cg" | "tfge">, desvio: number): EscalaoDoDoente[] {
   const out: EscalaoDoDoente[] = [];
   let anterior: EscalaoDoDoente | null = null;
   for (const e of lista) {
@@ -180,7 +201,7 @@ export function escaloesAplicaveis(lista: Escalao[], r: Pick<ResultadoRenal, "cg
     }
     const v = e.usaTfg ? r.tfge : r.cg;
     // Compara-se o valor inteiro, arredondado para baixo: 30,5 fica em «15–30» e não em «>30» (opção defensiva).
-    const n = Math.floor(v);
+    const n = Math.floor(v) + desvio;
     anterior = n >= e.min && n <= e.max ? { escalao: e, valor: v, usaTfg: e.usaTfg } : null;
     if (anterior) out.push(anterior);
   }

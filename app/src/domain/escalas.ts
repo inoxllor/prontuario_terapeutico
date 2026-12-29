@@ -156,9 +156,10 @@ export interface DadosCurb65 {
 }
 export interface ResultadoCurb65 { pontos: number; criterios: string[]; mortalidade: string; interpretacao: string }
 
+/** «12/8» (cmHg) e valores trocados não dão pontuação: contariam como hipotensão (D58). */
 export function calcularCurb65(d: DadosCurb65): ResultadoCurb65 | null {
   const ureiaMmol = d.unidadeUreia === "mg" ? d.ureia / UREIA_MG_POR_MMOL : d.ureia;
-  if (!(ureiaMmol >= 0 && d.frequenciaRespiratoria > 0 && d.sistolica > 0 && d.diastolica > 0 && d.idade >= 18 && d.idade < 130)) return null;
+  if (!(ureiaMmol >= 0 && d.frequenciaRespiratoria > 0 && d.sistolica >= 30 && d.diastolica > 0 && d.diastolica <= d.sistolica && d.idade >= 18 && d.idade < 130)) return null;
   const c: [boolean, string][] = [
     [d.confusao, "Confusão (C)"],
     [ureiaMmol > 7, "Ureia > 7 mmol/L (U)"],
@@ -223,8 +224,9 @@ export function pontosSpo2(spo2: number, escala2: boolean, oxigenio: boolean): n
   return faixa(spo2, [[94, 1], [96, 2], [Infinity, 3]]); // ≥ 93 % com oxigénio
 }
 
+/** SpO₂ «0,95» e TA «12» não dão pontuação (D58). */
 export function calcularNews2(d: DadosNews2): ResultadoNews2 | null {
-  if (!(d.frequenciaRespiratoria > 0 && d.spo2 > 0 && d.spo2 <= 100 && d.sistolica > 0 && d.pulso > 0 && d.temperatura > 25 && d.temperatura < 45)) return null;
+  if (!(d.frequenciaRespiratoria > 0 && d.spo2 >= 30 && d.spo2 <= 100 && d.sistolica >= 30 && d.pulso > 0 && d.temperatura > 25 && d.temperatura < 45)) return null;
   const parciais = [
     { parametro: "Frequência respiratória", pontos: faixa(d.frequenciaRespiratoria, [[8, 3], [11, 1], [20, 0], [24, 2], [Infinity, 3]]) },
     { parametro: d.escala2 ? "SpO₂ (escala 2)" : "SpO₂ (escala 1)", pontos: pontosSpo2(d.spo2, d.escala2, d.oxigenio) },

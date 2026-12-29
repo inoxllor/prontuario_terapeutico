@@ -5,6 +5,8 @@ Um sinal é só uma suspeita: confirma-se na fonte antes de lhe chamar erro. Reg
 - maximo: o «Máx.» de uma indicação é inferior à dose dessa mesma indicação;
 - ddd: a maior dose diária da ficha é muito inferior, ou a menor muito superior, à dose diária definida pela OMS
   (WHO Collaborating Centre, atcddd.fhi.no; é uma medida estatística e não uma dose recomendada);
+- semdose: uma linha diz quando dar ou repetir, mas não quanto;
+- ausente: a dose não aparece em lado nenhum da fonte (muitas vezes é outra apresentação ou a soma de vários comprimidos);
 - unidade: o número da ficha só existe na fonte com outra unidade (mg em vez de µg);
 - periodo: a ficha dá uma dose por dia que na fonte só existe por semana ou mês, ou o contrário.
 
@@ -14,6 +16,7 @@ Um sinal é só uma suspeita: confirma-se na fonte antes de lhe chamar erro. Reg
 from __future__ import annotations
 
 import argparse
+import gzip
 import html
 import json
 import re
@@ -44,10 +47,15 @@ def unidade(u: str) -> tuple[str, float]:
 
 
 def valor(n: str) -> float:
-    return float(_norm(n))
+    """Vírgula = decimais; ponto seguido de três algarismos = milhares (fichas e documentos em português e espanhol)."""
+    n = re.sub(r"[ \u00a0\u202f]", "", n)
+    n = re.sub(r"(?<=\d)\.(?=\d{3}(?!\d))", "", n) if not n.startswith("0.") else n
+    partes = n.replace(",", ".").split(".")
+    return float(partes[0] + ("." + "".join(partes[1:]) if partes[1:] else ""))
 
 
-VEZ = re.compile(r"(\d+)(?:\s*(?:[-–]|ou|a)\s*(\d+))?\s*(?:×|x|vezes)\s*(?:/|por|ao|em cada)\s*(dia|semana|m[êe]s)", re.I)
+PALAVRA = {"uma": 1, "una": 1, "duas": 2, "dos": 2, "três": 3, "tres": 3, "quatro": 4, "cuatro": 4}
+VEZ = re.compile(r"(\d+|uma|una|duas|dos|tr[êe]s|quatro|cuatro)(?:\s*(?:[-–]|ou|a)\s*(\d+))?\s*(?:×|x|vez(?:es)?|veces)\s*(?:/|por|ao|al|a la|à|em cada|cada)\s*(d[ií]a|semana|m[êe]s)", re.I)
 CADA = re.compile(r"(?:cada|em|de)\s*(\d+)(?:\s*(?:[-–]|ou|a|em)\s*(\d+))?\s*(h\b|horas|dias|semanas|meses)", re.I)
 TOMAS = re.compile(r"em\s+(\d+)(?:\s*[-–a]\s*(\d+))?\s*(?:tomas|administrações|doses)", re.I)
 MAX = re.compile(r"\bm[áa]x(?:\.|imo|ima)?\b", re.I)
@@ -56,17 +64,18 @@ MAX = re.compile(r"\bm[áa]x(?:\.|imo|ima)?\b", re.I)
 def por_dia(depois: str) -> tuple[float, float, str] | None:
     """Vezes por dia (mín., máx.) do texto logo a seguir à dose; None se não se perceber."""
     t = depois[:70]
-    if re.match(r"\s*(?:/|por |ao )\s*(?:dia|24\s*h)", t, re.I) or re.match(r"\s*(?:di[áa]ri[oa]s?|por dia)", t, re.I):
+    if re.match(r"\s*(?:/|por |ao )\s*(?:dia|24\s*h)", t, re.I) or re.match(r"\s*(?:di[áa]ri[oa]s?|diari[oa]s?|por d[ií]a|al d[ií]a)", t, re.I):
         return 1, 1, "dia"
-    if re.match(r"\s*(?:/|por )\s*semana", t, re.I):
+    if re.match(r"\s*(?:/|por |a la |à )\s*(?:semana|semanal)|\s*semana(?:l|is|les)\b", t, re.I):
         return 1 / 7, 1 / 7, "semana"
     m, c = VEZ.search(t), CADA.search(t)
     corte = DOSE.search(t)
     fim = corte.start() if corte else len(t)
     if m and m.start() <= fim:
-        a, b = int(m[1]), int(m[2] or m[1])
+        a = PALAVRA.get(m[1].lower()) or int(m[1])
+        b = int(m[2] or a)
         d = {"d": 1, "s": 7, "m": 30}[m[3][0].lower()]
-        return a / d, b / d, m[3].lower()
+        return a / d, b / d, "dia" if d == 1 else m[3].lower()
     if c and c.start() <= fim and not c[0].lower().startswith(("em ", "de ")) or (c and c.start() <= fim and re.match(r"(em|de)\s*\d+\s*(?:em|/)", c[0], re.I)):
         a, b = int(c[1]), int(c[2] or c[1])
         h = {"h": 1, "d": 24, "s": 168, "m": 720}[c[3][0].lower()]
@@ -94,6 +103,8 @@ def ler(texto: str) -> list[dict]:
 
 
 def r_maximo(f: dict) -> list[str]:
+    if "+" in f["dci"]:
+        return []  # o máximo é de um dos componentes
     s = []
     for campo in ("pos", "ped"):
         D = ler(f.get(campo))
@@ -180,6 +191,27 @@ def r_unidade(f: dict, fonte: str) -> list[str]:
     return s
 
 
+def r_ausente(f: dict, fonte: str) -> list[str]:
+    """Doses da posologia cujo valor não aparece em lado nenhum da fonte (nem noutra unidade, nem como produto simples)."""
+    nums = {round(valor(x), 6) for x in re.findall(N, fonte)}
+    s = []
+    for d in ler(f.get("pos")):
+        for v in {d["lo"], d["hi"]}:
+            if not any(round(v * k, 6) in nums for k in (1, 1000, 0.001, 1e-6, 1e6)):
+                s.append(f"{v:g} {d['tipo']} não aparece na fonte | «…{d['txt']}…»")
+    return s
+
+
+QUANTIDADE = re.compile(r"\d\s*(?:[a-zA-Zµ%.]*)?(?:mg|µg|mcg|g\b|U\.?I|MUI|M\.U|milh|m[lL]\b|%|mEq|mmol|MBq)|aplica|gota|comp|cáps|pulver|inala|saquet|supos|óvulo|ampola|pastilh|sistema|adesivo|penso|implant|colher|dose|frasco|enema|anel|camada|creme|pomada|gel|champô|embalag|quantidade|cutânea|tópic|sess|\buma?\b", re.I)
+REPETE = re.compile(r"×/|cada \d|/dia|repetir|por dia", re.I)
+
+
+def r_semdose(f: dict) -> list[str]:
+    """Linhas «Indicação: …» que dizem quando dar ou repetir, mas não quanto (caso da adrenalina na asma)."""
+    return [f"linha sem dose | «{x[:160]}»" for x in str(f.get("pos") or "").split("\n")
+            if REPETE.search(x) and not QUANTIDADE.search(x) and not re.match(r"\s*(?:Duração|Administração|ECG|Esquema)", x)]
+
+
 SEM = re.compile(r"\bseman|\bweek|\bsemaine|\bt[ýy]dn|\bhebdo", re.I)
 
 
@@ -210,6 +242,7 @@ def main() -> None:
     ap.add_argument("fichas")
     ap.add_argument("--ddd", default="", help="cópia local das DDD; sem ela a regra ddd não corre")
     ap.add_argument("--fator", type=float, default=5)
+    ap.add_argument("--fontes", default="", help="documentos guardados por descarregar_fontes.py, para as fichas sem fonte no repositório")
     ap.add_argument("--ids", default="")
     ap.add_argument("--saida", default="")
     a = ap.parse_args()
@@ -219,14 +252,18 @@ def main() -> None:
     cod = {f["id"]: atc.get(f["id"], {}).get("codigos") or [] for f in L}
     tab = ddds({c for v in cod.values() for c in v}, Path(a.ddd)) if a.ddd else {}
     sec, res, conta = ler_secoes(), [], Counter()
+    if a.fontes:
+        for k, v in json.loads(gzip.decompress(Path(a.fontes).read_bytes())).items():
+            sec.setdefault(k, {"secoes": v.get("secoes", v)})
     for f in L:
         S = sec.get(f["id"], {}).get("secoes", {})
-        sinais = {"maximo": r_maximo(f), "ddd": r_ddd(f, cod[f["id"]], tab, a.fator)}
+        sinais = {"maximo": r_maximo(f), "ddd": r_ddd(f, cod[f["id"]], tab, a.fator), "semdose": r_semdose(f)}
         conta["com_dose_diaria_lida"] += any(d["dia"] for d in ler(f.get("pos")))
         conta["com_ddd"] += any(c in tab for c in cod[f["id"]])
         if tem_fonte(S):
             conta["com_fonte"] += 1
             s42 = _limpar(S.get("4.2"))
+            sinais["ausente"] = r_ausente(f, " ".join(_limpar(v) for v in S.values()))
             sinais["unidade"] = r_unidade(f, " ".join(_limpar(v) for v in S.values()))
             sinais["periodo"] = r_periodo(f, s42)
         sinais = {k: v for k, v in sinais.items() if v}
