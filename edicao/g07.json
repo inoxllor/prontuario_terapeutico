@@ -961,11 +961,11 @@
   "cod": "7.4.2.2",
   "marcas": "A confirmar no Infomed.",
   "apres": "A confirmar apresentações em Portugal (FT de referência: TOLTERODINA NEO CINFA 4 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG).",
-  "ind": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.1.",
-  "ea": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.8.",
-  "ci": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.3.",
-  "prec": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.4.",
-  "intx": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.5.",
+  "ind": "Tratamento sintomático da incontinência de urgência, da polaquiúria e da urgência na bexiga hiperativa.",
+  "ea": "Muito frequentes: boca seca, cefaleias. Frequentes: tonturas, sonolência, olho seco, visão alterada, palpitações, dispepsia, obstipação, dor abdominal, disúria, retenção urinária, cansaço. Graves: angioedema, reações anafilactoides, arritmia, insuficiência cardíaca, confusão, alucinações.",
+  "ci": "Hipersensibilidade; retenção urinária; glaucoma de ângulo fechado não controlado; miastenia grave; colite ulcerosa grave; megacólon tóxico.",
+  "prec": "Obstrução urinária com risco de retenção; obstrução gastrointestinal (como estenose pilórica); doença renal ou hepática; neuropatia autonómica; hérnia do hiato. Prolonga o QTc: precaução com QT longo, alterações eletrolíticas, bradicardia, cardiopatia ou outros fármacos que prolongam o QT.",
+  "intx": "Inibidores potentes do CYP3A4 (eritromicina, claritromicina, cetoconazol, itraconazol, inibidores da protease): aumentam a tolterrodina; evitar. Antiarrítmicos das classes IA e III (quinidina, procainamida, amiodarona, sotalol): risco de prolongamento do QT. Outros antimuscarínicos: efeitos aditivos. Agonistas colinérgicos: reduzem o efeito. Metoclopramida e cisaprida: podem ter menor efeito.",
   "int": [
     [
       "qt",
@@ -973,16 +973,16 @@
       2
     ]
   ],
-  "pos": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2.",
-  "ir": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência renal).",
-  "ih": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (insuficiência hepática).",
-  "ped": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.2 (população pediátrica).",
-  "gr": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6.",
-  "al": "Informação não disponível ou não validada. Rascunho: consultar a FT (CIMA), secção 4.6 (amamentação).",
-  "tags": "rascunho-cima, qt",
+  "pos": "Bexiga hiperativa (adultos, incluindo idosos; cápsula de libertação prolongada): 4 mg 1×/dia PO. Se efeitos adversos incómodos, reduzir para 2 mg 1×/dia.\nReavaliar o efeito ao fim de 2–3 meses.\nModo de tomar: engolir a cápsula inteira, com ou sem alimentos.",
+  "ir": "TFG <30: 2 mg 1×/dia; restantes graus: precaução.",
+  "ih": "Insuficiência hepática: 2 mg 1×/dia.",
+  "ped": "Não recomendado (eficácia não demonstrada).",
+  "gr": "Não recomendada (toxicidade reprodutiva em animais).",
+  "al": "Evitar durante o aleitamento.",
+  "tags": "rascunho-cima, qt, traducao-automatica",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77250/FT_77250.html",
-  "fonte": "Ficha técnica TOLTERODINA NEO CINFA 4 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG (AEMPS/CIMA, Espanha, nreg 77250), de 26-09-2020, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português."
+  "fonte": "Ficha técnica TOLTERODINA NEO CINFA 4 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG (AEMPS/CIMA, Espanha, nreg 77250), de 26-09-2020, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8 da ficha técnica espanhola. Não validado."
 },
 {
   "id": "vardenafil",
