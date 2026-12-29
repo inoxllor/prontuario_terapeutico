@@ -242,3 +242,22 @@ describe("fontes (D40)", () => {
     expect(tem({ "4.1": "Anticoncepción oral", "4.2": "" })).toBe(false);
   });
 });
+
+describe("normalizar_posologia_gemini: a forma muda, as doses não (D48)", () => {
+  const antes = { pos: "Dor: 2 comprimidos duas vezes por dia, a cada 12 horas, durante 7 a 10 dias; máximo 1 000 mg por dia.", ir: "Grave: contraindicado.", ih: "", ped: "" };
+  const conserva = (depois, comp = "200 mg") => py(`from normalizar_posologia_gemini import conserva
+print(json.dumps(conserva(D["a"], D["d"], D["c"])))`, { a: antes, d: { ...antes, ...depois }, c: comp });
+  const bom = "Dor: 400 mg (2 comprimidos) PO 2×/dia, cada 12 h, 7–10 dias. Máx.: 1000 mg/dia.";
+  it("aceita a mesma posologia noutra forma, com os mg calculados", () => {
+    expect(conserva({ pos: bom })).toEqual({ erros: [], rever: [] });
+  });
+  it("recusa dose, unidade, frequência ou duração trocadas", () => {
+    expect(conserva({ pos: bom.replace("400", "500") }).erros.join()).toMatch(/números novos: 500/);
+    expect(conserva({ pos: bom.replace("1000 mg", "1000 µg") }).erros.join()).toMatch(/dose que mudou ou desapareceu: 1000 mg/);
+    expect(conserva({ pos: bom.replace("2×", "3×") }).erros.join()).toMatch(/frequência que mudou/);
+    expect(conserva({ pos: bom.replace("dias", "semanas") }).erros.join()).toMatch(/tempo que mudou/);
+  });
+  it("recusa perder uma contraindicação", () => {
+    expect(conserva({ pos: bom, ir: "Grave: evitar." }).erros.join()).toMatch(/perdeu-se «contraindicação»/);
+  });
+});

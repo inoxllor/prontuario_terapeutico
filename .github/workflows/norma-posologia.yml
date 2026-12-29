@@ -1,0 +1,62 @@
+name: Normalizar posologia (D48)
+
+# Só manual. Reescreve a forma da posologia já publicada com um modelo gratuito, sem mudar doses
+# (scripts/normalizar_posologia_gemini.py confere número a número). O resultado fica no ramo gemini/norma
+# para ser lido e integrado por PR; nada vai diretamente para a main. As fichas validadas só geram propostas.
+on:
+  workflow_dispatch:
+    inputs:
+      validadas:
+        description: "true = só propostas para as fichas validadas"
+        required: false
+        default: "false"
+      limite:
+        description: "N.º máximo de fichas"
+        required: false
+        default: "700"
+      ids:
+        description: "Só estas fichas (ids separados por vírgula)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-traducao
+  cancel-in-progress: false
+
+jobs:
+  normalizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Reescrever e conferir
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          VALIDADAS: ${{ inputs.validadas }}
+          LIMITE: ${{ inputs.limite }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          ARGS=(--limite "$LIMITE" --tempo-max 4200 --relatorio docs/revisoes/norma-posologia-relatorio.json)
+          if [ -n "$IDS" ]; then ARGS+=(--ids "$IDS"); fi
+          if [ "$VALIDADAS" = "true" ]; then ARGS+=(--validadas); fi
+          python3 -u scripts/normalizar_posologia_gemini.py "${ARGS[@]}"
+      - name: Guardar no ramo gemini/norma
+        run: |
+          if [ -z "$(git status --porcelain edicao docs)" ]; then echo "Nada de novo."; exit 0; fi
+          git config user.name "gemini-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b gemini/norma
+          git add edicao docs
+          git commit -m "data: posologia na forma da norma D48, por integrar"
+          git push --force origin gemini/norma
