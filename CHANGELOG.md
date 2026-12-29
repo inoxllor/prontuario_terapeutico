@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Posologia com as mg à vista (pedido do RG, 29-12-2026) em três fichas não validadas: cistina + piridoxina (6 cápsulas = 1800 mg + 300 mg por dia), e a composição na posologia do Synalar N e do Oto-Synalar N. Doses inalteradas. Dimicina oral registada como sem fonte (P16).
+
 - Ficha nova, por validar: **acetonido de fluocinolona + neomicina** (Synalar N creme), a partir de um resumo do indice.eu com a origem citada (D46). Saem da lista de DCI em falta a bacitracina isolada e a bacitracina + neomicina para a pele, sem medicamento comercializado em Portugal (decisão do RG, 29-12-2026). Cistina + piridoxina (Onglinex): máximo de 6 cápsulas por dia, com aviso de neuropatia (decisão do RG).
 
 - Duas fichas novas, por validar, a partir de documentos enviados pelo RG (29-12-2026): **acetonido de fluocinolona + neomicina + polimixina B** auricular (RCM do Oto-Synalar N) e **cistina + piridoxina** (folheto do Onglinex; D45). Secções guardadas em `docs/revisoes/infomed/2026-12-29-secoes-documentos-rg.json.gz`.

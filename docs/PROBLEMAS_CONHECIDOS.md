@@ -14,4 +14,5 @@
 | P13 | Média | Campo `vias` vazio nas 459 fichas; vias apenas deduzidas; 16 fichas sem via deduzível (ex.: soluções para perfusão, insulinas) | Revisão do relatório; tarefa 2.2b |
 | P14 | Baixa | Fichas do utilizador ainda com o localStorage como fonte (cópia em IndexedDB), por compatibilidade com a v1 | Troca 1.8 |
 | P15 | Baixa | Acessibilidade: testes automáticos sem violações; falta teste manual com leitor de ecrã (VoiceOver/TalkBack) | RG ou utilizador de teste |
+| P16 | Média | Bacitracina + neomicina oral (Dimicina comprimidos, 1.1.7) sem ficha: comercializada em Portugal, mas o Infomed não disponibiliza o RCM, não há FT na CIMA, o indice.eu só descreve a pomada e o RG não encontrou o documento (29-12-2026) | Fica na lista como sem fonte; criar a ficha só com RCM ou folheto |
 | P11 | Baixa | Fichas do utilizador só no navegador, sem cópia de segurança automática | IndexedDB + exportação na v2 |
