@@ -65,6 +65,10 @@ Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. 
   · Titulação, casos graves, duração e administração em frases curtas à parte, com rótulo («Ajuste da dose: …», «Idosos: …», «Administração: …»). Nada de texto corrido copiado da fonte.
   · Dose sempre em massa (mg, µg, g ou UI) e só depois as unidades entre parênteses: «400 mg (2 comprimidos de 200 mg) PO 2×/dia». Quando a fonte conta comprimidos, multiplicar pela dosagem do nome acima. Associações: «75 mg de tramadol + 650 mg de paracetamol (1 comprimido)». Se a dosagem por unidade não constar, manter as unidades e acabar com «[A fonte não indica a dosagem por unidade]».
   · Formas fixas: PO, SL, IV, IM, SC, via tópica; 1×/dia, 2×/dia; «cada 12 h» (não trocar «cada 12 h» por «2×/dia» nem o inverso); intervalos com traço, «400–800 mg»; «Máx.: 30 mg/dia».
+  · Dose diária repartida: «800 mg/dia PO em 2 tomas (400 mg de manhã + 400 mg à noite)». Nunca «800 mg 2×/dia» quando 800 mg é o total do dia.
+  · A posologia começa pelo nome da doença, nunca pela palavra «Indicação» nem por «Indicação 1». Aumentos de dose: «com aumentos de 25 mg cada 3–4 dias», separados da frequência das tomas.
+  · Associações de dose fixa: atribui cada dose ao princípio ativo certo (a ordem das dosagens é a do nome do medicamento). Se o RCM disser que não serve para iniciar o tratamento, escreve-o em «Início: …» e diz que se usam as mesmas doses dos componentes já tomados.
+  · Inclui sempre os avisos da 4.2 que mudam a segurança: início só no hospital, sem dose de carga ou sem bólus, só em associação com outro fármaco, duração máxima, vigilância obrigatória, suspensão gradual.
 - Texto clínico conciso, sem markdown, sem referências a «esta ficha técnica».
 Campos:
 {campos}

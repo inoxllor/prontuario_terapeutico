@@ -7178,5 +7178,29 @@
   ,"finerenona": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"inclisiran": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"neostigmina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"metocarbamol-paracetamol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"besilato-de-atracurio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"apomorfina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"opicapona": {"codigos": [], "nomes": [], "ema": [{"nome": "Ongentys", "numero": "EMEA/H/C/002790", "atc": "", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ongentys"}], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rotigotina": {"codigos": ["N04BC09"], "nomes": ["rotigotine"], "ema": [{"nome": "Neupro", "numero": "EMEA/H/C/000626", "atc": "N04BC09", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neupro"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"doxilamina-piridoxina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"cariprazina": {"codigos": ["N05AX15"], "nomes": ["cariprazine"], "ema": [{"nome": "Reagila", "numero": "EMEA/H/C/002770", "atc": "N05AX15", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/reagila"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"tetrabenazina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"desvenlafaxina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"escetamina": {"codigos": ["N06AX27"], "nomes": ["esketamine"], "ema": [{"nome": "Spravato", "numero": "EMEA/H/C/004535", "atc": "N06AX27", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spravato"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"acido-acetilsalicilico-pseudoefedrina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"amlodipina-telmisartan": {"codigos": ["C09DB04"], "nomes": ["telmisartan;amlodipine"], "ema": [{"nome": "Twynsta", "numero": "EMEA/H/C/001224", "atc": "C09DB04", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/twynsta"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"amlodipina-valsartan-hidroclorotiazida": {"codigos": ["C09DX01"], "nomes": ["amlodipine besilate;valsartan;hydrochlorothiazide"], "ema": [{"nome": "Exforge HCT", "numero": "EMEA/H/C/001068", "atc": "C09DX01", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exforge-hct"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"tolvaptano": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"amlodipina-olmesartan-medoxomilo-hidroclorotiazida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"candesartan-indapamida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"telmisartan-indapamida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"valsartan-indapamida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"bisoprolol-perindopril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"lisinopril-amlodipina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-amlodipina-perindopril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-perindopril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"azilsartan-medoxomilo": {"codigos": ["C09CA09"], "nomes": ["azilsartan medoxomil"], "ema": [{"nome": "Edarbi", "numero": "EMEA/H/C/002293", "atc": "C09CA09", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/edarbi"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"candesartan-amlodipina-hidroclorotiazida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
  }
 }

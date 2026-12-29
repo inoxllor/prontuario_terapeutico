@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Primeiro lote das fichas novas** (D56): 24 substâncias e associações comercializadas em Portugal, mais o texto de ribavirina, dexmedetomidina, lisdexanfetamina e isoprenalina. Resumo do Gemini, com a posologia comparada pelo Claude com a secção 4.2; corrigidas 20 fichas antes de publicar (entre outras, ribavirina com a dose diária escrita como dose por toma e rosuvastatina + amlodipina + perindopril com duas doses trocadas). Por validar.
+- A conferência automática recusa a dose do dia inteiro escrita como dose por toma, e o tradutor abre outro PR quando o anterior é junto a meio da execução.
 - **Adrenalina** (validada): a linha da crise aguda de asma não tinha a dose; passa a ter 0,3–0,5 mg IM ou SC, da ficha técnica já citada, com aprovação do RG (29-12-2026).
 - **Calculadoras: valores-limite** (v2; função renal também na v1; D58):
   - números mal escritos ou ambíguos deixam de ser adivinhados («1 200» era lido como 1; «1O0» como 1) e o campo explica o que fazer;

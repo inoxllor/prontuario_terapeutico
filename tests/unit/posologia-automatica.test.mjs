@@ -107,6 +107,12 @@ print(json.dumps(verificar(D["c"], {"4.1": "Tratamento da dor moderada a intensa
     expect(verificar({ ...ok, ind: "Aplicar econazol creme nas regiões afetadas." }, f).erros).toEqual([]);
     expect(verificar({ ...ok, ind: "Dor crónica (não consta do RCM Durogesic; confirmar)." }, f).erros).toEqual([]);
   });
+  it("recusa a dose do dia inteiro escrita como dose por toma (ribavirina, 29-12-2026)", () => {
+    const f = "Adultos: 800 mg al día, 4 comprimidos de 200 mg: 2 por la mañana y 2 por la noche.";
+    expect(verificar({ ...ok, pos: "Hepatite C: 800 mg (4 comprimidos de 200 mg) PO 2×/dia (2 de manhã, 2 à noite)." }, f).erros.join()).toMatch(/^pos: a dose do dia inteiro/);
+    expect(verificar({ ...ok, pos: "Hepatite C: 800 mg/dia PO em 2 tomas (400 mg de manhã + 400 mg à noite)." }, f).erros.join()).not.toMatch(/dia inteiro/);
+    expect(verificar({ ...ok, pos: "Hepatite C: 400 mg (2 comprimidos de 200 mg) PO 2×/dia (2 de manhã, 2 à noite)." }, f).erros.join()).not.toMatch(/dia inteiro/);
+  });
   it("recusa o modelo de formato copiado do pedido", () => {
     expect(verificar({ ...ok, ir: "ClCr a–b: ajuste; <c: ajuste" }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/^ir: tem o modelo de formato/);
   });

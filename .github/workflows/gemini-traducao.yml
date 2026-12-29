@@ -121,6 +121,8 @@ jobs:
             git push --force origin "$RAMO"
           fi
           python3 scripts/corpo_pr_posologia.py --relatorio /tmp/traducao.json > /tmp/corpo.md
+          # O PR pode ter sido junto ou fechado durante a tradução (PR 198, 29-12-2026): sem PR aberto, criar outro.
+          PR=$(gh pr list --head "$RAMO" --base main --state open --json number --jq '.[0].number // empty')
           if [ -n "$PR" ]; then
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$PR" -F body=@/tmp/corpo.md --silent
           else

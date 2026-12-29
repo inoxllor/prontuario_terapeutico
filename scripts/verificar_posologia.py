@@ -202,6 +202,19 @@ def _composicao(raiz: Path = RAIZ) -> dict:
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
+# «800 mg (4 comprimidos) PO 2×/dia (2 de manhã, 2 à noite)»: lê-se 800 mg por toma, mas é a dose do dia inteiro.
+TOTAL_REPARTIDO = re.compile(r"\((\d+)\s+(?:comprimido|cápsula|saqueta)s?[^)]*\)[^.\n(]{0,40}?\b([2-4])×/dia[^.\n(]{0,20}\(([^)]*)\)")
+
+
+def dose_diaria_por_toma(t: str) -> str:
+    """Excerto em que a soma das tomas é igual à dose dada como «N×/dia» (o doente tomaria o dobro ou mais)."""
+    for m in TOTAL_REPARTIDO.finditer(t):
+        tomas = [int(x) for x in re.findall(r"(\d+)\s*(?:comprimidos?\s*|cápsulas?\s*|saquetas?\s*)?(?:de manhã|ao almoço|à tarde|ao jantar|à noite|ao deitar)", m.group(3))]
+        if len(tomas) > 1 and sum(tomas) == int(m.group(1)):
+            return m.group(0)
+    return ""
+
+
 def _gramas(t: str) -> str:
     """Junta o equivalente em mg às doses em gramas da composição («0,500 g» também é 500 mg)."""
     return t + " " + " ".join(f"{float(_norm(m[1])) * 1000:g} mg" for m in re.finditer(rf"({NUM})\s*g\b", t))
@@ -221,6 +234,9 @@ def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
         tudo.add("1")  # «uma vez por dia» na fonte, «1×/dia» na ficha
     if CONTA.search(" ".join(str(campos.get(c) or "") for c in DOSE)):
         tudo |= numeros(nome) | multiplos(nome, tudo)
+    for c in ("pos", "ped"):
+        if x := dose_diaria_por_toma(str(campos.get(c) or "")):
+            erros.append(f"{c}: a dose do dia inteiro está escrita como dose por toma (escrever «N mg/dia em 2 tomas (a mg de manhã + b mg à noite)»): «{x[:120]}»")
     if MASSA.search(nome):
         for c in ("pos", "ped"):
             for linha in str(campos.get(c) or "").split("\n"):
