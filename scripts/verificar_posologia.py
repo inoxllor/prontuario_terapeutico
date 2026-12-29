@@ -190,7 +190,7 @@ def multiplos(nome: str, fonte: set[str]) -> set[str]:
     return {_norm(f"{round(n * d, 4):g}") for n in ns for d in dosagens}
 
 
-CONTA = re.compile(UNIDADES.pattern + r"|\bml\b|\bcolher|\bpulveriza", re.I)
+CONTA = re.compile(UNIDADES.pattern + r"|\bml\b|\bcolher|\bpulveriza|\ban[eé]l\b", re.I)
 SEM_DOSE = re.compile(r"\s*(?:Instruções|Modo de|Administração|Para substituir|Mudança)", re.I)
 
 

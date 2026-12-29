@@ -27,7 +27,7 @@ MASSA = r"(?:mg|g|µg|UI|MUI|ml|mmol|mEq)(?:/(?:kg|m²|dose))*"
 SUFIXO = rf"(?=\s*(?:{MASSA}\b|dias?\b|semanas?\b|m[eê]s(?:es)?\b|anos?\b|h\b|horas?\b|min(?:utos?)?\b|segundos?\b|×|vez(?:es)?\b|kg\b|%|comprimidos?\b|cápsulas?\b|gotas?\b|saquetas?\b|ampolas?\b|inalaç\w+|pulverizaç\w+|aplicaç\w+|pastilhas?\b|tomas\b|doses\b|injeç\w+))"
 VIAS = {"oral": "PO", "subcutânea": "SC", "intravenosa": "IV", "intramuscular": "IM", "sublingual": "SL"}
 VIA = "|".join(VIAS)
-AUX = re.compile(r"(?:Adult|Crian|Idos|Doente|Pessoas|Lactent|Adolesc|Recém|Popula|Início|Iníc|Manuten|Dose|Ajust|Titula|Máx|Peso|Mulher|Homem|Homens|ClCr|TFG|Se |Nota|Dia|Semana|Fase|Primeir|Segund|Tercei|Alternativ|Depois|Grave|Ligeir|Moderad|Com |Sem |Até|Após|Em |Outr|Restant|Quando|Habitual|Casos|Ajuste)")
+AUX = re.compile(r"(?:Adult|Crian|Idos|Doente|Pessoas|Lactent|Adolesc|Recém|Popula|Início|Iníc|Manuten|Dose|Ajust|Titula|Máx|Peso|Mulher|Homem|Homens|ClCr|TFG|Se |Nota|Dia|Semana|Fase|Primeir|Segund|Tercei|Alternativ|Depois|Grave|Ligeir|Moderad|Com |Sem |Até|Após|Em |Outr|Restant|Quando|Habitual|Casos|Ajuste|Dura|Via |Resposta)")
 
 
 def _num(x: str) -> str:
