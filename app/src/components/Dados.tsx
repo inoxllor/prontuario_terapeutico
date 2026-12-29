@@ -1,13 +1,14 @@
 import { useState } from "react";
 import type { FichaApp } from "../types/medicamento";
 import { contarFarmacos } from "../domain/texto";
-import { importar, paraExportar } from "../services/locais";
+import { contarProvisorias, importar, lerLocais, paraExportar } from "../services/locais";
 
 /** Exportação e importação das fichas do utilizador (JSON, mesmo formato da v1 e do farmacos.json). */
 export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: () => void }) {
   const [texto, setTexto] = useState("");
   const [msg, setMsg] = useState("");
   const minhas = paraExportar(fichas);
+  const provisorias = contarProvisorias(lerLocais());
   const json = JSON.stringify(minhas, null, 1);
   const copiar = async () => {
     try { await navigator.clipboard.writeText(json); setMsg(`${contarFarmacos(minhas.length)} ${minhas.length === 1 ? "copiado" : "copiados"}.`); }
@@ -29,6 +30,7 @@ export function Dados({ fichas, aoImportar }: { fichas: FichaApp[]; aoImportar: 
     <section className="max-w-4xl space-y-4" aria-labelledby="titulo-dados">
       <div className="pt-page-heading"><div><p className="pt-eyebrow">Gestão local</p><h2 id="titulo-dados" className="text-2xl font-semibold mb-2">Dados e exportação</h2></div></div>
       <p className="text-mut mb-4">{fichas.length} fármacos · {minhas.length} acrescentados ou editados neste navegador.</p>
+      {provisorias > 0 && <p className="pt-card p-4 text-sm" data-testid="provisorias">{contarFarmacos(provisorias)} da lista provisória importada em dezembro de 2026, sem posologia própria, não {provisorias === 1 ? "é mostrado" : "são mostrados"}. O site usa as fichas publicadas.</p>}
       <section className="pt-card p-4 md:p-5"><h3 className="font-semibold mb-1">Exportar</h3>
       <p className="text-sm text-mut mb-2">Os fármacos que acrescentou ou editou, em JSON, para guardar ou partilhar. Para os tornar permanentes para todos: colar em <code>farmacos.json</code> no repositório.</p>
       <div className="flex flex-wrap gap-2"><button type="button" onClick={copiar} className={botao}>Copiar JSON</button><button type="button" onClick={descarregar} className={botao}>Descarregar ficheiro</button></div>
