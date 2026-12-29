@@ -1180,16 +1180,16 @@
   "prec": "Contraindicado em doentes com imunodeficiências congénitas ou adquiridas ou sob terapia imunossupressora. Não aplicar em lesões potencialmente malignas ou premalignas da pele. Não aplicar em superfícies afetadas por infeções víricas agudas cutâneas. Não recomendado em doentes com síndrome de Netherton, doentes eritrodérmicos ou sob oclusão.",
   "intx": "Álcool: rubor, exantema, sensação de queimadura, comichão ou inchaço após a ingestão; monitorizar o doente.",
   "int": [],
-  "pos": "Dermatite atópica: Aplicar uma camada fina na zona da pele afetada duas vezes ao dia, via cutânea, friccionando suavemente até à completa absorção, até ao aclaramento da lesão.",
+  "pos": "Dermatite atópica: camada fina de creme a 10 mg/g na zona afetada, via tópica, 2×/dia, até as lesões desaparecerem.\nDuração: a mais curta possível, de forma intermitente. Sem melhoria após 6 semanas ou se agravar: suspender e reavaliar o diagnóstico.\nAdministração: friccionar suavemente até à absorção completa. Não aplicar em mucosas nem sob oclusão.",
   "ir": "Sem recomendações específicas na FT.",
   "ih": "Sem recomendações específicas na FT.",
-  "ped": "Para lactentes (3-23 meses), crianças (2-11 anos) e adolescentes (12-17 anos) a posologia e o método de administração são os mesmos que para os adultos.",
+  "ped": "Lactentes (3–23 meses), crianças (2–11 anos) e adolescentes (12–17 anos): posologia do adulto.",
   "gr": "Não deve ser utilizado durante a gravidez.",
   "al": "Pode utilizar-se, mas não deve ser aplicado sobre os seios para evitar a ingestão oral não intencionada pelo recém-nascido; deverá ter-se precaução quando se administre a mulheres lactantes.",
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "tópica",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65029/FT_65029.html",
-  "fonte": "Ficha técnica ELIDEL 10 mg/g CREMA (AEMPS/CIMA, Espanha, nreg 65029), de 17-06-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica ELIDEL 10 mg/g CREMA (AEMPS/CIMA, Espanha, nreg 65029), de 17-06-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano. Posologia normalizada (Claude, 29-12-2026)."
 },
 {
   "id": "betametasona-acido-salicilico",

@@ -178,7 +178,19 @@ def contraindica_orgao(campo: str, s43: str) -> str:
     return ""
 
 
-def verificar(campos: dict, secoes: dict) -> dict:
+# Posologia sempre em massa (regra do RG de 29-12-2026, D48): «1 comprimido» sozinho não chega quando o nome da fonte dá a dosagem.
+UNIDADES = re.compile(r"\b(?:\d+(?:[.,]\d+)?|½|mei[oa]|uma?|dois|duas|três|quatro)\s+(?:comprimidos?|cápsulas?|pastilhas?|saquetas?|supositórios?|óvulos?|drageias?|ampolas?)\b", re.I)
+MASSA = re.compile(r"\d\s*(?:mg|g|µg|mcg|microgramas?|UI|U|MUI|mmol|mEq|kcal|UFC|%)(?![A-Za-zÀ-ÿ])", re.I)
+
+
+def multiplos(nome: str, fonte: set[str]) -> set[str]:
+    """Doses obtidas de «N unidades × dosagem do nome»: 2 comprimidos de 37,5 mg = 75 mg. N tem de estar na fonte."""
+    dosagens = [float(_norm(m[1])) for m in re.finditer(rf"({NUM})(?=\s*(?:mg|g|mcg|µg|microgramas?|UI)?\s*(?:[/+]\s*{NUM}\s*)*(?:mg|g|mcg|µg|microgramas?|UI)\b)", nome)]
+    ns = {0.5, 1.0} | {float(n) for n in fonte if re.fullmatch(r"\d{1,2}(?:\.5)?", n)}
+    return {_norm(f"{round(n * d, 4):g}") for n in ns for d in dosagens}
+
+
+def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
     erros: list[str] = []
     s42 = _limpar(secoes.get("4.2"))
     if not tem_fonte(secoes):
@@ -188,6 +200,13 @@ def verificar(campos: dict, secoes: dict) -> dict:
         if not str(campos.get(c) or "").strip() or VAZIO.search(str(campos.get(c))):
             erros.append(f"{c}: vazio ou «não indica», mas a fonte tem a secção")
     tudo = numeros(" ".join(_limpar(v) for v in secoes.values())) | por_extenso(" ".join(str(v or "") for v in secoes.values()))
+    if UNIDADES.search(" ".join(str(campos.get(c) or "") for c in DOSE)):
+        tudo |= numeros(nome) | multiplos(nome, tudo)
+    if MASSA.search(nome):
+        for c in ("pos", "ped"):
+            for linha in str(campos.get(c) or "").split("\n"):
+                if UNIDADES.search(linha) and not MASSA.search(linha):
+                    erros.append(f"{c}: dose só em unidades, sem a massa (dar a dose em mg e as unidades entre parênteses): «{linha[:120]}»")
     for c in ("ind",) + DOSE:
         fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$|\(por precaução, dúvida na fonte:[^)]*\)|\b(secç(ão|ões)|a|na|da|à|pela)\s+4\.[1-9]\b(?!\s*(mg|g|ml|µg|UI))", "", str(campos.get(c) or ""))) - tudo)
         if fora:
@@ -278,7 +297,7 @@ def main() -> None:
                 continue
             if not ids and "traducao-automatica" not in (f.get("tags") or ""):
                 continue
-            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}))
+            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}), sec.get(f["id"], {}).get("nome") or "")
             res[f["id"]] = r
             if r["erros"] or r["omitidas"]:
                 print(f"{f['id']}: " + " | ".join(r["erros"] + ([f"doses da 4.2 fora da ficha: {', '.join(r['omitidas'])}"] if r["omitidas"] else [])))

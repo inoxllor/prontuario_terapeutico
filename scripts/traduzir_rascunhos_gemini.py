@@ -38,7 +38,7 @@ USO_CORRENTE = RAIZ / "docs/cobertura/uso-corrente.json"
 MAX_TENTATIVAS = 3
 CAMPOS = {
     "ind": ("4.1", "Indicações autorizadas, uma frase por indicação."),
-    "pos": ("4.2", "Posologia de adultos: uma linha por indicação no formato «Indicação: dose, via, intervalo, duração». Incluir TODAS as indicações com dose própria (também as graves ou especiais), doses máximas e instruções de administração. Se a dose variar por peso ou função, uma linha por escalão. Nas associações de dose fixa, dar a dose em comprimidos (ou outra unidade) como na fonte, sem trocar por mg de um só componente. Incluir condições que têm de se cumprir antes da primeira dose (intervalos, substituição de outro fármaco)."),
+    "pos": ("4.2", "Posologia de adultos: uma linha por indicação no formato da NORMA. Incluir TODAS as indicações com dose própria (também as graves ou especiais), doses máximas e instruções de administração. Se a dose variar por peso ou função, uma linha por escalão. Nas associações de dose fixa, dar os mg de todos os componentes, nunca só de um. Incluir condições que têm de se cumprir antes da primeira dose (intervalos, substituição de outro fármaco)."),
     "ir": ("4.2", "Ajuste na insuficiência renal no formato «ClCr a–b: ajuste; <c: ajuste», com os valores da fonte; se ela só der graus, «Insuficiência renal ligeira/moderada/grave: ajuste». Incluir hemodiálise e diálise peritoneal, se referidas. Se a fonte disser que não é preciso ajuste, escrever isso; se disser que não há dados ou que não é recomendado, escrever isso. Se a 4.3 contraindicar nesta situação, dizê-lo. Só se nem a 4.2 nem a 4.3 falarem de função renal: «Sem recomendações específicas na FT.»"),
     "ih": ("4.2", "Ajuste na insuficiência hepática, por gravidade ou Child-Pugh. Se a fonte disser que não é preciso ajuste, que não há dados ou que não é recomendado, escrever isso. Se a 4.3 contraindicar nesta situação, dizê-lo. Só se nem a 4.2 nem a 4.3 falarem de função hepática: «Sem recomendações específicas na FT.»"),
     "ped": ("4.2", "Posologia pediátrica por idade/peso, com a dose por escalão. Se não houver dose, escrever «Não recomendado em <idade>» ou «Contraindicado em <idade>», só o termo que a fonte usa. Não remeter para a FT."),
@@ -57,6 +57,11 @@ Para cada campo do JSON pedido, {acao} fielmente o que a secção indicada diz. 
 - Mantém números, unidades, intervalos e limites exatamente como na fonte.
 - Se o texto for claro, segue-o. Se for ambíguo ou se contradisser (por exemplo, a 4.2 admite o que a 4.3 contraindica), escolhe sempre a opção mais protetora para o doente (contraindicado antes de não recomendado, não recomendado antes de precaução, a dose máxima mais baixa) e acrescenta logo a seguir «(por precaução, dúvida na fonte: <o que não bate certo>)». Usa esta marca só quando a própria fonte é ambígua ou se contradiz: uma contraindicação ou recomendação clara escreve-se sem marca, e «Contraindicado» nunca vai só entre parênteses.
 - Se a secção for omissa para um campo, escreve «A FT não indica.».
+- NORMA da posologia (pos, ir, ih, ped), para consulta rápida e igual em todas as fichas:
+  · «Indicação: dose por toma ou por dia, via, frequência, duração. Início: … Máx.: …», sempre por esta ordem. Indicação com maiúscula inicial. Se a fonte não der dose inicial ou máxima, omitir esse campo, sem deduzir.
+  · Titulação, casos graves, duração e administração em frases curtas à parte, com rótulo («Ajuste da dose: …», «Idosos: …», «Administração: …»). Nada de texto corrido copiado da fonte.
+  · Dose sempre em massa (mg, µg, g ou UI) e só depois as unidades entre parênteses: «400 mg (2 comprimidos de 200 mg) PO 2×/dia». Quando a fonte conta comprimidos, multiplicar pela dosagem do nome acima. Associações: «75 mg de tramadol + 650 mg de paracetamol (1 comprimido)». Se a dosagem por unidade não constar, manter as unidades e acabar com «[A fonte não indica a dosagem por unidade]».
+  · Formas fixas: PO, SL, IV, IM, SC, via tópica; 1×/dia, 2×/dia; «cada 12 h» (não trocar «cada 12 h» por «2×/dia» nem o inverso); intervalos com traço, «400–800 mg»; «Máx.: 30 mg/dia».
 - Texto clínico conciso, sem markdown, sem referências a «esta ficha técnica».
 Campos:
 {campos}
@@ -98,10 +103,10 @@ def completo(r) -> bool:
     return isinstance(r, dict) and all(isinstance(r.get(c), str) and r[c].strip() for c in CAMPOS)
 
 
-def redigir(prompt: str, secoes: dict, modelos: Modelos, intervalo: float = 0) -> tuple[dict, str, dict]:
+def redigir(prompt: str, secoes: dict, modelos: Modelos, intervalo: float = 0, nome: str = "") -> tuple[dict, str, dict]:
     """Pede o resumo, confere-o com a fonte e, se preciso, pede uma correção. Devolve (campos, modelo, conferência)."""
     r, m = modelos.pedir(prompt)
-    v = verificar(r, secoes) if completo(r) else {"erros": ["resposta sem todos os campos"], "omitidas": []}
+    v = verificar(r, secoes, nome) if completo(r) else {"erros": ["resposta sem todos os campos"], "omitidas": []}
     if v["erros"] or v["omitidas"]:
         prob = [f"- {e}" for e in v["erros"]]
         if v["omitidas"]:
@@ -112,12 +117,12 @@ def redigir(prompt: str, secoes: dict, modelos: Modelos, intervalo: float = 0) -
         except (NaoCabe, ValueError):
             r2, m2 = {}, ""
         if completo(r2):
-            v2 = verificar(r2, secoes)
+            v2 = verificar(r2, secoes, nome)
             if not completo(r) or (len(v2["erros"]), len(v2["omitidas"])) <= (len(v["erros"]), len(v["omitidas"])):
                 r, m, v = r2, m2, v2
         if completo(r) and any(AMBIGUO.search(r[c]) for c in ("pos", "ir", "ih", "ped")):
             r = defensivo(r)
-            v = verificar(r, secoes)
+            v = verificar(r, secoes, nome)
     return r, m, v
 
 
@@ -196,7 +201,7 @@ def main() -> None:
                                campos="\n".join(f"- {c}: (secção {sec}) {o}" for c, (sec, o) in CAMPOS.items()),
                                chaves=", ".join(CAMPOS), texto=fonte_txt)
         try:
-            r, modelo, v = redigir(prompt, s["secoes"], modelos, a.intervalo)
+            r, modelo, v = redigir(prompt, s["secoes"], modelos, a.intervalo, s.get("nome") or "")
         except Esgotado as e:
             print(f"quota esgotada: {e}", flush=True)
             falhas.append({"id": f["id"], "erro": "todos os modelos sem quota ou sem resposta"})
