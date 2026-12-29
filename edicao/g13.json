@@ -2371,8 +2371,8 @@
   "dci": "Cistina + piridoxina",
   "grupo": 13,
   "cod": "13.8.6",
-  "marcas": "Onglinex [Infomed, 21-12-2026; não validado]",
-  "apres": "Cápsulas de 300 mg de cistina + 50 mg de cloridrato de piridoxina; embalagens de 60, 100 ou 180 cápsulas (folheto de 04/2018; não validado)",
+  "marcas": "Onglinex [Infomed, 21-12-2026]",
+  "apres": "Cápsulas de 300 mg de cistina + 50 mg de cloridrato de piridoxina; embalagens de 60, 100 ou 180 cápsulas (folheto de 04/2018)",
   "ind": "Afeções das unhas e do cabelo: alopecias, em particular seborreicas; distrofia das unhas.",
   "ea": "O folheto refere que não foram observados efeitos adversos. Piridoxina em doses elevadas (2 g ou mais) durante mais de 2 meses: neuropatia sensorial periférica, em geral reversível após suspender; mais raramente também com uso prolongado de doses da ordem dos 500 mg por dia.",
   "ci": "Alergia à vitamina B6 ou a qualquer outro componente das cápsulas.",
@@ -2391,18 +2391,20 @@
   "ped": "Não recomendado em crianças (sem estudos de eficácia e segurança).",
   "gr": "Não tomar durante a gravidez, salvo indicação expressa do médico (sem estudos controlados).",
   "al": "Não tomar durante o aleitamento, salvo indicação expressa do médico (sem estudos controlados).",
-  "tags": "rascunho-infomed",
+  "tags": "",
   "vias": "PO",
   "notas": "Ficha feita a partir do folheto informativo, porque o Infomed não disponibiliza o RCM. O folheto tem menos pormenor do que um RCM.",
-  "fonte": "Folheto informativo (não é o RCM) de Onglinex cápsulas (Medinfar Consumer Health), revisão de 04/2018; documento enviado pelo RG em 29-12-2026. Texto resumido com IA (Claude, 29-12-2026) a partir do folheto. Decisão do RG (29-12-2026): máximo de 6 cápsulas por dia. Não validado."
+  "fonte": "Folheto informativo (não é o RCM) de Onglinex cápsulas (Medinfar Consumer Health), revisão de 04/2018; documento enviado pelo RG em 29-12-2026. Texto resumido com IA (Claude, 29-12-2026) a partir do folheto. Decisão do RG (29-12-2026): máximo de 6 cápsulas por dia. Validada pelo RG em 29-12-2026.",
+  "validada": "2026-12-29",
+  "revisor": "RG"
  },
  {
   "id": "acetonido-de-fluocinolona-neomicina",
   "dci": "Acetonido de fluocinolona + neomicina",
   "grupo": 13,
   "cod": "13.6",
-  "marcas": "Synalar N [Infomed, 21-12-2026; não validado]",
-  "apres": "Creme 0,25 mg/g + 3,5 mg/g [Infomed, 21-12-2026; não validado]",
+  "marcas": "Synalar N [Infomed, 21-12-2026]",
+  "apres": "Creme 0,25 mg/g + 3,5 mg/g [Infomed, 21-12-2026]",
   "ind": "Uso tópico em perturbações alérgicas, inflamatórias e pruriginosas da pele e mucosas com infeção secundária ou em risco de infetar.",
   "ea": "Frequência não indicada na fonte. Corticosteroide tópico: sensação de queimadura, prurido, irritação, secura, foliculite, hipertricose, erupções acneiformes, hipopigmentação, dermatite perioral, dermatite alérgica de contacto, maceração, infeção secundária, atrofia da pele, estrias e miliária. Neomicina tópica: hipersensibilidade, ototoxicidade e nefrotoxicidade.",
   "ci": "Hipersensibilidade ao acetonido de fluocinolona ou à neomicina. Não aplicar no canal auditivo externo com perfuração do tímpano.",
@@ -2415,9 +2417,11 @@
   "ped": "Crianças: limitar à quantidade mínima eficaz. A fonte não indica dose pediátrica nem idade mínima.",
   "gr": "Segurança não comprovada na grávida. Não usar em grandes superfícies, em grandes quantidades ou por períodos prolongados, sobretudo no primeiro trimestre.",
   "al": "Sem recomendações específicas na fonte.",
-  "tags": "rascunho-indice",
+  "tags": "",
   "vias": "tópica",
   "notas": "Ficha feita a partir de um resumo do indice.eu (fonte complementar, D46), porque o Infomed não disponibiliza o RCM do Synalar N. As referências que essa página indica são a Mymedfarma e a Wikipédia. Confirmar no RCM ou no folheto.",
-  "fonte": "Resumo do indice.eu (Tupam Editores), não é RCM nem folheto: página «Acetonido de fluocinolona + Neomicina», revista em 25-03-2024, consultada em 29-12-2026: https://www.indice.eu/pt/medicamentos/DCI/acetonido-de-fluocinolona-neomicina/informacao-geral . Marca e apresentação: Infomed. Texto resumido com IA (Claude, 29-12-2026) a partir dessa página. Não validado."
+  "fonte": "Resumo do indice.eu (Tupam Editores), não é RCM nem folheto: página «Acetonido de fluocinolona + Neomicina», revista em 25-03-2024, consultada em 29-12-2026: https://www.indice.eu/pt/medicamentos/DCI/acetonido-de-fluocinolona-neomicina/informacao-geral . Marca e apresentação: Infomed. Texto resumido com IA (Claude, 29-12-2026) a partir dessa página. Validada pelo RG em 29-12-2026.",
+  "validada": "2026-12-29",
+  "revisor": "RG"
  }
 ]

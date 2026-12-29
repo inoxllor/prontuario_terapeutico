@@ -472,8 +472,8 @@
   "dci": "Acetonido de fluocinolona + neomicina + polimixina b",
   "grupo": 14,
   "cod": "14.2",
-  "marcas": "Oto-Synalar N [Infomed, 21-12-2026; não validado]",
-  "apres": "Gotas auriculares, solução: acetonido de fluocinolona 1,25 mg + neomicina 17,5 mg + polimixina B 50 000 U.I. por 5 ml; frascos de 5 ml e 10 ml (RCM de 01-12-2020; não validado)",
+  "marcas": "Oto-Synalar N [Infomed, 21-12-2026]",
+  "apres": "Gotas auriculares, solução: acetonido de fluocinolona 1,25 mg + neomicina 17,5 mg + polimixina B 50 000 U.I. por 5 ml; frascos de 5 ml e 10 ml (RCM de 01-12-2020)",
   "ind": "Otite externa e outras situações inflamatórias que respondem aos corticosteroides, quando se suspeita ou está presente infeção bacteriana.",
   "ea": "Frequência não indicada na fonte. Corticosteroide tópico: ardor, prurido, irritação, secura, foliculite, hipertricose, erupções acneiformes, hipopigmentação, dermatite alérgica de contacto, infeção secundária e atrofia da pele. Neomicina tópica: ototoxicidade e nefrotoxicidade. Ingestão acidental: taquicardia e subida ocasional da tensão arterial.",
   "ci": "Perfuração do tímpano. Infeções do ouvido víricas ou fúngicas não tratadas. Herpes simplex, vacina e varicela. Hipersensibilidade a qualquer dos componentes.",
@@ -486,8 +486,10 @@
   "ped": "Crianças: limitar a um curto período e à quantidade mínima eficaz. O RCM não indica dose pediátrica nem idade mínima.",
   "gr": "Não recomendado nos primeiros três meses de gravidez. No segundo e terceiro trimestres, pesar os benefícios contra o risco potencial para o feto.",
   "al": "Sem recomendações específicas no RCM.",
-  "tags": "rascunho-infomed",
+  "tags": "",
   "vias": "auricular",
-  "fonte": "RCM português de Oto-Synalar N solução (DAVI II - Farmacêutica, S.A.; registos n.º 9220202 e 5396924), revisão do texto de 01-12-2020; documento enviado pelo RG em 29-12-2026. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.9 e 5. Não validado."
+  "fonte": "RCM português de Oto-Synalar N solução (DAVI II - Farmacêutica, S.A.; registos n.º 9220202 e 5396924), revisão do texto de 01-12-2020; documento enviado pelo RG em 29-12-2026. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.9 e 5. Validada pelo RG em 29-12-2026.",
+  "validada": "2026-12-29",
+  "revisor": "RG"
  }
 ]
