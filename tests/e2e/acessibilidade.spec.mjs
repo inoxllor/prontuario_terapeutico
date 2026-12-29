@@ -26,7 +26,7 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
   test(`acessibilidade v2: posologia em tabela com escalão destacado (tema ${tema})`, async ({ page }) => {
     await page.addInitScript((t) => {
       localStorage.setItem("prontuario-tema", t);
-      localStorage.setItem("prontuario-renal", JSON.stringify({ age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" }));
+      sessionStorage.setItem("prontuario-renal", JSON.stringify({ age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" }));
     }, tema);
     await page.goto("./#/ficha/gentamicina");
     await expect(page.getByRole("status")).toContainText("fármacos");

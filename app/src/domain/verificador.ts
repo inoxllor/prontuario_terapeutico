@@ -114,3 +114,20 @@ export function textoMotivo(m: MotivoDuplicacao): string {
   if (m.tipo === "atc4") return `mesmo subgrupo químico ATC (${m.atc})`;
   return `mesma classe (${m.classe})`;
 }
+
+/**
+ * Pares sem alerta em que pelo menos uma das fichas não tem lista de interações (`int`), só texto corrido ou nada.
+ * Nestes não se pode dizer «sem interações»: a interface mostra que não foi possível verificar e o texto das fichas.
+ */
+export function paresPorVerificar(fichas: FichaV1[], alertas: AlertaInteracaoV2[]): [FichaV1, FichaV1][] {
+  const comAlerta = new Set(alertas.map((x) => [x.a.id, x.b.id].sort().join("|")));
+  const out: [FichaV1, FichaV1][] = [];
+  fichas.forEach((a, i) => fichas.slice(i + 1).forEach((b) => {
+    if (a.id !== b.id && !(a.int?.length && b.int?.length) && !comAlerta.has([a.id, b.id].sort().join("|"))) out.push([a, b]);
+  }));
+  return out;
+}
+
+/** Texto das interações da ficha (lista e texto corrido), sem alterações; vazio se não houver. */
+export const textoInteracoes = (f: FichaV1): string =>
+  [(f.int ?? []).map((i) => `${i[0]}: ${i[1]}`).join("; "), f.intx?.trim()].filter(Boolean).join("\n");

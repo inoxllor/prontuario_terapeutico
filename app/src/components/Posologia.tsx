@@ -1,9 +1,9 @@
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
-import { escalaoAplicavel, escaloes } from "../domain/renal";
+import { escaloes, escaloesAplicaveis } from "../domain/renal";
 import { dividirRotulo, linhasPosologia, marcarDoses, partirFrases, separarNota, type LinhaPosologia } from "../domain/posologia";
-import { CalculadoraRenal, f0, type FuncaoRenal } from "./CalculadoraRenal";
+import { CalculadoraRenal, DoenteEmUso, f0, type FuncaoRenal } from "./CalculadoraRenal";
 
 /**
  * Separador Posologia em tabelas (proposta B). O texto mostrado é o da ficha, apenas dividido em colunas
@@ -92,7 +92,8 @@ const ID_CALC = "calculadora-renal";
 function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   const { r } = estado;
   const lista = useMemo(() => escaloes(ir), [ir]);
-  const hit = r ? escalaoAplicavel(lista, r) : null;
+  const hits = r ? escaloesAplicaveis(lista, r) : [];
+  const doDoente = new Set(hits.map((h) => h.escalao));
   const comIntervalo = lista.filter((e) => e.min !== null).sort((a, b) => a.min! - b.min!);
   const irCalc = () => document.getElementById(ID_CALC)?.scrollIntoView({ behavior: "smooth", block: "start" });
   const ligacao = "text-acc underline min-h-11 inline-flex items-center";
@@ -113,7 +114,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
           {comIntervalo.length > 1 && (
             <div className="flex mt-2 rounded-md overflow-hidden text-xs" aria-hidden="true">
               {comIntervalo.map((e, i) => (
-                <div key={i} className={`flex-1 text-center py-1 border-r border-bg last:border-r-0 ${hit?.escalao === e ? "bg-acc text-onacc font-bold" : "bg-soft text-mut"}`}>
+                <div key={i} className={`flex-1 text-center py-1 border-r border-bg last:border-r-0 ${doDoente.has(e) ? "bg-acc text-onacc font-bold" : "bg-soft text-mut"}`}>
                   {dividirRotulo(e.texto).rotulo ?? e.texto}
                 </div>
               ))}
@@ -124,7 +125,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
             <tbody>
               {lista.map((e, i) => {
                 const l = dividirRotulo(e.texto);
-                const ativo = hit?.escalao === e;
+                const ativo = doDoente.has(e);
                 const cls = ativo ? "bg-g2 font-semibold" : "";
                 const marca = ativo && <span className="sr-only"> (escalão do doente)</span>;
                 return l.rotulo
@@ -136,7 +137,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
               })}
             </tbody>
           </table>
-          {r && !hit && comIntervalo.length > 0 && <p className="mt-2 text-sm" data-testid="nota-ir">Para {f0(r.cg)} mL/min (ClCr) / {f0(r.tfge)} (TFGe), nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</p>}
+          {r && !hits.length && comIntervalo.length > 0 && <p className="mt-2 text-sm" data-testid="nota-ir">Para {f0(r.cg)} mL/min (ClCr) / {f0(r.tfge)} (TFGe), nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</p>}
         </>
       )}
     </section>
@@ -212,10 +213,10 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
   const ih = linhasPosologia(d.ih);
   const vias = viasDe(d);
   const lista = escaloes(d.ir);
-  const hit = estado.r ? escalaoAplicavel(lista, estado.r) : null;
+  const hits = estado.r ? escaloesAplicaveis(lista, estado.r) : [];
   const ir = d.ir?.trim();
-  // Só se destaca um escalão quando corresponde ao doente; caso contrário mostra-se o texto completo da ficha.
-  const irLinha = hit ? dividirRotulo(hit.escalao.texto) : null;
+  const temEscaloes = lista.some((e) => e.min !== null);
+  const funcoes = [...new Set(hits.map((h) => `${h.usaTfg ? "TFGe" : "ClCr"} ${f0(h.valor)}`))].join(" · ");
   const gr = d.gr?.trim();
   const celula = "px-3 py-2 md:py-2.5 align-top max-md:block max-md:py-0";
   return (
@@ -250,12 +251,19 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
       {/* Proposta B (17-12-2026): no PC largo, renal, hepática, gravidez e pediatria ficam ao lado da tabela de adultos. */}
       <div className="xl:mt-0">
       <div className="grid gap-3 mt-4 md:grid-cols-3 xl:grid-cols-1 xl:mt-0">
-        <Mini teste="cartao-ir" tom={hit ? "bg-g2" : "bg-bg"} titulo={hit ? `Insuficiência renal · ${hit.escalao.usaTfg ? "TFGe" : "ClCr"} ${f0(hit.valor)}` : "Insuficiência renal"}
-          nota={ir && (hit ? <>Escalão do doente{irLinha?.rotulo ? `: ${irLinha.rotulo}` : ""} (da calculadora)</>
-            : estado.r && lista.some((e) => e.min !== null)
-              ? <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span>
+        <Mini teste="cartao-ir" tom={hits.length ? "bg-g2" : "bg-bg"} titulo={hits.length ? `Insuficiência renal · ${funcoes}` : "Insuficiência renal"}
+          nota={ir && (hits.length ? <DoenteEmUso estado={estado} />
+            : estado.r && temEscaloes
+              ? <><DoenteEmUso estado={estado} /> <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span></>
               : lista.length > 1 ? "Preencha a calculadora (tabelas completas) para destacar o escalão do doente." : null)}>
-          {ir ? (irLinha ? valor(irLinha.texto) : <Recolhivel texto={ir}><Frases t={ir} /></Recolhivel>) : valor()}
+          {/* Todas as regras do escalão do doente, por indicação, e a seguir o texto completo da ficha: nada fica por mostrar. */}
+          {hits.length > 0 && (
+            <div className="mb-2 pb-2 border-b border-line" data-testid="regras-doente">
+              <p className="text-[13px] text-mut">Escalão do doente (da calculadora)</p>
+              <ul className="space-y-1">{hits.map((h, i) => <li key={i} className="font-medium"><Frases t={h.escalao.texto} /></li>)}</ul>
+            </div>
+          )}
+          {ir ? <>{hits.length > 0 && <p className="text-[13px] text-mut">Texto completo da ficha</p>}<Recolhivel texto={ir}><Frases t={ir} /></Recolhivel></> : valor()}
         </Mini>
         <Mini titulo="Insuficiência hepática" nota={mais(ih.length - 1, "linha", "linhas")}>{ih[0] ? <Recolhivel texto={junta(ih[0])}><Frases t={junta(ih[0])} /></Recolhivel> : valor()}</Mini>
         <Mini titulo="Gravidez">{gr ? <Recolhivel texto={gr} /> : valor()}</Mini>

@@ -4,6 +4,12 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Quatro falhas de segurança do programa corrigidas na v2 e na v1 (simulação de consulta de 29-12-2026; D49). Nenhum texto de ficha alterado:
+  - o escalão renal já não confunde idade, peso, dose, percentagem ou creatinina com a ClCr (na enoxaparina, um doente com ClCr 117 via a regra de ≥75 anos) e lê intervalos como «30-<50» e «≥50 a <80»;
+  - o cartão mostra todas as regras do escalão do doente, por indicação, seguidas do texto completo da ficha;
+  - o verificador e o comparador dizem «Não foi possível verificar» quando uma das fichas não tem lista de interações, e o verificador mostra o texto das duas;
+  - a idade, o peso e a creatinina aparecem junto ao escalão, apagam-se com «Novo doente» e só duram a sessão do separador.
+
 - **Budesonida + formoterol** (validada): posologia em µg, incluindo a MART, a partir do RCM português do Gibiter Easyhaler 160/4,5 enviado pelo RG (29-12-2026). Doses inalteradas; o RCM confirma as da dosagem 160/4,5 e não se transpõe para 80/4,5 nem 320/9. Acrescentados, por decisão do RG, quatro pontos do mesmo RCM: segunda dose de manutenção na MART, limite de 6 inalações de uma só vez, MART não recomendada com inibidores potentes do CYP3A4 e lactose.
 
 - Mais 77 posologias longas encurtadas (não validadas), uma linha por indicação e com os números da fonte. **Ispagula (Cenat)**: a dose para a obesidade (10 g 3×/dia) não estava na FT e saiu; fica o máximo de 15 g/dia. Associações para a hipertensão com uma linha por dosagem.

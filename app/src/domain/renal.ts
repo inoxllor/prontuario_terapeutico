@@ -90,24 +90,33 @@ export interface Escalao {
   max: number | null;
   /** true: o escalão refere-se à TFGe; false: à ClCr */
   usaTfg: boolean;
+  /** true: segmento sem limite próprio, separado por «;», que continua o escalão anterior (ex.: «15–29: profilaxia …; tratamento …») */
+  continua: boolean;
 }
 
 type Limites = [number | null, number | null];
+// Os intervalos vêm antes dos limites simples: em caso de empate na posição ganha o primeiro.
 const PADROES_LIMITE: [RegExp, (m: RegExpMatchArray) => Limites][] = [
-  [/(\d+)\s*[–-]\s*(\d+)/, (m) => [+m[1]!, +m[2]! + 0.999]],
+  [/>\s*(\d+)(?:\s*ml\/min)?\s*(?:e|a|mas)\s*<\s*(\d+)/i, (m) => [+m[1]! + 0.001, +m[2]! - 0.001]], // «>30 e <80»
+  [/(?:≥\s*)?(\d+)(?:\s*ml\/min)?\s*(?:[–-]|a|e)\s*<\s*(\d+)/i, (m) => [+m[1]!, +m[2]! - 0.001]], // «30–<50», «≥50 a <80»
+  [/<\s*(\d+)\s*[–-]\s*(\d+)/, (m) => [Math.min(+m[1]!, +m[2]!), Math.max(+m[1]!, +m[2]!) - 0.001]], // «<50-30»
+  [/(\d+)\s*>\s*(?:ClCr|TFGe?)\s*≥\s*(\d+)/i, (m) => [+m[2]!, +m[1]! - 0.001]], // «60 > ClCr ≥ 30»
+  [/(\d+)\s*[–-]\s*(\d+)/, (m) => [Math.min(+m[1]!, +m[2]!), Math.max(+m[1]!, +m[2]!) + 0.999]],
   [/≤\s*(\d+)/, (m) => [0, +m[1]! + 0.999]],
   [/<\s*(\d+)/, (m) => [0, +m[1]! - 0.001]],
   [/≥\s*(\d+)/, (m) => [+m[1]!, 1e9]],
   [/>\s*(\d+)/, (m) => [+m[1]! + 0.001, 1e9]],
 ];
-/** 1.ª expressão de limite que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). Igual a `bandLim` da v1. */
+/** Unidade a seguir ao número que mostra que não é uma função renal: idade, peso, dose, percentagem, tempo («<75 anos», «<100 mg»). */
+const OUTRA_UNIDADE = /^(?:[.,]\d+)?\s*(?:anos?\b|meses\b|m[eê]s\b|semanas?\b|dias?\b|horas?\b|h\b|min\b|kg|g\b|mg|µg|mcg|ng|M?UI\b|U\/|mEq|mmol|µmol|%|[×x](?![a-z])|vezes\b|tomas?\b|comp|c[áa]ps|m²|mmHg|ml\/h)/i;
+/** 1.ª expressão de limite que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). Se esse número tem unidade de idade, peso, dose ou tempo, não há limite renal: na dúvida não se destaca nada. Igual a `bandLim0` da v1. */
 function primeiroLimite(t: string): Limites {
-  let melhor: { i: number; v: Limites } | null = null;
+  let melhor: { i: number; fim: number; v: Limites } | null = null;
   for (const [re, f] of PADROES_LIMITE) {
     const m = t.match(re);
-    if (m && (!melhor || m.index! < melhor.i)) melhor = { i: m.index!, v: f(m) };
+    if (m && (!melhor || m.index! < melhor.i)) melhor = { i: m.index!, fim: m.index! + m[0].length, v: f(m) };
   }
-  return melhor ? melhor.v : [null, null];
+  return melhor && !OUTRA_UNIDADE.test(t.slice(melhor.fim)) ? melhor.v : [null, null];
 }
 const NOME_RENAL = /ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR|clearance/i;
 /** Se o segmento não começa por um limite e nomeia ClCr/TFG fora de parênteses, o limite é o que vem depois do nome (ex. "adultos e ≥13 anos: ClCr 31–60" → 31–60, não ≥13). Igual a `bandLim` da v1. */
@@ -127,23 +136,53 @@ function limites(t: string): Limites {
 /** Ponto de abreviatura, protegido antes de dividir (sem lookbehind: o Safari anterior ao 16.4 não o lê). */
 const ABREVIATURA = /((?:^|[\s(])(?:máx|mín|aprox))\.(?=\s)/gi;
 
+/** Segmento que nomeia a sua própria condição renal: mesmo sem limite reconhecido («ClCr superior a 60») não continua o escalão anterior. */
+const CONDICAO_RENAL = /Cl\s*Cr|CrCl|TFG|GFR|clearance|creatinina|filtração/i;
+
+/** Parte do segmento depois de fecharem os `n` parênteses que vinham abertos de trás; vazio se não fecharem. */
+function foraDoAparte(t: string, n: number): string {
+  let i = 0;
+  for (; n > 0 && i < t.length; i++) n += t[i] === "(" ? 1 : t[i] === ")" ? -1 : 0;
+  return n > 0 ? "" : t.slice(i).replace(i ? /^[\s:,]+/ : "", "");
+}
+
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */
 export function escaloes(ir: string | undefined): Escalao[] {
   const txt = String(ir ?? "");
   const tudoTfg = /\b(TFGe?|eGFR)\b/i.test(txt);
   // «máx. 500 mg/dia» não é fim de frase: sem esta exceção a dose ficava separada do seu rótulo.
-  return txt.replace(ABREVIATURA, "$1\u0000").split(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/).map((s) => s.replaceAll("\u0000", ".").trim()).filter(Boolean).map((t) => {
-    const [min, max] = limites(t);
-    return { texto: t, min, max, usaTfg: /\b(TFGe?|eGFR)\b/i.test(t) || tudoTfg };
-  });
+  let dentro = 0; // parênteses abertos em segmentos anteriores: «(24/24 h se ≥60; 36/36 h se 40–59) não consta do RCM» é um só aparte
+  return txt.replace(ABREVIATURA, "$1\u0000").split(/(;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d))/).reduce<Escalao[]>((lista, s, i, partes) => {
+    const t = s.replaceAll("\u0000", ".").trim();
+    if (i % 2 || !t) return lista;
+    const fora = foraDoAparte(t, dentro);
+    dentro = Math.max(0, dentro + t.split("(").length - t.split(")").length);
+    const [min, max] = limites(fora);
+    lista.push({ texto: t, min, max, usaTfg: /\b(TFGe?|eGFR)\b/i.test(t) || tudoTfg, continua: min === null && partes[i - 1] === ";" && !CONDICAO_RENAL.test(t) });
+    return lista;
+  }, []);
 }
 
-/** Primeiro escalão que corresponde ao resultado, ou null. A ausência de escalão NÃO significa que não haja ajuste. */
-export function escalaoAplicavel(lista: Escalao[], r: ResultadoRenal): { escalao: Escalao; valor: number } | null {
+export interface EscalaoDoDoente { escalao: Escalao; valor: number; usaTfg: boolean }
+
+/**
+ * Todas as regras da ficha que se aplicam ao resultado, pela ordem do texto (as várias indicações do mesmo escalão, e os
+ * segmentos que continuam um escalão). Lista vazia NÃO significa que não haja ajuste. Igual a `bandHits` da v1.
+ */
+export function escaloesAplicaveis(lista: Escalao[], r: Pick<ResultadoRenal, "cg" | "tfge">): EscalaoDoDoente[] {
+  const out: EscalaoDoDoente[] = [];
+  let anterior: EscalaoDoDoente | null = null;
   for (const e of lista) {
-    if (e.min === null || e.max === null) continue;
+    if (e.min === null || e.max === null) {
+      if (!e.continua) anterior = null;
+      else if (anterior) out.push({ ...anterior, escalao: e });
+      continue;
+    }
     const v = e.usaTfg ? r.tfge : r.cg;
-    if (v >= e.min && v <= e.max) return { escalao: e, valor: v };
+    // Compara-se o valor inteiro, arredondado para baixo: 30,5 fica em «15–30» e não em «>30» (opção defensiva).
+    const n = Math.floor(v);
+    anterior = n >= e.min && n <= e.max ? { escalao: e, valor: v, usaTfg: e.usaTfg } : null;
+    if (anterior) out.push(anterior);
   }
-  return null;
+  return out;
 }

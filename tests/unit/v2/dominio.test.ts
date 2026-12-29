@@ -4,7 +4,7 @@ import { TOTAL_FICHAS } from "../../total-fichas.mjs";
 import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import vm from "node:vm";
-import { calcularRenal, escaloes, escalaoAplicavel } from "../../../app/src/domain/renal";
+import { calcularRenal, escaloes, escaloesAplicaveis } from "../../../app/src/domain/renal";
 import { interacoesDeAcom, verificarInteracoes } from "../../../app/src/domain/interacoes";
 import { viasDe } from "../../../app/src/domain/vias";
 import { normalizarFicha } from "../../../app/src/services/dados";
@@ -66,11 +66,11 @@ describe("escalões de ajuste renal", () => {
     const lista = escaloes(porId("metformina").ir);
     expect(lista.every((e) => e.usaTfg)).toBe(true);
     const r = calcularRenal({ idade: 80, sexo: "M", peso: 60, creatinina: 2.0, unidade: "mg" })!;
-    expect(escalaoAplicavel(lista, r)?.escalao.texto).toMatch(/30–44/);
+    expect(escaloesAplicaveis(lista, r)[0]?.escalao.texto).toMatch(/30–44/);
   });
   it("função renal normal: nenhum escalão (a interface avisa que isso não dispensa o RCM)", () => {
     const r = calcularRenal({ idade: 30, sexo: "M", peso: 80, creatinina: 0.8, unidade: "mg" })!;
-    expect(escalaoAplicavel(escaloes(porId("metformina").ir), r)).toBeNull();
+    expect(escaloesAplicaveis(escaloes(porId("metformina").ir), r)).toEqual([]);
   });
   it("formatos <, ≤, ≥ e intervalos", () => {
     const l = escaloes("ClCr 30–49: metade; <30: evitar; ≥50: sem ajuste");
@@ -81,13 +81,13 @@ describe("escalões de ajuste renal", () => {
     const [e] = escaloes(porId("famotidina").ir);
     expect([e!.min, e!.max]).toEqual([0, 49.999]);
     const r = calcularRenal({ idade: 80, sexo: "M", peso: 60, creatinina: 2.0, unidade: "mg" })!;
-    expect(escalaoAplicavel(escaloes(porId("famotidina").ir), r)?.escalao.texto).toContain("<50");
+    expect(escaloesAplicaveis(escaloes(porId("famotidina").ir), r)[0]?.escalao.texto).toContain("<50");
   });
   it("não lê a idade como limite renal (oseltamivir: «adultos e ≥13 anos: ClCr 31–60»)", () => {
     const [e] = escaloes(porId("oseltamivir").ir);
     expect([e!.min, e!.max]).toEqual([31, 60.999]);
     const r = calcularRenal({ idade: 80, sexo: "M", peso: 60, creatinina: 2.0, unidade: "mg" })!;
-    expect(escalaoAplicavel(escaloes(porId("oseltamivir").ir), r)?.escalao.texto).toContain("11–30");
+    expect(escaloesAplicaveis(escaloes(porId("oseltamivir").ir), r)[0]?.escalao.texto).toContain("11–30");
   });
   it("um segmento que começa pelo limite mantém esse limite (paracetamol: «<10: … (ClCr >50: 4 h)»)", () => {
     const l = escaloes("<10: intervalo mínimo de 8 h (ClCr >50: 4 h)");

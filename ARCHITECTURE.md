@@ -15,7 +15,8 @@ edicao/g01–g20.json   414 fichas, um ficheiro por grupo, carregadas por fetch
 farmacos.json         fichas partilhadas acrescentadas por commit (hoje vazio)
 manifest.webmanifest  PWA (instalação); ícones em icons/
 sw.js                 service worker: rede primeiro para página e fichas, cópia local sem rede (cabeçalhos x-origem/x-obtido)
-localStorage          fichas do utilizador, tema, valores da calculadora (só no navegador)
+localStorage          fichas do utilizador, tema (só no navegador)
+sessionStorage        valores da calculadora renal (só na sessão do separador; D49)
 scripts/              validação, preparação dos dados da v2, relatórios e servidor local (Node, só desenvolvimento)
 app/                  v2 (React + TypeScript + Vite + Tailwind), compilada para v2/ (gerado, fora do git)
   src/domain/         lógica clínica pura: renal.ts, interacoes.ts, vias.ts, texto.ts

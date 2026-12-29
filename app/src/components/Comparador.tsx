@@ -1,7 +1,7 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
 import { MAX_COMPARAR, lerSelecao, linhasComparacao } from "../domain/comparador";
-import { alertasInteracao, duplicacoes, textoMotivo } from "../domain/verificador";
+import { alertasInteracao, paresPorVerificar, duplicacoes, textoMotivo } from "../domain/verificador";
 import { norm } from "../domain/texto";
 
 interface Props { fichas: FichaApp[]; ids: string; classificacao: Classificacao; codigo: (f: FichaApp) => string; atc: DadosAtc | null }
@@ -17,6 +17,7 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
   const [so, setSo] = useState(false);
   const linhas = linhasComparacao(sel);
   const alertas = sel.length > 1 ? alertasInteracao(sel) : [];
+  const porVerificar = paresPorVerificar(sel, alertas);
   const dup = sel.length > 1 ? duplicacoes(sel, atc) : [];
 
   const juntar = (e: FormEvent) => {
@@ -58,7 +59,8 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
         <>
           <div className="pt-card mt-4 p-4 text-sm" data-testid="cmp-alertas">
             <p className="font-semibold">Entre estes fármacos</p>
-            {alertas.length === 0 && dup.length === 0 && <p>Sem interações registadas nem duplicações pelas regras usadas.</p>}
+            {porVerificar.length > 0 && <p className="font-medium">Não foi possível verificar: {porVerificar.map(([a, b]) => `${a.dci} + ${b.dci}`).join("; ")}. Falta a lista de interações em pelo menos uma das fichas; ler o texto em baixo.</p>}
+            {alertas.length === 0 && dup.length === 0 && porVerificar.length === 0 && <p>Sem interações registadas nem duplicações pelas regras usadas.</p>}
             {alertas.length > 0 && <ul className="mt-1">{alertas.map((a, n) => <li key={n}><b>{GRAV[a.gravidade]}</b>: {a.a.dci} + {a.b.dci}: {a.consequencia.valor ?? NAO_DISPONIVEL}</li>)}</ul>}
             {dup.length > 0 && <ul className="mt-1">{dup.map((d) => <li key={d.a.id + d.b.id}>Possível duplicação: {d.a.dci} + {d.b.dci} ({d.motivos.map(textoMotivo).join("; ")})</li>)}</ul>}
             <p className="text-mut mt-1">Detalhes em <a href="#/interacoes" className="underline" onClick={() => { try { sessionStorage.setItem("prontuario-v2-interacoes", JSON.stringify(sel.map((s) => s.id))); } catch { /* indisponível */ } }}>Interações</a>. Ausência de alerta não garante ausência de interação.</p>
