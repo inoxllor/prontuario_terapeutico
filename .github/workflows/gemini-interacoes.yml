@@ -44,6 +44,12 @@ jobs:
         run: |
           python3 -u scripts/propor_interacoes_gemini.py --secoes $(ls docs/revisoes/cima/*.json.gz docs/revisoes/ema/*.json.gz docs/revisoes/infomed/*.json.gz docs/revisoes/ue/*.json.gz 2>/dev/null) \
             --limite "$LIMITE" --relatorio /tmp/interacoes.json
+          python3 - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("docs/revisoes/interacoes-citacoes.json")
+          antes = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+          p.write_text(json.dumps(antes + json.load(open("/tmp/interacoes.json"))["provas"], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          PY
       - name: Versões e validação
         run: |
           VERSOES_AUTOR="bot gemini-interacoes" node scripts/versoes.mjs --atualizar
@@ -58,7 +64,7 @@ jobs:
           git config user.name "gemini-bot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$RAMO"
-          git add edicao versoes.json
+          git add edicao versoes.json docs/revisoes/interacoes-citacoes.json
           git commit -m "data(rascunhos): interações propostas pelo Gemini a partir da secção 4.5"
           git push origin "$RAMO"
           python3 - > /tmp/corpo.md <<'PY'
@@ -71,6 +77,9 @@ jobs:
               print(f"| `{x['id']}` | {x['n']} |")
           if r["alvos_descartados"]:
               print(f"\n{len(r['alvos_descartados'])} alvos descartados por não existirem no vocabulário (classes/DCI das fichas).")
+          if r["recusadas"]:
+              print(f"\n{len(r['recusadas'])} propostas recusadas pela conferência com a secção 4.5 (alvo, sentido do efeito ou gravidade sem prova na fonte).")
+          print("\nCitação da fonte de cada interação: `docs/revisoes/interacoes-citacoes.json`.")
           if r["falhas"]:
               print("\nFalhas: " + ", ".join(f["id"] for f in r["falhas"]))
           print("\nA validação completa é iniciada automaticamente em `testes.yml` para este ramo.")
