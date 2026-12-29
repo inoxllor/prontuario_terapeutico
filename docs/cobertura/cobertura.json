@@ -10,6 +10,5311 @@
   "aConfirmarInfomed": 1,
   "relevantes": 1158
  },
+ "comercializados": {
+  "catalogo": "2026-12-21",
+  "total": 1662,
+  "comFicha": 933,
+  "comTexto": 911,
+  "semFicha": 729,
+  "semFichaSimples": 557,
+  "semFichaAssociacao": 172,
+  "grupos": {
+   "1": {
+    "total": 144,
+    "comFicha": 88,
+    "comTexto": 85,
+    "semFicha": 56
+   },
+   "2": {
+    "total": 260,
+    "comFicha": 187,
+    "comTexto": 181,
+    "semFicha": 73
+   },
+   "3": {
+    "total": 185,
+    "comFicha": 121,
+    "comTexto": 118,
+    "semFicha": 64
+   },
+   "4": {
+    "total": 91,
+    "comFicha": 48,
+    "comTexto": 48,
+    "semFicha": 43
+   },
+   "5": {
+    "total": 67,
+    "comFicha": 36,
+    "comTexto": 35,
+    "semFicha": 31
+   },
+   "6": {
+    "total": 90,
+    "comFicha": 76,
+    "comTexto": 76,
+    "semFicha": 14
+   },
+   "7": {
+    "total": 43,
+    "comFicha": 36,
+    "comTexto": 35,
+    "semFicha": 7
+   },
+   "8": {
+    "total": 109,
+    "comFicha": 79,
+    "comTexto": 77,
+    "semFicha": 30
+   },
+   "9": {
+    "total": 61,
+    "comFicha": 48,
+    "comTexto": 48,
+    "semFicha": 13
+   },
+   "10": {
+    "total": 17,
+    "comFicha": 16,
+    "comTexto": 16,
+    "semFicha": 1
+   },
+   "11": {
+    "total": 61,
+    "comFicha": 20,
+    "comTexto": 20,
+    "semFicha": 41
+   },
+   "12": {
+    "total": 19,
+    "comFicha": 10,
+    "comTexto": 10,
+    "semFicha": 9
+   },
+   "13": {
+    "total": 72,
+    "comFicha": 60,
+    "comTexto": 59,
+    "semFicha": 12
+   },
+   "14": {
+    "total": 16,
+    "comFicha": 9,
+    "comTexto": 9,
+    "semFicha": 7
+   },
+   "15": {
+    "total": 50,
+    "comFicha": 33,
+    "comTexto": 32,
+    "semFicha": 17
+   },
+   "16": {
+    "total": 263,
+    "comFicha": 33,
+    "comTexto": 29,
+    "semFicha": 230
+   },
+   "17": {
+    "total": 18,
+    "comFicha": 8,
+    "comTexto": 8,
+    "semFicha": 10
+   },
+   "18": {
+    "total": 38,
+    "comFicha": 20,
+    "comTexto": 20,
+    "semFicha": 18
+   },
+   "19": {
+    "total": 44,
+    "comFicha": 2,
+    "comTexto": 2,
+    "semFicha": 42
+   },
+   "20": {
+    "total": 14,
+    "comFicha": 3,
+    "comTexto": 3,
+    "semFicha": 11
+   }
+  },
+  "semFichaLista": [
+   {
+    "dci": "Tigeciclina",
+    "cft": [
+     "1.1",
+     "1.1.11"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Ampicilina + Ampicilina benzatínica",
+    "cft": [
+     "1.1.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ceftarolina fosamilo",
+    "cft": [
+     "1.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ceftolozano + Tazobactam",
+    "cft": [
+     "1.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ceftazidima + Avibactam",
+    "cft": [
+     "1.1.2.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Imipenem + Cilastatina + Relebactam",
+    "cft": [
+     "1.1.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Meropenem + Vaborbactam",
+    "cft": [
+     "1.1.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bacitracina + Neomicina",
+    "cft": [
+     "1.1.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fidaxomicina",
+    "cft": [
+     "1.1.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Oritavancina",
+    "cft": [
+     "1.1.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Subcitrato de bismuto potássico + Metronidazol + Tetraciclina",
+    "cft": [
+     "1.1.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bedaquilina",
+    "cft": [
+     "1.1.12"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rifabutina",
+    "cft": [
+     "1.1.12"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Anfotericina B",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Anidulafungina",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Caspofungina",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Isavuconazol",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Micafungina",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Posaconazol",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Voriconazol",
+    "cft": [
+     "1.2"
+    ],
+    "produtos": 8
+   },
+   {
+    "dci": "Maraviroc",
+    "cft": [
+     "1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bictegravir + Emtricitabina + Tenofovir alafenamida",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Darunavir + Cobicistate",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Darunavir + Cobicistate + Emtricitabina + Tenofovir alafenamida",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dolutegravir + Lamivudina",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dolutegravir + Rilpivirina",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Doravirina + Lamivudina + Tenofovir",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Elvitegravir + Cobicistate + Emtricitabina + Tenofovir",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Elvitegravir + Cobicistate + Emtricitabina + Tenofovir alafenamida",
+    "cft": [
+     "1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Darunavir",
+    "cft": [
+     "1.3.1.1"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Doravirina",
+    "cft": [
+     "1.3.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Etravirina",
+    "cft": [
+     "1.3.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rilpivirina",
+    "cft": [
+     "1.3.1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Emtricitabina + Tenofovir alafenamida",
+    "cft": [
+     "1.3.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bulevirtida",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cabotegravir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dolutegravir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dolutegravir + Abacavir + Lamivudina",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Efavirenz + Emtricitabina + Tenofovir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Emtricitabina + Rilpivirina + Tenofovir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Emtricitabina + Rilpivirina + Tenofovir alafenamida",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Foscarneto sódico",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fostemsavir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Glecaprevir + Pibrentasvir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ledipasvir + Sofosbuvir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lenacapavir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Letermovir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Maribavir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Raltegravir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Sofosbuvir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sofosbuvir + Velpatasvir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sofosbuvir + Velpatasvir + Voxilaprevir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Valganciclovir",
+    "cft": [
+     "1.3.2"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Pirimetamina",
+    "cft": [
+     "1.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Quinina",
+    "cft": [
+     "1.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Atovaquona",
+    "cft": [
+     "1.4.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Desflurano",
+    "cft": [
+     "2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sevoflurano",
+    "cft": [
+     "2.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Tiopental sódico",
+    "cft": [
+     "2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bupivacaína",
+    "cft": [
+     "2.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Levobupivacaína",
+    "cft": [
+     "2.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Lidocaína + Cloro-hexidina",
+    "cft": [
+     "2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ropivacaína",
+    "cft": [
+     "2.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Metocarbamol + Paracetamol",
+    "cft": [
+     "2.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Besilato de atracúrio",
+    "cft": [
+     "2.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Besilato de cisatracúrio",
+    "cft": [
+     "2.3.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Toxina trenibotulínica E",
+    "cft": [
+     "2.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Apomorfina",
+    "cft": [
+     "2.5.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Foslevodopa + Foscarbidopa",
+    "cft": [
+     "2.5.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Opicapona",
+    "cft": [
+     "2.5.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Rotigotina",
+    "cft": [
+     "2.5.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Safinamida",
+    "cft": [
+     "2.5.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Canabidiol (CBD)",
+    "cft": [
+     "2.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cenobamato",
+    "cft": [
+     "2.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Felbamato",
+    "cft": [
+     "2.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Perampanel",
+    "cft": [
+     "2.6"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Cinarizina + Dimenidrinato",
+    "cft": [
+     "2.7"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Doxilamina + Piridoxina",
+    "cft": [
+     "2.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fosaprepitant",
+    "cft": [
+     "2.7"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Granissetrom",
+    "cft": [
+     "2.7"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Netupitant + Palonossetrom",
+    "cft": [
+     "2.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bupropiom + Naltrexona",
+    "cft": [
+     "2.8"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Cafeína",
+    "cft": [
+     "2.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cariprazina",
+    "cft": [
+     "2.9.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Droperidol",
+    "cft": [
+     "2.9.2"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Tetrabenazina",
+    "cft": [
+     "2.9.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Desvenlafaxina",
+    "cft": [
+     "2.9.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Escetamina",
+    "cft": [
+     "2.9.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido acetilsalicílico + Ácido ascórbico",
+    "cft": [
+     "2.10"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido acetilsalicílico + Paracetamol + Cafeína",
+    "cft": [
+     "2.10"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido acetilsalicílico + Pseudoefedrina",
+    "cft": [
+     "2.10",
+     "14.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Delta-9-tetrahidrocanabinol (THC PFV) + Canabidiol (CBD PFV), Prep de Fármacos Vegetais, ext Cannabis sativa",
+    "cft": [
+     "2.10"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Delta-9-tetrahidrocanabinol (THC) + Canabidiol (CBD), flor de Cannabis sativa",
+    "cft": [
+     "2.10",
+     "2.13"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Ibuprofeno + Paracetamol",
+    "cft": [
+     "2.10",
+     "9.1.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Paracetamol + Bromofeniramina + Cafeína + Ácido ascórbico",
+    "cft": [
+     "2.10"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Paracetamol + Fenilefrina + Guaifenesina",
+    "cft": [
+     "2.10"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Paracetamol + Feniramina + Ácido ascórbico",
+    "cft": [
+     "2.10"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Atogepant",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eptinezumab",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Erenumab",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fremanezumab",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Galcanezumab",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rimegepant",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sumatriptano + Naproxeno",
+    "cft": [
+     "2.11"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Alfentanilo",
+    "cft": [
+     "2.12"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Oxicodona + Naloxona",
+    "cft": [
+     "2.12"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Sufentanilo",
+    "cft": [
+     "2.12"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Tramadol + Dexcetoprofeno",
+    "cft": [
+     "2.12"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Acoramidis",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Delta 9-tetrahidrocanabinol (THC)",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Diflunisal",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eplontersen",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fezolinetant",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Inotersen",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Omaveloxolona",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Patisiran",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tafamidis",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Vutrisiran",
+    "cft": [
+     "2.13"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Donanemab",
+    "cft": [
+     "2.13.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lecanemab",
+    "cft": [
+     "2.13.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Amifampridina",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fampridina",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Nusinersen",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Onasemnogene abeparvovec",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pitolisant",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Riluzol",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Risdiplam",
+    "cft": [
+     "2.13.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Citisiniclina",
+    "cft": [
+     "2.13.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Nalmefeno",
+    "cft": [
+     "2.13.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Levossimendano",
+    "cft": [
+     "3.1.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Milrinona",
+    "cft": [
+     "3.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Esmolol",
+    "cft": [
+     "3.2.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Dopamina",
+    "cft": [
+     "3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Efedrina",
+    "cft": [
+     "3.3",
+     "5.1.1"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Amlodipina + Telmisartan",
+    "cft": [
+     "3.4"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Amlodipina + Valsartan + Hidroclorotiazida",
+    "cft": [
+     "3.4"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Atorvastatina + Perindopril + Amlodipina",
+    "cft": [
+     "3.4",
+     "3.7"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Tolvaptano",
+    "cft": [
+     "3.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Amlodipina + Olmesartan medoxomilo + Hidroclorotiazida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.2",
+     "3.4.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Amlodipina + Telmisartan + Hidroclorotiazida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.2",
+     "3.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Candesartan + Indapamida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Nebivolol + Hidroclorotiazida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.4.2",
+     "3.4.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Perindopril + Indapamida + Amlodipina",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.1",
+     "3.4.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Ramipril + Amlodipina + Hidroclorotiazida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.1",
+     "3.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rosuvastatina + Perindopril + Indapamida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.1",
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Telmisartan + Indapamida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Valsartan + Indapamida",
+    "cft": [
+     "3.4.1.1",
+     "3.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Manitol + Sorbitol",
+    "cft": [
+     "3.4.1.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bisoprolol + Perindopril",
+    "cft": [
+     "3.4.2.1",
+     "3.4.4.2.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Lisinopril + Amlodipina",
+    "cft": [
+     "3.4.2.1",
+     "3.4.3",
+     "3.5.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Ramipril + Amlodipina",
+    "cft": [
+     "3.4.2.1",
+     "3.4.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Ramipril + Bisoprolol",
+    "cft": [
+     "3.4.2.1",
+     "3.4.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rosuvastatina + Amlodipina + Perindopril",
+    "cft": [
+     "3.4.2.1",
+     "3.4.3",
+     "3.5.1",
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rosuvastatina + Perindopril",
+    "cft": [
+     "3.4.2.1",
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Azilsartan medoxomilo",
+    "cft": [
+     "3.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Azilsartan medoxomilo + Clorotalidona",
+    "cft": [
+     "3.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Candesartan + Amlodipina + Hidroclorotiazida",
+    "cft": [
+     "3.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Losartan + Amlodipina",
+    "cft": [
+     "3.4.2.2",
+     "3.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rosuvastatina + Valsartan",
+    "cft": [
+     "3.4.2.2",
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Amlodipina + Atorvastatina",
+    "cft": [
+     "3.4.3",
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Indapamida + Amlodipina",
+    "cft": [
+     "3.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Nebivolol + Amlodipina",
+    "cft": [
+     "3.4.3",
+     "3.4.4.2.1",
+     "3.5.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rosuvastatina + Amlodipina",
+    "cft": [
+     "3.4.3",
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bisoprolol + Ácido acetilsalicílico",
+    "cft": [
+     "3.4.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Landiolol cloridrato",
+    "cft": [
+     "3.4.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ambrisentano",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Amlodipina + Candesartan",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Bosentano",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Candesartan + Amlodipina + Atorvastatina",
+    "cft": [
+     "3.4.6",
+     "3.7"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Macitentano",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Macitentano + Tadalafil",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mavacamten",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Riociguat",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sotatercept",
+    "cft": [
+     "3.4.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Papaverina",
+    "cft": [
+     "3.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Regadenosona",
+    "cft": [
+     "3.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vericiguat",
+    "cft": [
+     "3.5.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Hesperidina + Ruscus aculeatus + Ácido ascórbico",
+    "cft": [
+     "3.6"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Lauromacrogol 400",
+    "cft": [
+     "3.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Protoaescigenina",
+    "cft": [
+     "3.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido acetilsalicílico + Atorvastatina + Ramipril",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido bempedoico + Ezetimiba",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Atorvastatina + Ezetimiba",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 20
+   },
+   {
+    "dci": "Eicosapente de etilo",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Olezarsen",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pitavastatina + Ezetimiba",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Pravastatina + Fenofibrato",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rosuvastatina + Ácido acetilsalicílico",
+    "cft": [
+     "3.7",
+     "4.3.1.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Rosuvastatina + Ezetimiba",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 21
+   },
+   {
+    "dci": "Rosuvastatina + Fenofibrato",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Rosuvastatina + Ramipril",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sinvastatina + Fenofibrato",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Volanesorsen",
+    "cft": [
+     "3.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Hemina",
+    "cft": [
+     "4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Derisomaltose férrica",
+    "cft": [
+     "4.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Luspatercept",
+    "cft": [
+     "4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Metoxipolietilenoglicol-epoetina beta",
+    "cft": [
+     "4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pegfilgrastim",
+    "cft": [
+     "4.2"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Roxadustate",
+    "cft": [
+     "4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Caplacizumab",
+    "cft": [
+     "4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cilostazol",
+    "cft": [
+     "4.3.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Epoprostenol",
+    "cft": [
+     "4.3.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Selexipag",
+    "cft": [
+     "4.3.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Treprostinilo",
+    "cft": [
+     "4.3.1.3",
+     "4.3.1.4"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Bivalirudina",
+    "cft": [
+     "4.3.1.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Antitrombina III",
+    "cft": [
+     "4.3.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Avatrombopag",
+    "cft": [
+     "4.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Catridecacog",
+    "cft": [
+     "4.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eltrombopag",
+    "cft": [
+     "4.4"
+    ],
+    "produtos": 8
+   },
+   {
+    "dci": "Romiplostim",
+    "cft": [
+     "4.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Antitripsina alfa-1",
+    "cft": [
+     "4.4.1",
+     "20.9"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Inibidor da estearase C1 humana",
+    "cft": [
+     "4.4.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Albutrepenonacog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Concizumab",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Damoctocog alfa pegol",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Efanesoctocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Efmoroctocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eftrenonacog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Emicizumab",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eptacog alfa (activado)",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Factor IX da coagulação humana",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Factor VIII da coagulação humana + Factor de Von Willebrand humano",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Factor XIII da coagulação humana",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Factores de coagulação do sangue",
+    "cft": [
+     "4.4.2",
+     "20.2"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Fibrinogénio humano",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lonoctocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Marstacimab",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Moroctocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Nonacog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Nonacog beta pegol",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Octocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Plasma humano",
+    "cft": [
+     "4.4.2",
+     "12.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rurioctocog alfa pegol",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Simoctocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Turoctocog alfa",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Turoctocog alfa pegol",
+    "cft": [
+     "4.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Deutivacaftor + Tezacaftor + Vanzacaftor",
+    "cft": [
+     "5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ivacaftor",
+    "cft": [
+     "5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ivacaftor + Tezacaftor + Elexacaftor",
+    "cft": [
+     "5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lumacaftor + Ivacaftor",
+    "cft": [
+     "5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tezacaftor + Ivacaftor",
+    "cft": [
+     "5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Beclometasona + Formoterol + Brometo de glicopirrónio",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brometo de glicopirrónio + Formoterol",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brometo de glicopirrónio + Indacaterol",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Budesonida + Formoterol + Brometo de glicopirrónio",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Furoato de fluticasona + Brometo de umeclidínio + Vilanterol",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Furoato de fluticasona + Vilanterol",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Mometasona + Indacaterol + Brometo de glicopirrónio",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Olodaterol + Brometo de tiotrópio",
+    "cft": [
+     "5.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brometo de aclidínio + Formoterol",
+    "cft": [
+     "5.1.1",
+     "5.1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Fluticasona + Formoterol",
+    "cft": [
+     "5.1.1",
+     "5.1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Olodaterol",
+    "cft": [
+     "5.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brometo de aclidínio",
+    "cft": [
+     "5.1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Brometo de glicopirrónio",
+    "cft": [
+     "5.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brometo de umeclidínio",
+    "cft": [
+     "5.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Benralizumab",
+    "cft": [
+     "5.1.3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mepolizumab",
+    "cft": [
+     "5.1.3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Reslizumab",
+    "cft": [
+     "5.1.3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tezepelumab",
+    "cft": [
+     "5.1.3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cloperastina",
+    "cft": [
+     "5.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gefapixant",
+    "cft": [
+     "5.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dornase alfa",
+    "cft": [
+     "5.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Erdosteína",
+    "cft": [
+     "5.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Desloratadina + Pseudoefedrina",
+    "cft": [
+     "5.2.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ibuprofeno + Pseudoefedrina",
+    "cft": [
+     "5.2.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Óleo essencial de eucalipto + Cânfora + Mentol + Óleo essencial de terebintina",
+    "cft": [
+     "5.2.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Poractante alfa",
+    "cft": [
+     "5.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido salicílico + Ruibarbo",
+    "cft": [
+     "6.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Álcool diclorobenzílico + Benzidamina",
+    "cft": [
+     "6.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Benzidamina + Cloreto de cetilpiridínio",
+    "cft": [
+     "6.1.1"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Hidróxido de alumínio + Hidróxido de magnésio + Simeticone",
+    "cft": [
+     "6.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fosfato dissódico + Fosfato monossódico",
+    "cft": [
+     "6.3.2.1.4"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Macrogol + Bicarbonato de sódio + Cloreto de potássio + Cloreto de sódio",
+    "cft": [
+     "6.3.2.1.4"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Sulfato de magnésio + Sulfato de potássio + Sulfato de sódio",
+    "cft": [
+     "6.3.2.1.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Floroglucinol + Simeticone",
+    "cft": [
+     "6.3.2.2.3",
+     "6.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Linaclotida",
+    "cft": [
+     "6.3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Clorodiazepóxido + Brometo de clidínio",
+    "cft": [
+     "6.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Óxido de zinco + Tetracaína",
+    "cft": [
+     "6.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cromoglicato de sódio",
+    "cft": [
+     "6.8",
+     "15.2.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Maralixibat",
+    "cft": [
+     "6.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Seladelpar",
+    "cft": [
+     "6.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Prasterona",
+    "cft": [
+     "7.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dinoprostona",
+    "cft": [
+     "7.2.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Sulprostona",
+    "cft": [
+     "7.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Atosibano",
+    "cft": [
+     "7.2.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Solifenacina + Tansulosina",
+    "cft": [
+     "7.4.2.1",
+     "7.4.2.2"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Fesoterodina",
+    "cft": [
+     "7.4.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Avanafil",
+    "cft": [
+     "7.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tirotropina",
+    "cft": [
+     "8.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mecassermina",
+    "cft": [
+     "8.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Somapacitano",
+    "cft": [
+     "8.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Somatrogon",
+    "cft": [
+     "8.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Argipressina",
+    "cft": [
+     "8.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pasireotido",
+    "cft": [
+     "8.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Metirapona",
+    "cft": [
+     "8.2",
+     "19.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ésteres de ácidos gordos iodados",
+    "cft": [
+     "8.3",
+     "19.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Iodeto de potássio",
+    "cft": [
+     "8.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Insulina aspártico (solúvel + protamina)",
+    "cft": [
+     "8.4.1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Insulina humana (solúvel + isofânica)",
+    "cft": [
+     "8.4.1.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Insulina lispro (solúvel + protamina)",
+    "cft": [
+     "8.4.1.2"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Alogliptina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Canagliflozina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dapagliflozina + Metformina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Empagliflozina + Linagliptina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Empagliflozina + Metformina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ertugliflozina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Metformina + Alogliptina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Metformina + Canagliflozina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Metformina + Linagliptina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Pioglitazona + Alogliptina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Saxagliptina + Dapagliflozina",
+    "cft": [
+     "8.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Estradiol + Progesterona",
+    "cft": [
+     "8.5.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ospemifeno",
+    "cft": [
+     "8.5.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Drospirenona + Estetrol",
+    "cft": [
+     "8.5.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dienogest",
+    "cft": [
+     "8.5.1.3",
+     "8.5.1.3.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Drospirenona",
+    "cft": [
+     "8.5.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Relugolix + Estradiol + Noretisterona",
+    "cft": [
+     "8.5.1.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Corifolitropina alfa",
+    "cft": [
+     "8.6"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Ibuprofeno + Fenilefrina",
+    "cft": [
+     "9.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Naproxeno + Esomeprazol",
+    "cft": [
+     "9.1.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Parecoxib",
+    "cft": [
+     "9.1.9"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Salicilato de metilo + Levomentol",
+    "cft": [
+     "9.1.10"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cinacalcet",
+    "cft": [
+     "9.6",
+     "9.6.5"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Ácido clodrónico",
+    "cft": [
+     "9.6.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido ibandrónico + Colecalciferol",
+    "cft": [
+     "9.6.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pamidronato de sódio",
+    "cft": [
+     "9.6.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Abaloparatida",
+    "cft": [
+     "9.6.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Burosumab",
+    "cft": [
+     "9.6.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Etelcalcetido",
+    "cft": [
+     "9.6.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lexidronamato de samário (153Sm)",
+    "cft": [
+     "9.6.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Romosozumab",
+    "cft": [
+     "9.6.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dexclorofeniramina",
+    "cft": [
+     "10.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Alanina-Glutamina",
+    "cft": [
+     "11.2.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Aminoácidos + Electrólitos",
+    "cft": [
+     "11.2.1.1",
+     "12.3.2"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Lípidos",
+    "cft": [
+     "11.2.1.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Aminoácidos + Electrólitos + Glucose + Lípidos",
+    "cft": [
+     "11.2.1.4",
+     "11.2.3"
+    ],
+    "produtos": 17
+   },
+   {
+    "dci": "Aminoácidos + Glucose + Lípidos",
+    "cft": [
+     "11.2.1.4",
+     "11.2.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Glicerofosfato de sódio",
+    "cft": [
+     "11.2.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Multivitaminas + Ácido fólico",
+    "cft": [
+     "11.2.2.3",
+     "11.3.1.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Tocofersolano",
+    "cft": [
+     "11.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Benfotiamina",
+    "cft": [
+     "11.3.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vitaminas do complexo B + Ácido ascórbico + Colecalciferol + Retinol",
+    "cft": [
+     "11.3.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Selenito de sódio",
+    "cft": [
+     "11.3.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido fólico + Cianocobalamina + Iodo",
+    "cft": [
+     "11.3.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido carglúmico",
+    "cft": [
+     "11.4.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Betaína",
+    "cft": [
+     "11.4.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mercaptamina",
+    "cft": [
+     "11.4.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Metreleptina",
+    "cft": [
+     "11.4.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Agalsidase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Agalsidase beta",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Alglucosidase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Avalglucosidase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cipaglucosidase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Elosulfase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Galsulfase",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Idursulfase",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Imiglucerase",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Laronidase",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pegunigalsidase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sebelipase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Velaglucerase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vestronidase alfa",
+    "cft": [
+     "11.4.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Acetato de zinco",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eliglustato",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fenilbutirato de glicerol",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fenilbutirato de sódio",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Givosiran",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Migalastate",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Miglustato",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Nitisinona",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Sapropterina",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Teduglutido",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Trientina",
+    "cft": [
+     "11.4.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Citrato de sódio",
+    "cft": [
+     "12.1.2",
+     "12.5"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Fosfato monopotássico",
+    "cft": [
+     "12.2.2",
+     "12.2.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cloreto de cálcio + Cloreto de potássio + Cloreto de sódio + Lactato de sódio",
+    "cft": [
+     "12.2.8"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Cloreto de potássio + Cloreto de sódio",
+    "cft": [
+     "12.2.8"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Icodextrina",
+    "cft": [
+     "12.3.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Citrato de sódio + Cloreto de sódio",
+    "cft": [
+     "12.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Berotralstate",
+    "cft": [
+     "12.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gelatina + Cloreto de sódio + Hidróxido de sódio",
+    "cft": [
+     "12.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Oxihidróxido sucroférrico",
+    "cft": [
+     "12.7.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Álcool isopropílico + Álcool propílico + Etilsulfato de mecetrónio",
+    "cft": [
+     "13.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Álcool isopropílico + Etanol",
+    "cft": [
+     "13.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cloro-hexidina + Álcool isopropílico",
+    "cft": [
+     "13.1.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Octenidina + Fenoxietanol",
+    "cft": [
+     "13.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Aciclovir + Hidrocortisona",
+    "cft": [
+     "13.1.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Óxido de zinco + Ácido salicílico",
+    "cft": [
+     "13.2.1",
+     "13.2.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Clascoterona",
+    "cft": [
+     "13.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Clindamicina + Tretinoína",
+    "cft": [
+     "13.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trifaroteno",
+    "cft": [
+     "13.4.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trolamina",
+    "cft": [
+     "13.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido salicílico + Ácido láctico",
+    "cft": [
+     "13.8.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Efluornitina",
+    "cft": [
+     "13.8.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Xilometazolina + Brometo de ipratrópio",
+    "cft": [
+     "14.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Xilometazolina + Dexpantenol",
+    "cft": [
+     "14.1.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Azelastina + Fluticasona",
+    "cft": [
+     "14.1.2",
+     "14.1.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Acetonido de fluocinolona + Ciprofloxacina",
+    "cft": [
+     "14.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Clorobutanol + Para-diclorobenzeno + Benzocaína",
+    "cft": [
+     "14.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dexametasona + Ciprofloxacina",
+    "cft": [
+     "14.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dexametasona + Ofloxacina",
+    "cft": [
+     "14.2",
+     "15.1.1",
+     "15.2.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Dexametasona + Levofloxacina",
+    "cft": [
+     "15.1.1",
+     "15.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Loteprednol",
+    "cft": [
+     "15.2.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bromofenac",
+    "cft": [
+     "15.2.2"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Nepafenac",
+    "cft": [
+     "15.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fenilefrina + Tropicamida",
+    "cft": [
+     "15.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tropicamida + Fenilefrina + Lidocaína",
+    "cft": [
+     "15.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tafluprost + Timolol",
+    "cft": [
+     "15.4.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Travoprost",
+    "cft": [
+     "15.4.4"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Brimonidina + Brinzolamida",
+    "cft": [
+     "15.4.5"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Brinzolamida + Timolol",
+    "cft": [
+     "15.4.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Timolol + Travoprost",
+    "cft": [
+     "15.4.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fluoresceína",
+    "cft": [
+     "15.6.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Aflibercept",
+    "cft": [
+     "15.6.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Brolucizumab",
+    "cft": [
+     "15.6.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Faricimab",
+    "cft": [
+     "15.6.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ranibizumab",
+    "cft": [
+     "15.6.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Voretigene neparvovec",
+    "cft": [
+     "15.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trabectedina",
+    "cft": [
+     "16"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Bendamustina",
+    "cft": [
+     "16.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Treossulfano",
+    "cft": [
+     "16.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Carmustina",
+    "cft": [
+     "16.1.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Clorambucilo",
+    "cft": [
+     "16.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ifosfamida",
+    "cft": [
+     "16.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Melfalano",
+    "cft": [
+     "16.1.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Oxaliplatina",
+    "cft": [
+     "16.1.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Tiotepa",
+    "cft": [
+     "16.1.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Carboplatina",
+    "cft": [
+     "16.1.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Dacarbazina",
+    "cft": [
+     "16.1.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Temozolomida",
+    "cft": [
+     "16.1.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Azacitidina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Citarabina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Cladribina",
+    "cft": [
+     "16.1.3",
+     "16.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Decitabina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Gemcitabina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Mercaptopurina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Nelarabina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pemetrexedo",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Pentostatina",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Raltitrexedo",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trifluridina + Tipiracilo",
+    "cft": [
+     "16.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Irinotecano",
+    "cft": [
+     "16.1.4"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Topotecano",
+    "cft": [
+     "16.1.4"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Bleomicina",
+    "cft": [
+     "16.1.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Doxorrubicina",
+    "cft": [
+     "16.1.6"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Epirrubicina",
+    "cft": [
+     "16.1.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Idarrubicina",
+    "cft": [
+     "16.1.6"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Mitomicina",
+    "cft": [
+     "16.1.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mitoxantrona",
+    "cft": [
+     "16.1.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cabazitaxel",
+    "cft": [
+     "16.1.7"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Docetaxel",
+    "cft": [
+     "16.1.7"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Paclitaxel",
+    "cft": [
+     "16.1.7"
+    ],
+    "produtos": 8
+   },
+   {
+    "dci": "Vinblastina",
+    "cft": [
+     "16.1.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vincristina",
+    "cft": [
+     "16.1.7"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vinorrelbina",
+    "cft": [
+     "16.1.7"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Abemaciclib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Acalabrutinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Afatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Alectinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Asciminib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Axitinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Binimetinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bosutinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Brigatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cabozantinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Capmatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ceritinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cobimetinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Crizotinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dabrafenib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dasatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Encorafenib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Entrectinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Erdafitinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fruquintinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gefitinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Gilteritinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ibrutinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Imatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Larotrectinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lazertinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lenvatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Lorlatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Midostaurina",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Momelotinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Nilotinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Nintedanib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 10
+   },
+   {
+    "dci": "Osimertinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Palbociclib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pazopanib",
+    "cft": [
+     "16.1.8",
+     "16.1.9",
+     "16.3"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Pemigatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pirtobrutinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ponatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Quizartinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Regorafenib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ribociclib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ripretinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ruxolitinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Selpercatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Selumetinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sunitinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Tepotinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trametinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tucatinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vandetanib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vemurafenib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Zanubrutinib",
+    "cft": [
+     "16.1.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido 5-aminolevulínico",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Alpelisib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Aminolevulinato de metilo",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Axicabtagene ciloleucel",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Belzutifano",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bexaroteno",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bortezomib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 9
+   },
+   {
+    "dci": "Brexucabtagene autoleucel",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Capivasertib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Carfilzomib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ciltacabtagene autoleucel",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dicloreto de rádio (223Ra)",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eribulina",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Erlotinib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Idelalisib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Inavolisib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ivosidenib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ixazomib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lutécio (177Lu) vipivotido tetraxetano",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mitotano",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Niraparib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Niraparib + Abiraterona",
+    "cft": [
+     "16.1.9",
+     "16.2.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Olaparib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Oxodotreótido de lutécio (177Lu)",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pegaspargase",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sorafenib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Sotorasib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Talazoparib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tisagenlecleucel",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trióxido de arsénio",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Venetoclax",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vismodegib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vorasidenib",
+    "cft": [
+     "16.1.9"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Abiraterona",
+    "cft": [
+     "16.2.2",
+     "16.2.2.2"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Fulvestrant",
+    "cft": [
+     "16.2.2.1",
+     "16.2.2.2"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Apalutamida",
+    "cft": [
+     "16.2.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Darolutamida",
+    "cft": [
+     "16.2.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Enzalutamida",
+    "cft": [
+     "16.2.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Relugolix",
+    "cft": [
+     "16.2.2.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Abatacept",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Abrocitinib",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Alemtuzumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Amivantamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Anacinra",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Anagrelida",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Anifrolumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Atezolizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Avelumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bacilo Calmette-Guérin",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Baricitinib",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Basiliximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Belantamab mafodotina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Belimumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Bevacizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Blinatumomab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brentuximab vedotina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Brodalumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Canacinumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cemiplimab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Certolizumab pegol",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cetuximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Crovalimab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Daratumumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Datopotamab deruxtecano",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dostarlimab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dupilumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Durvalumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Eculizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Efgartigimod alfa",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Elranatamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Enfortumab vedotina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Epcoritamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Etrasimod",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Filgotinib",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fingolimod",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Fumarato de dimetilo",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Gemtuzumab ozogamicina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Glofitamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Guselcumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Icatibant",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Imunoglobulina antilinfócitos (coelho)",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Inotuzumab ozogamicina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ipilimumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Isatuximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ixecizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lanadelumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lebricizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Lenalidomida",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Loncastuximab tesirina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Miricizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mirvetuximab soravtansina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mogamulizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Mosunetuzumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Natalizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Nivolumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Obinutuzumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ocrelizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ofatumumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ozanimod",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Panitumumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pegcetacoplan",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Peginterferão beta-1a",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pembrolizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pertuzumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pertuzumab + Trastuzumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pirfenidona",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Plerixafor",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Polatuzumab vedotina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Pomalidomida",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 9
+   },
+   {
+    "dci": "Ponesimod",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ramucirumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ravulizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Risancizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ritlecitinib",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rituximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Ropeginterferão alfa-2b",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sacituzumab govitecano",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Secucinumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Serplulimab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Siltuximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Siponimod",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Spesolimab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tafasitamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Talidomida",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Talquetamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tasonermina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tebentafusp",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Teclistamab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Teriflunomida",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Tildracizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tislelizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tocilizumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Tofacitinib",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trastuzumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 7
+   },
+   {
+    "dci": "Trastuzumab deruxtecano",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Trastuzumab emtansina",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tremelimumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ublituximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Upadacitinib",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ustecinumab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 9
+   },
+   {
+    "dci": "Zolbetuximab",
+    "cft": [
+     "16.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Andexanet alfa",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cloreto de metiltionina",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Deferasirox",
+    "cft": [
+     "17"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Deferriprona",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dexrazoxano",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Glucarpidase",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Glucoronamida + Ácido ascórbico + Cafeína",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Levofolinato dissódico",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Rasburicase",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Silibinina",
+    "cft": [
+     "17"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina contra a COVID-19 (recombinante, adjuvada)",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina contra a difteria, o tétano e a tosse convulsa",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Vacina contra a difteria, o tétano, a tosse convulsa, a poliomielite e o haemophilus tipo b",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Vacina contra a difteria,o tétano,a tosse convulsa,a hepatite B,a poliomielite e o haemophilus tipo b",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Vacina contra a hepatite A e a hepatite B",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina contra a poliomielite",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina contra a tuberculose (BCG)",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina contra o meningococo",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Vacina contra o sarampo, a papeira e a rubéola",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Vacina contra o vírus Chikungunya (vivo, atenuado)",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Vacina pneumocócica polissacárida conjugada (21-valente)",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina viva contra a dengue",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Vacina viva contra a varicela",
+    "cft": [
+     "18.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Imunoglobulina humana contra a hepatite B",
+    "cft": [
+     "18.3"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Imunoglobulina humana contra o citomegalovírus",
+    "cft": [
+     "18.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Imunoglobulina humana normal",
+    "cft": [
+     "18.3"
+    ],
+    "produtos": 9
+   },
+   {
+    "dci": "Nirsevimab",
+    "cft": [
+     "18.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Io-hexol",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 4
+   },
+   {
+    "dci": "Iobitridol",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Iodixanol",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Iomeprol",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Iopamidol",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Iopromida",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Ioversol",
+    "cft": [
+     "19.1.1"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Sulfato de bário",
+    "cft": [
+     "19.1.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Piflufolastat (18F)",
+    "cft": [
+     "19.1.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Ácido gadoxético",
+    "cft": [
+     "19.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gadobenato de dimeglumina",
+    "cft": [
+     "19.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gadoterato de meglumina",
+    "cft": [
+     "19.2"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Hexafluoreto de enxofre",
+    "cft": [
+     "19.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gaxilose",
+    "cft": [
+     "19.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Indocianina verde",
+    "cft": [
+     "19.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tuberculina",
+    "cft": [
+     "19.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Florbetabeno (18F)",
+    "cft": [
+     "19.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fluodesoxiglucose (18 F)",
+    "cft": [
+     "19.5"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Fluorocolina (18F)",
+    "cft": [
+     "19.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fluorodopa (18F)",
+    "cft": [
+     "19.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Germânio (68Ge) tetracloreto",
+    "cft": [
+     "19.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Germânio (68Ge) tetracloreto + Gálio (68Ga) tricloreto",
+    "cft": [
+     "19.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Citrato de gálio (67Ga)",
+    "cft": [
+     "19.5.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Edotreotido",
+    "cft": [
+     "19.5.3"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Gozetotido",
+    "cft": [
+     "19.5.3"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Pentetreotida de índio (111In)",
+    "cft": [
+     "19.5.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Iodeto (131I) de sódio",
+    "cft": [
+     "19.5.5",
+     "20.9"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Ioflupano (123I)",
+    "cft": [
+     "19.5.5"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "PSMA-1007 (F18)",
+    "cft": [
+     "19.5.5"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Cloreto taloso (201Tl)",
+    "cft": [
+     "19.5.7"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Besilesomab",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Grafite",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) ácido oxidrónico",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) ácido pentético",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) albumina humana",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) exametazima",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) macrosalb",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) mertiatido",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Tecnécio (99mTc) pertecnetato",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Tecnécio (99mTc) sestamibi",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tecnécio (99mTc) succímero",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Tetrofosmina",
+    "cft": [
+     "19.5.8"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Fibrinogénio humano + Trombina humana",
+    "cft": [
+     "20.2"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Água para preparações injectáveis",
+    "cft": [
+     "20.3"
+    ],
+    "produtos": 6
+   },
+   {
+    "dci": "Ar medicinal",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dióxido de carbono",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Hélio",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Monóxido de carbono + Hélio",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 3
+   },
+   {
+    "dci": "Monóxido de carbono + Metano + Acetileno",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 2
+   },
+   {
+    "dci": "Óxido nítrico",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Protóxido de azoto",
+    "cft": [
+     "20.4"
+    ],
+    "produtos": 5
+   },
+   {
+    "dci": "Solução para conservação de órgãos",
+    "cft": [
+     "20.6"
+    ],
+    "produtos": 1
+   },
+   {
+    "dci": "Dibotermina alfa",
+    "cft": [
+     "20.9"
+    ],
+    "produtos": 1
+   }
+  ]
+ },
  "grupos": {
   "1": {
    "total": 124,
@@ -36,8 +5341,8 @@
    "estados": {
     "validada": 75,
     "redigida": 0,
-    "traducao-automatica": 104,
-    "rascunho": 6,
+    "traducao-automatica": 106,
+    "rascunho": 4,
     "rascunho-componentes": 0
    }
   },
@@ -51,8 +5356,8 @@
    "estados": {
     "validada": 58,
     "redigida": 0,
-    "traducao-automatica": 71,
-    "rascunho": 3,
+    "traducao-automatica": 74,
+    "rascunho": 0,
     "rascunho-componentes": 0
    }
   },
@@ -66,9 +5371,9 @@
    "estados": {
     "validada": 23,
     "redigida": 0,
-    "traducao-automatica": 28,
-    "rascunho": 3,
-    "rascunho-componentes": 2
+    "traducao-automatica": 30,
+    "rascunho": 2,
+    "rascunho-componentes": 1
    }
   },
   "5": {
@@ -96,8 +5401,8 @@
    "estados": {
     "validada": 25,
     "redigida": 0,
-    "traducao-automatica": 71,
-    "rascunho": 1,
+    "traducao-automatica": 72,
+    "rascunho": 0,
     "rascunho-componentes": 1
    }
   },
@@ -111,8 +5416,8 @@
    "estados": {
     "validada": 15,
     "redigida": 0,
-    "traducao-automatica": 26,
-    "rascunho": 3,
+    "traducao-automatica": 28,
+    "rascunho": 1,
     "rascunho-componentes": 0
    }
   },
@@ -126,9 +5431,9 @@
    "estados": {
     "validada": 31,
     "redigida": 0,
-    "traducao-automatica": 44,
-    "rascunho": 16,
-    "rascunho-componentes": 1
+    "traducao-automatica": 60,
+    "rascunho": 1,
+    "rascunho-componentes": 0
    }
   },
   "9": {
@@ -141,8 +5446,8 @@
    "estados": {
     "validada": 28,
     "redigida": 0,
-    "traducao-automatica": 32,
-    "rascunho": 5,
+    "traducao-automatica": 36,
+    "rascunho": 1,
     "rascunho-componentes": 0
    }
   },
@@ -156,8 +5461,8 @@
    "estados": {
     "validada": 10,
     "redigida": 0,
-    "traducao-automatica": 12,
-    "rascunho": 1,
+    "traducao-automatica": 13,
+    "rascunho": 0,
     "rascunho-componentes": 0
    }
   },
@@ -171,8 +5476,8 @@
    "estados": {
     "validada": 3,
     "redigida": 0,
-    "traducao-automatica": 22,
-    "rascunho": 4,
+    "traducao-automatica": 25,
+    "rascunho": 1,
     "rascunho-componentes": 0
    }
   },
@@ -186,8 +5491,8 @@
    "estados": {
     "validada": 5,
     "redigida": 0,
-    "traducao-automatica": 4,
-    "rascunho": 1,
+    "traducao-automatica": 5,
+    "rascunho": 0,
     "rascunho-componentes": 0
    }
   },
@@ -199,10 +5504,10 @@
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 16,
+    "validada": 18,
     "redigida": 0,
-    "traducao-automatica": 64,
-    "rascunho": 17,
+    "traducao-automatica": 77,
+    "rascunho": 2,
     "rascunho-componentes": 0
    }
   },
@@ -214,10 +5519,10 @@
    "semFicha": 0,
    "aConfirmarInfomed": 0,
    "estados": {
-    "validada": 3,
+    "validada": 4,
     "redigida": 0,
-    "traducao-automatica": 13,
-    "rascunho": 4,
+    "traducao-automatica": 16,
+    "rascunho": 0,
     "rascunho-componentes": 0
    }
   },
@@ -231,8 +5536,8 @@
    "estados": {
     "validada": 14,
     "redigida": 0,
-    "traducao-automatica": 39,
-    "rascunho": 14,
+    "traducao-automatica": 51,
+    "rascunho": 2,
     "rascunho-componentes": 0
    }
   },
@@ -246,8 +5551,8 @@
    "estados": {
     "validada": 12,
     "redigida": 0,
-    "traducao-automatica": 9,
-    "rascunho": 25,
+    "traducao-automatica": 30,
+    "rascunho": 4,
     "rascunho-componentes": 0
    }
   },
@@ -261,8 +5566,8 @@
    "estados": {
     "validada": 8,
     "redigida": 0,
-    "traducao-automatica": 9,
-    "rascunho": 3,
+    "traducao-automatica": 10,
+    "rascunho": 2,
     "rascunho-componentes": 0
    }
   },
@@ -291,8 +5596,8 @@
    "estados": {
     "validada": 0,
     "redigida": 0,
-    "traducao-automatica": 0,
-    "rascunho": 1,
+    "traducao-automatica": 1,
+    "rascunho": 0,
     "rascunho-componentes": 0
    }
   }
@@ -1021,7 +6326,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -1158,7 +6462,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -2404,7 +7707,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -3249,10 +8551,10 @@
    "dci": "Paracetamol + cafeína",
    "situacao": "coberta",
    "id": "paracetamol-cafeina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -3299,7 +8601,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -3500,10 +8801,10 @@
    "dci": "Tramadol + paracetamol",
    "situacao": "coberta",
    "id": "tramadol-paracetamol",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -3728,7 +9029,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -4123,11 +9423,11 @@
    "dci": "Benazepril + hidroclorotiazida",
    "situacao": "coberta",
    "id": "benazepril-hidroclorotiazida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -4356,10 +9656,10 @@
    "dci": "Ramipril + hidroclorotiazida",
    "situacao": "coberta",
    "id": "ramipril-hidroclorotiazida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -4369,10 +9669,10 @@
    "dci": "Trandolapril",
    "situacao": "coberta",
    "id": "trandolapril",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -5468,10 +10768,8 @@
    "dci": "Gluconato ferroso",
    "situacao": "coberta",
    "id": "gluconato-ferroso",
-   "estado": "traducao-automatica",
+   "estado": "rascunho",
    "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -5481,10 +10779,10 @@
    "dci": "Proteínosuccinilato de ferro",
    "situacao": "coberta",
    "id": "proteinosuccinilato-de-ferro",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -5503,10 +10801,10 @@
    "dci": "Sulfato ferroso + ácido fólico",
    "situacao": "coberta",
    "id": "sulfato-ferroso-acido-folico",
-   "estado": "rascunho-componentes",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -5658,10 +10956,10 @@
    "dci": "Epoetina beta",
    "situacao": "coberta",
    "id": "epoetina-beta",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -5684,7 +10982,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -5901,7 +11198,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, intx",
     "validação clínica"
    ]
   },
@@ -6206,7 +11502,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped",
     "validação clínica"
    ]
   },
@@ -6704,7 +11999,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -7327,10 +12621,10 @@
    "dci": "Ácido cítrico + óxido de magnésio + picossulfato de sódio",
    "situacao": "coberta",
    "id": "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -8231,9 +13525,9 @@
    "dci": "Nifuratel + nistatina",
    "situacao": "coberta",
    "id": "nifuratel-nistatina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -8361,7 +13655,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -8579,11 +13872,11 @@
    "dci": "Tolterrodina",
    "situacao": "coberta",
    "id": "tolterrodina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -8657,10 +13950,10 @@
    "dci": "Somatropina",
    "situacao": "coberta",
    "id": "somatropina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -8674,7 +13967,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -8724,11 +14016,11 @@
    "dci": "Cetrorrelix",
    "situacao": "coberta",
    "id": "cetrorrelix",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -8752,10 +14044,10 @@
    "dci": "Ganirrelix",
    "situacao": "coberta",
    "id": "ganirrelix",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -8787,10 +14079,10 @@
    "dci": "Pegvisomant",
    "situacao": "coberta",
    "id": "pegvisomant",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9119,10 +14411,10 @@
    "dci": "Glibenclamida + metformina",
    "situacao": "coberta",
    "id": "glibenclamida-metformina",
-   "estado": "rascunho-componentes",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9264,9 +14556,9 @@
    "dci": "Ciproterona + valerato de estradiol",
    "situacao": "coberta",
    "id": "ciproterona-valerato-de-estradiol",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9360,9 +14652,9 @@
    "dci": "Medroxiprogesterona + valerato de estradiol",
    "situacao": "coberta",
    "id": "medroxiprogesterona-valerato-de-estradiol",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9372,9 +14664,9 @@
    "dci": "Norgestrel + valerato de estradiol",
    "situacao": "coberta",
    "id": "norgestrel-valerato-de-estradiol",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9643,10 +14935,10 @@
    "dci": "Mesterolona",
    "situacao": "coberta",
    "id": "mesterolona",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9680,10 +14972,10 @@
    "dci": "Folitropina alfa",
    "situacao": "coberta",
    "id": "folitropina-alfa",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9693,10 +14985,10 @@
    "dci": "Folitropina alfa + lutropina alfa",
    "situacao": "coberta",
    "id": "folitropina-alfa-lutropina-alfa",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9706,10 +14998,10 @@
    "dci": "Folitropina beta",
    "situacao": "coberta",
    "id": "folitropina-beta",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9719,10 +15011,10 @@
    "dci": "Gonadotropina coriónica",
    "situacao": "coberta",
    "id": "gonadotropina-corionica",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9732,11 +15024,11 @@
    "dci": "Lutropina alfa",
    "situacao": "coberta",
    "id": "lutropina-alfa",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9746,10 +15038,10 @@
    "dci": "Menotropina",
    "situacao": "coberta",
    "id": "menotropina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9759,10 +15051,10 @@
    "dci": "Clomifeno",
    "situacao": "coberta",
    "id": "clomifeno",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -9882,10 +15174,10 @@
    "dci": "Flurbiprofeno",
    "situacao": "coberta",
    "id": "flurbiprofeno-g9",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -10164,10 +15456,10 @@
    "dci": "Flurbiprofeno",
    "situacao": "coberta",
    "id": "flurbiprofeno-g9",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -10282,10 +15574,10 @@
    "dci": "Salicilato de dietilamina + mirtecaína",
    "situacao": "coberta",
    "id": "salicilato-de-dietilamina-mirtecaina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -10483,11 +15775,11 @@
    "dci": "Calcitonina de salmão",
    "situacao": "coberta",
    "id": "calcitonina-de-salmao",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -10743,9 +16035,9 @@
    "dci": "Mequitazina",
    "situacao": "coberta",
    "id": "mequitazina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -10947,7 +16239,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -11191,11 +16482,11 @@
    "dci": "Acetato de cálcio + carbonato",
    "situacao": "coberta",
    "id": "acetato-de-calcio-carbonato",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11264,11 +16555,11 @@
    "dci": "Acetato de cálcio + carbonato",
    "situacao": "coberta",
    "id": "acetato-de-calcio-carbonato",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11291,9 +16582,9 @@
    "dci": "Aspartato de magnésio + aspartato de potássio",
    "situacao": "coberta",
    "id": "aspartato-de-magnesio-aspartato-de-potassio",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11393,10 +16684,10 @@
    "dci": "Cloreto de cálcio",
    "situacao": "coberta",
    "id": "cloreto-de-calcio",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11524,9 +16815,9 @@
    "dci": "Cetrimida",
    "situacao": "coberta",
    "id": "cetrimida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11625,11 +16916,11 @@
    "dci": "Nitrofural",
    "situacao": "coberta",
    "id": "nitrofural",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11790,9 +17081,9 @@
    "dci": "Sulfureto de selénio",
    "situacao": "coberta",
    "id": "sulfureto-de-selenio",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11946,9 +17237,9 @@
    "dci": "Óleo de soja",
    "situacao": "coberta",
    "id": "oleo-de-soja",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -11966,9 +17257,9 @@
    "dci": "Óxido de zinco + amido",
    "situacao": "coberta",
    "id": "oxido-de-zinco-amido",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12047,10 +17338,10 @@
    "dci": "Calcitriol",
    "situacao": "coberta",
    "id": "calcitriol-g13",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12082,9 +17373,9 @@
    "dci": "Triamcinolona + ácido",
    "situacao": "coberta",
    "id": "triamcinolona-acido-salicilico",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12165,10 +17456,10 @@
    "dci": "Clindamicina + peróxido de benzoílo",
    "situacao": "coberta",
    "id": "clindamicina-peroxido-de-benzoilo",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12191,9 +17482,9 @@
    "dci": "Eritromicina + acetato de zinco",
    "situacao": "coberta",
    "id": "eritromicina-acetato-de-zinco",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12271,10 +17562,10 @@
    "dci": "Acetonido de fluocinolona",
    "situacao": "coberta",
    "id": "acetonido-de-fluocinolona",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12425,11 +17716,8 @@
    "dci": "Acetonido de fluocinolona + neomicina",
    "situacao": "coberta",
    "id": "acetonido-de-fluocinolona-neomicina",
-   "estado": "rascunho",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 13,
@@ -12570,11 +17858,11 @@
    "dci": "Hidrocortisona + ácido",
    "situacao": "coberta",
    "id": "hidrocortisona-acido",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12613,9 +17901,9 @@
    "dci": "Centela",
    "situacao": "coberta",
    "id": "centela",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12680,9 +17968,9 @@
    "dci": "Óxido de zinco + talco",
    "situacao": "coberta",
    "id": "oxido-de-zinco-talco",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -12907,11 +18195,8 @@
    "dci": "Cistina + piridoxina",
    "situacao": "coberta",
    "id": "cistina-piridoxina",
-   "estado": "rascunho",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 13,
@@ -13002,10 +18287,10 @@
    "dci": "Tramazolina",
    "situacao": "coberta",
    "id": "tramazolina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13015,10 +18300,10 @@
    "dci": "Xilometazolina",
    "situacao": "coberta",
    "id": "xilometazolina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13054,10 +18339,10 @@
    "dci": "Fluticasona",
    "situacao": "coberta",
    "id": "fluticasona-g14",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13139,11 +18424,8 @@
    "dci": "Acetonido de fluocinolona + neomicina + polimixina b",
    "situacao": "coberta",
    "id": "acetonido-de-fluocinolona-neomicina-polimixina-b",
-   "estado": "rascunho",
-   "porConfirmar": [
-    "marcas/apresentações do Infomed por rever",
-    "validação clínica"
-   ]
+   "estado": "validada",
+   "porConfirmar": []
   },
   {
    "grupo": 14,
@@ -13237,10 +18519,10 @@
    "dci": "Ciprofloxacina",
    "situacao": "coberta",
    "id": "ciprofloxacina-g15",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13259,9 +18541,9 @@
    "dci": "Dexametasona + framicetina",
    "situacao": "coberta",
    "id": "dexametasona-framicetina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13288,7 +18570,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -13617,10 +18898,10 @@
    "dci": "Ácido espaglúmico",
    "situacao": "coberta",
    "id": "acido-espaglumico",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13630,10 +18911,10 @@
    "dci": "Antazolina + nafazolina",
    "situacao": "coberta",
    "id": "antazolina-nafazolina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13692,10 +18973,10 @@
    "dci": "Fenilefrina",
    "situacao": "coberta",
    "id": "fenilefrina-g15",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13719,11 +19000,11 @@
    "dci": "Nedocromil",
    "situacao": "coberta",
    "id": "nedocromil",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13755,10 +19036,10 @@
    "dci": "Tetrizolina",
    "situacao": "coberta",
    "id": "tetrizolina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13768,10 +19049,10 @@
    "dci": "Fenilefrina",
    "situacao": "coberta",
    "id": "fenilefrina-g15",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13918,10 +19199,10 @@
    "dci": "Tafluprost",
    "situacao": "coberta",
    "id": "tafluprost",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13938,10 +19219,10 @@
    "dci": "Bimatoprost + timolol",
    "situacao": "coberta",
    "id": "bimatoprost-timolol",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -13999,10 +19280,10 @@
    "dci": "Timolol + dorzolamida",
    "situacao": "coberta",
    "id": "timolol-dorzolamida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14085,11 +19366,11 @@
    "dci": "Fluoresceína + oxibuprocaína",
    "situacao": "coberta",
    "id": "fluoresceina-oxibuprocaina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14128,10 +19409,10 @@
    "dci": "Bussulfano",
    "situacao": "coberta",
    "id": "bussulfano",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14141,10 +19422,10 @@
    "dci": "Ciclofosfamida",
    "situacao": "coberta",
    "id": "ciclofosfamida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14168,10 +19449,10 @@
    "dci": "Fluorouracilo",
    "situacao": "coberta",
    "id": "fluorouracilo",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14202,10 +19483,10 @@
    "dci": "Etoposido",
    "situacao": "coberta",
    "id": "etoposido",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14223,10 +19504,10 @@
    "dci": "Lapatinib",
    "situacao": "coberta",
    "id": "lapatinib",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14236,10 +19517,10 @@
    "dci": "Medroxiprogesterona",
    "situacao": "coberta",
    "id": "medroxiprogesterona-g16",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14249,10 +19530,10 @@
    "dci": "Megestrol",
    "situacao": "coberta",
    "id": "megestrol",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14262,9 +19543,9 @@
    "dci": "Buserrelina",
    "situacao": "coberta",
    "id": "buserrelina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14338,11 +19619,11 @@
    "dci": "Flutamida",
    "situacao": "coberta",
    "id": "flutamida",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14374,10 +19655,10 @@
    "dci": "Exemestano",
    "situacao": "coberta",
    "id": "exemestano",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14396,10 +19677,10 @@
    "dci": "Degarrelix",
    "situacao": "coberta",
    "id": "degarrelix",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14409,10 +19690,10 @@
    "dci": "Acetato de glatirâmero",
    "situacao": "coberta",
    "id": "acetato-de-glatiramero",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14492,10 +19773,10 @@
    "dci": "Golimumab",
    "situacao": "coberta",
    "id": "golimumab",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14514,11 +19795,11 @@
    "dci": "Interferão alfa-2a",
    "situacao": "coberta",
    "id": "interferao-alfa-2a",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14536,10 +19817,10 @@
    "dci": "Interferão beta-1a",
    "situacao": "coberta",
    "id": "interferao-beta-1a",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14549,10 +19830,10 @@
    "dci": "Interferão beta-1b",
    "situacao": "coberta",
    "id": "interferao-beta-1b",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14562,11 +19843,11 @@
    "dci": "Interferão gama-1b",
    "situacao": "coberta",
    "id": "interferao-gama-1b",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14598,10 +19879,10 @@
    "dci": "Peginterferão alfa-2a",
    "situacao": "coberta",
    "id": "peginterferao-alfa-2a",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14611,11 +19892,11 @@
    "dci": "Peginterferão alfa-2b",
    "situacao": "coberta",
    "id": "peginterferao-alfa-2b",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14691,10 +19972,10 @@
    "dci": "Mesna",
    "situacao": "coberta",
    "id": "mesna",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14717,10 +19998,10 @@
    "dci": "Penicilamina",
    "situacao": "coberta",
    "id": "penicilamina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14821,11 +20102,11 @@
    "dci": "Vacina contra o meningococo",
    "situacao": "coberta",
    "id": "vacina-meningococica-b",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -14911,7 +20192,6 @@
    "id": "lisado-de-colibacilos",
    "estado": "rascunho",
    "porConfirmar": [
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -14951,7 +20231,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -14981,11 +20260,11 @@
    "dci": "Phleum pratense",
    "situacao": "coberta",
    "id": "phleum-pratense",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   }

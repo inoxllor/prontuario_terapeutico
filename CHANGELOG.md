@@ -6,9 +6,20 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 - 17 fichas novas de medicamentos comercializados em Portugal que faltavam (pedido do RG): carbetocina, cefazolina, dexmedetomidina, finerenona, inclisiran, isoprenalina, lisdexanfetamina, mifepristona, neostigmina, nirmatrelvir + ritonavir, omalizumab, petidina, remdesivir, remifentanilo, ulipristal, vedolizumab e vortioxetina. O texto clínico é resumido pelo tradutor a partir da fonte guardada (RCM português; na neostigmina, ficha técnica espanhola). Por validar.
 
+- **Melhorias da simulação de consulta** (v2, D53; nenhum texto de ficha alterado):
+  - verificador e comparador aceitam marcas, perguntam quando há várias fichas e avisam quando não encontram o nome;
+  - calculadora de dose por peso (mg/kg) com dose máxima e volume; ligação a partir da pediatria;
+  - calculadora da ClCr logo a seguir às doses, com atalho no topo da posologia;
+  - notas de trabalho da posologia («não consta do RCM; confirmar») em rodapé, com sinal na linha da dose;
+  - fichas com o mesmo nome distinguidas pela via; marcas sem a nota de proveniência do Infomed nas listas;
+  - telemóvel com menos conteúdo antes da dose; aviso clínico que encurta depois de lido;
+  - lista por partes de 100, com a posição guardada ao voltar da ficha; Enter abre a sugestão única;
+  - pesquisa pronta antes de chegarem as fichas completas; impressão compacta; correções de acessibilidade.
+- **Sinónimos e siglas na pesquisa** da v2 (`sinonimos.json`, lista aceite pelo RG a 29-12-2026; D54): «MTX», «IBP», «ITU», «epinefrina»…
 - **Princípio ativo em vez da marca** nos textos clínicos de 314 fichas não validadas e 42 validadas (regra do RG, D51), sem mudar doses. O tradutor e a verificação automática passam a recusar marcas. «Cardiopatias» passa a «doença cardíaca».
 - **Cinco decisões do RG em fichas validadas** (29-12-2026): cloreto de potássio IV com máx. 10 mEq/h por via periférica e 20 mEq/h por via central, com ECG contínuo acima de 10; adrenalina na anafilaxia repetida após 5 min; colquicina no acesso de gota com 1 mg e 0,5 mg 1 h depois (máx. 2 mg em 24 h); ceftriaxona 1 g IM na gonorreia não complicada; fenitoína com carga de 18 mg/kg.
 - Texto clínico escrito em 10 fichas que ainda não o tinham: citrulina, dapoxetina, dexametasona + gentamicina + tetrizolina, imunoglobulina humana contra a hepatite B, lenograstim, lisado de colibacilos, loprazolam, paracetamol + propifenazona + cafeína, saquinavir e tetracosactido. Por validar.
+- Cobertura medida pelos medicamentos comercializados em Portugal (Infomed) e não só pela lista do Despacho de 2014 (D52): 933 de 1662 substâncias e associações têm ficha (56,1 %). O relatório lista as 729 em falta.
 - Pesquisa por indicação (D50): «asma» sugere os fármacos com asma nas indicações, com a frase da ficha à vista, e já não o Ringer lactato (por causa de «plasma»). Os resultados mostram primeiro o nome, depois a indicação. Vale para a v2 e a v1 (na v1, só a lista de resultados). Nenhum texto de ficha alterado.
 - Quatro falhas de segurança do programa corrigidas na v2 e na v1 (simulação de consulta de 29-12-2026; D49). Nenhum texto de ficha alterado:
   - o escalão renal já não confunde idade, peso, dose, percentagem ou creatinina com a ClCr (na enoxaparina, um doente com ClCr 117 via a regra de ≥75 anos) e lê intervalos como «30-<50» e «≥50 a <80»;

@@ -35,6 +35,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
     [todas, pt, grupo, subgrupo, temConsulta, c],
   );
   const titulo = temConsulta ? `Resultados para “${consulta.trim()}”` : grupo ? `${grupo}. ${c.grupos[String(grupo)]}` : "Todos os fármacos";
+  const chaveLista = [grupo, subgrupo, via, consulta.trim()].join("|");
   const nav = useRef<HTMLElement>(null);
   // No telemóvel, o índice de grupos desliza na horizontal: mostrar o grupo escolhido.
   useEffect(() => { nav.current?.querySelector('[aria-current="page"]')?.scrollIntoView?.({ block: "nearest", inline: "center" }); }, [grupo]);
@@ -61,6 +62,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
             </select>
           </label>
         </div>
+        {resultado.tambem && temConsulta && <p role="note" className="mt-3 text-sm text-mut" data-testid="tambem">Inclui também: {resultado.tambem}.</p>}
         {resultado.aproximada && temConsulta && (
           <p role="note" className="mt-3 rounded-lg bg-aviso px-3 py-2 text-sm" data-testid="aproximada">Sem resultados exatos. A mostrar resultados aproximados (possível erro de escrita): confirme o nome do fármaco.</p>
         )}
@@ -80,7 +82,7 @@ export function Consultar({ todas, resultado, consulta, classificacao: c, pt, co
         {subgrupo && !temConsulta && <h3 className="text-lg font-semibold mt-4"><span className="text-acc">{subgrupo}</span> {c.subs[subgrupo]}</h3>}
         <div className="mt-2">
           {lista.length === 0 ? <p className="text-mut py-6">Nenhum fármaco encontrado. <a href="#/novo" className="text-acc underline">Adicionar um fármaco novo</a>.</p>
-            : <ListaFichas fichas={lista} classificacao={c} codigo={codigo} agruparPorGrupo={!grupo && !temConsulta} />}
+            : <ListaFichas key={chaveLista} chave={chaveLista} fichas={lista} classificacao={c} codigo={codigo} agruparPorGrupo={!grupo && !temConsulta} />}
         </div>
         {dci.comFicha.length > 0 && (
           <section className="mt-8" aria-labelledby="titulo-outra" data-testid="com-ficha-noutro">

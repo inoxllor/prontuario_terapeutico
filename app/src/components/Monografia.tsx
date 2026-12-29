@@ -75,6 +75,16 @@ function Etiquetas({ v }: { v?: string }) {
   return <ul className="flex flex-wrap gap-1.5" aria-label="Indicações">{itens.map((t, i) => <li key={i} className="rounded-lg border border-line bg-bg px-2.5 py-1 text-[15px] leading-snug">{t}</li>)}</ul>;
 }
 
+/** Marcas e apresentações: no telemóvel, listas longas ficam em duas linhas com «Ver todas», para a dose aparecer mais cedo. */
+function Marcas({ children }: { children: ReactNode }) {
+  const [aberto, setAberto] = useState(false);
+  const [longo, setLongo] = useState(false);
+  const ref = useRef<HTMLParagraphElement>(null);
+  useEffect(() => { const el = ref.current; if (el && !aberto) setLongo(el.scrollHeight > el.clientHeight + 1); }, [aberto, children]);
+  return <><p ref={ref} className={`text-mut mt-1 ${aberto ? "" : "max-md:line-clamp-2 print:line-clamp-none"}`}>{children}</p>
+    {(longo || aberto) && <button type="button" className="md:hidden text-acc underline text-sm min-h-8 print:hidden" aria-expanded={aberto} onClick={() => setAberto((v) => !v)}>{aberto ? "Ver menos marcas" : "Ver todas as marcas e apresentações"}</button>}</>;
+}
+
 interface Props {
   ficha: FichaApp;
   classificacao: Classificacao;
@@ -91,6 +101,7 @@ const SECOES_NAV = NAV_FICHA.map(([id]) => id);
 
 export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, alternarFavorito, juntarInteracoes, remover }: Props) {
   const [copiado, setCopiado] = useState(false);
+  const [maisAcoes, setMaisAcoes] = useState(false);
   const [secaoAtiva, setSecaoAtiva] = useState("posologia");
   // Depois de um toque na barra, a secção escolhida fica assinalada enquanto a página desliza até ela.
   const escolhidaAte = useRef(0);
@@ -145,7 +156,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
       )}
       {d.intx && <p className="whitespace-pre-line">{d.intx}</p>}
       {!d.intx && d.int.length === 0 && <Texto />}
-      <p className="text-sm text-mut mt-3">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
+      <p className="text-sm text-mut mt-3 print:hidden">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
     </>
   );
   const fonte = (
@@ -182,15 +193,19 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         </p>
       )}
       <h2 id={`${base}-titulo`} className="text-[26px] md:text-[32px] leading-tight font-bold mt-1">{d.dci}</h2>
-      {(d.marcas || d.apres) && <p className="text-mut mt-1">{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</p>}
-      <div className="pt-toolbar overflow-x-auto md:flex-wrap md:items-center -mx-4 px-4 md:mx-0 md:px-2.5 [&>*]:shrink-0">
+      {(d.marcas || d.apres) && <Marcas>{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</Marcas>}
+      <div className="pt-toolbar flex-wrap print:hidden">
         <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
         {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
-        <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
-        <a href={`#/comparar?ids=${encodeURIComponent(d.id)}`} className={acao}>Comparar</a>
-        <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button>
-        <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
-        {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
+        <button type="button" className={`${acao} md:hidden`} aria-expanded={maisAcoes} aria-controls={`${base}-acoes`} onClick={() => setMaisAcoes((v) => !v)}>{maisAcoes ? "Menos ações" : "Mais ações"}</button>
+        <div id={`${base}-acoes`} className={`${maisAcoes ? "flex max-md:basis-full" : "hidden"} md:flex flex-wrap gap-2`}>
+          <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
+          <a href={`#/comparar?ids=${encodeURIComponent(d.id)}`} className={acao}>Comparar</a>
+          <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button>
+          <button type="button" className={acao} onClick={() => window.print()}>Imprimir</button>
+          <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
+          {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
+        </div>
       </div>
       <p className="mt-2 flex flex-wrap items-center gap-2 text-sm">
         <span role="note" className={`rounded-full px-3 py-0.5 ${d.origem === "base" && validadaEm(d) ? "bg-g3" : "bg-aviso text-aviso-ink"}`} data-testid="estado-validacao">
@@ -198,7 +213,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
             : d.origem === "base" ? <>Estado: <b>não validada</b> contra o RCM em vigor · confirmar no RCM</>
             : <>Estado: <b>introduzida pelo utilizador</b> neste navegador{d.atualizado ? ` em ${dataPT(d.atualizado)}` : ""}; não validada</>}
         </span>
-        {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-0.5" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
+        {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-0.5 max-md:hidden" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
       {/* Posologia primeiro e sempre visível: tabela indicação/dose e cartões renal, hepático, gravidez e pediatria. */}
       <nav ref={barra} aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
@@ -216,7 +231,7 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
         <PosologiaResumo ficha={d} estado={renal} />
         {temDadosPosologia && <details id="posologia-completa" open className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
-          <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas, escalões renais e calculadora</summary>
+          <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas e escalões renais</summary>
           <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
         </details>}
       </section>

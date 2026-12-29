@@ -24,6 +24,8 @@ export interface ResultadoCarga {
   obtidoEm: string | null;
   /** códigos ATC (atc.json); null se o ficheiro não carregou — a ficha mostra "não disponível" */
   atc: DadosAtc | null;
+  /** Só o índice de pesquisa (nomes, marcas, indicações): as fichas completas ainda estão a chegar. */
+  parcial?: boolean;
 }
 
 interface Pacote { ficheiro: string; fichas: unknown[]; falha: boolean; origem: "rede" | "cache"; obtido: string | null }
@@ -147,6 +149,24 @@ async function lerAtc(): Promise<DadosAtc | null> {
   try {
     const r = await fetch(new URL("atc.json", base()), { cache: "no-store" });
     return r.ok ? normalizarAtc(await r.json()) : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Índice de pesquisa (indice.json): permite procurar enquanto as fichas completas chegam. As fichas do índice não têm
+ * posologia nem interações, por isso a aplicação nunca as abre: só servem para a lista e a pesquisa.
+ */
+export async function carregarIndice(): Promise<ResultadoCarga | null> {
+  try {
+    const [i, classificacao] = await Promise.all([
+      fetch(new URL("indice.json", base()), { cache: "no-store" }).then((r) => (r.ok ? (r.json() as Promise<unknown>) : null)),
+      fetch(new URL("classificacao.json", base()), { cache: "no-store" }).then((r) => r.json() as Promise<Classificacao>),
+    ]);
+    if (!Array.isArray(i)) return null;
+    const fichas = i.map(normalizarFicha).filter((f): f is FichaV1 => !!f);
+    return { fichas, classificacao, estado: "rede", falhas: [], copiaDe: null, obtidoEm: null, atc: null, parcial: true };
   } catch {
     return null;
   }

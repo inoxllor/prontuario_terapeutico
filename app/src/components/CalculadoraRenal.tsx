@@ -43,7 +43,7 @@ export function DoenteEmUso({ estado: { v, limpar } }: { estado: FuncaoRenal }) 
 }
 export type FuncaoRenal = ReturnType<typeof useFuncaoRenal>;
 
-export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: FuncaoRenal; id?: string }) {
+export function CalculadoraRenal({ ir, estado, id, nivel: Titulo = "h4" }: { ir?: string; estado: FuncaoRenal; id?: string; nivel?: "h3" | "h4" }) {
   const { v, setV, r } = estado;
   const set = (k: keyof ValoresV1) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
     setV((o) => ({ ...o, [k]: e.target instanceof HTMLInputElement && e.target.type === "checkbox" ? e.target.checked : e.target.value }));
@@ -51,10 +51,10 @@ export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: Func
   return (
     <div id={id} className="mt-4 rounded-xl border border-line p-4 scroll-mt-4" data-testid="calc-renal">
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <h4 className="font-semibold">Calculadora da função renal</h4>
+        <Titulo className="font-semibold">Calculadora da função renal</Titulo>
         <button type="button" onClick={estado.limpar} className="min-h-11 rounded-lg border border-line px-3 text-sm font-medium">Novo doente</button>
       </div>
-      {ir && <p className="text-sm text-mut mb-3">O escalão correspondente fica destacado na tabela de insuficiência renal, acima.</p>}
+      {ir && <p className="text-sm text-mut mb-3">O escalão correspondente aparece no cartão «Insuficiência renal» e fica destacado na tabela completa.</p>}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
         <label>Idade (anos)<input className={campo} inputMode="decimal" value={v.age ?? ""} onChange={set("age")} name="idade" /></label>
         <label>Sexo<select className={campo} value={v.sex === "F" ? "F" : "M"} onChange={set("sex")} name="sexo"><option value="M">Masculino</option><option value="F">Feminino</option></select></label>

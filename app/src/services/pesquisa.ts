@@ -9,6 +9,7 @@ import Fuse from "fuse.js";
 import type { Classificacao, DadosAtc, FichaV1 } from "../types/medicamento";
 import { norm } from "../domain/texto";
 import { cmpc } from "../domain/classificacao";
+import { sinonimoDe } from "../domain/sinonimos";
 import { acertoIndicacao, compararAcertos, docIndicacao, inicioDePalavra, palavrasDe, type AcertoIndicacao, type DocIndicacao } from "../domain/indicacao";
 
 export function textoPesquisavel(d: FichaV1, c: Classificacao): string {
@@ -18,11 +19,11 @@ export function textoPesquisavel(d: FichaV1, c: Classificacao): string {
 export const ordenar = <T extends FichaV1>(L: T[]): T[] =>
   [...L].sort((a, b) => a.grupo - b.grupo || cmpc(a.cod, b.cod) || a.dci.localeCompare(b.dci, "pt"));
 
-export interface ResultadoPesquisa<T> { fichas: T[]; aproximada: boolean }
+export interface ResultadoPesquisa<T> { fichas: T[]; aproximada: boolean; /** nome ou indicação que a sigla ou o sinónimo escrito também procura */ tambem?: string }
 /** `trecho`: frase das indicações que explica a sugestão, quando não é pelo nome. */
-export interface Sugestao<T> { ficha: T; trecho?: string }
+export interface Sugestao<T> { ficha: T; trecho?: string; /** sigla ou sinónimo que levou a esta ficha */ motivo?: string }
 
-interface Doc<T> { f: T; dci: string; marcas: string; resto: string; ind: DocIndicacao }
+interface Doc<T> { f: T; dci: string; marcas: string; resto: string; ind: DocIndicacao; atc: string[] }
 
 /** Códigos ATC e nomes da OMS de uma ficha, como texto pesquisável (vazio se não houver). */
 export function textoAtc(id: string, atc: DadosAtc | null | undefined): string {
@@ -37,7 +38,7 @@ export class Pesquisa<T extends FichaV1> {
   constructor(private readonly fichas: T[], c: Classificacao, atc?: DadosAtc | null) {
     this.docs = fichas.map((f) => {
       const a = (f as { origem?: string }).origem === "novo" ? "" : textoAtc(f.id, atc);
-      return { f, ind: docIndicacao(f), dci: norm(f.dci), marcas: norm(f.marcas), resto: a ? `${textoPesquisavel(f, c)} ${a}` : textoPesquisavel(f, c) };
+      return { f, ind: docIndicacao(f), atc: a ? atc?.fichas[f.id]?.codigos ?? [] : [], dci: norm(f.dci), marcas: norm(f.marcas), resto: a ? `${textoPesquisavel(f, c)} ${a}` : textoPesquisavel(f, c) };
     });
     this.fuse = new Fuse(this.docs, {
       keys: [{ name: "dci", weight: 3 }, { name: "marcas", weight: 2 }, { name: "resto", weight: 1 }],
@@ -47,16 +48,26 @@ export class Pesquisa<T extends FichaV1> {
 
   /** Fichas em que a consulta é uma indicação, das mais diretas para as menos diretas. */
   private porIndicacao(consulta: string, prefixo = false): { d: Doc<T>; a: AcertoIndicacao }[] {
-    const q = palavrasDe(consulta);
-    return this.docs.flatMap((d) => { const a = acertoIndicacao(d.ind, q, prefixo); return a ? [{ d, a }] : []; })
+    const formas = [palavrasDe(consulta), ...(sinonimoDe(consulta)?.indicacoes ?? [])];
+    return this.docs.flatMap((d) => { const a = acertoFormas(d.ind, formas, prefixo); return a ? [{ d, a }] : []; })
       .sort((x, y) => compararAcertos(x.a, y.a) || x.d.f.dci.localeCompare(y.d.f.dci, "pt"));
+  }
+
+  /** Fichas do fármaco ou da classe que a sigla ou o sinónimo indica: primeiro o fármaco sozinho, depois as associações. */
+  private porSinonimo(consulta: string): Doc<T>[] {
+    const serve = sinonimoDe(consulta)?.serve;
+    if (!serve) return [];
+    return this.docs.flatMap((d) => { const r = serve(d.f.dci, d.atc); return r ? [{ d, ordem: r.ordem }] : []; })
+      .sort((x, y) => x.ordem - y.ordem || Number(!x.d.f.validada) - Number(!y.d.f.validada) || x.d.f.dci.localeCompare(y.d.f.dci, "pt")).map((x) => x.d);
   }
 
   procurar(consulta: string): ResultadoPesquisa<T> {
     const q = norm(consulta).trim();
     if (!q) return { fichas: ordenar(this.fichas), aproximada: false };
-    const exatas = procurarExatas(this.docs, consulta);
-    if (exatas.length || q.length < 3) return { fichas: exatas, aproximada: false };
+    const sinonimo = this.porSinonimo(consulta).map((d) => d.f);
+    const exatas = [...sinonimo, ...procurarExatas(this.docs, consulta).filter((f) => !sinonimo.includes(f))];
+    const tambem = exatas.length ? sinonimoDe(consulta)?.nome : undefined;
+    if (exatas.length || q.length < 3) return { fichas: exatas, aproximada: false, ...(tambem ? { tambem } : {}) };
     return { fichas: this.fuse.search(q).slice(0, 30).map((r) => r.item.f), aproximada: true };
   }
 
@@ -75,7 +86,13 @@ export class Pesquisa<T extends FichaV1> {
     // «dor» é uma indicação e não o nome de um fármaco: as indicações vêm antes de «Dorzolamida».
     const eNome = this.docs.some((d) => [d.dci, ...d.marcas.split(/[,;]\s*/)].some((m) => m.startsWith(q) && !/[a-z0-9]/.test(m[q.length] ?? " ")));
     const sigla = /^[A-Z]{2,5}$/.test(consulta.trim()); // «FA», «IC»: só em maiúsculas, para não apanhar o início de um nome
-    const inteiras = (q.length < 3 && !sigla) || eNome ? [] : indicacao(false);
+    const inteiras = (q.length < 3 && !sigla && !sinonimoDe(consulta)) || eNome ? [] : indicacao(false);
+    const sinonimo = this.porSinonimo(consulta);
+    if (sinonimo.length) {
+      const nome = `«${consulta.trim()}»: ${sinonimoDe(consulta)!.nome}`;
+      return juntar(sinonimo.map((d) => ({ ficha: d.f, motivo: nome })), nomes, inteiras);
+    }
+    if (inteiras.length && sinonimoDe(consulta)) return juntar(inteiras, nomes);
     if (inteiras.length >= 3) return juntar(inteiras, nomes);
     if (nomes.length >= n) return nomes.slice(0, n);
     // Depois do início, o texto no meio da DCI ou da marca (ex. «amox» em Diamox) e a indicação ainda incompleta;
@@ -88,11 +105,16 @@ export class Pesquisa<T extends FichaV1> {
   }
 }
 
+/** O melhor acerto entre as várias formas de escrever a mesma indicação («ITU», «infeção urinária»). */
+function acertoFormas(d: DocIndicacao, formas: string[][], prefixo = false): AcertoIndicacao | null {
+  return formas.map((q, i) => acertoIndicacao(d, q, prefixo && i === 0)).filter((a): a is AcertoIndicacao => !!a).sort(compararAcertos)[0] ?? null;
+}
+
 /** Correspondências exatas por ordem: nome (DCI ou marca), indicação, resto. Pedaços de palavra só se não houver mais nada. */
 function procurarExatas<T extends FichaV1>(docs: Doc<T>[], consulta: string): T[] {
   const palavras = norm(consulta).trim().split(/\s+/);
-  const q = palavrasDe(consulta);
-  const acertos = new Map(docs.flatMap((d) => { const a = acertoIndicacao(d.ind, q); return a ? [[d.f.id, a] as const] : []; }));
+  const formas = [palavrasDe(consulta), ...(sinonimoDe(consulta)?.indicacoes ?? [])];
+  const acertos = new Map(docs.flatMap((d) => { const a = acertoFormas(d.ind, formas); return a ? [[d.f.id, a] as const] : []; }));
   const contem = docs.filter((d) => palavras.every((p) => d.resto.includes(p)));
   const inteiras = docs.filter((d) => acertos.has(d.f.id) || inicioDePalavra(d.resto, palavras));
   const lista = inteiras.length ? inteiras : contem;
@@ -104,5 +126,5 @@ function procurarExatas<T extends FichaV1>(docs: Doc<T>[], consulta: string): T[
 /** Pesquisa exata sem ATC (igual à v1); usada nos testes de paridade. */
 export function pesquisar<T extends FichaV1>(fichas: T[], c: Classificacao, consulta: string): T[] {
   if (!norm(consulta).trim()) return ordenar(fichas);
-  return procurarExatas(fichas.map((f) => ({ f, ind: docIndicacao(f), dci: norm(f.dci), marcas: norm(f.marcas), resto: textoPesquisavel(f, c) })), consulta);
+  return procurarExatas(fichas.map((f) => ({ f, ind: docIndicacao(f), atc: [], dci: norm(f.dci), marcas: norm(f.marcas), resto: textoPesquisavel(f, c) })), consulta);
 }

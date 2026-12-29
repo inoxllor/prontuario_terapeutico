@@ -10,6 +10,7 @@ import { codigoDe, cmpc, dciSemFicha, listaPT, separarDci } from "../../../app/s
 import { escaloes, escaloesAplicaveis } from "../../../app/src/domain/renal";
 import { normalizarFicha } from "../../../app/src/services/dados";
 import { ordenar, pesquisar } from "../../../app/src/services/pesquisa";
+import { sinonimoDe } from "../../../app/src/domain/sinonimos";
 import type { Classificacao, EstadoDci, FichaV1 } from "../../../app/src/types/medicamento";
 // @ts-expect-error módulo JavaScript sem tipos
 import { extrairBase, extrairPT } from "../../../scripts/lib/dados.mjs";
@@ -68,7 +69,10 @@ describe("paridade v1 ↔ v2", () => {
       const naV1 = new Set(a);
       expect(a.length, q).toBeGreaterThan(0);
       // a v2 procura também no código e no nome do subgrupo: só pode acrescentar fichas, nunca perder nem trocar a ordem
-      expect(pesquisar(unicas, c, q).map((f) => f.id).filter((id) => naV1.has(id)), q).toEqual(a);
+      const v2 = pesquisar(unicas, c, q).map((f) => f.id).filter((id) => naV1.has(id));
+      // só a v2 tem sinónimos (D54): nesses termos a ordem pode mudar, mas nenhuma ficha da v1 se perde
+      if (sinonimoDe(q)) expect(v2.sort(), q).toEqual(a.sort());
+      else expect(v2, q).toEqual(a);
     }
   });
   it("escalões renais: a mesma divisão do texto em todas as fichas", () => {

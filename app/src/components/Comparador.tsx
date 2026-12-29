@@ -1,8 +1,9 @@
-import { useMemo, useState, type FormEvent } from "react";
+import { useMemo, useState } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
 import { MAX_COMPARAR, lerSelecao, linhasComparacao } from "../domain/comparador";
 import { alertasInteracao, paresPorVerificar, duplicacoes, textoMotivo } from "../domain/verificador";
-import { norm } from "../domain/texto";
+import { nomesDistintos } from "../domain/nomes";
+import { JuntarFarmaco } from "./JuntarFarmaco";
 
 interface Props { fichas: FichaApp[]; ids: string; classificacao: Classificacao; codigo: (f: FichaApp) => string; atc: DadosAtc | null }
 
@@ -13,27 +14,19 @@ const GRAV = { grave: "Grave", moderada: "Moderada", ligeira: "Ligeira", "nao-de
 export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props) {
   const porId = useMemo(() => new Map(fichas.map((f) => [f.id, f])), [fichas]);
   const sel = lerSelecao(ids, (i) => porId.has(i)).map((i) => porId.get(i)!);
-  const [texto, setTexto] = useState("");
+  const nomes = useMemo(() => nomesDistintos(fichas), [fichas]);
   const [so, setSo] = useState(false);
   const linhas = linhasComparacao(sel);
   const alertas = sel.length > 1 ? alertasInteracao(sel) : [];
   const porVerificar = paresPorVerificar(sel, alertas);
   const dup = sel.length > 1 ? duplicacoes(sel, atc) : [];
 
-  const juntar = (e: FormEvent) => {
-    e.preventDefault();
-    // Lê o valor do próprio campo: com Enter logo a seguir a escrever, o estado pode ainda não ter sido atualizado.
-    const campo = (e.currentTarget as HTMLFormElement).elements.namedItem("cmp-in") as HTMLInputElement | null;
-    const n = norm(campo?.value ?? texto).trim();
-    if (!n) return;
-    const f = fichas.find((d) => norm(d.dci) === n) ?? fichas.find((d) => norm(d.dci).startsWith(n));
+  const juntar = (f: FichaApp) => {
     // O hash é atualizado sincronamente, antes do próximo render do React. Ler a seleção
     // diretamente do endereço evita perder um item quando se submetem várias adições seguidas.
     const query = location.hash.includes("?") ? location.hash.slice(location.hash.indexOf("?") + 1) : "";
-    const idsAtuais = new URLSearchParams(query).get("ids") ?? ids;
-    const selecionados = lerSelecao(idsAtuais, (id) => porId.has(id));
-    if (f && !selecionados.includes(f.id)) ir([...selecionados, f.id]);
-    setTexto("");
+    const selecionados = lerSelecao(new URLSearchParams(query).get("ids") ?? ids, (id) => porId.has(id));
+    if (!selecionados.includes(f.id)) ir([...selecionados, f.id]);
   };
   const atcDe = (f: FichaApp) => (f.origem === "novo" ? [] : atc?.fichas[f.id]?.codigos ?? []);
   const celula = (v: string | null) => v ? <span className="whitespace-pre-line">{v}</span> : <span className="text-mut italic" data-vazio="true">{NAO_DISPONIVEL}</span>;
@@ -41,17 +34,11 @@ export function Comparador({ fichas, ids, classificacao: c, codigo, atc }: Props
   return (
     <section aria-labelledby="t-comparar" className="min-w-0">
       <div className="pt-page-heading"><div><p className="pt-eyebrow">Análise lado a lado</p><h2 id="t-comparar" className="text-2xl font-semibold">Comparar medicamentos</h2></div></div>
-      <form onSubmit={juntar} className="pt-card p-4 flex gap-2 flex-wrap">
-        <label className="sr-only" htmlFor="cmp-in">Fármaco a comparar</label>
-        <input id="cmp-in" list="cmp-dl" value={texto} onChange={(e) => setTexto(e.target.value)} disabled={sel.length >= MAX_COMPARAR}
-          placeholder={sel.length >= MAX_COMPARAR ? `Máximo de ${MAX_COMPARAR} fármacos` : "Nome do fármaco"}
-          className="flex-1 min-w-60 rounded-lg border border-line bg-bg px-3 py-2" />
-        <datalist id="cmp-dl">{fichas.map((f) => <option key={f.id} value={f.dci} />)}</datalist>
-        <button className="min-h-11 rounded-lg bg-acc text-onacc px-4 font-medium disabled:opacity-60" disabled={sel.length >= MAX_COMPARAR}>Juntar</button>
-      </form>
+      <JuntarFarmaco id="cmp-in" rotulo="Fármaco a comparar" fichas={fichas} nomes={nomes} jaEsta={(i) => sel.some((s) => s.id === i)} juntar={juntar}
+        cheio={sel.length >= MAX_COMPARAR ? `Máximo de ${MAX_COMPARAR} fármacos` : undefined} />
       <ul className="flex flex-wrap gap-2 mt-3 empty:hidden" aria-label="Fármacos a comparar">
         {sel.map((f) => (
-          <li key={f.id}><button type="button" onClick={() => ir(sel.filter((s) => s.id !== f.id).map((s) => s.id))} className="min-h-11 rounded-full border border-line bg-soft px-3" aria-label={`Retirar ${f.dci}`}>{f.dci} ✕</button></li>
+          <li key={f.id}><button type="button" onClick={() => ir(sel.filter((s) => s.id !== f.id).map((s) => s.id))} className="min-h-11 rounded-full border border-line bg-soft px-3" aria-label={`Retirar ${nomes.get(f.id)}`}>{nomes.get(f.id)} ✕</button></li>
         ))}
       </ul>
 

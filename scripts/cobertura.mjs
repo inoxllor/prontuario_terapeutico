@@ -16,17 +16,23 @@
  * nem dentro de uma associação) saem da contagem, mas continuam listadas no relatório.
  * Se ganharem ficha ou voltarem a ser comercializadas, voltam a contar na execução seguinte.
  *
- * Uso: node scripts/cobertura.mjs [--triagem triagem.json] [--infomed sincronizacao.json] --md saida.md --json saida.json
+ * Medicamentos comercializados (D52): com --catalogo, conta também cada substância ou associação com
+ * medicamento comercializado em Portugal (Infomed). É a medida principal: a lista do PT é do Despacho
+ * 4742/2014 e não tem os fármacos posteriores nem muitos hospitalares (ex.: cefazolina, remifentanilo).
+ *
+ * Uso: node scripts/cobertura.mjs [--triagem triagem.json] [--infomed sincronizacao.json] [--catalogo catalogo.json.gz] --md saida.md --json saida.json
  *   --triagem: saída de scripts/triagem_sem_cima.py (motivo de cada DCI sem ficha).
  */
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gunzipSync } from "node:zlib";
 import { extrairPT, extrairBase } from "./lib/dados.mjs";
+import { comercializados } from "./lib/comercializados.mjs";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
-const fMd = arg("--md"), fJson = arg("--json"), fTri = arg("--triagem"), fInf = arg("--infomed");
+const fMd = arg("--md"), fJson = arg("--json"), fTri = arg("--triagem"), fInf = arg("--infomed"), fCat = arg("--catalogo");
 if (!fMd || !fJson) { console.error("Uso: --md saida.md --json saida.json [--triagem triagem.json]"); process.exit(2); }
 
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -124,6 +130,20 @@ const hoje = new Date().toISOString().slice(0, 10);
 const cobertas = linhas.filter((l) => l.situacao === "coberta");
 const conta = (re) => cobertas.filter((l) => l.porConfirmar.some((p) => re.test(p))).length;
 
+// ---------- universo comercializado em Portugal (Infomed, D52) ----------
+const cat = fCat ? JSON.parse(gunzipSync(readFileSync(resolve(fCat))).toString("utf8")) : null;
+const nomesInfomed = cat ? JSON.parse(readFileSync(join(raiz, "docs", "cobertura", "nomes-infomed.json"), "utf8")).nomes : {};
+const comTexto = (f) => f && ["ind", "pos"].every((c) => f[c] && !PH.test(f[c]));  // «sem ficha», para o RG = sem indicações e posologia
+const mercado = cat ? comercializados(cat.linhas, fichas, nomesInfomed) : [];
+const M = { total: 0, comFicha: 0, comTexto: 0, semFicha: 0, semFichaSimples: 0, semFichaAssociacao: 0 };
+const mercadoGrupos = {};
+for (const u of mercado) {
+  const G = (mercadoGrupos[u.grupo] ??= { total: 0, comFicha: 0, comTexto: 0, semFicha: 0 });
+  const n = { total: 1, comFicha: +!!u.ids.length, comTexto: +u.ids.some((i) => comTexto(porId.get(i))), semFicha: +!u.ids.length };
+  for (const k of Object.keys(n)) { G[k] += n[k]; M[k] += n[k]; }
+  if (!u.ids.length) M[u.dci.includes("+") ? "semFichaAssociacao" : "semFichaSimples"]++;
+}
+
 const MOTIVOS = {
   "sem-fonte": "nem CIMA nem EMA: precisa do RCM português (Infomed) ou de outro regulador",
   "cima-filtrado": "existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo",
@@ -139,6 +159,19 @@ const MOTIVOS = {
 const out = [];
 out.push(`# Cobertura das DCI do Prontuário — ${hoje}`, "");
 out.push("Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.", "");
+if (cat) {
+  out.push("## Medicamentos comercializados em Portugal", "");
+  out.push(`- Substâncias e associações com medicamento comercializado (Infomed, ${cat.gerado}): **${M.total}**.`);
+  out.push(`- Com ficha: **${M.comFicha} (${pct(M.comFicha, M.total)})**; com indicações e posologia preenchidas: ${M.comTexto} (${pct(M.comTexto, M.total)}).`);
+  out.push(`- Sem ficha: **${M.semFicha}** (${M.semFichaSimples} substâncias e ${M.semFichaAssociacao} associações), listadas no fim.`, "");
+  out.push("Esta é a medida principal (D52). A correspondência é por nome e conservadora: uma ficha com um nome muito diferente do Infomed pode aparecer como em falta (corrige-se em `docs/cobertura/nomes-infomed.json`). Inclui meios de diagnóstico, gases medicinais e soluções.", "");
+  out.push("| Grupo do Infomed | Substâncias | Com ficha | % | Com indicações e posologia | Sem ficha |", "|---|---|---|---|---|---|");
+  for (const g of Object.keys(mercadoGrupos).sort((a, b) => a - b)) {
+    const G = mercadoGrupos[g];
+    out.push(`| ${g}. ${cat.subgrupos[g] || "Outros produtos"} | ${G.total} | ${G.comFicha} | ${pct(G.comFicha, G.total)} | ${G.comTexto} | ${G.semFicha} |`);
+  }
+  out.push("", "## Lista do Prontuário Terapêutico (Despacho 4742/2014)", "", "Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os medicamentos usados em Portugal têm ficha.", "");
+}
 out.push(`- DCI na classificação do PT (11.ª ed.): **${T.total}**; excluídas com motivo: ${T.excluidas}; **relevantes: ${relevantes}**.`);
 out.push(`- Com ficha no grupo: **${T.cobertas} (${pct(T.cobertas, relevantes)})**; com ficha só noutro grupo: ${T.outroGrupo}; sem ficha: ${T.semFicha} (${T.aConfirmarInfomed} só resolúveis com o Infomed/RCM português).`);
 out.push(`- Fichas que cobrem DCI do PT: ${cobertas.length}; validadas: ${cobertas.filter((l) => l.estado === "validada").length} (${pct(cobertas.filter((l) => l.estado === "validada").length, relevantes)} das relevantes).`, "");
@@ -186,6 +219,17 @@ if (exc.length) {
     out.push("", "</details>", "");
   }
 }
+const falta = mercado.filter((u) => !u.ids.length);
+if (falta.length) {
+  out.push(`## Comercializados em Portugal sem ficha (${falta.length})`, "", "Por subgrupo do Infomed; entre parênteses, o número de medicamentos.", "");
+  for (const g of Object.keys(mercadoGrupos).sort((a, b) => a - b)) {
+    const L = falta.filter((u) => u.grupo === g);
+    if (!L.length) continue;
+    out.push(`<details><summary>${g}. ${cat.subgrupos[g] || "Outros produtos"} — ${L.length}</summary>`, "");
+    for (const u of L) out.push(`- ${u.cft[0]} ${u.dci} (${u.produtos})`);
+    out.push("", "</details>", "");
+  }
+}
 const og = linhas.filter((l) => l.situacao === "noutro-grupo");
 if (og.length) {
   out.push(`## Com ficha só noutro grupo (${og.length})`, "", "Pode ser arrumação ou formulação diferente (por exemplo, a forma tópica de um fármaco sistémico): não conta como coberta.", "");
@@ -194,5 +238,5 @@ if (og.length) {
   out.push("", "</details>", "");
 }
 writeFileSync(resolve(fMd), out.join("\n") + "\n");
-writeFileSync(resolve(fJson), JSON.stringify({ data: hoje, criterio: "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)", totais: { ...T, relevantes }, grupos, dci: linhas }, null, 1) + "\n");
-console.log(JSON.stringify({ ...T, relevantes, cobertura: pct(T.cobertas, relevantes) }));
+writeFileSync(resolve(fJson), JSON.stringify({ data: hoje, criterio: "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)", totais: { ...T, relevantes }, ...(cat ? { comercializados: { catalogo: cat.gerado, ...M, grupos: mercadoGrupos, semFichaLista: falta.map(({ dci, cft, produtos }) => ({ dci, cft, produtos })) } } : {}), grupos, dci: linhas }, null, 1) + "\n");
+console.log(JSON.stringify({ ...T, relevantes, cobertura: pct(T.cobertas, relevantes), ...(cat ? { mercado: { ...M, cobertura: pct(M.comFicha, M.total) } } : {}) }));
