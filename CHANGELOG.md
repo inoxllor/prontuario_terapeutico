@@ -4,6 +4,14 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Adrenalina** (validada): a linha da crise aguda de asma não tinha a dose; passa a ter 0,3–0,5 mg IM ou SC, da ficha técnica já citada, com aprovação do RG (29-12-2026).
+- **Calculadoras: valores-limite** (v2; função renal também na v1; D58):
+  - números mal escritos ou ambíguos deixam de ser adivinhados («1 200» era lido como 1; «1O0» como 1) e o campo explica o que fazer;
+  - um máximo que não se lê já não passa por «sem máximo»;
+  - creatinina com a unidade trocada, altura em metros e peso impossível não dão resultado e dizem o que confirmar; a v1 deixa de calcular a função renal de crianças;
+  - uma ClCr de 29,6 aparece como «29,6» e não como «30», para bater certo com o escalão destacado; um valor exato sem escalão («>30» e «<30») fica no de menor função renal;
+  - CURB-65 e NEWS2 recusam TA em cmHg («12/8») e SpO₂ em fração.
+- **Rede fraca** (v2): com uma cópia já guardada, o site espera 2 s pela rede em vez de 6 s e mostra a cópia, com a data. Em 3G lenta, a dose aparece em 8,5 s em vez de 15,5 s.
 - **Substâncias comercializadas em Portugal sem ficha** (pedido do RG, D56): fonte em português guardada e lista de espera por prioridade (uso corrente, hospitalar, especialidade, diagnóstico e gases, oncologia). Cada ficha só entra no site quando o tradutor já escreveu o texto e a conferência com a fonte passou. 21 das 729 já tinham ficha com outro nome. Fonte guardada para 703 das 708; o tradutor aguenta melhor a sobrecarga dos modelos gratuitos.
 - **Verificador de interações: pares contraindicados deixam de passar em silêncio** (v2 e v1; simulação de interações graves, D57). Em 721 pares proibidos pela secção 4.3 dos documentos oficiais ou por uma lista publicada, 59 não tinham aviso nenhum (ex.: vardenafil + nitroglicerina). Correções:
   - 144 fichas recebem as etiquetas de classe em falta (AINE, IECA, IMAO, nitratos…), a partir do código ATC; nenhum texto clínico muda;

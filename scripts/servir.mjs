@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /** Servidor estático mínimo para testes locais (equivalente ao GitHub Pages). Uso: node scripts/servir.mjs [porta] [pasta, por omissão a raiz] */
 import { createServer } from "node:http";
+import { gzipSync } from "node:zlib";
 import { readFile } from "node:fs/promises";
 import { join, normalize, extname, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,7 +16,9 @@ createServer(async (req, res) => {
   const f = normalize(join(raiz, p));
   if (!f.startsWith(raiz) || /[\\/]\.(git|github)[\\/]|node_modules/.test(f)) { res.writeHead(403).end(); return; }
   try {
-    const corpo = await readFile(f);
-    res.writeHead(200, { "content-type": TIPOS[extname(f)] || "application/octet-stream", "cache-control": "no-cache" }).end(corpo);
+    const corpo = await readFile(f), tipo = TIPOS[extname(f)] || "application/octet-stream";
+    // como o GitHub Pages: o texto vai comprimido (conta nas medições com rede fraca)
+    const gz = /gzip/.test(req.headers["accept-encoding"] ?? "") && /^text|json|svg/.test(tipo);
+    res.writeHead(200, { "content-type": tipo, "cache-control": "no-cache", ...(gz && { "content-encoding": "gzip" }) }).end(gz ? gzipSync(corpo) : corpo);
   } catch { res.writeHead(404).end("não encontrado"); }
 }).listen(porta, () => console.log(`http://localhost:${porta}/`));

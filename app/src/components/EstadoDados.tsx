@@ -11,7 +11,7 @@ export function EstadoDados({ carga, editadas = 0 }: { carga: Omit<ResultadoCarg
   const aviso = estado !== "rede";
   const msg =
     estado === "incompleto" ? `${falhas.length} ficheiro(s) de fichas não foram carregados: a lista de fármacos está incompleta.`
-    : estado === "cache" ? `Sem ligação: a mostrar a cópia local das fichas obtida em ${dataHoraPT(copiaDe)}. Pode não incluir as atualizações mais recentes.`
+    : estado === "cache" ? `Sem ligação ou rede lenta: a mostrar a cópia local das fichas obtida em ${dataHoraPT(copiaDe)}. Pode não incluir as atualizações mais recentes.`
     : `Consultado no servidor em ${dataHoraPT(obtidoEm)}.`;
   const meta = [
     `${fichas.length} fármacos`,

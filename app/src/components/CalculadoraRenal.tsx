@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { calcularRenal, type DadosRenais } from "../domain/renal";
+import { AJUDA_NUMERO, lerNumero } from "../domain/numero";
+import { calcularRenal, valorImplausivel, type DadosRenais } from "../domain/renal";
 
 /**
  * Valores no mesmo formato e na mesma chave da v1. Ficam só na sessão do separador (sessionStorage): os dados de um
@@ -7,16 +8,17 @@ import { calcularRenal, type DadosRenais } from "../domain/renal";
  */
 interface ValoresV1 { age?: string; sex?: string; wt?: string; ht?: string; scr?: string; u?: string; wm?: string; r1?: boolean }
 const CHAVE = "prontuario-renal";
-const num = (s?: string) => { const n = parseFloat(String(s ?? "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
-export const f0 = (x?: number) => (x !== undefined && Number.isFinite(x) ? Math.round(x).toLocaleString("pt-PT") : "—");
+const inteiroOuDecimal = (x: number) => (Math.round(x) % 5 === 0 && Math.round(x) > x ? Math.floor(x * 10) / 10 : Math.round(x));
+/** Inteiro arredondado, exceto quando isso passava um limite de escalão (múltiplos de 5): 29,6 não pode aparecer como «30» ao lado da regra «15–29» (D58). */
+export const f0 = (x?: number) => (x !== undefined && Number.isFinite(x) ? inteiroOuDecimal(x).toLocaleString("pt-PT") : "—");
 const f1 = (x?: number) => (x !== undefined && Number.isFinite(x) ? x.toLocaleString("pt-PT", { maximumFractionDigits: 1 }) : "—");
 
 function ler(): ValoresV1 { try { localStorage.removeItem(CHAVE); return JSON.parse(sessionStorage.getItem(CHAVE) || "{}") || {}; } catch { return {}; } }
 
 export function paraDados(v: ValoresV1): DadosRenais {
   return {
-    idade: num(v.age), sexo: v.sex === "F" ? "F" : "M", peso: num(v.wt), altura: num(v.ht) || undefined,
-    creatinina: num(v.scr), unidade: v.u === "umol" ? "umol" : "mg",
+    idade: lerNumero(v.age), sexo: v.sex === "F" ? "F" : "M", peso: lerNumero(v.wt), altura: lerNumero(v.ht) || undefined,
+    creatinina: lerNumero(v.scr), unidade: v.u === "umol" ? "umol" : "mg",
     modoPeso: v.wm === "tbw" || v.wm === "ibw" || v.wm === "adj" ? v.wm : "auto", arredondar: !!v.r1,
   };
 }
@@ -25,11 +27,14 @@ const campo = "mt-1 w-full rounded-lg border border-line bg-bg px-3 py-2 text-ba
 
 export type ValoresRenais = ValoresV1;
 
+/** Um campo escrito que não se consegue ler não pode ser tratado como vazio (a altura, por exemplo, muda o peso usado). */
+const naoLido = (v: ValoresV1) => [v.age, v.wt, v.ht, v.scr].some((x) => x?.trim() && Number.isNaN(lerNumero(x)));
+
 /** Estado da calculadora, partilhado entre a tabela de escalões da posologia e a própria calculadora. */
 export function useFuncaoRenal() {
   const [v, setV] = useState<ValoresV1>(ler);
   useEffect(() => { try { sessionStorage.setItem(CHAVE, JSON.stringify(v)); } catch { /* indisponível */ } }, [v]);
-  const r = useMemo(() => calcularRenal(paraDados(v)), [v]);
+  const r = useMemo(() => (naoLido(v) ? null : calcularRenal(paraDados(v))), [v]);
   const limpar = () => setV({});
   return { v, setV, r, limpar };
 }
@@ -45,6 +50,7 @@ export type FuncaoRenal = ReturnType<typeof useFuncaoRenal>;
 
 export function CalculadoraRenal({ ir, estado, id, nivel: Titulo = "h4" }: { ir?: string; estado: FuncaoRenal; id?: string; nivel?: "h3" | "h4" }) {
   const { v, setV, r } = estado;
+  const aviso = naoLido(v) ? AJUDA_NUMERO : valorImplausivel(paraDados(v));
   const set = (k: keyof ValoresV1) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
     setV((o) => ({ ...o, [k]: e.target instanceof HTMLInputElement && e.target.type === "checkbox" ? e.target.checked : e.target.value }));
 
@@ -66,7 +72,7 @@ export function CalculadoraRenal({ ir, estado, id, nivel: Titulo = "h4" }: { ir?
         <label className="flex items-center gap-2 min-h-11 col-span-2 sm:col-span-1"><input type="checkbox" checked={!!v.r1} onChange={set("r1")} className="size-5 shrink-0" /> Arredondar Cr &lt;1,0 para 1,0 mg/dL</label>
       </div>
       <div className="mt-4" data-testid="resultado-renal" aria-live="polite">
-        {!r ? <p className="text-mut text-sm">Introduza valores válidos. Esta calculadora utiliza equações para adultos (18–120 anos); não se destina a crianças, gravidez ou lesão renal aguda.</p> : (
+        {!r && aviso ? <p className="rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="renal-aviso">{aviso}</p> : !r ? <p className="text-mut text-sm">Introduza valores válidos. Esta calculadora utiliza equações para adultos (18–120 anos); não se destina a crianças, gravidez ou lesão renal aguda.</p> : (
           <>
             <dl className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <div className="rounded-lg bg-soft p-3"><dt className="text-sm text-mut">ClCr (Cockcroft-Gault)</dt><dd className="text-2xl font-bold" data-testid="cg">{f0(r.cg)}</dd><dd className="text-xs text-mut">mL/min · {r.motivoPeso}, {f1(r.pesoUsado)} kg</dd></div>

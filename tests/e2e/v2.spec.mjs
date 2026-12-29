@@ -388,7 +388,7 @@ test("v2: funciona sem rede e avisa que mostra a cópia local", async ({ page, c
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "cache");
-  await expect(page.getByRole("status")).toContainText("Sem ligação: a mostrar a cópia local");
+  await expect(page.getByRole("status")).toContainText("Sem ligação ou rede lenta: a mostrar a cópia local");
   await page.goto("./#/ficha/metformina");
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await context.setOffline(false);
@@ -725,5 +725,22 @@ test("v2: verificador nunca diz «sem interações» num par contraindicado no t
   const r = page.getByTestId("resultado-int");
   await expect(r.getByTestId("referidos")).toContainText("Contraindicações");
   await expect(r).not.toContainText("Sem interações registadas");
+  expect(erros).toEqual([]);
+});
+
+test("v2: calculadoras não aceitam números mal escritos nem unidades trocadas (D58)", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/calculadoras" });
+  const c = page.getByTestId("calc-dose-peso");
+  for (const [n, v] of [["dp-peso", "70"], ["dp-dose", "15"], ["dp-tomas", "4"], ["dp-max-toma", "1.000"]]) await c.locator(`[name="${n}"]`).fill(v);
+  await c.locator('[name="dp-base"]').selectOption("toma");
+  await expect(c.getByTestId("numero-mau")).toBeVisible();
+  await expect(c.getByTestId("valor")).toHaveCount(0);
+  await c.locator('[name="dp-max-toma"]').fill("1 000");
+  await expect(c.getByTestId("valor")).toHaveText("1000");
+  const r = page.getByTestId("calc-renal");
+  for (const [n, v] of [["idade", "80"], ["peso", "70"], ["creatinina", "90"]]) await r.locator(`[name="${n}"]`).fill(v);
+  await expect(r.getByTestId("renal-aviso")).toContainText("confirme o valor e a unidade");
+  await r.locator('[name="unidade"]').selectOption("umol");
+  await expect(r.getByTestId("cg")).toHaveText("57");
   expect(erros).toEqual([]);
 });
