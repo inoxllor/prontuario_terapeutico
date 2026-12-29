@@ -4,6 +4,9 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Texto clínico escrito em 15 fichas que ainda não o tinham (resumo do Gemini, revisto pelo Claude com a fonte): ácido salicílico + ácido láctico, ácido salicílico + fluorouracilo, carbetocina, cefazolina, finerenona, flurbiprofeno (garganta), mifepristona, omalizumab, petidina, reboxetina, remdesivir, remifentanilo, triptorrelina, ulipristal e vortioxetina. Por validar. A verificação passa a recusar rótulos vazios («Máx.: …»).
+- Colquicina (validada): a prevenção de recaídas fica limitada a 2 mg em 24 h, por decisão do RG (29-12-2026).
+
 - 17 fichas novas de medicamentos comercializados em Portugal que faltavam (pedido do RG): carbetocina, cefazolina, dexmedetomidina, finerenona, inclisiran, isoprenalina, lisdexanfetamina, mifepristona, neostigmina, nirmatrelvir + ritonavir, omalizumab, petidina, remdesivir, remifentanilo, ulipristal, vedolizumab e vortioxetina. O texto clínico é resumido pelo tradutor a partir da fonte guardada (RCM português; na neostigmina, ficha técnica espanhola). Por validar.
 
 - **Melhorias da simulação de consulta** (v2, D53; nenhum texto de ficha alterado):
