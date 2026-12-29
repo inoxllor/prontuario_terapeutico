@@ -31,7 +31,7 @@ from pathlib import Path
 
 from fichas_em_espera import ler as em_espera
 from modelos_ia import Esgotado, Modelos, NaoCabe, cadeia
-from verificar_posologia import AMBIGUO, ler_secoes, normalizar, tem_fonte, verificar
+from verificar_posologia import AMBIGUO, ler_secoes, nome_completo, normalizar, tem_fonte, verificar
 
 RAIZ = Path(__file__).resolve().parent.parent
 TENTATIVAS = RAIZ / "docs" / "cobertura" / "posologia-tentativas.json"
@@ -206,11 +206,11 @@ def main() -> None:
                                 for n in ("4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.8"))
         origem, acao, de_onde, etiqueta = ORIGENS[s.get("origem", "cima")]
         etiqueta = next(t for t in ((etiqueta,) if etiqueta and etiqueta in f["tags"] else RASCUNHOS) if t in f["tags"])
-        prompt = PROMPT.format(nome=s.get("nome") or f["dci"], origem=origem, acao=acao,
+        prompt = PROMPT.format(nome=nome_completo(f, s), origem=origem, acao=acao,
                                campos="\n".join(f"- {c}: (secção {sec}) {o}" for c, (sec, o) in CAMPOS.items()),
                                chaves=", ".join(CAMPOS), texto=fonte_txt)
         try:
-            r, modelo, v = redigir(prompt, s["secoes"], modelos, a.intervalo, s.get("nome") or "")
+            r, modelo, v = redigir(prompt, s["secoes"], modelos, a.intervalo, nome_completo(f, s))
         except Esgotado as e:
             print(f"quota esgotada: {e}", flush=True)
             falhas.append({"id": f["id"], "erro": "todos os modelos sem quota ou sem resposta"})

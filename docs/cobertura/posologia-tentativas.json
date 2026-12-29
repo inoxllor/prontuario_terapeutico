@@ -63,6 +63,13 @@
   ],
   "n": 1
  },
+ "candesartan-amlodipina-atorvastatina": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: tem a marca comercial em vez do princípio ativo: Cardix. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
  "carteolol": {
   "data": "28-12-2026",
   "erros": [
@@ -130,6 +137,13 @@
   "data": "28-12-2026",
   "erros": [
    "ea: texto por traduzir («indéterminée»)"
+  ],
+  "n": 1
+ },
+ "eicosapente-de-etilo": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 3992"
   ],
   "n": 1
  },

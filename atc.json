@@ -7202,5 +7202,29 @@
   ,"rosuvastatina-perindopril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"azilsartan-medoxomilo": {"codigos": ["C09CA09"], "nomes": ["azilsartan medoxomil"], "ema": [{"nome": "Edarbi", "numero": "EMEA/H/C/002293", "atc": "C09CA09", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/edarbi"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"candesartan-amlodipina-hidroclorotiazida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"amlodipina-telmisartan-hidroclorotiazida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"nebivolol-hidroclorotiazida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"perindopril-indapamida-amlodipina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"ramipril-amlodipina-hidroclorotiazida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-perindopril-indapamida": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"ramipril-amlodipina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"ramipril-bisoprolol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"azilsartan-medoxomilo-clorotalidona": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-valsartan": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"amlodipina-atorvastatina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"indapamida-amlodipina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"nebivolol-amlodipina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-amlodipina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"amlodipina-candesartan": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"vericiguat": {"codigos": [], "nomes": [], "ema": [{"nome": "Verquvo", "numero": "EMEA/H/C/005319", "atc": "", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verquvo"}], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"protoaescigenina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"acido-acetilsalicilico-atorvastatina-ramipril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"atorvastatina-ezetimiba": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"pitavastatina-ezetimiba": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"pravastatina-fenofibrato": {"codigos": ["C10BA03"], "nomes": ["fenofibrate;pravastatin"], "ema": [{"nome": "Pravafenix", "numero": "EMEA/H/C/001243", "atc": "C10BA03", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pravafenix"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"rosuvastatina-acido-acetilsalicilico": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-ezetimiba": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-fenofibrato": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"rosuvastatina-ramipril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
  }
 }

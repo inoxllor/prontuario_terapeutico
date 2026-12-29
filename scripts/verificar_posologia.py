@@ -215,6 +215,15 @@ def dose_diaria_por_toma(t: str) -> str:
     return ""
 
 
+def nome_completo(ficha: dict, fonte: dict) -> str:
+    """Nome da fonte com a dosagem. Os RCM da EMA só trazem a marca («Pravafenix»): juntam-se a DCI e as apresentações da ficha."""
+    nome = fonte.get("nome") or ficha.get("dci") or ""
+    apres = re.sub(r"\[[^\]]*\]|\(confirmar[^)]*\)", "", ficha.get("apres") or "").strip()
+    if MASSA.search(nome) or not MASSA.search(apres):
+        return nome
+    return f"{nome} ({ficha.get('dci', '')}; apresentações: {apres})"
+
+
 def _gramas(t: str) -> str:
     """Junta o equivalente em mg às doses em gramas da composição («0,500 g» também é 500 mg)."""
     return t + " " + " ".join(f"{float(_norm(m[1])) * 1000:g} mg" for m in re.finditer(rf"({NUM})\s*g\b", t))
@@ -334,7 +343,7 @@ def main() -> None:
                 continue
             if not ids and "traducao-automatica" not in (f.get("tags") or ""):
                 continue
-            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}), (sec.get(f["id"], {}).get("nome") or "") + " " + _gramas(comp.get(f["id"], "")))
+            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}), nome_completo(f, sec.get(f["id"], {})) + " " + _gramas(comp.get(f["id"], "")))
             res[f["id"]] = r
             if r["erros"] or r["omitidas"]:
                 print(f"{f['id']}: " + " | ".join(r["erros"] + ([f"doses da 4.2 fora da ficha: {', '.join(r['omitidas'])}"] if r["omitidas"] else [])))
