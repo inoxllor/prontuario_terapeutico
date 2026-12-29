@@ -7,18 +7,30 @@
   "n": 3
  },
  "acido-niflumico": {
-  "n": 2,
   "data": "29-12-2026",
   "erros": [
-   "resposta sem todos os campos"
-  ]
+   "pos: números que não estão na fonte: 6",
+   "ind: texto por traduzir («trastornos»)",
+   "pos: texto por traduzir («trastornos»)",
+   "intx: texto por traduzir («recaptación»)",
+   "ea: texto por traduzir («cefaleas»)",
+   "gr: texto por traduzir («inhibición»)"
+  ],
+  "n": 3
  },
  "apraclonidina": {
-  "n": 2,
   "data": "29-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 0.5"
-  ]
+  ],
+  "n": 2
+ },
+ "atorvastatina-perindopril-amlodipina": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: faltam 1 das 1 doses da secção 4.2: 20 mg"
+  ],
+  "n": 1
  },
  "benazepril-hidroclorotiazida": {
   "data": "28-12-2026",
@@ -27,12 +39,27 @@
   ],
   "n": 2
  },
+ "besilato-de-cisatracurio": {
+  "data": "29-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «lento. Dosagem em doentes com insuficiência renal Não são necessárias alterações à dosagem em doentes com falência renal. Nestes doentes, Cisatracúrio tem um perfil farmacodinâmico semelhante ao observado em doentes com função renal norma",
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «lento. Dosagem em doentes com insuficiência hepática Não são necessárias alterações à dosagem em doentes com doença hepática em fase final. Nestes doentes, Cisatracúrio tem um perfil farmacodinâmico semelhante ao observado em doentes com "
+  ],
+  "n": 1
+ },
  "bimatoprost-timolol": {
   "data": "28-12-2026",
   "erros": [
    "prec: texto por traduzir («pestañas»)",
    "intx: texto por traduzir («betabloqueamiento»)",
    "ea: texto por traduzir («sequedad»)"
+  ],
+  "n": 1
+ },
+ "bupropiom-naltrexona": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 270, 90"
   ],
   "n": 1
  },
@@ -50,6 +77,16 @@
    "resposta sem todos os campos"
   ],
   "n": 3
+ },
+ "cinarizina-dimenidrinato": {
+  "data": "29-12-2026",
+  "erros": [
+   "ind: tem a marca comercial em vez do princípio ativo: Arlevert. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "intx: tem a marca comercial em vez do princípio ativo: Arlevert. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "gr: tem a marca comercial em vez do princípio ativo: Arlevert. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "al: tem a marca comercial em vez do princípio ativo: Arlevert. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
  },
  "ciprofloxacina-g15": {
   "data": "28-12-2026",
@@ -111,21 +148,19 @@
   "n": 3
  },
  "estramustina": {
-  "n": 1,
   "data": "29-12-2026",
   "erros": [
-   "ih: não diz que é contraindicado, mas a 4.3 contraindica: «o a alguno de los excipientes incluidos en la sección 6.1. Enfermedad hepática grave. Enfermedad cardiovascular grave: isquémica, tromboembólica o complicaciones relacionadas con la retención de líquidos.»"
-  ]
+   "pos: dose só em unidades, sem a massa (dar a dose em mg e as unidades entre parênteses): «Tratamento do carcinoma da próstata avançado: 2–3 cápsulas tomadas 2×/dia, PO, com uma duração inicial a avaliar às 3–4 »",
+   "prec: texto por traduzir («migraña»)"
+  ],
+  "n": 2
  },
  "everolimus": {
-  "n": 2,
   "data": "29-12-2026",
   "erros": [
-   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «necesario ajustar la dosis . Insuficiencia renal No es necesario ajustar la dosis . Insuficiencia hepática Insuficiencia hepática leve (Child ‑ Pugh A) – la dosis recomendada es de 7,5 mg diarios. Insuficiencia hepática moderada (Child ‑ ",
-   "ind: texto por traduzir («Tratamiento»)",
-   "prec: texto por traduzir («radiación»)",
-   "ea: texto por traduzir («cefalea»)"
-  ]
+   "prec: texto por traduzir («margen»)"
+  ],
+  "n": 3
  },
  "exemestano": {
   "data": "28-12-2026",
@@ -187,11 +222,11 @@
   "n": 2
  },
  "inclisiran": {
-  "n": 1,
   "data": "29-12-2026",
   "erros": [
    "ir: a 4.2 refere diálise e a ficha não: «da. O inclisiran deve ser utilizado com precaução nestes doentes. Ver secção 4.4 para precauções a tomar em caso de hemodiálise. População pediátrica A segurança e eficácia de inclisiran em crianças com menos de 12 anos não foram ainda estabelecidas. Não exis"
-  ]
+  ],
+  "n": 1
  },
  "lenograstim": {
   "data": "29-12-2026",
@@ -209,11 +244,11 @@
   "n": 1
  },
  "lisdexanfetamina": {
-  "n": 1,
   "data": "29-12-2026",
   "erros": [
    "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «são dialisáveis. Doentes com compromisso hepático Não foram efetuados estudos em doentes com compromisso hepático. Crianças com menos de 6 anos de idade Elvanse não deve ser utilizado em crianças com menos de 6 anos de idade. A segurança "
-  ]
+  ],
+  "n": 1
  },
  "loprazolam": {
   "data": "29-12-2026",
@@ -221,6 +256,14 @@
    "ih: não diz que é contraindicado, mas a 4.3 contraindica: «o na criança -Miastenia gravis -Síndrome de apneia no sono -Insuficiência hepática grave -Durante o primeiro trimestre da gravidez -Doentes com idade inferior a 18 anos»"
   ],
   "n": 2
+ },
+ "losartan-amlodipina": {
+  "data": "29-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «al de 25 mg uma vez por dia . Compromisso da função renal Não são necessários ajustes posológicos iniciais do Blocan em doentes com compromisso da função renal . Alterações nas concentrações plasmáticas de amlodipina não estão relacionada",
+   "pos: tem o modelo de formato em vez do conteúdo («Início: …»)"
+  ],
+  "n": 1
  },
  "lovastatina": {
   "data": "26-12-2026",
@@ -240,6 +283,16 @@
   "data": "27-12-2026",
   "erros": [
    "pos: faltam 2 das 2 doses da secção 4.2: 2,5 g, 200 mg"
+  ],
+  "n": 1
+ },
+ "nirmatrelvir-ritonavir": {
+  "data": "29-12-2026",
+  "erros": [
+   "ih: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "intx: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "gr: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "al: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
   ],
   "n": 1
  },
@@ -308,6 +361,15 @@
   ],
   "n": 1
  },
+ "safinamida": {
+  "data": "29-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «amida deve ser interrompida . Compromisso renal Não é necessária qualquer alteração posológica em doentes com compromisso renal. População pediátrica A segurança e eficácia de safinamida em crianças e adolescentes com idade inferior a 18 ",
+   "gr: tem a marca comercial em vez do princípio ativo: Xadago. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "al: tem a marca comercial em vez do princípio ativo: Xadago. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
  "saquinavir": {
   "data": "29-12-2026",
   "erros": [
@@ -317,11 +379,11 @@
   "n": 2
  },
  "sirolimus": {
-  "n": 2,
   "data": "29-12-2026",
   "erros": [
    "pos: texto por traduzir («dosis»)"
-  ]
+  ],
+  "n": 2
  },
  "somatropina": {
   "data": "28-12-2026",
