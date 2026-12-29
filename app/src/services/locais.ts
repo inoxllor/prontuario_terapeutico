@@ -6,6 +6,7 @@
 import type { FichaApp, FichaV1, InteracaoV1 } from "../types/medicamento";
 import { normalizarFicha } from "./dados";
 import { slug } from "../domain/texto";
+import { eProvisoria } from "../domain/provisorias";
 import { copiarFichas, registarAlteracao } from "./armazenamento";
 
 const CHAVE = "prontuario-local";
@@ -22,12 +23,16 @@ export function gravarLocais(l: Locais): void {
   void copiarFichas(l);
 }
 
+/** Fichas guardadas que não são mostradas por terem só o texto provisório da lista de 14-12-2026. */
+export const contarProvisorias = (l: Locais): number => Object.values(l).filter((d) => d && typeof d === "object" && !d.removido && eProvisoria(d)).length;
+
 /** Funde a edição base com as fichas do utilizador (a versão do utilizador prevalece), como `all()` da v1. */
 export function fundir(base: FichaV1[], locais: Locais): FichaApp[] {
   const m = new Map<string, FichaApp>(base.map((f) => [f.id, { ...f, origem: "base" }]));
   for (const [id, d] of Object.entries(locais)) {
     if (!d || typeof d !== "object") continue;
     if (d.removido) { m.delete(id); continue; }
+    if (eProvisoria(d)) continue;
     const f = normalizarFicha({ ...d, id });
     if (f) m.set(id, { ...f, origem: m.has(id) ? "editado" : "novo" });
   }
@@ -87,7 +92,7 @@ export function importar(texto: string): number {
   let n = 0;
   for (const x of lista) {
     const f = normalizarFicha(x);
-    if (!f) continue;
+    if (!f || eProvisoria(f)) continue;
     const id = slug(f.id) || slug(f.dci);
     const { id: _id, ...resto } = f;
     const antes = l[id] ?? null;

@@ -70,6 +70,11 @@ LEXICO = [(re.compile(r"\b" + a + r"(?!\w)"), b) for a, b in (
     # «Lactante» em português é a mãe que amamenta; em espanhol é o bebé. Só se troca onde o contexto é o bebé.
     (r"(no|do|o|ao|criança) lactante", r"\1 lactente"), (r"lactantes( e crianças|, crianças| ?\(\d| de \d)", r"lactentes\1"), (r"Lactantes( de \d| ?\(\d)", r"Lactentes\1"),
     (r"((?:neonatos|crianças|[Rr]ecém-nascidos?) (?:e|ou)) lactante(s?)", r"\1 lactente\2"),
+    (r"([Cc])âncer de mama", r"\1ancro da mama"), (r"([Cc])âncer", r"\1ancro"), (r"em (?:dichos|esses)", "nesses"), (r"dichos", "esses"), (r"por tanto", "portanto"), (r"não se foi estudado", "não foi estudado"),
+    (r"(?:recambio plasmático|plasmaférese) terapêutico", "plasmaférese terapêutica"), (r"recambio plasmático", "plasmaférese"), (r"sostenida", "prolongada"), (r"um vial", "um frasco"), (r"([Vv])iales", "frascos"),
+    (r"asma bronquial", "asma brônquica"), (r"[Aa]lívio local temporal", "Alívio local temporário"), (r"duas tomadas", "duas tomas"),
+    (r"maduração folicular", "maturação folicular"), (r"no margem", "na margem"), (r"depois de lograr", "depois de conseguir"),
+    (r"o síndrome", "a síndrome"),
     (r"aminotransferasa", "aminotransferase"), (r"cancro de mama", "cancro da mama"), (r"falha renal aguda", "insuficiência renal aguda"),
 )]
 

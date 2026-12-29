@@ -4,7 +4,7 @@
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «mplo, doença de Crohn e colite ulcerosa. Em doentes com uma função renal gravemente diminuída, pode ocorrer acumulação de magnésio no plasma. Nestes casos deve ser utilizada outra preparação.»"
   ],
-  "n": 2
+  "n": 3
  },
  "benazepril-hidroclorotiazida": {
   "data": "28-12-2026",
@@ -33,9 +33,9 @@
  "ciclofosfamida": {
   "data": "28-12-2026",
   "erros": [
-   "ea: texto por traduzir («Frecuentes»)"
+   "resposta sem todos os campos"
   ],
-  "n": 1
+  "n": 3
  },
  "ciprofloxacina-g15": {
   "data": "28-12-2026",
@@ -49,9 +49,9 @@
  "clindamicina-peroxido-de-benzoilo": {
   "data": "28-12-2026",
   "erros": [
-   "ea: texto por traduzir («Poco frecuentes»)"
+   "ea: texto por traduzir («sequedad»)"
   ],
-  "n": 2
+  "n": 3
  },
  "cloreto-de-calcio": {
   "data": "28-12-2026",
@@ -95,10 +95,9 @@
  "epoetina-beta": {
   "data": "28-12-2026",
   "erros": [
-   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «tes adultos y pediátricos con insuficiencia renal crónica Los síntomas de la anemia y sus secuelas pueden variar en función de la edad, el sexo, y el grado de anemia. Por ello es necesario que el médico realice un seguimiento de la evoluc",
-   "ea: texto por traduzir («derivación»)"
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «tes adultos y pediátricos con insuficiencia renal crónica Los síntomas de la anemia y sus secuelas pueden variar en función de la edad, el sexo, y el grado de anemia. Por ello es necesario que el médico realice un seguimiento de la evoluc"
   ],
-  "n": 2
+  "n": 3
  },
  "exemestano": {
   "data": "28-12-2026",
@@ -118,18 +117,32 @@
   "data": "28-12-2026",
   "erros": [
    "ci: texto por traduzir («trastornos»)",
-   "intx: texto por traduzir («recaptación»)",
-   "ea: texto por traduzir («sensación»)",
+   "prec: texto por traduzir («Cefalea»)",
+   "intx: texto por traduzir («ulceración»)",
+   "ea: texto por traduzir («mareo»)",
    "gr: texto por traduzir («embarazo»)"
   ],
-  "n": 2
+  "n": 3
+ },
+ "folitropina-beta": {
+  "data": "28-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 300300",
+   "ind: texto por traduzir («Tratamiento»)",
+   "pos: texto por traduzir («Anovulación»)",
+   "ci: texto por traduzir («con»)",
+   "intx: texto por traduzir («dosis»)",
+   "ea: texto por traduzir («torsión»)",
+   "gr: texto por traduzir («embarazo»)"
+  ],
+  "n": 1
  },
  "glibenclamida-metformina": {
   "data": "28-12-2026",
   "erros": [
    "ir: números que não estão na fonte: 2000, 3000"
   ],
-  "n": 2
+  "n": 3
  },
  "hidroclorotiazida-amilorida": {
   "data": "26-12-2026",
@@ -238,17 +251,10 @@
   "erros": [
    "ind: texto por traduzir («Tratamiento»)",
    "pos: texto por traduzir («Hipertensión»)",
-   "ir: texto por traduzir («aclaramiento»)",
-   "ih: texto por traduzir («y»)",
-   "ped: texto por traduzir («niños»)",
-   "ci: texto por traduzir («los»)",
-   "prec: texto por traduzir («Riesgo»)",
-   "intx: texto por traduzir («riesgo»)",
-   "ea: texto por traduzir («frecuentes»)",
-   "gr: texto por traduzir («el»)",
-   "al: texto por traduzir («el»)"
+   "intx: texto por traduzir («hipotensión»)",
+   "ea: texto por traduzir («Frecuentes»)"
   ],
-  "n": 2
+  "n": 3
  },
  "reboxetina": {
   "data": "27-12-2026",
@@ -308,21 +314,21 @@
   "erros": [
    "ea: texto por traduzir («sequedad»)"
   ],
-  "n": 2
+  "n": 3
  },
  "tramadol-paracetamol": {
   "data": "28-12-2026",
   "erros": [
    "ir: a 4.2 refere diálise e a ficha não: «essário, os intervalos entre as doses devem ser prolongados em função das necessidades do doente. Insuficiência renal / diálise Em doentes com insuficiência renal a eliminação do tramadol encontra-se prolongada. Nestes doentes o prolongamento do intervalo ent"
   ],
-  "n": 2
+  "n": 3
  },
  "trandolapril": {
   "data": "28-12-2026",
   "erros": [
    "resposta sem todos os campos"
   ],
-  "n": 2
+  "n": 3
  },
  "tretinoina": {
   "data": "28-12-2026",
