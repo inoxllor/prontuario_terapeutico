@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Documento de origem das doses** (pedido do RG): 20 fichas validadas passam a citar em `fonte` o documento que sustenta a apresentação ou indicação que faltava (15 com RCM português do Infomed, 4 com ficha técnica espanhola, 1 só com recomendação clínica). Onde a dose não vem em nenhum RCM, a fonte diz isso e indica a recomendação clínica (5 fichas). Nenhuma dose muda e as fichas continuam validadas.
 - **Primeiro lote das fichas novas** (D56): 24 substâncias e associações comercializadas em Portugal, mais o texto de ribavirina, dexmedetomidina, lisdexanfetamina e isoprenalina. Resumo do Gemini, com a posologia comparada pelo Claude com a secção 4.2; corrigidas 20 fichas antes de publicar (entre outras, ribavirina com a dose diária escrita como dose por toma e rosuvastatina + amlodipina + perindopril com duas doses trocadas). Por validar.
 - A conferência automática recusa a dose do dia inteiro escrita como dose por toma, e o tradutor abre outro PR quando o anterior é junto a meio da execução.
 - **Adrenalina** (validada): a linha da crise aguda de asma não tinha a dose; passa a ter 0,3–0,5 mg IM ou SC, da ficha técnica já citada, com aprovação do RG (29-12-2026).
