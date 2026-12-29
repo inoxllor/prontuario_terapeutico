@@ -9,6 +9,7 @@ import { categoriaAleitamento, categoriaGravidez, categoriaPediatria, separarGra
 import { codigoDe, cmpc, dciSemFicha, listaPT, separarDci } from "../../../app/src/domain/classificacao";
 import { escaloes, escaloesAplicaveis } from "../../../app/src/domain/renal";
 import { normalizarFicha } from "../../../app/src/services/dados";
+import { ordenar, pesquisar } from "../../../app/src/services/pesquisa";
 import type { Classificacao, EstadoDci, FichaV1 } from "../../../app/src/types/medicamento";
 // @ts-expect-error módulo JavaScript sem tipos
 import { extrairBase, extrairPT } from "../../../scripts/lib/dados.mjs";
@@ -55,7 +56,21 @@ const renalV1 = vm.runInNewContext([
   "({bands,bandHits})",
 ].join("\n")) as { bands: (s?: string) => BandaV1[]; bandHits: (B: BandaV1[], r: { cg: number; egfr: number }) => { b: BandaV1 }[] };
 
+const procuraV1 = vm.runInNewContext([
+  "const G={};", ...["const norm=", "function hay(", "const IND_V=", "const IND_N=", "const indRaiz=", "const indPal=", "function indDoc(", "const indCmp=", "function indHit(", "const iniPal=", "function procura("].map(trecho), "procura",
+].join("\n")) as (L: FichaV1[], c: string) => FichaV1[];
+
 describe("paridade v1 ↔ v2", () => {
+  it("pesquisa: os mesmos fármacos pela mesma ordem, por nome e por indicação (D50)", () => {
+    const unicas = ordenar([...new Map(fichas.map((f) => [f.id, f])).values()]);
+    for (const q of ["asma", "cistite", "diabetes tipo 2", "enxaqueca", "herpes zoster", "Dor", "estado de mal epiléptico", "infeções urinárias", "amoxicilina", "Risidon", "obstipação", "plasma"]) {
+      const a = Array.from(procuraV1([...unicas], q), (f) => f.id);
+      const naV1 = new Set(a);
+      expect(a.length, q).toBeGreaterThan(0);
+      // a v2 procura também no código e no nome do subgrupo: só pode acrescentar fichas, nunca perder nem trocar a ordem
+      expect(pesquisar(unicas, c, q).map((f) => f.id).filter((id) => naV1.has(id)), q).toEqual(a);
+    }
+  });
   it("escalões renais: a mesma divisão do texto em todas as fichas", () => {
     for (const d of fichas) expect(escaloes(d.ir).map((e) => e.texto), d.id).toEqual(Array.from(renalV1.bands(d.ir), (b) => b.t));
   });

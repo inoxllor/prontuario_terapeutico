@@ -51,7 +51,7 @@ describe("pesquisa por ATC", () => {
 
 describe("sugestões da barra de pesquisa", () => {
   it("dá prioridade a correspondências literais na DCI ou marca e não junta resultados aproximados sem relação", () => {
-    const s = p.sugerir("amox").map((f) => f.id);
+    const s = p.sugerir("amox").map((s) => s.ficha.id);
     expect(s.slice(0, 2)).toEqual(expect.arrayContaining(["amoxicilina"]));
     for (const id of s) {
       const f = fichas.find((x) => x.id === id)!;
@@ -59,6 +59,6 @@ describe("sugestões da barra de pesquisa", () => {
     }
   });
   it("mantém a pesquisa aproximada para erros de escrita", () => {
-    expect(p.sugerir("amoxicilna").map((f) => f.id)).toContain("amoxicilina");
+    expect(p.sugerir("amoxicilna").map((s) => s.ficha.id)).toContain("amoxicilina");
   });
 });

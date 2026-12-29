@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Pesquisa por indicação (D50): «asma» sugere os fármacos com asma nas indicações, com a frase da ficha à vista, e já não o Ringer lactato (por causa de «plasma»). Os resultados mostram primeiro o nome, depois a indicação. Vale para a v2 e a v1 (na v1, só a lista de resultados). Nenhum texto de ficha alterado.
 - Quatro falhas de segurança do programa corrigidas na v2 e na v1 (simulação de consulta de 29-12-2026; D49). Nenhum texto de ficha alterado:
   - o escalão renal já não confunde idade, peso, dose, percentagem ou creatinina com a ClCr (na enoxaparina, um doente com ClCr 117 via a regra de ≥75 anos) e lê intervalos como «30-<50» e «≥50 a <80»;
   - o cartão mostra todas as regras do escalão do doente, por indicação, seguidas do texto completo da ficha;

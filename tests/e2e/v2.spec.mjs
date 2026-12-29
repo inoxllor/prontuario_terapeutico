@@ -286,6 +286,17 @@ test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 2, name: nome.split(" · ")[0].trim(), exact: true })).toBeVisible();
 });
 
+test("v2: pesquisa por indicação sugere fármacos com essa indicação e mostra a frase da ficha (D50)", async ({ page }) => {
+  await abrir(page);
+  await page.fill("#pesquisa", "asma");
+  const opcoes = page.getByRole("listbox", { name: "Sugestões" }).getByRole("option");
+  await expect(opcoes).toHaveCount(6);
+  for (const t of await opcoes.allTextContents()) expect(t).toMatch(/Indicação:.*asma/i);
+  // «asma» faz parte de «plasma», mas o Ringer lactato não é para a asma
+  await expect(page.locator("main a[data-id]", { hasText: "Ringer" })).toHaveCount(0);
+  await expect(page.getByTestId("aproximada")).toHaveCount(0);
+});
+
 test("v2: pesquisa por código ATC completo e parcial", async ({ page }) => {
   await abrir(page);
   await page.fill("#pesquisa", "J01CA04");
