@@ -23,7 +23,7 @@
     3
    ]
   ],
-  "pos": "Reversão de sedação (anestesia, procedimentos): 0,2 mg IV em 15 s; depois 0,1 mg a cada 60 s até resposta (dose habitual 0,3–0,6 mg; máx. 1 mg).\nCuidados intensivos/coma de causa desconhecida: 0,3 mg IV; depois 0,1 mg a cada 60 s até máx. 2 mg; perfusão 0,1–0,4 mg/h se ressedação.\nEvitar injeção rápida (síndrome de privação em tratamento prolongado com benzodiazepinas).",
+  "pos": "Reversão de sedação (anestesia, procedimentos): 0,2 mg IV em 15 s; depois 0,1 mg cada 60 s até resposta (dose habitual 0,3–0,6 mg; máx. 1 mg).\nCuidados intensivos/coma de causa desconhecida: 0,3 mg IV; depois 0,1 mg cada 60 s até máx. 2 mg; perfusão 0,1–0,4 mg/h se ressedação.\nEvitar injeção rápida (síndrome de privação em tratamento prolongado com benzodiazepinas).",
   "ir": "Sem ajuste.",
   "ih": "Ajuste cuidadoso da dose (metabolismo sobretudo hepático; eliminação retardada); observação mais prolongada por possíveis efeitos benzodiazepínicos tardios.",
   "ped": "Crianças >1 ano: 10 µg/kg (até 200 µg) IV em 15 s; se necessário, repetir 10 µg/kg (até 200 µg) a intervalos de 60 s (máx. 4 vezes), até 50 µg/kg ou 1 mg (a menor). <1 ano: segurança e eficácia não estabelecidas; usar só após avaliação benefício-risco.",
@@ -49,7 +49,7 @@
   "prec": "Contactar o Centro de Informação Antivenenos (CIAV, 800 250 250) para decisão. Suspensão: agitar antes de usar; não usar após 72 h da preparação. O glicerol pode causar cefaleia, desconforto gástrico e diarreia. Estudar a via de administração de outros fármacos concomitantes.",
   "intx": "Adsorve a maioria dos fármacos orais: não administrar em simultâneo por via oral (considerar outra via). Adsorve antídotos orais (ex.: metionina); compatível com acetilcisteína parentérica. Diminui a eficácia dos eméticos; após ipeca, só depois de cessarem os vómitos.",
   "int": [],
-  "pos": "Dose única: 50 g (≈400 ml de suspensão) por via oral ou sonda, o mais cedo possível (mais eficaz na 1.ª hora; pode estar indicado nas primeiras 4–6 h). Repetir cada 4–6 h em ingestão de grandes quantidades do tóxico, até normalizar os níveis sanguíneos (25–50 g por dose, para fármacos com recirculação: não consta do RCM; confirmar).",
+  "pos": "Dose única: 50 g (≈400 ml de suspensão) PO ou sonda, o mais cedo possível (mais eficaz na 1.ª hora; pode estar indicado nas primeiras 4–6 h). Repetir cada 4–6 h em ingestão de grandes quantidades do tóxico, até normalizar os níveis sanguíneos (25–50 g por dose, para fármacos com recirculação: não consta do RCM; confirmar).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "1 g/kg (máx. 50 g).",
@@ -81,7 +81,7 @@
     2
    ]
   ],
-  "pos": "Bradicardia sinusal com compromisso hemodinâmico: 0,5 mg IV a cada 2–5 min até à FC pretendida (máx. 3 mg).\nBloqueio AV: 0,5 mg IV a cada 3–5 min (máx. 3 mg).\nPré-medicação anestésica: 0,3–0,6 mg IV imediatamente antes (ou IM 30–60 min antes).\nCom neostigmina: 0,6–1,2 mg IV.\nOrganofosforados, inibidores da colinesterase, cogumelos muscarínicos: 0,5–2 mg IV; repetir aos 5 min e depois a cada 10–15 min até desaparecerem os sinais e sintomas (a dose pode ser largamente excedida). Esquema de dobrar a dose a cada 5 min até atropinização (secreções secas, FC >80, PAS >80) e perfusão de 10–20% da dose de carga por hora: não consta do RCM; confirmar.",
+  "pos": "Bradicardia sinusal com compromisso hemodinâmico: 0,5 mg IV cada 2–5 min até à FC pretendida (máx. 3 mg).\nBloqueio AV: 0,5 mg IV cada 3–5 min (máx. 3 mg).\nPré-medicação anestésica: 0,3–0,6 mg IV imediatamente antes (ou IM 30–60 min antes).\nCom neostigmina: 0,6–1,2 mg IV.\nOrganofosforados, inibidores da colinesterase, cogumelos muscarínicos: 0,5–2 mg IV; repetir aos 5 min e depois cada 10–15 min até desaparecerem os sinais e sintomas (a dose pode ser largamente excedida). Esquema de dobrar a dose cada 5 min até atropinização (secreções secas, FC >80, PAS >80) e perfusão de 10–20% da dose de carga por hora: não consta do RCM; confirmar.",
   "ir": "Precaução em insuficiência renal (sem ajuste de dose definido no RCM).",
   "ih": "Precaução em insuficiência hepática (sem ajuste de dose definido no RCM).",
   "ped": "Pré-medicação: 0,01–0,02 mg/kg IV (máx. 0,6 mg por dose). Com neostigmina: 0,02 mg/kg IV. Bradicardia/bloqueio AV/RCP: 0,02 mg/kg IV em dose única (máx. 0,6 mg). Organofosforados e inibidores da colinesterase: 0,02 mg/kg, repetível até desaparecerem os sinais (a ficha anterior indicava 0,05 mg/kg: confirmar). Seringa de 0,1 mg/ml não adequada a doses <0,05 ml nem a recém-nascidos <3 kg.",
@@ -202,7 +202,7 @@
     2
    ]
   ],
-  "pos": "Heparina não fracionada: 1 mg de protamina (0,1 ml) por 100 UI de heparina a neutralizar se passaram <15 min desde a heparina; reduzir proporcionalmente com o tempo (0,5 mg/100 UI aos 30 min, e assim sucessivamente). Máx. 50 mg numa dose. Com circulação extracorporal, guiar por aPTT/ACT 5–15 min após.\nHBPM: se passou mais de uma semivida (bemiparina 5,3 h, dalteparina 2 h, enoxaparina 4 h, nadroparina 8–10 h, tinzaparina 1,5 h), dividir a dose calculada por 2, em injeções intermitentes ou perfusão contínua. Enoxaparina (<8 h): 1 mg por 1 mg de enoxaparina; repetir 0,5 mg/mg se persistir hemorragia (não consta do RCM; confirmar).\nIV lenta (≈10 min, <5 mg/min).",
+  "pos": "Heparina não fracionada: 1 mg de protamina (0,1 ml) por 100 UI de heparina a neutralizar se passaram <15 min desde a heparina; reduzir proporcionalmente com o tempo (0,5 mg/100 UI aos 30 min, e assim sucessivamente). Máx. 50 mg numa dose. Com circulação extracorporal, guiar por aPTT/ACT 5–15 min após.\nHBPM: se passou mais de uma semivida (bemiparina 5,3 h, dalteparina 2 h, enoxaparina 4 h, nadroparina 8–10 h, tinzaparina 1,5 h), dividir a dose calculada por 2, em injeções intermitentes ou perfusão contínua.\nEnoxaparina (<8 h): 1 mg por 1 mg de enoxaparina; repetir 0,5 mg/mg se persistir hemorragia (não consta do RCM; confirmar).\nIV lenta (≈10 min, <5 mg/min).",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Eficácia e segurança não estabelecidas em crianças e adolescentes; se considerado necessário, usar com precaução e controlo estrito da coagulação.",
@@ -231,7 +231,7 @@
   "pos": "Intoxicação aguda por ferro (complemento das medidas convencionais): perfusão IV contínua 15 mg/kg/h, a reduzir após 4–6 h, sem exceder 80 mg/kg em 24 h; manter até ausência de sinais de toxicidade sistémica, ferro sérico normal/baixo e resolução da urina cor de vinho.\nSobrecarga crónica de ferro: média diária 20–60 mg/kg (≈25 mg/kg com ferritina <2000 ng/ml; ≈35 mg/kg com 2000–3000; até 55 mg/kg se superior); SC lenta em 8–12 h, 5–7 dias/semana; não exceder regularmente 50 mg/kg/dia; iniciar após 10–20 transfusões ou ferritina ≥1000 ng/ml.\nSobrecarga de alumínio na DRC terminal: 5 mg/kg 1×/semana (IV lenta nos últimos 60 min da diálise, ou 5 h antes se Al sérico >300 ng/ml; intraperitoneal na DPCA).",
   "ir": "Precaução na insuficiência renal grave (cerca de metade dos complexos metálicos é eliminada por via renal; complexos de ferro e alumínio dialisáveis; doentes em diálise com ferritina baixa são mais propensos a reações oculares e auditivas); monitorizar a creatinina. O RCM não define escalões de ClCr.",
   "ih": "Sem estudos em insuficiência hepática; usar com precaução.",
-  "ped": "Início da quelação <3 anos: dose média diária ≤40 mg/kg e vigiar de perto o crescimento; crianças em tratamento: peso e crescimento a cada 3 meses. Intoxicação aguda: doses por kg do adulto (não consta do RCM a distinção pediátrica; confirmar).",
+  "ped": "Início da quelação <3 anos: dose média diária ≤40 mg/kg e vigiar de perto o crescimento; crianças em tratamento: peso e crescimento cada 3 meses. Intoxicação aguda: doses por kg do adulto (não consta do RCM a distinção pediátrica; confirmar).",
   "gr": "Dados limitados; toxicidade reprodutiva/teratogenicidade em coelhos. Usar só se o benefício esperado superar o risco para o feto (utilizável em intoxicação grave).",
   "tags": "antidoto, quelante",
   "fonte": "Ficha técnica Desferin 500 mg (AEMPS/CIMA, Espanha, nreg 39710), de 24-02-2026, consultada em 11-12-2026. Confirmar no RCM português.",

@@ -134,13 +134,13 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
   await abrirPosologia(page, "amoxicilina");
   const adultos = page.getByRole("region", { name: "Adultos" });
-  await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("500 mg–1 g 8/8 h.");
+  await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("500 mg–1 g cada 8 h.");
   // Cabeçalho + 4 linhas: «máx. 500 mg/dia» fica na linha da diálise peritoneal, não numa linha solta.
   await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(5);
   await expect(page.getByTestId("ir").getByRole("row", { name: /Diálise peritoneal/ })).toContainText("máx. 500 mg/dia");
   await abrirPosologia(page, "gentamicina");
   await expect(page.locator("[data-ativo]")).toContainText("20–39");
-  await expect(page.locator("[data-ativo]")).toContainText("48/48 h");
+  await expect(page.locator("[data-ativo]")).toContainText("cada 48 h");
   await expect(page.getByTestId("nota-ir")).toHaveCount(0);
 });
 
@@ -152,7 +152,7 @@ test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rá
   await expect(cartoes).toBeInViewport();
   await expect(page.getByTestId("cartao-adultos")).toContainText("IV");
   await expect(page.getByTestId("cartao-adultos")).toContainText("3–6 mg/kg/dia IV ou IM");
-  await expect(page.getByTestId("cartao-ir")).toContainText("48/48 h");
+  await expect(page.getByTestId("cartao-ir")).toContainText("cada 48 h");
   await expect(page.getByTestId("cartao-ir")).toContainText("Escalão do doente");
   // tabelas completas e calculadora continuam disponíveis
   await abrirCaixa(page.getByTestId("posologia-completa"));

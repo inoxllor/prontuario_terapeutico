@@ -68,6 +68,8 @@ function linhasDe(dci) {
   const ex = new Set(nomesFicha(dci).map(exata));
   const todas = chavesFicha(dci).flatMap((k) => porChave.get(k) || []);
   const mesmoSal = todas.filter((l) => ex.has(exata(l.dci)));
+  // Sais de ferro: o teor de ferro é diferente; as marcas de um sal nunca servem a ficha de outro.
+  if (!mesmoSal.length && /\bferros[oa]\b|\bferric[oa]\b/.test(sem(dci))) return { todas: [], salDiferente: false };
   return { todas: mesmoSal.length ? mesmoSal : todas, salDiferente: !mesmoSal.length && todas.length > 0 };
 }
 
