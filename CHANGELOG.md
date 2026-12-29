@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Duas fichas novas, por validar, a partir de documentos enviados pelo RG (29-12-2026): **acetonido de fluocinolona + neomicina + polimixina B** auricular (RCM do Oto-Synalar N) e **cistina + piridoxina** (folheto do Onglinex; D45). Secções guardadas em `docs/revisoes/infomed/2026-12-29-secoes-documentos-rg.json.gz`.
+
 - Conferência das posologias mais exigente (26-12-2026; D38): recusa «sem recomendações» na insuficiência renal ou hepática quando a secção 4.3 a contraindica, «Não recomendado/Contraindicado» sem escolher o termo e remissões para a FT. Encontradas na revisão das primeiras 80 fichas; 30 voltam à fila. Zanamivir: texto pediátrico corrigido (não validado).
 
 - Reconciliação (pedido do RG, 26-12-2026; D40): dados do #140 passados para a versão atual — marcas e apresentações do Infomed (21-12-2026, não validadas) em 518 fichas não validadas e 28 RCM portugueses; fontes novas para saquinavir, peginterferão alfa-2b, ácido alendrónico + colecalciferol e aliscireno + hidroclorotiazida. A reconciliação semanal passa a manter um só PR. Nenhuma ficha validada alterada; nenhum texto clínico alterado.

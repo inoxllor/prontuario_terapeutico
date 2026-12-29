@@ -466,5 +466,28 @@
   "fonte": "RCM francês de Polydexa gotas auriculares (BDPM/ANSM, CIS 66129490), de 26-02-2024, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir do RCM francês; não revisto por humano.",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
   "rcm": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66129490/extrait"
-}
+},
+ {
+  "id": "acetonido-de-fluocinolona-neomicina-polimixina-b",
+  "dci": "Acetonido de fluocinolona + neomicina + polimixina b",
+  "grupo": 14,
+  "cod": "14.2",
+  "marcas": "Oto-Synalar N [Infomed, 21-12-2026; não validado]",
+  "apres": "Gotas auriculares, solução: acetonido de fluocinolona 1,25 mg + neomicina 17,5 mg + polimixina B 50 000 U.I. por 5 ml; frascos de 5 ml e 10 ml (RCM de 01-12-2020; não validado)",
+  "ind": "Otite externa e outras situações inflamatórias que respondem aos corticosteroides, quando se suspeita ou está presente infeção bacteriana.",
+  "ea": "Frequência não indicada na fonte. Corticosteroide tópico: ardor, prurido, irritação, secura, foliculite, hipertricose, erupções acneiformes, hipopigmentação, dermatite alérgica de contacto, infeção secundária e atrofia da pele. Neomicina tópica: ototoxicidade e nefrotoxicidade. Ingestão acidental: taquicardia e subida ocasional da tensão arterial.",
+  "ci": "Perfuração do tímpano. Infeções do ouvido víricas ou fúngicas não tratadas. Herpes simplex, vacina e varicela. Hipersensibilidade a qualquer dos componentes.",
+  "prec": "Avaliar o estado do tímpano antes de prescrever: com perfuração há absorção sistémica. Se não houver melhoria em 48 h, reavaliar, pois será necessária terapêutica sistémica. O uso prolongado pode causar atrofia da pele e crescimento de fungos e microrganismos não suscetíveis; o corticosteroide pode mascarar sinais de infeção. Alergia cruzada que pode impedir o uso futuro de canamicina e estreptomicina. Precaução ao passar doentes de corticoterapia sistémica para este medicamento se houver suspeita de função suprarrenal alterada. Não se destina a uso oftálmico. Não associar a outros antibióticos salvo indicação médica.",
+  "intx": "O RCM diz que não se conhecem interações.",
+  "int": [],
+  "pos": "Otite externa e outras situações inflamatórias com infeção bacteriana suspeita ou presente: dose inicial habitual de 3 ou 4 gotas em cada ouvido, 2 a 4 vezes ao dia, via auricular.\nDuração: geralmente não ultrapassa 10 dias; depois desse prazo, reavaliar.\nEvitar doses mais elevadas: não há prova de maior eficácia.",
+  "ir": "Sem recomendações específicas no RCM.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "Crianças: limitar a um curto período e à quantidade mínima eficaz. O RCM não indica dose pediátrica nem idade mínima.",
+  "gr": "Não recomendado nos primeiros três meses de gravidez. No segundo e terceiro trimestres, pesar os benefícios contra o risco potencial para o feto.",
+  "al": "Sem recomendações específicas no RCM.",
+  "tags": "rascunho-infomed",
+  "vias": "auricular",
+  "fonte": "RCM português de Oto-Synalar N solução (DAVI II - Farmacêutica, S.A.; registos n.º 9220202 e 5396924), revisão do texto de 01-12-2020; documento enviado pelo RG em 29-12-2026. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.9 e 5. Não validado."
+ }
 ]

@@ -2365,5 +2365,35 @@
   "vias": "tópica",
   "fonte": "RCM checo de Triamcinolon S Léčiva pomada (SÚKL, código SÚKL 0004160, SPC109372.pdf), de 31-05-2017, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
   "notas": "Medicamento não comercializado em Portugal; comercializado na Chéquia (SÚKL, 24-12-2026). A ficha segue o RCM checo. O nome está truncado na lista do PT; o segundo componente é o ácido salicílico."
-}
+},
+ {
+  "id": "cistina-piridoxina",
+  "dci": "Cistina + piridoxina",
+  "grupo": 13,
+  "cod": "13.8.6",
+  "marcas": "Onglinex [Infomed, 21-12-2026; não validado]",
+  "apres": "Cápsulas de 300 mg de cistina + 50 mg de cloridrato de piridoxina; embalagens de 60, 100 ou 180 cápsulas (folheto de 04/2018; não validado)",
+  "ind": "Afeções das unhas e do cabelo: alopecias, em particular seborreicas; distrofia das unhas.",
+  "ea": "O folheto refere que não foram observados efeitos adversos. Piridoxina em doses elevadas (2 g ou mais) durante mais de 2 meses: neuropatia sensorial periférica, em geral reversível após suspender; mais raramente também com uso prolongado de doses da ordem dos 500 mg por dia.",
+  "ci": "Alergia à vitamina B6 ou a qualquer outro componente das cápsulas.",
+  "prec": "Precaução na cistinúria. Doentes tratados com levodopa: pode reduzir o efeito da levodopa. Não recomendado em idosos (sem estudos de eficácia e segurança). Vigiar sintomas de neuropatia periférica no uso prolongado.",
+  "intx": "Levodopa: a piridoxina pode anular o efeito terapêutico; uso simultâneo não aconselhado. Contracetivos orais, hidralazina, isoniazida e penicilamina: aumentam as necessidades de piridoxina.",
+  "int": [
+   [
+    "levodopa",
+    "a piridoxina pode anular o efeito da levodopa (uso simultâneo não aconselhado)",
+    3
+   ]
+  ],
+  "pos": "Alopecias, em particular seborreicas, e distrofia das unhas (adultos), tratamento inicial: 6 cápsulas por dia, via oral, durante 1 a 2 meses.\nAlopecias, em particular seborreicas, e distrofia das unhas (adultos), manutenção: 6 cápsulas por dia, via oral, durante 15 dias de cada mês.\nIdosos: não recomendado (sem estudos de eficácia e segurança).",
+  "ir": "Sem recomendações específicas no folheto.",
+  "ih": "Sem recomendações específicas no folheto.",
+  "ped": "Não recomendado em crianças (sem estudos de eficácia e segurança).",
+  "gr": "Não tomar durante a gravidez, salvo indicação expressa do médico (sem estudos controlados).",
+  "al": "Não tomar durante o aleitamento, salvo indicação expressa do médico (sem estudos controlados).",
+  "tags": "rascunho-infomed",
+  "vias": "PO",
+  "notas": "Ficha feita a partir do folheto informativo, porque o Infomed não disponibiliza o RCM. O folheto tem menos pormenor do que um RCM.",
+  "fonte": "Folheto informativo (não é o RCM) de Onglinex cápsulas (Medinfar Consumer Health), revisão de 04/2018; documento enviado pelo RG em 29-12-2026. Texto resumido com IA (Claude, 29-12-2026) a partir do folheto. Não validado."
+ }
 ]
