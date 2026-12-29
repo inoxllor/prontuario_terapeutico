@@ -51,14 +51,14 @@ export function PosologiaResumo({
       aria-label="Resumo profissional da posologia"
       data-testid="posologia-resumo-profissional"
     >
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+      <div className="mb-2 md:mb-4 max-md:-mt-12 max-md:relative flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h4 className="text-lg font-semibold">Consulta rápida</h4>
-          <p className="text-sm text-mut">Informação apresentada a partir da ficha do medicamento.</p>
+          <h4 className="text-lg font-semibold max-md:sr-only">Consulta rápida</h4>
+          <p className="text-sm text-mut max-md:hidden">Informação apresentada a partir da ficha do medicamento.</p>
         </div>
         <a
           href="#posologia-completa"
-          className="inline-flex min-h-10 items-center rounded-lg border border-line bg-bg px-3 text-sm font-medium text-acc underline-offset-2 hover:underline"
+          className="inline-flex min-h-10 items-center rounded-lg border border-line bg-bg px-3 text-sm font-medium text-acc underline-offset-2 hover:underline max-md:border-0 max-md:bg-transparent max-md:shadow-none max-md:px-0 max-md:py-0 max-md:underline"
         >
           Consultar tabelas completas ↓
         </a>

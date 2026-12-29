@@ -32,6 +32,18 @@ async function abrirCaixa(locator) {
   const aberta = await locator.evaluate((el) => el.open);
   if (!aberta) await locator.locator("summary").click();
 }
+/** No telemóvel, as ações menos usadas da ficha estão em «Mais ações». */
+async function maisAcoes(page) {
+  await expect(page.getByTestId("favorito")).toBeVisible();
+  const b = page.getByRole("button", { name: "Mais ações" });
+  if (await b.isVisible()) await b.click();
+}
+/** A lista mostra 100 fichas de cada vez: abre todas as partes. */
+async function mostrarTudo(page) {
+  const mais = page.getByTestId("mostrar-mais");
+  await expect(page.locator("a[data-id]").first()).toBeVisible();
+  while (await mais.count()) await mais.click();
+}
 const abrirPosologia = async (page, id) => {
   await page.goto(`./#/ficha/${id}`);
   await abrirCaixa(page.getByTestId("posologia-completa"));
@@ -40,6 +52,7 @@ const abrirPosologia = async (page, id) => {
 test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async ({ page }) => {
   const erros = await abrir(page, { rota: "#/grupo" });
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "rede");
+  await mostrarTudo(page);
   await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
   expect(erros).toEqual([]);
 });
@@ -335,6 +348,7 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Fármaco de teste v2");
   await expect(page.getByTestId("estado-validacao")).toContainText("introduzida pelo utilizador");
+  await maisAcoes(page);
   await page.getByRole("link", { name: "Editar" }).click();
   await page.fill('textarea[name="ind"]', "Indicação de teste.");
   await page.getByRole("button", { name: "Guardar fármaco" }).click();
@@ -347,6 +361,7 @@ test("v2: acrescentar, editar e remover uma ficha; aparece também na v1", async
   await page.fill("#q", "Fármaco de teste v2");
   await expect(page.locator('button.card[data-id="farmaco-de-teste-v2"]')).toBeVisible();
   await page.goto("./#/ficha/farmaco-de-teste-v2");
+  await maisAcoes(page);
   await page.getByRole("button", { name: "Remover" }).click();
   await expect(page.locator('main a[data-id="farmaco-de-teste-v2"]')).toHaveCount(0);
 });
@@ -430,6 +445,7 @@ test("v2: calculadoras (Fase 4) com resultados das tabelas publicadas", async ({
 
 test("v2: comparador de medicamentos (4.3)", async ({ page }) => {
   const erros = await abrir(page, { rota: "#/ficha/ibuprofeno" });
+  await maisAcoes(page);
   await page.getByRole("link", { name: "Comparar", exact: true }).last().click();
   await expect(page).toHaveURL(/#\/comparar\?ids=ibuprofeno$/);
   for (const n of ["Naproxeno", "Paracetamol"]) {
@@ -459,6 +475,7 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
   await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas têm revisão interna`));
   await expect(page.locator('a[data-id] [data-estado="revisao-interna"]').first()).toBeVisible();
   await expect(page.locator('a[data-id] [data-estado="nao-validada"]').first()).toBeVisible();
+  await mostrarTudo(page);
   await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_FICHAS);
   if (isMobile) {
     const barra = page.getByTestId("nav-inferior");
@@ -552,6 +569,7 @@ test("v2: página inicial limpa (opção B): pesquisa ao centro, aviso, recentes
   await page.fill("#pesquisa", "");
   await page.getByRole("link", { name: /Navegar pelos \d+ grupos farmacoterapêuticos/ }).click();
   await expect(page).toHaveURL(/#\/grupo$/);
+  await mostrarTudo(page);
   await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
   expect(erros).toEqual([]);
 });
@@ -611,4 +629,89 @@ test("v2: verificador não diz «sem interações» quando falta a lista de uma 
   await expect(r).toContainText("Não foi possível verificar: Moclobemida + Tramadol");
   await expect(r).not.toContainText("Sem interações registadas");
   await expect(r.getByRole("region", { name: "Texto da ficha de Moclobemida" })).toContainText("Tramadol: contraindicada");
+});
+
+// Melhorias da simulação de consulta (D53) e sinónimos (D54).
+test("v2: verificador aceita marcas, pergunta quando há várias fichas e avisa quando não encontra", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/interacoes" });
+  await page.fill("#int-in", "Eliquis");
+  await page.press("#int-in", "Enter");
+  await expect(page.getByRole("list", { name: "Fármacos selecionados" })).toContainText("Apixabano");
+  await page.fill("#int-in", "xptozol");
+  await page.press("#int-in", "Enter");
+  await expect(page.getByTestId("int-in-aviso")).toContainText("não foi encontrado: nada foi juntado");
+  await expect(page.locator("#int-in")).toHaveValue("xptozol");
+  await page.fill("#int-in", "fluticasona");
+  await page.press("#int-in", "Enter");
+  await expect(page.getByTestId("int-in-aviso")).toContainText("Escolha uma");
+  await page.getByRole("list", { name: "Fichas correspondentes" }).getByRole("button").first().click();
+  await expect(page.getByRole("list", { name: "Fármacos selecionados" }).getByRole("listitem")).toHaveCount(2);
+  expect(erros).toEqual([]);
+});
+
+test("v2: siglas na pesquisa e Enter abre a sugestão única", async ({ page }) => {
+  const erros = await abrir(page);
+  await page.fill("#pesquisa", "IBP");
+  await expect(page.getByRole("listbox", { name: "Sugestões" })).toContainText("inibidores da bomba de protões");
+  await page.fill("#pesquisa", "Eliquis");
+  await expect(page.getByRole("listbox", { name: "Sugestões" }).getByRole("option")).toHaveCount(1);
+  await page.press("#pesquisa", "Enter");
+  await expect(page).toHaveURL(/#\/ficha\/apixabano$/);
+  expect(erros).toEqual([]);
+});
+
+test("v2: ao voltar da ficha, a lista fica nas mesmas partes e na mesma posição", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/grupo" });
+  await page.getByTestId("mostrar-mais").click();
+  const alvo = page.locator("main a[data-id]").nth(150);
+  await alvo.scrollIntoViewIfNeeded();
+  const antes = await page.evaluate(() => scrollY);
+  expect(antes).toBeGreaterThan(1000);
+  await alvo.click();
+  await expect(page.getByTestId("posologia-completa")).toBeVisible();
+  await page.goBack();
+  await expect(alvo).toBeInViewport();
+  expect(erros).toEqual([]);
+});
+
+test("v2: pesquisa disponível antes das fichas completas, sem abrir fichas incompletas", async ({ page }) => {
+  let soltar;
+  const espera = new Promise((r) => { soltar = r; });
+  await page.route("**/data/pacotes.json", async (r) => { await espera; await r.continue(); });
+  await page.goto("./");
+  await page.fill("#pesquisa", "apixabano");
+  await page.getByRole("listbox", { name: "Sugestões" }).getByRole("option").first().click();
+  await expect(page.getByText("A carregar as fichas…")).toBeVisible();
+  await expect(page.locator('section[data-secao="ind"]')).toHaveCount(0);
+  soltar();
+  await expect(page.locator('section[data-secao="ind"]')).toBeVisible();
+  await expect(page.getByText("A carregar as fichas…")).toHaveCount(0);
+});
+
+test("v2: dose por peso com máximo, volume e aviso quando falta o máximo", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/calculadoras/dose-peso" });
+  const calc = page.getByTestId("calc-dose-peso");
+  for (const [n, v] of [["dp-peso", "20"], ["dp-dose", "15"], ["dp-tomas", "4"], ["dp-conc", "40"]]) await calc.locator(`input[name="${n}"]`).fill(v);
+  await calc.locator('select[name="dp-base"]').selectOption("toma");
+  await expect(calc.getByTestId("valor")).toHaveText("300");
+  await expect(calc.getByTestId("volume")).toHaveText("7,5");
+  await expect(calc.getByTestId("dp-sem-maximo")).toBeVisible();
+  await calc.locator('input[name="dp-max-toma"]').fill("250");
+  await expect(calc.getByTestId("valor")).toHaveText("250");
+  await expect(calc.getByTestId("dp-limite")).toBeVisible();
+  await expect(calc.getByTestId("dp-sem-maximo")).toHaveCount(0);
+  expect(erros).toEqual([]);
+});
+
+test("v2: aviso clínico encurta depois de lido e volta a abrir", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/ficha/apixabano" });
+  const aviso = page.getByTestId("aviso-clinico");
+  await aviso.getByRole("button", { name: "Li o aviso" }).click();
+  await expect(aviso).toContainText("não substitui o RCM");
+  await expect(page.getByTestId("aviso-rcm")).toBeHidden();
+  await page.reload();
+  await expect(page.getByTestId("aviso-rcm")).toBeHidden();
+  await aviso.getByRole("button", { name: "Ver aviso completo" }).click();
+  await expect(page.getByTestId("aviso-rcm")).toBeVisible();
+  expect(erros).toEqual([]);
 });

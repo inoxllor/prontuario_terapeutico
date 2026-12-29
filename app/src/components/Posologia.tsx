@@ -2,7 +2,7 @@ import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
 import { escaloes, escaloesAplicaveis } from "../domain/renal";
-import { dividirRotulo, linhasPosologia, marcarDoses, partirFrases, separarNota, type LinhaPosologia } from "../domain/posologia";
+import { dividirRotulo, extrairNotas, linhasPosologia, marcarDoses, MARCA_NOTA, numeroNota, textoNota, partirFrases, separarNota, type LinhaPosologia } from "../domain/posologia";
 import { CalculadoraRenal, DoenteEmUso, f0, type FuncaoRenal } from "./CalculadoraRenal";
 
 /**
@@ -12,12 +12,32 @@ import { CalculadoraRenal, DoenteEmUso, f0, type FuncaoRenal } from "./Calculado
 
 /** Texto da ficha com doses, intervalos e durações a negrito (opção A, 20-12-2026). O texto não muda. */
 export function Doses({ t }: { t: string }) {
+  // Os sinais das notas de rodapé separam-se primeiro, para não interferirem com a marcação das doses.
+  const partes = t.split(new RegExp(`(${MARCA_NOTA.source})`));
+  if (partes.length > 1) return <>{partes.map((p, i) => (p && MARCA_NOTA.test(p) ? <SinalNota key={i} n={numeroNota(p)} /> : <Doses key={i} t={p} />))}</>;
   return <>{marcarDoses(t).map((s, i) => (s.dose ? <b key={i} className={`font-semibold text-ink ${s.t.length <= 16 ? "whitespace-nowrap" : ""}`}>{s.t}</b> : s.t))}</>;
+}
+
+/** Sinal na linha da dose: há uma nota por baixo da tabela. */
+function SinalNota({ n }: { n: number }) {
+  return <sup className="whitespace-nowrap font-semibold text-acc" data-testid="sinal-nota"><span className="sr-only"> ver nota </span><span aria-hidden="true">⚠</span>{n}</sup>;
+}
+function Rodape({ notas }: { notas: string[] }) {
+  return notas.length === 0 ? null : (
+    <ul className="mt-2 px-2 text-[13px] text-ink space-y-0.5" aria-label="Notas da posologia" data-testid="notas-rodape">
+      {notas.map((n, i) => <li key={i}><b className="text-acc"><span aria-hidden="true">⚠</span>{i + 1}</b> {textoNota(n)}</li>)}
+    </ul>
+  );
+}
+/** Linhas da posologia com as notas entre parênteses passadas a sinais, e o texto dessas notas. */
+function comNotas(v?: string): { linhas: LinhaPosologia[]; notas: string[] } {
+  const { textos, notas } = extrairNotas(linhasPosologia(v).map(junta));
+  return { linhas: linhasPosologia(textos.join("\n")).map((l) => dividirCartao(l)!), notas };
 }
 
 /** Rótulo com quebra de linha permitida depois de «/» («amigdalite/faringite»), para não partir palavras ao meio no telemóvel. */
 function Rotulo({ t }: { t: string }) {
-  return <>{t.split("/").map((p, i) => <Fragment key={i}>{i > 0 && <>/<wbr /></>}{p}</Fragment>)}</>;
+  return <>{t.split("/").map((p, i) => <Fragment key={i}>{i > 0 && <>/<wbr /></>}<Doses t={p} /></Fragment>)}</>;
 }
 
 /** Nota editorial «[… a confirmar]» em destaque, para não se confundir com a dose. */
@@ -73,7 +93,7 @@ function Linha({ l }: { l: LinhaPosologia }) {
 
 function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalho?: [string, string] }) {
   // Mesma divisão rótulo/dose da consulta rápida, para as duas vistas não apresentarem a mesma linha de forma diferente.
-  const linhas = linhasPosologia(v).map((l) => dividirCartao(l)!);
+  const { linhas, notas } = comNotas(v);
   return (
     <section className="mb-5" aria-label={titulo}>
       <h4 className="font-semibold mb-1">{titulo}</h4>
@@ -83,11 +103,17 @@ function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalh
             <tbody>{linhas.map((l, i) => <Linha key={i} l={l} />)}</tbody>
           </table>
         : vazio}
+      <Rodape notas={notas} />
     </section>
   );
 }
 
 const ID_CALC = "calculadora-renal";
+function irCalc() {
+  const el = document.getElementById(ID_CALC);
+  el?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  el?.querySelector<HTMLInputElement>("input")?.focus({ preventScroll: true });
+}
 
 function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   const { r } = estado;
@@ -95,7 +121,6 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
   const hits = r ? escaloesAplicaveis(lista, r) : [];
   const doDoente = new Set(hits.map((h) => h.escalao));
   const comIntervalo = lista.filter((e) => e.min !== null).sort((a, b) => a.min! - b.min!);
-  const irCalc = () => document.getElementById(ID_CALC)?.scrollIntoView({ behavior: "smooth", block: "start" });
   const ligacao = "text-acc underline min-h-11 inline-flex items-center";
 
   return (
@@ -104,7 +129,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
       {!ir?.trim() ? vazio : (
         <>
           {comIntervalo.length > 0 && (
-            <p className="pt-card-muted px-3 py-2 text-sm flex flex-wrap items-center gap-x-2">
+            <p data-so-ecra={r ? undefined : ""} className="pt-card-muted px-3 py-2 text-sm flex flex-wrap items-center gap-x-2">
               {r
                 ? <span>Doente: <b>ClCr {f0(r.cg)} mL/min</b> · <b>TFGe {f0(r.tfge)}</b> <span className="text-mut">(da calculadora)</span></span>
                 : <span className="text-mut">Preencha a calculadora para destacar o escalão do doente.</span>}
@@ -112,7 +137,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
             </p>
           )}
           {comIntervalo.length > 1 && (
-            <div className="flex mt-2 rounded-md overflow-hidden text-xs" aria-hidden="true">
+            <div data-so-ecra="" className="flex mt-2 rounded-md overflow-hidden text-xs" aria-hidden="true">
               {comIntervalo.map((e, i) => (
                 <div key={i} className={`flex-1 text-center py-1 border-r border-bg last:border-r-0 ${doDoente.has(e) ? "bg-acc text-onacc font-bold" : "bg-soft text-mut"}`}>
                   {dividirRotulo(e.texto).rotulo ?? e.texto}
@@ -207,7 +232,7 @@ function Recolhivel({ texto, children }: { texto: string; children?: ReactNode }
  */
 export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: FuncaoRenal }) {
   const [todas, setTodas] = useState(false);
-  const adultos = linhasPosologia(d.pos).map((l) => dividirCartao(l)!);
+  const { linhas: adultos, notas } = comNotas(d.pos);
   const visiveis = todas ? adultos : adultos.slice(0, VISIVEIS);
   const ped = linhasPosologia(d.ped);
   const ih = linhasPosologia(d.ih);
@@ -225,7 +250,8 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
         <p className="text-sm text-mut mb-3 flex flex-wrap items-center gap-1.5">
           <span>Via:</span>{vias.vias.length ? vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>) : <span className="italic">{NAO_DISPONIVEL}</span>}
           {vias.deduzidas && <span>(vias não validadas)</span>}
-          <span className="basis-full">Texto da ficha, sem alterações; confirmar sempre no RCM em vigor.</span>
+          {ir && <button type="button" onClick={irCalc} className="ml-auto text-acc underline font-medium min-h-8 print:hidden" data-testid="clcr-topo">{estado.r ? `ClCr ${f0(estado.r.cg)} mL/min · alterar` : "Calcular ClCr"}</button>}
+          <span className="basis-full max-md:hidden">Texto da ficha, sem alterações; confirmar sempre no RCM em vigor.</span>
         </p>
         <h4 className="sr-only">Adultos</h4>
         {adultos.length
@@ -247,6 +273,7 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
             {todas ? "Mostrar menos" : `Mostrar todas (+${adultos.length - VISIVEIS} indicações)`}
           </button>
         )}
+        <Rodape notas={notas} />
       </div>
       {/* Proposta B (17-12-2026): no PC largo, renal, hepática, gravidez e pediatria ficam ao lado da tabela de adultos. */}
       <div className="xl:mt-0">
@@ -255,7 +282,7 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
           nota={ir && (hits.length ? <DoenteEmUso estado={estado} />
             : estado.r && temEscaloes
               ? <><DoenteEmUso estado={estado} /> <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span></>
-              : lista.length > 1 ? "Preencha a calculadora (tabelas completas) para destacar o escalão do doente." : null)}>
+              : lista.length > 1 ? <button type="button" onClick={irCalc} className="text-acc underline min-h-8 text-left">Preencha a calculadora para destacar o escalão do doente.</button> : null)}>
           {/* Todas as regras do escalão do doente, por indicação, e a seguir o texto completo da ficha: nada fica por mostrar. */}
           {hits.length > 0 && (
             <div className="mb-2 pb-2 border-b border-line" data-testid="regras-doente">
@@ -269,9 +296,11 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
         <Mini titulo="Gravidez">{gr ? <Recolhivel texto={gr} /> : valor()}</Mini>
       </div>
       <div className="mt-3">
-        <Mini titulo="Pediatria" nota={mais(ped.length - 1, "linha", "linhas")}>{ped[0] ? <Recolhivel texto={junta(ped[0])}><Frases t={junta(ped[0])} /></Recolhivel> : valor()}</Mini>
+        <Mini titulo="Pediatria" nota={<>{mais(ped.length - 1, "linha", "linhas")}{ped[0] && /\/kg/.test(d.ped ?? "") && <> <a href="#/calculadoras/dose-peso" className="text-acc underline inline-block py-1 print:hidden">Calcular dose por peso</a></>}</>}>{ped[0] ? <Recolhivel texto={junta(ped[0])}><Frases t={junta(ped[0])} /></Recolhivel> : valor()}</Mini>
       </div>
       </div>
+      {/* A calculadora fica logo a seguir às doses, e não no fim das tabelas completas (D53). */}
+      <div className="xl:col-span-2 print:hidden"><CalculadoraRenal ir={d.ir} estado={estado} id={ID_CALC} /></div>
     </div>
   );
 }
@@ -284,7 +313,6 @@ export function Posologia({ ficha: d, estado }: { ficha: FichaV1; estado: Funcao
       <Renal ir={d.ir} estado={estado} />
       <Tabela titulo="Insuficiência hepática" v={d.ih} />
       <Tabela titulo="Crianças" v={d.ped} />
-      <CalculadoraRenal ir={d.ir} estado={estado} id={ID_CALC} />
     </>
   );
 }

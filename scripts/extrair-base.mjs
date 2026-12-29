@@ -41,6 +41,9 @@ for (const p of pacotes) {
     });
   writeFileSync(join(saida, p.nome), JSON.stringify(v2));
 }
+// Índice de pesquisa: o que a lista e a pesquisa usam, para a primeira visita não esperar por todas as fichas (D53).
+const CAMPOS_INDICE = ["id", "dci", "grupo", "cod", "sub", "marcas", "vias", "ind", "tags", "validada", "revisor"];
+writeFileSync(join(saida, "indice.json"), JSON.stringify([...publicadas.values()].map((f) => Object.fromEntries(CAMPOS_INDICE.filter((k) => f[k]).map((k) => [k, f[k]])))));
 // Códigos ATC (tarefa 2.3): ficheiro à parte, não altera as fichas.
 copyFileSync(join(raiz, "atc.json"), join(saida, "atc.json"));
 // Ícones da aplicação (os mesmos da v1), servidos pela v2 em icons/.

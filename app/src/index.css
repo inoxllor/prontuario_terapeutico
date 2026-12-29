@@ -83,6 +83,27 @@ textarea { line-height: 1.55; }
 @media print {
   header nav, [data-testid="nav-inferior"], a[href="#conteudo"] { display: none !important; }
   [data-testid="aviso-clinico"] { background: none !important; }
+  /* Ficha impressa compacta (D53): sai o que é repetido (consulta rápida, igual às tabelas completas) ou só serve no
+     ecrã. Nenhum texto clínico fica de fora. */
+  @page { size: A4; margin: 8mm; }
+  html, body { font-size: 8pt !important; line-height: 1.2 !important; }
+  header, footer, main > aside, article nav, [data-estado], [data-testid="posologia-resumo-profissional"], #posologia-completa > summary, [data-testid="historico-alteracoes"] { display: none !important; }
+  main { display: block !important; max-width: none !important; padding: 0 !important; }
+  article * { font-size: inherit !important; line-height: 1.25 !important; }
+  article h2 { font-size: 15pt !important; margin: 0 !important; }
+  article h3 { font-size: 10pt !important; margin: 0 !important; }
+  article > * { margin-top: 1mm !important; }
+  article section, article .pt-card, article .pt-card-muted { box-shadow: none !important; padding: 1mm 0 !important; margin-bottom: 0 !important; border-radius: 0 !important; }
+  article th, article td { padding: .4mm 1mm !important; }
+  article ul:not([aria-label="Indicações"]) { margin: 0 !important; }
+  article ul[aria-label="Indicações"] { gap: .5mm !important; }
+  article ul[aria-label="Indicações"] li { padding: 0 1mm !important; }
+  article [class*="mb-"] { margin-bottom: .8mm !important; }
+  article [class*="min-h-"] { min-height: 0 !important; }
+  article tr, article li { break-inside: avoid; }
+  article [data-so-ecra] { display: none !important; }
+  [data-testid="folha-referencia"] { columns: 2; column-gap: 6mm; margin-top: 1mm !important; }
+  [data-testid="folha-referencia"] > section { display: block !important; }
 }
 
 
@@ -308,4 +329,14 @@ body { min-width: 320px; }
   #conteudo article[aria-labelledby] > section[data-testid="posologia"] {
     margin-inline: -.15rem;
   }
+}
+
+/* Telemóvel (D53): menos espaço antes da dose. O código ATC continua em «Fonte e histórico». */
+@media screen and (max-width: 767px) {
+  #conteudo { padding-top: .75rem; }
+  #conteudo article[aria-labelledby] > * { margin-block: .5rem 0; }
+  #conteudo article[aria-labelledby] p { margin-top: 0; }
+  #conteudo article[aria-labelledby] > p, #conteudo article[aria-labelledby] > div > p { margin-bottom: 0; }
+  #conteudo article[aria-labelledby] > p { margin-top: .5rem; }
+  #conteudo article[aria-labelledby] > .pt-toolbar { padding: 0; border: 0; background: none; }
 }

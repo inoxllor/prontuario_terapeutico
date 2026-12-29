@@ -1,11 +1,12 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import type { FichaApp } from "../types/medicamento";
 import type { Sugestao } from "../services/pesquisa";
+import { marcasLimpas } from "../domain/nomes";
 
-interface Props { valor: string; mudar: (v: string) => void; sugerir: (q: string) => Sugestao<FichaApp>[]; abrir: (id: string) => void; grande?: boolean }
+interface Props { valor: string; mudar: (v: string) => void; sugerir: (q: string) => Sugestao<FichaApp>[]; abrir: (id: string) => void; nomes: Map<string, string>; grande?: boolean }
 
 /** Campo de pesquisa com sugestões automáticas (combobox acessível: setas, Enter, Escape). */
-export function BarraPesquisa({ valor, mudar, sugerir, abrir, grande = false }: Props) {
+export function BarraPesquisa({ valor, mudar, sugerir, abrir, nomes, grande = false }: Props) {
   const id = useId();
   const campo = useRef<HTMLInputElement>(null);
   // Página inicial: no computador o cursor já fica no campo; no telemóvel não, para não abrir o teclado sem pedido.
@@ -18,6 +19,8 @@ export function BarraPesquisa({ valor, mudar, sugerir, abrir, grande = false }: 
     if (e.key === "ArrowDown" && sugestoes.length) { e.preventDefault(); setAberto(true); setAtivo((a) => (a + 1) % sugestoes.length); }
     else if (e.key === "ArrowUp" && sugestoes.length) { e.preventDefault(); setAtivo((a) => (a - 1 + sugestoes.length) % sugestoes.length); }
     else if (e.key === "Enter" && ativo >= 0 && sugestoes[ativo]) { e.preventDefault(); escolher(sugestoes[ativo].ficha); }
+    // Uma única sugestão: Enter abre-a, sem ser preciso escolher com a seta.
+    else if (e.key === "Enter" && sugestoes.length === 1) { e.preventDefault(); escolher(sugestoes[0]!.ficha); }
     // Enter sem sugestão escolhida: fecha a lista e o teclado do telemóvel para mostrar os resultados filtrados.
     else if (e.key === "Enter") { setAberto(false); setAtivo(-1); if (matchMedia("(pointer: coarse)").matches) e.currentTarget.blur(); }
     // Escape com sugestões abertas só as fecha; o campo type="search" apagaria o texto (e os resultados) por omissão.
@@ -36,10 +39,10 @@ export function BarraPesquisa({ valor, mudar, sugerir, abrir, grande = false }: 
         className={grande ? "w-full rounded-full border border-line bg-bg text-ink pl-13 pr-5 h-14 text-[17px] shadow-[0_6px_24px_rgba(17,24,39,.08)]" : "w-full rounded-lg bg-white text-[#141b2b] px-4 py-2.5 text-base"} />
       {sugestoes.length > 0 && (
         <ul id={`${id}-lista`} role="listbox" aria-label="Sugestões" className="absolute z-20 left-0 right-0 mt-1 rounded-xl border border-line bg-bg text-ink shadow-lg overflow-hidden">
-          {sugestoes.map(({ ficha: f, trecho }, i) => (
+          {sugestoes.map(({ ficha: f, trecho, motivo }, i) => (
             <li key={f.id} id={`${id}-op-${i}`} role="option" aria-selected={i === ativo} onMouseDown={(e) => { e.preventDefault(); escolher(f); }}
               className={`px-4 py-2 cursor-pointer ${i === ativo ? "bg-soft" : ""}`}>
-              <b>{f.dci}</b>{trecho ? <span className="text-sm text-mut line-clamp-2">Indicação: {trecho}</span> : f.marcas && <span className="text-sm text-mut"> · {f.marcas}</span>}
+              <b>{nomes.get(f.id) ?? f.dci}</b>{motivo ? <span className="block text-sm text-mut">{motivo}</span> : trecho ? <span className="text-sm text-mut line-clamp-2">Indicação: {trecho}</span> : marcasLimpas(f.marcas) && <span className="text-sm text-mut"> · {marcasLimpas(f.marcas)}</span>}
             </li>
           ))}
         </ul>

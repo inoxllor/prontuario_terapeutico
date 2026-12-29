@@ -3,6 +3,7 @@ import {
   CHA2DS2, CURB65, HASBLED, IMC, NEWS2, calcularCha2ds2, calcularCurb65, calcularHasBled, calcularImc, calcularNews2,
   type Escala,
 } from "../domain/escalas";
+import { calcularDosePeso } from "../domain/dosePeso";
 import { CalculadoraRenal, useFuncaoRenal } from "./CalculadoraRenal";
 
 /** Fase 4: calculadoras clínicas. Os valores ficam só na memória da página (não se guardam dados do doente). */
@@ -13,6 +14,7 @@ const fmt = (x: number, casas = 1) => x.toLocaleString("pt-PT", { maximumFractio
 
 const LISTA = [
   { id: "renal", nome: "Função renal (Cockcroft-Gault, CKD-EPI)" },
+  { id: "dose-peso", nome: "Dose por peso (mg/kg)" },
   { id: IMC.id, nome: IMC.nome },
   { id: CHA2DS2.id, nome: CHA2DS2.nome },
   { id: HASBLED.id, nome: HASBLED.nome },
@@ -48,6 +50,43 @@ function Resultado({ children, vazio }: { children: ReactNode; vazio?: boolean }
   return <div className="pt-card-muted mt-4 p-3 md:p-4" aria-live="polite" data-testid="resultado">{vazio ? <p className="text-mut text-sm">Preencha os campos obrigatórios.</p> : children}</div>;
 }
 const Criterios = ({ itens }: { itens: string[] }) => itens.length ? <ul className="text-sm mt-1 list-disc pl-5">{itens.map((c) => <li key={c}>{c}</li>)}</ul> : null;
+
+/** Até 3 algarismos significativos: suficiente para uma dose e sem casas decimais a fingir exatidão. */
+const dose = (x: number) => x.toLocaleString("pt-PT", { maximumSignificantDigits: 3 });
+
+function CalcDosePeso() {
+  const [d, setD] = useState({ peso: "", dosePorKg: "", unidade: "mg", base: "", tomas: "", maxToma: "", maxDia: "", conc: "" });
+  const set = (k: keyof typeof d) => (v: string) => setD((o) => ({ ...o, [k]: v }));
+  const u = d.unidade;
+  const r = d.base === "toma" || d.base === "dia"
+    ? calcularDosePeso({ peso: num(d.peso), dosePorKg: num(d.dosePorKg), base: d.base, tomasPorDia: num(d.tomas), maxToma: num(d.maxToma), maxDia: num(d.maxDia), concentracao: num(d.conc) })
+    : null;
+  return (
+    <section id="calc-dose-peso" aria-labelledby="t-dose-peso" className="pt-card p-4 md:p-5 scroll-mt-4" data-testid="calc-dose-peso">
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h3 id="t-dose-peso" className="text-lg font-semibold tracking-tight">Dose por peso (mg/kg)</h3>
+        <button type="button" onClick={() => setD({ peso: "", dosePorKg: "", unidade: "mg", base: "", tomas: "", maxToma: "", maxDia: "", conc: "" })} className="min-h-11 rounded-lg border border-line px-3 text-sm font-medium">Limpar</button>
+      </div>
+      <p className="text-sm text-mut mb-3">Escreva a dose e o máximo que leu na ficha ou no RCM. A calculadora só faz a conta: não lê a ficha nem escolhe a dose.</p>
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <Numero label="Peso (kg)" nome="dp-peso" valor={d.peso} mudar={set("peso")} />
+        <Numero label={`Dose (${u}/kg)`} nome="dp-dose" valor={d.dosePorKg} mudar={set("dosePorKg")} />
+        <label className="text-sm">Unidade<select className={campo} name="dp-unidade" value={u} onChange={(e) => set("unidade")(e.target.value)}><option>mg</option><option>µg</option><option>UI</option></select></label>
+        <label className="text-sm">Esta dose é<select className={campo} name="dp-base" value={d.base} onChange={(e) => set("base")(e.target.value)}><option value="">Escolher…</option><option value="toma">por toma</option><option value="dia">por dia (total)</option></select></label>
+        <Numero label="Tomas por dia" nome="dp-tomas" valor={d.tomas} mudar={set("tomas")} />
+        <Numero label={`Máximo por toma (${u})`} nome="dp-max-toma" valor={d.maxToma} mudar={set("maxToma")} />
+        <Numero label={`Máximo por dia (${u})`} nome="dp-max-dia" valor={d.maxDia} mudar={set("maxDia")} />
+        <Numero label={`Concentração (${u}/mL, opcional)`} nome="dp-conc" valor={d.conc} mudar={set("conc")} />
+      </div>
+      <Resultado vazio={!r}>{r && <>
+        <p><span className="text-2xl font-bold" data-testid="valor">{dose(r.toma)}</span> {u} por toma, {num(d.tomas)}×/dia · <b>{dose(r.dia)}</b> {u} por dia{r.volume !== null && <> · <b data-testid="volume">{dose(r.volume)}</b> mL por toma</>}</p>
+        {r.limitada && <p className="mt-1 font-medium" data-testid="dp-limite">Limitada ao máximo por {r.limitada} indicado.</p>}
+        {r.semMaximo && <p className="mt-1 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="dp-sem-maximo">Sem dose máxima indicada: a conta pode ultrapassar a dose do adulto. Confirmar o máximo na ficha e no RCM.</p>}
+      </>}</Resultado>
+      <p className="text-xs text-mut mt-3">Valor apresentado com 3 algarismos significativos; arredondar à apresentação disponível. Os valores não ficam guardados.</p>
+    </section>
+  );
+}
 
 function CalcImc() {
   const [peso, setPeso] = useState(""), [altura, setAltura] = useState("");
@@ -165,7 +204,8 @@ export function Calculadoras({ ativa }: { ativa: string }) {
         {LISTA.map((c) => <a key={c.id} href={`#/calculadoras/${c.id}`} className="min-h-11 flex items-center rounded-lg border border-line px-3 text-sm no-underline text-ink hover:bg-soft">{c.nome}</a>)}
       </nav>
       <div className="mt-6 grid gap-6">
-        <div id="calc-renal" className="scroll-mt-4" data-testid="calc-renal-pagina"><CalculadoraRenal estado={renal} /></div>
+        <div id="calc-renal" className="scroll-mt-4" data-testid="calc-renal-pagina"><CalculadoraRenal estado={renal} nivel="h3" /></div>
+        <CalcDosePeso />
         <CalcImc />
         <CalcCha2ds2 />
         <CalcHasBled />

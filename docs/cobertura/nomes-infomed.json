@@ -1,0 +1,24 @@
+{
+ "_nota": "Nomes do Infomed que correspondem a uma ficha com outro nome (a mesma substância com outra grafia ou nome abreviado na ficha). Usado por scripts/cobertura.mjs para não contar como em falta. Escrito pelo Claude a 29-12-2026; não é validação clínica.",
+ "nomes": {
+  "Cloreto de suxametónio": "suxametonio",
+  "Extracto seco Passiflora incarnata": "passiflora",
+  "Urapidilo": "urapidil",
+  "Eptifibatida": "eptifibatido",
+  "Óxido férrico sacarosado": "ferro-sacarose",
+  "Clorofenamina + Paracetamol": "clorofeniramina-paracetamol",
+  "Ácido fólico + Complexo hidróxido férrico-polimaltose": "acido-folico-complexo",
+  "Beladona + Fenolftaleína e outras associações": "beladona-fenolftaleina-e",
+  "Estriol + Lactobacillus acidophilus": "estriol-lactobacillus",
+  "Óleo essencial de Tomilho + Tintura de Benjoim + Tintura de Eucalipto": "oleo-essencial-de-tomilho-tintura-de-benjoim-tintura",
+  "Vacina viva contra a febre amarela": "vacina-febre-amarela",
+  "Vacina contra a zona (Herpes zoster)": "vacina-herpes-zoster",
+  "Vacina inactivada contra a encefalite provocada por picada de carraça": "vacina-encefalite-carraca",
+  "Vacina adsorvida pneumocócica poliosídica conjugada": "vacina-pneumococica",
+  "Vacina contra a difteria e o tétano": "vacina-td",
+  "Vacina contra o haemophilus tipo b": "vacina-contra-o-haemophilus",
+  "Vacina contra o papilomavírus humano (tipos 6, 11, 16 ,18, 31, 33, 45, 52, 58)": "vacina-papilomavirus",
+  "Imunoglobulina humana contra o antigénio D": "imunoglobulina-anti-d",
+  "Imunoglobulina humana contra o tétano": "imunoglobulina-antitetanica"
+ }
+}

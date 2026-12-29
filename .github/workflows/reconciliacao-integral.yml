@@ -98,7 +98,7 @@ jobs:
           node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
           python3 -u scripts/triagem_sem_cima.py --inventario /tmp/inv.json --ema-xlsx /tmp/ema.xlsx \
             --saida-md docs/cobertura/triagem.md --saida-json docs/cobertura/triagem.json
-          node scripts/cobertura.mjs --triagem docs/cobertura/triagem.json --infomed docs/infomed/sincronizacao.json --md docs/cobertura/cobertura.md --json docs/cobertura/cobertura.json | tee /tmp/cobertura.json
+          node scripts/cobertura.mjs --triagem docs/cobertura/triagem.json --infomed docs/infomed/sincronizacao.json --catalogo docs/infomed/catalogo.json.gz --md docs/cobertura/cobertura.md --json docs/cobertura/cobertura.json | tee /tmp/cobertura.json
       - name: Total, versões e validação
         run: |
           node scripts/atualizar-total-fichas.mjs
@@ -124,9 +124,10 @@ jobs:
           import json
           c = json.load(open('/tmp/cobertura.json'))
           r = json.load(open('/tmp/rascunhos.json')); a = json.load(open('/tmp/assoc.json')); e = json.load(open('/tmp/ema.json'))
-          print(f"Reconciliação integral automática. **Cobertura {c['cobertura']}** ({c['cobertas']} de {c['relevantes']} DCI relevantes têm ficha). Cobertura não é validação: nada aqui fica validado.\n")
+          m = c["mercado"]
+          print(f"Reconciliação integral automática. **Têm ficha {m['comFicha']} das {m['total']} substâncias e associações comercializadas em Portugal ({m['cobertura']})**; da lista do Despacho de 2014, {c['cobertura']} ({c['cobertas']} de {c['relevantes']}). Cobertura não é validação: nada aqui fica validado.\n")
           print(f"- Fichas novas: CIMA {len(r['novas'])}, associações por componentes {len(a['novas'])}, EMA {len(e['novas'])}.")
-          print(f"- Sem ficha: {c['semFicha']} ({c['aConfirmarInfomed']} só com o Infomed/RCM português).")
+          print(f"- Da lista de 2014, sem ficha: {c['semFicha']} ({c['aConfirmarInfomed']} só com o Infomed/RCM português).")
           import os
           ler = lambda p: json.load(open(p)) if os.path.exists(p) else None
           n, rc, si = ler('/tmp/infomed-novas.json'), ler('/tmp/infomed-rcm.json'), ler('/tmp/sinc-resumo.json')

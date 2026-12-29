@@ -19,10 +19,12 @@ export function EstadoDados({ carga, editadas = 0 }: { carga: Omit<ResultadoCarg
     classificacao.revisaoBase ? `edição base revista em ${dataPT(classificacao.revisaoBase)}` : null,
   ].filter(Boolean).join(" · ");
   return (
+    <section aria-label="Estado dos dados">
     <div role="status" data-estado={estado} className={`text-sm px-4 py-2 ${aviso ? "bg-aviso text-aviso-ink font-medium" : "text-mut"}`}>
       {aviso && <span aria-hidden="true">⚠ </span>}
       {msg}{" "}
       <span className="text-mut hidden sm:inline">{meta}</span>
     </div>
+    </section>
   );
 }

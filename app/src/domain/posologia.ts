@@ -96,3 +96,31 @@ export function separarNota(texto: string): { texto: string; nota: string | null
   const m = texto.match(/^([\s\S]*?)\s*(\[[^\[\]]+\])\s*$/);
   return m && m[1]!.trim() ? { texto: m[1]!, nota: m[2]! } : { texto, nota: null };
 }
+
+/* ---------------------------------------------------------------------------------------------
+ * Notas de rodapé (D53): «(não consta do RCM; confirmar)» no meio da dose passa a um sinal na linha e o texto da nota
+ * fica por baixo da tabela. Só muda a apresentação; `reporNotas` devolve o texto original.
+ * ------------------------------------------------------------------------------------------- */
+
+/** Caracteres de uso privado que marcam o lugar de uma nota no texto; o 1.º é a nota 1. */
+const MARCA0 = 0xe000;
+export const MARCA_NOTA = /[\ue000-\ue0ff]/;
+export const numeroNota = (c: string): number => c.charCodeAt(0) - MARCA0 + 1;
+
+const E_NOTA = /\bn[ãa]o const|\bconfirmar\b|vers[ãa]o anterior da ficha/i;
+/** Só passam para rodapé os parênteses que são apenas nota: com números (doses, idades) ficam na linha. */
+const soNota = (p: string) => E_NOTA.test(p) && (/vers[ãa]o anterior da ficha/i.test(p) || !/\d/.test(p.replace(/\bRCM\s+\d(?:\.\d)?/g, "")));
+
+export function extrairNotas(textos: string[]): { textos: string[]; notas: string[] } {
+  const notas: string[] = [];
+  const out = textos.map((t) => t.replace(/\s?\(([^()]*)\)/g, (tudo, dentro: string) => {
+    if (!soNota(dentro)) return tudo;
+    let i = notas.indexOf(tudo);
+    if (i < 0) { if (notas.length > 0xff) return tudo; i = notas.push(tudo) - 1; }
+    return String.fromCharCode(MARCA0 + i);
+  }));
+  return { textos: out, notas };
+}
+export const reporNotas = (texto: string, notas: string[]): string => texto.replace(new RegExp(MARCA_NOTA, "g"), (c) => notas[numeroNota(c) - 1] ?? "");
+/** Texto da nota sem os parênteses, para o rodapé. */
+export const textoNota = (n: string): string => n.trim().replace(/^\(|\)$/g, "");

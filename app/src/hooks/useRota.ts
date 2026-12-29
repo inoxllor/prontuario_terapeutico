@@ -38,9 +38,22 @@ export function lerRota(hash: string): Rota {
 export function useRota(): Rota {
   const [rota, setRota] = useState(() => lerRota(location.hash));
   useEffect(() => {
-    const f = () => { setRota(lerRota(location.hash)); window.scrollTo({ top: 0 }); };
+    // Ao voltar de uma ficha, a lista fica onde estava; nas outras mudanças de página começa-se pelo topo.
+    const posicoes = new Map<string, number>();
+    let atual = location.hash;
+    const guardar = () => { posicoes.set(atual, window.scrollY); };
+    const f = () => {
+      const deFicha = lerRota(atual).pagina === "ficha";
+      atual = location.hash;
+      const nova = lerRota(atual);
+      const y = deFicha && nova.pagina === "consultar" ? posicoes.get(atual) ?? 0 : 0;
+      setRota(nova);
+      window.scrollTo({ top: 0 });
+      if (y) requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo({ top: y })));
+    };
     addEventListener("hashchange", f);
-    return () => removeEventListener("hashchange", f);
+    addEventListener("scroll", guardar, { passive: true });
+    return () => { removeEventListener("hashchange", f); removeEventListener("scroll", guardar); };
   }, []);
   return rota;
 }
