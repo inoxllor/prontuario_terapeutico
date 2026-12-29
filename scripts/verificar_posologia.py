@@ -90,7 +90,7 @@ ESTRANGEIRO = re.compile(
     r"\b(tratamiento|niños|infecci[óo]n|enfermedad\w*|dosis|pacientes\s+con|comprimidos\s+recubiertos|traitement|enfants|dospěl\w+"
     # Restos de espanhol e de francês dentro de frases já traduzidas (PR de 27-12): terminações e palavras que o português não tem.
     r"|\w+(?:ión|ciones|miento|mientos)|mareos?|margen|embarazos?|\w*ñ\w*|días?|sangre|vejiga|riesgos?|dolor|mujer(?:es)?|(?:in|poco\s+)?frecuentes?|trastornos?|sequedad|diarrea|cefaleas?"
-    r"|(?<!-)(?:el|los|del)|(?-i:y)|con|\w+ées?|fréquent\w*|chez|avec|céphal\w+)\b(?!-)", re.I)
+    r"|(?<!-)(?:el|los|del)|(?-i:y)|con|\w+ées?|fréquent\w*|chez|avec|céphal\w+|jours?|prises|brûs|molestias)\b(?!-)", re.I)
 
 # dose = número (ou intervalo) seguido de unidade de quantidade de fármaco
 NUM = r"\d+(?:[.,\s\u00a0\u202f]\d{3})*(?:[.,]\d+)?"
@@ -185,9 +185,24 @@ MASSA = re.compile(r"\d\s*(?:mg|g|µg|mcg|microgramas?|UI|U|MUI|mmol|mEq|kcal|UF
 
 def multiplos(nome: str, fonte: set[str]) -> set[str]:
     """Doses obtidas de «N unidades × dosagem do nome»: 2 comprimidos de 37,5 mg = 75 mg. N tem de estar na fonte."""
-    dosagens = [float(_norm(m[1])) for m in re.finditer(rf"({NUM})(?=\s*(?:mg|g|mcg|µg|microgramas?|UI)?\s*(?:[/+]\s*{NUM}\s*)*(?:mg|g|mcg|µg|microgramas?|UI)\b)", nome)]
+    dosagens = [float(_norm(m[1])) for m in re.finditer(rf"({NUM})(?=\s*(?:mg|g|mcg|µg|microgram[ao]s?|UI)?\s*(?:[/+]\s*{NUM}\s*)*(?:mg|g|mcg|µg|microgram[ao]s?|UI)\b)", nome)]
     ns = {0.5, 1.0} | {float(n) for n in fonte if re.fullmatch(r"\d{1,2}(?:\.5)?", n)}
     return {_norm(f"{round(n * d, 4):g}") for n in ns for d in dosagens}
+
+
+CONTA = re.compile(UNIDADES.pattern + r"|\bml\b|\bcolher|\bpulveriza", re.I)
+SEM_DOSE = re.compile(r"\s*(?:Instruções|Modo de|Administração|Para substituir|Mudança)", re.I)
+
+
+def _composicao(raiz: Path = RAIZ) -> dict:
+    """Dosagem por unidade tirada da secção 2 da fonte, para as fichas cujo nome não a dá por completo."""
+    p = raiz / "docs" / "cobertura" / "composicao-por-unidade.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def _gramas(t: str) -> str:
+    """Junta o equivalente em mg às doses em gramas da composição («0,500 g» também é 500 mg)."""
+    return t + " " + " ".join(f"{float(_norm(m[1])) * 1000:g} mg" for m in re.finditer(rf"({NUM})\s*g\b", t))
 
 
 def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
@@ -200,12 +215,14 @@ def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
         if not str(campos.get(c) or "").strip() or VAZIO.search(str(campos.get(c))):
             erros.append(f"{c}: vazio ou «não indica», mas a fonte tem a secção")
     tudo = numeros(" ".join(_limpar(v) for v in secoes.values())) | por_extenso(" ".join(str(v or "") for v in secoes.values()))
-    if UNIDADES.search(" ".join(str(campos.get(c) or "") for c in DOSE)):
+    if re.search(r"\b(?:una|uma|une)\s+(?:sola\s+|única\s+)?(?:vez|fois|aplica\w+)", " ".join(str(v or "") for v in secoes.values()), re.I):
+        tudo.add("1")  # «uma vez por dia» na fonte, «1×/dia» na ficha
+    if CONTA.search(" ".join(str(campos.get(c) or "") for c in DOSE)):
         tudo |= numeros(nome) | multiplos(nome, tudo)
     if MASSA.search(nome):
         for c in ("pos", "ped"):
             for linha in str(campos.get(c) or "").split("\n"):
-                if UNIDADES.search(linha) and not MASSA.search(linha):
+                if UNIDADES.search(linha) and not MASSA.search(linha) and not SEM_DOSE.match(linha):
                     erros.append(f"{c}: dose só em unidades, sem a massa (dar a dose em mg e as unidades entre parênteses): «{linha[:120]}»")
     for c in ("ind",) + DOSE:
         fora = sorted(numeros(re.sub(r"\[[^\]]*\]\s*$|\(por precaução, dúvida na fonte:[^)]*\)|\b(secç(ão|ões)|a|na|da|à|pela)\s+4\.[1-9]\b(?!\s*(mg|g|ml|µg|UI))", "", str(campos.get(c) or ""))) - tudo)
@@ -290,14 +307,14 @@ def main() -> None:
         if not ids:
             print("Nenhum resumo automático alterado.")
             return
-    sec, res = ler_secoes(), {}
+    sec, res, comp = ler_secoes(), {}, _composicao()
     for p in sorted((RAIZ / "edicao").glob("g[0-9][0-9].json")):
         for f in json.loads(p.read_text(encoding="utf-8")):
             if ids and f["id"] not in ids:
                 continue
             if not ids and "traducao-automatica" not in (f.get("tags") or ""):
                 continue
-            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}), sec.get(f["id"], {}).get("nome") or "")
+            r = verificar(f, sec.get(f["id"], {}).get("secoes", {}), (sec.get(f["id"], {}).get("nome") or "") + " " + _gramas(comp.get(f["id"], "")))
             res[f["id"]] = r
             if r["erros"] or r["omitidas"]:
                 print(f"{f['id']}: " + " | ".join(r["erros"] + ([f"doses da 4.2 fora da ficha: {', '.join(r['omitidas'])}"] if r["omitidas"] else [])))
