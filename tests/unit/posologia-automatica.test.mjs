@@ -263,6 +263,17 @@ print(json.dumps(conserva(D["a"], D["d"])))`, { a, d });
   it("põe cada indicação na sua linha e não toca nas notas", () => {
     expect(norma("Dor: 1 g. Febre: 500 mg. [Fonte: via oral]", true)).toBe("Dor: 1 g.\nFebre: 500 mg. [Fonte: via oral]");
   });
+  it("intervalos «8/8 h» passam a «cada 8 h», sem virar vezes por dia", () => {
+    const antes = "Dor: 500 mg de 6/6 a 8/8 h; graves: 1 g 12/12 h.";
+    expect(norma(antes)).toBe("Dor: 500 mg cada 6–8 h; graves: 1 g cada 12 h.");
+    expect(conserva(antes, norma(antes))).toEqual([]);
+    expect(conserva("1 g 12/12 h", "1 g cada 8 h")).not.toEqual([]);
+  });
+  it("troca só os campos pedidos da ficha certa", () => {
+    const txt = '[{"id":"a","pos":"x"},\n{ "id": "b", "pos": "x", "validada": "2026-12-20" }]';
+    expect(py(`from normalizar_posologia import trocar
+print(json.dumps(trocar(D, json.loads(D)[1], {"pos": "y"})))`, txt)).toBe(txt.replace('"b", "pos": "x"', '"b", "pos": "y"'));
+  });
   it("recusa números, ordem ou palavras trocadas", () => {
     expect(conserva("5 mg, depois 10 mg", "10 mg, depois 5 mg").join()).toMatch(/ordem/);
     expect(conserva("Não usar", "Usar").join()).toMatch(/palavras/);

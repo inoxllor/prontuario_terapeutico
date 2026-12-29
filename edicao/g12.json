@@ -339,10 +339,10 @@
     2
    ]
   ],
-  "pos": "Dose inicial 2,4 g/dia (fósforo 1,78–2,42 mmol/L) ou 4,8 g/dia (>2,42 mmol/L), em 3 tomas às refeições; titular em 0,8 g 3×/dia (2,4 g/dia) a cada 2–4 semanas até fósforo aceitável; dose média ≈6 g/dia. Se vindo de hidrocloreto de sevelâmero ou quelantes cálcicos, substituir grama a grama. 800–1600 mg 3×/dia (2,4–12 g/dia) (não consta do RCM; confirmar).",
+  "pos": "Dose inicial 2,4 g/dia (fósforo 1,78–2,42 mmol/L) ou 4,8 g/dia (>2,42 mmol/L), em 3 tomas às refeições; titular em 0,8 g 3×/dia (2,4 g/dia) cada 2–4 semanas até fósforo aceitável; dose média ≈6 g/dia. Se vindo de hidrocloreto de sevelâmero ou quelantes cálcicos, substituir grama a grama. 800–1600 mg 3×/dia (2,4–12 g/dia) (não consta do RCM; confirmar).",
   "ir": "Indicação na DRC.",
   "ih": "Sem estudos em insuficiência hepática; idosos: sem ajuste.",
-  "ped": "≥6 anos e ASC >0,75 m²: dose inicial 2,4 g/dia (ASC 0,75 a <1,2 m²) ou 4,8 g/dia (ASC ≥1,2 m²), em 3 tomas com as principais refeições, titulada a cada 2–4 semanas conforme a ASC; usar a suspensão oral (os comprimidos não são adequados). <6 anos ou ASC <0,75 m²: segurança e eficácia não estabelecidas.",
+  "ped": "≥6 anos e ASC >0,75 m²: dose inicial 2,4 g/dia (ASC 0,75 a <1,2 m²) ou 4,8 g/dia (ASC ≥1,2 m²), em 3 tomas com as principais refeições, titulada cada 2–4 semanas conforme a ASC; usar a suspensão oral (os comprimidos não são adequados). <6 anos ou ASC <0,75 m²: segurança e eficácia não estabelecidas.",
   "gr": "Usar só se necessário.",
   "tags": "quelante-fosforo",
   "fonte": "RCM Renvela (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
@@ -376,7 +376,7 @@
     1
    ]
   ],
-  "pos": "Correção: 10 g 3×/dia durante 24–48 h (prolongável por mais 24 h se persistir hipercaliemia; se não normalizar às 72 h, ponderar outras abordagens). Manutenção: 5 g 1×/dia, titulável até 10 g 1×/dia ou reduzível a 5 g em dias alternados (máx. 10 g/dia). Hemodiálise crónica: apenas nos dias sem diálise, 5 g 1×/dia, titulando semanalmente em 5 g até 15 g/dia.",
+  "pos": "Correção: 10 g 3×/dia durante 24–48 h (prolongável por mais 24 h se persistir hipercaliemia; se não normalizar às 72 h, ponderar outras abordagens). Manutenção: 5 g 1×/dia, titulável até 10 g 1×/dia ou reduzível a 5 g em dias alternados (máx. 10 g/dia).\nHemodiálise crónica: apenas nos dias sem diálise, 5 g 1×/dia, titulando semanalmente em 5 g até 15 g/dia.",
   "ir": "Sem ajuste, exceto em hemodiálise crónica: apenas nos dias sem diálise; dose inicial 5 g/dia, ajustável semanalmente em 5 g até 15 g/dia.",
   "ih": "Sem ajuste.",
   "ped": "Segurança e eficácia não estabelecidas em <18 anos.",
@@ -413,7 +413,7 @@
     2
    ]
   ],
-  "pos": "Adultos: 8,4 g 1×/dia; ajustar em intervalos ≥1 semana, em passos de 8,4 g, até máx. 25,2 g/dia. Adolescentes 12–17 anos: 4 g 1×/dia, ajustado ao potássio até máx. 25,2 g/dia (usar saquetas de 8,4 g se >7 g). Administrar com intervalo de 3 h de outros fármacos orais, com ou sem refeições.",
+  "pos": "Adultos: 8,4 g 1×/dia; ajustar em intervalos ≥1 semana, em passos de 8,4 g, até máx. 25,2 g/dia. Adolescentes 12–17 anos: 4 g 1×/dia, ajustado ao potássio até máx. 25,2 g/dia (usar saquetas de 8,4 g se >7 g).\nAdministração: Administrar com intervalo de 3 h de outros fármacos orais, com ou sem refeições.",
   "ir": "Dados limitados em diálise e com TFG <15 mL/min/1,73 m²; sem ajuste posológico específico.",
   "ih": "Sem ajuste.",
   "ped": "12–17 anos: 4 g 1×/dia (ver posologia); tratamento >6 meses com precaução; <12 anos: segurança e eficácia não estabelecidas.",
@@ -455,7 +455,7 @@
     1
    ]
   ],
-  "pos": "Oral: 15 g 3–4×/dia, em suspensão em água ou água açucarada (não em sumos, pelo potássio). Retal: 30 g em retenção 9 h (não consta do RCM; confirmar).",
+  "pos": "Oral: 15 g 3–4×/dia, em suspensão em água ou água açucarada (não em sumos, pelo potássio).\nRetal: 30 g em retenção 9 h (não consta do RCM; confirmar).",
   "ir": "Indicação.",
   "ih": "Sem ajuste.",
   "ped": "Hiperpotassemia aguda: até 1 g/kg/dia em várias tomas; manutenção: 500 mg/kg/dia em várias tomas.",
@@ -481,7 +481,7 @@
   "prec": "Usar com precaução em doentes tratados com glicósidos digitálicos. Considerar comorbilidades que afetam o metabolismo e a excreção do cálcio. Corrigir a hipocalcemia antes de iniciar a anticoagulação com citrato. Monitorizar regularmente o cálcio iónico sistémico, o equilíbrio eletrolítico e ácido-base. Evitar a extravasação ou perfusão acidental para os tecidos perivasculares, pois pode causar necrose e descamação graves. Utilizar uma bomba dedicada para a perfusão de cálcio.",
   "intx": "Soluções de perfusão ou medicamentos adicionais de cálcio: considerar a administração para a posologia; Outras substâncias ou soluções: não adicionar a Calrecia nem usar o mesmo lúmen do cateter venoso central em paralelo (incompatível com fosfato inorgânico, carbonatos, antibióticos de tetraciclina, ceftriaxona, entre outros); Glicósidos digitálicos: podem mostrar sinais de intoxicação digitálica após a administração de cálcio; Diuréticos tiazídicos: diminuem a excreção urinária de cálcio, requerendo precaução.",
   "int": [],
-  "pos": "Substituição renal contínua, diálise prolongada de baixa eficiência e plasmaférese terapêutica: dose adequada para manter a concentração sistémica de cálcio ionizado dentro do intervalo desejado (objetivo não inferior a 0,9 mmol/l), via perfusão no circuito extracorporal sanguíneo ou acesso venoso central independente, com uma dose máxima recomendada de 3 l/dia, não se destinando a uso crónico.",
+  "pos": "Substituição renal contínua, diálise prolongada de baixa eficiência e plasmaférese terapêutica: dose para manter o cálcio ionizado sistémico no intervalo desejado (não inferior a 0,9 mmol/l), em perfusão no circuito extracorporal ou em acesso venoso central independente. Máx.: 3 l/dia.\nDuração: não se destina a uso crónico.",
   "ir": "A FT não indica.",
   "ih": "A FT não indica.",
   "ped": "A posologia em crianças é a mesma que nos adultos.",

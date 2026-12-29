@@ -40,6 +40,7 @@ const DOSE = new RegExp(
   [
     String.raw`(?:máx(?:imo|\.)?\s+)?${NUM}(?:\s*${UNI})?\s*[–-]\s*${NUM}\s*${UNI}${FIM}`,  // 500 mg–1 g, 20–90 mg/kg/dia
     String.raw`(?:máx(?:imo|\.)?\s+)?${NUM}\s*${UNI}${FIM}`,                             // 500 mg, máx. 4 g/dia
+    String.raw`cada\s+\d+(?:\s*[–-]\s*\d+)?\s*h${FIM}`,                                       // cada 8 h, cada 6–8 h
     String.raw`\d+\/\d+\s*h${FIM}`,                                                       // 8/8 h
     String.raw`\d+\s*×\s*\/?\s*(?:dia|semana)${FIM}`,                                    // 1×/dia
     String.raw`dose única`,

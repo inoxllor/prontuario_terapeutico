@@ -50,7 +50,7 @@
     1
    ]
   ],
-  "pos": "HandiHaler: 18 µg 1×/dia. Respimat: 2 inalações (5 µg) 1×/dia.",
+  "pos": "HandiHaler: 18 µg 1×/dia.\nRespimat: 2 inalações (5 µg) 1×/dia.",
   "ir": "ClCr >50: dose habitual; ≤50: usar só se o benefício esperado superar o risco potencial (↑ concentração plasmática) e vigiar efeitos anticolinérgicos; sem experiência de longo prazo na IR grave.",
   "ih": "Sem ajuste.",
   "ped": "Asma ≥6 anos (Respimat): 5 µg/dia.",
@@ -87,7 +87,7 @@
     1
    ]
   ],
-  "pos": "1 inalação 1×/dia.",
+  "pos": "55 µg de umeclidínio + 22 µg de vilanterol (1 inalação) 1×/dia.",
   "ir": "Sem ajuste.",
   "ih": "Grave: precaução.",
   "ped": "Não aplicável.",
@@ -346,7 +346,7 @@
     2
    ]
   ],
-  "pos": "Manutenção (≥18 anos): 160/4,5 µg, 1–2 inalações 2×/dia (alguns doentes até 4 inalações 2×/dia); 12–17 anos: 1–2 inalações 2×/dia.\nMART (≥12 anos): 2 inalações/dia de manutenção + 1 inalação em SOS (outra se persistirem sintomas após minutos); habitualmente máx. 8 inalações/dia, até 12 temporariamente.\nAsma ligeira: 1 inalação 160/4,5 em SOS (não consta do RCM; confirmar).\nDPOC (adultos): 160/4,5 µg 2 inalações 2×/dia ou 320/9 µg 1 inalação 2×/dia.",
+  "pos": "Manutenção (≥18 anos): 160/4,5 µg, 1–2 inalações 2×/dia (alguns doentes até 4 inalações 2×/dia); 12–17 anos: 1–2 inalações 2×/dia.\nMART (≥12 anos): 2 inalações/dia de manutenção + 1 inalação em SOS (outra se persistirem sintomas após minutos); habitualmente máx. 8 inalações/dia, até 12 temporariamente.\nAsma ligeira: 160 µg + 4,5 µg (1 inalação) em SOS (não consta do RCM; confirmar).\nDPOC (adultos): 160/4,5 µg 2 inalações 2×/dia ou 320/9 µg 1 inalação 2×/dia.",
   "ir": "Sem dados na insuficiência renal.",
   "ih": "Sem dados na insuficiência hepática; budesonida e formoterol são eliminados sobretudo por metabolismo hepático: exposição maior na cirrose hepática grave.",
   "ped": "6–11 anos: 80/4,5 µg, 2 inalações 2×/dia; 12–17 anos: 1–2 inalações 2×/dia (160/4,5). <6 anos: não recomendado. MART: não recomendado <12 anos.",
@@ -378,7 +378,7 @@
     2
    ]
   ],
-  "pos": "Asma, manutenção (≥18 anos): 1–2 inalações 2×/dia (máx. 4 inalações/dia).\nAsma, MART (100/6): 1 inalação 2×/dia + 1 inalação em SOS (máx. 8 inalações/dia).\nDPOC: 2 inalações 2×/dia.",
+  "pos": "Asma, manutenção (≥18 anos): 1–2 inalações 2×/dia (máx. 4 inalações/dia).\nAsma, MART: 100 µg + 6 µg (1 inalação) 2×/dia + 1 inalação em SOS. Máx.: 800 µg + 48 µg/dia (8 inalações).\nDPOC: 2 inalações 2×/dia.",
   "ir": "Sem dados na insuficiência renal.",
   "ih": "Sem dados na insuficiência hepática.",
   "ped": "Não recomendado <18 anos.",
@@ -462,10 +462,10 @@
     2
    ]
   ],
-  "pos": "Início 5 mg/kg/dia (200 mg/dia em 2 tomas); após 3 dias, se tolerado, 400 mg/dia e depois 600 mg/dia (≈10 mg/kg/dia), em 2 tomas de 12/12 h, ajustando por níveis plasmáticos; sem monitorização de níveis não exceder 20 mg/kg/dia. Idosos, IH e IC: dose mais baixa; fumadores: podem necessitar de dose mais alta. Calcular pelo peso ideal.",
+  "pos": "Início 5 mg/kg/dia (200 mg/dia em 2 tomas); após 3 dias, se tolerado, 400 mg/dia e depois 600 mg/dia (≈10 mg/kg/dia), em 2 tomas cada 12 h, ajustando por níveis plasmáticos; sem monitorização de níveis não exceder 20 mg/kg/dia. Idosos, IH e IC: dose mais baixa; fumadores: podem necessitar de dose mais alta. Calcular pelo peso ideal.",
   "ir": "Precaução e ajuste individual da dose, com monitorização de níveis (usar só se estritamente necessário).",
   "ih": "Reduzir dose (até 50%) e vigiar níveis.",
-  "ped": "1–16 anos: início 4 mg/kg numa toma, depois 4 mg/kg/dia em 2 tomas de 12/12 h; manutenção 10–15 mg/kg/dia (máx. 24 mg/kg/dia); necessitam de doses por kg superiores às do adulto.",
+  "ped": "1–16 anos: início 4 mg/kg numa toma, depois 4 mg/kg/dia em 2 tomas cada 12 h; manutenção 10–15 mg/kg/dia (máx. 24 mg/kg/dia); necessitam de doses por kg superiores às do adulto.",
   "gr": "Evitar no 1.º trimestre; no 2.º e 3.º trimestres só se o benefício justificar o risco, sob vigilância (atravessa a placenta, efeitos simpaticomiméticos no feto; a depuração diminui com a gestação).",
   "tags": "xantina, broncodilatador",
   "fonte": "Ficha técnica Theo-Dur 200 mg comprimidos de libertação prolongada (AEMPS/CIMA, Espanha, nreg 56165), de 04-05-2022, consultada em 11-12-2026. Confirmar no RCM português.",
@@ -1020,7 +1020,7 @@
   "prec": "Abuso de Ventoliber pode resultar em efeitos secundários graves e potencialmente fatais. Tremor fino dos dedos e palpitações em doentes hipersensíveis. Prudência e posologia reduzida em enfarte recente do miocárdio. Precaução em indivíduos com antecedentes de úlcera péptica. Descontinuar imediatamente se surgirem sintomas ou sinais de erupção cutânea progressiva com bolhas ou lesões na mucosa. Doentes com doença cardíaca grave devem procurar assistência médica em caso de dor torácica ou agravamento. Uso nos últimos dias que precedem o parto só por recomendação médica. Contém lactose.",
   "intx": "Antibióticos (amoxicilina, cefuroxima, eritromicina, doxiciclina): maior concentração de antibiótico no tecido pulmonar; monitorizar ou seguir posologia. Bloqueadores dos β-receptores: inibem a ação simpaticomimética do clenbuterol, e vice-versa; evitar uso concomitante.",
   "int": [],
-  "pos": "Adultos e crianças com mais de 12 anos: 30 mg de ambroxol + 0,02 mg de clenbuterol (1 comprimido), PO, 2×/dia. Nas situações de dispneia mais marcada, o tratamento pode iniciar-se por três administrações diárias, durante os 2 ou 3 primeiros dias e prosseguir com duas administrações diárias. Aconselha-se a administração de Ventoliber às refeições. Os comprimidos devem ser ingeridos com um pouco de líquido.",
+  "pos": "Adultos e crianças com mais de 12 anos: 30 mg de ambroxol + 0,02 mg de clenbuterol (1 comprimido), PO, 2×/dia. Nas situações de dispneia mais marcada, o tratamento pode iniciar-se por três administrações diárias, durante os 2 ou 3 primeiros dias e prosseguir com duas administrações diárias. Aconselha-se a administração de Ventoliber às refeições.\nAdministração: Os comprimidos devem ser ingeridos com um pouco de líquido.",
   "ir": "Sem recomendações específicas na FT.",
   "ih": "Sem recomendações específicas na FT.",
   "ped": "Adultos e crianças com mais de 12 anos: 30 mg de ambroxol + 0,02 mg de clenbuterol (1 comprimido), 2×/dia. Não recomendado em menores de 12 anos.",

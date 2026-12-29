@@ -7,7 +7,8 @@ metotrexato. Por isso `conserva` compara também a frequência com o período, a
 
   python3 scripts/normalizar_posologia.py [--ids a,b] [--aplicar] [--validadas] [--relatorio x.json]
 
-Sem --aplicar só mostra. Fichas validadas (`--validadas`) nunca são alteradas: só saem no relatório.
+Sem --aplicar só mostra. As fichas validadas ficam de fora, salvo com `--validadas`, que trata só dessas (também as de
+`index.html`): o RG autorizou a 29-12-2026 a nova forma nas fichas já validadas, sem mudar doses, mantendo a validação.
 """
 from __future__ import annotations
 
@@ -26,7 +27,7 @@ MASSA = r"(?:mg|g|µg|UI|MUI|ml|mmol|mEq)(?:/(?:kg|m²|dose))*"
 SUFIXO = rf"(?=\s*(?:{MASSA}\b|dias?\b|semanas?\b|m[eê]s(?:es)?\b|anos?\b|h\b|horas?\b|min(?:utos?)?\b|segundos?\b|×|vez(?:es)?\b|kg\b|%|comprimidos?\b|cápsulas?\b|gotas?\b|saquetas?\b|ampolas?\b|inalaç\w+|pulverizaç\w+|aplicaç\w+|pastilhas?\b|tomas\b|doses\b|injeç\w+))"
 VIAS = {"oral": "PO", "subcutânea": "SC", "intravenosa": "IV", "intramuscular": "IM", "sublingual": "SL"}
 VIA = "|".join(VIAS)
-AUX = re.compile(r"(?:Adult|Crian|Idos|Doente|Pessoas|Lactent|Adolesc|Recém|Popula|Início|Iníc|Manuten|Dose|Ajust|Titula|Máx|Peso|Mulher|Homem|Homens|ClCr|TFG|Se |Nota|Dia|Semana|Fase|Primeir|Segund|Tercei|Alternativ|Depois|Grave|Ligeir|Moderad|Com |Sem |Até|Após|Em |Outr|Restant)")
+AUX = re.compile(r"(?:Adult|Crian|Idos|Doente|Pessoas|Lactent|Adolesc|Recém|Popula|Início|Iníc|Manuten|Dose|Ajust|Titula|Máx|Peso|Mulher|Homem|Homens|ClCr|TFG|Se |Nota|Dia|Semana|Fase|Primeir|Segund|Tercei|Alternativ|Depois|Grave|Ligeir|Moderad|Com |Sem |Até|Após|Em |Outr|Restant|Quando|Habitual|Casos|Ajuste)")
 
 
 def _num(x: str) -> str:
@@ -70,6 +71,8 @@ def norma(t: str, linhas: bool = False) -> str:
     t = s(rf"(?<=\d )({MASSA}) (?:por|ao) dia\b", r"\1/dia", t)
     t = s(rf"(?<=\d )({MASSA}) diári[ao]s?\b(?! (?:a|de|em|dividid|repartid))", r"\1/dia", t)
     # intervalos de tempo
+    t = s(r"\b(?:de )?(\d+)/\1 (?:h )?a (\d+)/\2 h\b", r"cada \1–\2 h", t)
+    t = s(r"\b(?:de )?(\d+)/\1 h\b", r"cada \1 h", t)
     t = s(rf"\bde ({N}) em \1 (?:horas|h)\b", r"cada \1 h", t)
     t = s(rf"\b(?:a )?cada (?=(?:{N}|duas|três|quatro)\b)", "cada ", t)
     t = s(rf"\b({N}) horas?\b", r"\1 h", t)
@@ -93,7 +96,25 @@ def norma(t: str, linhas: bool = False) -> str:
     t = s(r"[ \t]{2,}", " ", t)
     t = s(r" +([,.;])", r"\1", t)
     t = s(r"^([a-zà-ÿ])", lambda m: m[1].upper(), t)
-    return s(r"\x00(\d+)\x00", lambda m: notas[int(m[1])], t).strip()
+    t = s(r"\x00(\d+)\x00", lambda m: notas[int(m[1])], t).strip()
+    return separar_administracao(t) if linhas else t
+
+
+ADMIN = re.compile(r"(?<=[.;]) (?=(?:Os? (?:comprimidos?|óvulos?|conteúdo)|As? (?:cápsulas?|pastilhas?|saquetas?|suspensão|solução)|Dev(?:e|em) ser (?:engolid|tomad|administrad|deglutid|ingerid)\w+"
+                   r"|Engolir|Deglutir|Ingerir|Tomar com|Dissolver|Agitar|Lavar|Administrar com|Pode(?:m)? ser tomad\w+|Não (?:mastigar|partir|esmagar|triturar))\b)")
+DOSE = re.compile(rf"\d\s*(?:mg|g|µg|UI|MUI|ml|mmol|mEq|%)(?![a-zà-ÿ])|×/|cada {N}|\d (?:comprimidos?|cápsulas?|gotas?)|\b(?:dose|doses|máxim\w+|semanas?|meses|contraindicad\w+)\b", re.I)
+
+
+def separar_administracao(t: str) -> str:
+    """Passa para uma linha própria («Administração: …») o fim de uma linha que só diz como se toma, sem nenhuma dose."""
+    out = []
+    for linha in t.split("\n"):
+        m = next((m for m in ADMIN.finditer(linha) if not DOSE.search(linha[m.end():]) and ":" not in linha[m.end():] and linha[:m.start()].count("(") == linha[:m.start()].count(")") and "[" not in linha[m.end():]), None)
+        if m and re.match(r"[^:]{2,}: ", linha) and not re.match(r"(?:Administração|Instruções|Modo)", linha) and DOSE.search(linha[:m.start()]):
+            out += [linha[:m.start()], "Administração: " + linha[m.end():]]
+        else:
+            out.append(re.sub(r"^(?:Instruções|Modo) de administração: *", "Administração: ", linha, flags=re.I))
+    return "\n".join(out)
 
 
 def _canon(t: str) -> str:
@@ -107,6 +128,8 @@ def _canon(t: str) -> str:
     for k, v in EXT.items():
         t = re.sub(rf"\b{k}\b", v, t)
     t = re.sub(rf"\bde ({N}) em \1 (?:horas|h)\b", r"cada \1 h", t)
+    t = re.sub(r"\b(\d+)/\1 (?:h )?a (\d+)/\2 h\b", r"cada \1 \2 h", t)
+    t = re.sub(r"\b(\d+)/\1 h\b", r"cada \1 h", t)
     t = re.sub(r"\b1 (?=dose máxima|máximo)", "", t)
     return re.sub(r"[-–]", " ", t)
 
@@ -125,12 +148,52 @@ def conserva(antes: str, depois: str) -> list[str]:
         ca, cd = len(re.findall(er, a)), len(re.findall(er, d))
         if ca != cd:
             out.append(f"período «{p}»: {ca} → {cd}")
-    livres = set("via por em a ao à cada de o um com e dose até máximo máxima máx dia diária diárias diário diários sendo recomendada recomendado vez vezes x h horas hora administração em no na".split())
+    livres = set("via por em a ao à cada de o um com e dose até máximo máxima máx dia diária diárias diário diários sendo recomendada recomendado vez vezes x h horas hora administração instruções modo em no na".split())
     pal = lambda s: Counter(w for w in re.findall(r"[a-zà-ÿµ²]+", s) if w not in livres)  # noqa: E731
     fa, fd = pal(a), pal(d)
     if fa != fd:
         out.append(f"palavras: saíram {list((fa - fd).elements())[:8]}, entraram {list((fd - fa).elements())[:8]}")
     return out
+
+
+def trocar(txt: str, f: dict, campos: dict) -> str:
+    """Troca só o valor dos campos dados, na ficha `f`, sem mexer no resto do ficheiro (que mistura formatos)."""
+    dec = json.JSONDecoder()
+    for m in re.finditer(r"\{(?=\s*\"id\"\s*:\s*" + re.escape(json.dumps(f["id"])) + r")", txt):
+        obj, fim = dec.raw_decode(txt, m.start())
+        if obj != f:
+            continue
+        bloco = txt[m.start():fim]
+        for c, v in campos.items():
+            bloco, n = re.subn(rf'("{c}"\s*:\s*)"(?:[^"\\]|\\.)*"', lambda k: k[1] + json.dumps(v, ensure_ascii=False), bloco, count=1)
+            if not n:
+                raise ValueError(f"{f['id']}: campo {c} não encontrado")
+        if json.loads(bloco) != {**f, **campos}:
+            raise ValueError(f"{f['id']}: a troca alterou mais do que os campos pedidos")
+        return txt[:m.start()] + bloco + txt[fim:]
+    raise ValueError(f"{f['id']}: ficha não encontrada")
+
+
+def base_validada(html: str) -> list[tuple[str, dict]]:
+    """Fichas validadas escritas em `index.html` (uma por linha): a linha e os campos de posologia."""
+    out = []
+    for linha in re.findall(r"(?m)^\{id:\"[^\n]+", html):
+        if re.search(r"[,{]validada:", linha):
+            ficha = {"id": re.match(r'\{id:"([^"]+)', linha)[1]}
+            for c in CAMPOS:
+                if m := re.search(rf',{c}:("(?:[^"\\]|\\.)*")', linha):
+                    ficha[c] = json.loads(m[1])
+            out.append((linha, ficha))
+    return out
+
+
+def mudancas(f: dict, rel: dict) -> dict:
+    novo = {c: norma(f.get(c), linhas=c == "pos") for c in CAMPOS}
+    erros = {c: e for c in CAMPOS if (e := conserva(f.get(c) or "", novo[c]))}
+    mud = {c: novo[c] for c in CAMPOS if c not in erros and novo[c] != (f.get(c) or "")}
+    if mud or erros:
+        rel[f["id"]] = {"antes": {c: f.get(c) for c in {**mud, **erros}}, "depois": mud, "recusado": erros}
+    return mud
 
 
 def main() -> None:
@@ -146,23 +209,24 @@ def main() -> None:
         for f in json.loads(txt):
             if (ids and f["id"] not in ids) or bool(f.get("validada")) != a.validadas or f["grupo"] == 22:
                 continue
-            novo = {c: norma(f.get(c), linhas=c == "pos") for c in CAMPOS}
-            erros = {c: e for c in CAMPOS if (e := conserva(f.get(c) or "", novo[c]))}
-            mud = {c: novo[c] for c in CAMPOS if c not in erros and novo[c] != (f.get(c) or "")}
-            if not mud and not erros:
-                continue
-            rel[f["id"]] = {"antes": {c: f.get(c) for c in {**mud, **erros}}, "depois": mud, "recusado": erros}
-            if a.aplicar and mud and not a.validadas:
-                for ind in (0, 1, 2, None):
-                    antigo = json.dumps(f, ensure_ascii=False, indent=ind)
-                    if antigo in txt:
-                        txt = txt.replace(antigo, json.dumps({**f, **mud}, ensure_ascii=False, indent=ind), 1)
-                        break
-                else:
-                    rel[f["id"]]["recusado"]["ficheiro"] = ["formato não reconhecido"]
-        if a.aplicar and not a.validadas:
+            mud = mudancas(f, rel)
+            if a.aplicar and mud:
+                txt = trocar(txt, f, mud)
+        if a.aplicar:
             json.loads(txt)
             p.write_text(txt, encoding="utf-8")
+    if a.validadas:
+        p = RAIZ / "index.html"
+        html = p.read_text(encoding="utf-8")
+        for linha, f in base_validada(html):
+            if ids and f["id"] not in ids:
+                continue
+            nova = linha
+            for c, v in mudancas(f, rel).items():
+                nova = nova.replace(f",{c}:" + json.dumps(f[c], ensure_ascii=False), f",{c}:" + json.dumps(v, ensure_ascii=False), 1)
+            html = html.replace(linha, nova, 1)
+        if a.aplicar:
+            p.write_text(html, encoding="utf-8")
     print(json.dumps({"com_mudancas": sum(bool(x["depois"]) for x in rel.values()), "campos_recusados": sum(len(x["recusado"]) for x in rel.values())}))
     if a.relatorio:
         Path(a.relatorio).write_text(json.dumps(rel, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

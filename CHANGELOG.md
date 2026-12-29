@@ -4,6 +4,10 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Nova forma da posologia (D48) também nas fichas validadas, por escolha do RG (29-12-2026): 201 fichas mudam só de escrita e continuam validadas; em 12 delas a dose passa a mg ou µg, calculada a partir da dosagem da própria ficha. «8/8 h» passa a «cada 8 h» em todas. Ficam sem dosagem, por confirmar no RCM, budesonida + formoterol (MART) e beclometasona + formoterol (asma e DPOC).
+- 79 posologias longas de fármacos de uso corrente encurtadas, uma linha por indicação, com os mesmos números (não validadas).
+- **Gluconato ferroso** reescrito a partir da FT do próprio sal (Losferron, CIMA nreg 65479). Tinha a dose, as marcas e a fonte do sulfato ferroso (Ferro-Gradumet). O Infomed deixa de atribuir a um sal de ferro as marcas de outro.
+
 - Posologia na mesma forma e com os mg à vista em 660 fichas não validadas (D48; pedido do RG, 29-12-2026), com regras fixas e sem IA (`scripts/normalizar_posologia.py`). Dosagem por unidade em `docs/cobertura/composicao-por-unidade.json`. Doses inalteradas, exceto duas correções pela fonte: **cloxazolam** (1 comprimido de 1 ou 2 mg por toma, e não 1–2 comprimidos) e **flunarizina** (acrescentada a manutenção). Gluconato ferroso: nota de que o RCM usado é de sulfato ferroso. Retirado `norma-posologia.yml`, que usava um modelo gratuito. Nenhuma ficha validada alterada.
 
 - Validadas pelo RG (29-12-2026), por escolha em cartão para cada ficha: **Oto-Synalar N** (acetonido de fluocinolona + neomicina + polimixina B), **Onglinex** (cistina + piridoxina, a partir do folheto) e **Synalar N** (acetonido de fluocinolona + neomicina, a partir do resumo do indice.eu, D46). Texto clínico inalterado.
