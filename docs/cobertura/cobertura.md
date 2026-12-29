@@ -2,9 +2,9 @@
 
 Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Cobertura não é validação clínica**: uma DCI está coberta quando tem ficha, mesmo que seja um rascunho; o estado de cada ficha conta-se à parte.
 
-- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 148; **relevantes: 1160**.
-- Com ficha no grupo: **1133 (97,7 %)**; com ficha só noutro grupo: 23; sem ficha: 4 (3 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1133; validadas: 412 (35,5 % das relevantes).
+- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 150; **relevantes: 1158**.
+- Com ficha no grupo: **1134 (97,9 %)**; com ficha só noutro grupo: 23; sem ficha: 1 (1 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1134; validadas: 412 (35,6 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -12,7 +12,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 | Grupo | DCI | Excluídas | Com ficha | % | Validadas | Redigidas | Tradução autom. | Rascunho | Assoc. por componentes | Só noutro grupo | Sem ficha | dos quais só Infomed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 124 | 14 | 105 | 95,5 % | 63 | 3 | 36 | 3 | 0 | 3 | 2 | 1 |
+| 1 | 124 | 15 | 105 | 96,3 % | 63 | 3 | 36 | 3 | 0 | 3 | 1 | 1 |
 | 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 104 | 6 | 0 | 1 | 0 | 0 |
 | 3 | 141 | 9 | 132 | 100,0 % | 58 | 0 | 71 | 3 | 0 | 0 | 0 | 0 |
 | 4 | 62 | 6 | 56 | 100,0 % | 23 | 0 | 28 | 3 | 2 | 0 | 0 | 0 |
@@ -24,14 +24,14 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 | 10 | 25 | 1 | 23 | 95,8 % | 10 | 0 | 12 | 1 | 0 | 1 | 0 | 0 |
 | 11 | 40 | 10 | 29 | 96,7 % | 3 | 0 | 22 | 4 | 0 | 1 | 0 | 0 |
 | 12 | 11 | 0 | 10 | 90,9 % | 5 | 0 | 4 | 1 | 0 | 1 | 0 | 0 |
-| 13 | 125 | 25 | 96 | 96,0 % | 16 | 0 | 64 | 16 | 0 | 2 | 2 | 2 |
+| 13 | 125 | 26 | 97 | 98,0 % | 16 | 0 | 64 | 17 | 0 | 2 | 0 | 0 |
 | 14 | 24 | 1 | 20 | 87,0 % | 3 | 0 | 13 | 4 | 0 | 3 | 0 | 0 |
 | 15 | 79 | 9 | 67 | 95,7 % | 14 | 0 | 39 | 14 | 0 | 3 | 0 | 0 |
 | 16 | 52 | 4 | 46 | 95,8 % | 12 | 0 | 9 | 25 | 0 | 2 | 0 | 0 |
 | 18 | 21 | 1 | 20 | 100,0 % | 8 | 0 | 9 | 3 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 148 | 1133 | 97,7 % | | | | | | 23 | 4 | 3 |
+| **Total** | 1308 | 150 | 1134 | 97,9 % | | | | | | 23 | 1 | 1 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
@@ -39,37 +39,28 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 |---|---|---|
 | Marcas por confirmar | 175 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
 | Apresentações por confirmar | 164 | sincronização semanal com o Infomed |
-| Marcas/apresentações do Infomed por rever | 521 | RG (relatório `docs/infomed/sincronizacao.md`) |
+| Marcas/apresentações do Infomed por rever | 522 | RG (relatório `docs/infomed/sincronizacao.md`) |
 | Texto clínico em falta | 143 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
 | Tradução automática por rever | 604 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 2 | Claude/RG |
-| Sem validação clínica | 721 | RG |
+| Sem validação clínica | 722 | RG |
 
 ## DCI sem ficha, por motivo
 
 | Motivo | N.º |
 |---|---|
-| existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo | 1 |
-| associação: falta ficha de algum componente com a mesma via | 3 |
+| associação: falta ficha de algum componente com a mesma via | 1 |
 
-<details><summary>Grupo 1 — 2 sem ficha</summary>
+<details><summary>Grupo 1 — 1 sem ficha</summary>
 
 - 1.1.7 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 1.1.11 Bacitracina — existe na CIMA mas só noutra via/forma/sal que não serve para o subgrupo
 
 </details>
 
-<details><summary>Grupo 13 — 2 sem ficha</summary>
+## Excluídas da contagem (150)
 
-- 13.1.2 Bacitracina + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-- 13.6 Acetonido de fluocinolona + neomicina — associação: falta ficha de algum componente com a mesma via **(Infomed)**
-
-</details>
-
-## Excluídas da contagem (148)
-
-<details><summary>Grupo 1 — 14 excluídas</summary>
+<details><summary>Grupo 1 — 15 excluídas</summary>
 
 - 1.1.2.1 Cefatrizina — sem medicamento comercializado em Portugal (Infomed)
 - 1.1.2.2 Cefonicida — sem medicamento comercializado em Portugal (Infomed)
@@ -77,6 +68,7 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 - 1.1.2.3 Cefodizima sódica — sem medicamento comercializado em Portugal (Infomed)
 - 1.1.8 Telitromicina — sem medicamento comercializado em Portugal (Infomed)
 - 1.1.10 Lomefloxacina — sem medicamento comercializado em Portugal (Infomed)
+- 1.1.11 Bacitracina — Em Portugal só existe em associações: Dimicina (oral, 1.1.7) e pomadas com polimixina B ou com retinol (13.1.2, já com ficha). Excluída por decisão do RG de 29-12-2026.
 - 1.1.12 Ácido para-aminossalicílico — sem medicamento comercializado em Portugal (Infomed)
 - 1.3.1.1 Indinavir — sem medicamento comercializado em Portugal (Infomed)
 - 1.3.1.1 Nelfinavir — sem medicamento comercializado em Portugal (Infomed)
@@ -232,9 +224,10 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 </details>
 
-<details><summary>Grupo 13 — 25 excluídas</summary>
+<details><summary>Grupo 13 — 26 excluídas</summary>
 
 - 13.1.1 Cloreto de benzalcónio — sem medicamento comercializado em Portugal (Infomed)
+- 13.1.2 Bacitracina + neomicina — No Infomed só há a Dimicina, em comprimidos (1.1.7); nenhum medicamento para a pele comercializado. Excluída por decisão do RG de 29-12-2026.
 - 13.1.2 Clioquinol + ácido salicílico — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.2 Retapamulina — sem medicamento comercializado em Portugal (Infomed)
 - 13.1.3 Omoconazol — sem medicamento comercializado em Portugal (Infomed)

@@ -28,6 +28,20 @@
    "dci": "Neomicina + polimixina b",
    "motivo": "No Infomed só com fluocinolona em gotas auriculares (Oto-Synalar N, 14.2); sem forma oftálmica. Excluída por decisão do RG de 18-12-2026.",
    "confirmado": "RG, 18-12-2026"
+  },
+  {
+   "grupo": 1,
+   "codigo": "1.1.11",
+   "dci": "Bacitracina",
+   "motivo": "Em Portugal só existe em associações: Dimicina (oral, 1.1.7) e pomadas com polimixina B ou com retinol (13.1.2, já com ficha). Excluída por decisão do RG de 29-12-2026.",
+   "confirmado": "RG, 29-12-2026"
+  },
+  {
+   "grupo": 13,
+   "codigo": "13.1.2",
+   "dci": "Bacitracina + neomicina",
+   "motivo": "No Infomed só há a Dimicina, em comprimidos (1.1.7); nenhum medicamento para a pele comercializado. Excluída por decisão do RG de 29-12-2026.",
+   "confirmado": "RG, 29-12-2026"
   }
  ]
 }
