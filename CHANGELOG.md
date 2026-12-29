@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Posologia na mesma forma e com os mg à vista em 660 fichas não validadas (D48; pedido do RG, 29-12-2026), com regras fixas e sem IA (`scripts/normalizar_posologia.py`). Dosagem por unidade em `docs/cobertura/composicao-por-unidade.json`. Doses inalteradas, exceto duas correções pela fonte: **cloxazolam** (1 comprimido de 1 ou 2 mg por toma, e não 1–2 comprimidos) e **flunarizina** (acrescentada a manutenção). Gluconato ferroso: nota de que o RCM usado é de sulfato ferroso. Retirado `norma-posologia.yml`, que usava um modelo gratuito. Nenhuma ficha validada alterada.
+
 - Validadas pelo RG (29-12-2026), por escolha em cartão para cada ficha: **Oto-Synalar N** (acetonido de fluocinolona + neomicina + polimixina B), **Onglinex** (cistina + piridoxina, a partir do folheto) e **Synalar N** (acetonido de fluocinolona + neomicina, a partir do resumo do indice.eu, D46). Texto clínico inalterado.
 
 - Posologia com as mg à vista (pedido do RG, 29-12-2026) em três fichas não validadas: cistina + piridoxina (6 cápsulas = 1800 mg + 300 mg por dia), e a composição na posologia do Synalar N e do Oto-Synalar N. Doses inalteradas. Dimicina oral registada como sem fonte (P16).

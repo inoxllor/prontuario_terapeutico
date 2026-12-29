@@ -243,21 +243,32 @@ describe("fontes (D40)", () => {
   });
 });
 
-describe("normalizar_posologia_gemini: a forma muda, as doses não (D48)", () => {
-  const antes = { pos: "Dor: 2 comprimidos duas vezes por dia, a cada 12 horas, durante 7 a 10 dias; máximo 1 000 mg por dia.", ir: "Grave: contraindicado.", ih: "", ped: "" };
-  const conserva = (depois, comp = "200 mg") => py(`from normalizar_posologia_gemini import conserva
-print(json.dumps(conserva(D["a"], D["d"], D["c"])))`, { a: antes, d: { ...antes, ...depois }, c: comp });
-  const bom = "Dor: 400 mg (2 comprimidos) PO 2×/dia, cada 12 h, 7–10 dias. Máx.: 1000 mg/dia.";
-  it("aceita a mesma posologia noutra forma, com os mg calculados", () => {
-    expect(conserva({ pos: bom })).toEqual({ erros: [], rever: [] });
+describe("normalizar_posologia: a forma muda, o conteúdo não (D48)", () => {
+  const norma = (t, linhas = false) => py(`from normalizar_posologia import norma
+print(json.dumps(norma(D["t"], D["l"])))`, { t, l: linhas });
+  const conserva = (a, d) => py(`from normalizar_posologia import conserva
+print(json.dumps(conserva(D["a"], D["d"])))`, { a, d });
+  it("metotrexato semanal nunca passa a diário (erro de um modelo a 29-12-2026)", () => {
+    const antes = "Artrite reumatoide: 7,5 mg uma vez por semana, por via oral.";
+    expect(norma(antes)).toBe("Artrite reumatoide: 7,5 mg 1×/semana, PO.");
+    expect(conserva(antes, norma(antes))).toEqual([]);
+    expect(conserva(antes, "Artrite reumatoide: 7,5 mg 1×/dia, PO.").join()).toMatch(/período/);
   });
-  it("recusa dose, unidade, frequência ou duração trocadas", () => {
-    expect(conserva({ pos: bom.replace("400", "500") }).erros.join()).toMatch(/números novos: 500/);
-    expect(conserva({ pos: bom.replace("1000 mg", "1000 µg") }).erros.join()).toMatch(/dose que mudou ou desapareceu: 1000 mg/);
-    expect(conserva({ pos: bom.replace("2×", "3×") }).erros.join()).toMatch(/frequência que mudou/);
-    expect(conserva({ pos: bom.replace("dias", "semanas") }).erros.join()).toMatch(/tempo que mudou/);
+  it("abrevia vias, frequências, intervalos e máximos", () => {
+    expect(norma("Dor: 400 a 800 mg, via oral, duas a três vezes ao dia, de 8 em 8 horas, dose máxima de 2400 mg por dia."))
+      .toBe("Dor: 400–800 mg, PO, 2–3×/dia, cada 8 h. Máx.: 2400 mg/dia.");
+    expect(norma("Aumentar de 10 a 20 mg.")).toBe("Aumentar de 10 a 20 mg.");
+    expect(norma("Não exceder a dose máxima de 40 mg.")).toBe("Não exceder a dose máxima de 40 mg.");
   });
-  it("recusa perder uma contraindicação", () => {
-    expect(conserva({ pos: bom, ir: "Grave: evitar." }).erros.join()).toMatch(/perdeu-se «contraindicação»/);
+  it("põe cada indicação na sua linha e não toca nas notas", () => {
+    expect(norma("Dor: 1 g. Febre: 500 mg. [Fonte: via oral]", true)).toBe("Dor: 1 g.\nFebre: 500 mg. [Fonte: via oral]");
+  });
+  it("recusa números, ordem ou palavras trocadas", () => {
+    expect(conserva("5 mg, depois 10 mg", "10 mg, depois 5 mg").join()).toMatch(/ordem/);
+    expect(conserva("Não usar", "Usar").join()).toMatch(/palavras/);
+  });
+  it("aplicada duas vezes dá o mesmo", () => {
+    const t = norma("HTA: 5 mg por via oral uma vez por dia. Angina: 10 mg a cada 12 horas.", true);
+    expect(norma(t, true)).toBe(t);
   });
 });
