@@ -96,6 +96,12 @@ print(json.dumps(verificar(D["c"], {"4.1": "Tratamento da dor moderada a intensa
     expect(verificar({ ...ok, ea: "Raros: ac اینacatisia." }, f).erros.join()).toMatch(/^ea: caracteres de outro alfabeto/);
     expect(verificar({ ...ok, ea: "Interferão β; bloqueadores α." }, f).erros).toEqual([]);
   });
+  it("recusa a marca comercial em vez do princípio ativo (econazol, RG, 29-12-2026)", () => {
+    const f = "Adultos: 10 mg por dia, via oral.";
+    expect(verificar({ ...ok, ind: "Aplicar Pevaryl creme nas regiões afetadas." }, f).erros.join()).toMatch(/^ind: tem a marca comercial.*Pevaryl/);
+    expect(verificar({ ...ok, ind: "Aplicar econazol creme nas regiões afetadas." }, f).erros).toEqual([]);
+    expect(verificar({ ...ok, ind: "Dor crónica (não consta do RCM Durogesic; confirmar)." }, f).erros).toEqual([]);
+  });
   it("recusa o modelo de formato copiado do pedido", () => {
     expect(verificar({ ...ok, ir: "ClCr a–b: ajuste; <c: ajuste" }, "Adultos: 10 mg por dia, via oral.").erros.join()).toMatch(/^ir: tem o modelo de formato/);
   });
