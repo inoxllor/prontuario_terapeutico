@@ -1439,7 +1439,7 @@
   "prec": "Uso exclusivamente cutâneo. Inflamável; manter afastado de focos de calor ou chamas e evitar fumar durante a aplicação, bem como inalar os vapores. Evitar o contacto com os olhos, outras mucosas e pele sã. Evitar o uso sobre amplas superfícies ou durante tempo prolongado. Em doentes com insuficiência renal e/ou hepática, o uso prolongado ou em áreas extensas pode produzir efeitos adversos. As crianças pequenas podem ter maior risco de efeitos adversos por maior absorção de ácido salicílico. Os utentes idosos têm maior probabilidade de ter doenças dos vasos sanguíneos.",
   "intx": "Outros medicamentos tópicos e produtos queratolíticos na mesma zona: potenciação do efeito; não utilizar conjuntamente.",
   "int": [],
-  "pos": "Indicação: Tratamento local de calos, durezas e verrugas: aplicar uma camada fina via tópica 1×/dia, preferencialmente à hora de deitar.",
+  "pos": "Calos, durezas e verrugas (adultos e >12 anos): camada fina, via cutânea, 1×/dia, de preferência ao deitar, só na zona afetada. As verrugas podem demorar até 12 semanas a desaparecer; reavaliar se piorarem ou não melhorarem em 7 dias.\nAdministração: lavar e secar a zona; se a lesão for resistente, amolecer 5 min em água tépida; limar sem fazer sangue; aplicar sem tocar na pele sã e deixar secar.",
   "ir": "Sem recomendações específicas na FT.",
   "ih": "Sem recomendações específicas na FT.",
   "ped": "Contraindicado em crianças com menos de 2 anos. Não recomendado em crianças com menos de 12 anos e maiores de 2 por motivos de segurança.",
@@ -1448,7 +1448,7 @@
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "tópica",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57626/FT_57626.html",
-  "fonte": "Ficha técnica VERUFIL COLODIÓN (AEMPS/CIMA, Espanha, nreg 57626), de 01-06-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica VERUFIL COLODIÓN (AEMPS/CIMA, Espanha, nreg 57626), de 01-06-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir da FT espanhola; não revisto por humano. Posologia revista pelo Claude em 29-12-2026 com a secção 4.2."
 },
 {
   "id": "acido-salicilico-fluorouracilo",
@@ -1463,7 +1463,7 @@
   "prec": "Monitorizar atentamente a zona tratada em doentes com alterações da sensibilidade (ex. diabetes mellitus). Proteger a pele da exposição solar excessiva ou acumulada. Não tratar carcinoma basocelular nem doença de Bowen. Não utilizar em lesões sangrentas. Não utilizar se houver cristais. Evitar contacto com tecidos ou acrílicos. Produto inflamável. Contém dimetilsulfóxido e etanol (160 mg/g).",
   "intx": "Brivudina, sorivudina e análogos: aumento da toxicidade do fluorouracilo; manter intervalo de pelo menos 4 semanas entre fármacos. Fenitoína: risco de níveis plasmáticos elevados de fenitoína (toxicidade) se administrado fluorouracilo sistémico. Ácido salicílico: possível interação com metotrexato e sulfonilureias.",
   "int": [],
-  "pos": "Indicação: 5 mg/g de fluorouracilo + 100 mg/g de ácido salicílico via tópica 1×/dia, até 12 semanas. Máx.: 25 cm².\nAjuste da dose: Em caso de efeitos secundários graves, reduzir a frequência para 3×/semana. Em áreas de epiderme fina, aplicar com menor frequência e monitorizar o tratamento com maior frequência.\nIdosos: Não requer ajuste da dose.\nAdministração: Aplicar com o pincel aplicador, deslizando-o pelo colo do frasco para retirar o excesso. Deixar secar para formar uma película sem cobrir a área tratada. Remover a película antes da aplicação seguinte (a água quente facilita a remoção). Não aplicar em zonas com pelo (considerar a depilação prévia).",
+  "pos": "Queratose actínica (adultos imunocompetentes): fluorouracilo 5 mg/g + ácido salicílico 100 mg/g, via cutânea, 1×/dia, até 12 semanas. Máx.: 25 cm² de pele tratada.\nAjuste: se houver efeitos adversos graves, reduzir para 3×/semana; em pele fina, aplicar menos vezes e vigiar mais.\nIdosos: sem ajuste.\nAdministração: retirar o excesso do pincel, aplicar e deixar secar sem cobrir. Remover a película antes da aplicação seguinte (com água quente). Não aplicar em zonas com pelo.",
   "ir": "Contraindicado",
   "ih": "Sem recomendações específicas na FT.",
   "ped": "Não existe recomendação de uso específica para a indicação de queratose actínica.",
@@ -1472,7 +1472,7 @@
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "tópica",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/77675/FT_77675.html",
-  "fonte": "Ficha técnica ACTIKERALL 5 MG/G + 100 MG/G SOLUCION CUTANEA (AEMPS/CIMA, Espanha, nreg 77675), de 11-12-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemma-4-31b-it, 29-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica ACTIKERALL 5 MG/G + 100 MG/G SOLUCION CUTANEA (AEMPS/CIMA, Espanha, nreg 77675), de 11-12-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemma-4-31b-it, 29-12-2026) a partir da FT espanhola; não revisto por humano. Posologia revista pelo Claude em 29-12-2026 com a secção 4.2."
 },
 {
   "id": "bacitracina-polimixina-b",

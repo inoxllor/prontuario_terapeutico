@@ -96,6 +96,11 @@ print(json.dumps(verificar(D["c"], {"4.1": "Tratamento da dor moderada a intensa
     expect(verificar({ ...ok, ea: "Raros: ac اینacatisia." }, f).erros.join()).toMatch(/^ea: caracteres de outro alfabeto/);
     expect(verificar({ ...ok, ea: "Interferão β; bloqueadores α." }, f).erros).toEqual([]);
   });
+  it("recusa rótulos vazios do modelo (mifepristona, petidina)", () => {
+    const f = "Adultos: 10 mg por dia, via oral.";
+    expect(verificar({ ...ok, pos: "Dor: 10 mg PO, 1×/dia. Máx.: …" }, f).erros.join()).toMatch(/modelo de formato/);
+    expect(verificar({ ...ok, pos: "Dor: 10 mg PO, 1×/dia. Máx.: A fonte não indica." }, f).erros.join()).toMatch(/modelo de formato/);
+  });
   it("recusa a marca comercial em vez do princípio ativo (econazol, RG, 29-12-2026)", () => {
     const f = "Adultos: 10 mg por dia, via oral.";
     expect(verificar({ ...ok, ind: "Aplicar Pevaryl creme nas regiões afetadas." }, f).erros.join()).toMatch(/^ind: tem a marca comercial.*Pevaryl/);
