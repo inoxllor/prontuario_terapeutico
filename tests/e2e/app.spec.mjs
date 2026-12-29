@@ -9,7 +9,7 @@ async function abrir(page, { renal } = {}) {
   const erros = [];
   page.on("pageerror", (e) => erros.push(e.message));
   page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
-  if (renal) await page.addInitScript((v) => localStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
+  if (renal) await page.addInitScript((v) => sessionStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
   await page.goto("v1/");
   await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
   return erros;
@@ -190,4 +190,18 @@ test("posologia mostra as vias validadas do campo vias sem o aviso", async ({ pa
   await abrirFicha(page, "metformina");
   await expect(page.locator("#vias")).toContainText("PO");
   await expect(page.locator("#vias")).not.toContainText("não validadas");
+});
+
+test("v1: enoxaparina sem escalão trocado, «Novo doente» e aviso de não verificado", async ({ page }) => {
+  await abrir(page, { renal: { age: "75", sex: "F", wt: "60", scr: "5", u: "mg" } });
+  await abrirFicha(page, "enoxaparina");
+  await expect(page.locator("#irnote")).toContainText("<15: não recomendado");
+  await expect(page.locator("#irnote")).not.toContainText("STEMI");
+  await page.locator("[data-novo-doente]").click();
+  await expect(page.locator('input[data-r="age"]')).toHaveValue("");
+  await expect(page.locator("#cout")).toContainText("Preencha idade, peso e creatinina");
+  await page.goto("v1/#interacoes");
+  for (const n of ["Moclobemida", "Tramadol"]) { await page.fill("#ixin", n); await page.press("#ixin", "Enter"); }
+  await expect(page.locator("#ixres")).toContainText("Não foi possível verificar: Moclobemida + Tramadol");
+  await expect(page.locator("#ixres")).not.toContainText("Sem interações registadas");
 });

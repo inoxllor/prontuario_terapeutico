@@ -7,7 +7,7 @@ async function abrir(page, { renal, rota = "" } = {}) {
   const erros = [];
   page.on("pageerror", (e) => erros.push(e.message));
   page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
-  if (renal) await page.addInitScript((v) => localStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
+  if (renal) await page.addInitScript((v) => sessionStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
   await page.goto("./" + rota);
   await expect(page.getByRole("status")).toContainText(`${TOTAL_FICHAS} fármacos`);
   return erros;
@@ -557,4 +557,47 @@ test("v2: o filtro dos Índices cabe no cartão", async ({ page }) => {
   await abrir(page, { rota: "#/indices/grupo" });
   const fora = await page.locator("#ix-q, #ix-g").evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().right > e.closest(".pt-card").getBoundingClientRect().right).length);
   expect(fora).toBe(0);
+});
+
+test("v2: enoxaparina mostra todas as regras do escalão e nunca lê a idade como ClCr", async ({ page }) => {
+  await abrir(page, { renal: { age: "82", sex: "F", wt: "55", scr: "1.6", u: "mg" }, rota: "#/ficha/enoxaparina" });
+  const cartao = page.getByTestId("cartao-ir");
+  await expect(cartao).toContainText("ClCr 24");
+  await expect(page.getByTestId("regras-doente")).toContainText("profilaxia 20 mg");
+  await expect(page.getByTestId("regras-doente")).toContainText("1 mg/kg 1×/dia");
+  await page.getByLabel("Idade (anos)").fill("45");
+  await page.getByLabel("Peso (kg)").fill("80");
+  await page.getByLabel("Creatinina sérica").fill("0,9");
+  await expect(page.getByTestId("regras-doente")).toHaveCount(0);
+  await expect(page.getByTestId("cartao-ir-sem-escalao")).toBeVisible();
+});
+
+test("v2: os dados do doente estão à vista, «Novo doente» apaga-os e não passam para outra sessão", async ({ page, context }) => {
+  // valores deixados por uma versão anterior no localStorage: são apagados e não se aplicam
+  await page.goto("./");
+  await page.evaluate(() => localStorage.setItem("prontuario-renal", JSON.stringify({ age: "75", sex: "F", wt: "60", scr: "5", u: "mg" })));
+  await page.goto("./#/ficha/gabapentina");
+  await expect(page.getByTestId("cartao-ir")).toBeVisible();
+  await expect(page.getByTestId("doente-em-uso")).toHaveCount(0);
+  expect(await page.evaluate(() => localStorage.getItem("prontuario-renal"))).toBeNull();
+  await page.getByLabel("Idade (anos)").fill("82");
+  await page.getByLabel("Peso (kg)").fill("55");
+  await page.getByLabel("Creatinina sérica").fill("1,6");
+  await expect(page.getByTestId("doente-em-uso")).toContainText("82 anos, masculino, 55 kg, creatinina 1,6 mg/dL");
+  const outra = await context.newPage();
+  await outra.goto("./#/ficha/gabapentina");
+  await expect(outra.getByTestId("cartao-ir")).toBeVisible();
+  await expect(outra.getByTestId("doente-em-uso")).toHaveCount(0);
+  await page.getByTestId("cartao-ir").getByRole("button", { name: "Novo doente" }).click();
+  await expect(page.getByTestId("doente-em-uso")).toHaveCount(0);
+  await expect(page.getByLabel("Idade (anos)")).toHaveValue("");
+});
+
+test("v2: verificador não diz «sem interações» quando falta a lista de uma ficha", async ({ page }) => {
+  await abrir(page, { rota: "#/interacoes" });
+  for (const n of ["Moclobemida", "Tramadol"]) { await page.fill("#int-in", n); await page.press("#int-in", "Enter"); }
+  const r = page.getByTestId("resultado-int");
+  await expect(r).toContainText("Não foi possível verificar: Moclobemida + Tramadol");
+  await expect(r).not.toContainText("Sem interações registadas");
+  await expect(r.getByRole("region", { name: "Texto da ficha de Moclobemida" })).toContainText("Tramadol: contraindicada");
 });

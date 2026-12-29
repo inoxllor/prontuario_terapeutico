@@ -1,6 +1,6 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { NAO_DISPONIVEL, type DadosAtc, type FichaV1 } from "../types/medicamento";
-import { alertasInteracao, duplicacoes, textoMotivo, type AlertaInteracaoV2 } from "../domain/verificador";
+import { alertasInteracao, duplicacoes, paresPorVerificar, textoInteracoes, textoMotivo, type AlertaInteracaoV2 } from "../domain/verificador";
 import type { Campo, GravidadeV2 } from "../domain/esquema";
 import { norm } from "../domain/texto";
 
@@ -25,12 +25,36 @@ function Alerta({ a }: { a: AlertaInteracaoV2 }) {
   );
 }
 
+/** Uma ficha sem lista de interações não permite concluir nada: diz-se isso e mostra-se o texto das fichas, sem alterações. */
+function NaoVerificado({ pares }: { pares: [FichaV1, FichaV1][] }) {
+  const fichas = [...new Set(pares.flat())];
+  return (
+    <div className="mt-2" data-testid="nao-verificado">
+      <div role="note" className="rounded-lg bg-aviso text-aviso-ink px-3 py-2">
+        <p className="font-semibold">Não foi possível verificar: {pares.map(([a, b]) => `${a.dci} + ${b.dci}`).join("; ")}</p>
+        <p className="text-sm">Falta a lista de interações em pelo menos uma das fichas. Ler o texto de cada ficha e confirmar no RCM.</p>
+      </div>
+      {fichas.map((f) => (
+        <section key={f.id} className="mt-3 text-sm" aria-label={`Texto da ficha de ${f.dci}`}>
+          <h4 className="font-semibold text-base"><a href={`#/ficha/${encodeURIComponent(f.id)}`} className="text-acc underline">{f.dci}</a></h4>
+          <p className="font-semibold mt-1">Interações</p>
+          <p className="whitespace-pre-line">{textoInteracoes(f) || <span className="text-mut">{NAO_DISPONIVEL}</span>}</p>
+          <p className="font-semibold mt-1">Contraindicações</p>
+          <p className="whitespace-pre-line">{f.ci?.trim() || <span className="text-mut">{NAO_DISPONIVEL}</span>}</p>
+        </section>
+      ))}
+    </div>
+  );
+}
+
 export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: FichaV1[]; ids: string[]; setIds: (ids: string[]) => void; atc?: DadosAtc | null }) {
   const [texto, setTexto] = useState("");
   const porId = useMemo(() => new Map(fichas.map((f) => [f.id, f])), [fichas]);
   const selecionadas = ids.map((i) => porId.get(i)).filter((f): f is FichaV1 => !!f);
   const alertas = useMemo(() => alertasInteracao(selecionadas), [selecionadas]);
   const dup = useMemo(() => duplicacoes(selecionadas, atc), [selecionadas, atc]);
+
+  const porVerificar = useMemo(() => paresPorVerificar(selecionadas, alertas), [selecionadas, alertas]);
 
   const juntar = (e: FormEvent) => {
     e.preventDefault();
@@ -61,8 +85,9 @@ export function VerificadorInteracoes({ fichas, ids, setIds, atc }: { fichas: Fi
           <>
             <h3 className="pt-section-heading font-semibold">Interações registadas</h3>
             {alertas.length === 0
-              ? <p className="font-medium">Sem interações registadas entre estes fármacos.</p>
+              ? porVerificar.length === 0 && <p className="font-medium">Sem interações registadas entre estes fármacos.</p>
               : <ul className="divide-y divide-line">{alertas.map((a, n) => <Alerta key={n} a={a} />)}</ul>}
+            {porVerificar.length > 0 && <NaoVerificado pares={porVerificar} />}
             <h3 className="pt-section-heading font-semibold mt-4">Possível duplicação terapêutica</h3>
             <div data-testid="duplicacoes">
               {dup.length === 0

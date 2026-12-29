@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import { categoriaAleitamento, categoriaGravidez, categoriaPediatria, separarGravidez, linhasIndice } from "../../../app/src/domain/indices";
 import { codigoDe, cmpc, dciSemFicha, listaPT, separarDci } from "../../../app/src/domain/classificacao";
-import { escaloes } from "../../../app/src/domain/renal";
+import { escaloes, escaloesAplicaveis } from "../../../app/src/domain/renal";
 import { normalizarFicha } from "../../../app/src/services/dados";
 import type { Classificacao, EstadoDci, FichaV1 } from "../../../app/src/types/medicamento";
 // @ts-expect-error módulo JavaScript sem tipos
@@ -49,10 +49,22 @@ const fichas = brutas.map((x) => normalizarFicha(x)!) as FichaV1[];
 const c: Classificacao = { grupos: {}, ...PT, revisaoBase: null };
 const pt = listaPT(c);
 
+interface BandaV1 { t: string; lo: number | null; hi: number | null; tfg: boolean; cont: boolean }
+const renalV1 = vm.runInNewContext([
+  ...["function bands(", "const BAND_COND=", "function bandFora(", "function bandHits(", "const BAND_P=", "const BAND_UN=", "function bandLim0(", "const BAND_KW=", "function bandKw(", "function bandLim("].map(trecho),
+  "({bands,bandHits})",
+].join("\n")) as { bands: (s?: string) => BandaV1[]; bandHits: (B: BandaV1[], r: { cg: number; egfr: number }) => { b: BandaV1 }[] };
+
 describe("paridade v1 ↔ v2", () => {
   it("escalões renais: a mesma divisão do texto em todas as fichas", () => {
-    const bands = vm.runInNewContext(["const BAND_P=[];", trecho("function bands("), "function bandLim(){return [null,null]}", "bands"].join("\n")) as (s?: string) => { t: string }[];
-    for (const d of fichas) expect(escaloes(d.ir).map((e) => e.texto), d.id).toEqual(Array.from(bands(d.ir), (b) => b.t));
+    for (const d of fichas) expect(escaloes(d.ir).map((e) => e.texto), d.id).toEqual(Array.from(renalV1.bands(d.ir), (b) => b.t));
+  });
+  it("escalões renais: os mesmos limites e as mesmas regras destacadas, em todas as fichas e de 3 a 120 mL/min", () => {
+    for (const d of fichas) {
+      const L = escaloes(d.ir), B = Array.from(renalV1.bands(d.ir));
+      expect(L.map((e) => [e.min, e.max, e.usaTfg, e.continua]), d.id).toEqual(B.map((b) => [b.lo, b.hi, b.tfg, b.cont]));
+      for (let v = 3; v <= 120; v += 1.5) expect(escaloesAplicaveis(L, { cg: v, tfge: v }).map((h) => h.escalao.texto), `${d.id} ${v}`).toEqual(Array.from(renalV1.bandHits(B, { cg: v, egfr: v }), (h) => h.b.t));
+    }
   });
   it("subgrupo de cada ficha", () => {
     for (const d of fichas) expect(codigoDe(d, c, pt), d.id).toBe(v1.codeOf(d));

@@ -1,14 +1,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { calcularRenal, type DadosRenais } from "../domain/renal";
 
-/** Valores guardados no mesmo formato e na mesma chave da v1, para passarem de uma versão para a outra. */
+/**
+ * Valores no mesmo formato e na mesma chave da v1. Ficam só na sessão do separador (sessionStorage): os dados de um
+ * doente não podem aplicar-se ao seguinte sem se dar por isso. O que versões anteriores guardavam é apagado.
+ */
 interface ValoresV1 { age?: string; sex?: string; wt?: string; ht?: string; scr?: string; u?: string; wm?: string; r1?: boolean }
 const CHAVE = "prontuario-renal";
 const num = (s?: string) => { const n = parseFloat(String(s ?? "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 export const f0 = (x?: number) => (x !== undefined && Number.isFinite(x) ? Math.round(x).toLocaleString("pt-PT") : "—");
 const f1 = (x?: number) => (x !== undefined && Number.isFinite(x) ? x.toLocaleString("pt-PT", { maximumFractionDigits: 1 }) : "—");
 
-function ler(): ValoresV1 { try { return JSON.parse(localStorage.getItem(CHAVE) || "{}") || {}; } catch { return {}; } }
+function ler(): ValoresV1 { try { localStorage.removeItem(CHAVE); return JSON.parse(sessionStorage.getItem(CHAVE) || "{}") || {}; } catch { return {}; } }
 
 export function paraDados(v: ValoresV1): DadosRenais {
   return {
@@ -25,9 +28,18 @@ export type ValoresRenais = ValoresV1;
 /** Estado da calculadora, partilhado entre a tabela de escalões da posologia e a própria calculadora. */
 export function useFuncaoRenal() {
   const [v, setV] = useState<ValoresV1>(ler);
-  useEffect(() => { try { localStorage.setItem(CHAVE, JSON.stringify(v)); } catch { /* indisponível */ } }, [v]);
+  useEffect(() => { try { sessionStorage.setItem(CHAVE, JSON.stringify(v)); } catch { /* indisponível */ } }, [v]);
   const r = useMemo(() => calcularRenal(paraDados(v)), [v]);
-  return { v, setV, r };
+  const limpar = () => setV({});
+  return { v, setV, r, limpar };
+}
+
+/** Dados do doente em uso, para se confirmar que são os do doente atual. */
+export function DoenteEmUso({ estado: { v, limpar } }: { estado: FuncaoRenal }) {
+  return (
+    <span data-testid="doente-em-uso">Doente: {v.age} anos, {v.sex === "F" ? "feminino" : "masculino"}, {v.wt} kg{v.ht ? `, ${v.ht} cm` : ""}, creatinina {v.scr} {v.u === "umol" ? "µmol/L" : "mg/dL"}.{" "}
+      <button type="button" onClick={limpar} className="text-acc underline min-h-8 font-medium">Novo doente</button></span>
+  );
 }
 export type FuncaoRenal = ReturnType<typeof useFuncaoRenal>;
 
@@ -38,7 +50,10 @@ export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: Func
 
   return (
     <div id={id} className="mt-4 rounded-xl border border-line p-4 scroll-mt-4" data-testid="calc-renal">
-      <h4 className="font-semibold mb-3">Calculadora da função renal</h4>
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h4 className="font-semibold">Calculadora da função renal</h4>
+        <button type="button" onClick={estado.limpar} className="min-h-11 rounded-lg border border-line px-3 text-sm font-medium">Novo doente</button>
+      </div>
       {ir && <p className="text-sm text-mut mb-3">O escalão correspondente fica destacado na tabela de insuficiência renal, acima.</p>}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
         <label>Idade (anos)<input className={campo} inputMode="decimal" value={v.age ?? ""} onChange={set("age")} name="idade" /></label>
@@ -60,7 +75,7 @@ export function CalculadoraRenal({ ir, estado, id }: { ir?: string; estado: Func
             </dl>
           </>
         )}
-        <p className="text-xs text-mut mt-3">Fórmulas: Cockcroft-Gault (1976); CKD-EPI 2021 sem coeficiente racial (Inker et al., NEJM 2021). Não usar em lesão renal aguda ou creatinina instável. Os valores ficam apenas neste navegador.</p>
+        <p className="text-xs text-mut mt-3">Fórmulas: Cockcroft-Gault (1976); CKD-EPI 2021 sem coeficiente racial (Inker et al., NEJM 2021). Não usar em lesão renal aguda ou creatinina instável. Os valores ficam só neste separador e apagam-se quando o fechar ou com «Novo doente».</p>
       </div>
     </div>
   );
