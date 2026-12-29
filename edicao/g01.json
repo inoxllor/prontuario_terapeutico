@@ -2562,16 +2562,16 @@
 "prec": "Periodo de espera de pelo menos 4 semanas entre o final do tratamento com brivudina e o início das fluoropirimidinas. Não deve ser usada se as lesões cutâneas já estiverem completamente desenvolvidas. Usar com precaução em doentes com doenças hepáticas crónicas como hepatite; estender o tratamento além de 7 dias aumenta o risco de hepatite. Contém lactose, pelo que não deve ser tomado por doentes com problemas hereditários raros de intolerância à galactose, deficiência de lactase de Lapp ou malabsorção de glucose-galactose.",
 "intx": "Fluoropirimidinas e flucitosina: toxicidade aumentada potencialmente fatal; não administrar em simultâneo e respeitar um intervalo de 4 semanas. Medicamentos dopaminérgicos e/ou doença de Parkinson: possível aparecimento de coreia.",
 "int": [],
-"pos": "Tratamento precoce do herpes zoster agudo em doentes adultos imunocompetentes: um comprimido de Bridic, uma vez por dia, durante sete dias, via oral, todos os dias aproximadamente à mesma hora do dia, duração de 7 dias (tratamento de curta duração).",
-"ir": "Moderada a grave: não é necessário ajuste de dose, segundo a fonte.",
-"ih": "Moderada a grave: não é necessário ajuste de dose, segundo a fonte.",
-"ped": "Contraindicado em crianças com idades compreendidas entre os 0 e os 18 anos.",
+"pos": "Herpes zoster agudo (adultos imunocompetentes): 125 mg (1 comprimido) PO 1×/dia, durante 7 dias, sempre à mesma hora.\nQuando iniciar: de preferência nas primeiras 72 h após as lesões cutâneas ou 48 h após as vesículas.\nDuração: não repetir após o primeiro ciclo de 7 dias.",
+"ir": "Moderada a grave: sem ajuste de dose.",
+"ih": "Moderada a grave: sem ajuste de dose.",
+"ped": "0–18 anos: contraindicado.",
 "gr": "Contraindicada durante a gravidez.",
 "al": "Contraindicada nas mulheres que estão a amamentar.",
 "tags": "rascunho-cima, traducao-automatica",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/64917/FT_64917.html",
-"fonte": "RCM português de Bridic 125 mg comprimido (Infomed, MED ID 33686), consultado em 17-12-2026. Ficha técnica NERVINEX 125 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 64917), de 28-05-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir do RCM português (Infomed); não revisto por humano. Campos ir, ih corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
+"fonte": "RCM português de Bridic 125 mg comprimido (Infomed, MED ID 33686), consultado em 17-12-2026. Ficha técnica NERVINEX 125 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 64917), de 28-05-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir do RCM português (Infomed); não revisto por humano. Campos ir, ih corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado. Posologia normalizada (Claude, 29-12-2026)."
 },
 {
 "id": "lamivudina-g1",

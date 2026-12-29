@@ -93,3 +93,16 @@ Ficheiro à parte, `atc.json` na raiz (não altera as fichas; copiado para `data
 - Esquema v2: `paraV2(ficha, atc)` preenche `atc` com `{ valor: [...], proveniencia: "nao-validada", fonte }`; sem código → `null`.
 - Interface: a monografia mostra os códigos (ligação à página da OMS), a fonte, as datas, a concordância com a EMA e "Não validado"; sem código mostra "Informação não disponível ou não validada.".
 - Método e escolhas: `docs/ATC.md`; termos de pesquisa em `scripts/atc/termos.txt`; escolhas manuais justificadas em `scripts/atc/escolhas.json`.
+
+## Norma da posologia (D48, 29-12-2026)
+
+Aplica-se a `pos`, `ir`, `ih` e `ped` de fármacos, associações, plantas e suplementos.
+
+- Uma linha por indicação: `Indicação: dose por toma ou por dia, via, frequência, duração. Início: … Máx.: …`, sempre por esta ordem. O que a fonte não dá omite-se, nunca se deduz.
+- Titulação, casos graves, idosos, duração e administração: frases curtas à parte, com rótulo (`Ajuste da dose:`, `Idosos:`, `Duração:`, `Administração:`).
+- Dose sempre em massa (mg, µg, g, UI); unidades só como complemento: `400 mg (2 comprimidos de 200 mg)`. Associações: mg de cada componente. Gotas, ml, % ou inalações quando a massa não se aplica. Sem dosagem por unidade na fonte: `[A fonte não indica a dosagem por unidade]`.
+- Formas fixas: PO, SL, IV, IM, SC; `1×/dia`; `cada 12 h` (não se converte em `2×/dia`); intervalos com traço (`400–800 mg`).
+- Renal: `ClCr a–b: …; <c: …` ou `TFG …`, com os limites da fonte.
+- Mudar a forma não muda a dose: nenhum número ou unidade desaparece ou muda sem ser assinalado.
+
+Exemplo: `Hipertensão arterial: 400 mg/dia PO, em 1 toma de manhã (preferencial) ou em 2 tomas, de manhã e à noite.`

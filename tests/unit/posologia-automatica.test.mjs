@@ -32,6 +32,15 @@ describe("verificar_posologia", () => {
   it("recusa uma dose que não está na fonte", () => {
     expect(verificar({ ...ok, pos: "Adultos: 100 mg por dia." }, "Adultos: 10 mg por via oral, uma vez por dia.").erros.join()).toMatch(/pos: números que não estão na fonte: 100/);
   });
+  it("exige a dose em massa quando a fonte conta comprimidos (D48)", () => {
+    const v = (pos, nome) => py(`from verificar_posologia import verificar
+print(json.dumps(verificar(D["c"], {"4.1": "Tratamento da dor moderada a intensa em adultos.", "4.2": "Adultos com dor moderada: tomar 2 comprimidos por via oral, no máximo 8 comprimidos por dia, com água."}, D["n"])))`, { c: { ...ok, pos }, n: nome }).erros.join();
+    const nome = "Captor 37,5 mg/325 mg comprimidos";
+    expect(v("Dor: 2 comprimidos, no máximo 8 comprimidos por dia.", nome)).toMatch(/só em unidades, sem a massa/);
+    expect(v("Dor: 75 mg + 650 mg (2 comprimidos) PO. Máx.: 300 mg + 2600 mg/dia (8 comprimidos).", nome)).toBe("");
+    expect(v("Dor: 80 mg + 650 mg (2 comprimidos) PO.", nome)).toMatch(/não estão na fonte: 80/);
+    expect(v("Dor: 2 comprimidos PO.", "Marca comprimidos")).toBe("");
+  });
   it("aceita em algarismos uma duração que a fonte dá por extenso, mas não uma inventada", () => {
     const fonte = "20 mg una vez al día durante un período de cuatro a ocho semanas; gástrica: seis semanas.";
     expect(verificar({ ...ok, pos: "Refluxo: 20 mg uma vez por dia, 4 a 8 semanas. Úlcera gástrica: 6 semanas." }, fonte).erros).toEqual([]);

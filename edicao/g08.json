@@ -1495,16 +1495,16 @@
   "prec": "Monitorização cuidadosa de tumores secretores de hormona de crescimento para detetar expansão tumoral; monitorização das concentrações séricas de IGF-I para evitar estado deficiente de hormona de crescimento; avaliação basal das enzimas hepáticas (ALT, AST, bilirrubina total e fosfatase alcalina) antes do início e controlo periódico durante o tratamento, suspendendo imediatamente se os valores atingirem pelo menos 5 vezes o limite superior normal (LSN) ou um aumento das transaminases de pelo menos 3 vezes o LSN associado a qualquer aumento da bilirrubina total sérica; risco de hipoglicemia em doentes diabéticos tratados com insulina ou hipoglicemiantes orais, podendo ser necessário ajuste de dose.",
   "intx": "Insulina ou hipoglicemiantes orais: risco de hipoglicemia devido ao efeito na sensibilidade à insulina; pode ser necessária uma redução da dose destes princípios ativos. Análogos da somatostatina: considerar a continuidade do tratamento.",
   "int": [],
-  "pos": "Acromegalia: administrar uma dose inicial de 80 mg de pegvisomant por via subcutânea sob supervisão médica, seguida de administração por via subcutânea uma vez ao dia de 10 mg reconstituído em 1 ml de disolvente, com ajustes de dose baseados nos níveis séricos de IGF-I medidos a cada 4 a 6 semanas e incrementos de 5 mg/dia (dispondo-se para as diferentes pautas posológicas de apresentações de 10 mg, 15 mg, 20 mg, 25 mg e 30 mg) para manter a concentração sérica de IGF-I dentro do intervalo normal adequado à idade e manutenção de resposta terapêutica ótima; dose máxima de 30 mg/dia.",
-  "ir": "A segurança e eficácia de SOMAVERT em doentes com insuficiência renal não foi estabelecida.",
-  "ih": "A segurança e eficácia de SOMAVERT em doentes com insuficiência hepática não foi estabelecida.",
-  "ped": "Não se estabeleceu a segurança e eficácia de SOMAVERT em crianças de 0 a 17 anos, não se dispondo de dados.",
+  "pos": "Acromegalia: 10 mg SC 1×/dia, após a dose inicial. Início: 80 mg SC, sob supervisão médica. Máx.: 30 mg/dia.\nAjuste da dose: aumentos de 5 mg/dia, segundo o IGF-I sérico medido a cada 4–6 semanas.\nApresentações (fonte): 10 mg, 15 mg, 20 mg, 25 mg e 30 mg.",
+  "ir": "Segurança e eficácia não estabelecidas.",
+  "ih": "Segurança e eficácia não estabelecidas.",
+  "ped": "0–17 anos: segurança e eficácia não estabelecidas.",
   "gr": "Não se recomenda utilizar SOMAVERT durante a gravidez, nem em mulheres em idade fértil que não estejam a utilizar métodos contracetivos.",
   "al": "Pegvisomant não se deve utilizar em mulheres em período de aleitamento.",
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "SC",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/02240001/FT_02240001.html",
-  "fonte": "Ficha técnica SOMAVERT 10 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 02240001), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "fonte": "Ficha técnica SOMAVERT 10 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 02240001), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano. Posologia normalizada (Claude, 29-12-2026)."
 },
 {
   "id": "somatostatina",

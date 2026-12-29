@@ -50,7 +50,7 @@ def main() -> None:
             if not n or not e_rascunho(f):
                 continue
             antigo = json.dumps(f, ensure_ascii=False, indent=k)
-            if antigo not in txt or verificar(n, secoes.get(f["id"], {}).get("secoes", {}))["erros"]:
+            if antigo not in txt or verificar(n, secoes.get(f["id"], {}).get("secoes", {}), secoes.get(f["id"], {}).get("nome") or "")["erros"]:
                 recusadas.append(f["id"])
                 continue
             novo = {**f, **{c: n[c] for c in (*CAMPOS, "tags", "fonte") if c in n}}
