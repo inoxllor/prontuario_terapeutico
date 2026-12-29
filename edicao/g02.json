@@ -689,7 +689,7 @@
   "ih": "Ligeira: precaução ao iniciar; se evoluir para moderada, suspender. Moderada: evitar. Grave: contraindicada.",
   "ped": "Não recomendada.",
   "gr": "Evitar.",
-  "tags": "antiparkinsonico, imao-b, serotoninergico",
+  "tags": "antiparkinsonico, imao-b, serotoninergico, imao",
   "fonte": "RCM Azilect (EMA), consultado em 11-12-2026; data de revisão do texto não indicada no documento.",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/azilect-epar-product-information_pt.pdf",
   "al": "Não se sabe se é excretada no leite humano; pode inibir a lactação (inibe a prolactina). Precaução em mulheres a amamentar.",
@@ -3399,7 +3399,7 @@
   "ped": "A FT não indica.",
   "gr": "Os dados existentes sobre a utilização da selegilina durante a gravidez no Ser Humano são insuficientes. A utilização durante a gravidez não está recomendada.",
   "al": "Desconhece-se se a selegilina é excretada no leite humano. A utilização durante o aleitamento não está recomendada.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, imao, serotoninergico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58113/FT_58113.html",
   "fonte": "RCM português de Selegilina Generis 5 mg Comprimidos 5 mg comprimido (Infomed, MED ID 31533), consultado em 17-12-2026. Ficha técnica PLURIMEN 5 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 58113), de 04-03-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3471,7 +3471,7 @@
   "ped": "A dose inicial é normalmente de 125 mg numa toma única à noite. Depois, em intervalos de 3 dias, a dose diária é aumentada gradualmente em 125 mg até o doente estar a tomar 500 mg/dia. Em seguida, em intervalos de 3 dias, a dose diária é aumentada em 125 mg até se obter o controlo ou até se atingir a dose máxima tolerada em crianças. Manutenção: Crianças até 2 anos: 250–500 mg (1–2 comprimidos); Crianças de 2–5 anos: 500–750 mg (2–3 comprimidos); Crianças de 6–9 anos: 750–1000 mg (3–4 comprimidos); Crianças com mais de 9 anos: 750–1500 mg (3–6 comprimidos).",
   "gr": "A primidona não deve ser utilizada em mulheres em idade fértil e em mulheres grávidas, exceto no caso de uma alternativa terapêutica menos teratogénica. A exposição pré-natal ao fenobarbital (principal metabolito) pode aumentar o risco de grandes malformações congénitas em aproximadamente 2 a 3 vezes, dependendo da dose, incluindo fenda palatina e leporina, malformações cardiovasculares, hipospadia, dismorfias faciais, efeitos sobre o tubo neural e anomalias digitais. Pode associar-se a bebés mais pequenos ou com comprimento reduzido, e perturbações no desenvolvimento neurológico. Quando utilizado no terceiro trimestre, podem ocorrer sintomas de abstinência no neonato (sedação, hipotonia, sucção deficiente) e síndrome hemorrágica nas primeiras 24 horas.",
   "al": "Não é recomendada devido ao risco de sedação que pode induzir dificuldades na sucção, responsáveis por baixo aumento de peso durante o período neonatal imediato.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, indutor-forte",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/18498/FT_18498.html",
   "fonte": "RCM português de Mysoline 250 mg comprimido (Infomed, MED ID 5850), consultado em 17-12-2026. Ficha técnica MYSOLINE 250 MG COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 18498), de 25-02-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3669,7 +3669,7 @@
   "ped": "Contraindicado em crianças e adolescentes até aos 18 anos de idade.",
   "gr": "Não recomendado durante a gravidez e em mulheres com potencial para engravidar que não utilizam métodos contracetivos. Se administrado na fase final da gravidez ou parto, podem ocorrer hipotermia, hipotonia e depressão respiratória moderada (Síndroma de Floppy Infant) no recém-nascido, bem como sintomas de abstinência pós-natais em caso de uso crónica no final da gravidez.",
   "al": "Não deve ser utilizado durante a amamentação, uma vez que o brotizolam e metabolitos são excretados no leite e não pode ser excluído risco para os recém-nascidos/lactentes.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58229/FT_58229.html",
   "fonte": "RCM português de Lendormin 0.25 mg comprimido (Infomed, MED ID 4954), consultado em 17-12-2026. Ficha técnica SINTONAL 0,25 mg comprimidos (AEMPS/CIMA, Espanha, nreg 58229), de 22-06-2020, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3693,7 +3693,7 @@
   "ped": "O clobazam não deve ser usado em crianças com idade inferior a 3 anos, exceto em casos excecionais para tratamento anticonvulsivante em que haja uma indicação imperiosa. Para crianças com menos de 6 anos de idade, não podem ser feitas recomendações de dosagem por não existir formulação apropriada à idade.",
   "gr": "O clobazam não é recomendado durante a gravidez e em mulheres em idade fértil que não utilizem contracepção. Atravessa a placenta e os estudos em animais demonstraram toxicidade reprodutiva. Se o tratamento continuar, deve ser utilizada a dose efetiva mais baixa. A administração durante o segundo e/ou terceiro trimestre pode causar movimento fetal reduzido e alterações na frequência cardíaca fetal. A administração na última fase da gravidez ou durante o parto pode causar depressão respiratória, sinais de sedação, hipotermia, hipotonia e dificuldades de alimentação no recém-nascido (síndrome da criança hipotónica), bem como dependência física e sintomas de abstinência se tomado por longos períodos.",
   "al": "O clobazam é eliminado no leite materno, pelo que a utilização deste medicamento durante este período não é recomendada.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/54862/FT_54862.html",
   "fonte": "RCM português de Castilium 10 mg comprimido (Infomed, MED ID 1494), consultado em 17-12-2026. Ficha técnica NOIAFREN 10 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 54862), de 09-10-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3717,7 +3717,7 @@
   "ped": "Flurazepam não se destina a utilização pediátrica.",
   "gr": "Não deve ser utilizado durante a gravidez, especialmente durante o primeiro e último trimestre, salvo se absolutamente indispensável. Se prescrito a mulher em idade fértil, deve ser avisada para contactar o médico para descontinuar a terapêutica se engravidar ou planear engravidar. Doses altas no último trimestre ou parto podem causar irregularidades na frequência cardíaca fetal, hipotonia, sucção pobre, hipotermia e depressão respiratória moderada no recém-nascido. O uso crónico no final da gravidez pode causar dependência física e sintomas de privação pós-natais.",
   "al": "Não existem dados da passagem do flurazepam para o leite materno, mas a sua passagem pode ser esperada tal como outras benzodiazepinas. A utilização a mães a amamentar deve ser evitada, se possível.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/50234/FT_50234.html",
   "fonte": "RCM português de Dalmadorm 30 mg cápsula (Infomed, MED ID 2338), consultado em 17-12-2026. Ficha técnica DORMODOR 30 mg CAPSULAS DURAS (AEMPS/CIMA, Espanha, nreg 50234), de 04-06-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3741,7 +3741,7 @@
   "ped": "<18 anos: contraindicado (segurança e eficácia não estabelecidas).",
   "gr": "Contraindicado no primeiro trimestre; não recomendado no resto da gravidez. No fim da gravidez ou no parto: hipotonia, dificuldade em mamar, depressão respiratória, hipotermia e abstinência neonatal; vigiar o recém-nascido.",
   "al": "Excretado no leite: interromper a amamentação ou o tratamento.",
-  "tags": "rascunho-cima",
+  "tags": "rascunho-cima, benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/57017/FT_57017.html",
   "fonte": "RCM português de Dormonoct 1 mg comprimido (Infomed, MED ID 2806), consultado em 17-12-2026. Ficha técnica SOMNOVIT 1 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 57017), de 24-10-2019, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8. Não validado."
@@ -3765,7 +3765,7 @@
   "ped": "Não recomendado para utilização em crianças e adolescentes com idade inferior a 18 anos devido a dados insuficientes de segurança e eficácia.",
   "gr": "A exposição uterina a benzodiazepinas pode estar associada a malformações, embora os dados sejam inconsistentes e estudos posteriores não forneçam evidência clara. Notificada a presença de síndrome de latente hipotónico ou sintomas de privação neonatais em latentes expostos na última fase do terceiro trimestre ou durante o parto. Se for utilizado durante a gravidez ou se a doente ficar grávida, deve ser informada do perigo potencial para o feto.",
   "al": "Triazolam não deve ser utilizado por mães a amamentar.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/58118/FT_58118.html",
   "fonte": "RCM português de Halcion 0.25 mg comprimido (Infomed, MED ID 4113), consultado em 17-12-2026. Ficha técnica HALCION 0,125 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 58118), de 18-09-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3819,7 +3819,7 @@
   "ped": "Contraindicado em crianças com menos de 1 ano de idade.",
   "gr": "O uso de levomepromazina não é recomendada durante a gravidez e em mulheres em idade fértil que não utilizam métodos contracetivos, a menos que os benefícios superem os potenciais riscos. Relatados distúrbios respiratórios, sintomas atropínicos e alterações neurológicas (incluindo sintomas extrapiramidais) em recém-nascidos expostos no terceiro trimestre. Os recém-nascidos devem ser monitorizados cuidadosamente.",
   "al": "As fenotiazinas podem ser excretadas no leite materno, portanto, a amamentação não é recomendada durante o tratamento com levomepromazina.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/44275/FT_44275.html",
   "fonte": "RCM português de Nozinan 25 mg/1 ml solução injetável (Infomed, MED ID 6293), consultado em 17-12-2026. Ficha técnica SINOGAN 100 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 44275), de 10-09-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3849,7 +3849,7 @@
   "ped": "Esquizofrenia em adolescentes a partir dos 15 anos: Dose inicial de 3 mg 1×/dia, administrada de manhã. Adolescentes com peso < 51 kg: dose diária máxima de 6 mg. Adolescentes com peso ≥ 51 kg: dose diária máxima de 12 mg. Aumentos de 3 mg/dia em intervalos de 5 dias ou mais. Não recomendado em adolescentes entre 12 e 14 anos com esquizofrenia. Sem recomendação de uso específica em crianças com menos de 12 anos para esquizofrenia. Transtorno esquizoafetivo: Não estudado nem estabelecido em pacientes de 12–17 anos. Sem recomendação de uso específica em crianças com menos de 12 anos.",
   "gr": "Não existem dados suficientes sobre a utilização em mulheres grávidas. Não foi teratógeno em animais, mas observou-se outra toxicidade reprodutiva. Os recém-nascidos expostos no terceiro trimestre correm o risco de sintomas extrapiramidais e/ou de abstinência, exigindo vigilância estreita. Não deve ser utilizado durante a gravidez salvo se claramente necessário, e a interrupção não deve ser repentina.",
   "al": "Excreta-se no leite materno em grau suscetível de produzir efeitos no lactente se administrado a mulheres lactantes. Não deve ser utilizado durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/107395041/FT_107395041.html",
   "fonte": "Ficha técnica INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA (AEMPS/CIMA, Espanha, nreg 107395041), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3879,7 +3879,7 @@
   "ped": "A dose recomendada é metade da dose referida para adultos. A experiência da administração deste fármaco a doentes pediátricos com menos de 3 anos de idade é muito limitada.",
   "gr": "A segurança da administração de pimozida durante a gravidez não foi estabelecida. Os estudos em animais revelaram toxicidade reprodutiva. Não deve ser administrado a mulheres com possibilidade de engravidarem, particularmente durante o primeiro trimestre de gravidez, exceto se os benefícios para a mãe se sobrepusessem aos potenciais riscos para o feto. Recém-nascidos expostos a antipsicóticos no terceiro trimestre estão em risco de reações adversas (sintomas extrapiramidais, sintomas de abstinência, agitação, hipertonia, hipotonia, tremor, sonolência, dificuldade respiratória ou perturbações da alimentação), exigindo monitorização cuidadosa.",
   "al": "Orap Forte pode ser excretado através do leite materno. No caso de ser essencial a administração de Orap Forte, a amamentação deverá ser interrompida.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49504/FT_49504.html",
   "fonte": "RCM português de Orap Forte 4 mg comprimido (Infomed, MED ID 6466), consultado em 17-12-2026. Ficha técnica ORAP FUERTE 4 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 49504), de 13-10-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3909,7 +3909,7 @@
   "ped": "Não recomendado em crianças e adolescentes.",
   "gr": "Não deve utilizar-se durante a gravidez por falta de estabelecimento da segurança e por evidência de diminuição da fertilidade das crias em animais. Os neonatos expostos no terceiro trimestre podem apresentar reações adversas, incluindo sintomas extrapiramidais e de privação, exigindo monitorização cuidadosa.",
   "al": "Não se realizaram estudos em mulheres em período de lactação, mas é de esperar que o sertindol seja excretado no leite materno; se o tratamento for necessário, deve considerar-se a interrupção da amamentação.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61584/FT_61584.html",
   "fonte": "Ficha técnica SERDOLECT 12 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 61584), de 14-09-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -3939,7 +3939,7 @@
   "ped": "População pediátrica: É aconselhável a solução oral, em média 5 mg/Kg/dia, dividida em 3 ou 4 tomas. A eficácia e segurança da sulpirida não foram completamente estudadas, pelo que deve ter-se particular atenção aquando da prescrição a crianças.",
   "gr": "A utilização de sulpirida não é recomendada durante a gravidez e em mulheres com potencial para engravidar que não utilizam métodos contracetivos eficazes, a menos que os benefícios justifiquem os potenciais riscos. Recém-nascidos expostos a antipsicóticos no terceiro trimestre estão em risco de reações adversas, incluindo sintomas extrapiramidais e/ou de abstinência, exigindo monitorização cuidadosa.",
   "al": "A sulpirida é excretada no leite materno em quantidades elevadas, nalguns casos muito acima do valor aceitável de 10% da dose ajustada ao peso materno. Deve ser tomada uma decisão sobre a descontinuação da amamentação ou a abstenção da terapêutica com sulpirida, tendo em conta o benefício da amamentação para a criança e o benefício da terapêutica para a mulher.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48558/FT_48558.html",
   "fonte": "RCM português de Dogmatil 50 mg cápsula (Infomed, MED ID 2762), consultado em 18-12-2026. Ficha técnica DOGMATIL FUERTE 200 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 48558), de 27-09-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3969,7 +3969,7 @@
   "ped": "Segurança e eficácia em doentes pediátricos com esquizofrenia não estabelecidas. Em crianças e adolescentes com 10–17 anos, indicada para episódios de mania ou mistos na perturbação bipolar conforme posologia própria.",
   "gr": "Não se recomenda a administração de ziprasidona durante a gravidez, a não ser que o benefício esperado compense o risco potencial para o feto. Os recém-nascidos expostos a antipsicóticos durante o terceiro trimestre de gravidez estão em risco de reações adversas como sintomas extrapiramidais e/ou de abstinência, pelo que devem ser monitorizados cuidadosamente. Ziprasidona não deve ser utilizada durante a gravidez a menos que seja claramente necessário, e a descontinuação não deve ser abrupta.",
   "al": "As doentes devem ser aconselhadas a não amamentar se estiverem a receber ziprasidona. Se o tratamento for necessário, deverá interromper-se o aleitamento.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/80958/FT_80958.html",
   "fonte": "RCM português de Zeldox 60 mg cápsula (Infomed, MED ID 33213), consultado em 18-12-2026. Ficha técnica ZIPRASIDONA CINFA 20 MG CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 80958), de 03-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -3999,7 +3999,7 @@
   "ped": "Acetato de zuclopentixol (injetável de ação curta) não é recomendado em crianças devido à ausência de experiência clínica.",
   "gr": "Acetato de zuclopentixol não deve ser administrado durante a gravidez a menos que os benefícios esperados para a doente compensem os riscos teóricos para o feto. Os recém-nascidos expostos a antipsicóticos durante o terceiro trimestre de gravidez estão em risco de reações adversas, incluindo sintomas extrapiramidais e/ou sintomas de abstinência, exigindo monitorização cuidadosa.",
   "al": "O aleitamento pode ser mantido durante a terapêutica com o acetato de zuclopentixol se for considerado de importância clínica, uma vez que a concentração no leite materno é baixa e não é provável que afete a criança (dose inferior a 1% da dose materna corrigida relativamente ao peso), mas é recomendada a observação da criança, particularmente nas primeiras 4 semanas após o nascimento.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antipsicotico",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/60875/FT_60875.html",
   "fonte": "RCM português de Cisordinol Acutard 50 mg/1 ml solução injetável (Infomed, MED ID 1840), consultado em 18-12-2026. Ficha técnica CLOPIXOL ACUFASE 50 mg/ml SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 60875), de 09-10-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4029,7 +4029,7 @@
   "ped": "Não se recomenda a utilização de clomipramina em crianças e adolescentes (0–17 anos de idade) no tratamento de estados depressivos, fobias, ataques de pânico, cataplexia acompanhada de narcolepsia e condições dolorosas crónicas. Não existem dados disponíveis em crianças com menos de 5 anos de idade para enurese noturna.",
   "gr": "Clomipramina deve ser evitada durante a gravidez, exceto em caso de os benefícios previstos justificarem os potenciais riscos para o feto. Os recém-nascidos cujas mães tenham sido submetidas a tratamento com antidepressivos tricíclicos até ao termo apresentaram sintomas de abstinência (dispneia, letargia, cólicas, irritabilidade, hipotensão ou hipertensão e tremores/espasmos/convulsões). Para evitar tais sintomas, deve proceder-se ao desmame gradual pelo menos 7 semanas antes da data prevista para o termo.",
   "al": "Uma vez que a substância ativa passa ao leite materno, o tratamento com clomipramina deve ser gradualmente retirado, ou deve-se proceder ao desmame da criança, caso a doente se encontre a amamentar.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antidepressivo-triciclico, serotoninergico",
   "vias": "PO, IV, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/49656/FT_49656.html",
   "fonte": "RCM português de Anafranil 75 mg comprimido de libertação prolongada (Infomed, MED ID 408), consultado em 18-12-2026. Ficha técnica ANAFRANIL 10 MG COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 49656), de 26-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4059,7 +4059,7 @@
   "ped": "Não se recomenda a utilização de imipramina em crianças e adolescentes (0–17 anos de idade) no tratamento da depressão, crises de pânico, estados dolorosos crónicos e terrores noturnos. Na enurese noturna, contraindicado/não recomendado em crianças com menos de 5 anos de idade por falta de experiência.",
   "gr": "O tratamento com imipramina deve ser evitada durante a gravidez, a menos que os benefícios esperados justifiquem o potencial risco para o feto, pois a imipramina pode causar perturbações do desenvolvimento. Recém-cuidados cujas mães tomaram antidepressivos tricíclicos até ao parto apresentaram sintomas de abstinência (dispneia, letargia, cólicas, irritabilidade, hipotensão ou hipertensão, tremor ou espasmos), pelo que deve, se possível, ser gradualmente retirado pelo menos 7 semanas antes da data prevista para o parto.",
   "al": "Dado que a imipramina e o seu metabolito desmetilimipramina passam para o leite materno em pequenas quantidades, deve suspender-se, gradualmente, o tratamento com imipramina ou aconselhar-se a mãe a cessar a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antidepressivo-triciclico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/40366/FT_40366.html",
   "fonte": "RCM português de Tofranil 10 mg comprimido revestido (Infomed, MED ID 8526), consultado em 18-12-2026. Ficha técnica TOFRANIL 10 mg COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 40366), de 15-09-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4089,7 +4089,7 @@
   "ped": "Não recomendado em crianças menores de 18 anos.",
   "gr": "Não deve utilizar-se durante a gravidez a não ser que a situação clínica da mulher o requeira. As mulheres em idade fértil devem utilizar métodos contracetivos efetivos durante o tratamento. O tratamento deve ser suspenso pelo menos 7 semanas antes da data prevista do parto para impedir sintomas no recém-nascido.",
   "al": "A maprotilina é excretada no leite humano, atingindo concentrações superiores às do sangue. As mães em tratamento com maprotilina não devem amamentar.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antidepressivo-triciclico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/51648/FT_51648.html",
   "fonte": "Ficha técnica LUDIOMIL 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 51648), de 15-09-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -4149,7 +4149,7 @@
   "ped": "Não recomendado em crianças e adolescentes com idade inferior a 18 anos.",
   "gr": "A nortriptilina não deve ser administrada durante a gravidez, exceto nos casos em que os benefícios esperados para a doente prevaleçam sobre os riscos potenciais para o feto. A administração de doses altas de antidepressivos tricíclicos no terceiro trimestre pode causar efeitos no recém-nascido, incluindo distúrbios comportamentais, síndrome de abstinência neonatal (irritabilidade, hipertonia, tremor, respiração irregular, reflexo de sucção fraco e sintomas anticolinéricos), letargia e retenção urinária.",
   "al": "O aleitamento pode ser continuado durante a terapêutica com nortriptilina se considerada de importância clínica, uma vez que se encontra no leite materno apenas em baixas concentrações (dose ingerida pela criança cerca de 2% da dose diária materna relativamente ao peso) e é provável que não venha a afetar a criança, mas a observação da criança é recomendada principalmente nas quatro primeiras semanas de vida.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antidepressivo-triciclico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/48462/FT_48462.html",
   "fonte": "RCM português de Norterol 25 mg comprimido revestido (Infomed, MED ID 6247), consultado em 18-12-2026. Ficha técnica NORFENAZIN 10 MG COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 48462), de 24-07-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4203,7 +4203,7 @@
   "ped": "Trimipramina não deve ser usada no tratamento de crianças e adolescentes menores de 18 anos.",
   "gr": "Não se recomenda utilizar trimipramina durante a gravidez, a menos que seja claramente necessário e após cuidadosa avaliação benefício/risco. Podem ocorrer dificuldades de adaptação, sintomas de abstinência, alterações respiratórias e gastrointestinais em recém-nascidos cujas mães foram tratadas no final da gravidez.",
   "al": "Os dados físico-químicos sugerem excreção no leite materno, não podendo excluir-se risco para o lactente. Deve decidir-se entre interromper a amamentação ou interromper o tratamento ponderando os benefícios para a criança e para a mulher.",
-  "tags": "rascunho-cima, traducao-automatica, qt",
+  "tags": "rascunho-cima, traducao-automatica, qt, antidepressivo-triciclico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/40115/FT_40115.html",
   "fonte": "Ficha técnica SURMONTIL 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA (AEMPS/CIMA, Espanha, nreg 40115), de 03-07-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -4227,7 +4227,7 @@
   "ped": "Devido à falta de dados clínicos disponíveis, moclobemida não é recomendada em crianças.",
   "gr": "Estudos de reprodução em animais não revelaram risco para o feto, mas a segurança da administração de moclobemida durante a gravidez não foi estabelecida. Devem ser avaliados os benefícios da terapêutica face aos potenciais riscos para o feto.",
   "al": "Apenas uma pequena quantidade de moclobemida passa para o leite materno (aproximadamente 1/30 da dose da mãe quando corrigida de acordo com o peso corporal). Os benefícios da continuidade da terapêutica para uma mulher que esteja a amamentar devem ser avaliados face aos possíveis riscos para a criança.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, imao, serotoninergico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59169/FT_59169.html",
   "fonte": "RCM português de Aurorix 150 mg comprimido revestido por película (Infomed, MED ID 724), consultado em 18-12-2026. Ficha técnica MANERIX 150 COMPRIMIDOS RECUBIERTOS CON PELICULA. (AEMPS/CIMA, Espanha, nreg 59169), de 12-06-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4251,7 +4251,7 @@
   "ped": "Fluvoxamina não deve ser administrada em crianças e adolescentes de idade inferior a 18 anos no tratamento do episódio depressivo major. Em crianças a partir dos 8 anos e em adolescentes com Perturbação Obsessivo-Compulsiva existem dados limitados sobre uma dose até 100 mg, 2×/dia, durante 10 semanas.",
   "gr": "Fluvoxamina não deve ser utilizada durante a gravidez exceto se a condição clínica da mulher necessite de tratamento com fluvoxamina. Dados sugerem aumento do risco de hipertensão pulmonar persistente do recém-nascido (HPPN) e hemorragia pós-parto, além de sintomas de privação em recém-nascidos após exposição no fim da gravidez.",
   "al": "A fluvoxamina é excretada em pequenas quantidades no leite materno, pelo que o medicamento não deve ser usado por mulheres que amamentam.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, isrs, serotoninergico",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63277/FT_63277.html",
   "fonte": "RCM português de Dumyrox 100 mg comprimido revestido por película (Infomed, MED ID 2872), consultado em 18-12-2026. Ficha técnica FLUVOXAMINA SANDOZ 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 63277), de 07-03-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4347,7 +4347,7 @@
   "ped": "Não recomendado em crianças com menos de 12 anos de idade",
   "gr": "A hidromorfona não deve ser utilizada durante a gravidez e no trabalho de parto, devido às alterações na contractilidade uterina e risco de depressão respiratória neonatal, a menos que seja claramente necessária. A utilização prolongada durante a gravidez pode resultar em síndrome de abstinência neonatal.",
   "al": "Pequenas quantidades de hidromorfona são excretadas no leite materno. Hidromorfona não deve, portanto, ser tomado por mães lactantes. Se este medicamento tiver de ser tomado, a amamentação deve ser interrompida.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, opioide, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/86200/FT_86200.html",
   "fonte": "RCM português de Edunix 16 mg comprimido de libertação prolongada (Infomed, MED ID 659586), consultado em 18-12-2026. Ficha técnica EDUNIX 1,3 MG CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 86200), de 14-04-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4617,7 +4617,7 @@
   "ped": "Não recomendado em menores de 18 anos.",
   "gr": "Não deve utilizar-se durante a gravidez a menos que os benefícios para a mãe superem os possíveis riscos para o feto.",
   "al": "Deve interromper-se o período de amamentação durante o tratamento com este medicamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, levodopa",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/79647/FT_79647.html",
   "fonte": "Ficha técnica LEVODOPA/CARBIDOPA/ENTACAPONA CINFA 100 MG/25 MG/200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 79647), de 30-09-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -4665,7 +4665,7 @@
   "ped": "Dol-u-ron Forte não deve ser utilizado em crianças e adolescentes com idade inferior a 18 anos.",
   "gr": "Dol-u-ron Forte deve ser apenas administrado durante a gravidez – especialmente no primeiro trimestre – quando for indicado e após avaliar cuidadosamente os benefícios versus os riscos, uma vez que se observou associação entre malformações do trato respiratório e codeína. É contraindicado em mulheres em estadio avançado da gravidez ou em risco de parto prematuro devido ao risco de depressão respiratória no recém-nascido. O uso prolongado pode levar a dependência e a administração repetida no último trimestre pode provocar sintomas de abstinência no recém-nascido.",
   "al": "Dol-u-ron Forte não deverá ser utilizado durante a amamentação e está contraindicado. O paracetamol, a codeína e a morfina são excretados no leite materno. Em metabolizadores ultrarrápidos de CYP2D6, níveis elevados de morfina no leite materno podem resultar em sintomas de toxicidade por opiáceos nos lactentes, os quais podem ser fatais.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, opioide, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/63118/FT_63118.html",
   "fonte": "RCM português de Dol-U-Ron Forte 500 mg + 30 mg cápsula (Infomed, MED ID 12852), consultado em 18-12-2026. Ficha técnica ANALGIPLUS 500 mg/30 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 63118), de 17-02-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4737,7 +4737,7 @@
   "ped": "≥12 anos: dose do adulto; <12 anos: não recomendado.",
   "gr": "Não usar na gravidez.",
   "al": "Não usar durante o aleitamento, ou interromper a amamentação; após uma dose única, não é geralmente necessário interromper.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, serotoninergico, opioide, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/75629/FT_75629.html",
   "fonte": "RCM português de Grizela 75 mg + 650 mg comprimido efervescente (Infomed, MED ID 581202), consultado em 18-12-2026. Ficha técnica CAPTOR 37,5 MG/325 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 75629), de 12-02-2025, consultada em 17-12-2026. Confirmar no RCM português. Texto resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8 do RCM português (75 mg + 650 mg) e da ficha técnica espanhola (37,5 mg + 325 mg e intervalo de 12 horas na insuficiência renal). Não validado."
@@ -4809,7 +4809,7 @@
   "ped": "A segurança e eficácia de Buprenorfina + Naloxona Generis em crianças com menos de 15 anos de idade não foram ainda estabelecidas. Não existem dados disponíveis.",
   "gr": "A quantidade de dados sobre a utilização em mulheres grávidas é limitada ou inexistente. A buprenorfina pode induzir depressão respiratória no recém-nascido perto do final da gravidez, mesmo após administração curta. A administração prolongada nos últimos três meses pode provocar síndrome de abstinência neonatal prolongada. Deve considerar-se monitorização neonatal durante vários dias. A buprenorfina + naloxona apenas deverá ser administrada durante a gravidez se o potencial benefício for superior ao potencial risco para o feto, após avaliação médica.",
   "al": "Desconhece-se se a naloxona é excretada no leite humano. A buprenorfina e metabolitos são excretados no leite humano. Em ratos, a buprenorfina demonstrou inibir a lactação. Consequentemente, a amamentação deve ser descontinuada durante o tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, opioide, sedativo",
   "vias": "SL",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/84793/FT_84793.html",
   "fonte": "RCM português de Buprenorfina + Naloxona Generis 2 mg + 0.5 mg comprimido sublingual (Infomed, MED ID 624022), consultado em 18-12-2026. Ficha técnica BUPRENORFINA/NALOXONA AUROVITAS 2 MG/0,5 MG COMPRIMIDOS SUBLINGUALES EFG (AEMPS/CIMA, Espanha, nreg 84793), de 27-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4881,7 +4881,7 @@
   "ped": "Não recomendado em crianças.",
   "gr": "A administração de bromazepam pode ser considerada durante a gravidez, desde que as indicações terapêuticas e a posologia sejam estritamente respeitadas. Existe o risco de malformações congénitas e fendas palatinas associadas às benzodiazepinas no primeiro trimestre (embora dados de coorte não indiquem aumento de malformações graves, estudos caso-controlo mostram risco de fenda palatina <2/1000). O tratamento com doses altas no 2.º e/ou 3.º trimestres pode causar redução de movimentos fetais e variabilidade da frequência cardíaca fetal. A administração na fase final da gravidez, mesmo em doses baixas, pode causar síndrome da criança hipotónica (hipotonia axial, dificuldades de sucção, baixo aumento de peso, reversíveis mas com duração de 1 a 3 semanas) e sintomas de privação neonatais (hiperexcitabilidade, agitação, tremores). Devem evitar-se doses altas na última fase da gravidez e monitorizar o recém-nascido.",
   "al": "Como o bromazepam é excretado no leite materno, não se recomenda a amamentação durante o tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, benzodiazepina, sedativo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/73132/FT_73132.html",
   "fonte": "RCM português de Bromalex 1.5 mg comprimido (Infomed, MED ID 1200), consultado em 21-12-2026. Ficha técnica BROMAZEPAM NORMON 1,5 mg CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 73132), de 10-03-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4953,7 +4953,7 @@
   "ped": "Não recomendado em crianças e adolescentes (até 18 anos de idade).",
   "gr": "A prescrição a mulheres grávidas deve ser realizada com precaução.",
   "al": "Devem tomar-se precauções ao prescrevê-lo durante o aleitamento; a exposição em crianças pode ser minimizada evitando o aleitamento materno durante as 24 horas seguintes ao tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, serotoninergico, triptano",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/78686/FT_78686.html",
   "fonte": "RCM português de Almogran 12.5 mg comprimido revestido por película (Infomed, MED ID 30259), consultado em 21-12-2026. Ficha técnica ALMOTRIPTAN CINFA 12,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 78686), de 09-07-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -4977,7 +4977,7 @@
   "ped": "Não recomendado em doentes com idade superior a 65 anos. Adolescentes (12–17 anos de idade): Não pode ser feita qualquer recomendação posológica. Crianças (6–11 anos de idade): Não pode ser feita qualquer recomendação posológica.",
   "gr": "Eletriptano só deve ser utilizado durante a gravidez quando for claramente necessário.",
   "al": "É necessária prudência ao considerar a administração de eletriptano a mulheres que estejam a amamentar. A exposição do lactente pode ser minimizada evitando a amamentação nas 24 horas após o tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, serotoninergico, triptano",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/64122/FT_64122.html",
   "fonte": "RCM português de Relert 40 mg comprimido revestido por película (Infomed, MED ID 32417), consultado em 21-12-2026. Ficha técnica RELERT 20 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 64122), de 29-05-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -5001,7 +5001,7 @@
   "ped": "Não recomendado em crianças e adolescentes com menos de 18 anos.",
   "gr": "Não existem ou existem dados limitados sobre o uso em mulheres grávidas, e os estudos em animais mostraram toxicidade reprodutiva. Frovatriptano não está recomendado durante a gravidez e em mulheres em idade fértil que não usem contraceção, a não ser que claramente necessário.",
   "al": "Desconhece-se se o frovatriptano ou os seus metabolitos são excretados no leite humano, mas foram detetadas concentrações elevadas no leite de ratos lactantes. Frovatriptano não está recomendado durante a amamentação, a não ser que claramente necessário, devendo ser estabelecido um intervalo de 24 horas nesta situação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, serotoninergico, triptano",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/65009/FT_65009.html",
   "fonte": "RCM português de Dorlise 2.5 mg comprimido revestido por película (Infomed, MED ID 33301), consultado em 21-12-2026. Ficha técnica FORVEY 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 65009), de 04-02-2023, consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -5025,7 +5025,7 @@
   "ped": "Não recomendado em crianças com idade inferior a 12 anos. Não se recomenda a sua utilização em adolescentes (12–17 anos de idade).",
   "gr": "A administração de naratriptano na gravidez deverá ser considerada apenas se o benefício esperado para a mãe justificar qualquer possível risco para o feto.",
   "al": "A exposição do lactente pode ser minimizada evitando a amamentação durante 24 horas após o tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, serotoninergico, triptano",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/61828/FT_61828.html",
   "fonte": "RCM português de Naramig 2.5 mg comprimido revestido por película (Infomed, MED ID 5886), consultado em 21-12-2026. Ficha técnica NARAMIG 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 61828), de 13-11-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -5049,7 +5049,7 @@
   "ped": "Não recomendado em crianças com menos de 12 anos e em adolescentes dos 12 aos 17 anos.",
   "gr": "A administração de zolmitriptano deve ser apenas considerada se os benefícios esperados para a mãe forem superiores aos possíveis riscos para o feto, uma vez que a segurança na gravidez humana não foi estabelecida.",
   "al": "Zolmitriptano deve ser administrado com precaução a mulheres que estejam a amamentar. A exposição dos lactentes deve ser minimizada evitando a amamentação nas 24 horas seguintes ao tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, serotoninergico, triptano",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/74385/FT_74385.html",
   "fonte": "RCM português de Zomig 2.5 mg comprimido revestido por película (Infomed, MED ID 9490), consultado em 21-12-2026. Ficha técnica ZOLMITRIPTAN FLAS CINFA 2,5 mg COMPRIMIDOS BUCODISPERSABLES EFG (AEMPS/CIMA, Espanha, nreg 74385), de 17-12-2020, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -5248,7 +5248,7 @@
   "ped": "Não recomendado em crianças com menos de 12 anos (por precaução, dúvida na fonte: a secção 4.2 indica adultos e crianças a partir dos 12 anos, enquanto a secção 4.4 refere que os medicamentos com ácido acetilsalicílico apenas devem ser utilizados em crianças e adolescentes com sintomas febris por recomendação médica quando outras medidas falharem).",
   "gr": "Durante o 1º e 2º trimestre de gravidez, ácido acetilsalicílico + paracetamol + ácido ascórbico não deverá ser administrado a não ser que seja estritamente necessário, utilizando a menor dose e durante o menor espaço de tempo possível. A administração de doses iguais ou superiores a 100 mg/dia de ácido acetilsalicílico está contraindicada durante o terceiro trimestre de gravidez devido a riscos de toxicidade cardiopulmonar e disfunção renal no feto, bem como prolongamento do tempo de hemorragia e inibição das contrações uterinas na mãe. Doses de até 100 mg/dia inclusive só podem ser usadas sob estreita monitorização obstétrica.",
   "al": "Com utilização regular ou após toma de doses altas, a amamentação deve ser interrompida. Após uma toma isolada, uma vez que os salicilatos e metabolitos são excretados em pequenas quantidades no leite humano e não foram demonstrados efeitos nocivos no recém-nascido, não é necessário interromper a amamentação.",
-  "tags": "rascunho-componentes, traducao-automatica",
+  "tags": "rascunho-componentes, traducao-automatica, antiagregante",
   "fonte": "RCM português de Afebryl 300 mg + 200 mg + 300 mg comprimido efervescente (Infomed, MED ID 147), consultado em 26-12-2026. Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Ácido acetilsalicílico (ficha acido-acetilsalicilico-g2, não validada), paracetamol (ficha paracetamol, validada), ácido ascórbico (ficha acido-ascorbico, não validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM português de Afebryl 300 mg + 200 mg + 300 mg comprimido efervescente (Infomed, MED ID 147) acrescentada em 20-12-2026; o texto da ficha ainda não foi conferido com este RCM. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=147&tipo_doc=rcm"
 },
@@ -5300,7 +5300,7 @@
   "ped": "Não recomendado em crianças menores de 16 anos.",
   "gr": "Contraindicado no terceiro trimestre de gravidez devido a riscos de toxicidade cardiopulmonar fetal, disfunção renal, prolongação do tempo de sangramento e inibição das contrações uterinas. Nos primeiro e segundo trimestres, não deve administrar-se a não ser que seja estritamente necessário, utilizando a menor dose e menor duração possíveis, com vigilância de oligohidramnios a partir da semana 20.",
   "al": "Não se recomenda o seu uso durante o período de amamentação devido ao risco de efeitos adversos no lactente, visto que os salicilatos, seus metabolitos e o ácido ascórbico são excretados no leite materno.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, antiagregante",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/51347/FT_51347.html",
   "fonte": "Ficha técnica ASPIRINA C 400 mg/240 mg COMPRIMIDOS EFERVESCENTES (AEMPS/CIMA, Espanha, nreg 51347), de 18-06-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -5324,7 +5324,7 @@
   "ped": "Não se recomenda o uso de ácido acetilsalicílico + cafeína em crianças com idade inferior a 16 anos, salvo expressa indicação do médico.",
   "gr": "O uso deve ser evitado durante a gravidez, particularmente no 3º trimestre, exceto sobre supervisão médica. Se administrado, a dose e o tempo deverão ser os menores possíveis e só após consulta médica. Aumenta o risco de hemorragia periparto, inibe as contrações uterinas com atraso ou prolongamento do trabalho de parto, e com doses elevadas pode ocorrer o fecho prematuro do ductus arteriosus. Não se recomenda o uso devido a um possível aumento do risco de aborto espontâneo associado ao consumo de cafeína.",
   "al": "O uso deve ser evitado durante o aleitamento porque o ácido acetilsalicílico é secretado em baixas concentrações para o leite materno, com possível risco de desenvolvimento de síndrome de Reye e potencial prejuízo da função plaquetar por elevadas doses. A cafeína tem potencialmente um efeito estimulante sobre os bebés amamentados, mas não foi observada toxicidade significativa.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, antiagregante",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/12680/FT_12680.html",
   "fonte": "RCM português de Melhoral 500 mg + 30 mg comprimido (Infomed, MED ID 5423), consultado em 21-12-2026. Ficha técnica ASPIRINA PLUS 500 mg/ 50 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 12680), de 18-06-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano."
@@ -5348,7 +5348,7 @@
   "ped": "Não se deve utilizar este medicamento em menores de 16 anos com processos febris, gripe ou varicela. Não se deve utilizar codeína em crianças menores de 12 anos.",
   "gr": "O ácido acetilsalicílico, a cafeína e a codeína atravessam a barreira placentária. O uso de salicilatos no primeiro trimestre associa-se a um maior risco de malformações, devendo usar-se a dose mais baixa e duração mais curta possível após rigorosa avaliação benefício-risco. O uso no terceiro trimestre está contraindicado por poder prolongar o parto, contribuir para sangramento maternal ou neonatal e fecho prematuro do canal arterial. A cafeína pode produzir arritmias fetais por uso excessivo.",
   "al": "O ácido acetilsalicílico e a cafeína excretam-se no leite materno em pequenas quantidades após dose única. A codeína está contraindicada durante a amamentação; embora as doses normais sejam muito baixas, em metabolizadores ultrarrápidos de CYP2D6 podem encontrar-se níveis mais altos de morfina no leite que podem causar sintomas de toxicidade opioide letais no lactente.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, antiagregante, opioide, sedativo",
   "vias": "PO, retal",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/16657/FT_16657.html",
   "fonte": "Ficha técnica DOLVIRAN 400 MG/9,6 MG/50 MG COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 16657), de 17-02-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -5971,7 +5971,7 @@
   "ped": "Não recomendado em crianças com menos de 6 anos.",
   "gr": "A administração de benzodiazepinas é desaconselhada em caso de gravidez provável ou confirmada. Recomenda-se que a mulher informe o médico se planeia engravidar ou se estiver grávida. É preferível não administrar no primeiro trimestre. A administração no final da gravidez ou durante o parto pode causar hipotermia, hipotensão e depressão respiratória no recém-nascido, bem como sintomas de sevrage pós-natal devido a dependência física.",
   "al": "A administração de prazépam é desaconselhada durante o aleitamento, uma vez que as benzodiazepinas são excretadas no leite materno e existe risco de hipotensão, hipotermia e sintomas de sevrage no recém-nascido.",
-  "tags": "rascunho-ue, traducao-automatica",
+  "tags": "rascunho-ue, traducao-automatica, benzodiazepina, sedativo",
   "vias": "PO",
   "fonte": "RCM francês de Prazepam EG 10 mg comprimidos (BDPM/ANSM, CIS 62113528), de 28-05-2026, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM francês; não revisto por humano.",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
@@ -6021,7 +6021,7 @@
   "ped": "Não recomendado em doentes com menos de 16 anos em ausência de dados de eficácia e de segurança de emprego.",
   "gr": "Contraindicado durante a gravidez. A experiência clínica sugere que, devido à atividade útero-tónica e aos efeitos vasoconstritores na placenta e no cordão umbilical, pode ser nefasta para o feto. Os estudos em animais demonstraram reprotoxicidade.",
   "al": "É provável que a diidroergotamine seja excretada no leite materno. A utilização é contraindicada em mulheres a amamentar.",
-  "tags": "rascunho-ue, traducao-automatica",
+  "tags": "rascunho-ue, traducao-automatica, ergotamina",
   "vias": "nasal",
   "fonte": "RCM francês de Diergospray 4 mg/ml spray nasal (BDPM/ANSM, CIS 62455371), de 05-11-2025, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM francês; não revisto por humano.",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
@@ -6071,7 +6071,7 @@
   "ped": "Contraindicado em <12 anos.",
   "gr": "O medicamento não é prescrito na gravidez, uma vez que a sua segurança não foi comprovada.",
   "al": "A flufenazina passa para o leite materno, podendo causar fraqueza no lactente, exantema cutâneo e, excecionalmente, icterícia colestática.",
-  "tags": "rascunho-ue, traducao-automatica",
+  "tags": "rascunho-ue, traducao-automatica, antipsicotico",
   "vias": "IM",
   "fonte": "RCM checo de Afluditen 25 mg/ml (decanoato) (SÚKL, código SÚKL 0185369, SPC131355.pdf), de 03-10-2018, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM checo; não revisto por humano.",
   "notas": "Medicamento não comercializado em Portugal; comercializado na Chéquia (SÚKL, 24-12-2026). A ficha segue o RCM checo. Só a forma injetável de ação prolongada (decanoato); a flufenazina oral não consta desta fonte."

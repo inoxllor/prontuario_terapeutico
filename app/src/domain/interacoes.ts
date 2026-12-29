@@ -9,10 +9,12 @@ import { norm, tagsOf } from "./texto";
 export function interacoesDeAcom(a: FichaV1, b: FichaV1): InteracaoV1[] {
   const dciB = norm(b.dci);
   const chaves = [norm(b.id), dciB, ...tagsOf(b)];
-  const primeira = dciB.split(/[ (+]/)[0];
+  // nas associações conta cada componente: «hidroclorotiazida» também é «enalapril + hidroclorotiazida»
+  const partes = dciB.split("+").map((p) => p.trim());
+  const primeiras = partes.map((p) => p.split(/[ (]/)[0]);
   return (a.int ?? []).filter((i) => {
     const alvos = String(i[0]).split(",").map((t) => norm(t).trim()).filter(Boolean);
-    return alvos.some((t) => chaves.some((k) => k === t || k.startsWith(t + " ")) || primeira === t);
+    return alvos.some((t) => chaves.some((k) => k === t || k.startsWith(t + " ")) || partes.some((p) => p === t) || primeiras.includes(t));
   });
 }
 

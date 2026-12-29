@@ -2020,7 +2020,7 @@
 "ped":"Contraindicada em crianças e adolescentes em fase de crescimento, segundo a FT consultada.",
 "gr":"Contraindicada durante a gravidez, segundo a FT consultada.",
 "al":"Contraindicada durante a amamentação; interromper a amamentação durante o tratamento, segundo a FT consultada.",
-"tags":"fluoroquinolona, antibiotico, qt",
+"tags":"fluoroquinolona, antibiotico, qt, quinolona",
 "vias":"PO",
 "rcm":"https://cima.aemps.es/cima/dochtml/ft/59653/FT_59653.html",
 "fonte":"Ficha técnica OFLOVIR 200 mg comprimidos revestidos por película, AEMPS/CIMA (Espanha), n.º de registo 59653; documento indicado na API CIMA como datado de 20-06-2025; consultado em 16-12-2026. Fonte regulamentar estrangeira provisória; não substitui nem confirma o RCM português em vigor. Validada pelo RG em 20-12-2026. Decisão do RG (26-12-2026): etiqueta e alerta de QT acrescentados a partir da fonte citada na ficha.",
@@ -2124,7 +2124,7 @@
 "ped": "Lactentes com mais de 1 mês, crianças e adolescentes: Tuberculose, tularemia, brucelose e endocardite: 20–40 mg/kg (máximo 1 g) por dia, repartido em 2–4 administrações equivalentes cada 6–12 h. Peste: 30 mg/kg (máximo 1 g) por dia, repartido em 2 administrações equivalentes cada 12 h.",
 "gr": "A estreptomicina atravessa a barreira placentária e pode causar danos no feto, destacando-se a ototoxicidade. O seu uso não é recomendado durante a gravidez, podendo apenas justificar-se na ausência de alternativas em infeções muito graves e sob rigoroso controlo clínico.",
 "al": "A estreptomicina é excretada no leite materno. O seu uso não é recomendado durante o aleitamento, uma vez que não se pode excluir risco para o lactente.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, aminoglicosideo",
 "vias": "IM",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/16129/FT_16129.html",
 "fonte": "Ficha técnica SULFATO DE ESTREPTOMICINA REIG JOFRE 1 G POLVO PARA SOLUCIÓN INYECTABLE (AEMPS/CIMA, Espanha, nreg 16129), de 01-10-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2196,7 +2196,7 @@
 "ped": "Não deve ser utilizado em crianças menores de 3 meses de idade devido ao risco potencial de kernicterus. Crianças com pelo menos 3 meses e peso de pelo menos 5 kg: utilizar formulação em pó oral. Crianças dos 6 anos até menos de 18 anos com peso de pelo menos 15 kg (PO, 1×/dia, tomadas com 100 mg de ritonavir e com alimentos, sem exceder a dose de adulto): peso de 15 a < 35 kg: 200 mg; peso ≥ 35 kg: 300 mg.",
 "gr": "Pode ser considerada a utilização com ritonavir na gravidez apenas se o potencial benefício justificar o potencial risco. Dados disponíveis não indicam toxicidade malformativa, contudo verificou-se hiperbilirrubinemia materna e neonatal de grau 3 a 4 em ensaios clínicos, recomendando-se monitorização adicional no período pré-parto.",
 "al": "O atazanavir é excretado no leite humano. Recomenda-se que mulheres a viver com o VIH não amamentem os seus filhos de forma a evitar o risco de transmissão do vírus.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, cyp3a4-forte",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/84067/FT_84067.html",
 "fonte": "RCM português de Atazanavir Teva 300 mg cápsula (Infomed, MED ID 585028), consultado em 17-12-2026. Ficha técnica ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 84067), de 06-05-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir do RCM português (Infomed); não revisto por humano. Campos ir corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
@@ -2244,7 +2244,7 @@
 "ped": "Não recomendado em crianças com idade inferior a 2 anos devido à ausência de dados de segurança e eficácia. Crianças com idade igual ou superior a 2 anos como potenciador farmacocinético: consultar a posologia da ficha técnica do inibidor da protease coadministrado. Crianças com idade igual ou superior a 2 anos como agente antirretroviral: dose recomendada de 350 mg/m² 2×/dia PO, sem exceder a dose máxima de 600 mg 2×/dia; iniciar com 250 mg/m² 2×/dia e aumentar cada 2 ou 3 dias em incrementos de 50 mg/m² 2×/dia. Para crianças de maior idade na manutenção, é possível converter a dose de pó para suspensão oral em comprimidos: 176 mg 2 vezes/dia para 200 mg de manhã e 200 mg à noite; 262,5 mg 2 vezes/dia para 300 mg de manhã e 300 mg à noite; 350 mg 2 vezes/dia para 400 mg de manhã e 300 mg à noite; 438 mg 2 vezes/dia para 500 mg de manhã e 400 mg à noite; 526 mg 2 vezes/dia para 500 mg de manhã e 500 mg à noite.",
 "gr": "Pode ser utilizado durante a gravidez se clinicamente necessário. Um elevado número de mulheres grávidas expostas (6100 nados-vivos, dos quais 2800 no primeiro trimestre, a maioria a doses de potenciador farmacocinético) não revelou aumento da taxa de anomalias congénitas face à população geral. Estudos em animais demonstraram toxicidade reprodutiva. Interage negativamente com contracetivos orais, pelo que se devem utilizar métodos contracetivos alternativos, eficazes e seguros durante o tratamento.",
 "al": "O ritonavir está presente no leite materno em dados limitados publicados. Devido ao potencial de transmissão do VIH a lactentes seronegativos, risco de desenvolvimento de resistência viral em lactentes seropositivos e reações adversas graves no lactente, mulheres infetadas pelo VIH não devem amamentar em circunstância alguma se estiverem sob tratamento com ritonavir.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, cyp3a4-forte",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/96016005/FT_96016005.html",
 "fonte": "Ficha técnica NORVIR 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 96016005), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir da FT espanhola; não revisto por humano. Campos ir corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
@@ -2274,7 +2274,7 @@
 "ped": "Não recomendado: <2 anos, segurança e atividade não estabelecidas; ≥2 anos, sem dose eficaz e segura quanto ao QT e PR.",
 "gr": "Experiência limitada: usar só se o benefício justificar o possível risco para o feto.",
 "al": "Interromper a amamentação antes de iniciar; mulheres com VIH não devem amamentar, para evitar a transmissão.",
-"tags": "rascunho-cima, qt",
+"tags": "rascunho-cima, qt, cyp3a4-forte",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/96026002/FT_96026002.html",
 "fonte": "Ficha técnica INVIRASE 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 96026002), consultada em 17-12-2026. Autorização revogada em Espanha. Confirmar no RCM português. Texto traduzido e resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8. Não validado."
@@ -2298,7 +2298,7 @@
 "ped": "Adolescentes com 12–18 anos de idade com SC ≥1,3 m² ou peso ≥36 kg: 500 mg de tipranavir coadministrado com 200 mg de ritonavir, 2×/dia. Crianças com menos de 12 anos de idade: não deve ser utilizado/não recomendado, pois a segurança e eficácia não foram estabelecidas e a dose não pode ser adequadamente ajustada.",
 "gr": "Dados insuficientes em mulheres grávidas. Estudos em animais demonstraram toxicidade reprodutiva e o risco no ser humano é desconhecido. Só deve ser utilizado durante a gravidez se o benefício potencial justificar o risco potencial para o feto.",
 "al": "Recomenda-se que as mulheres que vivem com o VIH não amamentem para evitar a transmissão do vírus à criança.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, cyp3a4-forte",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/05315001/FT_05315001.html",
 "fonte": "Ficha técnica APTIVUS 250 MG CAPSULAS BLANDAS (AEMPS/CIMA, Espanha, nreg 05315001), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2742,7 +2742,7 @@
 "ped": "Não recomendado em crianças.",
 "gr": "Utilizar apenas se o benefício justificar o potencial risco fetal. A administração nas últimas semanas de gravidez pode provocar hemorragias pós-natais na mãe e no recém-nascido (podendo indicar-se vitamina K1). Realizar teste de gravidez prévio em mulheres em idade fértil e utilizar contraceção não hormonal altamente eficaz durante o tratamento e até 6 meses após a última dose na mulher e até 3 meses no homem.",
 "al": "Contraindicado amamentar a menos que o benefício potencial para a doente supere o risco para a criança, dado que a rifampicina, a isoniazida e a pirazinamida são excretadas no leite materno.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, indutor-forte",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/58299/FT_58299.html",
 "fonte": "RCM português de Rifater 50 mg + 300 mg + 120 mg comprimido revestido (Infomed, MED ID 7567), consultado em 17-12-2026. Ficha técnica RIFATER COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 58299), de 10-12-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 25-12-2026) a partir do RCM português (Infomed); não revisto por humano. Campos pos corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
@@ -2766,7 +2766,7 @@
 "ped": "Crianças com menos de 2 anos: segurança e eficácia não estabelecidas, sem recomendação posológica. Crianças com 2 ou mais anos (não administrar 1×/dia): peso ≥40 kg ou ASC >1,4 m²: 400/100 mg 2×/dia; peso 15–25 kg (ASC ≥0,5 a <0,9 m²): 200/50 mg 2×/dia; peso >25–35 kg (ASC ≥0,9 a <1,4 m²): 300/75 mg 2×/dia; peso >35 kg (ASC ≥1,4 m²): 400/100 mg 2×/dia. Com efavirenz ou nevirapina: ASC ≥0,5 a <0,8 m²: 200/50 mg 2×/dia; ASC ≥0,8 a <1,2 m²: 300/75 mg 2×/dia; ASC ≥1,2 a <1,4 m²: 400/100 mg 2×/dia; ASC ≥1,4 m²: 6,5 ml de solução oral.",
 "gr": "Pode ser utilizado durante a gravidez se clinicamente necessário. Os dados de mais de 3000 mulheres expostas (mais de 1000 no primeiro trimestre) indicam ausência de risco aumentado de malformações ou defeitos congénitos comparativamente à população geral, apesar de toxicidade reprodutiva demonstrada em estudos animais. A administração em toma única diária não é recomendada no decorrer da gravidez por carência de dados clínicos e farmacocinéticos. Não é requerido ajuste da dose durante a gestação ou no pós-parto.",
 "al": "A amamentação não é recomendada em mulheres a viver com o VIH para evitar o risco de transmissão vertical da infeção. Lopinavir é excretado no leite em ratas, desconhecendo-se se é excretado no leite materno humano.",
-"tags": "rascunho-cima, traducao-automatica",
+"tags": "rascunho-cima, traducao-automatica, cyp3a4-forte",
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/01172006/FT_01172006.html",
 "fonte": "Ficha técnica KALETRA 100 mg/25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 01172006), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 25-12-2026) a partir da FT espanhola; não revisto por humano. Campos ir corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
@@ -3163,7 +3163,7 @@
 "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.2 (população pediátrica).",
 "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6.",
 "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (EMA), secção 4.6 (amamentação).",
-"tags": "rascunho-ema",
+"tags": "rascunho-ema, cyp3a4-forte",
 "rcm": "https://www.ema.europa.eu/pt/documents/product-information/paxlovid-epar-product-information_pt.pdf",
 "fonte": "RCM Paxlovid (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado."
 },

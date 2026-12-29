@@ -624,11 +624,14 @@ test("v2: os dados do doente estão à vista, «Novo doente» apaga-os e não pa
 
 test("v2: verificador não diz «sem interações» quando falta a lista de uma ficha", async ({ page }) => {
   await abrir(page, { rota: "#/interacoes" });
-  for (const n of ["Moclobemida", "Tramadol"]) { await page.fill("#int-in", n); await page.press("#int-in", "Enter"); }
+  for (const n of ["Moclobemida", "Lactulose"]) { await page.fill("#int-in", n); await page.press("#int-in", "Enter"); }
   const r = page.getByTestId("resultado-int");
-  await expect(r).toContainText("Não foi possível verificar: Moclobemida + Tramadol");
+  await expect(r).toContainText("Não foi possível verificar: Moclobemida + Lactulose");
   await expect(r).not.toContainText("Sem interações registadas");
   await expect(r.getByRole("region", { name: "Texto da ficha de Moclobemida" })).toContainText("Tramadol: contraindicada");
+  // com a etiqueta de classe (D57), o par contraindicado já dá alerta grave
+  await page.fill("#int-in", "Tramadol"); await page.press("#int-in", "Enter");
+  await expect(r).toContainText("síndrome serotoninérgica");
 });
 
 // Melhorias da simulação de consulta (D53) e sinónimos (D54).
@@ -713,5 +716,14 @@ test("v2: aviso clínico encurta depois de lido e volta a abrir", async ({ page 
   await expect(page.getByTestId("aviso-rcm")).toBeHidden();
   await aviso.getByRole("button", { name: "Ver aviso completo" }).click();
   await expect(page.getByTestId("aviso-rcm")).toBeVisible();
+  expect(erros).toEqual([]);
+});
+
+test("v2: verificador nunca diz «sem interações» num par contraindicado no texto da ficha (D57)", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/interacoes" });
+  for (const n of ["Clomipramina", "Rasagilina"]) { await page.fill("#int-in", n); await page.press("#int-in", "Enter"); }
+  const r = page.getByTestId("resultado-int");
+  await expect(r.getByTestId("referidos")).toContainText("Contraindicações");
+  await expect(r).not.toContainText("Sem interações registadas");
   expect(erros).toEqual([]);
 });

@@ -202,6 +202,9 @@ test("v1: enoxaparina sem escalão trocado, «Novo doente» e aviso de não veri
   await expect(page.locator("#cout")).toContainText("Preencha idade, peso e creatinina");
   await page.goto("v1/#interacoes");
   for (const n of ["Moclobemida", "Tramadol"]) { await page.fill("#ixin", n); await page.press("#ixin", "Enter"); }
-  await expect(page.locator("#ixres")).toContainText("Não foi possível verificar: Moclobemida + Tramadol");
+  await expect(page.locator("#ixres")).toContainText("síndrome serotoninérgica");
+  await page.locator("#ixclr").click();
+  for (const n of ["Moclobemida", "Lactulose"]) { await page.fill("#ixin", n); await page.press("#ixin", "Enter"); }
+  await expect(page.locator("#ixres")).toContainText("Não foi possível verificar: Moclobemida + Lactulose");
   await expect(page.locator("#ixres")).not.toContainText("Sem interações registadas");
 });

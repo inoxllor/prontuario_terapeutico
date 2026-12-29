@@ -1549,7 +1549,7 @@
   "ped": "O rango de doses iniciais é de 0,02–0,3 mg/kg/dia em três ou quatro doses divididas (0,6–9 mg/m² de superfície corporal/dia).",
   "gr": "Atravessam a placenta. Utilizar apenas se o benefício potencial justificar o risco potencial para o feto. Os neonatos e lactentes de mães que receberam doses importantes devem ser vigiados para hipoadrenalismo. O uso profiláctico após a 32.ª semana é controvertido. Contraindicado no manejo da doença da membrana hialina após o nascimento e em grávidas com pré-eclampsia, eclampsia ou dano placentário. Aumento do risco de hipoglucemia neonatal após tratamento curto pré-natal com betametasona em parto pretérmino tardio.",
   "al": "Excreção no leite materno e risco de atraso no crescimento do lactente, interferência com a produção endógena de corticosteroide ou outras reações adversas; recomenda-se precaução ao administrar a mulheres em período de amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, corticoide",
   "vias": "PO, IM",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/40628/FT_40628.html",
   "fonte": "Ficha técnica CELESTONE CRONODOSE SUSPENSION INYECTABLE (AEMPS/CIMA, Espanha, nreg 40628), de 22-01-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -1621,7 +1621,7 @@
   "ped": "Não existe informação clínica suficiente sobre o uso de insulina glulisina em crianças menores de 6 anos.",
   "gr": "Deverá prestar-se atenção na prescrição a mulheres grávidas, sendo fundamental uma monitorização cuidadosa do controlo de glicemia e manter um bom control metabólico durante toda a gravidez. As necessidades de insulina podem diminuir durante o primeiro trimestre, aumentar durante o segundo e terceiro trimestre, e diminuir rapidamente após o parto.",
   "al": "As mães a amamentar podem necessitar de ajustes na dose de insulina e na dieta.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, insulina, antidiabetico-hipo",
   "vias": "IV, SC",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/04285008/FT_04285008.html",
   "fonte": "Ficha técnica APIDRA 100 UNIDADES/ML SOLUCION INYECTABLE EN CARTUCHO (AEMPS/CIMA, Espanha, nreg 04285008), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -1645,7 +1645,7 @@
   "ped": "Insulina detemir pode ser utilizada em adolescentes e crianças de 1 ano de idade em diante. Não se estabeleceu a segurança e eficácia em crianças menores de 1 ano (não se dispõe de dados).",
   "gr": "Pode considerar-se o tratamento com insulina detemir durante a gravidez, se clinicamente necessário. Os requerimentos de insulina geralmente diminuem no primeiro trimestre e aumentam no segundo e terceiro trimestres.",
   "al": "As mulheres em período de amamentação podem necessitar de um ajuste na dose de insulina e na dieta.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, insulina, antidiabetico-hipo",
   "vias": "SC",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/04278005/FT_04278005.html",
   "fonte": "Ficha técnica LEVEMIR FLEXPEN 100 U/ML SOLUCION INYECTABLE EN UNA PLUMA PRECARGADA (AEMPS/CIMA, Espanha, nreg 04278005), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -1669,7 +1669,7 @@
   "ped": "Não se estabeleceu a segurança e eficácia de glipizida em crianças.",
   "gr": "Administrar apenas quando o potencial beneficio justifique o risco para o feto, recomendando os especialistas insulina para manter os níveis de glicose próximos dos normais. Notificados casos de hipoglucemia severa e prolongada em recém-nascidos cujas mães tomavam sulfonilureas no parto; se administrado, suspender o tratamento pelo menos um mês antes do parto.",
   "al": "Desconhece-se se a glipizida é excretada no leite humano, mas devido ao potencial desenvolvimento de hipoglucemia no lactente, deve valorizar-se suspender a amamentação ou interromper o fármaco.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, sulfonilureia, antidiabetico-hipo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/51293/FT_51293.html",
   "fonte": "Ficha técnica MINODIAB 5 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 51293), de 30-11-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -1813,7 +1813,7 @@
   "ped": "Não recomendado em adolescentes de menos de 18 anos.",
   "gr": "Não indicado durante a gravidez. Em caso de gravidez durante o uso, o implante deverá ser extraído.",
   "al": "Pode utilizar-se durante a amamentação, uma vez que se excretam pequenas quantidades de etonogestrel no leite materno sem influenciar a quantidade ou qualidade do leite, devendo o crescimento e desenvolvimento do lactente ser monitorizados cuidadosamente.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "SC",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/62628/FT_62628.html",
   "fonte": "Ficha técnica IMPLANON NXT 68 mg IMPLANTE (AEMPS/CIMA, Espanha, nreg 62628), de 18-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2053,7 +2053,7 @@
   "ped": "Não recomendado em crianças e adolescentes menores de 18 anos.",
   "gr": "Contraindicado durante a gravidez. Se se produzir uma gravidez, deve interromper-se o tratamento.",
   "al": "Contraindicado durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, sulfonilureia, antidiabetico-hipo",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/06366018/FT_06366018.html",
   "fonte": "Ficha técnica TANDEMACT 30 mg/2 mg COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 06366018), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2245,7 +2245,7 @@
   "ped": "Não recomendado em adolescentes menores de 18 anos.",
   "gr": "Não está indicado durante a gravidez. Em caso de gravidez, deve interromper-se o tratamento. Não se observa aumento de defeitos congénitos ou efeito teratogénico em utilizações inadvertidas no início da gestação.",
   "al": "Por o geral, não se deve recomendar o emprego até finalizar completamente o período de aleitamento materno, pois pode reduzir a quantidade de leite e modificar a sua composição. Podem excretar-se pequenas quantidades no leite, sem influência adversa demonstrada no lactente.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/79192/FT_79192.html",
   "fonte": "Ficha técnica AIDESSIA 0,15 MG/ 0,02 MG COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 79192), de 10-11-2026, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2269,7 +2269,7 @@
   "ped": "Não recomendado em crianças antes da menarquia.",
   "gr": "Não está indicado durante a gravidez. Se ocorrer gravidez, o produto deve ser retirado imediatamente. Não foram revelados aumentos do risco de defeitos de nascimento em estudos a grande escala.",
   "al": "Os contracetivos orais combinados podem reduzir a quantidade de leite e alterar a sua composição, eliminando pequenas quantidades de esteroides ou metabolitos no leite. Não deve utilizar-se até que a criança esteja completamente desmamada.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/80875/FT_80875.html",
   "fonte": "Ficha técnica ADIERIS DIARIO 2 MG/0,03 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 80875), de 13-03-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2293,7 +2293,7 @@
   "ped": "Drospirenona + etinilestradiol só está indicado após a menarquia. Não há dados que indiquem que a segurança e eficácia sejam distintas em adolescentes com menos de 18 anos em comparação com mulheres com mais de 18 anos.",
   "gr": "Não está indicado durante a gravidez. Se ocorrer gravidez durante o tratamento, suspender a administração imediatamente.",
   "al": "Em geral não deve ser recomendado até que a mãe tenha cessado completamente a amamentação, dado que pode reduzir a quantidade de leite e alterar a sua composição, além de eliminar pequenas quantidades de esteroides e metabolitos pelo leite que podem afetar o lactente.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/79439/FT_79439.html",
   "fonte": "Ficha técnica AIDRA DIARIO 3 MG/0,03 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 79439), de 07-10-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2317,7 +2317,7 @@
   "ped": "Não recomendado em crianças antes da menarca.",
   "gr": "Não está indicado durante a gravidez. Se ocorrer gravidez, deve interromper-se a administração.",
   "al": "Não se deve recomendar o uso de anticoncepositivos orais combinados até que a mãe em período de amamentação tenha deixado de amamentar completamente a criança, devendo propor-se um método anticoncetivo alternativo.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/11690002IP/FT_11690002IP.html",
   "fonte": "Ficha técnica ZOELY 2,5 MG/1,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 11690002IP), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2341,7 +2341,7 @@
   "ped": "População pediátrica: etinilestradiol + gestodeno só está indicado depois da menarquia.",
   "gr": "Etinilestradiol + gestodeno não está indicado durante a gravidez. Se se produzir uma gravidez durante o tratamento, deve suspender-se imediatamente a sua administração. Estudos epidemiológicos extensos não revelam aumento de risco de defeitos congénitos ou efeito teratogénico em caso de toma inadvertida no início.",
   "al": "A amamentação pode ser influenciada por contracetivos orais combinados, uma vez que podem reduzir a quantidade de leite materno e modificar a sua composição, pelo que geralmente não se deve recomendar o seu uso até finalizar o período de amamentação. Pequenas quantidades de contracetivos e/ou metabolitos podem ser excretadas no leite.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/59044/FT_59044.html",
   "fonte": "Ficha técnica GYNOVIN 0,075 mg / 0,03 mg COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 59044), de 09-12-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2365,7 +2365,7 @@
   "ped": "Não recomendado em menores de 18 anos.",
   "gr": "Não indicado durante a gravidez. Se ocorrer gravidez durante o uso, suspender a administração imediatamente. Os estudos epidemiológicos não demonstram aumento do risco de defeitos congénitos ou efeito teratogénico em caso de toma acidental no início da gravidez.",
   "al": "A amamentação pode ser afetada, dado que os AOCs podem reduzir a quantidade de leite e alterar a sua composição. Identificaram-se pequenas quantidades de esteroides contracetivos e/ou metabolitos no leite materno, pelo que, em geral, não se recomenda o uso de AOCs até que a mãe tenha cessado a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/78777/FT_78777.html",
   "fonte": "Ficha técnica AILEVA DIARIO 0,1 MG/0,02 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 78777), de 21-09-2023, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2389,7 +2389,7 @@
   "ped": "Não recomendado em adolescentes menores de 18 anos.",
   "gr": "Etinilestradiol + norelgestromina não está indicado durante a gravidez. Em caso de gravidez durante a utilização de etinilestradiol + norelgestromina, o tratamento deve ser interrompido de imediato.",
   "al": "Não se recomenda o uso de etinilestradiol + norelgestromina até que a mãe tenha deixado de amamentar o seu filho, uma vez que os contracetivos hormonais combinados podem reduzir a quantidade e alterar a composição do leite materno.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, contracetivo-hormonal",
   "vias": "transdérmica",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/02223001/FT_02223001.html",
   "fonte": "Ficha técnica EVRA 203 MICROGRAMOS/24 HORAS + 33,9 MICROGRAMOS/24 HORAS PARCHE TRANSDERMICO (AEMPS/CIMA, Espanha, nreg 02223001), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2485,7 +2485,7 @@
   "ped": "0,25–1,5 mg/kg, PO, dependendo da gravidade e evolução da doença.",
   "gr": "Não existe evidência suficiente sobre a segurança em mulheres grávidas. A administração em animais grávidos pode causar anormalidades no desenvolvimento fetal (palato fendido e atraso no crescimento intrauterino). Existe um risco, ainda que pequeno, pelo que o uso requer que os benefícios sejam sopesados face aos possíveis riscos.",
   "al": "Os glucocorticoides excretam-se pelo leite e podem produzir a detenção do crescimento e a inibição da produção endógena de esteroides, pelo que não se aconseja a sua utilização durante a amamentação materna.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "tags": "rascunho-cima, traducao-automatica, corticoide",
   "vias": "PO",
   "rcm": "https://cima.aemps.es/cima/dochtml/ft/73873/FT_73873.html",
   "fonte": "Ficha técnica DEFLAZACORT CINFA 30 mg COMPRIMIDOS EFG (AEMPS/CIMA, Espanha, nreg 73873), de 03-08-2020, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
@@ -2831,7 +2831,7 @@
   "ped": "Não recomendado em crianças com menos de 12 anos.",
   "gr": "O cetoconazol atravessa a placenta, é teratogénico em estudos animais e é contraindicado durante a gravidez, não devendo ser usado em mulheres em idade fértil sem métodos contracetivos eficazes.",
   "al": "Excretado no leite, as mães sob tratamento não podem amamentar.",
-  "tags": "rascunho-ema, traducao-automatica, qt",
+  "tags": "rascunho-ema, traducao-automatica, qt, cyp3a4-forte",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/ketoconazole-esteve-epar-product-information_pt.pdf",
   "fonte": "RCM Ketoconazole Esteve (previously Ketoconazole HRA) (EMA, AIM centralizada, versão portuguesa), consultado em 17-12-2026. Indicação autorizada: só síndrome de Cushing endógena (não é antifúngico sistémico). Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir do RCM da EMA; não revisto por humano."
 },
@@ -2854,7 +2854,7 @@
   "ped": "Não existem dados disponíveis",
   "gr": "Durante a gravidez é essencial controlar bem as doentes tratadas com insulina. Geralmente as necessidades de insulina sofrem uma queda no decurso do primeiro trimestre, e aumentam durante o segundo e terceiro trimestres. As doentes diabéticas devem ser instruídas para informar o médico no caso de estarem grávidas ou planearem uma gravidez, sendo essencial uma monitorização cuidadosa.",
   "al": "Em doentes diabéticas que estejam a amamentar, pode ser necessário ajustar a dose de insulina e/ou a dieta.",
-  "tags": "rascunho-infomed, traducao-automatica",
+  "tags": "rascunho-infomed, traducao-automatica, insulina, antidiabetico-hipo",
   "fonte": "RCM português de Humulin M3 100 U.I./ml (30% + 70%) suspensão injetável (Infomed, MED ID 4346), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Em Portugal, a DCI do PT só está comercializada em: Insulina humana (solúvel + isofânica). Ficha redigida a partir do RCM dessa associação; não aplicar a outra formulação. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=4346&tipo_doc=rcm"
 },
@@ -2877,7 +2877,7 @@
   "ped": "Não recomendado em com menos de 18 anos de idade.",
   "gr": "A utilização de etinilestradiol + etonogestrel não está indicada durante a gravidez. Se ocorrer gravidez com etinilestradiol + etonogestrel in situ, o anel deverá ser removido.",
   "al": "O uso de etinilestradiol + etonogestrel não deve, em geral, ser recomendado antes do total desmame do lactente, uma vez que o aleitamento pode ser influenciado pelos estrogénios, podendo reduzir a quantidade e alterar a composição do leite.",
-  "tags": "rascunho-infomed, traducao-automatica",
+  "tags": "rascunho-infomed, traducao-automatica, contracetivo-hormonal",
   "fonte": "RCM português de Circlet 0.015 mg/24 h + 0.12 mg/24 h sistema de libertação vaginal (Infomed, MED ID 50420), consultado em 18-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 26-12-2026) a partir do RCM português (Infomed); não revisto por humano.",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=50420&tipo_doc=rcm"
 },
