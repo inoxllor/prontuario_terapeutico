@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- Ficha nova, por validar: **acetonido de fluocinolona + neomicina** (Synalar N creme), a partir de um resumo do indice.eu com a origem citada (D46). Saem da lista de DCI em falta a bacitracina isolada e a bacitracina + neomicina para a pele, sem medicamento comercializado em Portugal (decisão do RG, 29-12-2026). Cistina + piridoxina (Onglinex): máximo de 6 cápsulas por dia, com aviso de neuropatia (decisão do RG).
+
 - Duas fichas novas, por validar, a partir de documentos enviados pelo RG (29-12-2026): **acetonido de fluocinolona + neomicina + polimixina B** auricular (RCM do Oto-Synalar N) e **cistina + piridoxina** (folheto do Onglinex; D45). Secções guardadas em `docs/revisoes/infomed/2026-12-29-secoes-documentos-rg.json.gz`.
 
 - Conferência das posologias mais exigente (26-12-2026; D38): recusa «sem recomendações» na insuficiência renal ou hepática quando a secção 4.3 a contraindica, «Não recomendado/Contraindicado» sem escolher o termo e remissões para a FT. Encontradas na revisão das primeiras 80 fichas; 30 voltam à fila. Zanamivir: texto pediátrico corrigido (não validado).

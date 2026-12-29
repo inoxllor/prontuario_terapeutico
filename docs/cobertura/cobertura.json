@@ -3,20 +3,20 @@
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
-  "excluidas": 148,
-  "cobertas": 1133,
+  "excluidas": 150,
+  "cobertas": 1134,
   "outroGrupo": 23,
-  "semFicha": 4,
-  "aConfirmarInfomed": 3,
-  "relevantes": 1160
+  "semFicha": 1,
+  "aConfirmarInfomed": 1,
+  "relevantes": 1158
  },
  "grupos": {
   "1": {
    "total": 124,
-   "excluidas": 14,
+   "excluidas": 15,
    "cobertas": 105,
    "outroGrupo": 3,
-   "semFicha": 2,
+   "semFicha": 1,
    "aConfirmarInfomed": 1,
    "estados": {
     "validada": 63,
@@ -193,16 +193,16 @@
   },
   "13": {
    "total": 125,
-   "excluidas": 25,
-   "cobertas": 96,
+   "excluidas": 26,
+   "cobertas": 97,
    "outroGrupo": 2,
-   "semFicha": 2,
-   "aConfirmarInfomed": 2,
+   "semFicha": 0,
+   "aConfirmarInfomed": 0,
    "estados": {
     "validada": 16,
     "redigida": 0,
     "traducao-automatica": 64,
-    "rascunho": 16,
+    "rascunho": 17,
     "rascunho-componentes": 0
    }
   },
@@ -815,9 +815,8 @@
    "grupo": 1,
    "codigo": "1.1.11",
    "dci": "Bacitracina",
-   "situacao": "sem-ficha",
-   "motivo": "cima-filtrado",
-   "soInfomed": false
+   "situacao": "excluida",
+   "motivo": "Em Portugal só existe em associações: Dimicina (oral, 1.1.7) e pomadas com polimixina B ou com retinol (13.1.2, já com ficha). Excluída por decisão do RG de 29-12-2026."
   },
   {
    "grupo": 1,
@@ -11583,9 +11582,8 @@
    "grupo": 13,
    "codigo": "13.1.2",
    "dci": "Bacitracina + neomicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "excluida",
+   "motivo": "No Infomed só há a Dimicina, em comprimidos (1.1.7); nenhum medicamento para a pele comercializado. Excluída por decisão do RG de 29-12-2026."
   },
   {
    "grupo": 13,
@@ -12425,9 +12423,13 @@
    "grupo": 13,
    "codigo": "13.6",
    "dci": "Acetonido de fluocinolona + neomicina",
-   "situacao": "sem-ficha",
-   "motivo": "componentes-parcial",
-   "soInfomed": true
+   "situacao": "coberta",
+   "id": "acetonido-de-fluocinolona-neomicina",
+   "estado": "rascunho",
+   "porConfirmar": [
+    "marcas/apresentações do Infomed por rever",
+    "validação clínica"
+   ]
   },
   {
    "grupo": 13,
