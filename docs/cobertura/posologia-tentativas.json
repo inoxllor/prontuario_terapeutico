@@ -6,6 +6,28 @@
   ],
   "n": 3
  },
+ "acido-niflumico": {
+  "data": "29-12-2026",
+  "erros": [
+   "ind: texto por traduzir («trastornos»)",
+   "pos: texto por traduzir («Tratamiento»)"
+  ],
+  "n": 1
+ },
+ "acido-salicilico-acido": {
+  "data": "29-12-2026",
+  "erros": [
+   "ea: texto por traduzir («descamación»)"
+  ],
+  "n": 1
+ },
+ "apraclonidina": {
+  "data": "29-12-2026",
+  "erros": [
+   "ea: texto por traduzir («blanqueamiento»)"
+  ],
+  "n": 1
+ },
  "benazepril-hidroclorotiazida": {
   "data": "28-12-2026",
   "erros": [
@@ -62,19 +84,16 @@
   "n": 1
  },
  "dapoxetina": {
-  "data": "27-12-2026",
+  "data": "29-12-2026",
   "erros": [
-   "ind: texto por traduzir («Tratamiento»)",
-   "pos: texto por traduzir («Eyaculación»)",
-   "ir: texto por traduzir («precaución»)",
-   "ih: texto por traduzir («pacientes con»)",
-   "ped: texto por traduzir («años»)",
-   "ci: texto por traduzir («los»)",
-   "prec: texto por traduzir («con»)",
-   "intx: texto por traduzir («reacciones»)",
-   "ea: texto por traduzir («frecuentes»)",
-   "gr: texto por traduzir («mujeres»)",
-   "al: texto por traduzir («mujeres»)"
+   "ea: texto por traduzir («Congestión»)"
+  ],
+  "n": 2
+ },
+ "dexametasona-gentamicina-tetrizolina": {
+  "data": "29-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
   ],
   "n": 1
  },
@@ -98,6 +117,13 @@
    "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «tes adultos y pediátricos con insuficiencia renal crónica Los síntomas de la anemia y sus secuelas pueden variar en función de la edad, el sexo, y el grado de anemia. Por ello es necesario que el médico realice un seguimiento de la evoluc"
   ],
   "n": 3
+ },
+ "everolimus": {
+  "data": "29-12-2026",
+  "erros": [
+   "intx: texto por traduzir («del»)"
+  ],
+  "n": 1
  },
  "exemestano": {
   "data": "28-12-2026",
@@ -152,18 +178,18 @@
   "n": 1
  },
  "imunoglobulina-humana-contra": {
-  "data": "27-12-2026",
+  "data": "29-12-2026",
   "erros": [
    "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «axia da hepatite B em doentes hemodialisados: 8 a 12 UI/kg de peso (máximo 500 UI), de 2 em 2 meses até que se verifique uma seroconversão para o Anti-HBs após a vacinação. • Prevenção da hepatite B em recém-nascidos de mães portadoras do"
   ],
-  "n": 1
+  "n": 2
  },
  "lenograstim": {
-  "data": "27-12-2026",
+  "data": "29-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
   ],
-  "n": 1
+  "n": 2
  },
  "lidocaina-prilocaina": {
   "data": "28-12-2026",
@@ -174,11 +200,11 @@
   "n": 1
  },
  "loprazolam": {
-  "data": "26-12-2026",
+  "data": "29-12-2026",
   "erros": [
    "ih: não diz que é contraindicado, mas a 4.3 contraindica: «o na criança -Miastenia gravis -Síndrome de apneia no sono -Insuficiência hepática grave -Durante o primeiro trimestre da gravidez -Doentes com idade inferior a 18 anos»"
   ],
-  "n": 1
+  "n": 2
  },
  "lovastatina": {
   "data": "26-12-2026",
@@ -274,9 +300,18 @@
   "n": 1
  },
  "saquinavir": {
-  "data": "27-12-2026",
+  "data": "29-12-2026",
   "erros": [
+   "intx: texto por traduzir («riesgo»)",
    "ea: texto por traduzir («sangre»)"
+  ],
+  "n": 2
+ },
+ "sirolimus": {
+  "data": "29-12-2026",
+  "erros": [
+   "prec: texto por traduzir («riesgo»)",
+   "ea: texto por traduzir («cefalea»)"
   ],
   "n": 1
  },
@@ -306,6 +341,13 @@
   "data": "28-12-2026",
   "erros": [
    "ea: texto por traduzir («pigmentación»)"
+  ],
+  "n": 1
+ },
+ "tetracosactido": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: faltam 12 das 15 doses da secção 4.2: 70 mcg, 215 mcg, 450 mcg, 270 mcg, 540 mcg, 290 mcg, 560 mcg, 340 mcg, 590 mcg, 360 mcg, 650 mcg, 25 mcg"
   ],
   "n": 1
  },
@@ -341,6 +383,13 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
+ "triptorrelina": {
+  "data": "29-12-2026",
+  "erros": [
+   "ea: texto por traduzir («sequedad»)"
   ],
   "n": 1
  },
