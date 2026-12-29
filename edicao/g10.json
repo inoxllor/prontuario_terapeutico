@@ -623,11 +623,11 @@
   "cod": "10.1.1",
   "marcas": "Sem medicamento comercializado em Portugal (Infomed, 18-12-2026). Em França: Primalan 5 mg comprimidos.",
   "apres": "Só noutros países da UE (França: Primalan 5 mg comprimidos).",
-  "ind": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.1.",
-  "ea": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.8.",
-  "ci": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.3.",
-  "prec": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.4.",
-  "intx": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.5.",
+  "ind": "Tratamento sintomático de manifestações alérgicas em adultos, adolescentes e crianças a partir de 6 anos: rinite alérgica (sazonal ou perenal), conjuntivite, urticária.",
+  "ea": "Frequência indéterminada: Choque anafilático, alucinação e estado confusional (especialmente em idosos), nervosismo, agitação, insónia, sedação ou sonolência mais marcada no início do tratamento, discinésia, tremores, perturbações extrapiramidais, perturbação da acomodação, midríase, taquicardia, torsades de pointes, boca seca, obstipação, reação de fotossensibilização, eritema, eczema, prurido, púrpura, urticária, angioedema, retenção urinária.",
+  "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes, tratamento concomitante com um medicamento conhecido por prolongar o intervalo QT, doentes que apresentam síndrome do QT longo congénito, doentes com prolongamento conhecido ou suspeito do intervalo QT ou desequilíbrio eletrolítico (em especial hipocalemia), bradicardia clinicamente significativa, antecedentes de agranulocitose associados à toma de fenotiazinas, risco de glaucoma por fecho do ângulo, risco de retenção urinária associada a distúrbios uretroprostáticos, aleitamento.",
+  "prec": "Utilização prudente além de 10 dias devido ao risco de acumulação do enantiómero L. Desaconselhado em metabolizadores lentos do CYP2D6 ou em toma concomitante de inibidores do CYP2D6, metadona, certos neurolépticos, certos antiparasitários, bebidas ou medicamentos com álcool e oxibato de sódio. Advertir o doente para consultar um médico rapidamente em caso de febre ou infeção. Contém lactose.",
+  "intx": "Antiarrítmicos de classe IA e III, certos antiparasitários, certos antibióticos, certos antieméticos, certos medicamentos oncológicos, certos vasodilatadores, certos antidepressivos, anti-histamínicos: Contraindicado o uso concomitante com medicamentos torsadogénicos (exceto antiparasitários específicos, neurolépticos, arsenicais, hidroxicloroquina, crizotinib, cotrimoxazol e metadona). Antiparasitários que podem causar torsades de pointes, hidroxicloroquina, metadona, neurolépticos, inibidores potentes do CYP2D6 (paroxetina, fluoxetina, duloxetina, bupropião, cinacalcet, terbinafina), álcool, arsenicais, cotrimoxazol, crizotinib, delamanid, oxibato de sódio: Não recomendado. Anagrelida, azitromicina, claritromicina, roxitromicina, beta-bloquantes na insuficiência cardíaca e outros agentes bradicardizantes, ciprofloxacina, levofloxacina, norfloxacina, glasdegib, hipocalemiantes, medicamentos indutores de hipogonadismo masculino, ondansetrom: Precauções de emprego necessárias.",
   "int": [
     [
       "qt",
@@ -635,15 +635,15 @@
       3
     ]
   ],
-  "pos": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2.",
-  "ir": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência renal).",
-  "ih": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (insuficiência hepática).",
-  "ped": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.2 (população pediátrica).",
-  "gr": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6.",
-  "al": "Informação não disponível ou não validada. Rascunho: consultar o RCM (França), secção 4.6 (amamentação).",
-  "tags": "rascunho-ue, qt",
+  "pos": "Manifestações alérgicas (adultos): 10 mg/dia PO, em 1 ou 2 tomas: 5 mg (1 comprimido) de manhã e à noite ou 10 mg (2 comprimidos) à noite.\nAdministração: engolir com um copo de água; preferir a toma da noite nos doentes mais sensíveis à sedação (crianças, idosos).",
+  "ir": "Sem recomendações específicas na FT.",
+  "ih": "Insuficiência hepática grave: usar com prudência em razão do risco de diminuição da depuração e de acumulação da mequitazina.",
+  "ped": ">12 anos e >40 kg: 10 mg/dia PO, em 1 ou 2 tomas.\n6–12 anos: 2,5 mg (½ comprimido) por 10 kg de peso e por dia, em 1 ou 2 tomas. 20–30 kg (cerca de 6–10 anos): 2,5 mg (½ comprimido) de manhã e à noite ou 5 mg (1 comprimido) à noite. 30–40 kg (cerca de 10–12 anos): 2,5 mg de manhã e 5 mg à noite ou 5 mg + 2,5 mg (1 comprimido e meio) à noite.\n<6 anos: não utilizar os comprimidos (risco de engasgamento).",
+  "gr": "Não é recomendada durante a gravidez e em mulheres em idade fértil que não utilizem contraceção. Se administrada no final da gravidez, recomenda-se a vigilância das funções neurológicas e digestivas do recém-nascido.",
+  "al": "Contraindicado durante o aleitamento.",
+  "tags": "rascunho-ue, traducao-automatica, qt",
   "vias": "PO",
-  "fonte": "RCM francês de Primalan 5 mg comprimidos (BDPM/ANSM, CIS 63209974), de 23-05-2024, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor.",
+  "fonte": "RCM francês de Primalan 5 mg comprimidos (BDPM/ANSM, CIS 63209974), de 23-05-2024, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir do RCM francês; não revisto por humano. Revisto com IA (Claude, 29-12-2026).",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
   "rcm": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63209974/extrait"
 }
