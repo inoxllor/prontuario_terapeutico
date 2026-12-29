@@ -1,7 +1,7 @@
 /**
  * Pesquisa por DCI, nome comercial, grupo, subgrupo, código, indicação, classes e código ATC
  * (completo ou parcial, ex.: "C09AA02" ou "C09AA", e o nome da substância no índice da OMS).
- * 1) Correspondência exata (todas as palavras, sem acentos), igual à v1.
+ * 1) Correspondência exata (todas as palavras, sem acentos), igual à v1: primeiro o nome, depois a indicação, depois o resto (D50).
  * 2) Se não houver resultados exatos, pesquisa tolerante a erros de escrita (Fuse.js), marcada como aproximada.
  * Tudo local: funciona sem ligação.
  */
@@ -9,6 +9,7 @@ import Fuse from "fuse.js";
 import type { Classificacao, DadosAtc, FichaV1 } from "../types/medicamento";
 import { norm } from "../domain/texto";
 import { cmpc } from "../domain/classificacao";
+import { acertoIndicacao, compararAcertos, docIndicacao, inicioDePalavra, palavrasDe, type AcertoIndicacao, type DocIndicacao } from "../domain/indicacao";
 
 export function textoPesquisavel(d: FichaV1, c: Classificacao): string {
   return norm([d.dci, d.marcas, d.sub, d.cod, d.cod && c.subs[d.cod], c.grupos[String(d.grupo)], d.ind, d.tags].join(" "));
@@ -18,8 +19,10 @@ export const ordenar = <T extends FichaV1>(L: T[]): T[] =>
   [...L].sort((a, b) => a.grupo - b.grupo || cmpc(a.cod, b.cod) || a.dci.localeCompare(b.dci, "pt"));
 
 export interface ResultadoPesquisa<T> { fichas: T[]; aproximada: boolean }
+/** `trecho`: frase das indicações que explica a sugestão, quando não é pelo nome. */
+export interface Sugestao<T> { ficha: T; trecho?: string }
 
-interface Doc<T> { f: T; dci: string; marcas: string; resto: string }
+interface Doc<T> { f: T; dci: string; marcas: string; resto: string; ind: DocIndicacao }
 
 /** Códigos ATC e nomes da OMS de uma ficha, como texto pesquisável (vazio se não houver). */
 export function textoAtc(id: string, atc: DadosAtc | null | undefined): string {
@@ -34,7 +37,7 @@ export class Pesquisa<T extends FichaV1> {
   constructor(private readonly fichas: T[], c: Classificacao, atc?: DadosAtc | null) {
     this.docs = fichas.map((f) => {
       const a = (f as { origem?: string }).origem === "novo" ? "" : textoAtc(f.id, atc);
-      return { f, dci: norm(f.dci), marcas: norm(f.marcas), resto: a ? `${textoPesquisavel(f, c)} ${a}` : textoPesquisavel(f, c) };
+      return { f, ind: docIndicacao(f), dci: norm(f.dci), marcas: norm(f.marcas), resto: a ? `${textoPesquisavel(f, c)} ${a}` : textoPesquisavel(f, c) };
     });
     this.fuse = new Fuse(this.docs, {
       keys: [{ name: "dci", weight: 3 }, { name: "marcas", weight: 2 }, { name: "resto", weight: 1 }],
@@ -42,34 +45,64 @@ export class Pesquisa<T extends FichaV1> {
     });
   }
 
+  /** Fichas em que a consulta é uma indicação, das mais diretas para as menos diretas. */
+  private porIndicacao(consulta: string, prefixo = false): { d: Doc<T>; a: AcertoIndicacao }[] {
+    const q = palavrasDe(consulta);
+    return this.docs.flatMap((d) => { const a = acertoIndicacao(d.ind, q, prefixo); return a ? [{ d, a }] : []; })
+      .sort((x, y) => compararAcertos(x.a, y.a) || x.d.f.dci.localeCompare(y.d.f.dci, "pt"));
+  }
+
   procurar(consulta: string): ResultadoPesquisa<T> {
     const q = norm(consulta).trim();
     if (!q) return { fichas: ordenar(this.fichas), aproximada: false };
-    const palavras = q.split(/\s+/);
-    const exatas = this.docs.filter((d) => palavras.every((p) => d.resto.includes(p))).map((d) => d.f);
-    if (exatas.length || q.length < 3) return { fichas: ordenar(exatas), aproximada: false };
+    const exatas = procurarExatas(this.docs, consulta);
+    if (exatas.length || q.length < 3) return { fichas: exatas, aproximada: false };
     return { fichas: this.fuse.search(q).slice(0, 30).map((r) => r.item.f), aproximada: true };
   }
 
-  /** Sugestões automáticas de DCI e nomes comerciais enquanto se escreve (até `n`). */
-  sugerir(consulta: string, n = 6): T[] {
+  /** Sugestões automáticas por DCI, nome comercial e indicação enquanto se escreve (até `n`). */
+  sugerir(consulta: string, n = 6): Sugestao<T>[] {
     const q = norm(consulta).trim();
     if (q.length < 2) return [];
-    const inicio = this.docs.filter((d) => d.dci.startsWith(q) || d.marcas.split(/[,;]\s*|\s+/).some((m) => m.startsWith(q))).map((d) => d.f);
-    if (inicio.length >= n) return inicio.sort((a, b) => a.dci.localeCompare(b.dci, "pt")).slice(0, n);
-    // Depois do início, o texto no meio da DCI ou da marca (ex. «amox» em Diamox); a pesquisa aproximada só entra
-    // quando não há nenhuma correspondência literal (erros de escrita), para não sugerir fármacos sem relação.
-    const contem = this.docs.filter((d) => !inicio.includes(d.f) && (d.dci.includes(q) || d.marcas.includes(q))).map((d) => d.f);
-    const literais = [...inicio, ...contem];
-    if (literais.length || q.length < 3) return literais.slice(0, n);
-    return this.fuse.search(q).map((r) => r.item.f).slice(0, n);
+    const sug = (L: Doc<T>[]) => L.map((d): Sugestao<T> => ({ ficha: d.f }));
+    const juntar = (...listas: Sugestao<T>[][]) => {
+      const vistos = new Set<string>();
+      return listas.flat().filter((s) => !vistos.has(s.ficha.id) && vistos.add(s.ficha.id)).slice(0, n);
+    };
+    const indicacao = (prefixo: boolean) => this.porIndicacao(q, prefixo).map(({ d, a }): Sugestao<T> => ({ ficha: d.f, trecho: a.trecho }));
+    const inicio = this.docs.filter((d) => d.dci.startsWith(q) || d.marcas.split(/[,;]\s*|\s+/).some((m) => m.startsWith(q)));
+    const nomes = sug([...inicio].sort((a, b) => a.f.dci.localeCompare(b.f.dci, "pt")));
+    // «dor» é uma indicação e não o nome de um fármaco: as indicações vêm antes de «Dorzolamida».
+    const eNome = this.docs.some((d) => [d.dci, ...d.marcas.split(/[,;]\s*/)].some((m) => m.startsWith(q) && !/[a-z0-9]/.test(m[q.length] ?? " ")));
+    const sigla = /^[A-Z]{2,5}$/.test(consulta.trim()); // «FA», «IC»: só em maiúsculas, para não apanhar o início de um nome
+    const inteiras = (q.length < 3 && !sigla) || eNome ? [] : indicacao(false);
+    if (inteiras.length >= 3) return juntar(inteiras, nomes);
+    if (nomes.length >= n) return nomes.slice(0, n);
+    // Depois do início, o texto no meio da DCI ou da marca (ex. «amox» em Diamox) e a indicação ainda incompleta;
+    // a pesquisa aproximada só entra quando não há nenhuma correspondência literal (erros de escrita).
+    const contem = sug(this.docs.filter((d) => d.dci.includes(q) || d.marcas.includes(q)));
+    const literais = juntar(sug(inicio), inteiras, contem);
+    if (literais.length || q.length < 3) return literais;
+    const incompletas = indicacao(true);
+    return incompletas.length ? incompletas.slice(0, n) : sug(this.fuse.search(q).map((r) => r.item)).slice(0, n);
   }
 }
 
-/** Pesquisa exata (compatível com a v1); usada nos testes de paridade. */
+/** Correspondências exatas por ordem: nome (DCI ou marca), indicação, resto. Pedaços de palavra só se não houver mais nada. */
+function procurarExatas<T extends FichaV1>(docs: Doc<T>[], consulta: string): T[] {
+  const palavras = norm(consulta).trim().split(/\s+/);
+  const q = palavrasDe(consulta);
+  const acertos = new Map(docs.flatMap((d) => { const a = acertoIndicacao(d.ind, q); return a ? [[d.f.id, a] as const] : []; }));
+  const contem = docs.filter((d) => palavras.every((p) => d.resto.includes(p)));
+  const inteiras = docs.filter((d) => acertos.has(d.f.id) || inicioDePalavra(d.resto, palavras));
+  const lista = inteiras.length ? inteiras : contem;
+  const nome = new Set(lista.filter((d) => inicioDePalavra(`${d.dci} ${d.marcas}`, palavras)).map((d) => d.f.id));
+  const nivel = (f: T) => (nome.has(f.id) ? 0 : acertos.has(f.id) ? 1 : 2);
+  return ordenar(lista.map((d) => d.f)).sort((a, b) => nivel(a) - nivel(b) || (nivel(a) === 1 ? compararAcertos(acertos.get(a.id)!, acertos.get(b.id)!) : 0));
+}
+
+/** Pesquisa exata sem ATC (igual à v1); usada nos testes de paridade. */
 export function pesquisar<T extends FichaV1>(fichas: T[], c: Classificacao, consulta: string): T[] {
-  const q = norm(consulta).trim();
-  if (!q) return ordenar(fichas);
-  const palavras = q.split(/\s+/);
-  return ordenar(fichas.filter((d) => { const h = textoPesquisavel(d, c); return palavras.every((p) => h.includes(p)); }));
+  if (!norm(consulta).trim()) return ordenar(fichas);
+  return procurarExatas(fichas.map((f) => ({ f, ind: docIndicacao(f), dci: norm(f.dci), marcas: norm(f.marcas), resto: textoPesquisavel(f, c) })), consulta);
 }
