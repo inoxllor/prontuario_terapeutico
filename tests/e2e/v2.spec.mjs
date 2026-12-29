@@ -519,7 +519,7 @@ test("v2: no PC, a ficha abre ao lado da lista (proposta B); no telemóvel a lis
   if (isMobile) { await expect(painel).toBeHidden(); expect(erros).toEqual([]); return; }
   await expect(painel).toBeVisible();
   await expect(painel.locator('[aria-current="page"]')).toContainText("Amoxicilina");
-  await painel.getByRole("link", { name: /^Ampicilina/ }).click();
+  await painel.locator('a[href="#/ficha/ampicilina"]').click();
   await expect(page).toHaveURL(/#\/ficha\/ampicilina$/);
   await expect(page.getByRole("heading", { name: "Ampicilina", level: 2, exact: true })).toBeVisible();
   await expect(painel.locator('[aria-current="page"]')).toContainText("Ampicilina");

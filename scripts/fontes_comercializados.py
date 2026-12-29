@@ -39,7 +39,7 @@ from catalogo import Sessao  # noqa: E402
 from rcm_pt import PDF, baixar, slug  # noqa: E402
 
 COB = RAIZ / "docs/cobertura"
-SAIDA = {k: RAIZ / f"docs/revisoes/{k}/secoes-comercializados.json.gz" for k in ("ema", "infomed")}
+SAIDA = {k: RAIZ / f"docs/revisoes/{k}/secoes-comercializados.json.gz" for k in ("ema", "infomed", "cima")}
 FALHAS = COB / "comercializados-sem-fonte.json"
 ESPERA = COB / "em-espera.json"
 
@@ -135,7 +135,7 @@ def alvos(xlsx: str) -> list[dict]:
     return sorted(out, key=lambda a: a["lote"])
 
 
-TITULO = re.compile(r"^\s*(4\.[1-9])\.?\s+(?=Indica|Posologia|Contra-?\s?indica|Advert|Intera|Fertilidade|Gravidez|Efeitos|Sobredos)", re.M | re.I)
+TITULO = re.compile(r"^\s*(4\. ?[1-9])\.?\s+(?=Indica|Posologia|Contra-?\s?indica|Advert|Intera|Fertilidade|Gravidez|Efeitos|Sobredos)", re.M | re.I)
 
 
 def marcas_seccao(t: str) -> list:
@@ -143,7 +143,7 @@ def marcas_seccao(t: str) -> list:
     desde que esteja entre a secção anterior e a seguinte: sem a 4.3 a ficha perdia as contraindicações."""
     prim: dict = {}
     for m in TITULO.finditer(t):
-        prim.setdefault(m[1], m)
+        prim.setdefault(m[1].replace(" ", ""), m)
     for n in range(1, 10):
         k = f"4.{n}"
         if k in prim:
@@ -156,9 +156,10 @@ def marcas_seccao(t: str) -> list:
     return sorted(prim.values(), key=lambda m: m.start())
 
 
-def seccionar(pdf: Path, layout: bool = False) -> dict:
+def seccionar(pdf: Path, layout: bool = False, so: str = "") -> dict:
     """Secções 4.1–4.9. Com vários RCM no mesmo PDF, junta a 4.1 e a 4.2 dos que têm números diferentes."""
     txt = subprocess.run(["pdftotext", *(["-layout"] if layout else []), "-enc", "UTF-8", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    txt = re.sub(r"\n[ \t]*\d{1,3}[ \t]*\n\s*\f", "\n", txt)  # número de página: não é uma dose
     fim = re.search(r"\n\s*ANEXO II\b", txt)
     txt = txt[: fim.start()] if fim else txt
     inicios = [m.start() for m in re.finditer(r"^\s*1\.\s+(?:NOME|DENOMINAÇÃO) DO MEDICAMENTO", txt, re.M | re.I)] or [0]
@@ -170,12 +171,13 @@ def seccionar(pdf: Path, layout: bool = False) -> dict:
         f5 = re.search(r"^\s*5\.\s+PROPRIEDADES FARMACOL", t, re.M | re.I)
         s: dict = {}
         for i, m in enumerate(ms):
-            if m[1] in s:
+            k = m[1].replace(" ", "")
+            if k in s:
                 continue
             c = t[m.start(): ms[i + 1].start() if i + 1 < len(ms) else (f5.start() if f5 and f5.start() > m.start() else len(t))]
-            c = re.sub(r"^\s*4\.[1-9]\.?[^\n]*\n", "", c, count=1)
-            s[m[1]] = re.sub(r"\n{2,}", "\n", re.sub(r"[ \t\xa0]+", " ", c)).strip()
-        if s.get("4.2"):
+            c = re.sub(r"^\s*4\. ?[1-9]\.?[^\n]*\n", "", c, count=1)
+            s[k] = re.sub(r"\n{2,}", "\n", re.sub(r"[ \t\xa0]+", " ", c)).strip()
+        if s.get("4.2") and so.lower() in (nome[1].lower() if nome else ""):
             docs.append((nome[1].strip() if nome else "", s))
     if not docs:
         return {}
@@ -192,7 +194,22 @@ def seccionar(pdf: Path, layout: bool = False) -> dict:
 
 
 def boas(s: dict) -> bool:
-    return len(s.get("4.1", "")) >= 8 and len(s.get("4.2", "")) >= 20 and all(len(s.get(k, "")) >= 8 for k in ("4.3", "4.4", "4.8"))
+    return len(s.get("4.1", "")) >= 8 and len(s.get("4.2", "")) >= 20 and all(
+        len(re.findall(r"[^\W\d_]", re.sub(r"Contra-?indicações", "", s.get(k, "")))) >= 6 for k in ("4.3", "4.4", "4.8"))
+
+
+def baralhado(s: dict) -> bool:
+    """Marcas de lista sem texto a seguir (o texto foi parar a outro sítio) ou doses em tabela: ler com -layout."""
+    return any(re.search(r"(?:^[ \t]*[•\-–][ \t]*\n){3}", s.get(k, ""), re.M) for k in ("4.1", "4.2", "4.3")) or \
+        bool(re.search(r"\b(?:Quadro|Tabela)\b", s.get("4.2", "")))
+
+
+def extrair(pdf: Path, so: str = "") -> dict:
+    s = seccionar(pdf, so=so)
+    if not boas(s) or baralhado(s):
+        com = seccionar(pdf, layout=True, so=so)
+        s = com if boas(com) else s
+    return s if boas(s) else {}
 
 
 def da_ema(a: dict, tmp: Path, espera: float) -> dict | None:
@@ -200,10 +217,8 @@ def da_ema(a: dict, tmp: Path, espera: float) -> dict | None:
         url, pdf = PDF.format(slug=slug(d)), tmp / "x.pdf"
         ok = baixar(url, pdf)
         time.sleep(espera)
-        s = seccionar(pdf) if ok else {}
-        if ok and not boas(s):
-            s = seccionar(pdf, layout=True)
-        if boas(s):
+        s = extrair(pdf) if ok else {}
+        if s:
             return {"origem": "ema", "nome": str(d["Name of medicine"]), "rcm": url, "consultado": date.today().strftime("%d-%m-%Y"), "secoes": s}
     return None
 
@@ -221,13 +236,36 @@ def do_infomed(a: dict, tmp: Path, sessao: Sessao) -> dict | None:
             continue
         if not info:
             continue
-        s = seccionar(tmp / "y.pdf")
-        if not boas(s):
-            s = seccionar(tmp / "y.pdf", layout=True)
-        if boas(s):
+        s = extrair(tmp / "y.pdf")
+        if s:
             return {"origem": "infomed", "nome": f"{l['nome']} {l['dosagem']} {l['forma'].lower()}", "medid": info["medid"], "sha256": info["sha256"],
                     "consultado": date.today().strftime("%d-%m-%Y"), "secoes": s}
     return None
+
+
+def manual(pedido: str) -> None:
+    """Fonte escolhida à mão para o que a procura automática não encontra: `id=cima:NREG` (ficha técnica espanhola) ou
+    `id=ema:endereco[:texto do nome]` (só os RCM do PDF cujo nome tem esse texto)."""
+    i, resto = pedido.split("=", 1)
+    tipo, ref, *so = resto.split(":")
+    hoje = date.today().strftime("%d-%m-%Y")
+    if tipo == "cima":
+        import requests
+        from enriquecer_cima import BASE, get_json, secoes
+        ses = requests.Session()
+        d = {"origem": "cima", "nome": get_json(ses, f"{BASE}/medicamento", {"nregistro": ref})["nombre"], "nreg": ref,
+             "rcm": f"https://cima.aemps.es/cima/dochtml/ft/{ref}/FT_{ref}.html", "consultado": hoje, "secoes": secoes(ses, ref, 1.0)}
+    else:
+        url, pdf = PDF.format(slug=ref), Path(tempfile.mkdtemp()) / "x.pdf"
+        d = {"origem": "ema", "nome": ref.replace("-", " ").title(), "rcm": url, "consultado": hoje,
+             "secoes": {}}
+        if baixar(url, pdf):
+            d["secoes"] = extrair(pdf, so[0] if so else "")
+    if not boas(d["secoes"]):
+        raise SystemExit(f"{pedido}: sem as secções necessárias ({ {k: len(v) for k, v in d['secoes'].items()} })")
+    tudo = ler_gz(SAIDA[tipo])
+    gravar_gz(SAIDA[tipo], {**tudo, i: d})
+    print(f"RCM: {i} ← {d['nome']} ({len(d['secoes']['4.2'])})")
 
 
 def marcas_e_apres(ls: list[dict]) -> tuple[str, str]:
@@ -256,25 +294,28 @@ def codigos_pt() -> set[str]:
 def montar(lista: list[dict]) -> None:
     """Escreve a lista de espera: a ficha-rascunho e a entrada de atc.json de cada substância com fonte guardada."""
     fontes, espera, codigos = {k: ler_gz(p) for k, p in SAIDA.items()}, [], codigos_pt()
+    subs = ler_gz(RAIZ / "docs/infomed/catalogo.json.gz")["subgrupos"]
     for a in lista:
-        d = fontes["infomed"].get(a["id"]) or fontes["ema"].get(a["id"])
+        d = fontes["infomed"].get(a["id"]) or fontes["ema"].get(a["id"]) or fontes["cima"].get(a["id"])
         if not d:
             continue
         cod = a["cft"]
         g = int(cod.split(".")[0])
         while cod not in codigos and "." in cod:  # subgrupo que a classificação do Prontuário não tem: o de cima
             cod = cod.rsplit(".", 1)[0]
-        de = "EMA, AIM centralizada, versão portuguesa" if d["origem"] == "ema" else f"Infomed, MED ID {d['medid']}"
+        de = {"ema": lambda: f"RCM português de {d['nome']} (EMA, AIM centralizada, versão portuguesa)",
+              "infomed": lambda: f"RCM português de {d['nome']} (Infomed, MED ID {d['medid']})",
+              "cima": lambda: f"Ficha técnica {d['nome']} (AEMPS/CIMA, Espanha, nreg {d.get('nreg')}); RCM português não disponível"}[d["origem"]]()
         marcas, apres = marcas_e_apres(a["linhas"])
-        f = {"id": a["id"], "dci": a["dci"], "grupo": g, **({"sub": "Antídotos"} if g == 17 else {"cod": cod}),
+        f = {"id": a["id"], "dci": a["dci"], "grupo": g, **({"sub": "Antídotos"} if g == 17 else {"cod": cod} if cod in codigos else {"sub": subs.get(a["cft"], "Outros")}),
              "marcas": marcas, "apres": apres,
              "tags": f"rascunho-{d['origem']}",
              "rcm": d.get("rcm") or infomed.url_rcm(d["medid"]),
-             "fonte": f"RCM português de {d['nome']} ({de}), consultado em {d['consultado']}. "
+             "fonte": f"{de}, consultado em {d['consultado']}. "
                       "Rascunho gerado automaticamente: texto clínico por redigir. Não validado."}
         cods, em = [], []
-        if d["origem"] == "ema":
-            e = next(x for x in a["ema"] if str(x["Name of medicine"]) == d["nome"])
+        e = next((x for x in a["ema"] if str(x["Name of medicine"]) == d["nome"]), None) if d["origem"] == "ema" else None
+        if e:
             cods = [c for c in re.split(r"[;,\s]+", str(e.get("ATC code (human)") or "")) if re.fullmatch(r"[A-Z]\d\d[A-Z][A-Z]\d\d", c)][:1]
             em = [{"nome": d["nome"], "numero": str(e.get("EMA product number") or ""), "atc": cods[0] if cods else "", "url": str(e["Medicine URL"])}]
         nomes = [str(e.get("International non-proprietary name (INN) / common name") or "").strip().lower()] if cods else []
@@ -295,9 +336,14 @@ def main() -> None:
     ap.add_argument("--lote", type=int)
     ap.add_argument("--segundos", type=float, default=1e9)
     ap.add_argument("--intervalo", type=float, default=15.0, help="segundos entre PDF da EMA (limita pedidos)")
+    ap.add_argument("--manual", action="append", default=[], help="id=cima:NREG ou id=ema:endereco[:texto do nome]")
     ap.add_argument("--montar", action="store_true")
     ap.add_argument("--listar", action="store_true")
     a = ap.parse_args()
+    if a.manual:
+        for m in a.manual:
+            manual(m)
+        return
     lista = alvos(a.ema_xlsx)
     if a.listar:
         for n in range(1, 6):
