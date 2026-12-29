@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- 17 fichas novas de medicamentos comercializados em Portugal que faltavam (pedido do RG): carbetocina, cefazolina, dexmedetomidina, finerenona, inclisiran, isoprenalina, lisdexanfetamina, mifepristona, neostigmina, nirmatrelvir + ritonavir, omalizumab, petidina, remdesivir, remifentanilo, ulipristal, vedolizumab e vortioxetina. O texto clínico é resumido pelo tradutor a partir da fonte guardada (RCM português; na neostigmina, ficha técnica espanhola). Por validar.
+
 - **Princípio ativo em vez da marca** nos textos clínicos de 314 fichas não validadas e 42 validadas (regra do RG, D51), sem mudar doses. O tradutor e a verificação automática passam a recusar marcas. «Cardiopatias» passa a «doença cardíaca».
 - **Cinco decisões do RG em fichas validadas** (29-12-2026): cloreto de potássio IV com máx. 10 mEq/h por via periférica e 20 mEq/h por via central, com ECG contínuo acima de 10; adrenalina na anafilaxia repetida após 5 min; colquicina no acesso de gota com 1 mg e 0,5 mg 1 h depois (máx. 2 mg em 24 h); ceftriaxona 1 g IM na gonorreia não complicada; fenitoína com carga de 18 mg/kg.
 - Texto clínico escrito em 10 fichas que ainda não o tinham: citrulina, dapoxetina, dexametasona + gentamicina + tetrizolina, imunoglobulina humana contra a hepatite B, lenograstim, lisado de colibacilos, loprazolam, paracetamol + propifenazona + cafeína, saquinavir e tetracosactido. Por validar.
