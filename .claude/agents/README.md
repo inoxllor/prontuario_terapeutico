@@ -13,6 +13,7 @@ Sequência por tarefa: Desenvolvimento implementa com testes → Qualidade revê
 | Agente | Para quê | Origem |
 |---|---|---|
 | `ficha-reviewer` | Rever fichas: fontes, dados em falta, campos, códigos PT, ajuste renal, interações e tags, ids, doses implausíveis; relatórios em `docs/revisoes/` | próprio |
+| `conferente-fonte` | Conferir fichas, campo a campo, com a fonte guardada em `docs/revisoes/`, com citação em cada divergência; só lê | próprio |
 | `accessibility-tester` | Contraste dos temas, navegação por teclado, leitores de ecrã, alvos de toque no telemóvel | VoltAgent |
 | `ui-ux-tester` | Testar os fluxos da página (pesquisa, fichas, calculadora renal, interações, formulário) com Playwright | VoltAgent |
 | `code-reviewer` | Rever alterações antes de juntar ao main: qualidade, segurança, desempenho (só leitura) | VoltAgent |
