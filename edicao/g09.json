@@ -2000,5 +2000,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/parsabiv-epar-product-information_pt.pdf",
   "fonte": "RCM português de Parsabiv (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-3.1-flash-lite, 30-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "lexidronamato-de-samario-153sm",
+  "dci": "Lexidronamato de samário (153Sm)",
+  "grupo": 9,
+  "cod": "9.6",
+  "marcas": "Quadramet [Infomed, 21-12-2026; não validado]",
+  "apres": "Solução injetável 2 - 4 GBq/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Alívio da dor óssea em doentes com múltiplas metástases ósseas osteoblásticas dolorosas que captam bisfosfonatos marcados com tecnécio (99mTc).",
+  "ea": "Muito frequentes: trombocitopenia, anemia, leucopenia. Frequentes: tonturas, náuseas, dor óssea, astenia. Graves: coagulação intravascular disseminada, insuficiência da medula óssea, hipersensibilidade, reação anafilática, hemorragia intracraniana, acidente cerebrovascular, compressão da espinal-medula.",
+  "ci": "Hipersensibilidade à substância ativa (etilenediaminetetrametilenefosfonato) ou a fosfonatos semelhantes; gravidez; quimioterapia ou radioterapia externa hemicorporal nos 6 semanas anteriores; utilização concomitante com quimioterapia mielotóxica.",
+  "prec": "Monitorização semanal do hemograma durante pelo menos 8 semanas (início 2 semanas após a administração); evitar administração paravenosa (risco de necrose); hidratação prévia (500 ml) e micção frequente; cateterização em doentes com problemas urinários; restrição de contacto próximo com lactentes e grávidas durante 48 horas; não utilizar se hemoglobina < 100 g/l, leucócitos < 5 × 10^9/l, neutrófilos < 2 × 10^9/l ou plaquetas < 100 × 10^9/l.",
+  "intx": "Quimioterapia ou radioterapia externa: risco de efeitos aditivos na medula óssea; não administrar em simultâneo. Bisfosfonatos: não utilizar concomitantemente se houver interferência na cintigrafia óssea.",
+  "int": [],
+  "pos": "Dor de metástases ósseas osteoblásticas (adultos): 37 MBq/kg IV, dose única.\nRepetição: pelo menos 8 semanas depois, conforme a resposta e a recuperação da medula óssea.\nHemograma nas 2 semanas antes. Não recomendado com hemoglobina <100 g/l, leucócitos <5 × 10⁹/l, neutrófilos <2 × 10⁹/l ou plaquetas <100 × 10⁹/l.\nAlívio em geral ao fim de 1 semana, durante 4 semanas a 4 meses.\nAdministração: IV lenta, em 1 min, sem diluir. Só em medicina nuclear.",
+  "ir": "Ponderar a atividade, pela maior exposição à radiação.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "<18 anos: não recomendado.",
+  "gr": "Contraindicado.",
+  "al": "Adiar a administração até ao fim da amamentação ou, se necessária, substituir o leite materno por leite artificial e rejeitar o leite extraído.",
+  "tags": "rascunho-ema, traducao-automatica",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/quadramet-epar-product-information_pt.pdf",
+  "fonte": "RCM português de Quadramet (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-3.1-flash-lite, 30-12-2026) a partir do RCM da EMA; não revisto por humano."
 }
 ]
