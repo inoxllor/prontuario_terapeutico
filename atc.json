@@ -7226,5 +7226,7 @@
   ,"rosuvastatina-ezetimiba": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"rosuvastatina-fenofibrato": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"rosuvastatina-ramipril": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"perampanel": {"codigos": ["N03AX22"], "nomes": ["perampanel"], "ema": [{"nome": "Fycompa", "numero": "EMEA/H/C/002434", "atc": "N03AX22", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fycompa"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"acido-bempedoico-ezetimiba": {"codigos": [], "nomes": [], "ema": [{"nome": "Nustendi", "numero": "EMEA/H/C/004959", "atc": "", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nustendi"}], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
  }
 }

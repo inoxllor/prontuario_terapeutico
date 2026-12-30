@@ -114,13 +114,35 @@ def listar_openrouter() -> list[str]:
         return []
 
 
-def cadeia(env=os.environ) -> list:
-    """Modelos disponíveis, por ordem. As variáveis vazias do GitHub Actions contam como ausentes."""
+def escolher_gemini(modelos: list[dict]) -> tuple[list[str], list[str]]:
+    """(flash, flash-lite) de texto, do mais recente para o mais antigo. Cada modelo tem a sua quota gratuita diária."""
+    flash, lite = {}, {}
+    for m in modelos:
+        n = re.fullmatch(r"models/(gemini-(\d+(?:\.\d+)?)-flash(-lite)?(-preview(?:-[\d-]+)?)?)", m.get("name", ""))
+        if n and "generateContent" in m.get("supportedGenerationMethods", []):
+            (lite if n[3] else flash).setdefault(n[1], (float(n[2]), not n[4]))
+    return tuple(sorted(d, key=d.get, reverse=True)[:4] for d in (flash, lite))
+
+
+def listar_gemini(chave: str) -> tuple[list[str], list[str]]:
+    try:
+        req = urllib.request.Request(GEMINI.rstrip("/") + "?pageSize=1000", headers={"x-goog-api-key": chave})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return escolher_gemini(json.load(r).get("models", []))
+    except Exception as e:  # noqa: BLE001 — sem lista ficam só os modelos fixos
+        print(f"  lista do Gemini indisponível: {type(e).__name__}", flush=True)
+        return [], []
+
+
+def cadeia(env=os.environ, listar=lambda chave: ([], [])) -> list:
+    """Modelos disponíveis, por ordem. As variáveis vazias do GitHub Actions contam como ausentes.
+    `listar` acrescenta outras versões do Gemini (só no tradutor, que gasta a quota toda)."""
     v = lambda n, p="": (env.get(n) or p).strip()  # noqa: E731
     out: list = []
     if v("GEMINI_API_KEY"):
-        nomes = [v("GEMINI_MODEL", "gemini-flash-latest"), v("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest"),
-                 v("GEMMA_MODEL", "gemma-4-31b-it")]
+        flash, lite = listar(v("GEMINI_API_KEY"))
+        nomes = [v("GEMINI_MODEL", "gemini-flash-latest"), *flash, v("GEMINI_MODEL_RESERVA", "gemini-flash-lite-latest"),
+                 *lite, v("GEMMA_MODEL", "gemma-4-31b-it")]
         out += [Gemini(n, v("GEMINI_API_KEY")) for n in dict.fromkeys(nomes)]
     if v("OPENROUTER_API_KEY"):
         ids = [v("OPENROUTER_MODEL")] if v("OPENROUTER_MODEL") else listar_openrouter()
