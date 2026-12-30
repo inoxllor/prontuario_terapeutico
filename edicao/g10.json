@@ -646,5 +646,28 @@
   "fonte": "RCM francês de Primalan 5 mg comprimidos (BDPM/ANSM, CIS 63209974), de 23-05-2024, consultado em 24-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Sem RCM português em vigor. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 29-12-2026) a partir do RCM francês; não revisto por humano. Revisto com IA (Claude, 29-12-2026).",
   "notas": "Medicamento não comercializado em Portugal; comercializado em França (BDPM/ANSM, 24-12-2026). A ficha segue o RCM francês.",
   "rcm": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63209974/extrait"
+},
+{
+  "id": "dexclorofeniramina",
+  "dci": "Dexclorofeniramina",
+  "grupo": 10,
+  "cod": "10.1.1",
+  "marcas": "só genéricos (1 titular) [Infomed, 21-12-2026; não validado]",
+  "apres": "Solução injetável 5 mg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Tratamento sintomático de urticária aguda quando a administração oral não é possível.",
+  "ea": "Muito frequentes / Frequentes / graves: Choque anafilático, leucopenia, neutropenia, trombocitopenia, anemia hemolítica, sedação ou sonolência, distúrbios do equilíbrio, tontura, diminuição da memória ou da concentração, falta de coordenação motora, tremor, confusão mental, alucinações, agitação, nervosismo, insónia, cefaleias, fadiga, euforia, parestesias, visão turva, diplopia, acufenos, labirintite aguda, histeria, neurite, convulsões, lassidão, depressão, hiperreflexia, hiporreflexia, xerostomia, aumento do apetite, ansiedade, discinesias faciais, crises convulsivas, erupção, eczema, prurido, púrpura, urticária possivelmente gigante, edema, edema de Quincke, fotossensibilidade, transpiração excessiva, arrepios, hipotensão, hipertensão, palpitações, taquicardia, extrassístoles, espessamento das secreções brônquicas, sensação de aperto no peito, pieira, congestão nasal, desconforto epigástrico, anorexia, náuseas, vómitos, diarreia, obstipação, aumento da frequência urinária, dificuldade em urinar, hesitação urinária, retenção urinária, menstruação precoce, secura da mucosa (boca, nariz e garganta), perturbações de acomodação, midríase.",
+  "ci": "Hipersensibilidade à substância ativa, ou a qualquer dos excipientes, ou a outros anti-histamínicos de estrutura química similar. Em doentes que estejam a ser tratados com inibidores de monoamina oxidase (IMAO) ou durante as duas semanas seguintes à interrupção do tratamento. Em doentes com risco de glaucoma de ângulo fechado. Em doentes com risco de retenção urinária relacionada com distúrbios uretroprostáticos.",
+  "prec": "Em caso de necessidade, o uso deste medicamento não deve retardar a administração de adrenalina. Deve ser usada com precaução em doentes com úlcera péptica estenosante, obstrução piloroduodenal, doença cardiovascular incluindo hipertensão, aumento da pressão intraocular, hipertiroidismo, compromisso renal ou hepático, e convulsões. Pode causar fotossensibilidade em alguns doentes. Em doentes idosos, ter em atenção a maior sensibilidade à hipotensão ortostática, tonturas e sedação, obstipação crónica com risco de íleo paralítico, e possível hipertrofia prostática. Não se recomenda o consumo de bebidas alcoólicas ou de medicamentos que contenham álcool durante o tratamento.",
+  "intx": "Outros depressores do sistema nervoso central (sedativos antidepressores, barbitúricos, benzodiazepínas, clonidina e semelhantes, hipnóticos, derivados morfínicos (analgésicos e antiússicos) metadona, neuroléticos, ansiolíticos): aumento da depressão do sistema nervoso central; evitar a condução e utilização de máquinas. Atropina e outras substâncias atropínicas (antidepressores do tipo da imipramina, anticolinérgicos, medicamentos antiparkinsonianos, antiespasmódicos atropínicos, disopiramida, neuroléticos fenotiazínicos): adição de efeitos adversos do tipo atropínico, tais como retenção urinária, obstipação e secura da boca. Álcool: aumenta o efeito sedativo; evitar o consumo de bebidas alcoólicas ou outros medicamentos contendo álcool.",
+  "int": [],
+  "pos": "Urticária aguda, quando a PO não é possível (adultos): 5 mg IV ou IM. Máx.: 20 mg/dia.\nReação durante uma transfusão: administrar separadamente, nunca na própria transfusão.",
+  "ir": "Utilizar com precaução em doentes com compromisso renal, devido ao risco de acumulação.",
+  "ih": "Utilizar com precaução em doentes com compromisso hepático, devido ao risco de acumulação.",
+  "ped": "Indicado acima dos 30 meses, mas o RCM não dá a dose pediátrica. Não recomendado abaixo dos 30 meses.",
+  "gr": "Em condições normais de uso, pode ser prescrito durante os dois primeiros trimestres da gravidez. A sua utilização durante o terceiro trimestre da gravidez apenas deve ser considerada quando seja necessária e limitada a utilização ocasional; se administrado próximo do termo, monitorizar as funções neurológicas e digestiva do recém-nascido.",
+  "al": "A amamentação não é recomendada devido às propriedades sedativas deste medicamento e à passagem de uma pequena, mas mensurável, quantidade de maleato de dexclorofeniramina para o leite materno.",
+  "tags": "rascunho-infomed, traducao-automatica",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=52608&tipo_doc=rcm",
+  "fonte": "RCM português de Dexclorofeniramina Accord 5 mg/ml solução injetável (Infomed, MED ID 52608), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 30-12-2026) a partir do RCM português (Infomed); não revisto por humano."
 }
 ]
