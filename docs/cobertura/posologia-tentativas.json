@@ -32,6 +32,13 @@
   ],
   "n": 1
  },
+ "avatrombopag": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: «ClCr» só com valores; para graus escrever «Insuficiência renal ligeira/moderada/grave»"
+  ],
+  "n": 1
+ },
  "benazepril-hidroclorotiazida": {
   "data": "28-12-2026",
   "erros": [
@@ -67,6 +74,13 @@
   "data": "29-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 270, 90"
+  ],
+  "n": 1
+ },
+ "cabotegravir": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: a 4.2 refere diálise e a ficha não: «oderado (depuração da creatinina ≥30 a <60 ml/min) ou grave (depuração da creatinina ≥ 15 a <30 ml/min e não sujeitos a diálise [ver secção 5.2.]). O cabotegravir não foi estudado em doentes com doença renal em fase terminal em terapia de substituição renal. "
   ],
   "n": 1
  },
@@ -140,7 +154,7 @@
   "erros": [
    "ir: a 4.2 refere diálise e a ficha não: «rotina Extração de hemocultura Canulação periférica (vasculatura arterial) Biópsias simples Limpeza local da fístula de diálise/do enxerto 3 ml 15 x 15 Introdução e manutenção do Cateter Venoso Central (CVC) e Médio Limpeza do ponto onde vai ser efetuada a di"
   ],
-  "n": 1
+  "n": 2
  },
  "corifolitropina-alfa": {
   "data": "30-12-2026",
@@ -155,6 +169,13 @@
    "ea: texto por traduzir («Congestión»)"
   ],
   "n": 2
+ },
+ "darunavir-cobicistate": {
+  "data": "30-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
+  ],
+  "n": 1
  },
  "derisomaltose-ferrica": {
   "data": "30-12-2026",
@@ -191,6 +212,13 @@
   ],
   "n": 1
  },
+ "emtricitabina-rilpivirina-tenofovir-alafenamida": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: números que não estão na fonte: 29"
+  ],
+  "n": 1
+ },
  "epoetina-beta": {
   "data": "28-12-2026",
   "erros": [
@@ -198,12 +226,19 @@
   ],
   "n": 3
  },
+ "epoprostenol": {
+  "data": "30-12-2026",
+  "erros": [
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «a frequência de diminuição da função hepática, renal (no caso de hipertensão arterial pulmonar) ou cardíaca e de doença concomitante ou outra terapêutica medicamentosa. População pediátrica A segurança e eficácia de Veletri em crianças nã"
+  ],
+  "n": 1
+ },
  "erdosteina": {
   "data": "30-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «tationina-sintetase. Devido à falta de dados em doentes com insuficiência renal com depuração da creatinina <25 ml/ min ou em doentes com insuficiência hepática grave, o uso de erdosteína não é recomendado nestes doentes»"
   ],
-  "n": 1
+  "n": 2
  },
  "estramustina": {
   "data": "29-12-2026",
@@ -265,12 +300,26 @@
   ],
   "n": 1
  },
+ "foslevodopa-foscarbidopa": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: texto por traduzir («EL»)"
+  ],
+  "n": 1
+ },
  "glibenclamida-metformina": {
   "data": "28-12-2026",
   "erros": [
    "ir: números que não estão na fonte: 2000, 3000"
   ],
   "n": 3
+ },
+ "glicerofosfato-de-sodio": {
+  "data": "30-12-2026",
+  "erros": [
+   "ped: números que não estão na fonte: 1.5"
+  ],
+  "n": 1
  },
  "hidroclorotiazida-amilorida": {
   "data": "26-12-2026",
@@ -283,6 +332,13 @@
   "data": "30-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 300"
+  ],
+  "n": 2
+ },
+ "icodextrina": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: a 4.2 refere diálise e a ficha não: «modo de terapia, la frecuencia del tratamiento, el volumen de intercambio, el tiempo de permanencia y la duración de la diálisis. Adultos Administración por vía intraperitoneal limitada a un único intercambio en cada período de 24 horas como parte de un régim"
   ],
   "n": 1
  },
@@ -301,11 +357,11 @@
   "n": 1
  },
  "lauromacrogol-400": {
-  "data": "29-12-2026",
+  "data": "30-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 0.3"
   ],
-  "n": 1
+  "n": 2
  },
  "lenograstim": {
   "data": "29-12-2026",
@@ -380,7 +436,7 @@
   "erros": [
    "ir: «ClCr» só com valores; para graus escrever «Insuficiência renal ligeira/moderada/grave»"
   ],
-  "n": 1
+  "n": 2
  },
  "paracetamol-cafeina": {
   "data": "28-12-2026",
@@ -427,6 +483,13 @@
   ],
   "n": 2
  },
+ "raltegravir": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 0"
+  ],
+  "n": 1
+ },
  "ramipril-hidroclorotiazida": {
   "data": "28-12-2026",
   "erros": [
@@ -442,7 +505,7 @@
   "erros": [
    "pos: números que não estão na fonte: 800"
   ],
-  "n": 1
+  "n": 2
  },
  "ribavirina": {
   "data": "27-12-2026",
@@ -555,6 +618,20 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
+ "vacina-contra-a-hepatite-a-e-a-hepatite-b": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 4"
+  ],
+  "n": 1
+ },
+ "valganciclovir": {
+  "data": "30-12-2026",
+  "erros": [
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «a tabela em cima. Doentes com afeção hepática A segurança e a eficácia de RoValcyte não foram estabelecidas em doentes com afeção hepática . Doentes com leucopenia, neutropenia, anemia, trombocitopenia e pancitopenia graves: Ver secção 4."
   ],
   "n": 1
  },
