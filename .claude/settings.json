@@ -1,3 +1,9 @@
 {
-  "model": "opusplan"
+  "model": "opusplan",
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Bash|Edit|Write",
+        "hooks": [{ "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/regras.mjs\"" }] }
+    ]
+  }
 }
