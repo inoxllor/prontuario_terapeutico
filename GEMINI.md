@@ -23,7 +23,7 @@ npm run test:all
 - Não marcar fichas como validadas nem preencher `revisor`.
 - Ajuste renal: `ClCr 30–49: …; <30: …` ou `TFG 30–44: …`.
 - Usar apenas vias: `PO`, `SL`, `IV`, `IM`, `SC`, `inalatória`, `nasal`, `tópica`, `oftálmica`, `auricular`, `retal`, `vaginal` ou `transdérmica`.
-- Não usar `mapaterapeutico.pt` nem ler automaticamente o Infomed.
+- Não usar `mapaterapeutico.pt`. O Infomed pode ser lido automaticamente, pelos scripts de `scripts/infomed/` (D31, D59).
 - Preservar tipagem estrita, padrões existentes e paridade entre a v1 e a v2.
 
 ## Branch e validação

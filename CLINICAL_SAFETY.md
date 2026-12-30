@@ -4,9 +4,10 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 
 ## Estado atual do conteúdo
 
-- **Nenhuma das 459 fichas está validada contra o RCM em vigor.** Todas foram redigidas a partir de informação clínica geral e indicam "confirmar no RCM em vigor antes de prescrever".
-- 453 fichas não têm ligação direta ao RCM; 28 têm nomes comerciais marcados "(confirmar)"; os códigos ATC (tarefa 2.3) vêm do índice da OMS, cruzados com a EMA, e estão todos **não validados** (`atc.json`, relatório em `docs/revisoes/atc-2026-12-11.md`).
-- O Infomed e o site da EMA não são acessíveis a partir do ambiente de desenvolvimento automático; a confirmação contra o RCM tem de ser feita por uma pessoa ou a partir de um ficheiro oficial.
+- Só estão validadas as fichas com `validada` e `revisor` preenchidos pelo RG (D34). As restantes têm de ser confirmadas no RCM em vigor antes de prescrever.
+- O número de fichas, o estado de cada uma e as que não têm fonte estão em `docs/cobertura/cobertura.md`, atualizado pela reconciliação semanal.
+- Os códigos ATC vêm do índice da OMS, cruzados com a EMA, e estão **não validados** (`atc.json`, relatório em `docs/revisoes/atc-2026-12-11.md`).
+- O Infomed e a EMA são lidos por scripts (D31, D59). A leitura automática não substitui a confirmação por uma pessoa.
 
 ## Regras para quem desenvolve (pessoas ou IA)
 

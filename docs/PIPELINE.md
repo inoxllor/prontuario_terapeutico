@@ -11,9 +11,9 @@
 ## Regras
 
 - Nunca inventar texto clínico.
-- CIMA é **provisória**; a referência preferida continua a ser o RCM do Infomed.
+- A CIMA é a fonte principal de elaboração (D59); o RCM do Infomed confronta-se sempre que exista e prevalece nas fichas-rascunho (D31).
 - `revisao_clinica: pendente` e `_workflow.estado: nao-validada` até revisão humana.
-- Infomed não é acedido automaticamente (termos de utilização).
+- O Infomed é lido automaticamente por `scripts/infomed/`, com autorização do Infarmed (D31, D59).
 
 ## Fluxo
 

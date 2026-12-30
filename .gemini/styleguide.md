@@ -8,7 +8,7 @@ Projeto: Prontuário Terapêutico (fichas de medicamentos do mercado português 
 ## Regras clínicas (prioridade máxima)
 - Não proponhas alterações a texto clínico (doses, indicações, contraindicações, interações, ajustes renais/hepáticos, gravidez, aleitamento) sem citar a secção do RCM em vigor que as sustenta.
 - Assinala como **Critical** qualquer dose implausível, unidade trocada (mg/µg, mg/kg), ou ajuste renal incoerente entre escalões.
-- Não sugiras fontes privadas com reprodução proibida (por exemplo mapaterapeutico.pt) nem leitura automática do Infomed.
+- Não sugiras fontes privadas com reprodução proibida (por exemplo mapaterapeutico.pt). A leitura automática do Infomed está autorizada, pelos scripts de `scripts/infomed/` (D31, D59).
 - Uma ficha só é "validada" depois de revisão pelo responsável clínico; não sugiras marcar fichas como validadas.
 
 ## Dados

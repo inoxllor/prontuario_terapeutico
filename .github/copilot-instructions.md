@@ -4,9 +4,9 @@ Este repositório contém documentação farmacoterapêutica: o Prontuário Tera
 
 # Fontes preferenciais
 
-1. EMA (RCM dos medicamentos de autorização centralizada)
-2. INFARMED (RCM português no Infomed; não automatizar a leitura do Infomed)
-3. RCM oficiais de outras agências europeias (AEMPS/CIMA, HMA MRI), com a indicação "Confirmar no RCM português"
+1. AEMPS/CIMA (FT que corresponda exatamente ao medicamento), com a indicação "Confirmar no RCM português"
+2. EMA e RCM oficiais de outras agências europeias (HMA MRI), se não houver FT da CIMA adequada
+3. INFARMED (RCM português no Infomed), para confrontar e confirmar a situação em Portugal; nas fichas-rascunho prevalece sobre a CIMA (D31). A leitura automática está autorizada, pelos scripts de `scripts/infomed/` (D59)
 4. NICE
 5. NHS
 
