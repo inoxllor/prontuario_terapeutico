@@ -156,6 +156,13 @@
   ],
   "n": 2
  },
+ "derisomaltose-ferrica": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «istrado durante uma sessão de hemodiálise diretamente através da extremidade venosa do dialisador, sob os mesmos procedimentos especificados para a administração intravenosa em bólus.»"
+  ],
+  "n": 1
+ },
  "dexametasona-gentamicina-tetrizolina": {
   "data": "29-12-2026",
   "erros": [
@@ -272,6 +279,13 @@
   ],
   "n": 1
  },
+ "ibuprofeno-paracetamol": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 300"
+  ],
+  "n": 1
+ },
  "imunoglobulina-humana-contra": {
   "data": "29-12-2026",
   "erros": [
@@ -361,6 +375,13 @@
   ],
   "n": 1
  },
+ "oritavancina": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: «ClCr» só com valores; para graus escrever «Insuficiência renal ligeira/moderada/grave»"
+  ],
+  "n": 1
+ },
  "paracetamol-cafeina": {
   "data": "28-12-2026",
   "erros": [
@@ -415,6 +436,13 @@
    "ea: texto por traduzir («Frecuentes»)"
   ],
   "n": 3
+ },
+ "regadenosona": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 800"
+  ],
+  "n": 1
  },
  "ribavirina": {
   "data": "27-12-2026",
