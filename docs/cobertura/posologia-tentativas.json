@@ -46,6 +46,13 @@
   ],
   "n": 2
  },
+ "berotralstate": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: a 4.2 refere diálise e a ficha não: «ínicos disponíveis sobre a utilização de berotralstate em doentes com doença renal terminal (DRT) a necessitarem de hemodiálise. Como medida de precaução, é preferível evitar a utilização de berotralstate em doentes com DRT . Compromisso hepático Não é necess"
+  ],
+  "n": 1
+ },
  "besilato-de-cisatracurio": {
   "data": "29-12-2026",
   "erros": [
@@ -233,6 +240,13 @@
   ],
   "n": 1
  },
+ "eptacog-alfa-activado": {
+  "data": "30-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
  "erdosteina": {
   "data": "30-12-2026",
   "erros": [
@@ -318,6 +332,13 @@
   "data": "30-12-2026",
   "erros": [
    "ped: números que não estão na fonte: 1.5"
+  ],
+  "n": 1
+ },
+ "glucarpidase": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: faltam 5 das 6 doses da secção 4.2: 1 g, 8 g, 12 g, 3 g, 3,5 g"
   ],
   "n": 1
  },
@@ -407,6 +428,20 @@
   ],
   "n": 1
  },
+ "lumacaftor-ivacaftor": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: dose só em unidades, sem a massa (dar a dose em mg e as unidades entre parênteses): «Ajuste da dose: Em doentes a iniciar tratamento com inibidores fortes da CYP3A, reduzir para 1 comprimido/dia ou 1 saque»"
+  ],
+  "n": 1
+ },
+ "metreleptina": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: faltam 22 das 29 doses da secção 4.2: 1,5 mg, 3 mg, 5,8 mg, 11,3 mg, 0,54 mg, 0,60 mg, 0,66 mg, 0,72 mg, 0,78 mg, 0,84 mg, 0,90 mg, 0,96 mg"
+  ],
+  "n": 1
+ },
  "miconazol": {
   "data": "27-12-2026",
   "erros": [
@@ -421,6 +456,13 @@
   ],
   "n": 1
  },
+ "nintedanib": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: remete para a fonte em vez de dar a dose («ver Tabela 1 da FT»)"
+  ],
+  "n": 1
+ },
  "nirmatrelvir-ritonavir": {
   "data": "29-12-2026",
   "erros": [
@@ -428,6 +470,13 @@
    "intx: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
    "gr: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
    "al: tem a marca comercial em vez do princípio ativo: Paxlovid. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
+ "nitisinona": {
+  "data": "30-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
   ],
   "n": 1
  },
@@ -654,6 +703,13 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Enfermedad»)"
+  ],
+  "n": 1
+ },
+ "voretigene-neparvovec": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 11"
   ],
   "n": 1
  },
