@@ -2607,5 +2607,28 @@
   "tags": "rascunho-infomed, traducao-automatica",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=1019&tipo_doc=rcm",
   "fonte": "RCM português de Biafine 6.7 mg/g emulsão cutânea (Infomed, MED ID 1019), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 30-12-2026) a partir do RCM português (Infomed); não revisto por humano."
+},
+{
+  "id": "efluornitina",
+  "dci": "Efluornitina",
+  "grupo": 13,
+  "cod": "13.8.5",
+  "marcas": "Vaniqa [Infomed, 21-12-2026; não validado]",
+  "apres": "Creme 115 mg/g [Infomed, 21-12-2026; não validado]",
+  "ind": "Tratamento do hirsutismo facial na mulher.",
+  "ea": "Muito frequentes: acne. Frequentes: pseudofoliculite da barba, alopécia, picadas na pele, ardor na pele, pele seca, prurido, eritema, formigueiro na pele, pele irritada, erupção cutânea, foliculite. Pouco frequentes: pelo encravado, edema da face, dermatite, edema da boca, erupção cutânea papular, hemorragia cutânea, herpes simplex, eczema, queilite, furunculose, dermatite de contacto, textura anormal do cabelo, crescimento anormal do cabelo, hipopigmentação, sensação de calor na pele, entorpecimento do lábio, bolhas. Raros: rosácea, dermatite seborreica, neoplasia cutânea, erupção cutânea maculopapular, quistos cutâneos, erupção cutânea vesiculobulhosa, alteração cutânea, hirsutismo, tensão da pele.",
+  "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes.",
+  "prec": "O desenvolvimento piloso excessivo pode resultar de alterações subjacentes graves ou de certas substâncias ativas, devendo estes fatores ser tidos em consideração. Apenas para uso cutâneo; evitar o contacto com os olhos ou as membranas mucosas. Pode ocorrer sensação transitória de ardor ou de picadas na pele ferida ou irritada. Contém álcool cetostearílico, álcool estearílico, para-hidroxibenzoato de metilo e para-hidroxibenzoato de propilo.",
+  "intx": "A FT não indica.",
+  "int": [],
+  "pos": "Hirsutismo facial na mulher: camada fina de creme a 115 mg/g, via cutânea, 2×/dia, com pelo menos 8 h de intervalo, só na face e por baixo do queixo. Máx.: 30 g de creme/mês.\nSe houver irritação: reduzir temporariamente para 1×/dia.\nDuração: melhoria a partir das 8 semanas; suspender se não houver benefício em 4 meses. O efeito perde-se cerca de 8 semanas após parar.\nIdosos: sem ajuste.\nAdministração: pele limpa e seca, friccionar até absorver e lavar as mãos. Não lavar a zona durante 4 h. Esperar 5 min após remover pelos e antes de usar cosméticos.",
+  "ir": "Compromisso grave: precaução. Segurança e eficácia não estabelecidas na insuficiência renal.",
+  "ih": "Segurança e eficácia não estabelecidas na insuficiência hepática.",
+  "ped": "Não recomendado em crianças com 0–18 anos de idade.",
+  "gr": "A mulher grávida ou a planear uma gravidez deve usar um método alternativo para tratar a pilosidade facial.",
+  "al": "Durante a amamentação, as mulheres não devem usar eflornitina creme.",
+  "tags": "rascunho-ema, traducao-automatica",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/vaniqa-epar-product-information_pt.pdf",
+  "fonte": "RCM português de Vaniqa (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-3.5-flash-lite, 30-12-2026) a partir do RCM da EMA; não revisto por humano."
 }
 ]

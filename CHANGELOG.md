@@ -4,6 +4,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Quarto lote das fichas novas** (D56): mais 96 fichas, sobretudo hospitalares (antibióticos e antifúngicos IV, anestésicos, inotrópicos, estimuladores da eritropoiese) e colírios. Resumo do Gemini; a posologia foi comparada pelo Claude com as secções 4.2 e 4.3 e reescrita antes de publicar. Erros corrigidos, entre outros: levobupivacaína epidural escrita como IV, dose de ceftazidima + avibactam acima do RCM na insuficiência renal, dose de alogliptina acima do máximo com TFG 45–59, isavuconazol pediátrico com o peso trocado, tabelas de conversão em falta em dois estimuladores da eritropoiese. Por validar.
 - **Terceiro lote das fichas novas** (D56): mais 50 fichas de uso corrente (inaladores para DPOC e asma, laxantes, antidiabéticos, saúde da mulher, osteoporose, pele). Resumo do Gemini; a posologia foi comparada pelo Claude com as secções 4.2 e 4.3 e reescrita antes de publicar. Erros corrigidos, entre outros: duas doses por via oral que são inaladas, uma dose injetável com «PO», formoterol e glicopirrónio trocados numa associação tripla, metade da dose de floroglucinol + simeticone. Por validar.
 - A conferência automática aceita a dosagem do nome do medicamento e deixa de pedir mg nas linhas de dose esquecida.
 - **Fichas novas** (D56): perampanel e ácido bempedoico + ezetimiba, com a posologia comparada pelo Claude com a secção 4.2. Por validar.
