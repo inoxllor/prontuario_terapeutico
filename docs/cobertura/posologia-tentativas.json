@@ -1,4 +1,11 @@
 {
+ "abrocitinib": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: números que não estão na fonte: 89"
+  ],
+  "n": 1
+ },
  "acido-citrico-oxido-de-magnesio-picossulfato-de-sodio": {
   "data": "28-12-2026",
   "erros": [
@@ -377,6 +384,13 @@
   ],
   "n": 1
  },
+ "iodixanol": {
+  "data": "30-12-2026",
+  "erros": [
+   "gr: tem a marca comercial em vez do princípio ativo: Visipaque. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
  "lauromacrogol-400": {
   "data": "30-12-2026",
   "erros": [
@@ -449,6 +463,16 @@
   ],
   "n": 1
  },
+ "miricizumab": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: tem a marca comercial em vez do princípio ativo: Omvoh. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "ih: tem a marca comercial em vez do princípio ativo: Omvoh. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "gr: tem a marca comercial em vez do princípio ativo: Omvoh. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "al: tem a marca comercial em vez do princípio ativo: Omvoh. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
  "nifuratel-nistatina": {
   "data": "27-12-2026",
   "erros": [
@@ -486,6 +510,14 @@
    "ir: «ClCr» só com valores; para graus escrever «Insuficiência renal ligeira/moderada/grave»"
   ],
   "n": 2
+ },
+ "ozanimod": {
+  "data": "30-12-2026",
+  "erros": [
+   "ih: não diz que é contraindicado, mas a 4.3 contraindica: «hepatite e a tuberculose . • Neoplasias malignas ativas. • Compromisso hepático grave (classe C de Child-Pugh). • Durante a gravidez e em mulheres com potencial para engravidar que não utilizem métodos contracetivos efi»",
+   "ind: tem a marca comercial em vez do princípio ativo: Zeposia. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
  },
  "paracetamol-cafeina": {
   "data": "28-12-2026",
@@ -635,6 +667,14 @@
   ],
   "n": 1
  },
+ "tocilizumab": {
+  "data": "30-12-2026",
+  "erros": [
+   "gr: tem a marca comercial em vez do princípio ativo: RoActemra. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "al: tem a marca comercial em vez do princípio ativo: RoActemra. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
  "tolterrodina": {
   "data": "28-12-2026",
   "erros": [
@@ -667,6 +707,20 @@
   "data": "27-12-2026",
   "erros": [
    "ea: texto por traduzir («Poco frecuentes»)"
+  ],
+  "n": 1
+ },
+ "tuberculina": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 0.00004"
+  ],
+  "n": 1
+ },
+ "upadacitinib": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 4.2"
   ],
   "n": 1
  },
