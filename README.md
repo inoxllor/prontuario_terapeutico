@@ -11,7 +11,7 @@ Formulário de medicamentos para prática clínica em Portugal, inspirado no ant
 - Índices com filtro: por grupo e subgrupo, e por segurança na gravidez, no aleitamento e em pediatria. As categorias destes três índices são deduzidas automaticamente do texto de cada ficha (campos `gr`, `al` e `ped`) e mostradas ao lado do texto; confirmar sempre no RCM.
 - Monografias com indicações, posologia (com vias de administração), ajuste renal e hepático, pediatria, contraindicações, precauções, efeitos adversos, interações e gravidez/aleitamento.
 - Árvore de subgrupos (códigos como 3.4.2.1) e, em cada grupo, a lista das DCI da 11.ª edição do Prontuário (dez. 2012) que ainda não têm monografia — um toque abre o formulário já preenchido com a DCI e o subgrupo.
-- O RCM em vigor no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/) é a referência para preencher e confirmar cada monografia; cada ficha pode guardar a ligação direta ao seu RCM. Há também ligação ao Formulário Nacional de Medicamentos. A lista completa de fontes de referência está em [CLINICAL_SAFETY.md](CLINICAL_SAFETY.md#fontes-de-referência).
+- Fontes das monografias: a ficha técnica da [CIMA](https://cima.aemps.es/) (AEMPS, Espanha) é a fonte principal da posologia. O RCM português, no [Infomed](https://extranet.infarmed.pt/INFOMED-fo/), é confrontado sempre que exista e prevalece nas fichas-rascunho e nas DCI sem ficha. A CIMA não prova que um medicamento esteja autorizado ou disponível em Portugal. As regras e exceções estão nas [decisões técnicas](docs/DECISOES.md) (D31 e D59). Cada ficha pode guardar a ligação direta ao seu RCM; há também ligação ao Formulário Nacional de Medicamentos. Outras fontes de referência: [CLINICAL_SAFETY.md](CLINICAL_SAFETY.md#fontes-de-referência).
 - Calculadora da função renal na posologia de cada ficha: ClCr por Cockcroft-Gault (peso real, ideal ou ajustado, escolha automática), TFGe CKD-EPI 2021 e TFGe absoluta; destaca o ajuste renal da ficha que corresponde ao doente.
 - Tema claro, escuro ou automático.
 - Instalável no telemóvel ou computador e utilizável sem ligação; indica sempre a data das fichas e avisa quando mostra a cópia local.
@@ -47,7 +47,7 @@ Desde dezembro de 2026 é a versão principal (a anterior está em `/v1/`). Tem 
 
 ## Integração de fontes regulamentares
 
-A consulta multi-fonte para apoiar a reconciliação de medicamentos está documentada em [docs/INTEGRACAO-APIS-MEDICAMENTOS.md](docs/INTEGRACAO-APIS-MEDICAMENTOS.md). Inclui CIMA, EMA PMS, RxNav/RxNorm, openFDA e um adaptador Infomed condicionado à disponibilização de endpoint oficial autorizado. As consultas geram rascunhos e proveniência; não validam nem publicam posologias automaticamente.
+A consulta multi-fonte para apoiar a reconciliação de medicamentos está documentada em [docs/INTEGRACAO-APIS-MEDICAMENTOS.md](docs/INTEGRACAO-APIS-MEDICAMENTOS.md). Inclui CIMA, EMA PMS, RxNav/RxNorm, openFDA e um adaptador Infomed condicionado à disponibilização de endpoint oficial autorizado. À parte desse adaptador, os scripts de `scripts/infomed/` leem o Infomed automaticamente, com autorização do Infarmed (D31 e D59). As consultas geram rascunhos e proveniência; não validam nem publicam posologias automaticamente.
 
 ## Desenvolvimento
 

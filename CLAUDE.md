@@ -17,7 +17,7 @@ Escrever em português de Portugal. Este ficheiro é contexto operacional, não 
 - Não guardar segredos, tokens, credenciais nem dados de doentes no repositório, issues, logs ou commits.
 
 ## Fontes da posologia
-A CIMA/AEMPS é a fonte principal para elaborar e rever posologias (D59). O `README.md` ainda descreve a política antiga, com o Infomed como referência única.
+A CIMA/AEMPS é a fonte principal para elaborar e rever posologias (D59).
 1. FT da CIMA que corresponda exatamente ao medicamento, apresentação e formulação.
 2. Se não existir ou não cobrir a apresentação, indicação ou população: outra fonte regulamentar oficial (EMA, HPRA ou autoridade nacional competente), documentando a razão.
 3. RCM português (Infomed): confrontar sempre que exista, porque é ele que confirma a situação em Portugal. Nas fichas-rascunho e nas DCI sem ficha prevalece sobre a FT da CIMA (D31).
