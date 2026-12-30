@@ -7638,5 +7638,34 @@
   ,"fluorodopa-18f": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"germanio-68ge-tetracloreto": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
   ,"germanio-68ge-tetracloreto-galio-68ga-tricloreto": {"codigos": [], "nomes": [], "ema": [{"nome": "GalliaPharm", "numero": "EMEA/H/C/006053", "atc": "", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/galliapharm"}], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"citrato-de-galio-67ga": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"edotreotido": {"codigos": [], "nomes": [], "ema": [{"nome": "SomaKit TOC", "numero": "EMEA/H/C/004140", "atc": "", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc"}], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"gozetotido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"pentetreotida-de-indio-111in": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"iodeto-131i-de-sodio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"ioflupano-123i": {"codigos": ["V09AB03"], "nomes": ["ioflupane (123l)"], "ema": [{"nome": "DaTSCAN", "numero": "EMEA/H/C/000266", "atc": "V09AB03", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/datscan"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"psma-1007-f18": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"cloreto-taloso-201tl": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"besilesomab": {"codigos": ["V09HA03"], "nomes": ["besilesomab"], "ema": [{"nome": "Scintimun", "numero": "EMEA/H/C/001045", "atc": "V09HA03", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scintimun"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"grafite": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-acido-oxidronico": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-acido-pentetico": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-albumina-humana": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-exametazima": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-macrosalb": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-mertiatido": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-pertecnetato": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-sestamibi": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tecnecio-99mtc-succimero": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"tetrofosmina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"ar-medicinal": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"dioxido-de-carbono": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"helio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"monoxido-de-carbono-helio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"monoxido-de-carbono-metano-acetileno": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"solucao-para-conservacao-de-orgaos": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"dibotermina-alfa": {"codigos": ["M05BC01"], "nomes": ["dibotermin alfa"], "ema": [{"nome": "Inductos", "numero": "EMEA/H/C/000408", "atc": "M05BC01", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inductos"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"lexidronamato-de-samario-153sm": {"codigos": ["V10BX02"], "nomes": ["samarium [153sm] lexidronam pentasodium"], "ema": [{"nome": "Quadramet", "numero": "EMEA/H/C/000150", "atc": "V10BX02", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/quadramet"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"trabectedina": {"codigos": ["L01CX01"], "nomes": ["trabectedin"], "ema": [{"nome": "Yondelis", "numero": "EMEA/H/C/000773", "atc": "L01CX01", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yondelis"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
  }
 }
