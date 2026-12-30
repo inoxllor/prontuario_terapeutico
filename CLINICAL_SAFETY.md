@@ -45,6 +45,7 @@ O Prontuário é uma ferramenta de consulta. Não é uma publicação oficial do
 
 | Fonte | Uso | Endereço |
 |---|---|---|
+| CIMA (AEMPS, Espanha) | Ficha técnica: fonte principal da posologia (D59). Não prova AIM, comercialização ou disponibilidade em Portugal | https://cima.aemps.es/ |
 | Infomed (Infarmed) | RCM em vigor dos medicamentos com AIM em Portugal | https://extranet.infarmed.pt/INFOMED-fo/ |
 | Infarmed: lista de medicamentos com autorização de utilização excecional (AUE) e com código hospitalar (CHNM) | Confirmar se um medicamento sem AIM está disponível em Portugal ao abrigo de AUE, e o seu código hospitalar | https://app10.infarmed.pt/pt/medicamentos/uso_humano/chnm/lista_med_aex_aue.php |
 | Formulário Nacional de Medicamentos | Uso hospitalar | https://extranet.infarmed.pt/fnm-fo/ |

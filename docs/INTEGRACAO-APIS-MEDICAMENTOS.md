@@ -10,7 +10,7 @@ A integração é executada no processo de enriquecimento de monografias, mas ca
 | EMA PMS Public API | `scripts/fontes-regulatorias.mjs` | Identificação estruturada de medicamentos humanos, nomes, estado e dados FHIR R5 | Beta; OAuth2 obrigatório; conjunto público limitado; não substitui RCM nacional |
 | RxNav/RxNorm/RxClass | existente | Normalização terminológica, conceitos RxCUI e classes ATC | Terminologia norte-americana; não determina posologia europeia |
 | openFDA Drug Label | existente | Rótulos e secções de segurança como fonte complementar | EUA; informação não validada para uso clínico/produção; não substituir RCM europeu |
-| INFARMED/Infomed | `scripts/fontes-regulatorias.mjs` | Consulta nacional quando existir endpoint oficial autorizado/configurado; caso contrário, ligação para pesquisa manual | Não foi identificada documentação pública oficial de API de pesquisa estável. Não é feita captura automatizada nem se presume endpoint |
+| INFARMED/Infomed | `scripts/fontes-regulatorias.mjs` | Consulta nacional quando existir endpoint oficial autorizado/configurado; caso contrário, ligação para pesquisa manual | Não foi identificada documentação pública oficial de API de pesquisa estável. Este adaptador não faz captura automatizada nem presume endpoint; a leitura automática do Infomed é feita à parte, em `scripts/infomed/` (D31, D59) |
 
 ## Credenciais e configuração
 
@@ -38,6 +38,8 @@ Opcional: pedir uma chave gratuita em https://open.fda.gov/apis/authentication/ 
 ### INFARMED
 
 O Infomed continua a ser a referência nacional para o RCM dos medicamentos com AIM em Portugal. Não foi encontrada documentação oficial pública que defina uma API de pesquisa estável e autorizada. Por isso, o adaptador não inventa URLs nem faz scraping.
+
+À parte deste adaptador, os scripts de `scripts/infomed/` leem o Infomed automaticamente, com pedidos espaçados e autorização escrita do Infarmed (D31, D59).
 
 Se o INFARMED disponibilizar ao projeto um endpoint/API autorizado, configurar:
 
