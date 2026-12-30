@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Fichas novas** (D56): perampanel e ácido bempedoico + ezetimiba, com a posologia comparada pelo Claude com a secção 4.2. Por validar.
+- O tradutor passa a usar também as outras versões gratuitas do Gemini (cada uma tem a sua quota diária), porque as duas fixas só davam cerca de 50 fichas por dia. A conferência com a fonte é a mesma.
 - **Segundo lote das fichas novas** (D56): mais 24 associações e substâncias comercializadas em Portugal, quase todas do grupo 3 em uso corrente. Resumo do Gemini, com a posologia comparada pelo Claude com as secções 4.2 e 4.3 e corrigida em 22 fichas antes de publicar (entre outras, amlodipina + candesartan com as doses trocadas e ramipril + amlodipina com uma dosagem que não existe). Por validar.
 - O tradutor e a conferência passam a conhecer a DCI e as dosagens dos medicamentos da EMA, cujo RCM guardado só trazia a marca (418 fichas em espera).
 - **Cinarizina e codeína** (validadas): doses iguais ao RCM português, por decisão do RG (29-12-2026). Cinarizina na cinetose: repetir 25 mg cada 8 h (era 12,5 mg). Codeína na tosse: 10–20 mg cada 6 h, máx. 4 tomas/dia (era 15–30 mg cada 6–8 h); dos 12 aos 18 anos, 5–10 mg; a dose em comprimidos de 28,7 mg fica só para a dor.

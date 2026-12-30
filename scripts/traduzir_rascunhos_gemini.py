@@ -30,7 +30,7 @@ from datetime import date
 from pathlib import Path
 
 from fichas_em_espera import ler as em_espera
-from modelos_ia import Esgotado, Modelos, NaoCabe, cadeia
+from modelos_ia import Esgotado, Modelos, NaoCabe, cadeia, listar_gemini
 from verificar_posologia import AMBIGUO, ler_secoes, nome_completo, normalizar, tem_fonte, verificar
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -188,7 +188,7 @@ def main() -> None:
     if a.fila:
         print("uso corrente por fazer: " + ", ".join(f["id"] for corrente, *_, f, _ in fila if not corrente))
         return
-    fila_modelos = cadeia()
+    fila_modelos = cadeia(listar=listar_gemini)
     if not fila_modelos:
         raise SystemExit("Nenhuma chave de modelo (GEMINI_API_KEY, OPENROUTER_API_KEY ou GROQ_API_KEY)")
     print("modelos: " + " → ".join(m.nome for m in fila_modelos), flush=True)

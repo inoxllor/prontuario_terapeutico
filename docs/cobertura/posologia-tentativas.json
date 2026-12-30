@@ -56,6 +56,13 @@
   ],
   "n": 1
  },
+ "bisoprolol-acido-acetilsalicilico": {
+  "data": "29-12-2026",
+  "erros": [
+   "ped: tem a marca comercial em vez do princípio ativo: Bisolaz. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
+ },
  "bupropiom-naltrexona": {
   "data": "29-12-2026",
   "erros": [
@@ -242,6 +249,13 @@
   ],
   "n": 1
  },
+ "lauromacrogol-400": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 0.3"
+  ],
+  "n": 1
+ },
  "lenograstim": {
   "data": "29-12-2026",
   "erros": [
@@ -391,6 +405,15 @@
    "ea: texto por traduzir («sangre»)"
   ],
   "n": 2
+ },
+ "sinvastatina-fenofibrato": {
+  "data": "29-12-2026",
+  "erros": [
+   "pos: tem o modelo de formato em vez do conteúdo («Início: …»)",
+   "ih: tem a marca comercial em vez do princípio ativo: Cholib. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem",
+   "intx: tem a marca comercial em vez do princípio ativo: Cholib. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+  ],
+  "n": 1
  },
  "sirolimus": {
   "data": "29-12-2026",

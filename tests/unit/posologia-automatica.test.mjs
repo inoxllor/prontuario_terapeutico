@@ -239,6 +239,14 @@ print(json.dumps([m.nome for m in cadeia(D)]))`, env);
     expect(c({ OPENROUTER_API_KEY: "x", OPENROUTER_MODEL: "a/b:free", GROQ_API_KEY: "y" })).toEqual(["OpenRouter: a/b:free", "Groq: openai/gpt-oss-120b"]);
     expect(c({})).toEqual([]);
   });
+  it("junta outras versões do Gemini, só de texto e da mais recente para a mais antiga", () => {
+    const g = (n, m = "generateContent") => ({ name: `models/${n}`, supportedGenerationMethods: [m] });
+    const m = [g("gemini-2.5-flash"), g("gemini-3.5-flash"), g("gemini-3.1-flash-lite"), g("gemini-3.5-flash-preview-09-2026"), g("gemini-3.5-flash-image"),
+      g("gemini-2.5-flash-preview-tts"), g("gemini-3.5-pro"), g("gemini-3-flash", "bidiGenerateContent")];
+    expect(py(`from modelos_ia import cadeia, escolher_gemini
+print(json.dumps([m.nome for m in cadeia({"GEMINI_API_KEY": "x"}, lambda c: escolher_gemini(D))]))`, m)).toEqual(["gemini-flash-latest", "gemini-3.5-flash",
+      "gemini-3.5-flash-preview-09-2026", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-3.1-flash-lite", "gemma-4-31b-it"]);
+  });
   it("escolhe modelos gratuitos com contexto suficiente e lê JSON com texto à volta", () => {
     expect(py(`from modelos_ia import escolher_openrouter, ler_json
 print(json.dumps([escolher_openrouter(D["m"]), ler_json(D["t"])]))`, {
