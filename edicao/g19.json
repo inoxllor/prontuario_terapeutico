@@ -93,5 +93,28 @@
   "vias": "PO",
   "validada": "2026-12-12",
   "revisor": "RG"
- }
+ },
+{
+  "id": "metirapona",
+  "dci": "Metirapona",
+  "grupo": 19,
+  "cod": "19.4",
+  "marcas": "Metopirone [Infomed, 21-12-2026; não validado]",
+  "apres": "Cápsula mole 250 mg [Infomed, 21-12-2026; não validado]",
+  "ind": "Teste diagnóstico para a insuficiência da ACTH; diagnóstico diferencial da síndrome de Cushing ACTH-dependente; tratamento de doentes com síndrome de Cushing endógena.",
+  "ea": "Muito frequentes: náuseas, vómitos, dor abdominal, cefaleia, tonturas, sedação, afeção asténica. Frequentes: insuficiência suprarrenal, diminuição do apetite, hipocalémia, hipertensão, hipotensão, diarreia, edema periférico. Graves/Outros: leucopenia, anemia, trombocitopenia, aumento das enzimas hepáticas, hirsutismo, acne, alopécia, artralgia, mialgia, pneumonia por Pneumocystis jirovecii, reações de hipersensibilidade (dermatite alérgica, prurido, urticária).",
+  "ci": "Insuficiência adrenocortical primária evidente; hipersensibilidade à substância ativa ou a qualquer um dos excipientes.",
+  "prec": "Restrito a centros hospitalares de referência; risco de insuficiência suprarrenal aguda em doentes com reduzida capacidade secretória suprarrenal ou hipopituitarismo grave; monitorização de sinais de hipocortisolismo; monitorização de potássio e ECG em doentes com doença cardíaca ou distúrbios eletrolíticos; risco de hipertensão a longo prazo; risco de infeções oportunistas em síndrome de Cushing grave.",
+  "intx": "Anticonvulsivantes, antidepressivos, neurolépticos, hormonas que afetam o eixo hipotálamo-hipófise, corticosteroides, agentes antitireoideios e ciproeptadina: podem influenciar os resultados do teste diagnóstico; rever necessidade do teste. Paracetamol: pode potenciar a toxicidade; monitorizar.",
+  "int": [],
+  "pos": "Síndrome de Cushing, tratamento: início com 250–1500 mg/dia PO, em 3–4 tomas (750 mg/dia se moderada; até 1500 mg/dia se grave). Manutenção: 500–6000 mg/dia. Ajustar após alguns dias e depois todas as semanas, pelo cortisol, durante 1–4 semanas. Máx.: 6000 mg/dia.\nBloqueio total do cortisol: juntar corticosteroide em dose de substituição.\nTeste rápido da reserva de ACTH: 30 mg/kg PO à meia-noite, dose única, com iogurte ou leite. Máx.: 3000 mg (3 g). Colher sangue às 7h30–8h e depois dar 50 mg de acetato de cortisona. Suspeita de insuficiência suprarrenal: internar nessa noite.\nTeste de doses múltiplas (sempre internado): 500–750 mg PO cada 4 h, 24 h (total 3–4,5 g).\nIdosos: mesma dose; dados limitados.\nAdministração: com leite ou após a refeição.",
+  "ir": "Sem recomendações específicas no RCM.",
+  "ih": "Sem dose específica no RCM. Cirrose: resposta ao teste mais lenta.",
+  "ped": "Teste rápido: 30 mg/kg PO, dose única, máx. 3 g. Teste de doses múltiplas: 15 mg/kg cada 4 h, 6 doses, mínimo 250 mg por dose. Síndrome de Cushing: sem dose específica; ajustar pelo cortisol.",
+  "gr": "Não recomendado, a não ser que o benefício supere o risco; monitorizar tensão arterial e, se necessário, níveis de cortisol e eletrólitos no recém-nascido.",
+  "al": "A amamentação deve ser descontinuada durante o tratamento.",
+  "tags": "rascunho-infomed, traducao-automatica",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=580921&tipo_doc=rcm",
+  "fonte": "RCM português de Metopirone 250 mg cápsula mole (Infomed, MED ID 580921), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-3.1-flash-lite, 30-12-2026) a partir do RCM português (Infomed); não revisto por humano."
+}
 ]
