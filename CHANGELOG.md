@@ -4,6 +4,8 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/). 
 
 ## [Por publicar]
 
+- **Terceiro lote das fichas novas** (D56): mais 50 fichas de uso corrente (inaladores para DPOC e asma, laxantes, antidiabéticos, saúde da mulher, osteoporose, pele). Resumo do Gemini; a posologia foi comparada pelo Claude com as secções 4.2 e 4.3 e reescrita antes de publicar. Erros corrigidos, entre outros: duas doses por via oral que são inaladas, uma dose injetável com «PO», formoterol e glicopirrónio trocados numa associação tripla, metade da dose de floroglucinol + simeticone. Por validar.
+- A conferência automática aceita a dosagem do nome do medicamento e deixa de pedir mg nas linhas de dose esquecida.
 - **Fichas novas** (D56): perampanel e ácido bempedoico + ezetimiba, com a posologia comparada pelo Claude com a secção 4.2. Por validar.
 - O tradutor passa a usar também as outras versões gratuitas do Gemini (cada uma tem a sua quota diária), porque as duas fixas só davam cerca de 50 fichas por dia. A conferência com a fonte é a mesma.
 - **Segundo lote das fichas novas** (D56): mais 24 associações e substâncias comercializadas em Portugal, quase todas do grupo 3 em uso corrente. Resumo do Gemini, com a posologia comparada pelo Claude com as secções 4.2 e 4.3 e corrigida em 22 fichas antes de publicar (entre outras, amlodipina + candesartan com as doses trocadas e ramipril + amlodipina com uma dosagem que não existe). Por validar.

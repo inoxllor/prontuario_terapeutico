@@ -92,6 +92,15 @@
   ],
   "n": 3
  },
+ "cinacalcet": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 20",
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «as pelo menos três sessões de hemodiálise subsequentes, nessa altura o cálcio sérico deve ser medido. Assegure que os níveis de cálcio sérico estão dentro do intervalo normal de referência antes de Cinacalcet Viatris ser iniciado . Carcin",
+   "ir: a 4.2 refere diálise e a ficha não: «valor de hormona paratiroideia (PTH) entre 150-300 pg/ml (15,9-31,8 pmol/l) no teste da PTH intacta (iPTH), em doentes dialisados. Os valores da PTH devem ser analisados pelo menos 12 horas após a dose de cinacalcet. Deverão ter-se em conta as atuais normas o"
+  ],
+  "n": 1
+ },
  "cinarizina-dimenidrinato": {
   "data": "29-12-2026",
   "erros": [
@@ -123,6 +132,20 @@
   "erros": [
    "intx: texto por traduzir («excreción»)",
    "ea: texto por traduzir («hipohidratación»)"
+  ],
+  "n": 1
+ },
+ "cloro-hexidina-alcool-isopropilico": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: a 4.2 refere diálise e a ficha não: «rotina Extração de hemocultura Canulação periférica (vasculatura arterial) Biópsias simples Limpeza local da fístula de diálise/do enxerto 3 ml 15 x 15 Introdução e manutenção do Cateter Venoso Central (CVC) e Médio Limpeza do ponto onde vai ser efetuada a di"
+  ],
+  "n": 1
+ },
+ "corifolitropina-alfa": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: texto por traduzir («estimulación»)"
   ],
   "n": 1
  },
@@ -168,6 +191,13 @@
   ],
   "n": 3
  },
+ "erdosteina": {
+  "data": "30-12-2026",
+  "erros": [
+   "ir: não diz que é contraindicado, mas a 4.3 contraindica: «tationina-sintetase. Devido à falta de dados em doentes com insuficiência renal com depuração da creatinina <25 ml/ min ou em doentes com insuficiência hepática grave, o uso de erdosteína não é recomendado nestes doentes»"
+  ],
+  "n": 1
+ },
  "estramustina": {
   "data": "29-12-2026",
   "erros": [
@@ -207,6 +237,13 @@
    "gr: texto por traduzir («embarazo»)"
   ],
   "n": 3
+ },
+ "fluticasona-formoterol": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 20"
+  ],
+  "n": 1
  },
  "folitropina-beta": {
   "data": "28-12-2026",

@@ -192,8 +192,8 @@ def multiplos(nome: str, fonte: set[str]) -> set[str]:
     return {_norm(f"{round(n * d, 4):g}") for n in ns for d in dosagens}
 
 
-CONTA = re.compile(UNIDADES.pattern + r"|\bml\b|\bcolher|\bpulveriza|\ban[eé]l\b", re.I)
-SEM_DOSE = re.compile(r"\s*(?:Instruções|Modo de|Administração|Para substituir|Mudança)", re.I)
+CONTA = re.compile(UNIDADES.pattern + r"|\bml\b|\bcolher|\bpulveriza|\ban[eé]l\b|\binala[çc]|\bnebuliza", re.I)
+SEM_DOSE = re.compile(r"\s*(?:Instruções|(?:Dose|Comprimido|Cápsula)s? (?:ativo )?esquecid[oa]|Modo de|Administração|Para substituir|Mudança)", re.I)
 
 
 def _composicao(raiz: Path = RAIZ) -> dict:
@@ -241,8 +241,9 @@ def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
     tudo = numeros(" ".join(_limpar(v) for v in secoes.values())) | por_extenso(" ".join(str(v or "") for v in secoes.values()))
     if re.search(r"\b(?:una|uma|une)\s+(?:sola\s+|única\s+)?(?:vez|fois|aplica\w+)", " ".join(str(v or "") for v in secoes.values()), re.I):
         tudo.add("1")  # «uma vez por dia» na fonte, «1×/dia» na ficha
+    tudo |= numeros(nome)  # a dosagem do próprio medicamento («creme de 50 mg/g») é da fonte
     if CONTA.search(" ".join(str(campos.get(c) or "") for c in DOSE)):
-        tudo |= numeros(nome) | multiplos(nome, tudo)
+        tudo |= multiplos(nome, tudo)
     for c in ("pos", "ped"):
         if x := dose_diaria_por_toma(str(campos.get(c) or "")):
             erros.append(f"{c}: a dose do dia inteiro está escrita como dose por toma (escrever «N mg/dia em 2 tomas (a mg de manhã + b mg à noite)»): «{x[:120]}»")
