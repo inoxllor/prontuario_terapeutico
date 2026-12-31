@@ -14,22 +14,22 @@
    "hash": "d278135cf63837ff"
   },
   "abacavir": {
-   "versao": 9,
+   "versao": 10,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "9058112f3bd930b9"
+   "autor": "Claude",
+   "hash": "3e97170a382404d4"
   },
   "abacavir-lamivudina": {
-   "versao": 9,
+   "versao": 10,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "9ffa20397492e9f8"
+   "autor": "Claude",
+   "hash": "5a9c0dfc3328a5c1"
   },
   "abacavir-lamivudina-zidovudina": {
-   "versao": 4,
-   "em": "2026-12-29",
+   "versao": 5,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "e66b4de8b5bd3f78"
+   "hash": "b73117bbd12abd35"
   },
   "abaloparatida": {
    "versao": 3,
@@ -536,10 +536,10 @@
    "hash": "2f41b96294680f1b"
   },
   "adefovir": {
-   "versao": 7,
-   "em": "2026-12-29",
+   "versao": 8,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "2bee8638146dc043"
+   "hash": "39d1abc361b949e2"
   },
   "adenosina": {
    "versao": 1,
@@ -1148,10 +1148,10 @@
    "hash": "ba8fb934caba0a3f"
   },
   "atazanavir": {
-   "versao": 12,
+   "versao": 13,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "462dce754d462e2a"
+   "autor": "Claude",
+   "hash": "036632d7be861dae"
   },
   "atenolol": {
    "versao": 1,
@@ -1814,10 +1814,10 @@
    "hash": "04ba7c3c645a14fe"
   },
   "brivudina": {
-   "versao": 10,
+   "versao": 11,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "99faf63655b66e55"
+   "autor": "Claude",
+   "hash": "2160c3dd94cdbe1b"
   },
   "brodalumab": {
    "versao": 3,
@@ -3110,10 +3110,10 @@
    "hash": "82e21782e3e74676"
   },
   "cloroquina": {
-   "versao": 4,
-   "em": "2026-12-29",
+   "versao": 5,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "b33fc86a5bded6ff"
+   "hash": "0bcf390037fd558a"
   },
   "clorotalidona": {
    "versao": 2,
@@ -4166,10 +4166,10 @@
    "hash": "5aea828dcd7ce9bb"
   },
   "efavirenz": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "1f5c98ffc684f85f"
+   "autor": "Claude",
+   "hash": "ff8e893d6f6be3a4"
   },
   "efavirenz-emtricitabina-tenofovir": {
    "versao": 3,
@@ -4304,10 +4304,10 @@
    "hash": "bb9b89e894101ae0"
   },
   "emtricitabina": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "77cbe718f6e639c6"
+   "autor": "Claude",
+   "hash": "87be73710a2c403e"
   },
   "emtricitabina-rilpivirina-tenofovir": {
    "versao": 3,
@@ -4322,10 +4322,10 @@
    "hash": "5902e95523aefab3"
   },
   "emtricitabina-tenofovir": {
-   "versao": 9,
+   "versao": 10,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "ca7761d24d76cbb9"
+   "autor": "Claude",
+   "hash": "ce1a794816562720"
   },
   "emtricitabina-tenofovir-alafenamida": {
    "versao": 3,
@@ -4376,10 +4376,10 @@
    "hash": "84acc54d67bc87b1"
   },
   "enfuvirtida": {
-   "versao": 5,
-   "em": "2026-12-29",
+   "versao": 6,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "bbf13a901116c244"
+   "hash": "e893c3e5d2415408"
   },
   "enoxaparina": {
    "versao": 2,
@@ -4394,10 +4394,10 @@
    "hash": "11fb3adb26afddf0"
   },
   "entecavir": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "100044c3037ca824"
+   "autor": "Claude",
+   "hash": "cb116b607c104859"
   },
   "entrectinib": {
    "versao": 3,
@@ -4670,10 +4670,10 @@
    "hash": "ff2f217728270dee"
   },
   "estreptomicina": {
-   "versao": 5,
-   "em": "2026-12-29",
+   "versao": 6,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "772b3d6b1356dd0c"
+   "hash": "b456ca37b1e3b9a9"
   },
   "estriol-lactobacillus": {
    "versao": 5,
@@ -5306,10 +5306,10 @@
    "hash": "5f8a7ea8933176f4"
   },
   "fosamprenavir": {
-   "versao": 8,
-   "em": "2026-12-29",
+   "versao": 9,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "2a6ef9dcd0057eaf"
+   "hash": "4e3119c5b284e93e"
   },
   "fosaprepitant": {
    "versao": 3,
@@ -6428,10 +6428,10 @@
    "hash": "fc1647326d6d199f"
   },
   "isoniazida-pirazinamida-rifampicina": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "a1292b790338403f"
+   "autor": "Claude",
+   "hash": "2d4a6232d12ef882"
   },
   "isoprenalina": {
    "versao": 4,
@@ -6554,22 +6554,22 @@
    "hash": "f12c9b0e01e92627"
   },
   "lamivudina": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "f677a014499e7644"
+   "autor": "Claude",
+   "hash": "ac87d3e97cfa0690"
   },
   "lamivudina-g1": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "96d3424969a9f195"
+   "autor": "Claude",
+   "hash": "adcb206483f7793b"
   },
   "lamivudina-zidovudina": {
-   "versao": 9,
+   "versao": 10,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "dff0ea4d198d2707"
+   "autor": "Claude",
+   "hash": "b50d2f56c677e5a4"
   },
   "lamotrigina": {
    "versao": 1,
@@ -7004,10 +7004,10 @@
    "hash": "efcdce1902262420"
   },
   "lopinavir-ritonavir": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "6be0decbfe3838f9"
+   "autor": "Claude",
+   "hash": "69720ad26241c13f"
   },
   "loprazolam": {
    "versao": 9,
@@ -7970,10 +7970,10 @@
    "hash": "d130809bcd0fb23e"
   },
   "nevirapina": {
-   "versao": 10,
+   "versao": 11,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "874bd3bfd0a6e7c1"
+   "autor": "Claude",
+   "hash": "a116b139a487ef2d"
   },
   "nicergolina": {
    "versao": 10,
@@ -8972,10 +8972,10 @@
    "hash": "68b13edf629ff729"
   },
   "pirantel": {
-   "versao": 4,
-   "em": "2026-12-29",
+   "versao": 5,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "463ededd11bcfc67"
+   "hash": "5999f7aeb6ae53aa"
   },
   "pirazinamida": {
    "versao": 1,
@@ -9542,10 +9542,10 @@
    "hash": "373ec009532be06d"
   },
   "ribavirina": {
-   "versao": 2,
-   "em": "2026-12-29",
+   "versao": 3,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "d0c0ee467d2c1965"
+   "hash": "384bb62dff8695ec"
   },
   "ribociclib": {
    "versao": 3,
@@ -9560,10 +9560,10 @@
    "hash": "60c2fbbef737a2e0"
   },
   "rifamicina": {
-   "versao": 5,
-   "em": "2026-12-29",
+   "versao": 6,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "f5ae6a8e0e55c0b1"
+   "hash": "06bc86fb64240674"
   },
   "rifampicina": {
    "versao": 2,
@@ -9644,10 +9644,10 @@
    "hash": "00e713845eead138"
   },
   "ritonavir": {
-   "versao": 13,
+   "versao": 14,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "4f31bf89dbe668a8"
+   "autor": "Claude",
+   "hash": "1ed50035e48b0813"
   },
   "rituximab": {
    "versao": 5,
@@ -9914,10 +9914,10 @@
    "hash": "5ad2530f7251ed44"
   },
   "saquinavir": {
-   "versao": 6,
-   "em": "2026-12-29",
+   "versao": 7,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "a70233084683d455"
+   "hash": "b3b934deee932cfd"
   },
   "saxagliptina": {
    "versao": 12,
@@ -9938,10 +9938,10 @@
    "hash": "68b40a2988c4cc41"
   },
   "secnidazol": {
-   "versao": 3,
-   "em": "2026-12-29",
+   "versao": 4,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "92dbf3e9cef50bcc"
+   "hash": "466c677763744417"
   },
   "secucinumab": {
    "versao": 3,
@@ -10562,10 +10562,10 @@
    "hash": "9e493a7734164ee3"
   },
   "tenofovir": {
-   "versao": 10,
+   "versao": 11,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "cb357231bd32013e"
+   "autor": "Claude",
+   "hash": "441fc148313231bf"
   },
   "tenoxicam": {
    "versao": 10,
@@ -10796,10 +10796,10 @@
    "hash": "3f42799ce6901923"
   },
   "tipranavir": {
-   "versao": 5,
-   "em": "2026-12-29",
+   "versao": 6,
+   "em": "2026-12-31",
    "autor": "Claude",
-   "hash": "e4de8cf1b598585e"
+   "hash": "071a4759640c9c9b"
   },
   "tirofibano": {
    "versao": 2,
@@ -11690,10 +11690,10 @@
    "hash": "654560d6df325870"
   },
   "zanamivir": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "49201458857f94bc"
+   "autor": "Claude",
+   "hash": "e387ff08ed770be5"
   },
   "zanubrutinib": {
    "versao": 3,
@@ -11702,10 +11702,10 @@
    "hash": "257093a1f243fd2d"
   },
   "zidovudina": {
-   "versao": 11,
+   "versao": 12,
    "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "3fe16bf2cc77a6ad"
+   "autor": "Claude",
+   "hash": "8f6b0d1a8ee4d4c6"
   },
   "ziprasidona": {
    "versao": 14,

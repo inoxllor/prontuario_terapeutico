@@ -9,7 +9,8 @@ que não existem, para que o verificador de interações os consiga cruzar.
 
 Cada proposta traz uma citação da 4.5, conferida sem IA por scripts/verificar_interacoes.py (D55).
 
-Resultado sempre por validar: etiqueta `interacoes-automaticas` e nota na `fonte`.
+Resultado sempre por validar: etiqueta `interacoes-automaticas` e nota na `fonte`; sem nenhuma proposta
+conferida, etiqueta `interacoes-por-redigir`.
 Gravidade: 3 = evitar/contraindicado, 2 = ajustar dose ou vigiar, 1 = menor.
 
 Variáveis: ver scripts/modelos_ia.py (pelo menos uma chave).
@@ -132,7 +133,7 @@ def main() -> None:
                 break
             tags = f.get("tags") or ""
             s = secoes.get(f["id"])
-            if (f.get("validada") or not so_alerta_qt(f.get("int")) or "interacoes-automaticas" in tags
+            if (f.get("validada") or not so_alerta_qt(f.get("int")) or re.search(r"interacoes-(automaticas|por-redigir)", tags)
                     or not re.search(r"rascunho-(cima|ema|infomed|ue)", tags) or not s or not s["secoes"].get("4.5")):
                 continue
             origem = "do RCM europeu em português (EMA)" if s.get("origem") == "ema" else "da ficha técnica espanhola (AEMPS/CIMA)"
@@ -173,9 +174,11 @@ def main() -> None:
                 continue
             novo = dict(f)
             novo["int"] = juntar_int(f.get("int") or [], novas)
-            novo["tags"] = tags + ", interacoes-automaticas"
-            novo["fonte"] = (f.get("fonte") or "") + (f" Interações estruturadas propostas automaticamente ({modelo}, {hoje}) "
-                                                       "a partir da secção 4.5; não validadas.")
+            # Sem nenhuma proposta conferida, a ficha não pode parecer tratada: fica para uma pessoa (brivudina, 31-12-2026).
+            novo["tags"] = tags + (", interacoes-automaticas" if novas else ", interacoes-por-redigir")
+            if novas:
+                novo["fonte"] = (f.get("fonte") or "") + (f" Interações estruturadas propostas automaticamente ({modelo}, {hoje}) "
+                                                          "a partir da secção 4.5; não validadas.")
             txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
             mudou = True
             feitos.append({"id": f["id"], "n": len(novas)})

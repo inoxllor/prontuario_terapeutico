@@ -91,6 +91,7 @@ function porConfirmar(f) {
   if (vazios.length) p.push("texto clínico: " + vazios.join(", "));
   if (/traducao-automatica/.test(f.tags || "")) p.push("tradução automática por rever");
   if (/interacoes-automaticas/.test(f.tags || "")) p.push("interações automáticas por rever");
+  if (/interacoes-por-redigir/.test(f.tags || "")) p.push("interações por redigir");
   if (!f.fonte) p.push("fonte");
   if (!f.validada) p.push("validação clínica");
   return p;

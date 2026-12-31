@@ -1,0 +1,713 @@
+[
+ {
+  "id": "estreptomicina",
+  "int": [
+   "ciclosporina, neomicina, gentamicina, tobramicina, netilmicina, anfotericina b, vancomicina, amicacina, colistimetato-de-sodio",
+   "↑ toxicidade (nefrotox, neurotox); evitar",
+   3
+  ],
+  "citacao": "Debe evitarse el empleo simultáneo o secuencial con medicamentos que potencien los efectos neuro o nefrotóxicos de la estreptomicina, tales como cisplatino, ciclosporina, neomicina, kanamicina, gentamicina, tobramicina, amikacina, netilmicina, paromomicina, capreomicina, anfotericina B, polimixina B, colistina o vancomicina."
+ },
+ {
+  "id": "estreptomicina",
+  "int": [
+   "furosemida, manitol",
+   "↑ ototoxicidade; vigiar",
+   2
+  ],
+  "citacao": "Los efectos ototóxicos de los aminoglucósidos, incluyendo la estreptomicina, son potenciados por la administración concomitante de furosemida, manitol y, posiblemente, otros diuréticos."
+ },
+ {
+  "id": "estreptomicina",
+  "int": [
+   "anestesico-geral, bloqueador-neuromuscular",
+   "↑ risco de apneia; vigiar",
+   2
+  ],
+  "citacao": "L a interacción con fármacos que potencialmente puedan alterar el tono muscular (anestésicos, bloqueantes neuromusculares, analgésicos opiáceos) pueden provocar apnea, siendo más susceptibles los pacientes con miastenia, hipocalcemia o hipomagnesemia."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "hipericao",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Por lo tanto, no deben utilizarse preparaciones herbales que contengan Hipérico en combinación con ritonavir. Si un paciente está tomando Hipérico, debe interrumpirse la administración de hipérico y, si es posible, comprobar los niveles virales."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "alfuzosina",
+   "↑ concentração de alfuzosina; evitar",
+   3
+  ],
+  "citacao": "La coadmnistración con ritonavir es probable que aumente las concentraciones plasmáticas de alfuzosina y por tanto está contraindicada. (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "petidina",
+   "↑ concentração de petidina; evitar",
+   3
+  ],
+  "citacao": "La coadministración con ritonavir es probable que aumente las concentraciones plasmáticas de petidina, piroxicam y propoxifeno por lo que está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "piroxicam",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "La coadministración con ritonavir es probable que aumente las concentraciones plasmáticas de petidina, piroxicam y propoxifeno por lo que está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "morfina",
+   "↓ concentração de morfina; vigiar/ajustar dose",
+   2
+  ],
+  "citacao": "Los niveles de morfina pueden disminuir debido a inducción de la glucuronidación por la coadministración con ritonavir dosificado como agente antirretroviral o como potenciador farmacocinético."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "ranolazina",
+   "↑ concentração de ranolazina; evitar",
+   3
+  ],
+  "citacao": "Se espera que aumenten las concentraciones de ranolazina debido a la inhibición de CYP3A por ritonavir. La administración concomitante está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "amiodarona",
+   "↑ concentração de amiodarona; evitar",
+   3
+  ],
+  "citacao": "La coadministración con ritonavir es probable que aumente las concentraciones plasmáticas de amiodarona, bepridil, dronedarona, encainida, flecainida, propafenona y quinidina por lo que está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "flecainida",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "La coadministración con ritonavir es probable que aumente las concentraciones plasmáticas de amiodarona, bepridil, dronedarona, encainida, flecainida, propafenona y quinidina por lo que está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "propafenona",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "La coadministración con ritonavir es probable que aumente las concentraciones plasmáticas de amiodarona, bepridil, dronedarona, encainida, flecainida, propafenona y quinidina por lo que está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "ritonavir",
+  "int": [
+   "digoxina",
+   "↑ concentração de digoxina; vigiar/ajustar dose",
+   2
+  ],
+  "citacao": "El incremento de los niveles de digoxina observado en pacientes que recibían ritonavir puede disminuir en el tiempo por desarrollo de la inducción"
+ },
+ {
+  "id": "tipranavir",
+  "int": [
+   "emtricitabina",
+   "avaliar a função renal antes de iniciar a administração conjunta",
+   2
+  ],
+  "citacao": "En caso de administración concomitante de emtricitabina y Aptivus/ritonavir, la función renal se debe evaluar antes de iniciar la administración conjunta."
+ },
+ {
+  "id": "tipranavir",
+  "int": [
+   "zidovudina",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "No se recomienda el uso concomitante de Aptivus, coadministrado con dosis bajas de rito navir, con zidovudina, a menos que no haya disponibles otros INTIs adecuados para el tratamiento del paciente."
+ },
+ {
+  "id": "tipranavir",
+  "int": [
+   "etravirina",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "No se recomienda la administración conjunta de etravirina y Aptivus/ritonavir."
+ },
+ {
+  "id": "efavirenz",
+  "int": [
+   "hipericao",
+   "contraindicado: ↓ concentração de efavirenz",
+   3
+  ],
+  "citacao": "A coadministração de efavirenz com hipericão ou preparações à base de plantas contendo hipericão é contraindicada. Os níveis plasmáticos de efavirenz podem ser reduzidos pela utilização concomitante de hipericão devido à indução pelo hipericão de enzimas metabolizadoras e/ou de proteínas de transporte do fármaco."
+ },
+ {
+  "id": "efavirenz",
+  "int": [
+   "saquinavir",
+   "evitar",
+   3
+  ],
+  "citacao": "Não é recomendada a utilização de efavirenz em associação com saquinavir como único inibidor da protease."
+ },
+ {
+  "id": "abacavir",
+  "int": [
+   "rifampicina",
+   "↓ concentração de abacavir",
+   2
+  ],
+  "citacao": "Devido à sua ação sobre as UDP-glucoroniltransferases, os indutores enzimáticos potentes tais como a rifampicina, fenobarbital e fenitoína, podem diminuir ligeiramente as concentrações plasmáticas do abacavir."
+ },
+ {
+  "id": "abacavir",
+  "int": [
+   "fenobarbital",
+   "↓ concentração de abacavir",
+   2
+  ],
+  "citacao": "Devido à sua ação sobre as UDP-glucoroniltransferases, os indutores enzimáticos potentes tais como a rifampicina, fenobarbital e fenitoína, podem diminuir ligeiramente as concentrações plasmáticas do abacavir."
+ },
+ {
+  "id": "abacavir",
+  "int": [
+   "fenitoina",
+   "↓ concentração de abacavir",
+   2
+  ],
+  "citacao": "Devido à sua ação sobre as UDP-glucoroniltransferases, os indutores enzimáticos potentes tais como a rifampicina, fenobarbital e fenitoína, podem diminuir ligeiramente as concentrações plasmáticas do abacavir."
+ },
+ {
+  "id": "abacavir",
+  "int": [
+   "metadona",
+   "↑ depuração de metadona; vigiar sintomas de subdosagem e ajustar dose",
+   2
+  ],
+  "citacao": "Neste ensaio clínico, o abacavir aumentou a depuração sistémica média da metadona em cerca de 22%. A indução de enzimas metabolizantes de drogas não pode, contudo, ser excluída. Os doentes em tratamento com metadona e abacavir devem ser monitorizados para evidenciar o desaparecimento de sintomas indicadores de uso de doses subótimas e ocasionalmente, poderá ser necessária nova titulação da dose de metadona."
+ },
+ {
+  "id": "lamivudina",
+  "int": [
+   "trimetoprim",
+   "↑ exposição a lamivudina; vigiar clinicamente",
+   2
+  ],
+  "citacao": "La administración de 160 mg de trimetoprima/800 mg de sulfametoxazol da lugar a un aumento en un 40 % de la exposición a lamivudina, debido al componente trimetoprima; el componente sulfametoxazol no interaccionó. No obstante, a menos que el paciente tenga una alteración renal, no es necesario ajustar la dosis de lamivudina (ver sección 4.2). Lamivudina carece de efecto sobre la farmacocinética de trimetoprima o sulfametoxazol. Cuando la administración concomitante está justificada, los pacientes deberán ser vigilados clínicamente."
+ },
+ {
+  "id": "lamivudina",
+  "int": [
+   "cotrimoxazol",
+   "evitar administração com doses elevadas para PCP e toxoplasmose",
+   3
+  ],
+  "citacao": "Debe evitarse la administración de lamivudina con dosis elevadas de cotrimoxazol para el tratamiento de neumonía por Pneumocystis jirovecii (PCP) y toxoplasmosis."
+ },
+ {
+  "id": "lamivudina",
+  "int": [
+   "emtricitabina",
+   "não administrar concomitantemente",
+   3
+  ],
+  "citacao": "Debido a similitudes, Epivir no se debe administrar de forma concomitante con otros análogos de citidina, como emtricitabina."
+ },
+ {
+  "id": "lamivudina",
+  "int": [
+   "cladribina",
+   "risco de perda de eficácia; desaconselha-se o uso concomitante",
+   3
+  ],
+  "citacao": "La lamivudina in vitro inhibe la fosforilación intracelular de la cladribina conllevando un potencial riesgo de pérdida de eficacia de la cladribina en caso de que se combinen en el ámbito clínico. Algunos resultados clínicos también apoyan una posible interacción entre la lamivudina y la cladribina. Por lo tanto, se desaconseja el uso concomitante de lamivudina con cladribina (ver sección 4.4)."
+ },
+ {
+  "id": "tenofovir",
+  "int": [
+   "adefovir",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Tenofovir Aurovitas não deve ser administrado concomitantemente com adefovir dipivoxil."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "rifampicina",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Deve ser evitada a utilização concomitante de rifampicina com zidoviduna (ver secção 4.4)."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "fenitoina",
+   "altera os níveis de fenitoína; monitorizar",
+   2
+  ],
+  "citacao": "Estas observações sugerem que os níveis de fenitoína devem ser cuidadosamente monitorizados nos doentes em tratamento com ambos os fármacos."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "atovaquona",
+   "↑ concentração de zidovudina; ter atenção acrescida na monitorização em terapêutica prolongada",
+   2
+  ],
+  "citacao": "Deve ser tida atenção acrescida na monitorização de doentes em terapêutica prolongada com atovaquona."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "acido-valproico",
+   "↑ concentração de zidovudina; monitorizar toxicidade potencial",
+   2
+  ],
+  "citacao": "No entanto, se a zidovudina for administrada concomitantemente com ácido valpróico, fluconazol ou metadona, o doente deverá ser cuidadosamente monitorizado quanto à potencial toxicidade da zidovudina."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "fluconazol",
+   "↑ concentração de zidovudina; monitorizar toxicidade potencial",
+   2
+  ],
+  "citacao": "No entanto, se a zidovudina for administrada concomitantemente com ácido valpróico, fluconazol ou metadona, o doente deverá ser cuidadosamente monitorizado quanto à potencial toxicidade da zidovudina."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "metadona",
+   "↑ concentração de zidovudina; monitorizar toxicidade potencial",
+   2
+  ],
+  "citacao": "No entanto, se a zidovudina for administrada concomitantemente com ácido valpróico, fluconazol ou metadona, o doente deverá ser cuidadosamente monitorizado quanto à potencial toxicidade da zidovudina."
+ },
+ {
+  "id": "zidovudina",
+  "int": [
+   "ribavirina",
+   "exacerbação da anemia; não recomendar o uso concomitante",
+   3
+  ],
+  "citacao": "Devido a um risco acrescido de anemia, não se recomenda o uso concomitante de ribavirina com zidovudina (ver secção 4.4)."
+ },
+ {
+  "id": "lamivudina-g1",
+  "int": [
+   "trimetoprim",
+   "↑ exposição a lamivudina; vigiar clinicamente",
+   2
+  ],
+  "citacao": "La administración de 160 mg de trimetoprima/800 mg de sulfametoxazol da lugar a un aumento en un 40 % de la exposición a lamivudina, debido al componente trimetoprima; el componente sulfametoxazol no interaccionó. No obstante, a menos que el paciente tenga una alteración renal, no es necesario ajustar la dosis de lamivudina (ver sección 4.2). Lamivudina carece de efecto sobre la farmacocinética de trimetoprima o sulfametoxazol. Cuando la administración concomitante está justificada, los pacientes deberán ser vigilados clínicamente."
+ },
+ {
+  "id": "lamivudina-g1",
+  "int": [
+   "cotrimoxazol",
+   "evitar administração com doses elevadas para PCP e toxoplasmose",
+   3
+  ],
+  "citacao": "Debe evitarse la administración de lamivudina con dosis elevadas de cotrimoxazol para el tratamiento de neumonía por Pneumocystis jirovecii (PCP) y toxoplasmosis."
+ },
+ {
+  "id": "lamivudina-g1",
+  "int": [
+   "emtricitabina",
+   "não administrar concomitantemente",
+   3
+  ],
+  "citacao": "Debido a similitudes, Epivir no se debe administrar de forma concomitante con otros análogos de citidina, como emtricitabina."
+ },
+ {
+  "id": "lamivudina-g1",
+  "int": [
+   "cladribina",
+   "risco de perda de eficácia da cladribina; desaconselha-se o uso concomitante",
+   3
+  ],
+  "citacao": "La lamivudina in vitro inhibe la fosforilación intracelular de la cladribina conllevando un potencial riesgo de pérdida de eficacia de la cladribina en caso de que se combinen en el ámbito clínico. Algunos resultados clínicos también apoyan una posible interacción entre la lamivudina y la cladribina. Por lo tanto, se desaconseja el uso concomitante de lamivudina con cladribina (ver sección 4.4)."
+ },
+ {
+  "id": "ribavirina",
+  "int": [
+   "azatioprina",
+   "↑ concentração de 6-MTIMP e risco de mielotoxicidade; vigiar parâmetros hematológicos",
+   2
+  ],
+  "citacao": "La ribavirina, a través de un efecto inhibitorio sobre la inosina monofosfato deshidrogenada, puede interferir con el metabolismo de la azatioprina, produciendo posiblemente una acumulación de 6-metiltioinosina monofosfato (6-MTIMP), la cual se ha asociado con la mielotoxicidad de pacientes tratados con azatioprina. En casos individuales en los que el beneficio de la administración concomitante de ribavirina con azatioprina supere el riesgo potencial, se recomienda realizar una estrecha monitorización hematológica durante el uso concomitante de azatioprina para identificar la aparición de signos de mielotoxicidad, interrumpiéndose el tratamiento con esos medicamentos en ese mismo momento"
+ },
+ {
+  "id": "ribavirina",
+  "int": [
+   "abacavir",
+   "↑ risco de acidose lática",
+   2
+  ],
+  "citacao": "Esta actividad podría potenciar el riesgo de acidosis láctica inducida por análogos de los nucleósidos de purina (por ejemplo, didanosina o abacavir)."
+ },
+ {
+  "id": "ribavirina",
+  "int": [
+   "zidovudina",
+   "↑ risco de anemia; evitar / não usar",
+   3
+  ],
+  "citacao": "No se recomienda el uso concomitante de ribavirina con zidovudina debido a un mayor riesgo de anemia"
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "antiacido",
+   "↓ absorção de cloroquina; separar a administração por pelo menos 4 horas",
+   2
+  ],
+  "citacao": "Los antiácidos y caolín pueden reducir la absorción de cloroquina y, por tanto, se recomienda que se administren separados por un tiempo de al menos 4 horas."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "corticoide",
+   "pode acentuar as miopatias e miocardiopatias",
+   2
+  ],
+  "citacao": "La administración simultánea con corticoides: puede acentuar las miopatías y miocardiopatías."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "isoniazida, amiodarona, carbamazepina, fenitoina, cetoconazol",
+   "risco de reações hepatotóxicas; evitar a administração conjunta",
+   3
+  ],
+  "citacao": "No se recomienda que cloroquina se administre junto con sustancias con un potencial conocido de reacciones hepatotóxicas (tales como isoniacida, amiodarona, carbamazepina, fenitoína, fenotiazidas y ketoconazol) o inhibidores de la MAO (tales como fenelzina, tranilcipromina, isocarboxácida y selegilina)."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "digoxina",
+   "↑ concentração plasmática de digoxina com risco de intoxicação digitálica",
+   2
+  ],
+  "citacao": "La administración prolongada con digoxina puede producir una intoxicación digitálica por elevación de las concentraciones de digoxina plasmáticas."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "metotrexato",
+   "potencia a ação antagonista do ácido fólico",
+   2
+  ],
+  "citacao": "La acción de los antagonistas del ácido fólico (metotrexato) está potenciada por la cloroquina."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "neostigmina",
+   "antagoniza o efeito",
+   2
+  ],
+  "citacao": "Cloroquina antagoniza el efecto de neostigmina y piridostigmina."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "ciclosporina",
+   "↑ súbito das concentrações plasmáticas de ciclosporina",
+   2
+  ],
+  "citacao": "El uso concomitante con ciclosporina puede producir un incremento súbito de las concentraciones plasmáticas de ciclosporina."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "ampicilina",
+   "↓ absorção gastrointestinal de ampicilina; administrar ampicilina pelo menos duas horas depois",
+   2
+  ],
+  "citacao": "Cloroquina también puede reducir la absorción gastrointestinal de ampicilina, por tanto, se recomienda que la administración de ampicilina se realice al menos dos horas después de la administración de cloroquina."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "cimetidina",
+   "↓ excreção de cloroquina",
+   2
+  ],
+  "citacao": "Cimetidina puede reducir la excreción de cloroquina."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "metronidazol",
+   "reação distónica aguda",
+   2
+  ],
+  "citacao": "Se ha observado una reacción distónica aguda tras la administración simultánea de cloroquina y metronidazol."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "penicilamina",
+   "↑ potencial de efeitos adversos renais e hematológicos graves e reações cutâneas",
+   2
+  ],
+  "citacao": "El uso concomitante con penicilamina puede aumentar el potencial de efectos adversos renales y hematológicos graves asociados a penicilamina, así como reacciones cutáneas."
+ },
+ {
+  "id": "cloroquina",
+  "int": [
+   "antiarritmico, antidepressivo-triciclico, antipsicotico, macrolido, azitromicina",
+   "↑ risco de arritmia ventricular; usar com precaução",
+   2
+  ],
+  "citacao": "La cloroquina se debe usar con precaución en pacientes que reciban medicamentos que se sabe que prolongan el intervalo QT, como antiarrítmicos de clases IA y III, antidepresivos tricíclicos, antipsicóticos y algunos antiinfecciosos (p. ej., los macrólidos, incluida azitromicina), debido al aumento del riesgo de arritmia ventricular (ver las secciones 4.4 y 4.9)."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "cefazolina",
+   "↑ distúrbios de coagulação graves e risco de desfecho fatal; evitar o uso concomitante",
+   3
+  ],
+  "citacao": "O uso concomitante de rifampicina com outros antibióticos causadores de coagulopatia dependente de vitamina K, como cefazolina (ou outras cefalosporinas com cadeia lateral de N-metil-tiotetrazol) devem ser evitados, pois pode levar a distúrbios de coagulação graves, que podem resultar em desfecho fatal (especialmente com doses elevadas)."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "paracetamol",
+   "↑ risco de hepatotoxicidade; vigiar",
+   2
+  ],
+  "citacao": "O uso concomitante de rifampicina com paracetamol pode aumentar o risco de hepatotoxicidade."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "sofosbuvir",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "A rifampicina é contraindicada com medicamentos fortemente afetados pelo seu potencial para induzir enzimas metabolizadoras e transportadores de fármacos como: lurasidona, sofosbuvir, antirretrovirais: cabotegravir, fostemsavir e lenacapavir."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "cabotegravir",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "A rifampicina é contraindicada com medicamentos fortemente afetados pelo seu potencial para induzir enzimas metabolizadoras e transportadores de fármacos como: lurasidona, sofosbuvir, antirretrovirais: cabotegravir, fostemsavir e lenacapavir."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "fostemsavir",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "A rifampicina é contraindicada com medicamentos fortemente afetados pelo seu potencial para induzir enzimas metabolizadoras e transportadores de fármacos como: lurasidona, sofosbuvir, antirretrovirais: cabotegravir, fostemsavir e lenacapavir."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "lenacapavir",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "A rifampicina é contraindicada com medicamentos fortemente afetados pelo seu potencial para induzir enzimas metabolizadoras e transportadores de fármacos como: lurasidona, sofosbuvir, antirretrovirais: cabotegravir, fostemsavir e lenacapavir."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "morfina",
+   "↓ concentração plasmática; monitorizar efeito analgésico e ajustar dose",
+   2
+  ],
+  "citacao": "As concentrações plasmáticas de morfina podem ser reduzidas pela rifampicina. O efeito analgésico da morfina deve ser monitorizado e as doses de morfina ajustadas durante e após o tratamento com rifampicina."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "saquinavir",
+   "saquinavir/ritonavir contraindicado: ↑ hepatotoxicidade; ↓ exposição a saquinavir",
+   3
+  ],
+  "citacao": "O Rifater é contraindicado quando administrado concomitantemente com a combinação saquinavir/ritonavir (4.3). Quando o Rifater é administrado concomitantemente com a combinação saquinavir/ritonavir, há um aumento do potencial de hepatotoxicidade. (4.5)"
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "efavirenz",
+   "↓ exposição antirretroviral; vigiar",
+   2
+  ],
+  "citacao": "A rifampicina 600 mg por dia reduziu a exposição ao efavirenz (AUC) em 60% principalmente através da indução da via de 8-hidroxilação mediada pelo efavirenz CYP2B6"
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "fenitoina",
+   "↓ exposição a fenitoína; vigiar/ajustar dose",
+   2
+  ],
+  "citacao": "A rifampicina 450 mg por dia duplicou a depuração da fenitoína e reduziu a semi-vida em cerca de 50%."
+ },
+ {
+  "id": "isoniazida-pirazinamida-rifampicina",
+  "int": [
+   "clopidogrel",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Como precaução, o uso concomitante de clopidogrel e rifampicina deve ser evitado."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "tenofovir",
+   "↑ concentração de tenofovir; vigiar reações adversas e função renal",
+   2
+  ],
+  "citacao": "Concentraciones más elevadas de tenofovir pueden potenciar las reacciones adversas asociadas a tenofovir, incluyendo trastornos renales."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "rilpivirina",
+   "↑ concentração de rilpivirina; sem necessidade de ajuste de dose",
+   2
+  ],
+  "citacao": "El uso concomitante de Kaletra con rilpivirina provoca un aumento de las concentraciones plasmáticas de rilpivirina, pero no se requiere ajuste de la dosis."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "alfuzosina",
+   "↑ concentração de alfuzosina; contraindicado pelo risco de hipotensão e toxicidade",
+   3
+  ],
+  "citacao": "Está contraindicada la administración concomitante de Kaletra y alfuzosina (ver sección 4.3) dado que puede aumentar la toxicidad asociada a alfuzosina, incluyendo hipotensión."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "ranolazina",
+   "Associação contraindicada",
+   3
+  ],
+  "citacao": "La administración concomitante de Kaletra y ranolazina está contraindicada (ver sección 4.3)."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "amiodarona",
+   "↑ concentração de amiodarona e dronedarona; contraindicado pelo risco de arritmias",
+   3
+  ],
+  "citacao": "La administración conjunta de Kaletra con amiodarona o dronedarona está contraindicada (ver sección 4.3) ya que podría aumentar el riesgo de arritmias o de otras reacciones adversas graves."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "abemaciclib",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Se debe evitar la administración conjunta de abemaciclib y Kaletra. Si la administración conjunta se considera inevitable, consultar la ficha técnica de abemaciclib para recomendaciones sobre el ajuste de dosis."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "apalutamida",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "No se recomienda el uso concomitante de Kaletra con apalutamida."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "encorafenib",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Se debe evitar la administración conjunta de encorafenib y Kaletra. Si se considera que el beneficio compensa el riesgo y se debe utilizar Kaletra, debe realizarse un seguimiento estrecho de los pacientes por seguridad."
+ },
+ {
+  "id": "lopinavir-ritonavir",
+  "int": [
+   "ibrutinib",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Se debe evitar la administración conjunta de ibrutinib y Kaletra. Si se considera que el beneficio compensa el riesgo y se debe utilizar Kaletra, reducir la dosis de ibrutinib a 140 mg y monitorizar estrechamente al paciente por los signos de toxicidad."
+ },
+ {
+  "id": "abacavir-lamivudina-zidovudina",
+  "int": [
+   "cladribina",
+   "Associação não recomendada",
+   3
+  ],
+  "citacao": "Por lo tanto, se desaconseja el uso concomitante de lamivudina con cladribina (ver sección 4.4)."
+ },
+ {
+  "id": "abacavir-lamivudina-zidovudina",
+  "int": [
+   "ribavirina",
+   "exacerbação de anemia; evitar",
+   3
+  ],
+  "citacao": "No se recomienda el uso concomitante de ribavirina con zidovudina, debido a un mayor riesgo de anemia (ver sección 4.4)."
+ },
+ {
+  "id": "lamivudina-zidovudina",
+  "int": [
+   "ribavirina",
+   "Risco aumentado de anemia; uso concomitante não é recomendado",
+   3
+  ],
+  "citacao": "O uso concomitante de ribavirina com zidovudina não é recomendado devido a um risco aumentado de anemia"
+ },
+ {
+  "id": "brivudina",
+  "int": [
+   "fluorouracilo",
+   "contraindicado: aumento potencialmente fatal da toxicidade das fluoropirimidinas; intervalo mínimo de 4 semanas após a brivudina",
+   3
+  ],
+  "citacao": "Foi descrita uma interação clinicamente significativa (potencialmente fatal) entre a brivudina e fluoropirimidinas (como capecitabina, 5-FU, tegafur, flucitosina, etc)"
+ },
+ {
+  "id": "brivudina",
+  "int": [
+   "capecitabina",
+   "contraindicado: aumento potencialmente fatal da toxicidade das fluoropirimidinas; intervalo mínimo de 4 semanas após a brivudina",
+   3
+  ],
+  "citacao": "Foi descrita uma interação clinicamente significativa (potencialmente fatal) entre a brivudina e fluoropirimidinas (como capecitabina, 5-FU, tegafur, flucitosina, etc)"
+ },
+ {
+  "id": "brivudina",
+  "int": [
+   "acido-salicilico-fluorouracilo",
+   "contraindicado: aumento potencialmente fatal da toxicidade das fluoropirimidinas; intervalo mínimo de 4 semanas após a brivudina",
+   3
+  ],
+  "citacao": "Foi descrita uma interação clinicamente significativa (potencialmente fatal) entre a brivudina e fluoropirimidinas (como capecitabina, 5-FU, tegafur, flucitosina, etc)"
+ }
+]
