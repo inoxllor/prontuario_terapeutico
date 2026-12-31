@@ -1,8 +1,8 @@
 name: Ligações partidas (RCM/FT)
 
-# Uma vez por semana verifica se as ligações `rcm` das fichas (CIMA, EMA, DOI) ainda
-# respondem e abre uma issue com as que falharam. Não altera fichas. O Infomed não é
-# verificado (robots.txt proíbe acesso automático).
+# Uma vez por semana verifica se as ligações `rcm` das fichas (CIMA, BDPM, HMPC, DOI) ainda
+# respondem e abre uma issue com as que falharam. Não altera fichas. Os RCM do Infomed e da
+# EMA são lidos por vigiar-rcm.yml, que avisa quando falham.
 on:
   schedule:
     - cron: "0 6 * * 3"
