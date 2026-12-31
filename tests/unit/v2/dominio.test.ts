@@ -130,6 +130,9 @@ describe("vias de administração", () => {
   it("só deduz o que o texto diz e marca como deduzido", () => {
     expect(viasDe({ apres: "comp. 500 mg; sol. inj. 1 g", pos: "500 mg 8/8 h PO ou 1 g IV" })).toEqual({ vias: ["PO", "IV"], deduzidas: true });
     expect(viasDe({ apres: "pó e solvente p/ sol. inj.", pos: "" }).vias).toEqual([]);
+    // D64: o PO da pré-medicação não é via de um medicamento só injetável.
+    expect(viasDe({ apres: "Concentrado para solução para perfusão 6 mg/ml", pos: "175 mg/m² IV. Pré-medicação: dexametasona 20 mg PO" }).vias).toEqual(["IV"]);
+    expect(viasDe({ apres: "Solução injetável; Comprimido 10 mg", pos: "10 mg PO" }).vias).toEqual(["PO"]);
   });
   it("o campo vias da ficha prevalece", () => {
     expect(viasDe({ vias: "IM, SC", apres: "comp." })).toEqual({ vias: ["IM", "SC"], deduzidas: false });

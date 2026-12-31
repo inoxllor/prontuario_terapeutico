@@ -24,10 +24,14 @@ const PADROES: [Via, RegExp][] = [
   ["transdérmica", /transdérm|adesivo/i],
 ];
 
+const PO_APRES = /\b(PO|orais|oral|per os)\b|\bcomp|\bcáps|xarope|saqueta|granulado|\bgotas\b/i;
+
 export interface ViasFicha { vias: Via[] | string[]; deduzidas: boolean }
 
 export function viasDe(d: { vias?: string; apres?: string; pos?: string }): ViasFicha {
   if (d.vias && d.vias.trim()) return { vias: d.vias.split(",").map((s) => s.trim()).filter(Boolean), deduzidas: false };
   const t = `${d.apres ?? ""}\n${d.pos ?? ""}`;
-  return { vias: PADROES.filter(([, re]) => re.test(t)).map(([v]) => v), deduzidas: true };
+  // Num medicamento só injetável, um «PO» na posologia é de outro fármaco (pré-medicação, associação): não é via deste (D64).
+  const soInjetavel = /injet|perfus/i.test(d.apres ?? "") && !PO_APRES.test(d.apres ?? "");
+  return { vias: PADROES.filter(([v, re]) => re.test(t) && !(v === "PO" && soInjetavel)).map(([v]) => v), deduzidas: true };
 }
