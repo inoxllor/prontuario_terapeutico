@@ -4,8 +4,8 @@ Gerado por `scripts/cobertura.mjs` (workflow `reconciliacao-integral.yml`). **Co
 
 ## Medicamentos comercializados em Portugal
 
-- Substâncias e associações com medicamento comercializado (Infomed, 2026-12-28): **1661**.
-- Com ficha: **1655 (99,6 %)**; com indicações e posologia preenchidas: 1655 (99,6 %).
+- Substâncias e associações com medicamento comercializado (Infomed, 2026-12-31): **1657**.
+- Com ficha: **1651 (99,6 %)**; com indicações e posologia preenchidas: 1651 (99,6 %).
 - Sem ficha: **6** (4 substâncias e 2 associações), listadas no fim.
 
 Esta é a medida principal (D52). A correspondência é por nome e conservadora: uma ficha com um nome muito diferente do Infomed pode aparecer como em falta (corrige-se em `docs/cobertura/nomes-infomed.json`). Inclui meios de diagnóstico, gases medicinais e soluções.
@@ -14,19 +14,19 @@ Esta é a medida principal (D52). A correspondência é por nome e conservadora:
 |---|---|---|---|---|---|
 | 1. Medicamentos anti-infeciosos | 144 | 143 | 99,3 % | 143 | 1 |
 | 2. Sistema nervoso central | 260 | 257 | 98,8 % | 257 | 3 |
-| 3. Aparelho cardiovascular | 185 | 185 | 100,0 % | 185 | 0 |
+| 3. Aparelho cardiovascular | 182 | 182 | 100,0 % | 182 | 0 |
 | 4. Sangue | 91 | 91 | 100,0 % | 91 | 0 |
 | 5. Aparelho respiratório | 67 | 67 | 100,0 % | 67 | 0 |
 | 6. Aparelho digestivo | 90 | 90 | 100,0 % | 90 | 0 |
 | 7. Aparelho geniturinário | 43 | 43 | 100,0 % | 43 | 0 |
-| 8. Hormonas e medicamentos usados no tratamento das doenças endócrinas | 109 | 108 | 99,1 % | 108 | 1 |
+| 8. Hormonas e medicamentos usados no tratamento das doenças endócrinas | 108 | 107 | 99,1 % | 107 | 1 |
 | 9. Aparelho locomotor | 60 | 60 | 100,0 % | 60 | 0 |
 | 10. Medicação antialérgica | 17 | 17 | 100,0 % | 17 | 0 |
-| 11. Nutrição e metabolismo | 61 | 61 | 100,0 % | 61 | 0 |
+| 11. Nutrição e metabolismo | 60 | 60 | 100,0 % | 60 | 0 |
 | 12. Corretivos da volémia e das alterações electrolíticas | 19 | 19 | 100,0 % | 19 | 0 |
 | 13. Medicamentos usados em afeções cutâneas | 72 | 72 | 100,0 % | 72 | 0 |
 | 14. Medicamentos usados em afeções otorrinolaringológicas | 16 | 16 | 100,0 % | 16 | 0 |
-| 15. Medicamentos usados em afeções oculares | 50 | 50 | 100,0 % | 50 | 0 |
+| 15. Medicamentos usados em afeções oculares | 51 | 51 | 100,0 % | 51 | 0 |
 | 16. Medicamentos antineoplásicos e imunomoduladores | 263 | 262 | 99,6 % | 262 | 1 |
 | 17. Medicamentos usados no tratamento de intoxicações | 18 | 18 | 100,0 % | 18 | 0 |
 | 18. Vacinas e imunoglobulinas | 38 | 38 | 100,0 % | 38 | 0 |
@@ -37,9 +37,9 @@ Esta é a medida principal (D52). A correspondência é por nome e conservadora:
 
 Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os medicamentos usados em Portugal têm ficha.
 
-- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 150; **relevantes: 1158**.
-- Com ficha no grupo: **1134 (97,9 %)**; com ficha só noutro grupo: 23; sem ficha: 1 (1 só resolúveis com o Infomed/RCM português).
-- Fichas que cobrem DCI do PT: 1134; validadas: 415 (35,8 % das relevantes).
+- DCI na classificação do PT (11.ª ed.): **1308**; excluídas com motivo: 151; **relevantes: 1157**.
+- Com ficha no grupo: **1133 (97,9 %)**; com ficha só noutro grupo: 23; sem ficha: 1 (1 só resolúveis com o Infomed/RCM português).
+- Fichas que cobrem DCI do PT: 1133; validadas: 415 (35,9 % das relevantes).
 
 **Critério de DCI relevante:** todas as DCI da lista do PT, exceto as registadas em `docs/cobertura/excluidas.json` com motivo e, por decisão do RG de 17-12-2026, as que não têm ficha nem medicamento autorizado e comercializado em Portugal segundo o catálogo do Infomed (nem sozinhas nem em associação). Estas continuam listadas abaixo e voltam a contar se forem comercializadas. As DCI em vigor só noutras formas ou em associações levam ficha.
 
@@ -49,7 +49,7 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 124 | 15 | 105 | 96,3 % | 63 | 3 | 37 | 2 | 0 | 3 | 1 | 1 |
 | 2 | 199 | 13 | 185 | 99,5 % | 75 | 0 | 107 | 3 | 0 | 1 | 0 | 0 |
-| 3 | 141 | 9 | 132 | 100,0 % | 58 | 0 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 3 | 141 | 10 | 131 | 100,0 % | 58 | 0 | 73 | 0 | 0 | 0 | 0 | 0 |
 | 4 | 62 | 6 | 56 | 100,0 % | 23 | 0 | 30 | 2 | 1 | 0 | 0 | 0 |
 | 5 | 51 | 7 | 43 | 97,7 % | 22 | 0 | 20 | 0 | 1 | 1 | 0 | 0 |
 | 6 | 127 | 26 | 98 | 97,0 % | 25 | 0 | 72 | 0 | 1 | 3 | 0 | 0 |
@@ -66,20 +66,20 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 | 18 | 21 | 1 | 20 | 100,0 % | 8 | 0 | 10 | 2 | 0 | 0 | 0 | 0 |
 | 19 | 1 | 0 | 1 | 100,0 % | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 20 | 1 | 0 | 1 | 100,0 % | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | 1308 | 150 | 1134 | 97,9 % | | | | | | 23 | 1 | 1 |
+| **Total** | 1308 | 151 | 1133 | 97,9 % | | | | | | 23 | 1 | 1 |
 
 ## Campos não confirmados nas fichas que cobrem DCI do PT
 
 | Campo | Fichas | Quem resolve |
 |---|---|---|
-| Marcas por confirmar | 175 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
-| Apresentações por confirmar | 164 | sincronização semanal com o Infomed |
+| Marcas por confirmar | 174 | sincronização semanal com o Infomed (`scripts/infomed/`, acesso autorizado pelo Infarmed); sem medicamento comercializado fica por confirmar |
+| Apresentações por confirmar | 163 | sincronização semanal com o Infomed |
 | Marcas/apresentações do Infomed por rever | 518 | RG (relatório `docs/infomed/sincronizacao.md`) |
 | Texto clínico em falta | 31 | tradutor Gemini (diário) a partir da FT/RCM guardada; revisão do RG |
-| Tradução automática por rever | 695 | RG |
+| Tradução automática por rever | 694 | RG |
 | Interações automáticas por rever | 0 | RG |
 | Sem fonte registada | 2 | Claude/RG |
-| Sem validação clínica | 719 | RG |
+| Sem validação clínica | 718 | RG |
 
 ## DCI sem ficha, por motivo
 
@@ -93,7 +93,7 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 
 </details>
 
-## Excluídas da contagem (150)
+## Excluídas da contagem (151)
 
 <details><summary>Grupo 1 — 15 excluídas</summary>
 
@@ -133,8 +133,9 @@ Mede só a lista de 2014. Uma percentagem alta aqui não quer dizer que todos os
 
 </details>
 
-<details><summary>Grupo 3 — 9 excluídas</summary>
+<details><summary>Grupo 3 — 10 excluídas</summary>
 
+- 3.4.2 Aliscireno + hidroclorotiazida — A AIM do Rasilez HCT, único medicamento da associação, foi retirada na União Europeia (EMA) e não há nenhum comercializado no Infomed. Excluída por decisão do RG de 31-12-2026.
 - 3.4.3 Nilvadipina — sem medicamento comercializado em Portugal (Infomed)
 - 3.4.4.2.2 Tertatolol — sem medicamento comercializado em Portugal (Infomed)
 - 3.6 Cromocarbo dietilamina — sem medicamento comercializado em Portugal (Infomed)

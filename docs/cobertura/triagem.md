@@ -1,25 +1,24 @@
 # Triagem das DCI do PT sem FT na CIMA
 
-Gerado por `scripts/triagem_sem_cima.py` (177 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
+Gerado por `scripts/triagem_sem_cima.py` (171 DCI). Correspondências por nome, aproximadas: confirmar antes de criar fichas.
 
 | Categoria | N.º | O que fazer |
 |---|---|---|
-| `cima-filtrado` | 18 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
+| `cima-filtrado` | 17 | Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo) |
 | `cima-grafia` | 2 | Nome parecido na CIMA: provável grafia espanhola diferente (corrigir para_es e voltar a correr o bot) |
 | `ema` | 7 | Não está na CIMA mas há medicamento centralizado na EMA com INN parecido (RCM em PT na EMA) |
 | `sem-fonte` | 74 | Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa do RCM português |
-| `componentes` | 12 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
-| `componentes-parcial` | 47 | Associação: só alguns componentes têm ficha |
+| `componentes` | 11 | Associação: todos os componentes já têm ficha (ficha montada a partir deles) |
+| `componentes-parcial` | 43 | Associação: só alguns componentes têm ficha |
 | `sem-componentes` | 17 | Associação: nenhum componente tem ficha |
 
-## cima-filtrado (18)
+## cima-filtrado (17)
 
 Princípio ativo existe na CIMA, mas o bot rejeitou (via, sal ou n.º de componentes não batem com o grupo).
 
 | Grupo | Código | DCI | Pista |
 |---|---|---|---|
 | 1 | 1.1.11 | Ácido fusídico | FUSIDICO ACIDO |
-| 1 | 1.1.11 | Bacitracina | BACITRACINA |
 | 1 | 1.1.7 | Netilmicina | NETILMICINA |
 | 2 | 2.9.3 | Hipericão | HIPERICON |
 | 3 | 3.7 | Ácido nicotínico | NICOTINICO ACIDO |
@@ -141,7 +140,7 @@ Nem CIMA nem EMA: só nacional, retirado do mercado ou nome antigo — precisa d
 | 18 | 18.1 | Vacina adsorvida pneumocócica |  |
 | 18 | 18.1 | Vacina viva contra o sarampo |  |
 
-## componentes (12)
+## componentes (11)
 
 Associação: todos os componentes já têm ficha (ficha montada a partir deles).
 
@@ -156,11 +155,10 @@ Associação: todos os componentes já têm ficha (ficha montada a partir deles)
 | 11 | 11.3.1.3 | Alfatocoferol + piridoxina + retinol | 3/3 |
 | 11 | 11.3.2.4 | Bicarbonato de sódio + cloreto | 2/2 |
 | 13 | 13.4.2.1 | Eritromicina + isotretinoína | 2/2 |
-| 13 | 13.7 | Retinol + colecalciferol | 2/2 |
 | 14 | 14.2 | Dexametasona + neomicina | 2/2 |
 | 15 | 15.1.1 | Fluorometolona + neomicina | 2/2 |
 
-## componentes-parcial (47)
+## componentes-parcial (43)
 
 Associação: só alguns componentes têm ficha.
 
@@ -173,7 +171,6 @@ Associação: só alguns componentes têm ficha.
 | 2 | 2.13.1 | Deanol + ácido ascórbico + para-aminobenzoato de magnésio | 1/3 |
 | 2 | 2.9.3 | Amitriptilina + perfenazina | 1/2 |
 | 3 | 3.6 | Troxerrutina + “heparinóide” | 1/2 |
-| 3 | 3.7 | Multivitaminas + ácido | 1/2 |
 | 4 | 4.1.2 | Cianocobalamina + sais minerais | 1/2 |
 | 5 | 5.2.1 | Codeína + feniltoloxamina | 1/2 |
 | 6 | 6.1.1 | Cloreto de dequalínio + benzocaína + tripsina | 2/3 |
@@ -197,9 +194,7 @@ Associação: só alguns componentes têm ficha.
 | 11 | 11.3.2.1.1 | Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol | 2/3 |
 | 11 | 11.3.2.1.1 | Hidrogenofosfato de cálcio + colecalciferol | 1/2 |
 | 11 | 11.3.3 | Multivitaminas + sais minerais | 1/2 |
-| 13 | 13.1.2 | Bacitracina + neomicina | 1/2 |
 | 13 | 13.1.2 | Clioquinol + ácido salicílico | 1/2 |
-| 13 | 13.2.1 | Ácido salicílico + salicilato | 1/2 |
 | 13 | 13.2.1 | Ictiol + óleo de soja | 1/2 |
 | 13 | 13.2.1 | Óxido de zinco + ácido bórico | 1/2 |
 | 13 | 13.2.3 | Ácido bórico + ácido salicílico + óxido de zinco e outras | 1/3 |
@@ -211,7 +206,6 @@ Associação: só alguns componentes têm ficha.
 | 13 | 13.7 | Óxido de zinco + óleo | 1/2 |
 | 13 | 13.8.2 | Difenidramina + calamina + cânfora | 1/3 |
 | 13 | 13.8.6 | Cistina + retinol | 1/2 |
-| 15 | 15.1.1 | Neomicina + polimixina b | 1/2 |
 | 15 | 15.1.1 | Prednisolona + neomicina + polimixina b | 2/3 |
 
 ## sem-componentes (17)
