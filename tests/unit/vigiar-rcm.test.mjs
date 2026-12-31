@@ -91,6 +91,36 @@ print(json.dumps([sorted(frequencias(x)) for x in D]))`, ["uma vez por dia", "un
   });
 });
 
+describe("aplicação automática (D61)", () => {
+  const perm = (campo, antes, depois) => py(`from propor import mais_permissiva
+print(json.dumps(mais_permissiva(D["c"], D["a"], D["d"])))`, { c: campo, a: antes, d: depois });
+  it.each([
+    ["pos", "Dor: 10 mg PO 3×/dia. Máx.: 30 mg/dia.", "Dor: 10 mg PO 3×/dia. Máx.: 20 mg/dia."],
+    ["ci", "Alergia.", "Alergia. Gravidez."],
+    ["prec", "Vigiar a função renal.", "Vigiar a função renal. Suspender se houver icterícia."],
+    ["ir", "ClCr < 30: 5 mg/dia.", "ClCr < 30: 5 mg/dia. ClCr < 15: contraindicado."],
+  ])("deixa entrar a que protege mais (%s)", (c, a, d) => expect(perm(c, a, d)).toBe(""));
+  it.each([
+    ["pos", "Máx.: 20 mg/dia.", "Máx.: 30 mg/dia."],
+    ["pos", "Dor: 10 mg cada 12 h.", "Dor: 10 mg cada 8 h."],
+    ["pos", "Dor: 10 mg 1×/semana.", "Dor: 10 mg 1×/dia."],
+    ["pos", "Máx.: 20 mg/dia.", "Máx.: 20 mg/dia. Casos graves: 40 mg/dia."],
+    ["ci", "Alergia. Gravidez.", "Alergia."],
+    ["ir", "ClCr < 30: contraindicado.", "ClCr < 15: contraindicado."],
+    ["ih", "Não estudado.", "Não estudado. Na forma ligeira não é necessário ajuste."],
+  ])("segura a que pode proteger menos (%s: %s → %s)", (c, a, d) => expect(perm(c, a, d)).not.toBe(""));
+  it("só entra com a segunda leitura a confirmar", () => {
+    const decidir = (r) => py(`from propor import decidir
+class M:
+    def pedir(self, p): return D, "falso"
+x = {"ci": {"antes": "Alergia.", "depois": "Alergia. Gravidez.", "citacao": "Gravidez."}}
+a, m, e = decidir({"ci": "Alergia."}, "X", [{"seccao": "4.3", "saiu": [], "entrou": ["Gravidez."]}], {}, x, M())
+print(json.dumps([list(a), list(m)]))`, r);
+    expect(decidir({ fiel: true })).toEqual([["ci"], []]);
+    for (const r of [{ fiel: false, motivo: "x" }, { fiel: "true" }, {}, []]) expect(decidir(r)).toEqual([[], ["ci"]]);
+  });
+});
+
 describe("issue e aplicação", () => {
   const f = { id: "xpto", dci: "Xpto", grupo: 1, pos: "Dor: 10 mg. Máx.: 30 mg/dia.", fonte: "RCM Xpto.", validada: "2026-12-12", revisor: "RG" };
   const prop = (antes = f.pos) => ({ xpto: { documento: "infomed/1", url: "u", versao: "01-01-2027", consultado: "2027-01-03", nome: "Xpto", campos: { pos: { antes, depois: "Dor: 10 mg. Máx.: 20 mg/dia.", citacao: "c" } }, secoes: { 4.2: "Máximo 20 mg." } } });
@@ -102,11 +132,19 @@ describe("issue e aplicação", () => {
   };
   it("muda só o campo aceite, regista a fonte e não toca na validação", () => {
     const r = raiz();
-    expect(aplicar(r, ["xpto"], prop(), "2027-01-04", "RG")).toEqual({ aplicadas: ["xpto"], recusadas: [] });
+    expect(aplicar(r, ["xpto"], prop(), "2027-01-04", "RG")).toEqual({ aplicadas: ["xpto"], recusadas: [], porConfirmar: [] });
     const [n, outra] = JSON.parse(readFileSync(join(r, "edicao", "g01.json"), "utf8"));
     expect(n).toEqual({ ...f, pos: "Dor: 10 mg. Máx.: 20 mg/dia.", fonte: "RCM Xpto. Atualizada (pos) segundo a versão do documento de 01-01-2027 consultada em 03-01-2027; alteração aceite pelo RG em 04-01-2027." });
     expect(outra.pos).toBe("1 mg");
     expect(existsSync(join(r, "docs/revisoes/vigilancia/secoes-atualizadas.json.gz"))).toBe(true);
+  });
+  it("aplicada sozinha, a ficha deixa de estar validada e a fonte diz porquê", () => {
+    const r = raiz(), p = join(r, "edicao", "g01.json");
+    const val = { ...f, fonte: "RCM Xpto. Validada pelo RG em 12-12-2026." };
+    writeFileSync(p, JSON.stringify([val], null, 1));
+    expect(aplicar(r, ["xpto"], prop(), "2027-01-04", "").porConfirmar).toEqual(["xpto"]);
+    const { validada: _v, revisor: _r, ...resto } = val;
+    expect(JSON.parse(readFileSync(p, "utf8"))[0]).toEqual({ ...resto, pos: "Dor: 10 mg. Máx.: 20 mg/dia.", fonte: "RCM Xpto. Versão anterior validada pelo RG em 12-12-2026. Atualizada (pos) segundo a versão do documento de 01-01-2027 consultada em 03-01-2027; alteração automática, não revista por humano, em 04-01-2027." });
   });
   it("recusa se a ficha mudou entretanto, ou se a proposta mexer na validação", () => {
     expect(aplicar(raiz(), ["xpto"], prop("outro texto"), "2027-01-04", "RG").recusadas[0].motivo).toMatch(/mudou depois da proposta/);

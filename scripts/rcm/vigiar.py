@@ -5,10 +5,12 @@ O arquivo é uma pasta (no CI, o ramo `dados/rcm`), fora da main para não a faz
   documentos/<origem>/<código>.json   texto das secções 4.x da última versão lida
   estado.json                         quando foi verificado cada documento e leituras falhadas
   relatorios/<data>.md                todas as diferenças dessa execução
-  propostas/<data>.json               textos propostos, lidos por aplicar.mjs
+  propostas/<data>.json               textos que esperam pela escolha do RG, lidos por aplicar.mjs
+  propostas/<data>-auto.json          textos que entram sozinhos, por PR (D61)
+  pendentes.json                      alterações que ficaram sem proposta por falta de quota
 
 Só descarrega o que pode ter mudado: a CIMA e a EMA publicam a data das alterações; o Infomed e a BDPM não,
-e são relidos em cada execução. Não altera fichas.
+e são relidos em cada execução. Não altera fichas: quem o faz é aplicar.mjs.
 
   python3 scripts/rcm/vigiar.py --arquivo /tmp/rcm [--ema-xlsx ema.xlsx] [--corpo issue.md] [--resumo resumo.json]
   python3 scripts/rcm/vigiar.py --arquivo /tmp/rcm --mostrar metformina [--seccao 4.2]
@@ -111,13 +113,18 @@ def texto_item(it: dict) -> str:
                                   f"entraram {', '.join(d['numeros_entrou'][:12])}" if d["numeros_entrou"] else "") if x)
         L += [f"**{d['seccao']} {NOMES[d['seccao']]}**" + (f" ({n})" if n else ""), "", bloco(d), ""]
     p = it.get("proposta") or {}
+    if it.get("auto"):
+        L += ["**Entra sozinha na ficha**" + (", que deixa de estar validada até a confirmares:" if it["validada"] else ":"), ""]
+        for c, x in it["auto"].items():
+            L += [f"`{c}`", "", bloco({"saiu": x["antes"].split("\n"), "entrou": x["depois"].split("\n")}, 6000), f"Frase do documento: «{x['citacao']}»", ""]
     if p.get("campos"):
         L += [f"- [ ] `{it['id']}` aceitar esta proposta ({p['modelo']}):", ""]
         for c, x in p["campos"].items():
-            L += [f"`{c}`", "", bloco({"saiu": x["antes"].split("\n"), "entrou": x["depois"].split("\n")}, 6000), f"Frase do documento: «{x['citacao']}»", ""]
-        if p["recusados"]:  # sem isto, parecia que estes campos não precisavam de mudar
-            L += ["**A mudar à mão** (proposta recusada na conferência): " + "; ".join(f"`{c}`: {', '.join(m)}" for c, m in p["recusados"].items())[:600], ""]
-    elif it["motivo"]:
+            L += [f"`{c}`", "", bloco({"saiu": x["antes"].split("\n"), "entrou": x["depois"].split("\n")}, 6000), f"Frase do documento: «{x['citacao']}»", "",
+                  f"Não entrou sozinha: {it.get('espera', {}).get(c, '')}.", ""]
+    if p.get("recusados"):  # sem isto, parecia que estes campos não precisavam de mudar
+        L += ["**A mudar à mão** (proposta recusada na conferência): " + "; ".join(f"`{c}`: {', '.join(m)}" for c, m in p["recusados"].items())[:600], ""]
+    if it["motivo"]:
         L += [f"_Sem proposta automática: {it['motivo']}._", ""]
     return "\n".join(L)
 
@@ -125,10 +132,15 @@ def texto_item(it: dict) -> str:
 def relatorio(itens: list[dict], avisos: list[str], data: str, limite: int | None) -> str:
     grupos = ((1, "Doses e contraindicações"), (2, "Indicações, advertências, interações e gravidez"), (3, "Outras secções"), (4, "Só a disposição do texto"))
     com = sum(bool((i.get("proposta") or {}).get("campos")) for i in itens)
-    L = [MARCA.format(data), f"O RCM de **{len(itens)} fichas** mudou. Nenhuma ficha foi alterada.", ""]
+    auto = [i for i in itens if i.get("auto")]
+    L = [MARCA.format(data), f"O RCM de **{len(itens)} fichas** mudou.", ""]
+    if auto:
+        n = sum(i["validada"] for i in auto)
+        L += [f"**{len(auto)} atualizam-se sozinhas**, por um PR: a mudança está na frase do documento, passou duas verificações e não torna a ficha mais permissiva."
+              + (f" {n} estavam validadas e passam a não validadas até as confirmares." if n else ""), ""]
     if com:
-        L += [f"Há {com} propostas de texto. Marca as que aceitas e comenta **`/aplicar`**: o bot abre um PR só com essas. "
-              "As propostas são escritas por um modelo gratuito e conferidas por regras fixas; lê sempre a frase do documento.", ""]
+        L += [f"**{com} esperam por ti**, porque retiram texto, sobem uma dose ou deixam dúvida. Marca as que aceitas e comenta **`/aplicar`**. "
+              "São escritas por um modelo gratuito: lê sempre a frase do documento.", ""]
     if avisos:
         L += ["## Avisos", "", *[f"- {a}" for a in avisos], ""]
     tam, fora = sum(map(len, L)) + 400, []
@@ -149,6 +161,12 @@ def relatorio(itens: list[dict], avisos: list[str], data: str, limite: int | Non
         lista = ", ".join(fora)
         L += [f"**Não couberam aqui {len(fora)} fichas**; estão no [relatório completo](../blob/dados/rcm/relatorios/{data}.md): {lista[:250]}{'…' if len(lista) > 250 else ''}"]
     return "\n".join(L) + "\n"
+
+
+def novo_item(i: str, f: dict, doc: str, d: dict, difs: list[dict], antes: dict) -> dict:
+    return {"id": i, "dci": f.get("dci") or i, "nome": f.get("dci") or i, "validada": bool(f.get("validada")), "doc": doc, "url": endereco(*doc.split("/", 1)),
+            "versao": d["versao"], "difs": difs, "prioridade": prioridade(difs), "desatualizadas": doses_desatualizadas(f, antes, d["secoes"]),
+            "motivo": "", "_antes": antes, "_agora": d["secoes"]}
 
 
 def mostrar(arq: Path, ident: str, seccao: str) -> int:
@@ -172,7 +190,7 @@ def main() -> int:
     ap.add_argument("--ids", default="", help="só estas fichas")
     ap.add_argument("--max", type=int, default=0, help="n.º máximo de documentos por serviço (0 = todos)")
     ap.add_argument("--tempo-max", type=float, default=0, help="segundos; os que faltarem ficam para a execução seguinte")
-    ap.add_argument("--max-propostas", type=int, default=20, help="pedidos ao modelo: a quota é partilhada com o tradutor")
+    ap.add_argument("--max-propostas", type=int, default=40, help="pedidos ao modelo: a quota é partilhada com o tradutor")
     ap.add_argument("--corpo", type=Path)
     ap.add_argument("--resumo", type=Path)
     ap.add_argument("--mostrar", default="")
@@ -240,9 +258,7 @@ def main() -> int:
                         gravar(p, {**d, "url": endereco(origem, cod), "desde": data})
                     for i in docs[k] if difs else []:
                         f = fichas[i]
-                        itens.append({"id": i, "dci": f.get("dci") or i, "nome": f.get("dci") or i, "validada": bool(f.get("validada")), "doc": k, "url": endereco(origem, cod),
-                                      "versao": d["versao"], "difs": difs, "prioridade": prioridade(difs),
-                                      "desatualizadas": doses_desatualizadas(f, antes["secoes"], d["secoes"]), "motivo": "", "_antes": antes["secoes"], "_agora": d["secoes"]})
+                        itens.append(novo_item(i, f, k, d, difs, antes["secoes"]))
             seguidas = seguidas + 1 if erro else 0
             if seguidas >= 15:
                 print(f"{origem}: 15 falhas seguidas, serviço indisponível; continua na próxima execução", flush=True)
@@ -259,9 +275,17 @@ def main() -> int:
             r.result()
     itens.sort(key=lambda i: (i["prioridade"], not i["validada"], i["id"]))
 
+    pend = {i: x for i, x in ler_json(a.arquivo / "pendentes.json", {}).items() if i in fichas and x["doc"] in docs}
+    for i, x in pend.items():  # sem proposta da última vez: compara-se com o texto que a ficha conhece
+        d = ler_json(a.arquivo / "documentos" / f"{x['doc']}.json", None)
+        itens = [it for it in itens if it["id"] != i]
+        if d and (difs := diferencas(x["antes"], d["secoes"])):
+            itens.append(novo_item(i, fichas[i], x["doc"], d, difs, x["antes"]))
+    itens.sort(key=lambda i: (i["prioridade"], not i["validada"], i["id"]))
+    sem_quota: dict = {}
     if any(i["prioridade"] <= 2 for i in itens):
         from modelos_ia import Esgotado, Modelos, cadeia
-        from propor import propor
+        from propor import decidir, propor
         from traduzir_rascunhos_gemini import e_rascunho
         from verificar_posologia import ler_secoes
         nomes = {i: v.get("nome") for i, v in ler_secoes().items()}  # o nome da fonte dá a dosagem por unidade
@@ -275,20 +299,29 @@ def main() -> int:
                 continue
             if f.get("_v1"):
                 it["motivo"] = "a ficha está no index.html e altera-se à mão"
-            elif e_rascunho(f):
+                continue
+            if e_rascunho(f):
                 it["motivo"] = "a ficha ainda não tem texto"
-            elif not modelos or pedidos >= a.max_propostas:
-                it["motivo"] = "sem quota gratuita nesta execução"
-            else:
+                continue
+            falhou = "sem quota gratuita nesta execução"
+            if modelos and pedidos < a.max_propostas:
                 pedidos += 1
                 try:
-                    p = it["proposta"] = propor(f, it["nome"], it["doc"].split("/")[0], it["difs"], it["_antes"], it["_agora"], modelos)
-                    if not p["campos"]:
-                        it["motivo"] = ("recusada na conferência (" + "; ".join(f"{c}: {', '.join(m)}" for c, m in p["recusados"].items())[:400] + ")") if p["recusados"] else "o modelo não encontrou nada a mudar na ficha"
+                    p = propor(f, it["nome"], it["doc"].split("/")[0], it["difs"], it["_antes"], it["_agora"], modelos)
+                    auto, manual, espera = decidir(f, it["nome"], it["difs"], it["_agora"], p["campos"], modelos)
+                    it.update(proposta={**p, "campos": manual}, auto=auto, espera=espera)
+                    if not p["campos"] and not p["recusados"]:
+                        it["motivo"] = "o modelo não encontrou nada a mudar na ficha"
+                    continue
                 except Esgotado:
-                    it["motivo"], modelos = "sem quota gratuita nesta execução", None
+                    modelos = None
                 except Exception as x:  # noqa: BLE001
-                    it["motivo"] = f"resposta ilegível do modelo ({type(x).__name__})"
+                    falhou = f"resposta ilegível do modelo ({type(x).__name__})"
+            it["motivo"] = falhou + "; volta a tentar na próxima"
+            sem_quota[it["id"]] = {"doc": it["doc"], "antes": it["_antes"]}
+    # Com --ids, as pendentes das outras fichas ficam como estavam.
+    outras = {i: x for i, x in ler_json(a.arquivo / "pendentes.json", {}).items() if a.ids and i not in fichas}
+    gravar(a.arquivo / "pendentes.json", {**outras, **sem_quota})
 
     for k in docs:
         e = estado.get(k, {})
@@ -307,8 +340,10 @@ def main() -> int:
             (a.arquivo / "documentos" / f"{k}.json").unlink(missing_ok=True)
     gravar(a.arquivo / "estado.json", tudo)
 
-    props = {i["id"]: {"documento": i["doc"], "url": i["url"], "versao": i["versao"], "consultado": data, "nome": i["nome"], "modelo": i["proposta"]["modelo"], "campos": i["proposta"]["campos"], "secoes": i["_agora"]}
-             for i in itens if (i.get("proposta") or {}).get("campos")}
+    def lote(campos) -> dict:
+        return {i["id"]: {"documento": i["doc"], "url": i["url"], "versao": i["versao"], "consultado": data, "nome": i["nome"], "campos": campos(i), "secoes": i["_agora"]}
+                for i in itens if campos(i)}
+    props, autos = lote(lambda i: (i.get("proposta") or {}).get("campos")), lote(lambda i: i.get("auto"))
     if itens or avisos:
         rel = a.arquivo / "relatorios" / f"{data}.md"
         # Duas execuções no mesmo dia não apagam o relatório nem as propostas da primeira.
@@ -319,9 +354,10 @@ def main() -> int:
         rel.parent.mkdir(parents=True, exist_ok=True)
         rel.write_text(relatorio(itens, avisos, rel.stem, None), encoding="utf-8")
         gravar(a.arquivo / "propostas" / f"{rel.stem}.json", props)
+        gravar(a.arquivo / "propostas" / f"{rel.stem}-auto.json", autos)
         if a.corpo:
             a.corpo.write_text(relatorio(itens, avisos, rel.stem, MAX_CORPO), encoding="utf-8")
-    res = {"lidos": len(lidos), "novos": len(novos), "alteradas": len(itens), "doses_ou_ci": sum(i["prioridade"] == 1 for i in itens), "propostas": len(props),
+    res = {"lidos": len(lidos), "novos": len(novos), "alteradas": len(itens), "doses_ou_ci": sum(i["prioridade"] == 1 for i in itens), "propostas": len(props), "automaticas": sorted(autos), "lote": rel.stem if itens or avisos else "",
            "avisos": len(avisos), "por_ler": len(fila) - len(lidos), "documentos": len(docs), "guardados": sum(bool(e.get("verificado")) for e in estado.values())}
     if a.resumo:
         a.resumo.write_text(json.dumps(res), encoding="utf-8")
