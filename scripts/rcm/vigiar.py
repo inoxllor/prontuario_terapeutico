@@ -30,7 +30,7 @@ import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from documentos import CIMA, INTERVALO, RAIZ, chave, descarregar, documentos, endereco, ler_fichas, obter  # noqa: E402
+from documentos import CIMA, ESSENCIAIS, INTERVALO, RAIZ, chave, descarregar, documentos, endereco, ler_fichas, obter  # noqa: E402
 from comparar import NOMES, diferencas, doses_desatualizadas, prioridade  # noqa: E402
 
 RELER_DIAS = 90   # rede de segurança para uma alteração que a CIMA ou a EMA não tenham anunciado
@@ -83,7 +83,7 @@ def a_ler(docs, estado: dict, hoje: dt.date, cima: set[str] | None, ema: dict) -
     for k in docs:
         origem, cod = k.split("/", 1)
         e = estado.get(k, {})
-        if not e.get("verificado") or e.get("falhas"):
+        if not e.get("verificado") or e.get("falhas") or e.get("por_ler"):
             out.append(k)
             continue
         velho = (hoje - dt.date.fromisoformat(e["verificado"])).days >= RELER_DIAS
@@ -220,6 +220,10 @@ def main() -> int:
     for k in docs:
         if k.startswith("cima/") and cima and k[5:] in cima and k in estado:
             estado[k]["por_ler"] = True
+    for k in docs:  # guardado sem uma das secções essenciais: tenta-se outra vez, mesmo que o documento não tenha mudado
+        d = ler_json(a.arquivo / "documentos" / f"{k}.json", None)
+        if d and k in estado and not all(d["secoes"].get(n) for n in ESSENCIAIS):
+            estado[k]["por_ler"] = True
     fila = a_ler(docs, estado, hoje, None if cima is None else cima | {k[5:] for k, e in estado.items() if e.get("por_ler")}, ema)
     print(json.dumps({"fichas": len(fichas), "documentos": len(docs), "a_ler": len(fila), "fora_da_vigilancia": len(fora)}), flush=True)
 
@@ -245,6 +249,9 @@ def main() -> int:
                 else:
                     p = a.arquivo / "documentos" / f"{k}.json"
                     antes = ler_json(p, None)
+                    if antes and any(d["secoes"].get(n) and not antes["secoes"].get(n) for n in ESSENCIAIS):
+                        print(f"{k}: uma secção que não se conseguia ler passou a ler-se; o texto de hoje é a nova base", flush=True)
+                        antes = None
                     e.pop("falhas", None), e.pop("erro", None), e.pop("por_ler", None)
                     e["verificado"] = data
                     if cod in ema and origem == "ema":

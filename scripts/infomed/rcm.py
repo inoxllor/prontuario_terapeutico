@@ -201,7 +201,8 @@ def registar_fonte(feitos: dict) -> None:
             novo = dict(f)
             novo["fonte"] = (f"RCM português de {d['nome']} (Infomed, MED ID {d['medid']}), consultado em {d['consultado']}. "
                              + (f.get("fonte") or "") + " Texto clínico por redigir a partir do RCM português. Não validado.")
-            if not f.get("rcm"):
+            # O texto é escrito a partir deste RCM: a ligação e a vigilância semanal (D60) têm de ser as dele.
+            if "ema.europa.eu" not in (f.get("rcm") or ""):
                 novo["rcm"] = url_rcm(d["medid"])
             txt = txt.replace(antigo, json.dumps(novo, ensure_ascii=False, indent=k), 1)
             mudou = True
