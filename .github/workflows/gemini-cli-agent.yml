@@ -71,14 +71,14 @@ jobs:
           fi
 
       - name: Run Gemini CLI
-        uses: google-github-actions/run-gemini-cli@v0
+        uses: google-github-actions/run-gemini-cli@f77273f4c914e4bf38440cf36a0369cb64a37489 # v0.1.22
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           prompt: |
             És um engenheiro de software sénior a trabalhar neste repositório.
-            Contexto (#${{ github.event.issue.number }}): ${{ github.event.issue.title }}
+            Contexto (#${{ github.event.issue.number }}): ${{ contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association) && github.event.issue.title || '(título omitido: autor externo)' }}
             Instrução do utilizador: ${{ github.event.comment.body }}
 
             Regras de execução obrigatórias:
@@ -118,6 +118,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRANCH_NAME: ${{ steps.branch.outputs.name }}
           IS_PR: ${{ steps.branch.outputs.is_pr }}
+          # Texto escrito por terceiros: só por variável de ambiente, nunca colado no script.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           rm -f validation.log
           if [[ -n $(git status --porcelain) ]]; then
@@ -127,7 +129,7 @@ jobs:
 
             if [ "$IS_PR" = "false" ]; then
               gh pr create \
-                --title "Gemini: ${{ github.event.issue.title }}" \
+                --title "Gemini: $ISSUE_TITLE" \
                 --body "Alterações geradas automaticamente em resposta à issue #${{ github.event.issue.number }}. Testes e build validados com sucesso." \
                 --base ${{ github.event.repository.default_branch }} \
                 --head "$BRANCH_NAME"
