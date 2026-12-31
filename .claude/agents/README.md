@@ -14,12 +14,12 @@ Sequência por tarefa: Desenvolvimento implementa com testes → Qualidade revê
 |---|---|---|
 | `ficha-reviewer` | Rever fichas: fontes, dados em falta, campos, códigos PT, ajuste renal, interações e tags, ids, doses implausíveis; relatórios em `docs/revisoes/` | próprio |
 | `conferente-fonte` | Conferir fichas, campo a campo, com a fonte guardada em `docs/revisoes/`, com citação em cada divergência; só lê | próprio |
-| `accessibility-tester` | Contraste dos temas, navegação por teclado, leitores de ecrã, alvos de toque no telemóvel | VoltAgent |
-| `ui-ux-tester` | Testar os fluxos da página (pesquisa, fichas, calculadora renal, interações, formulário) com Playwright | VoltAgent |
-| `code-reviewer` | Rever alterações antes de juntar ao main: qualidade, segurança, desempenho (só leitura) | VoltAgent |
-| `javascript-pro` | Escrever ou refazer o código (JavaScript na v1, TypeScript/React na v2) | VoltAgent |
+| `accessibility-tester` | Contraste dos temas, navegação por teclado, leitores de ecrã, alvos de toque no telemóvel | VoltAgent, reescrito |
+| `ui-ux-tester` | Testar os fluxos da página (pesquisa, fichas, calculadora renal, interações, formulário) com Playwright | VoltAgent, reescrito |
+| `code-reviewer` | Rever alterações antes de juntar ao main: qualidade, segurança, desempenho (só leitura) | VoltAgent, reescrito |
+| `javascript-pro` | Escrever ou refazer o código (JavaScript na v1, TypeScript/React na v2) | VoltAgent, reescrito |
 
-Os agentes marcados VoltAgent vêm de [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) (licença MIT, © 2025 VoltAgent), com um bloco de contexto do Prontuário acrescentado e ferramentas ajustadas.
+Os agentes marcados VoltAgent partiram de [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) (licença MIT, © 2025 VoltAgent) e foram reescritos para o Prontuário em 31-12-2026. As regras comuns estão no `CLAUDE.md`, que os agentes também recebem: não as repetir nos ficheiros.
 
 ## Limites de consumo
 
