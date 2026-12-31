@@ -34,7 +34,11 @@ print(json.dumps(juntar_cima([{"seccion": "4", "contenido": "Indicaciones terap�
   });
 
   it("num PDF da EMA em que a 4.3 se perde, usa a outra leitura", () => {
-    expect(py(`import documentos, infomed.rcm, rcm_pt
+    // Módulos fingidos: os verdadeiros precisam do pacote «requests», que nem todos os workflows instalam.
+    expect(py(`import types, documentos
+rcm_pt = sys.modules["rcm_pt"] = types.ModuleType("rcm_pt")
+infomed = sys.modules["infomed"] = types.ModuleType("infomed")
+infomed.rcm = sys.modules["infomed.rcm"] = types.ModuleType("infomed.rcm")
 rcm_pt.secoes_do_rcm = lambda p: {"4.1": "i", "4.2": "p", "4.4": "Contraindicações misturadas"}
 infomed.rcm.secoes = lambda p: {"4.1": "i", "4.2": "p", "4.3": "ci"}
 print(json.dumps(documentos._ema(None)))`)["4.3"]).toBe("ci");

@@ -161,7 +161,10 @@ if (fInv) {
   const slug = (t) => norm(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const usados = new Set(porId.keys());
   const linhas = [];
+  // Uma DCI excluída pelo RG não volta a ganhar ficha pelos bots.
+  const excluidas = new Set(JSON.parse(readFileSync(join(raiz, "docs/cobertura/excluidas.json"), "utf8")).dci.map((x) => `${x.codigo}|${norm(x.dci)}`));
   for (const p of PTL) {
+    if (excluidas.has(`${p.c}|${norm(p.n)}`)) continue;
     if (gSel && p.g !== String(gSel)) continue;
     if (coberta(p)) continue;
     let id = slug(p.n);

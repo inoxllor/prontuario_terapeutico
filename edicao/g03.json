@@ -4406,50 +4406,6 @@
   "fonte": "RCM Rasilez (EMA, AIM centralizada, versão portuguesa), consultado em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM da EMA; não revisto por humano."
 },
 {
-  "id": "aliscireno-hidroclorotiazida",
-  "dci": "Aliscireno + hidroclorotiazida",
-  "grupo": 3,
-  "cod": "3.4.2",
-  "marcas": "A confirmar no Infomed.",
-  "apres": "A confirmar apresentações em Portugal.",
-  "ind": "Tratamento da hipertensão essencial em adultos. Em doentes cuja pressão arterial não esteja adequadamente controlada com aliscireno ou hidroclorotiazida em monoterapia. Terapêutica de substituição em doentes adequadamente controlados com aliscireno e hidroclorotiazida, administrados em simultâneo, com o mesmo nível de dose da associação.",
-  "ea": "Muito frequentes: Hipocaliemia, Aumento do colesterol e dos triglicéridos. Frequentes: Hiperuricemia, Hipomagnesemia, Tonturas, Hipotensão ortostática, Diarreia, Perda de apetite, Náuseas e vómitos, Urticária e outras formas de erupção cutânea, Artralgia, Impotência, Hipercaliemia, Hiponatremia. Graves (raros, muito raros ou desconhecidos): Cancro da pele não-melanoma, Trombocitopenia, Agranulocitose, Depressão da medula óssea, Anemia hemolítica, Leucopenia, Anemia aplástica, Reação anafilática, Reações de hipersensibilidade, Glaucoma agudo do ângulo fechado, Efusão coroidal, Arritmias cardíacas, Dificuldade respiratória (incluindo pneumonite e edema pulmonar), Pancreatite, Colestase intrahepática, Icterícia, Afeção hepática, Hepatite, Insuficiência hepática, Síndrome de Stevens-Johnson, Necrólise epidérmica tóxica, Angioedema, Insuficiência renal aguda.",
-  "ci": "Hipersensibilidade às substâncias ativas ou a qualquer um dos excipientes ou a outras substâncias derivadas das sulfonamidas; História de angioedema com aliscireno; Angioedema hereditário ou idiopático; Segundo e terceiro trimestres de gravidez; Anúria; Compromisso renal grave (TFG < 30 ml/min/1,73 m2); Hiponatremia, hipercalcemia, hiperuricemia sintomática e hipocaliemia refratária; Afeção hepática grave; Uso concomitante de aliscireno com ciclosporina e itraconazol, e outros inibidores potentes da gp-P (p. ex. quinidina); Uso concomitante de aliscireno + hidroclorotiazida com um inibidor da enzima de conversão da angiotensina (IECA) ou um antagonista dos recetores da angiotensina II (ARA) em doentes com diabetes mellitus ou compromisso renal (TFG < 60 ml/min/1,73 m2); Crianças desde o nascimento até atingirem os 2 anos.",
-  "prec": "Risco de hipotensão, desequilíbrios eletrolíticos e de potássio (monitorização periódica recomendada), deterioração da função renal (especialmente em associação com AINEs, doentes idosos ou desidratados), reações de hipersensibilidade e angioedema, e risco de cancro da pele não-melanoma associado à hidroclorotiazida.",
-  "intx": "Inibidores potentes da gp-P (ex. ciclosporina, itraconazol, quinidina): aumento significativo da exposição ao aliscireno; Contraindicado. IECA ou ARA: maior frequência de acontecimentos adversos como hipotensão, acidente vascular cerebral, hipercaliemia e função renal diminuída; Contraindicado em doentes com diabetes mellitus ou compromisso renal (TFG < 60 ml/min/1,73 m2). Sumo de fruta e bebidas com extratos de plantas (incluindo chás de ervas): risco de insuficiência terapêutica por diminuição da absorção; Não tomar em conjunto. Medicamentos afetadores do potássio / diuréticos caliuréticos / AINEs / agentes que aumentam o potássio: risco de alterações da caliemia ou deterioração renal; Aconselha-se prudência e precaução.",
-  "int": [
-    [
-      "litio",
-      "↑ níveis de lítio",
-      3
-    ],
-    [
-      "aine",
-      "↓ efeito anti-hipertensor, risco de lesão renal",
-      2
-    ],
-    [
-      "digoxina",
-      "hipocaliemia ↑ toxicidade digitálica",
-      2
-    ],
-    [
-      "qt",
-      "hipocaliemia ↑ risco de torsade",
-      2
-    ]
-  ],
-  "pos": "Hipertensão, não controlada com aliscireno 150 mg ou hidroclorotiazida 12,5 mg isolados: 150 mg de aliscireno + 12,5 mg de hidroclorotiazida (1 comprimido), PO, 1×/dia.\nHipertensão, não controlada com aliscireno 150 mg ou hidroclorotiazida 25 mg isolados, ou com 150 mg/12,5 mg: 150 mg + 25 mg (1 comprimido), PO, 1×/dia.\nHipertensão, não controlada com aliscireno 300 mg ou hidroclorotiazida 12,5 mg isolados, ou com 150 mg/12,5 mg: 300 mg + 12,5 mg (1 comprimido), PO, 1×/dia.\nHipertensão, não controlada com aliscireno 300 mg ou hidroclorotiazida 25 mg isolados, ou com 300 mg/12,5 mg ou 150 mg/25 mg: 300 mg + 25 mg (1 comprimido), PO, 1×/dia.\nAjuste da dose: se não controlada após 2–4 semanas, aumentar. Máx.: 300 mg + 25 mg/dia.\nJá a tomar os dois em separado: associação com as mesmas doses (1 comprimido), PO, 1×/dia.",
-  "ir": "Insuficiência renal ligeira a moderada: Não é necessário ajuste posológico da dose inicial. Compromisso renal grave (TFG < 30 ml/min/1,73 m²) e anúria: Contraindicado.",
-  "ih": "Afeção hepática ligeira a moderada: Não é necessário ajuste da dose inicial; deve ser administrado com precaução em doentes com afeção hepática ligeira a moderada ou doença hepática progressiva. Afeção hepática grave: Contraindicado.",
-  "ped": "Contraindicado em crianças desde o nascimento até atingirem os 2 anos. Não recomendado em crianças dos 6 aos 17 anos.",
-  "gr": "Não deve ser utilizado durante o primeiro trimestre de gravidez ou em mulheres que planeiem engravidar e é contraindicado durante o segundo e terceiro trimestres.",
-  "al": "Não se recomenda o uso de aliscireno + hidroclorotiazida durante a amamentação.",
-  "tags": "diuretico, diuretico-tiazida, diuretico-hipocaliemiante, anti-hipertensor, rascunho-componentes, traducao-automatica",
-  "fonte": "RCM em português de Rasilez HCT (EMA), consultado em 26-12-2026. Rascunho montado automaticamente em 17-12-2026 a partir das fichas dos componentes: Aliscireno (ficha aliscireno, não validada), hidroclorotiazida (ficha hidroclorotiazida, validada). Sem RCM da associação consultado: indicação, posologia e ajustes por redigir; o texto junto dos componentes não substitui o RCM da associação. Confirmar no RCM português. Ligação ao RCM de Rasilez HCT (EMA, informação do medicamento em português; autorização centralizada) acrescentada em 20-12-2026 (decisão do RG); o texto da ficha ainda não foi conferido com este RCM. Sem medicamento comercializado no Infomed a 17-12-2026. Texto resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir do RCM da EMA; não revisto por humano.",
-  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/rasilez-hct-epar-product-information_pt.pdf"
-},
-{
   "id": "ubidecarenona",
   "dci": "Ubidecarenona",
   "grupo": 3,
