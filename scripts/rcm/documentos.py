@@ -5,6 +5,7 @@ Reutiliza os extratores que já criaram as fichas, para que a mesma versão dê 
 """
 from __future__ import annotations
 
+import http.client
 import json
 import re
 import sys
@@ -24,6 +25,7 @@ CIMA = "https://cima.aemps.es/cima"
 # Segundos entre pedidos ao mesmo serviço. A EMA responde 429 quando os pedidos são seguidos.
 INTERVALO = {"infomed": 3.0, "ema": 12.0, "cima": 0.5, "fr": 2.0}
 SECOES = [f"4.{i}" for i in range(1, 10)]
+ESSENCIAIS = ("4.1", "4.2", "4.3")
 RX = (
     ("infomed", re.compile(r"extranet\.infarmed\.pt/INFOMED-fo/download-ficheiro\.xhtml\?med_id=(\d+)&tipo_doc=rcm")),
     ("ema", re.compile(r"ema\.europa\.eu/pt/documents/product-information/([\w-]+)-epar-product-information_pt\.pdf")),
@@ -94,6 +96,9 @@ def obter(url: str, origem: str, cab: dict | None = None, tentativas: int = 4) -
             except ValueError:
                 pedido = 0
             time.sleep(min(max(pedido, 15 * (t + 1)), 120))
+        except (http.client.HTTPException, ConnectionError, TimeoutError):  # descarga cortada a meio
+            if t == tentativas - 1:
+                raise
         finally:
             _ultimo[origem] = time.monotonic()
     raise RuntimeError("sem resposta")
@@ -134,9 +139,22 @@ def juntar_cima(partes: list[dict], limpar) -> dict:
     s: dict[str, str] = {}
     for x in partes:
         n, txt = ".".join(str(x.get("seccion") or "").split(".")[:2]), limpar(x.get("contenido") or "")
+        if n == "4" and re.match(r"\W*Indicaciones terap", txt):  # FT sem o número da 4.1
+            n = "4.1"
         if n in SECOES and txt:
             s[n] = f"{s[n]}\n{txt}" if n in s else txt
     return s
+
+
+def _ema(pdf: Path) -> dict:
+    """Em alguns PDF a leitura simples separa o número da secção do título e a 4.2 ou a 4.3 vai parar à secção vizinha."""
+    from infomed.rcm import secoes as secoes_infomed
+    from rcm_pt import secoes_do_rcm
+    s = secoes_do_rcm(pdf)
+    if all(s.get(n) for n in ESSENCIAIS):
+        return s
+    outra = secoes_infomed(pdf)
+    return outra if all(outra.get(n) for n in ESSENCIAIS) else s
 
 
 def descarregar(origem: str, cod: str) -> dict:
@@ -148,8 +166,7 @@ def descarregar(origem: str, cod: str) -> dict:
         datas = [m.group(1) for t in s.values() for m in RODAPE.finditer(t)]
         versao = max(datas, key=lambda d: d[6:] + d[3:5] + d[:2], default="")
     elif origem == "ema":
-        from rcm_pt import secoes_do_rcm
-        s = _pdf(obter(url, origem), secoes_do_rcm)
+        s = _pdf(obter(url, origem), _ema)
     elif origem == "cima":
         from enriquecer_cima import limpar
         q = urllib.parse.urlencode({"nregistro": cod})

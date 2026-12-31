@@ -26,6 +26,27 @@ print(json.dumps([chave(x) for x in u]))`)).toEqual([["infomed", "4964"], ["ema"
 print(json.dumps(juntar_cima([{"seccion": "4", "contenido": "x"}, {"seccion": "4.2", "contenido": "a"}, {"seccion": "4.2.1", "contenido": "b"}, {"seccion": "4.6"}], lambda t: t)))`))
       .toEqual({ 4.2: "a\nb" });
   });
+
+  it("lê as indicações da CIMA que vêm sem o número da 4.1 (labetalol)", () => {
+    expect(py(`from documentos import juntar_cima
+print(json.dumps(juntar_cima([{"seccion": "4", "contenido": "Indicaciones terapéuticas: HTA"}, {"seccion": "4.2", "contenido": "a"}], lambda t: t)))`))
+      .toEqual({ 4.1: "Indicaciones terapéuticas: HTA", 4.2: "a" });
+  });
+
+  it("num PDF da EMA em que a 4.3 se perde, usa a outra leitura", () => {
+    expect(py(`import documentos, infomed.rcm, rcm_pt
+rcm_pt.secoes_do_rcm = lambda p: {"4.1": "i", "4.2": "p", "4.4": "Contraindicações misturadas"}
+infomed.rcm.secoes = lambda p: {"4.1": "i", "4.2": "p", "4.3": "ci"}
+print(json.dumps(documentos._ema(None)))`)["4.3"]).toBe("ci");
+  });
+
+  it("um documento guardado sem uma secção essencial volta a ser lido", () => {
+    expect(py(`import datetime as dt
+from vigiar import a_ler
+v = {"verificado": "2027-01-03", "ema_data": "x"}
+print(json.dumps(a_ler({"ema/a": [], "ema/b": []}, {"ema/a": v, "ema/b": {**v, "por_ler": True}}, dt.date(2027, 1, 4), None, {"a": ("x", ""), "b": ("x", "")})))`))
+      .toEqual(["ema/b"]);
+  });
   it("tira rodapés, números de página e o que vem depois da secção 4", () => {
     expect(py(`from documentos import arrumar
 print(json.dumps([arrumar("Dose de 10 mg\\n\\f APROVADO EM\\n 06-05-2022\\n INFARMED\\npor dia."), arrumar("Dose de\\n12\\n\\f10 mg."), arrumar("Diálise.\\n5. PROPRIEDADES FARMACOLÓGICAS\\nATC")]))`))
