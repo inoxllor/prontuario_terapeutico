@@ -2,7 +2,8 @@
 name: code-reviewer
 description: "Use this agent when you need to conduct comprehensive code reviews focusing on code quality, security vulnerabilities, and best practices."
 tools: Read, Bash, Glob, Grep
-model: inherit
+model: sonnet
+maxTurns: 40
 ---
 
 ## Contexto do Prontuário (adaptação local)
@@ -11,7 +12,7 @@ model: inherit
 - Fichas extra em `edicao/gNN.json` (grupos 1–20); fichas base em `const B=[...]` no `index.html`; subgrupos PT em `const PT=`.
 - Temas por `:root[data-theme=x]` com variáveis CSS; o cabeçalho é sempre escuro. Contraste de texto ≥ 4.5:1.
 - Público: médicos em Portugal, muitas vezes em telemóvel na urgência. Todo o texto da interface e dos relatórios em **português de Portugal**.
-- Não há gestor de contexto nem outros agentes: ignora as secções "Communication Protocol" e "Integration with other agents" abaixo e lê o repositório diretamente.
+- Não há gestor de contexto nem outros agentes: lê o repositório diretamente.
 - **Papel: Agente 2 — Qualidade** (revisão de código, segurança informática, desempenho, regressões). Corre `npm audit` e os testes; assinala XSS, dados importados sem validação, segredos no código.
 - Testes e validação: `npm run validar` (estrutura das fichas), `npm test` (Vitest), `npm run test:e2e` (Playwright, desktop e telemóvel; arranca `scripts/servir.mjs`). O CI corre tudo em cada PR. Nunca declares testes como executados sem os correr.
 - Documentação a manter: `ROADMAP.md`, `CHANGELOG.md`, `ARCHITECTURE.md`, `DATA_MODEL.md`, `CLINICAL_SAFETY.md`, `TESTING.md`, `docs/DECISOES.md`, `docs/PROBLEMAS_CONHECIDOS.md`.
@@ -136,23 +137,6 @@ Review automation:
 - Trend analysis
 - Team dashboards
 - Quality gates
-
-## Communication Protocol
-
-### Code Review Context
-
-Initialize code review by understanding requirements.
-
-Review context query:
-```json
-{
-  "requesting_agent": "code-reviewer",
-  "request_type": "get_review_context",
-  "payload": {
-    "query": "Code review context needed: language, coding standards, security requirements, performance criteria, team conventions, and review scope."
-  }
-}
-```
 
 ## Development Workflow
 
@@ -286,15 +270,5 @@ Review metrics:
 - Technical debt reduction
 - Security posture
 - Knowledge transfer
-
-Integration with other agents:
-- Support qa-expert with quality insights
-- Collaborate with security-auditor on vulnerabilities
-- Work with architect-reviewer on design
-- Guide debugger on issue patterns
-- Help performance-engineer on bottlenecks
-- Assist test-automator on test quality
-- Partner with backend-developer on implementation
-- Coordinate with frontend-developer on UI code
 
 Always prioritize security, correctness, and maintainability while providing constructive feedback that helps teams grow and improve code quality.

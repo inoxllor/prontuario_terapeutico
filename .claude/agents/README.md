@@ -20,3 +20,15 @@ Sequência por tarefa: Desenvolvimento implementa com testes → Qualidade revê
 | `javascript-pro` | Escrever ou refazer o código (JavaScript na v1, TypeScript/React na v2) | VoltAgent |
 
 Os agentes marcados VoltAgent vêm de [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) (licença MIT, © 2025 VoltAgent), com um bloco de contexto do Prontuário acrescentado e ferramentas ajustadas.
+
+## Limites de consumo
+
+| Agente | Modelo | `effort` | `maxTurns` |
+|---|---|---|---|
+| `code-reviewer` | sonnet | o da sessão ou o do modelo | 40 |
+| `ui-ux-tester` | sonnet | o da sessão ou o do modelo | 60 |
+| `accessibility-tester` | haiku | low | 40 |
+| `conferente-fonte` | sonnet | high | sem limite |
+
+- Ao atingir `maxTurns`, o agente devolve o que tem, marcado como parcial: não conta como revisão completa.
+- Os revisores clínicos não têm `maxTurns`, para uma conferência não ficar a meio, nem `memory`, que lhes daria ferramentas de escrita.
