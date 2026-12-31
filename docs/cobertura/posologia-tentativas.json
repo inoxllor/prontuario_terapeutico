@@ -105,6 +105,13 @@
   ],
   "n": 1
  },
+ "carmustina": {
+  "data": "30-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 99999"
+  ],
+  "n": 1
+ },
  "carteolol": {
   "data": "28-12-2026",
   "erros": [
@@ -519,6 +526,13 @@
   ],
   "n": 1
  },
+ "paclitaxel": {
+  "data": "31-12-2026",
+  "erros": [
+   "resposta sem todos os campos"
+  ],
+  "n": 1
+ },
  "paracetamol-cafeina": {
   "data": "28-12-2026",
   "erros": [
@@ -650,6 +664,14 @@
   "data": "28-12-2026",
   "erros": [
    "prec: texto por traduzir («pigmentación»)"
+  ],
+  "n": 1
+ },
+ "temozolomida": {
+  "data": "31-12-2026",
+  "erros": [
+   "ir: diz que a fonte não tem recomendações, mas a 4.2 refere: «ados disponíveis. Doentes com compromisso renal ou hepático A farmacocinética da TMZ foi comparável em doentes com função hepática normal e em doentes com compromisso hepático ligeiro a moderado. Não existem dados disponíveis acerca da ad",
+   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «ados disponíveis. Doentes com compromisso renal ou hepático A farmacocinética da TMZ foi comparável em doentes com função hepática normal e em doentes com compromisso hepático ligeiro a moderado. Não existem dados disponíveis acerca da ad"
   ],
   "n": 1
  },
