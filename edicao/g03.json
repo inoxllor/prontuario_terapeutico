@@ -6372,5 +6372,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/rapiscan-epar-product-information_pt.pdf",
   "fonte": "RCM português de Rapiscan (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "lauromacrogol-400",
+  "dci": "Lauromacrogol 400",
+  "grupo": 3,
+  "cod": "3.6",
+  "marcas": "Etoxisclerol [Infomed, 21-12-2026; não validado]",
+  "apres": "Solução injetável 5 mg/ml, 10 mg/ml, 20 mg/ml, 30 mg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Escleroterapia de veias varicosas.\nEscleroterapia da doença hemorroidal.",
+  "ea": "Frequentes: neovascularização, hematoma, hiperpigmentação, equimose, dor e trombose no local da injeção; nas hemorroidas, ardor, desconforto e pressão.\nPouco frequentes: tromboflebite superficial, flebite, dermatite alérgica, eritema, necrose, lesão de nervo; nas hemorroidas, proctite e prurido anal.\nGraves: choque anafilático, angioedema, trombose venosa profunda, embolia pulmonar, acidente vascular cerebral, paragem cardíaca, necrose dos tecidos.",
+  "ci": "Veias varicosas: hipersensibilidade; doença sistémica aguda grave; imobilização; doença arterial oclusiva grave (Fontaine III e IV); doença tromboembólica; risco elevado de trombose (trombofilia ou vários fatores de risco, como contraceção ou terapêutica hormonal, obesidade, tabaco e imobilização prolongada). Microespuma: shunt direita-esquerda sintomático.\nDoença hemorroidal: hipersensibilidade; doença sistémica aguda grave; inflamação aguda na zona da injeção.",
+  "prec": "Injeção intra-arterial: necrose grave, com risco de amputação; chamar logo a cirurgia vascular. Maior risco no pé e no maléolo: aí, volumes pequenos e concentrações baixas.\nFace: risco de perda de visão irreversível; avaliar com rigor a indicação.\nTer meios de emergência para anafilaxia; bloqueadores beta e IECA podem dificultar o tratamento do choque.\nContraindicações relativas: febre, asma ou forte tendência alérgica, estado geral muito débil, edema da perna, doença inflamatória da pele, microangiopatia, neuropatia, mobilidade reduzida; na microespuma, sintomas visuais ou neurológicos em sessão anterior; nas hemorroidas, doença inflamatória do intestino.\nDoença hemorroidal: evitar lesar o esfíncter anal interno (incontinência).\nContém etanol.",
+  "intx": "Outros anestésicos: efeito aditivo no sistema cardiovascular (o lauromacrogol 400 é um anestésico local).\nBloqueadores beta e IECA: podem dificultar o tratamento do choque anafilático.",
+  "int": [],
+  "pos": "Veias varicosas, limite geral: em regra 2 mg/kg/dia (por exemplo, 140 mg com 70 kg). Em microespuma, até 10 ml por sessão e por dia. Na dúvida, usar a concentração mais baixa.\nTelangiectasias: 0,1–0,2 ml da solução a 5 mg/ml IV por injeção; nas veias centrais, 5 mg/ml ou 10 mg/ml.\nVeias reticulares e varicosas pequenas: 0,1–0,3 ml da solução a 10 mg/ml IV por injeção. Em microespuma a 10 mg/ml, até 4–6 ml por injeção nas varizes colaterais e até 2–4 ml nas veias perfurantes.\nVeias varicosas médias: até 2 ml da solução a 20 mg/ml ou 30 mg/ml IV por injeção. Em microespuma, até 2 ml a 20 mg/ml nas tributárias e perfurantes; a 20 mg/ml ou 30 mg/ml, até 4 ml na pequena safena e até 6 ml na grande safena.\nVeias varicosas grandes: 2–3 injeções IV de até 2 ml da solução a 30 mg/ml. Em microespuma a 30 mg/ml, até 4 ml na pequena safena e até 6 ml na grande safena.\nDoença hemorroidal: até 1,0 ml da solução a 30 mg/ml por hemorroida, só submucosa. Máx.: 3 ml por sessão; no homem, até 0,5 ml na hemorroida das 11 h (perto da uretra e da próstata).\nAdministração: nas veias, só IV e nunca intra-arterial (risco de necrose e amputação); confirmar a posição da agulha. Depois, compressão e andar 30 minutos; com microespuma, imobilizar a perna 2–5 minutos e comprimir só 5–10 minutos depois.",
+  "ir": "Sem recomendações específicas no RCM.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "Sem utilização relevante em crianças.",
+  "gr": "Não usar, salvo se for claramente necessário.",
+  "al": "Se a escleroterapia for necessária, suspender a amamentação 2–3 dias.",
+  "tags": "rascunho-infomed",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=587602&tipo_doc=rcm",
+  "fonte": "RCM português de Etoxisclerol 10 mg/ml solução injetável (Infomed, MED ID 587602), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
 }
 ]

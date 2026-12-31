@@ -1735,5 +1735,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/orfadin-epar-product-information_pt.pdf",
   "fonte": "RCM português de Orfadin (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "glicerofosfato-de-sodio",
+  "dci": "Glicerofosfato de sódio",
+  "grupo": 11,
+  "cod": "11.2.2.1",
+  "marcas": "Glycophos [Infomed, 21-12-2026; não validado]",
+  "apres": "Concentrado para solução para perfusão 216 mg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Suplemento de fosfato na nutrição intravenosa, em adultos e crianças.",
+  "ea": "O RCM não relata efeitos indesejáveis relacionados com o glicerofosfato.",
+  "ci": "Desidratação. Hipernatremia. Hiperfosfatemia. Insuficiência renal grave. Choque.",
+  "prec": "Nunca administrar sem diluir. Precaução no compromisso renal. Medir o fosfato regularmente em todos os doentes.",
+  "intx": "Hidratos de carbono em perfusão: ligeira descida do fosfato sérico; vigiar.",
+  "int": [],
+  "pos": "Suplemento de fosfato na nutrição IV: dose individual, em regra 10–20 mmol/dia de fosfato IV, diluído na perfusão (10–20 ml do concentrado de 216 mg/ml).\nVigilância: medir o fosfato com regularidade.\nAdministração: nunca dar sem diluir. Juntar só a soluções ou misturas com compatibilidade demonstrada.",
+  "ir": "Ligeira ou moderada: usar com precaução e vigiar o fosfato. Grave: contraindicado.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "Suplemento de fosfato na nutrição IV, crianças e recém-nascidos: dose individual, em regra 1,0–1,5 mmol/kg/dia IV, diluído.",
+  "gr": "Sem estudos; não são esperadas reações adversas. As necessidades de fosfato estão um pouco aumentadas na gravidez.",
+  "al": "Sem recomendações específicas no RCM.",
+  "tags": "rascunho-infomed",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=31392&tipo_doc=rcm",
+  "fonte": "RCM português de Glycophos 216 mg/ml concentrado para solução para perfusão (Infomed, MED ID 31392), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
 }
 ]

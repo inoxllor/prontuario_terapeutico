@@ -25,13 +25,6 @@
   ],
   "n": 3
  },
- "aminolevulinato-de-metilo": {
-  "data": "31-12-2026",
-  "erros": [
-   "pos: números que não estão na fonte: 000, 12"
-  ],
-  "n": 1
- },
  "apraclonidina": {
   "data": "29-12-2026",
   "erros": [
@@ -111,13 +104,6 @@
    "pos: tem a marca comercial em vez do princípio ativo: Cardix. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
   ],
   "n": 1
- },
- "carmustina": {
-  "data": "31-12-2026",
-  "erros": [
-   "pos: números que não estão na fonte: 99999"
-  ],
-  "n": 2
  },
  "carteolol": {
   "data": "28-12-2026",
@@ -268,13 +254,6 @@
   ],
   "n": 1
  },
- "erdosteina": {
-  "data": "31-12-2026",
-  "erros": [
-   "ir: não diz que é contraindicado, mas a 4.3 contraindica: «tationina-sintetase. Devido à falta de dados em doentes com insuficiência renal com depuração da creatinina <25 ml/ min ou em doentes com insuficiência hepática grave, o uso de erdosteína não é recomendado nestes doentes»"
-  ],
-  "n": 3
- },
  "estramustina": {
   "data": "29-12-2026",
   "erros": [
@@ -349,20 +328,6 @@
   ],
   "n": 3
  },
- "glicerofosfato-de-sodio": {
-  "data": "31-12-2026",
-  "erros": [
-   "ped: números que não estão na fonte: 1.5"
-  ],
-  "n": 2
- },
- "glucarpidase": {
-  "data": "31-12-2026",
-  "erros": [
-   "pos: faltam 5 das 6 doses da secção 4.2: 1 g, 8 g, 12 g, 3 g, 3,5 g"
-  ],
-  "n": 2
- },
  "hidroclorotiazida-amilorida": {
   "data": "26-12-2026",
   "erros": [
@@ -397,20 +362,6 @@
    "ir: a 4.2 refere diálise e a ficha não: «da. O inclisiran deve ser utilizado com precaução nestes doentes. Ver secção 4.4 para precauções a tomar em caso de hemodiálise. População pediátrica A segurança e eficácia de inclisiran em crianças com menos de 12 anos não foram ainda estabelecidas. Não exis"
   ],
   "n": 1
- },
- "iodixanol": {
-  "data": "31-12-2026",
-  "erros": [
-   "pos: tem o modelo de formato em vez do conteúdo («Início: …»)"
-  ],
-  "n": 2
- },
- "lauromacrogol-400": {
-  "data": "31-12-2026",
-  "erros": [
-   "pos: números que não estão na fonte: 0.3"
-  ],
-  "n": 3
  },
  "lenograstim": {
   "data": "29-12-2026",
@@ -533,13 +484,6 @@
   ],
   "n": 1
  },
- "paclitaxel": {
-  "data": "31-12-2026",
-  "erros": [
-   "resposta sem todos os campos"
-  ],
-  "n": 2
- },
  "paracetamol-cafeina": {
   "data": "28-12-2026",
   "erros": [
@@ -551,13 +495,6 @@
   "data": "26-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «o hepática (por ex. abuso crónico do álcool ou hepatite); - insuficiência da função renal; -síndroma de Gilbert (icterícia benigna flutuante, secundária à deficiência em glucuronil- transferase); - disfunção hematopoiéti»"
-  ],
-  "n": 1
- },
- "pegaspargase": {
-  "data": "31-12-2026",
-  "erros": [
-   "pos: faltam 1 das 1 doses da secção 4.2: 9 mg"
   ],
   "n": 1
  },
@@ -766,13 +703,6 @@
    "pos: números que não estão na fonte: 4"
   ],
   "n": 1
- },
- "valganciclovir": {
-  "data": "31-12-2026",
-  "erros": [
-   "resposta sem todos os campos"
-  ],
-  "n": 2
  },
  "valproato-semisodico": {
   "data": "26-12-2026",
