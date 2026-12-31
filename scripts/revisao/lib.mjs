@@ -175,6 +175,15 @@ export function editarFicha(txt, antigo, novo) {
       bloco = bloco.replace(/\s*\}$/, (fecho) => `,\n${rec}${JSON.stringify(c)}${a1}:${a2}${JSON.stringify(v)}${fecho}`);
     }
   }
+  for (const c of Object.keys(antigo)) {
+    if (c in novo) continue;
+    // Campo retirado (validação que caduca, D61): sai com a vírgula que o separa do vizinho.
+    const v = `"${escRe(c)}"\\s*:\\s*${escRe(JSON.stringify(antigo[c]))}`;
+    const antes = bloco;
+    bloco = bloco.replace(new RegExp(`,\\s*${v}`), "");
+    if (bloco === antes) bloco = bloco.replace(new RegExp(`${v}\\s*,\\s*`), "");
+    if (bloco === antes) return { erro: `campo ${c} não localizado` };
+  }
   const verif = JSON.parse(bloco);
   if (JSON.stringify(verif) !== JSON.stringify(novo)) return { erro: "edição da ficha não confere" };
   return { txt: txt.slice(0, m.index) + bloco + txt.slice(fim) };

@@ -1,17 +1,19 @@
 """Proposta de texto para uma ficha cujo RCM mudou: um modelo gratuito escreve, regras fixas conferem (D60).
 
-A proposta nunca entra sozinha na ficha: vai para o issue com o antes, o depois e a frase do RCM.
 Cada campo é recusado se a citação não estiver no RCM novo, se trouxer um número ou uma frequência
 que não esteja na citação, ou se a ficha passar a falhar a conferência com a fonte (D38).
+O que passa só entra sozinho na ficha se não a tornar mais permissiva (`mais_permissiva`) e se uma segunda
+leitura, com outro pedido, o confirmar (D61). O resto espera que o RG o marque no issue.
 """
 from __future__ import annotations
 
+import difflib
 import json
 import re
 
 from documentos import RAIZ  # noqa: F401 — acrescenta scripts/ ao caminho
 from comparar import _igual
-from verificar_posologia import EXTENSO, nome_completo, normalizar, numeros, por_extenso, verificar
+from verificar_posologia import EXTENSO, _norm, nome_completo, normalizar, numeros, por_extenso, verificar
 
 CAMPOS = {"4.1": ("ind",), "4.2": ("pos", "ir", "ih", "ped"), "4.3": ("ci", "ir", "ih"), "4.4": ("prec",), "4.5": ("intx",), "4.6": ("gr", "al")}
 LINGUA = {"cima": "espanhol", "fr": "francês"}
@@ -85,6 +87,77 @@ def conferir(ficha: dict, campo: str, proposta: dict, antes: dict, agora: dict, 
     ja = set(verificar(ficha, agora, nome)["erros"])
     e += [x for x in verificar({**ficha, campo: novo}, agora, nome)["erros"] if x not in ja and x.startswith(f"{campo}:")]
     return e
+
+
+MASSA = {"mg", "g", "µg", "mcg", "ui", "mui"}
+PERMITE = re.compile(r"não\s+(?:é|são|foi|requer|necessita|precisa)\w*\s*(?:necessári|preciso|ajust|contraindic)|sem\s+(?:necessidade|ajuste|restri)|pode(?:m)?\s+(?:ser\s+)?(?:utiliz|us|administr|tom|aument)|deixou\s+de|exceto|seguro", re.I)
+_TOK = re.compile(r"\d+(?:[.,]\d+)*|[^\W\d_]+|[^\w\s]")
+
+
+def mais_permissiva(campo: str, antes: str, depois: str) -> str:
+    """Motivo para a mudança não entrar sozinha; "" se só acrescenta cautela ou baixa uma dose.
+
+    Regra do RG (31-12-2026): aplicar o melhor para o doente e, na dúvida, ficar na opção mais segura."""
+    a, b = _TOK.findall(antes.lower()), _TOK.findall(depois.lower())
+    val = lambda x: float(_norm(x))  # noqa: E731
+    e_num = lambda x: re.fullmatch(r"\d+(?:[.,]\d+)?", x) is not None  # noqa: E731
+    tecto: dict[str, float] = {}
+    for x, u in zip(a, a[1:]):
+        if e_num(x) and u in MASSA:
+            tecto[u] = max(tecto.get(u, 0), val(x))
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        baixa = (op == "replace" and i2 - i1 == j2 - j1 == 1 and campo in ("pos", "ir", "ih", "ped") and e_num(a[i1]) and e_num(b[j1])
+                 and a[i2:i2 + 1] == b[j2:j2 + 1] and a[i2:i2 + 1] and a[i2] in MASSA and val(b[j1]) < val(a[i1]))
+        if op != "insert" and not baixa and any(re.search(r"\w", x) for x in a[i1:i2]):
+            return f"retira ou troca texto da ficha («{' '.join(a[i1:i2])[:80]}»)"
+        if not baixa:
+            for j in range(j1, j2):
+                if e_num(b[j]) and b[j + 1:j + 2] and b[j + 1] in MASSA and tecto and val(b[j]) > tecto.get(b[j + 1], 0):
+                    return f"acrescenta uma dose mais alta do que as da ficha ({b[j]} {b[j + 1]})"
+            novo = " ".join(b[max(0, j1 - 3):j2 + 3])
+            if m := PERMITE.search(novo):
+                return f"torna a ficha mais permissiva («{m.group(0)}»)"
+    if frequencias(antes) - frequencias(depois):
+        return "muda a frequência das tomas"
+    return ""
+
+
+CONFIRMAR = """És um farmacêutico a verificar uma alteração feita por outra pessoa numa ficha de {nome}.
+FRASE DO DOCUMENTO OFICIAL: «{citacao}»
+TEXTO DO DOCUMENTO QUE SAIU: {saiu}
+TEXTO DO DOCUMENTO QUE ENTROU: {entrou}
+CAMPO «{campo}» ANTES: {antes}
+CAMPO «{campo}» DEPOIS: {depois}
+Confirma se tudo o que mudou no campo está dito no documento, para o mesmo princípio ativo, a mesma indicação, população, via, dose e frequência,
+e se o doente não fica menos protegido. Na dúvida, responde que não.
+Responde só com JSON: {{"fiel": true ou false, "motivo": "<uma frase>"}}."""
+
+
+def decidir(ficha: dict, nome: str, difs: list[dict], agora: dict, campos: dict, modelos) -> tuple[dict, dict, dict]:
+    """Separa os campos aceites na conferência: (entram sozinhos, esperam pelo RG, {campo: motivo da espera})."""
+    auto, manual, motivos = {}, {}, {}
+    for c, x in campos.items():
+        m = mais_permissiva(c, x["antes"], x["depois"])
+        if not m:
+            meus = [d for d in difs if c in CAMPOS.get(d["seccao"], ())]
+            r, _ = modelos.pedir(CONFIRMAR.format(nome=ficha.get("dci") or nome, campo=c, citacao=x["citacao"], antes=x["antes"], depois=x["depois"],
+                                                  saiu=" ".join(" ".join(d["saiu"]) for d in meus)[:8000] or "(nada)", entrou=" ".join(" ".join(d["entrou"]) for d in meus)[:8000] or "(nada)"))
+            if not (isinstance(r, dict) and r.get("fiel") is True):
+                m = "a segunda leitura não a confirmou" + (f" ({str(r.get('motivo'))[:200]})" if isinstance(r, dict) and r.get("motivo") else "")
+        if m:
+            manual[c], motivos[c] = x, m
+        else:
+            auto[c] = x
+    if auto and "traducao-automatica" in (ficha.get("tags") or "") and not ficha.get("validada"):
+        # O check obrigatório confere a ficha inteira com o documento novo: uma que falhe parava o PR de todas.
+        e = verificar({**ficha, **{c: x["depois"] for c, x in auto.items()}}, agora, nome_completo(ficha, {"nome": nome}))["erros"]
+        if e:
+            for c in auto:
+                motivos[c] = f"a ficha tem outros pontos que não batem com o documento novo ({e[0][:200]})"
+            manual, auto = {**manual, **auto}, {}
+    return auto, manual, motivos
 
 
 def propor(ficha: dict, nome: str, origem: str, difs: list[dict], antes: dict, agora: dict, modelos) -> dict:

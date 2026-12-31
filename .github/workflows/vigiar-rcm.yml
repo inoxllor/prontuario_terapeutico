@@ -2,8 +2,8 @@ name: Vigiar RCM (semanal)
 
 # Uma vez por semana lê os RCM/FT a que as fichas estão ligadas (Infomed, EMA, CIMA e BDPM), compara cada
 # secção com a versão guardada e abre um issue com o antes e o depois; doses e contraindicações primeiro (D60).
-# O texto guardado fica no ramo dados/rcm, fora da main. Não altera fichas: as propostas que o RG marcar no
-# issue são aplicadas por aplicar-rcm.yml. A primeira execução só cria a base de comparação.
+# O texto guardado fica no ramo dados/rcm, fora da main. As mudanças que passam as duas verificações e não
+# tornam a ficha mais permissiva vão num PR (D61); as outras esperam que o RG as marque (aplicar-rcm.yml). A primeira execução só cria a base de comparação.
 on:
   schedule:
     - cron: "17 8 * * 0"  # domingo, logo depois de a quota gratuita do Gemini recomeçar
@@ -20,6 +20,8 @@ env:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
+  actions: write
 
 concurrency:
   group: vigiar-rcm
@@ -31,6 +33,13 @@ jobs:
     timeout-minutes: 200
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Com o GITHUB_TOKEN, o GitHub não corre os checks do PR; com o BOT_TOKEN, corre (D41).
+          token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: "npm"
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -73,10 +82,54 @@ jobs:
           git commit -q -m "RCM vigiados em $(date +%Y-%m-%d)"
           git push origin "$ARQUIVO"
       - name: Abrir o issue
+        id: issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           test -f /tmp/corpo.md || { echo "Nenhuma alteração."; exit 0; }
           gh label create rcm-alterado --color B60205 --description "RCM ou FT de fichas que mudaram (D60)" --force
           N=$(python3 -c "import json;r=json.load(open('/tmp/resumo.json'));print(f\"{r['alteradas']} fichas, {r['doses_ou_ci']} com doses ou contraindicações\")")
-          gh issue create --title "RCM alterados em $(date +%d-%m-%Y): $N" --label rcm-alterado --assignee "$GITHUB_REPOSITORY_OWNER" --body-file /tmp/corpo.md
+          URL=$(gh issue create --title "RCM alterados em $(date +%d-%m-%Y): $N" --label rcm-alterado --assignee "$GITHUB_REPOSITORY_OWNER" --body-file /tmp/corpo.md)
+          echo "n=${URL##*/}" >> "$GITHUB_OUTPUT"
+          echo "auto=$(python3 -c "import json;print(len(json.load(open('/tmp/resumo.json'))['automaticas']))")" >> "$GITHUB_OUTPUT"
+      - name: Aplicar as mudanças que entram sozinhas
+        if: steps.issue.outputs.auto && steps.issue.outputs.auto != '0'
+        env:
+          GH_TOKEN: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          AUTOMERGE: ${{ secrets.BOT_TOKEN != '' }}
+          ISSUE: ${{ steps.issue.outputs.n }}
+        run: |
+          set -euo pipefail
+          LOTE=$(python3 -c "import json;print(json.load(open('/tmp/resumo.json'))['lote'])")
+          node scripts/rcm/aplicar.mjs --auto --propostas "/tmp/rcm/propostas/$LOTE-auto.json" --relatorio /tmp/r.json
+          if [ -z "$(git status --porcelain edicao)" ]; then gh issue comment "$ISSUE" --body "Nenhuma mudança automática foi aplicada: as fichas mudaram entretanto."; exit 0; fi
+          npm ci
+          VERSOES_AUTOR="bot vigiar-rcm" node scripts/versoes.mjs --atualizar
+          python3 scripts/verificar_posologia.py --desde HEAD
+          npm run validar
+          npm test -- --run
+          RAMO="rcm/auto-$LOTE"
+          git config user.name "rcm-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$RAMO"
+          git add edicao versoes.json docs/revisoes/vigilancia
+          git commit -m "data(rcm): atualizar fichas segundo os RCM alterados ($LOTE)"
+          git push origin "$RAMO"
+          # As que estavam validadas voltam à revisão do RG, pelo circuito habitual (/validar, D34).
+          CONF=$(python3 -c "import json;print(','.join(json.load(open('/tmp/r.json'))['porConfirmar']))")
+          REV=""
+          if [ -n "$CONF" ] && node scripts/revisao/criar-lote.mjs --ids "$CONF" --titulo "Confirmar fichas atualizadas pelo RCM ($LOTE)" > /tmp/lote.md; then
+            REV=$(gh issue create --title "Confirmar fichas atualizadas pelo RCM ($LOTE)" --label revisao-clinica --assignee "$GITHUB_REPOSITORY_OWNER" --body-file /tmp/lote.md)
+          fi
+          { echo "Mudanças automáticas segundo os RCM alterados, com o antes e o depois no issue #$ISSUE (D61)."; echo
+            python3 -c "import json;r=json.load(open('/tmp/r.json'));print('Fichas: '+', '.join('\`'+i+'\`' for i in r['aplicadas'])+'.');print('Deixam de estar validadas até o RG as confirmar: '+(', '.join('\`'+i+'\`' for i in r['porConfirmar']) or 'nenhuma')+'.')"
+          } > /tmp/pr.md
+          PR=$(gh pr create --base main --head "$RAMO" --title "Fichas atualizadas segundo o RCM ($LOTE)" --body-file /tmp/pr.md)
+          if [ "$AUTOMERGE" = "true" ]; then gh pr merge "$PR" --auto --squash; else gh workflow run testes.yml --ref "$RAMO"; fi
+          gh issue comment "$ISSUE" --body "Mudanças automáticas: $PR${REV:+. Fichas a confirmar por ti: $REV}"
+      - name: Avisar se a aplicação falhou
+        if: failure() && steps.issue.outputs.n
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ steps.issue.outputs.n }}
+        run: gh issue comment "$ISSUE" --body "Não consegui aplicar as mudanças automáticas. Nenhuma ficha mudou. [Registo](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"
