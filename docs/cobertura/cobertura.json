@@ -1,5 +1,5 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-31",
  "criterio": "PT 11.ª ed. menos docs/cobertura/excluidas.json e menos as DCI sem ficha nem medicamento comercializado em Portugal (Infomed)",
  "totais": {
   "total": 1308,
@@ -11,638 +11,140 @@
   "relevantes": 1158
  },
  "comercializados": {
-  "catalogo": "2026-12-21",
-  "total": 1662,
-  "comFicha": 954,
-  "comTexto": 944,
-  "semFicha": 708,
-  "semFichaSimples": 550,
-  "semFichaAssociacao": 158,
+  "catalogo": "2026-12-28",
+  "total": 1661,
+  "comFicha": 1655,
+  "comTexto": 1655,
+  "semFicha": 6,
+  "semFichaSimples": 4,
+  "semFichaAssociacao": 2,
   "grupos": {
    "1": {
     "total": 144,
-    "comFicha": 88,
-    "comTexto": 87,
-    "semFicha": 56
+    "comFicha": 143,
+    "comTexto": 143,
+    "semFicha": 1
    },
    "2": {
     "total": 260,
-    "comFicha": 189,
-    "comTexto": 186,
-    "semFicha": 71
+    "comFicha": 257,
+    "comTexto": 257,
+    "semFicha": 3
    },
    "3": {
     "total": 185,
-    "comFicha": 122,
-    "comTexto": 120,
-    "semFicha": 63
+    "comFicha": 185,
+    "comTexto": 185,
+    "semFicha": 0
    },
    "4": {
     "total": 91,
-    "comFicha": 49,
-    "comTexto": 49,
-    "semFicha": 42
+    "comFicha": 91,
+    "comTexto": 91,
+    "semFicha": 0
    },
    "5": {
     "total": 67,
-    "comFicha": 37,
-    "comTexto": 37,
-    "semFicha": 30
+    "comFicha": 67,
+    "comTexto": 67,
+    "semFicha": 0
    },
    "6": {
     "total": 90,
-    "comFicha": 78,
-    "comTexto": 78,
-    "semFicha": 12
+    "comFicha": 90,
+    "comTexto": 90,
+    "semFicha": 0
    },
    "7": {
     "total": 43,
-    "comFicha": 36,
-    "comTexto": 36,
-    "semFicha": 7
+    "comFicha": 43,
+    "comTexto": 43,
+    "semFicha": 0
    },
    "8": {
     "total": 109,
-    "comFicha": 80,
-    "comTexto": 80,
-    "semFicha": 29
+    "comFicha": 108,
+    "comTexto": 108,
+    "semFicha": 1
    },
    "9": {
-    "total": 61,
-    "comFicha": 49,
-    "comTexto": 49,
-    "semFicha": 12
+    "total": 60,
+    "comFicha": 60,
+    "comTexto": 60,
+    "semFicha": 0
    },
    "10": {
     "total": 17,
-    "comFicha": 16,
-    "comTexto": 16,
-    "semFicha": 1
+    "comFicha": 17,
+    "comTexto": 17,
+    "semFicha": 0
    },
    "11": {
     "total": 61,
-    "comFicha": 21,
-    "comTexto": 21,
-    "semFicha": 40
+    "comFicha": 61,
+    "comTexto": 61,
+    "semFicha": 0
    },
    "12": {
     "total": 19,
-    "comFicha": 12,
-    "comTexto": 12,
-    "semFicha": 7
+    "comFicha": 19,
+    "comTexto": 19,
+    "semFicha": 0
    },
    "13": {
     "total": 72,
-    "comFicha": 62,
-    "comTexto": 62,
-    "semFicha": 10
+    "comFicha": 72,
+    "comTexto": 72,
+    "semFicha": 0
    },
    "14": {
     "total": 16,
-    "comFicha": 10,
-    "comTexto": 10,
-    "semFicha": 6
+    "comFicha": 16,
+    "comTexto": 16,
+    "semFicha": 0
    },
    "15": {
     "total": 50,
-    "comFicha": 33,
-    "comTexto": 32,
-    "semFicha": 17
+    "comFicha": 50,
+    "comTexto": 50,
+    "semFicha": 0
    },
    "16": {
     "total": 263,
-    "comFicha": 33,
-    "comTexto": 30,
-    "semFicha": 230
+    "comFicha": 262,
+    "comTexto": 262,
+    "semFicha": 1
    },
    "17": {
     "total": 18,
-    "comFicha": 10,
-    "comTexto": 10,
-    "semFicha": 8
+    "comFicha": 18,
+    "comTexto": 18,
+    "semFicha": 0
    },
    "18": {
     "total": 38,
-    "comFicha": 23,
-    "comTexto": 23,
-    "semFicha": 15
+    "comFicha": 38,
+    "comTexto": 38,
+    "semFicha": 0
    },
    "19": {
     "total": 44,
-    "comFicha": 3,
-    "comTexto": 3,
-    "semFicha": 41
+    "comFicha": 44,
+    "comTexto": 44,
+    "semFicha": 0
    },
    "20": {
     "total": 14,
-    "comFicha": 3,
-    "comTexto": 3,
-    "semFicha": 11
+    "comFicha": 14,
+    "comTexto": 14,
+    "semFicha": 0
    }
   },
   "semFichaLista": [
    {
-    "dci": "Tigeciclina",
-    "cft": [
-     "1.1",
-     "1.1.11"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Ampicilina + Ampicilina benzatínica",
-    "cft": [
-     "1.1.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ceftarolina fosamilo",
-    "cft": [
-     "1.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ceftolozano + Tazobactam",
-    "cft": [
-     "1.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ceftazidima + Avibactam",
-    "cft": [
-     "1.1.2.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Imipenem + Cilastatina + Relebactam",
-    "cft": [
-     "1.1.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Meropenem + Vaborbactam",
-    "cft": [
-     "1.1.4"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Bacitracina + Neomicina",
     "cft": [
      "1.1.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fidaxomicina",
-    "cft": [
-     "1.1.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Oritavancina",
-    "cft": [
-     "1.1.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Subcitrato de bismuto potássico + Metronidazol + Tetraciclina",
-    "cft": [
-     "1.1.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bedaquilina",
-    "cft": [
-     "1.1.12"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rifabutina",
-    "cft": [
-     "1.1.12"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Anfotericina B",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Anidulafungina",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Caspofungina",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Isavuconazol",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Micafungina",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Posaconazol",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Voriconazol",
-    "cft": [
-     "1.2"
-    ],
-    "produtos": 8
-   },
-   {
-    "dci": "Maraviroc",
-    "cft": [
-     "1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bictegravir + Emtricitabina + Tenofovir alafenamida",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Darunavir + Cobicistate",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Darunavir + Cobicistate + Emtricitabina + Tenofovir alafenamida",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dolutegravir + Lamivudina",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dolutegravir + Rilpivirina",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Doravirina + Lamivudina + Tenofovir",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Elvitegravir + Cobicistate + Emtricitabina + Tenofovir",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Elvitegravir + Cobicistate + Emtricitabina + Tenofovir alafenamida",
-    "cft": [
-     "1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Darunavir",
-    "cft": [
-     "1.3.1.1"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Doravirina",
-    "cft": [
-     "1.3.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Etravirina",
-    "cft": [
-     "1.3.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rilpivirina",
-    "cft": [
-     "1.3.1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Emtricitabina + Tenofovir alafenamida",
-    "cft": [
-     "1.3.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bulevirtida",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cabotegravir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dolutegravir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dolutegravir + Abacavir + Lamivudina",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Efavirenz + Emtricitabina + Tenofovir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Emtricitabina + Rilpivirina + Tenofovir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Emtricitabina + Rilpivirina + Tenofovir alafenamida",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Foscarneto sódico",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fostemsavir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Glecaprevir + Pibrentasvir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ledipasvir + Sofosbuvir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lenacapavir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Letermovir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Maribavir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Raltegravir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Sofosbuvir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sofosbuvir + Velpatasvir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sofosbuvir + Velpatasvir + Voxilaprevir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Valganciclovir",
-    "cft": [
-     "1.3.2"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Pirimetamina",
-    "cft": [
-     "1.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Quinina",
-    "cft": [
-     "1.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Atovaquona",
-    "cft": [
-     "1.4.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Desflurano",
-    "cft": [
-     "2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sevoflurano",
-    "cft": [
-     "2.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Tiopental sódico",
-    "cft": [
-     "2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bupivacaína",
-    "cft": [
-     "2.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Levobupivacaína",
-    "cft": [
-     "2.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Lidocaína + Cloro-hexidina",
-    "cft": [
-     "2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ropivacaína",
-    "cft": [
-     "2.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Metocarbamol + Paracetamol",
-    "cft": [
-     "2.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Besilato de atracúrio",
-    "cft": [
-     "2.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Besilato de cisatracúrio",
-    "cft": [
-     "2.3.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Toxina trenibotulínica E",
-    "cft": [
-     "2.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Apomorfina",
-    "cft": [
-     "2.5.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Foslevodopa + Foscarbidopa",
-    "cft": [
-     "2.5.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Opicapona",
-    "cft": [
-     "2.5.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Rotigotina",
-    "cft": [
-     "2.5.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Safinamida",
-    "cft": [
-     "2.5.2"
     ],
     "produtos": 1
    },
@@ -654,133 +156,6 @@
     "produtos": 1
    },
    {
-    "dci": "Cenobamato",
-    "cft": [
-     "2.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Felbamato",
-    "cft": [
-     "2.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Perampanel",
-    "cft": [
-     "2.6"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Cinarizina + Dimenidrinato",
-    "cft": [
-     "2.7"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Doxilamina + Piridoxina",
-    "cft": [
-     "2.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fosaprepitant",
-    "cft": [
-     "2.7"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Granissetrom",
-    "cft": [
-     "2.7"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Netupitant + Palonossetrom",
-    "cft": [
-     "2.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bupropiom + Naltrexona",
-    "cft": [
-     "2.8"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Cafeína",
-    "cft": [
-     "2.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cariprazina",
-    "cft": [
-     "2.9.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Droperidol",
-    "cft": [
-     "2.9.2"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Tetrabenazina",
-    "cft": [
-     "2.9.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Desvenlafaxina",
-    "cft": [
-     "2.9.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Escetamina",
-    "cft": [
-     "2.9.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido acetilsalicílico + Paracetamol + Cafeína",
-    "cft": [
-     "2.10"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido acetilsalicílico + Pseudoefedrina",
-    "cft": [
-     "2.10",
-     "14.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Delta-9-tetrahidrocanabinol (THC PFV) + Canabidiol (CBD PFV), Prep de Fármacos Vegetais, ext Cannabis sativa",
-    "cft": [
-     "2.10"
-    ],
-    "produtos": 4
-   },
-   {
     "dci": "Delta-9-tetrahidrocanabinol (THC) + Canabidiol (CBD), flor de Cannabis sativa",
     "cft": [
      "2.10",
@@ -789,1418 +164,9 @@
     "produtos": 3
    },
    {
-    "dci": "Ibuprofeno + Paracetamol",
-    "cft": [
-     "2.10",
-     "9.1.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Paracetamol + Fenilefrina + Guaifenesina",
-    "cft": [
-     "2.10"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Paracetamol + Feniramina + Ácido ascórbico",
-    "cft": [
-     "2.10"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Atogepant",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eptinezumab",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Erenumab",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fremanezumab",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Galcanezumab",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rimegepant",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sumatriptano + Naproxeno",
-    "cft": [
-     "2.11"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Alfentanilo",
-    "cft": [
-     "2.12"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Oxicodona + Naloxona",
-    "cft": [
-     "2.12"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Sufentanilo",
-    "cft": [
-     "2.12"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Tramadol + Dexcetoprofeno",
-    "cft": [
-     "2.12"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Acoramidis",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
     "dci": "Delta 9-tetrahidrocanabinol (THC)",
     "cft": [
      "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Diflunisal",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eplontersen",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fezolinetant",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Inotersen",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Omaveloxolona",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Patisiran",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tafamidis",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Vutrisiran",
-    "cft": [
-     "2.13"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Donanemab",
-    "cft": [
-     "2.13.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lecanemab",
-    "cft": [
-     "2.13.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Amifampridina",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fampridina",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Nusinersen",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Onasemnogene abeparvovec",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pitolisant",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Riluzol",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Risdiplam",
-    "cft": [
-     "2.13.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Citisiniclina",
-    "cft": [
-     "2.13.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Nalmefeno",
-    "cft": [
-     "2.13.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Levossimendano",
-    "cft": [
-     "3.1.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Milrinona",
-    "cft": [
-     "3.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Esmolol",
-    "cft": [
-     "3.2.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Dopamina",
-    "cft": [
-     "3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Efedrina",
-    "cft": [
-     "3.3",
-     "5.1.1"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Amlodipina + Telmisartan",
-    "cft": [
-     "3.4"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Amlodipina + Valsartan + Hidroclorotiazida",
-    "cft": [
-     "3.4"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Atorvastatina + Perindopril + Amlodipina",
-    "cft": [
-     "3.4",
-     "3.7"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Tolvaptano",
-    "cft": [
-     "3.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Amlodipina + Olmesartan medoxomilo + Hidroclorotiazida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.2",
-     "3.4.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Amlodipina + Telmisartan + Hidroclorotiazida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.2",
-     "3.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Candesartan + Indapamida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Nebivolol + Hidroclorotiazida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.4.2",
-     "3.4.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Perindopril + Indapamida + Amlodipina",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.1",
-     "3.4.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Ramipril + Amlodipina + Hidroclorotiazida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.1",
-     "3.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rosuvastatina + Perindopril + Indapamida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.1",
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Telmisartan + Indapamida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Valsartan + Indapamida",
-    "cft": [
-     "3.4.1.1",
-     "3.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Manitol + Sorbitol",
-    "cft": [
-     "3.4.1.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bisoprolol + Perindopril",
-    "cft": [
-     "3.4.2.1",
-     "3.4.4.2.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Lisinopril + Amlodipina",
-    "cft": [
-     "3.4.2.1",
-     "3.4.3",
-     "3.5.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Ramipril + Amlodipina",
-    "cft": [
-     "3.4.2.1",
-     "3.4.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Ramipril + Bisoprolol",
-    "cft": [
-     "3.4.2.1",
-     "3.4.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rosuvastatina + Amlodipina + Perindopril",
-    "cft": [
-     "3.4.2.1",
-     "3.4.3",
-     "3.5.1",
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rosuvastatina + Perindopril",
-    "cft": [
-     "3.4.2.1",
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Azilsartan medoxomilo",
-    "cft": [
-     "3.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Azilsartan medoxomilo + Clorotalidona",
-    "cft": [
-     "3.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Candesartan + Amlodipina + Hidroclorotiazida",
-    "cft": [
-     "3.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Losartan + Amlodipina",
-    "cft": [
-     "3.4.2.2",
-     "3.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rosuvastatina + Valsartan",
-    "cft": [
-     "3.4.2.2",
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Amlodipina + Atorvastatina",
-    "cft": [
-     "3.4.3",
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Indapamida + Amlodipina",
-    "cft": [
-     "3.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Nebivolol + Amlodipina",
-    "cft": [
-     "3.4.3",
-     "3.4.4.2.1",
-     "3.5.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rosuvastatina + Amlodipina",
-    "cft": [
-     "3.4.3",
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bisoprolol + Ácido acetilsalicílico",
-    "cft": [
-     "3.4.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Landiolol cloridrato",
-    "cft": [
-     "3.4.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ambrisentano",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Amlodipina + Candesartan",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Bosentano",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Candesartan + Amlodipina + Atorvastatina",
-    "cft": [
-     "3.4.6",
-     "3.7"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Macitentano",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Macitentano + Tadalafil",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mavacamten",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Riociguat",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sotatercept",
-    "cft": [
-     "3.4.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Papaverina",
-    "cft": [
-     "3.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Regadenosona",
-    "cft": [
-     "3.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vericiguat",
-    "cft": [
-     "3.5.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lauromacrogol 400",
-    "cft": [
-     "3.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Protoaescigenina",
-    "cft": [
-     "3.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido acetilsalicílico + Atorvastatina + Ramipril",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido bempedoico + Ezetimiba",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Atorvastatina + Ezetimiba",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 20
-   },
-   {
-    "dci": "Eicosapente de etilo",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Olezarsen",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pitavastatina + Ezetimiba",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Pravastatina + Fenofibrato",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rosuvastatina + Ácido acetilsalicílico",
-    "cft": [
-     "3.7",
-     "4.3.1.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Rosuvastatina + Ezetimiba",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 21
-   },
-   {
-    "dci": "Rosuvastatina + Fenofibrato",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Rosuvastatina + Ramipril",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sinvastatina + Fenofibrato",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Volanesorsen",
-    "cft": [
-     "3.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Hemina",
-    "cft": [
-     "4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Derisomaltose férrica",
-    "cft": [
-     "4.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Luspatercept",
-    "cft": [
-     "4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Metoxipolietilenoglicol-epoetina beta",
-    "cft": [
-     "4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pegfilgrastim",
-    "cft": [
-     "4.2"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Roxadustate",
-    "cft": [
-     "4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Caplacizumab",
-    "cft": [
-     "4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cilostazol",
-    "cft": [
-     "4.3.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Epoprostenol",
-    "cft": [
-     "4.3.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Selexipag",
-    "cft": [
-     "4.3.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Treprostinilo",
-    "cft": [
-     "4.3.1.3",
-     "4.3.1.4"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Bivalirudina",
-    "cft": [
-     "4.3.1.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Antitrombina III",
-    "cft": [
-     "4.3.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Avatrombopag",
-    "cft": [
-     "4.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Catridecacog",
-    "cft": [
-     "4.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eltrombopag",
-    "cft": [
-     "4.4"
-    ],
-    "produtos": 8
-   },
-   {
-    "dci": "Romiplostim",
-    "cft": [
-     "4.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Antitripsina alfa-1",
-    "cft": [
-     "4.4.1",
-     "20.9"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Inibidor da estearase C1 humana",
-    "cft": [
-     "4.4.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Albutrepenonacog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Concizumab",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Damoctocog alfa pegol",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Efanesoctocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Efmoroctocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eftrenonacog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Emicizumab",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eptacog alfa (activado)",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Factor IX da coagulação humana",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Factor VIII da coagulação humana + Factor de Von Willebrand humano",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Factor XIII da coagulação humana",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fibrinogénio humano",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lonoctocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Marstacimab",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Moroctocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Nonacog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Nonacog beta pegol",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Octocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Plasma humano",
-    "cft": [
-     "4.4.2",
-     "12.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rurioctocog alfa pegol",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Simoctocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Turoctocog alfa",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Turoctocog alfa pegol",
-    "cft": [
-     "4.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Deutivacaftor + Tezacaftor + Vanzacaftor",
-    "cft": [
-     "5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ivacaftor",
-    "cft": [
-     "5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ivacaftor + Tezacaftor + Elexacaftor",
-    "cft": [
-     "5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lumacaftor + Ivacaftor",
-    "cft": [
-     "5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tezacaftor + Ivacaftor",
-    "cft": [
-     "5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Beclometasona + Formoterol + Brometo de glicopirrónio",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brometo de glicopirrónio + Formoterol",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brometo de glicopirrónio + Indacaterol",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Budesonida + Formoterol + Brometo de glicopirrónio",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Furoato de fluticasona + Brometo de umeclidínio + Vilanterol",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Furoato de fluticasona + Vilanterol",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Mometasona + Indacaterol + Brometo de glicopirrónio",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Olodaterol + Brometo de tiotrópio",
-    "cft": [
-     "5.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brometo de aclidínio + Formoterol",
-    "cft": [
-     "5.1.1",
-     "5.1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Fluticasona + Formoterol",
-    "cft": [
-     "5.1.1",
-     "5.1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Olodaterol",
-    "cft": [
-     "5.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brometo de aclidínio",
-    "cft": [
-     "5.1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Brometo de glicopirrónio",
-    "cft": [
-     "5.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brometo de umeclidínio",
-    "cft": [
-     "5.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Benralizumab",
-    "cft": [
-     "5.1.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mepolizumab",
-    "cft": [
-     "5.1.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Reslizumab",
-    "cft": [
-     "5.1.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tezepelumab",
-    "cft": [
-     "5.1.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cloperastina",
-    "cft": [
-     "5.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gefapixant",
-    "cft": [
-     "5.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dornase alfa",
-    "cft": [
-     "5.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Erdosteína",
-    "cft": [
-     "5.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Desloratadina + Pseudoefedrina",
-    "cft": [
-     "5.2.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ibuprofeno + Pseudoefedrina",
-    "cft": [
-     "5.2.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Poractante alfa",
-    "cft": [
-     "5.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido salicílico + Ruibarbo",
-    "cft": [
-     "6.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Álcool diclorobenzílico + Benzidamina",
-    "cft": [
-     "6.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Benzidamina + Cloreto de cetilpiridínio",
-    "cft": [
-     "6.1.1"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Hidróxido de alumínio + Hidróxido de magnésio + Simeticone",
-    "cft": [
-     "6.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Macrogol + Bicarbonato de sódio + Cloreto de potássio + Cloreto de sódio",
-    "cft": [
-     "6.3.2.1.4"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Sulfato de magnésio + Sulfato de potássio + Sulfato de sódio",
-    "cft": [
-     "6.3.2.1.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Floroglucinol + Simeticone",
-    "cft": [
-     "6.3.2.2.3",
-     "6.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Linaclotida",
-    "cft": [
-     "6.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Óxido de zinco + Tetracaína",
-    "cft": [
-     "6.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cromoglicato de sódio",
-    "cft": [
-     "6.8",
-     "15.2.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Maralixibat",
-    "cft": [
-     "6.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Seladelpar",
-    "cft": [
-     "6.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Prasterona",
-    "cft": [
-     "7.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dinoprostona",
-    "cft": [
-     "7.2.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Sulprostona",
-    "cft": [
-     "7.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Atosibano",
-    "cft": [
-     "7.2.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Solifenacina + Tansulosina",
-    "cft": [
-     "7.4.2.1",
-     "7.4.2.2"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Fesoterodina",
-    "cft": [
-     "7.4.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Avanafil",
-    "cft": [
-     "7.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tirotropina",
-    "cft": [
-     "8.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mecassermina",
-    "cft": [
-     "8.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Somapacitano",
-    "cft": [
-     "8.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Somatrogon",
-    "cft": [
-     "8.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Argipressina",
-    "cft": [
-     "8.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pasireotido",
-    "cft": [
-     "8.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Metirapona",
-    "cft": [
-     "8.2",
-     "19.4"
     ],
     "produtos": 1
    },
@@ -2213,2954 +179,9 @@
     "produtos": 1
    },
    {
-    "dci": "Iodeto de potássio",
-    "cft": [
-     "8.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Insulina aspártico (solúvel + protamina)",
-    "cft": [
-     "8.4.1.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Insulina lispro (solúvel + protamina)",
-    "cft": [
-     "8.4.1.2"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Alogliptina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Canagliflozina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dapagliflozina + Metformina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Empagliflozina + Linagliptina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Empagliflozina + Metformina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ertugliflozina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Metformina + Alogliptina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Metformina + Canagliflozina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Metformina + Linagliptina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Pioglitazona + Alogliptina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Saxagliptina + Dapagliflozina",
-    "cft": [
-     "8.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Estradiol + Progesterona",
-    "cft": [
-     "8.5.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ospemifeno",
-    "cft": [
-     "8.5.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Drospirenona + Estetrol",
-    "cft": [
-     "8.5.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dienogest",
-    "cft": [
-     "8.5.1.3",
-     "8.5.1.3.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Drospirenona",
-    "cft": [
-     "8.5.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Relugolix + Estradiol + Noretisterona",
-    "cft": [
-     "8.5.1.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Corifolitropina alfa",
-    "cft": [
-     "8.6"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Ibuprofeno + Fenilefrina",
-    "cft": [
-     "9.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Naproxeno + Esomeprazol",
-    "cft": [
-     "9.1.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Parecoxib",
-    "cft": [
-     "9.1.9"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Cinacalcet",
-    "cft": [
-     "9.6",
-     "9.6.5"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Ácido clodrónico",
-    "cft": [
-     "9.6.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido ibandrónico + Colecalciferol",
-    "cft": [
-     "9.6.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pamidronato de sódio",
-    "cft": [
-     "9.6.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Abaloparatida",
-    "cft": [
-     "9.6.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Burosumab",
-    "cft": [
-     "9.6.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Etelcalcetido",
-    "cft": [
-     "9.6.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lexidronamato de samário (153Sm)",
-    "cft": [
-     "9.6.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Romosozumab",
-    "cft": [
-     "9.6.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dexclorofeniramina",
-    "cft": [
-     "10.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Alanina-Glutamina",
-    "cft": [
-     "11.2.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Aminoácidos + Electrólitos",
-    "cft": [
-     "11.2.1.1",
-     "12.3.2"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Lípidos",
-    "cft": [
-     "11.2.1.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Aminoácidos + Electrólitos + Glucose + Lípidos",
-    "cft": [
-     "11.2.1.4",
-     "11.2.3"
-    ],
-    "produtos": 17
-   },
-   {
-    "dci": "Aminoácidos + Glucose + Lípidos",
-    "cft": [
-     "11.2.1.4",
-     "11.2.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Glicerofosfato de sódio",
-    "cft": [
-     "11.2.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Multivitaminas + Ácido fólico",
-    "cft": [
-     "11.2.2.3",
-     "11.3.1.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Tocofersolano",
-    "cft": [
-     "11.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Benfotiamina",
-    "cft": [
-     "11.3.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Selenito de sódio",
-    "cft": [
-     "11.3.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido fólico + Cianocobalamina + Iodo",
-    "cft": [
-     "11.3.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido carglúmico",
-    "cft": [
-     "11.4.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Betaína",
-    "cft": [
-     "11.4.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mercaptamina",
-    "cft": [
-     "11.4.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Metreleptina",
-    "cft": [
-     "11.4.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Agalsidase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Agalsidase beta",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Alglucosidase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Avalglucosidase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cipaglucosidase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Elosulfase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Galsulfase",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Idursulfase",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Imiglucerase",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Laronidase",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pegunigalsidase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sebelipase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Velaglucerase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vestronidase alfa",
-    "cft": [
-     "11.4.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Acetato de zinco",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eliglustato",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fenilbutirato de glicerol",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fenilbutirato de sódio",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Givosiran",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Migalastate",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Miglustato",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Nitisinona",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Sapropterina",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Teduglutido",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Trientina",
-    "cft": [
-     "11.4.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Citrato de sódio",
-    "cft": [
-     "12.1.2",
-     "12.5"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Cloreto de potássio + Cloreto de sódio",
-    "cft": [
-     "12.2.8"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Icodextrina",
-    "cft": [
-     "12.3.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Citrato de sódio + Cloreto de sódio",
-    "cft": [
-     "12.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Berotralstate",
-    "cft": [
-     "12.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gelatina + Cloreto de sódio + Hidróxido de sódio",
-    "cft": [
-     "12.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Oxihidróxido sucroférrico",
-    "cft": [
-     "12.7.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Álcool isopropílico + Álcool propílico + Etilsulfato de mecetrónio",
-    "cft": [
-     "13.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cloro-hexidina + Álcool isopropílico",
-    "cft": [
-     "13.1.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Octenidina + Fenoxietanol",
-    "cft": [
-     "13.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Aciclovir + Hidrocortisona",
-    "cft": [
-     "13.1.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Óxido de zinco + Ácido salicílico",
-    "cft": [
-     "13.2.1",
-     "13.2.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Clascoterona",
-    "cft": [
-     "13.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Clindamicina + Tretinoína",
-    "cft": [
-     "13.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trifaroteno",
-    "cft": [
-     "13.4.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trolamina",
-    "cft": [
-     "13.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Efluornitina",
-    "cft": [
-     "13.8.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Xilometazolina + Brometo de ipratrópio",
-    "cft": [
-     "14.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Xilometazolina + Dexpantenol",
-    "cft": [
-     "14.1.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Azelastina + Fluticasona",
-    "cft": [
-     "14.1.2",
-     "14.1.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Acetonido de fluocinolona + Ciprofloxacina",
-    "cft": [
-     "14.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dexametasona + Ciprofloxacina",
-    "cft": [
-     "14.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dexametasona + Ofloxacina",
-    "cft": [
-     "14.2",
-     "15.1.1",
-     "15.2.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Dexametasona + Levofloxacina",
-    "cft": [
-     "15.1.1",
-     "15.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Loteprednol",
-    "cft": [
-     "15.2.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bromofenac",
-    "cft": [
-     "15.2.2"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Nepafenac",
-    "cft": [
-     "15.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fenilefrina + Tropicamida",
-    "cft": [
-     "15.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tropicamida + Fenilefrina + Lidocaína",
-    "cft": [
-     "15.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tafluprost + Timolol",
-    "cft": [
-     "15.4.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Travoprost",
-    "cft": [
-     "15.4.4"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Brimonidina + Brinzolamida",
-    "cft": [
-     "15.4.5"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Brinzolamida + Timolol",
-    "cft": [
-     "15.4.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Timolol + Travoprost",
-    "cft": [
-     "15.4.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fluoresceína",
-    "cft": [
-     "15.6.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Aflibercept",
-    "cft": [
-     "15.6.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Brolucizumab",
-    "cft": [
-     "15.6.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Faricimab",
-    "cft": [
-     "15.6.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ranibizumab",
-    "cft": [
-     "15.6.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Voretigene neparvovec",
-    "cft": [
-     "15.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trabectedina",
-    "cft": [
-     "16"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Bendamustina",
-    "cft": [
-     "16.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Treossulfano",
-    "cft": [
-     "16.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Carmustina",
-    "cft": [
-     "16.1.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Clorambucilo",
-    "cft": [
-     "16.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ifosfamida",
-    "cft": [
-     "16.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Melfalano",
-    "cft": [
-     "16.1.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Oxaliplatina",
-    "cft": [
-     "16.1.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Tiotepa",
-    "cft": [
-     "16.1.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Carboplatina",
-    "cft": [
-     "16.1.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Dacarbazina",
-    "cft": [
-     "16.1.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Temozolomida",
-    "cft": [
-     "16.1.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Azacitidina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Citarabina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Cladribina",
-    "cft": [
-     "16.1.3",
-     "16.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Decitabina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Gemcitabina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Mercaptopurina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Nelarabina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pemetrexedo",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Pentostatina",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Raltitrexedo",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trifluridina + Tipiracilo",
-    "cft": [
-     "16.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Irinotecano",
-    "cft": [
-     "16.1.4"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Topotecano",
-    "cft": [
-     "16.1.4"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Bleomicina",
-    "cft": [
-     "16.1.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Doxorrubicina",
-    "cft": [
-     "16.1.6"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Epirrubicina",
-    "cft": [
-     "16.1.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Idarrubicina",
-    "cft": [
-     "16.1.6"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Mitomicina",
-    "cft": [
-     "16.1.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mitoxantrona",
-    "cft": [
-     "16.1.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cabazitaxel",
-    "cft": [
-     "16.1.7"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Docetaxel",
-    "cft": [
-     "16.1.7"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Paclitaxel",
-    "cft": [
-     "16.1.7"
-    ],
-    "produtos": 8
-   },
-   {
-    "dci": "Vinblastina",
-    "cft": [
-     "16.1.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vincristina",
-    "cft": [
-     "16.1.7"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vinorrelbina",
-    "cft": [
-     "16.1.7"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Abemaciclib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Acalabrutinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Afatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Alectinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Asciminib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Axitinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Binimetinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bosutinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Brigatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cabozantinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Capmatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ceritinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cobimetinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Crizotinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dabrafenib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dasatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Encorafenib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Entrectinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Erdafitinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fruquintinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gefitinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Gilteritinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ibrutinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Imatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Larotrectinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lazertinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lenvatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Lorlatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Midostaurina",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Momelotinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Nilotinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Nintedanib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 10
-   },
-   {
-    "dci": "Osimertinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Palbociclib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pazopanib",
-    "cft": [
-     "16.1.8",
-     "16.1.9",
-     "16.3"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Pemigatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pirtobrutinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ponatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Quizartinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Regorafenib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ribociclib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ripretinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ruxolitinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Selpercatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Selumetinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sunitinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Tepotinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trametinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tucatinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vandetanib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vemurafenib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Zanubrutinib",
-    "cft": [
-     "16.1.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido 5-aminolevulínico",
+    "dci": "Crisantaspase",
     "cft": [
      "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Alpelisib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Aminolevulinato de metilo",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Axicabtagene ciloleucel",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Belzutifano",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bexaroteno",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bortezomib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 9
-   },
-   {
-    "dci": "Brexucabtagene autoleucel",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Capivasertib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Carfilzomib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ciltacabtagene autoleucel",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dicloreto de rádio (223Ra)",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eribulina",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Erlotinib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Idelalisib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Inavolisib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ivosidenib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ixazomib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lutécio (177Lu) vipivotido tetraxetano",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mitotano",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Niraparib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Niraparib + Abiraterona",
-    "cft": [
-     "16.1.9",
-     "16.2.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Olaparib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Oxodotreótido de lutécio (177Lu)",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pegaspargase",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sorafenib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Sotorasib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Talazoparib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tisagenlecleucel",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trióxido de arsénio",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Venetoclax",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vismodegib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vorasidenib",
-    "cft": [
-     "16.1.9"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Abiraterona",
-    "cft": [
-     "16.2.2",
-     "16.2.2.2"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Fulvestrant",
-    "cft": [
-     "16.2.2.1",
-     "16.2.2.2"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Apalutamida",
-    "cft": [
-     "16.2.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Darolutamida",
-    "cft": [
-     "16.2.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Enzalutamida",
-    "cft": [
-     "16.2.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Relugolix",
-    "cft": [
-     "16.2.2.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Abatacept",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Abrocitinib",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Alemtuzumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Amivantamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Anacinra",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Anagrelida",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Anifrolumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Atezolizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Avelumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bacilo Calmette-Guérin",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Baricitinib",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Basiliximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Belantamab mafodotina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Belimumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Bevacizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Blinatumomab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brentuximab vedotina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Brodalumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Canacinumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cemiplimab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Certolizumab pegol",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cetuximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Crovalimab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Daratumumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Datopotamab deruxtecano",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dostarlimab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dupilumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Durvalumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Eculizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Efgartigimod alfa",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Elranatamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Enfortumab vedotina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Epcoritamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Etrasimod",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Filgotinib",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fingolimod",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Fumarato de dimetilo",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Gemtuzumab ozogamicina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Glofitamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Guselcumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Icatibant",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Imunoglobulina antilinfócitos (coelho)",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Inotuzumab ozogamicina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ipilimumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Isatuximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ixecizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lanadelumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lebricizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Lenalidomida",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Loncastuximab tesirina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Miricizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mirvetuximab soravtansina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mogamulizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Mosunetuzumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Natalizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Nivolumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Obinutuzumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ocrelizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ofatumumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ozanimod",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Panitumumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pegcetacoplan",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Peginterferão beta-1a",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pembrolizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pertuzumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pertuzumab + Trastuzumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pirfenidona",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Plerixafor",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Polatuzumab vedotina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Pomalidomida",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 9
-   },
-   {
-    "dci": "Ponesimod",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ramucirumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ravulizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Risancizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ritlecitinib",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rituximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 4
-   },
-   {
-    "dci": "Ropeginterferão alfa-2b",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sacituzumab govitecano",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Secucinumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Serplulimab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Siltuximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Siponimod",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Spesolimab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tafasitamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Talidomida",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Talquetamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tasonermina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tebentafusp",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Teclistamab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Teriflunomida",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Tildracizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tislelizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tocilizumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Tofacitinib",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trastuzumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 7
-   },
-   {
-    "dci": "Trastuzumab deruxtecano",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Trastuzumab emtansina",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tremelimumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ublituximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Upadacitinib",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ustecinumab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 9
-   },
-   {
-    "dci": "Zolbetuximab",
-    "cft": [
-     "16.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Andexanet alfa",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Deferasirox",
-    "cft": [
-     "17"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Deferriprona",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dexrazoxano",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Glucarpidase",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Levofolinato dissódico",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Rasburicase",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Silibinina",
-    "cft": [
-     "17"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina contra a COVID-19 (recombinante, adjuvada)",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina contra a difteria, o tétano, a tosse convulsa e a poliomielite",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Vacina contra a difteria, o tétano, a tosse convulsa, a poliomielite e o haemophilus tipo b",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Vacina contra a difteria,o tétano,a tosse convulsa,a hepatite B,a poliomielite e o haemophilus tipo b",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Vacina contra a hepatite A e a hepatite B",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina contra a poliomielite",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina contra a tuberculose (BCG)",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina contra o sarampo, a papeira e a rubéola",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Vacina contra o vírus Chikungunya (vivo, atenuado)",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Vacina pneumocócica polissacárida conjugada (21-valente)",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina viva contra a dengue",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Vacina viva contra a varicela",
-    "cft": [
-     "18.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Imunoglobulina humana contra o citomegalovírus",
-    "cft": [
-     "18.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Imunoglobulina humana normal",
-    "cft": [
-     "18.3"
-    ],
-    "produtos": 9
-   },
-   {
-    "dci": "Nirsevimab",
-    "cft": [
-     "18.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Iobitridol",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Iodixanol",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Iomeprol",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Iopamidol",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Iopromida",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Ioversol",
-    "cft": [
-     "19.1.1"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Sulfato de bário",
-    "cft": [
-     "19.1.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Piflufolastat (18F)",
-    "cft": [
-     "19.1.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Ácido gadoxético",
-    "cft": [
-     "19.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gadobenato de dimeglumina",
-    "cft": [
-     "19.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gadoterato de meglumina",
-    "cft": [
-     "19.2"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Hexafluoreto de enxofre",
-    "cft": [
-     "19.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gaxilose",
-    "cft": [
-     "19.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Indocianina verde",
-    "cft": [
-     "19.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tuberculina",
-    "cft": [
-     "19.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Florbetabeno (18F)",
-    "cft": [
-     "19.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fluodesoxiglucose (18 F)",
-    "cft": [
-     "19.5"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Fluorocolina (18F)",
-    "cft": [
-     "19.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fluorodopa (18F)",
-    "cft": [
-     "19.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Germânio (68Ge) tetracloreto",
-    "cft": [
-     "19.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Germânio (68Ge) tetracloreto + Gálio (68Ga) tricloreto",
-    "cft": [
-     "19.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Citrato de gálio (67Ga)",
-    "cft": [
-     "19.5.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Edotreotido",
-    "cft": [
-     "19.5.3"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Gozetotido",
-    "cft": [
-     "19.5.3"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Pentetreotida de índio (111In)",
-    "cft": [
-     "19.5.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Iodeto (131I) de sódio",
-    "cft": [
-     "19.5.5",
-     "20.9"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Ioflupano (123I)",
-    "cft": [
-     "19.5.5"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "PSMA-1007 (F18)",
-    "cft": [
-     "19.5.5"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Cloreto taloso (201Tl)",
-    "cft": [
-     "19.5.7"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Besilesomab",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Grafite",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) ácido oxidrónico",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) ácido pentético",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) albumina humana",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) exametazima",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) macrosalb",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) mertiatido",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Tecnécio (99mTc) pertecnetato",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Tecnécio (99mTc) sestamibi",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tecnécio (99mTc) succímero",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Tetrofosmina",
-    "cft": [
-     "19.5.8"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Fibrinogénio humano + Trombina humana",
-    "cft": [
-     "20.2"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Água para preparações injectáveis",
-    "cft": [
-     "20.3"
-    ],
-    "produtos": 6
-   },
-   {
-    "dci": "Ar medicinal",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dióxido de carbono",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Hélio",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Monóxido de carbono + Hélio",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 3
-   },
-   {
-    "dci": "Monóxido de carbono + Metano + Acetileno",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 2
-   },
-   {
-    "dci": "Óxido nítrico",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Protóxido de azoto",
-    "cft": [
-     "20.4"
-    ],
-    "produtos": 5
-   },
-   {
-    "dci": "Solução para conservação de órgãos",
-    "cft": [
-     "20.6"
-    ],
-    "produtos": 1
-   },
-   {
-    "dci": "Dibotermina alfa",
-    "cft": [
-     "20.9"
     ],
     "produtos": 1
    }
@@ -5177,8 +198,8 @@
    "estados": {
     "validada": 63,
     "redigida": 3,
-    "traducao-automatica": 36,
-    "rascunho": 3,
+    "traducao-automatica": 37,
+    "rascunho": 2,
     "rascunho-componentes": 0
    }
   },
@@ -5581,7 +602,7 @@
    "codigo": "1.1.2.1",
    "dci": "Cefatrizina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5623,7 +644,7 @@
    "codigo": "1.1.2.2",
    "dci": "Cefonicida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5660,7 +681,7 @@
    "codigo": "1.1.2.3",
    "dci": "Cefetamet",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5677,7 +698,7 @@
    "codigo": "1.1.2.3",
    "dci": "Cefodizima sódica",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5878,7 +899,7 @@
    "codigo": "1.1.8",
    "dci": "Telitromicina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -5915,7 +936,7 @@
    "codigo": "1.1.10",
    "dci": "Lomefloxacina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6087,7 +1108,7 @@
    "codigo": "1.1.12",
    "dci": "Ácido para-aminossalicílico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6266,7 +1287,7 @@
    "codigo": "1.3.1.1",
    "dci": "Indinavir",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6287,7 +1308,7 @@
    "codigo": "1.3.1.1",
    "dci": "Nelfinavir",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6415,7 +1436,7 @@
    "codigo": "1.3.1.3",
    "dci": "Didanosina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6462,7 +1483,7 @@
    "codigo": "1.3.1.3",
    "dci": "Estavudina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6581,11 +1602,11 @@
    "dci": "Ribavirina",
    "situacao": "coberta",
    "id": "ribavirina",
-   "estado": "rascunho",
+   "estado": "traducao-automatica",
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
+    "tradução automática por rever",
     "validação clínica"
    ]
   },
@@ -6647,7 +1668,7 @@
    "codigo": "1.4.1",
    "dci": "Piperazina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6669,7 +1690,7 @@
    "codigo": "1.4.2",
    "dci": "Artesunato + mefloquina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6702,7 +1723,7 @@
    "codigo": "1.4.2",
    "dci": "Halofantrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6887,7 +1908,7 @@
    "codigo": "2.4",
    "dci": "Brometo de distigmina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -6970,7 +1991,7 @@
    "codigo": "2.5.2",
    "dci": "Mesilato de di-hidroergocriptina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7347,7 +2368,7 @@
    "codigo": "2.7",
    "dci": "Tropissetrom",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7533,7 +2554,7 @@
    "codigo": "2.9.1",
    "dci": "Halazepam",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -7937,7 +2958,7 @@
    "codigo": "2.9.3",
    "dci": "Amitriptilina + perfenazina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8347,7 +3368,7 @@
    "codigo": "2.10",
    "dci": "Flupirtina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8440,7 +3461,7 @@
    "codigo": "2.10",
    "dci": "Paracetamol + mepiramina + cafeína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8594,7 +3615,7 @@
    "codigo": "2.11",
    "dci": "Paracetamol + codeína + buclizina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8704,7 +3725,7 @@
    "codigo": "2.13.1",
    "dci": "Aceglumato de deanol + heptaminol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8738,7 +3759,7 @@
    "codigo": "2.13.1",
    "dci": "Deanol + ácido ascórbico + para-aminobenzoato de magnésio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8746,7 +3767,7 @@
    "codigo": "2.13.1",
    "dci": "Deanol + glicerofosfato de magnésio + hesperidina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8754,7 +3775,7 @@
    "codigo": "2.13.1",
    "dci": "Deanol + gluco-heptonato de cálcio + lisina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -8854,7 +3875,7 @@
    "codigo": "2.13.1",
    "dci": "Piritinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9854,7 +4875,7 @@
    "codigo": "3.4.3",
    "dci": "Nilvadipina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -9989,7 +5010,7 @@
    "codigo": "3.4.4.2.2",
    "dci": "Tertatolol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10254,7 +5275,7 @@
    "codigo": "3.6",
    "dci": "Cromocarbo dietilamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10351,7 +5372,7 @@
    "codigo": "3.6",
    "dci": "Troxerrutina + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10462,7 +5483,7 @@
    "codigo": "3.7",
    "dci": "Ciprofibrato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10470,7 +5491,7 @@
    "codigo": "3.7",
    "dci": "Etofibrato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10505,7 +5526,7 @@
    "codigo": "3.7",
    "dci": "Ácido nicotínico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10513,7 +5534,7 @@
    "codigo": "3.7",
    "dci": "Ácido nicotínico + laropiprant",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10697,7 +5718,7 @@
    "codigo": "4.1.2",
    "dci": "Cianocobalamina + sais minerais",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10841,7 +5862,7 @@
    "codigo": "4.2",
    "dci": "Molgramostim",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10891,7 +5912,7 @@
    "codigo": "4.3.1.1",
    "dci": "Parnaparina sódica",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -10899,7 +5920,7 @@
    "codigo": "4.3.1.1",
    "dci": "Reviparina sódica",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11176,7 +6197,7 @@
    "codigo": "4.3.2",
    "dci": "Estreptoquinase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11266,7 +6287,7 @@
    "codigo": "4.4.2",
    "dci": "Hemocoagulase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11374,7 +6395,7 @@
    "codigo": "5.1.1",
    "dci": "Procaterol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11512,7 +6533,7 @@
    "codigo": "5.1.3.2",
    "dci": "Zafirlucaste",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11529,7 +6550,7 @@
    "codigo": "5.1.4",
    "dci": "Diprofilina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11591,7 +6612,7 @@
    "codigo": "5.2.1",
    "dci": "Codeína + feniltoloxamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11610,7 +6631,7 @@
    "codigo": "5.2.1",
    "dci": "Dextrometorfano + efedrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11734,7 +6755,7 @@
    "codigo": "5.2.2",
    "dci": "Fenspirida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11797,7 +6818,7 @@
    "codigo": "5.2.3",
    "dci": "Erisimo officinalis",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11872,7 +6893,7 @@
    "codigo": "6.1.1",
    "dci": "Benzocaína + cloreto de cetilpiridínio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11880,7 +6901,7 @@
    "codigo": "6.1.1",
    "dci": "Benzocaína + cloreto de dequalínio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11888,7 +6909,7 @@
    "codigo": "6.1.1",
    "dci": "Brometo de domifeno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11910,7 +6931,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + benzocaína + tripsina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11918,7 +6939,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de dequalínio + cinchocaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11940,7 +6961,7 @@
    "codigo": "6.1.1",
    "dci": "Cloreto de zinco + mentol + salicilato de metilo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -11967,7 +6988,7 @@
    "codigo": "6.1.1",
    "dci": "Dectaflúor + fluoreto de sódio + olaflúor",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12026,7 +7047,7 @@
    "codigo": "6.1.1",
    "dci": "Fusafungina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12047,7 +7068,7 @@
    "codigo": "6.1.1",
    "dci": "Iodeto de tibezónio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12268,7 +7289,7 @@
    "codigo": "6.2.1",
    "dci": "Hidróxido de alumínio + hidróxido de magnésio + dimeticone",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12417,7 +7438,7 @@
    "codigo": "6.3.1",
    "dci": "Cisaprida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12507,7 +7528,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Bisacodilo + sene",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12515,7 +7536,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Cascara + sene e outras",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12536,7 +7557,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Docusato de sódio + sorbitol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12544,7 +7565,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Gelatina + glicerol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12565,7 +7586,7 @@
    "codigo": "6.3.2.1.2",
    "dci": "Maçã reineta + manitol + sene",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12606,7 +7627,7 @@
    "codigo": "6.3.2.1.3",
    "dci": "Bassorina + amieiro negro",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12855,7 +7876,7 @@
    "codigo": "6.4",
    "dci": "Propinoxato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12863,7 +7884,7 @@
    "codigo": "6.4",
    "dci": "Tiropramida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12897,7 +7918,7 @@
    "codigo": "6.6",
    "dci": "Amilase + bromoprida + lipase + pepsina + simeticone",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -12964,7 +7985,7 @@
    "codigo": "6.6",
    "dci": "Tilactase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13037,7 +8058,7 @@
    "codigo": "6.7",
    "dci": "Hidrocortisona + fenilefrina + lidocaína + tetracaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13058,7 +8079,7 @@
    "codigo": "6.7",
    "dci": "Óxido de zinco + dióxido de titânio + tetracaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13092,7 +8113,7 @@
    "codigo": "6.7",
    "dci": "Prednisolona + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13166,7 +8187,7 @@
    "codigo": "6.9.1",
    "dci": "Ácido dimecrótico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13174,7 +8195,7 @@
    "codigo": "6.9.1",
    "dci": "Galium molugo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13433,7 +8454,7 @@
    "codigo": "7.1.3",
    "dci": "Cloroquinaldol + promestrieno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13455,7 +8476,7 @@
    "codigo": "7.1.3",
    "dci": "Policresuleno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13472,7 +8493,7 @@
    "codigo": "7.2.3",
    "dci": "Isoxsuprina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13591,7 +8612,7 @@
    "codigo": "7.4.2.1",
    "dci": "Mepartricina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13599,7 +8620,7 @@
    "codigo": "7.4.2.1",
    "dci": "Pygeum africanum + sabal serulata",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -13792,7 +8813,7 @@
    "codigo": "8.1.1",
    "dci": "Prolactina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14468,7 +9489,7 @@
    "codigo": "8.5.1.1",
    "dci": "Estradiol + gestodeno",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14777,7 +9798,7 @@
    "codigo": "8.5.1.3",
    "dci": "Promegestona",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -14931,7 +9952,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -14963,7 +9983,7 @@
    "codigo": "9.1.2",
    "dci": "Bendazac",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15094,7 +10114,7 @@
    "codigo": "9.1.5",
    "dci": "Proglumetacina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15201,7 +10221,7 @@
    "codigo": "9.1.10",
    "dci": "Ácido flufenâmico + ácido",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15209,7 +10229,7 @@
    "codigo": "9.1.10",
    "dci": "Ácido flufenâmico + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15217,7 +10237,7 @@
    "codigo": "9.1.10",
    "dci": "Ácido salicílico + “heparinóide”",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15319,7 +10339,7 @@
    "codigo": "9.1.10",
    "dci": "Heparina sódica + salicilato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15358,7 +10378,7 @@
    "codigo": "9.1.10",
    "dci": "Nicoboxil + nonivamida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15402,7 +10422,7 @@
    "codigo": "9.1.10",
    "dci": "Proglumetacina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15437,7 +10457,7 @@
    "codigo": "9.1.10",
    "dci": "Salicilato de glicol + mentol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15487,7 +10507,7 @@
    "codigo": "9.2",
    "dci": "Aurotiomalato de sódio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15601,7 +10621,7 @@
    "codigo": "9.5",
    "dci": "Bromelaína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15609,7 +10629,7 @@
    "codigo": "9.5",
    "dci": "Quimotripsina + tripsina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15617,7 +10637,7 @@
    "codigo": "9.5",
    "dci": "Serrapeptase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15778,7 +10798,7 @@
    "codigo": "9.6.4",
    "dci": "Ranelato de estrôncio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -15897,7 +10917,7 @@
    "codigo": "10.1.1",
    "dci": "Oxatomida",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16189,7 +11209,7 @@
    "codigo": "11.3.1.2",
    "dci": "Cocarboxilase",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16197,7 +11217,7 @@
    "codigo": "11.3.1.2",
    "dci": "Fitina + glutamina + tiamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16205,7 +11225,7 @@
    "codigo": "11.3.1.2",
    "dci": "Pangamato de cálcio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16227,7 +11247,7 @@
    "codigo": "11.3.1.3",
    "dci": "Alfatocoferol + piridoxina + retinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16248,7 +11268,7 @@
    "codigo": "11.3.1.3",
    "dci": "Cobamamida + cocarboxilase + piridoxina + riboflavina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16310,7 +11330,7 @@
    "codigo": "11.3.1.3",
    "dci": "Vitaminas do complexo b + glutamina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16381,7 +11401,7 @@
    "codigo": "11.3.2.1.1",
    "dci": "Fosfato tricálcico + colecalciferol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16389,7 +11409,7 @@
    "codigo": "11.3.2.1.1",
    "dci": "Gluconato de cálcio + hidrogenofosfato de cálcio + colecalciferol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16397,7 +11417,7 @@
    "codigo": "11.3.2.1.1",
    "dci": "Hidrogenofosfato de cálcio + colecalciferol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16512,7 +11532,7 @@
    "codigo": "11.3.3",
    "dci": "Multivitaminas + sais minerais",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16677,7 +11697,7 @@
    "codigo": "13.1.1",
    "dci": "Cloreto de benzalcónio",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16758,7 +11778,7 @@
    "codigo": "13.1.2",
    "dci": "Clioquinol + ácido salicílico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16780,7 +11800,7 @@
    "codigo": "13.1.2",
    "dci": "Retapamulina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16897,7 +11917,7 @@
    "codigo": "13.1.3",
    "dci": "Omoconazol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -16969,7 +11989,7 @@
    "codigo": "13.1.3",
    "dci": "Tolnaftato",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17012,7 +12032,7 @@
    "codigo": "13.1.4",
    "dci": "Tromantadina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17045,7 +12065,7 @@
    "codigo": "13.1.5",
    "dci": "Fenotrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17064,7 +12084,7 @@
    "codigo": "13.2.1",
    "dci": "Ácido láctico + lecitina de soja",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17079,7 +12099,7 @@
    "codigo": "13.2.1",
    "dci": "Ictiol + óleo de soja",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17099,7 +12119,7 @@
    "codigo": "13.2.1",
    "dci": "Óxido de zinco + ácido bórico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17119,7 +12139,7 @@
    "codigo": "13.2.1",
    "dci": "Ureia + ácido láctico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17127,7 +12147,7 @@
    "codigo": "13.2.3",
    "dci": "Ácido bórico + ácido salicílico + óxido de zinco e outras",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17201,7 +12221,7 @@
    "codigo": "13.3.1",
    "dci": "Ditranol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17344,7 +12364,7 @@
    "codigo": "13.4.2.1",
    "dci": "Eritromicina + isotretinoína",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17558,7 +12578,7 @@
    "codigo": "13.5",
    "dci": "Probutato de hidrocortisona",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17588,7 +12608,7 @@
    "codigo": "13.6",
    "dci": "Betametasona + clioquinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17674,7 +12694,7 @@
    "codigo": "13.6",
    "dci": "Difluocortolona + cloroquinaldol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17722,7 +12742,7 @@
    "codigo": "13.6",
    "dci": "Hidrocortisona + natamicina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17743,7 +12763,7 @@
    "codigo": "13.7",
    "dci": "Benzocaína + foliculina + retinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17789,7 +12809,7 @@
    "codigo": "13.7",
    "dci": "Fenoxietanol + triticum",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17810,7 +12830,7 @@
    "codigo": "13.7",
    "dci": "Óxido de zinco + óleo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -17949,7 +12969,7 @@
    "codigo": "13.8.2",
    "dci": "Difenidramina + calamina + cânfora",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18054,7 +13074,7 @@
    "codigo": "13.8.6",
    "dci": "Cistina + retinol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18104,7 +13124,7 @@
    "codigo": "14.1.1",
    "dci": "Lisozima + tonzilamina + isobenzidrina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18455,7 +13475,7 @@
    "codigo": "15.1.1",
    "dci": "Fluorometolona + neomicina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18572,7 +13592,7 @@
    "codigo": "15.1.1",
    "dci": "Prednisolona + neomicina + polimixina b",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18672,7 +13692,7 @@
    "codigo": "15.2.1",
    "dci": "Rimexolona",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18680,7 +13700,7 @@
    "codigo": "15.2.2",
    "dci": "Bendazac",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -18953,7 +13973,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -19010,7 +14029,7 @@
    "codigo": "15.4.3",
    "dci": "Levobunolol",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19159,7 +14178,7 @@
    "codigo": "15.6.1",
    "dci": "Álcool polivinílico",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19230,7 +14249,7 @@
    "codigo": "15.6.3",
    "dci": "Água de hamamelis",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19238,7 +14257,7 @@
    "codigo": "15.6.3",
    "dci": "Pirenoxina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19290,7 +14309,6 @@
    "porConfirmar": [
     "marcas",
     "apres",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -19325,7 +14343,7 @@
    "codigo": "16.1.3",
    "dci": "Tegafur + uramustina",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19346,7 +14364,7 @@
    "codigo": "16.1.5",
    "dci": "Teniposido",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19606,7 +14624,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -19615,7 +14632,7 @@
    "codigo": "16.3",
    "dci": "Glicofosfopeptical",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19659,7 +14676,7 @@
    "codigo": "16.3",
    "dci": "Interferão alfa-2b",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {
@@ -19760,7 +14777,6 @@
    "estado": "rascunho",
    "porConfirmar": [
     "marcas/apresentações do Infomed por rever",
-    "texto clínico: ind, pos, ir, ih, ped, ci, prec, intx, ea, gr, al",
     "validação clínica"
    ]
   },
@@ -20032,7 +15048,7 @@
    "codigo": "18.1",
    "dci": "Vacina viva contra o sarampo",
    "situacao": "excluida",
-   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-21); excluída por decisão do RG de 17-12-2026",
+   "motivo": "sem medicamento autorizado e comercializado em Portugal (Infomed, 2026-12-28); excluída por decisão do RG de 17-12-2026",
    "automatica": true
   },
   {

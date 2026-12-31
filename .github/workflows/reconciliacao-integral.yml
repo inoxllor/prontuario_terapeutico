@@ -64,10 +64,10 @@ jobs:
           python3 -u scripts/enriquecer_cima.py --inventario /tmp/inv.json --secoes --saida /tmp/cima.json
           python3 -u scripts/gerar_rascunhos_cima.py --entrada /tmp/cima.json --data "$HOJE" \
             --secoes-saida "docs/revisoes/cima/$DIA-secoes-auto.json.gz" --relatorio /tmp/rascunhos.json --aplicar
-      - name: 3. Associações a partir dos componentes
+      - name: 3. Associações a partir dos componentes (só relatório; uma ficha só entra com texto, D56)
         run: |
           node scripts/reconciliar.mjs --inventario /tmp/inv.json > /dev/null
-          node scripts/montar_associacoes.mjs --inventario /tmp/inv.json --data "$(date +%d-%m-%Y)" --relatorio /tmp/assoc.json --aplicar
+          node scripts/montar_associacoes.mjs --inventario /tmp/inv.json --data "$(date +%d-%m-%Y)" --relatorio /tmp/assoc.json
       - name: 4. EMA (RCM em português)
         run: |
           curl -fsSL --retry 3 -A "prontuario-terapeutico-ci" -o /tmp/ema.xlsx "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
@@ -126,7 +126,7 @@ jobs:
           r = json.load(open('/tmp/rascunhos.json')); a = json.load(open('/tmp/assoc.json')); e = json.load(open('/tmp/ema.json'))
           m = c["mercado"]
           print(f"Reconciliação integral automática. **Têm ficha {m['comFicha']} das {m['total']} substâncias e associações comercializadas em Portugal ({m['cobertura']})**; da lista do Despacho de 2014, {c['cobertura']} ({c['cobertas']} de {c['relevantes']}). Cobertura não é validação: nada aqui fica validado.\n")
-          print(f"- Fichas novas: CIMA {len(r['novas'])}, associações por componentes {len(a['novas'])}, EMA {len(e['novas'])}.")
+          print(f"- Fichas novas: CIMA {len(r['novas'])}, EMA {len(e['novas'])}. Associações sem ficha nem RCM encontrado: {len(a['novas'])}.")
           print(f"- Da lista de 2014, sem ficha: {c['semFicha']} ({c['aConfirmarInfomed']} só com o Infomed/RCM português).")
           import os
           ler = lambda p: json.load(open(p)) if os.path.exists(p) else None
