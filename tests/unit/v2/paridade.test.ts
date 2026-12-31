@@ -51,9 +51,9 @@ const fichas = brutas.map((x) => normalizarFicha(x)!) as FichaV1[];
 const c: Classificacao = { grupos: {}, ...PT, revisaoBase: null };
 const pt = listaPT(c);
 
-interface BandaV1 { t: string; lo: number | null; hi: number | null; tfg: boolean; cont: boolean }
+interface BandaV1 { t: string; lo: number | null; hi: number | null; tfg: boolean; cont: boolean; ctx: string | null }
 const renalV1 = vm.runInNewContext([
-  ...["function bands(", "const BAND_COND=", "function bandFora(", "function bandHits(", "function bandEm(", "const BAND_P=", "const BAND_UN=", "function bandLim0(", "const BAND_KW=", "function bandKw(", "function bandLim("].map(trecho),
+  ...["function bands(", "const BAND_COND=", "function bandPartir(", "function bandSemAp(", "const BAND_SO=", "const BAND_SR=", "const BAND_POP=", "const BAND_SEG=", "function bandCab(", "function bandHits(", "function bandEm(", "const BAND_P=", "const BAND_UN=", "function bandLim0(", "const BAND_KW=", "function bandKw(", "function bandLim("].map(trecho),
   "({bands,bandHits})",
 ].join("\n")) as { bands: (s?: string) => BandaV1[]; bandHits: (B: BandaV1[], r: { cg: number; egfr: number }) => { b: BandaV1 }[] };
 
@@ -77,6 +77,7 @@ describe("paridade v1 ↔ v2", () => {
   });
   it("escalões renais: a mesma divisão do texto em todas as fichas", () => {
     for (const d of fichas) expect(escaloes(d.ir).map((e) => e.texto), d.id).toEqual(Array.from(renalV1.bands(d.ir), (b) => b.t));
+    for (const d of fichas) expect(escaloes(d.ir).map((e) => [e.contexto, e.usaTfg]), d.id).toEqual(Array.from(renalV1.bands(d.ir), (b) => [b.ctx, b.tfg]));
   });
   it("escalões renais: os mesmos limites e as mesmas regras destacadas, em todas as fichas e de 3 a 120 mL/min", () => {
     for (const d of fichas) {
