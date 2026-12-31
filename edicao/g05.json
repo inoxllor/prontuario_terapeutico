@@ -1998,5 +1998,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/orkambi-epar-product-information_pt.pdf",
   "fonte": "RCM português de Orkambi (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "erdosteina",
+  "dci": "Erdosteína",
+  "grupo": 5,
+  "cod": "5.2.2",
+  "marcas": "Milid [Infomed, 21-12-2026; não validado]",
+  "apres": "Cápsula 300 mg; Comprimido dispersível 300 mg [Infomed, 21-12-2026; não validado]",
+  "ind": "Infeções respiratórias agudas e exacerbações de DPOC com hipersecreção.",
+  "ea": "Frequentes: dor epigástrica.\nPouco frequentes: cefaleia, dispneia, alterações do paladar, náuseas, vómitos, diarreia, urticária, eritema, edema, eczema.\nGraves: angioedema e reações de hipersensibilidade.",
+  "ci": "Hipersensibilidade à erdosteína ou a qualquer excipiente. Úlcera péptica ativa. Cirrose hepática. Deficiência de cistationina-sintetase. Depuração da creatinina < 25 ml/min e insuficiência hepática grave (falta de dados). Crianças com menos de 2 anos.",
+  "prec": "Insuficiência hepática ligeira: não passar de 300 mg/dia.\nO cheiro a enxofre é da substância ativa e não significa que o produto esteja alterado.\nComprimido dispersível: tem lactose e amarelo sunset (E110), que pode causar reações alérgicas.",
+  "intx": "Sem interações notificadas; pode ser associada a antibióticos e a broncodilatadores.",
+  "int": [],
+  "pos": "Infeções respiratórias agudas e exacerbações de DPOC: 300 mg PO 2–3×/dia. Máx.: 3 tomas/dia, até 10 dias.\nAdministração: cápsulas inteiras, com um copo de água; comprimido dispersível dissolvido num copo de água, mexer e beber logo.",
+  "ir": "ClCr < 25 ml/min: contraindicado (falta de dados). ClCr ≥ 25 ml/min: sem recomendações específicas no RCM.",
+  "ih": "Ligeira: máx. 300 mg/dia. Grave ou cirrose: contraindicado.",
+  "ped": "Adolescentes, cápsulas: 300 mg PO de manhã e à noite.\nCrianças ≥ 2 anos: o RCM não indica dose.\n< 2 anos: contraindicado (risco de obstrução brônquica).",
+  "gr": "Desaconselhado: segurança não estabelecida.",
+  "al": "Desaconselhado.",
+  "tags": "rascunho-infomed",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=56910&tipo_doc=rcm",
+  "fonte": "RCM português de Milid 300 mg comprimido dispersível (Infomed, MED ID 56910), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
 }
 ]

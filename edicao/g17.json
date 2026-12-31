@@ -506,5 +506,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/exjade-epar-product-information_pt.pdf",
   "fonte": "RCM português de Exjade (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 30-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "glucarpidase",
+  "dci": "Glucarpidase",
+  "grupo": 17,
+  "sub": "Antídotos",
+  "marcas": "Voraxaze [Infomed, 21-12-2026; não validado]",
+  "apres": "Pó para solução injetável 1000 U.I./ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Redução da concentração plasmática tóxica de metotrexato em adultos e crianças (≥ 28 dias) com eliminação retardada do metotrexato ou em risco da sua toxicidade.",
+  "ea": "Pouco frequentes: sensação de ardor, cefaleia, parestesia, afrontamento, sensação de calor.\nRaros: hipersensibilidade, hipotensão, sonolência, tremor, hipoestesia, derrame pleural, aperto da garganta, dor abdominal, diarreia, náuseas, vómitos, prurido, erupção cutânea, pirexia.\nGraves: reação anafilática (muito rara), cristalúria.",
+  "ci": "Hipersensibilidade à glucarpidase ou a qualquer excipiente.",
+  "prec": "Nas 48 h seguintes, medir o metotrexato por cromatografia (HPLC): os imunoensaios dão valores falsamente altos, por interferência do metabolito DAMPA. Sem HPLC, basear o ácido folínico na amostra colhida antes da glucarpidase.\nNão reverte a lesão renal já existente: manter hidratação, alcalinização da urina e medição do metotrexato.\nPossíveis reações alérgicas: ter suporte médico pronto.\nRegistar o nome e o lote.",
+  "intx": "Ácido folínico: a glucarpidase baixa a sua concentração e o efeito de resgate; separar 2 h.\nOutros análogos do folato e inibidores do seu metabolismo: concentrações reduzidas.",
+  "int": [],
+  "pos": "Eliminação retardada ou risco de toxicidade do metotrexato: 50 U/kg IV em bólus de 5 minutos, em dose única.\nQuando dar: sem demora, de preferência 48–60 h depois do início da perfusão de metotrexato; seguir o protocolo local.\nMetotrexato ≤ 1 g/m² em 36–42 h: dar com ≥ 5 µM às 48 h.\nMetotrexato 1–8 g/m² em 24 h: dar com ≥ 30 µM às 36 h, ≥ 10 µM às 42 h ou ≥ 5 µM às 48 h.\nMetotrexato 8–12 g/m² em ≤ 6 h: dar com ≥ 50 µM às 24 h, ≥ 30 µM às 36 h, ≥ 10 µM às 42 h ou ≥ 5 µM às 48 h.\nPerfusões breves de metotrexato: com 3–3,5 g/m², ponderar com ≥ 20 µM às 24 h ou ≥ 5 µM às 48 h; com 5 g/m², com ≥ 10 µM às 36 h ou ≥ 6 µM às 48 h.\nÁcido folínico: não dar nas 2 h antes nem nas 2 h depois; continuar a seguir, com hidratação e alcalinização da urina.\nAdministração: reconstituir cada frasco de 1000 U com 1 ml de cloreto de sódio a 0,9 %, logo antes de usar; não diluir mais. Lavar a via antes e depois.",
+  "ir": "Sem ajuste, mesmo com ClCr < 30 ml/min.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "≥ 28 dias: 50 U/kg IV em bólus de 5 minutos, em dose única, como nos adultos.\n< 28 dias: sem dados.",
+  "gr": "Sem dados. Usar só se for claramente necessário; o metotrexato é contraindicado na gravidez.",
+  "al": "Não se sabe se passa para o leite; decidir entre interromper a amamentação e não fazer o tratamento.",
+  "tags": "rascunho-ema",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/voraxaze-epar-product-information_pt.pdf",
+  "fonte": "RCM português de Voraxaze (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
 }
 ]

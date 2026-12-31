@@ -7871,5 +7871,15 @@
   ,"trastuzumab-emtansina": {"codigos": ["L01FD03"], "nomes": ["trastuzumab emtansine"], "ema": [{"nome": "Kadcyla", "numero": "EMEA/H/C/002389", "atc": "L01FD03", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kadcyla"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"tremelimumab": {"codigos": ["L01FX20"], "nomes": ["tremelimumab"], "ema": [{"nome": "Imjudo", "numero": "EMEA/H/C/006016", "atc": "L01FX20", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imjudo"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
   ,"zolbetuximab": {"codigos": ["L01FX31"], "nomes": ["zolbetuximab"], "ema": [{"nome": "Vyloy", "numero": "EMEA/H/C/005868", "atc": "L01FX31", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyloy"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"glicerofosfato-de-sodio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"glucarpidase": {"codigos": ["V03AF09"], "nomes": ["glucarpidase"], "ema": [{"nome": "Voraxaze", "numero": "EMEA/H/C/005467", "atc": "V03AF09", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/voraxaze"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"valganciclovir": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"iodixanol": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"carmustina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"paclitaxel": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"aminolevulinato-de-metilo": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"pegaspargase": {"codigos": ["L01XX24"], "nomes": ["pegaspargase"], "ema": [{"nome": "Oncaspar", "numero": "EMEA/H/C/003789", "atc": "L01XX24", "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oncaspar"}], "concordaEma": true, "nota": "Código ATC da lista de medicamentos da EMA; confirmar no índice ATC/DDD da OMS."}
+  ,"lauromacrogol-400": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
+  ,"erdosteina": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "Código ATC por confirmar no índice da OMS."}
  }
 }

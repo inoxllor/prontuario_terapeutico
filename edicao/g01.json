@@ -4431,5 +4431,28 @@
 "tags": "rascunho-ema, traducao-automatica",
 "rcm": "https://www.ema.europa.eu/pt/documents/product-information/isentress-epar-product-information_pt.pdf",
 "fonte": "RCM português de Isentress (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+"id": "valganciclovir",
+"dci": "Valganciclovir",
+"grupo": 1,
+"cod": "1.3.2",
+"marcas": "Rovalcyte; genéricos (3 titulares) [Infomed, 21-12-2026; não validado]",
+"apres": "Comprimido revestido por película 450 mg; Pó para solução oral 50 mg/ml [Infomed, 21-12-2026; não validado]",
+"ind": "Retinite por citomegalovírus (CMV) em adultos com SIDA: tratamento de indução e de manutenção.\nPrevenção da doença por CMV em adultos e crianças (do nascimento aos 18 anos), CMV negativos, que receberam um transplante de órgão sólido de dador CMV positivo.",
+"ea": "Muito frequentes: neutropenia, anemia, candidíase, infeção respiratória superior, diminuição do apetite, cefaleia, tosse, dispneia, diarreia, náuseas, vómitos, dor abdominal, dermatite, pirexia, fadiga.\nFrequentes: trombocitopenia, leucopenia, pancitopenia, sépsis, gripe, infeção urinária, celulite, hipersensibilidade, depressão, ansiedade, confusão, insónia, neuropatia periférica, tonturas, convulsões, descolamento da retina, alterações hepáticas, diminuição da depuração da creatinina.\nGraves: neutropenia grave, falência da medula óssea, anemia aplástica, agranulocitose, reação anafilática, pancreatite, falência renal, convulsões, descolamento da retina (só em doentes com VIH e retinite por CMV).",
+"ci": "Hipersensibilidade ao valganciclovir, ao ganciclovir ou a qualquer excipiente. Amamentação.",
+"prec": "Mielossupressão: leucopenia, neutropenia, anemia, trombocitopenia e anemia aplástica graves. Hemograma com plaquetas durante o tratamento, mais frequente na insuficiência renal; ponderar fatores de crescimento ou interromper.\nPotencialmente teratogénico, carcinogénico e tóxico para a fertilidade: contraceção eficaz na mulher durante o tratamento e pelo menos 30 dias depois; no homem, preservativo durante o tratamento e pelo menos 90 dias depois.\nPossível reação cruzada com aciclovir, penciclovir, valaciclovir e famciclovir.\nCuidado com citopenia prévia e com radioterapia.\nPrevenção para lá de 100 dias: maior risco de leucopenia e neutropenia.\nSolução oral com benzoato de sódio: pode agravar a icterícia no recém-nascido.",
+"intx": "Imipenem + cilastatina: convulsões; não associar, salvo se o benefício for superior ao risco.\nProbenecida: aumenta a exposição ao ganciclovir; vigiar a toxicidade.\nDidanosina: aumentam os níveis de didanosina; vigiar a toxicidade.\nZidovudina: neutropenia e anemia aditivas; pode não ser tolerada na dose completa.\nOutros mielossupressores ou nefrotóxicos (tenofovir, adefovir, ciclosporina, tacrolimus, micofenolato de mofetil, doxorrubicina, vinblastina, vincristina, hidroxiureia, trimetoprim com sulfonamida, dapsona, anfotericina B, flucitosina, pentamidina): toxicidade aditiva; associar só se o benefício for superior ao risco.",
+"int": [],
+"pos": "Retinite por CMV, indução: 900 mg PO 2×/dia, com alimentos, durante 21 dias.\nRetinite por CMV, manutenção ou retinite inativa: 900 mg PO 1×/dia. Duração individual; se a retinite piorar, pode repetir-se a indução.\nPrevenção de CMV no transplante renal: 900 mg PO 1×/dia, a começar nos primeiros 10 dias depois do transplante, até 100 dias; pode ir até 200 dias.\nPrevenção de CMV noutro transplante de órgão: 900 mg PO 1×/dia, a começar nos primeiros 10 dias, até 100 dias.\nNão iniciar com neutrófilos < 500/µl, plaquetas < 25000/µl ou hemoglobina < 8 g/dl.\nIdosos: sem estudos acima dos 65 anos; ajustar à função renal.\nAdministração: respeitar rigorosamente a dose, pelo risco de sobredosagem. Evitar o contacto da pele e dos olhos com o pó e a solução (teratogénico).",
+"ir": "Indução: ClCr ≥ 60: 900 mg 2×/dia; 40–59: 450 mg 2×/dia; 25–39: 450 mg 1×/dia; 10–24: 225 mg 1×/dia; < 10: 200 mg 3×/semana, após diálise.\nManutenção e prevenção: ClCr ≥ 60: 900 mg 1×/dia; 40–59: 450 mg 1×/dia; 25–39: 225 mg 1×/dia; 10–24: 125 mg 1×/dia; < 10: 100 mg 3×/semana, após diálise.\nAs doses de 225 mg ou menos precisam da solução oral.",
+"ih": "Segurança e eficácia não estabelecidas em doentes com doença hepática.",
+"ped": "Prevenção de CMV no transplante, do nascimento aos 16 anos: dose diária em mg = 7 × superfície corporal (Mosteller) × depuração da creatinina (Schwartz, no máximo 150 ml/min/1,73 m²), PO 1×/dia. Máx.: 900 mg/dia. Arredondar aos 25 mg mais próximos.\nComeçar 10 dias depois do transplante: até 200 dias no transplante renal e até 100 dias nos outros.\n> 16 anos: dose de adulto.\nPreferir a solução oral de 50 mg/ml. Rever a dose com o peso, a altura e a creatinina.\nRetinite por CMV: não estabelecido em crianças.",
+"gr": "Não usar, salvo se o benefício para a mãe for superior ao risco de teratogenicidade. Contraceção eficaz durante o tratamento e pelo menos 30 dias depois.",
+"al": "Contraindicado: interromper a amamentação durante o tratamento.",
+"tags": "rascunho-infomed",
+"rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=43367&tipo_doc=rcm",
+"fonte": "RCM português de Rovalcyte 50 mg/ml pó para solução oral (Infomed, MED ID 43367), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
 }
 ]

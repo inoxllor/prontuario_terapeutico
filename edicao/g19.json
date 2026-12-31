@@ -1036,5 +1036,28 @@
   "tags": "rascunho-infomed, traducao-automatica",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=30881&tipo_doc=rcm",
   "fonte": "RCM português de Tuberculina PPD RT 23 AJV 0.0004 mg/ml solução injetável (Infomed, MED ID 30881), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM português (Infomed); não revisto por humano."
+},
+{
+  "id": "iodixanol",
+  "dci": "Iodixanol",
+  "grupo": 19,
+  "cod": "19.1.1",
+  "marcas": "Visipaque 270, Visipaque 320 [Infomed, 21-12-2026; não validado]",
+  "apres": "Solução injetável 550 mg/ml, 652 mg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Meio de contraste radiológico, só para diagnóstico.\nAdultos: cardioangiografia, angiografia cerebral, arteriografia periférica, angiografia abdominal, urografia, venografia, TC, mielografia lombar, torácica e cervical, artrografia, histerossalpingografia e estudos do tubo digestivo.\nCrianças: cardioangiografia, urografia, TC e estudos do tubo digestivo.",
+  "ea": "Pouco frequentes: hipersensibilidade, cefaleia, rubor, náuseas, vómitos, erupção, prurido, urticária, sensação de calor, dor no peito, lesão renal aguda.\nHisterossalpingografia: hemorragia vaginal (muito frequente), cefaleia, náuseas, pirexia (frequentes).\nGraves: choque anafilático, enfarte do miocárdio, arritmias, paragem cardíaca, convulsões, encefalopatia, coma, cegueira cortical transitória, síndrome de Stevens-Johnson, necrólise epidérmica tóxica, pancreatite aguda, meningite química (via intratecal).",
+  "ci": "Hipersensibilidade ao iodixanol ou a qualquer excipiente. Tirotoxicose declarada. Histerossalpingografia: gravidez e doença inflamatória pélvica aguda.",
+  "prec": "Reações de hipersensibilidade, por vezes fatais ou tardias: acesso venoso, meios de reanimação e vigilância de pelo menos 30 minutos. Ponderar pré-medicação se houver alergia, asma ou reação anterior a contrastes.\nRim: maior risco com doença renal, diabetes, mieloma múltiplo e desidratação.\nTiroide: risco de tirotoxicose no hipertiroidismo latente ou bócio nodular; hipotiroidismo transitório nas crianças pequenas.\nEncefalopatia por contraste: interromper e tratar. Cuidado no AVC agudo, epilepsia, tumores cerebrais e barreira hematoencefálica alterada.\nCuidado em utentes com doença cardíaca grave ou hipertensão pulmonar, homocistinúria, miastenia gravis e feocromocitoma (dar bloqueadores alfa antes).\nMielografia: deitado com a cabeça e o tórax elevados a 20º durante 1 hora; manter a cabeça elevada nas 6 horas seguintes.",
+  "intx": "Metformina: risco de acidose láctica se a função renal piorar; ver insuficiência renal.\nBloqueadores beta: reações anafiláticas mais graves e com pior resposta à adrenalina; vigiar.\nInterleucina-2 (menos de 2 semanas antes): mais reações tardias.\nProvas da função tiroideia: alteradas durante semanas. Bilirrubina, proteínas, ferro, cobre, cálcio e fosfato: não dosear no dia do exame.",
+  "int": [],
+  "pos": "Doses-guia por exame, com as soluções de 270 ou 320 mg I/ml; ajustar à idade, ao peso e à técnica. As doses intra-arteriais são por injeção e podem repetir-se.\nArteriografia, via intra-arterial: cerebral seletiva, 5–10 ml (preferir 270 mg I/ml); aortografia, 40–60 ml; periférica, 30–60 ml; visceral seletiva, 10–40 ml a 270 mg I/ml.\nCardioangiografia, via intra-arterial, a 320 mg I/ml: ventrículo esquerdo e aorta, 30–60 ml; coronária seletiva, 4–8 ml.\nUrografia: 40–80 ml IV.\nVenografia: 50–150 ml IV por perna, a 270 mg I/ml.\nTC: cabeça, 50–150 ml IV; corpo, 75–150 ml IV.\nMielografia, via intratecal: 10–12 ml a 270 mg I/ml ou 10 ml a 320 mg I/ml. Máx.: 3,2 g de iodo.\nArtrografia: 1–15 ml a 270 mg I/ml.\nHisterossalpingografia: 5–10 ml a 270 mg I/ml.\nTubo digestivo, PO, a 320 mg I/ml: geral, 80–200 ml; esófago, 10–200 ml; estômago, 20–200 ml.\nIdosos: doses de adulto.\nAdministração: hidratar antes e depois. Vigiar pelo menos 30 minutos.",
+  "ir": "Precaução: hidratar, usar a dose mínima, evitar nefrotóxicos e não repetir até a função renal recuperar. Hemodiálise: pode usar-se, sem horário especial.\nTFG < 30 ml/min/1,73 m²: evitar.\nCom metformina: via IV e TFG ≥ 45, manter; via intra-arterial com TFG 30–59, ou via IV com TFG 30–44, suspender 48 h antes e retomar 48 h depois se a função renal não piorar.",
+  "ih": "Grave: precaução (eliminação mais lenta). Sem ajuste indicado no RCM.",
+  "ped": "Cardioangiografia, via intra-arterial: dose conforme a idade, o peso e a patologia. Máx.: 10 ml/kg no total.\nUrografia, < 7 kg: 2–4 ml/kg IV. Urografia, > 7 kg: 2–3 ml/kg IV. Máx.: 50 ml.\nTC da cabeça e do corpo: 2–3 ml/kg IV, até 50 ml; em alguns casos, até 150 ml.\nTubo digestivo: PO, 5 ml/kg (10–240 ml); via retal, 30–400 ml.\nAvaliar a função tiroideia depois do exame em todas as crianças com menos de 3 anos.",
+  "gr": "Não usar, salvo se o benefício for superior ao risco e o exame for essencial. Vigiar a função tiroideia do recém-nascido exposto.",
+  "al": "Pode manter-se a amamentação.",
+  "tags": "rascunho-infomed",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=26588&tipo_doc=rcm",
+  "fonte": "RCM português de Visipaque 270 550 mg/ml solução injetável (Infomed, MED ID 26588), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
 }
 ]
