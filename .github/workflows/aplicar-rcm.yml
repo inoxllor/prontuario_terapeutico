@@ -1,0 +1,103 @@
+name: Vigiar RCM — aplicar propostas aceites
+
+# Dispara quando o dono do repositório comenta /aplicar num issue «RCM alterados» (D60). Aplica só as propostas
+# marcadas e abre um PR. Não valida fichas nem mexe na validação das que já a têm.
+on:
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Número do issue"
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: aplicar-rcm
+  cancel-in-progress: false
+
+jobs:
+  aplicar:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.actor == 'inoxllor') ||
+      (github.event_name == 'issue_comment' &&
+      !github.event.issue.pull_request &&
+      contains(github.event.issue.labels.*.name, 'rcm-alterado') &&
+      startsWith(github.event.comment.body, '/aplicar') &&
+      github.event.comment.user.login == 'inoxllor' &&
+      github.event.comment.author_association == 'OWNER')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ISSUE: ${{ github.event.issue.number || github.event.inputs.issue }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Com o GITHUB_TOKEN, o GitHub não corre os checks do PR; com o BOT_TOKEN, corre (D41).
+          token: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - name: Ler o issue e aplicar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          # O corpo é lido de novo pela API e nunca interpolado no shell.
+          gh api "repos/${GITHUB_REPOSITORY}/issues/${ISSUE}" > /tmp/issue.json
+          python3 - <<'PY'
+          import json, re, sys
+          i = json.load(open('/tmp/issue.json'))
+          m = re.match(r'<!-- rcm-alterado:(\d{4}-\d\d-\d\d(?:-\d+)?) -->', i['body'] or '')
+          if not m or i['user']['login'] != 'github-actions[bot]' or 'rcm-alterado' not in [l['name'] for l in i['labels']]:
+              sys.exit('Não é um issue de RCM alterados criado pelo bot.')
+          open('/tmp/corpo.md', 'w').write(i['body'])
+          open('/tmp/lote', 'w').write(m[1])
+          PY
+          git fetch --depth=1 origin dados/rcm
+          git show "FETCH_HEAD:propostas/$(cat /tmp/lote).json" > /tmp/propostas.json
+          node scripts/rcm/aplicar.mjs --corpo /tmp/corpo.md --propostas /tmp/propostas.json --revisor RG --relatorio /tmp/r.json
+      - name: Conferir com a fonte, validar dados e testes
+        run: |
+          VERSOES_AUTOR="RG" node scripts/versoes.mjs --atualizar
+          python3 scripts/verificar_posologia.py --desde HEAD
+          npm run validar
+          npm test -- --run
+      - name: Abrir PR e responder no issue
+        env:
+          GH_TOKEN: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 - > /tmp/resposta.md <<'PY'
+          import json
+          r = json.load(open('/tmp/r.json'))
+          print(f"Aplicadas: {len(r['aplicadas'])} ({', '.join('`'+i+'`' for i in r['aplicadas']) or 'nenhuma'}).")
+          for x in r['recusadas']:
+              print(f"- Não aplicada: `{x['id']}` ({x['motivo']})")
+          PY
+          if [ -z "$(git status --porcelain edicao)" ]; then gh issue comment "$ISSUE" --body-file /tmp/resposta.md; exit 0; fi
+          RAMO="rcm/issue-${ISSUE}-${{ github.run_id }}"
+          git config user.name "rcm-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$RAMO"
+          git add edicao versoes.json docs/revisoes/vigilancia
+          git commit -m "data(rcm): atualizar fichas segundo os RCM alterados (issue #${ISSUE})"
+          git push origin "$RAMO"
+          { echo "Propostas aceites pelo RG no issue #${ISSUE} (D60)."; echo; cat /tmp/resposta.md; echo; echo "\`validada\` e \`revisor\` não mudam."; } > /tmp/pr.md
+          URL=$(gh pr create --base main --head "$RAMO" --title "Fichas atualizadas segundo o RCM (issue #${ISSUE})" --body-file /tmp/pr.md)
+          gh workflow run testes.yml --ref "$RAMO" || true
+          gh pr merge "$URL" --auto --squash || true
+          { cat /tmp/resposta.md; echo; echo "PR: $URL"; } > /tmp/resp2.md
+          gh issue comment "$ISSUE" --body-file /tmp/resp2.md
+      - name: Avisar se falhou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue comment "$ISSUE" --body "Não consegui aplicar as propostas. Nenhuma ficha mudou. [Registo](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"

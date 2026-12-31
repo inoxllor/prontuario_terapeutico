@@ -300,9 +300,9 @@ def verificar(campos: dict, secoes: dict, nome: str = "") -> dict:
 
 
 def ler_secoes(raiz: Path = RAIZ) -> dict:
-    """Secções por id; o RCM português (Infomed) prevalece (D31)."""
+    """Secções por id; o RCM português (Infomed) prevalece (D31), e a versão com que a ficha foi atualizada prevalece sobre todas (D60)."""
     out: dict = {}
-    for p in sorted((raiz / "docs" / "revisoes").glob("*/*.json.gz"), key=lambda c: ("infomed" in str(c), str(c))):
+    for p in sorted((raiz / "docs" / "revisoes").glob("*/*.json.gz"), key=lambda c: (c.parent.name == "vigilancia", "infomed" in str(c), str(c))):
         with gzip.open(p, "rt", encoding="utf-8") as fh:
             d = json.load(fh)
         if isinstance(d, dict):

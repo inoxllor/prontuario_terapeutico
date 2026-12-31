@@ -86,8 +86,11 @@ class Tabela(HTMLParser):
 
 def secoes(pdf: Path) -> dict:
     txt = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
-    marcas = list(re.finditer(r"^\s*(4\.[1-9])\.?\s+\S", txt, re.M))
-    fim5 = re.search(r"^\s*5\.\s+PROPRIEDADES FARMACOL", txt, re.M | re.I)
+    # «4.2 Posologia» ou «4.2.Posologia»; «4.8).» e «4.2 e 5.1» no início de uma linha são remissões.
+    marcas = list(re.finditer(r"^\s*(4\.[1-9])(?:\.\s*|\s+)(?=[A-ZÀ-Ý])", txt, re.M))
+    if not {"4.1", "4.2"} <= {m.group(1) for m in marcas}:
+        marcas = list(re.finditer(r"^\s*(4\.[1-9])\.?\s+\S", txt, re.M))
+    fim5 = re.search(r"^\s*5\.\s*PROPR?IEDADES FARMACOL", txt, re.M | re.I)
     out = {}
     for i, m in enumerate(marcas):
         s = m.group(1)
