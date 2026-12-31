@@ -1087,5 +1087,28 @@
   "tags": "rascunho-infomed, traducao-automatica",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=29626&tipo_doc=rcm",
   "fonte": "RCM português de BCG Vacina AJV 0.75 mg/1 ml pó e veículo para suspensão injetável (Infomed, MED ID 29626), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 30-12-2026) a partir do RCM português (Infomed); não revisto por humano."
+},
+{
+  "id": "vacina-contra-a-hepatite-a-e-a-hepatite-b",
+  "dci": "Vacina contra a hepatite A e a hepatite B",
+  "grupo": 18,
+  "cod": "18.1",
+  "marcas": "Twinrix Adulto [Infomed, 21-12-2026; não validado]",
+  "apres": "Suspensão injetável 720 U/1 ml + 0.02 mg/1 ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Vacinação contra infeções por ambos os vírus da hepatite A e hepatite B em adultos e adolescentes a partir dos 16 anos de idade, não imunes, e que estejam em risco de contrair estas infeções.",
+  "ea": "Muito frequentes: cefaleias; dor e vermelhidão no local de injeção, fadiga. Frequentes: diminuição do apetite; diarreia, náuseas; tonturas; mialgia; inchaço no local de injeção, reações no local de injeção (hematoma, prurido, nódoas negras), mal-estar; febre (≥ 37,5 ºC), sintomas semelhantes à gripe, arrepios. Graves: meningite; trombocitopenia, púrpura trombocitopénica; anafilaxia, reações alérgicas incluindo reações anafilactoides e síndrome semelhante à doença do soro; encefalite, encefalopatia, nevrite, neuropatia, paralisia, convulsões; vasculite; edema angioneurótico, líquen plano, eritema multiforme; artrite, esclerose múltipla, mielite, paralisia facial, polinevrites (síndrome de Guillain-Barré), nevrite ótica.",
+  "ci": "Hipersensibilidade às substâncias ativas (suspensão injetável de vírus da hepatite A inativado 720 U + antigénio de superfície do vírus da hepatite B recombinante 0,02 mg) ou a qualquer um dos excipientes ou à neomicina. Hipersensibilidade após administração anterior de vacinas contra a hepatite A e/ou hepatite B. A administração deve ser adiada nos indivíduos com síndrome febril grave.",
+  "prec": "Pode ocorrer síncope após ou mesmo antes da vacinação, sendo importante implementar procedimentos para evitar lesões. A vacina não previne infeções por outros agentes como hepatites C e E. Não está recomendada na profilaxia pós-exposição. Não testada em doentes com imunidade comprometida, podendo estes doentes ou submetidos a hemodiálise não obter títulos adequados e necessitar de doses adicionais. A obesidade, idade avançada, sexo masculino, tabagismo, via de administração e doenças crónicas diminuem a resposta imunitária, devendo considerar-se exames serológicos e doses adicionais em indivíduos em risco. Deve estar disponível tratamento médico para reação anafilática. Em nenhuma circunstância deve ser administrada por via intravenosa.",
+  "intx": "Imunoglobulina específica da hepatite A ou B: pode originar títulos de anticorpos mais baixos; sem dados diretos para a suspensão injetável de vírus da hepatite A inativado 720 U + antigénio de superfície do vírus da hepatite B recombinante 0,02 mg administrada concomitantemente com imunoglobulinas específicas, embora com vacinas monovalentes não se tenha observado influência na seroconversão. Terapêutica imunossupressora: pode não ser atingida uma resposta adequada.",
+  "int": [],
+  "pos": "Vacinação contra as hepatites A e B (≥ 16 anos), esquema padrão: 1,0 ml IM aos 0, 1 e 6 meses.\nViagem próxima, só em adultos e sem tempo para o esquema padrão: 1,0 ml IM aos 0, 7 e 21 dias; quarta dose de 1,0 ml 12 meses depois da primeira.\nReforço: 1,0 ml, quando for preciso reforço contra as duas hepatites.\nAdministração: IM no deltoide; nunca IV, nem na nádega. Só SC, por exceção, em doentes com trombocitopenia ou alterações da coagulação.",
+  "ir": "Nos doentes hemodialisados, deve ser considerada uma medida preventiva para assegurar um nível protetor de anticorpos ≥ 10 UI/l (a fonte não indica ajuste específico da dose).",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "≥ 16 anos: 1,0 ml IM aos 0, 1 e 6 meses, como nos adultos.\n< 16 anos: não usar esta apresentação.",
+  "gr": "Recomenda-se que a vacinação deva ser adiada até depois do parto, exceto em caso de necessidade urgente de proteger a mãe contra a hepatite B.",
+  "al": "A decisão de continuar/descontinuar a amamentação ou o tratamento com a suspensão injetável de vírus da hepatite A inativado 720 U + antigénio de superfície do vírus da hepatite B recombinante 0,02 mg deve ser tomada tendo em consideração o benefício da amamentação para a criança e o benefício do tratamento para a mulher.",
+  "tags": "rascunho-ema, traducao-automatica",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/twinrix-adult-epar-product-information_pt.pdf",
+  "fonte": "RCM português de Twinrix Adult (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM da EMA; não revisto por humano."
 }
 ]
