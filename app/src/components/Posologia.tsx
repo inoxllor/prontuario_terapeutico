@@ -103,7 +103,7 @@ function Dose({ t }: { t: string }) {
 
 /**
  * Linha da posologia. Quando todo o texto de um rótulo se divide em situações com rótulo próprio («IV/IM: pneumonia: …;
- * ITU: …»), o rótulo passa a título e cada situação fica na sua linha. As palavras são sempre as da ficha.
+ * ITU: …»), o rótulo passa a título e cada situação fica na sua linha, recuada: a linha seguinte sem recuo já não é do grupo. As palavras são sempre as da ficha.
  */
 function Linhas({ l }: { l: LinhaPosologia }) {
   const { texto, nota } = separarNota(l.texto);
@@ -111,7 +111,7 @@ function Linhas({ l }: { l: LinhaPosologia }) {
   if (partes.length > 1 && partes.every((p) => p.rotulo)) return (
     <>
       <Grupo><Rotulo t={l.rotulo!} /></Grupo>
-      {partes.map((p, i) => <tr key={i} className={linhaTel(p.texto)}><th scope="row" className={rotuloLinha}><Rotulo t={p.rotulo!} /></th><td className={td}><Doses t={semSep(p.texto)} />{nota && i === partes.length - 1 && <Nota t={nota} />}</td></tr>)}
+      {partes.map((p, i) => <tr key={i} className={linhaTel(p.texto)}><th scope="row" className={`${rotuloLinha} pl-6 shadow-[inset_4px_0_var(--line)]`}><Rotulo t={p.rotulo!} /></th><td className={`${td} ${p.texto.length > 48 ? "max-md:pl-6 max-md:shadow-[inset_4px_0_var(--line)]" : ""}`}><Doses t={semSep(p.texto)} />{nota && i === partes.length - 1 && <Nota t={nota} />}</td></tr>)}
     </>
   );
   return l.rotulo
