@@ -109,3 +109,25 @@ python scripts/aplicar_aprovados.py \
 1. Os ficheiros já estão no repositório após este PR.
 2. Garantir `requirements-bot.txt` (incluído).
 3. Após merge em `main`, correr uma vez o workflow “Inventário diário” manualmente.
+
+## Vigilância dos RCM (D60)
+
+```
+fichas (campo rcm) → vigiar.py → ramo dados/rcm (texto por secções)
+                        │ compara com a versão anterior
+                        ▼
+      issue «RCM alterados» → o RG marca e comenta /aplicar → aplicar.mjs → PR
+```
+
+| Ficheiro | Função |
+|---|---|
+| `scripts/rcm/documentos.py` | que documento segue cada ficha; descarga e extração das secções 4.x |
+| `scripts/rcm/comparar.py` | diferenças frase a frase e prioridade |
+| `scripts/rcm/propor.py` | proposta do modelo gratuito e conferência com a frase citada |
+| `scripts/rcm/vigiar.py` | execução semanal, relatório e consulta (`--mostrar <id>`) |
+| `scripts/rcm/aplicar.mjs` | aplica as propostas aceites |
+
+- A primeira execução só cria a base de comparação. Uma alteração anterior a ela não é assinalada.
+- Nos PDF da EMA com vários RCM (uma dosagem cada), só é seguido o primeiro.
+- «Só a disposição»: as mesmas palavras por outra ordem. Costuma ser a leitura da tabela, mas pode ser uma troca de valores entre linhas.
+- Um documento que falhe 3 semanas seguidas aparece nos avisos: confirmar se o medicamento ainda tem AIM.

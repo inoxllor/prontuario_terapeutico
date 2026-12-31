@@ -1,0 +1,82 @@
+name: Vigiar RCM (semanal)
+
+# Uma vez por semana lê os RCM/FT a que as fichas estão ligadas (Infomed, EMA, CIMA e BDPM), compara cada
+# secção com a versão guardada e abre um issue com o antes e o depois; doses e contraindicações primeiro (D60).
+# O texto guardado fica no ramo dados/rcm, fora da main. Não altera fichas: as propostas que o RG marcar no
+# issue são aplicadas por aplicar-rcm.yml. A primeira execução só cria a base de comparação.
+on:
+  schedule:
+    - cron: "17 8 * * 0"  # domingo, logo depois de a quota gratuita do Gemini recomeçar
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Só estas fichas (ids separados por vírgulas; vazio = todas)"
+        required: false
+        default: ""
+
+env:
+  ARQUIVO: dados/rcm
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: vigiar-rcm
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          pip install -q -r requirements-bot.txt openpyxl
+      - name: Abrir o arquivo dos RCM
+        run: |
+          if git ls-remote --exit-code --heads origin "$ARQUIVO" >/dev/null; then
+            git fetch --depth=1 origin "$ARQUIVO"
+            git worktree add -B "$ARQUIVO" /tmp/rcm FETCH_HEAD
+          else
+            git worktree add --orphan -b "$ARQUIVO" /tmp/rcm
+          fi
+      - name: Ler, comparar e propor
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          IDS: ${{ github.event.inputs.ids }}
+        run: |
+          # Sem a lista da EMA, os documentos dela já lidos só voltam a ser lidos ao fim de 90 dias.
+          curl -fsSL --retry 3 -A "prontuario-terapeutico-ci" -o /tmp/ema.xlsx "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx" \
+            || { echo "::warning::Lista da EMA indisponível."; rm -f /tmp/ema.xlsx; }
+          ARGS=(--arquivo /tmp/rcm --corpo /tmp/corpo.md --resumo /tmp/resumo.json --tempo-max 9000)
+          if [ -f /tmp/ema.xlsx ]; then ARGS+=(--ema-xlsx /tmp/ema.xlsx); fi
+          if [ -n "$IDS" ]; then ARGS+=(--ids "$IDS"); fi
+          python3 -u -W ignore scripts/rcm/vigiar.py "${ARGS[@]}"
+          cat /tmp/resumo.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Guardar o arquivo
+        run: |
+          cd /tmp/rcm
+          git config user.name "rcm-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "RCM vigiados em $(date +%Y-%m-%d)"
+          git push origin "$ARQUIVO"
+      - name: Abrir o issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          test -f /tmp/corpo.md || { echo "Nenhuma alteração."; exit 0; }
+          gh label create rcm-alterado --color B60205 --description "RCM ou FT de fichas que mudaram (D60)" --force
+          N=$(python3 -c "import json;r=json.load(open('/tmp/resumo.json'));print(f\"{r['alteradas']} fichas, {r['doses_ou_ci']} com doses ou contraindicações\")")
+          gh issue create --title "RCM alterados em $(date +%d-%m-%Y): $N" --label rcm-alterado --assignee "$GITHUB_REPOSITORY_OWNER" --body-file /tmp/corpo.md
