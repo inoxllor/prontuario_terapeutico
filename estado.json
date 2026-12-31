@@ -61,9 +61,6 @@
   "cima/06354005": {
    "verificado": "2026-12-31"
   },
-  "cima/06360001": {
-   "verificado": "2026-12-31"
-  },
   "cima/06366018": {
    "verificado": "2026-12-31"
   },
@@ -109,9 +106,6 @@
   "cima/11265": {
    "verificado": "2026-12-31"
   },
-  "cima/1151020001": {
-   "verificado": "2026-12-31"
-  },
   "cima/1151065001": {
    "verificado": "2026-12-31"
   },
@@ -120,16 +114,6 @@
   },
   "cima/1241805001": {
    "verificado": "2026-12-31"
-  },
-  "cima/12680": {
-   "verificado": "2026-12-31"
-  },
-  "cima/12723": {
-   "verificado": "2026-12-31"
-  },
-  "cima/15201": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
   },
   "cima/15419": {
    "verificado": "2026-12-31"
@@ -164,9 +148,6 @@
   "cima/18221": {
    "verificado": "2026-12-31"
   },
-  "cima/18498": {
-   "verificado": "2026-12-31"
-  },
   "cima/1891": {
    "verificado": "2026-12-31"
   },
@@ -174,9 +155,6 @@
    "verificado": "2026-12-31"
   },
   "cima/19763": {
-   "verificado": "2026-12-31"
-  },
-  "cima/2011": {
    "verificado": "2026-12-31"
   },
   "cima/21386": {
@@ -248,10 +226,6 @@
   "cima/34566": {
    "verificado": "2026-12-31"
   },
-  "cima/34702": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
-  },
   "cima/34985": {
    "verificado": "2026-12-31"
   },
@@ -321,9 +295,6 @@
   "cima/40115": {
    "verificado": "2026-12-31"
   },
-  "cima/40366": {
-   "verificado": "2026-12-31"
-  },
   "cima/40537": {
    "verificado": "2026-12-31"
   },
@@ -369,13 +340,7 @@
   "cima/43775": {
    "verificado": "2026-12-31"
   },
-  "cima/4384": {
-   "verificado": "2026-12-31"
-  },
   "cima/43880": {
-   "verificado": "2026-12-31"
-  },
-  "cima/44275": {
    "verificado": "2026-12-31"
   },
   "cima/44430": {
@@ -438,12 +403,6 @@
   "cima/48048": {
    "verificado": "2026-12-31"
   },
-  "cima/48462": {
-   "verificado": "2026-12-31"
-  },
-  "cima/48558": {
-   "verificado": "2026-12-31"
-  },
   "cima/48877": {
    "verificado": "2026-12-31"
   },
@@ -462,13 +421,10 @@
   "cima/49152": {
    "verificado": "2026-12-31"
   },
+  "cima/49313": {
+   "verificado": "2026-12-31"
+  },
   "cima/49339": {
-   "verificado": "2026-12-31"
-  },
-  "cima/49504": {
-   "verificado": "2026-12-31"
-  },
-  "cima/49656": {
    "verificado": "2026-12-31"
   },
   "cima/49679": {
@@ -495,14 +451,7 @@
   "cima/49903": {
    "verificado": "2026-12-31"
   },
-  "cima/49925": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
-  },
   "cima/50043": {
-   "verificado": "2026-12-31"
-  },
-  "cima/50234": {
    "verificado": "2026-12-31"
   },
   "cima/50239": {
@@ -577,9 +526,6 @@
   "cima/52691": {
    "verificado": "2026-12-31"
   },
-  "cima/52738": {
-   "verificado": "2026-12-31"
-  },
   "cima/52807": {
    "verificado": "2026-12-31"
   },
@@ -598,9 +544,6 @@
   "cima/53032": {
    "verificado": "2026-12-31"
   },
-  "cima/53130": {
-   "verificado": "2026-12-31"
-  },
   "cima/53172": {
    "verificado": "2026-12-31"
   },
@@ -608,9 +551,6 @@
    "verificado": "2026-12-31"
   },
   "cima/53201": {
-   "verificado": "2026-12-31"
-  },
-  "cima/53265": {
    "verificado": "2026-12-31"
   },
   "cima/53308": {
@@ -621,10 +561,6 @@
   },
   "cima/53338": {
    "verificado": "2026-12-31"
-  },
-  "cima/53366": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
   },
   "cima/53684": {
    "verificado": "2026-12-31"
@@ -647,9 +583,6 @@
   "cima/54347": {
    "verificado": "2026-12-31"
   },
-  "cima/54407": {
-   "verificado": "2026-12-31"
-  },
   "cima/54445": {
    "verificado": "2026-12-31"
   },
@@ -660,8 +593,7 @@
    "verificado": "2026-12-31"
   },
   "cima/54527": {
-   "erro": "ValueError: documento sem texto nas secções 4.1 ou 4.2",
-   "falhas": 1
+   "verificado": "2026-12-31"
   },
   "cima/54529": {
    "verificado": "2026-12-31"
@@ -678,17 +610,7 @@
   "cima/54634": {
    "verificado": "2026-12-31"
   },
-  "cima/54647": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
-  },
   "cima/54674": {
-   "verificado": "2026-12-31"
-  },
-  "cima/54852": {
-   "verificado": "2026-12-31"
-  },
-  "cima/54862": {
    "verificado": "2026-12-31"
   },
   "cima/55005": {
@@ -698,9 +620,6 @@
    "verificado": "2026-12-31"
   },
   "cima/55285": {
-   "verificado": "2026-12-31"
-  },
-  "cima/55406": {
    "verificado": "2026-12-31"
   },
   "cima/55410": {
@@ -740,13 +659,6 @@
    "verificado": "2026-12-31"
   },
   "cima/55973": {
-   "verificado": "2026-12-31"
-  },
-  "cima/56110": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
-  },
-  "cima/56129": {
    "verificado": "2026-12-31"
   },
   "cima/56165": {
@@ -809,25 +721,13 @@
   "cima/57012": {
    "verificado": "2026-12-31"
   },
-  "cima/57017": {
-   "verificado": "2026-12-31"
-  },
   "cima/57050": {
-   "verificado": "2026-12-31"
-  },
-  "cima/57089": {
    "verificado": "2026-12-31"
   },
   "cima/57127": {
    "verificado": "2026-12-31"
   },
-  "cima/57150": {
-   "verificado": "2026-12-31"
-  },
   "cima/57185": {
-   "verificado": "2026-12-31"
-  },
-  "cima/57486": {
    "verificado": "2026-12-31"
   },
   "cima/57532": {
@@ -850,10 +750,6 @@
   },
   "cima/57684": {
    "verificado": "2026-12-31"
-  },
-  "cima/57686": {
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "falhas": 1
   },
   "cima/57720": {
    "verificado": "2026-12-31"
@@ -879,19 +775,7 @@
   "cima/58016": {
    "verificado": "2026-12-31"
   },
-  "cima/58113": {
-   "verificado": "2026-12-31"
-  },
-  "cima/58118": {
-   "verificado": "2026-12-31"
-  },
   "cima/58172": {
-   "verificado": "2026-12-31"
-  },
-  "cima/58229": {
-   "verificado": "2026-12-31"
-  },
-  "cima/58299": {
    "verificado": "2026-12-31"
   },
   "cima/58309": {
@@ -993,9 +877,6 @@
   "cima/59159": {
    "verificado": "2026-12-31"
   },
-  "cima/59169": {
-   "verificado": "2026-12-31"
-  },
   "cima/59248": {
    "verificado": "2026-12-31"
   },
@@ -1005,9 +886,6 @@
   "cima/59269": {
    "verificado": "2026-12-31"
   },
-  "cima/59286": {
-   "verificado": "2026-12-31"
-  },
   "cima/59327": {
    "verificado": "2026-12-31"
   },
@@ -1015,9 +893,6 @@
    "verificado": "2026-12-31"
   },
   "cima/59343": {
-   "verificado": "2026-12-31"
-  },
-  "cima/59361": {
    "verificado": "2026-12-31"
   },
   "cima/59377": {
@@ -1090,9 +965,6 @@
    "verificado": "2026-12-31"
   },
   "cima/59897": {
-   "verificado": "2026-12-31"
-  },
-  "cima/59984": {
    "verificado": "2026-12-31"
   },
   "cima/60014": {
@@ -1170,16 +1042,10 @@
   "cima/60621": {
    "verificado": "2026-12-31"
   },
-  "cima/60649": {
-   "verificado": "2026-12-31"
-  },
   "cima/60651": {
    "verificado": "2026-12-31"
   },
   "cima/60672": {
-   "verificado": "2026-12-31"
-  },
-  "cima/60684": {
    "verificado": "2026-12-31"
   },
   "cima/60719": {
@@ -1195,9 +1061,6 @@
    "verificado": "2026-12-31"
   },
   "cima/60867": {
-   "verificado": "2026-12-31"
-  },
-  "cima/60875": {
    "verificado": "2026-12-31"
   },
   "cima/60884": {
@@ -1248,9 +1111,6 @@
   "cima/61128": {
    "verificado": "2026-12-31"
   },
-  "cima/61156": {
-   "verificado": "2026-12-31"
-  },
   "cima/61201": {
    "verificado": "2026-12-31"
   },
@@ -1290,9 +1150,6 @@
   "cima/61509": {
    "verificado": "2026-12-31"
   },
-  "cima/61529": {
-   "verificado": "2026-12-31"
-  },
   "cima/61556": {
    "verificado": "2026-12-31"
   },
@@ -1312,9 +1169,6 @@
    "verificado": "2026-12-31"
   },
   "cima/61600": {
-   "verificado": "2026-12-31"
-  },
-  "cima/61606": {
    "verificado": "2026-12-31"
   },
   "cima/61628": {
@@ -1344,7 +1198,7 @@
   "cima/61756": {
    "verificado": "2026-12-31"
   },
-  "cima/61828": {
+  "cima/61860": {
    "verificado": "2026-12-31"
   },
   "cima/61870": {
@@ -1446,9 +1300,6 @@
   "cima/62560": {
    "verificado": "2026-12-31"
   },
-  "cima/62604": {
-   "verificado": "2026-12-31"
-  },
   "cima/62628": {
    "verificado": "2026-12-31"
   },
@@ -1462,12 +1313,6 @@
    "verificado": "2026-12-31"
   },
   "cima/62667": {
-   "verificado": "2026-12-31"
-  },
-  "cima/62679": {
-   "verificado": "2026-12-31"
-  },
-  "cima/62712": {
    "verificado": "2026-12-31"
   },
   "cima/62713": {
@@ -1521,19 +1366,10 @@
   "cima/63093": {
    "verificado": "2026-12-31"
   },
-  "cima/63118": {
-   "verificado": "2026-12-31"
-  },
-  "cima/63129": {
-   "verificado": "2026-12-31"
-  },
   "cima/63157": {
    "verificado": "2026-12-31"
   },
   "cima/63189": {
-   "verificado": "2026-12-31"
-  },
-  "cima/63277": {
    "verificado": "2026-12-31"
   },
   "cima/63286": {
@@ -1542,13 +1378,7 @@
   "cima/63335": {
    "verificado": "2026-12-31"
   },
-  "cima/63360": {
-   "verificado": "2026-12-31"
-  },
   "cima/63423": {
-   "verificado": "2026-12-31"
-  },
-  "cima/63426": {
    "verificado": "2026-12-31"
   },
   "cima/63437": {
@@ -1617,9 +1447,6 @@
   "cima/64109": {
    "verificado": "2026-12-31"
   },
-  "cima/64122": {
-   "verificado": "2026-12-31"
-  },
   "cima/64260": {
    "verificado": "2026-12-31"
   },
@@ -1644,16 +1471,10 @@
   "cima/64560": {
    "verificado": "2026-12-31"
   },
-  "cima/64578": {
-   "verificado": "2026-12-31"
-  },
   "cima/64657": {
    "verificado": "2026-12-31"
   },
   "cima/64684": {
-   "verificado": "2026-12-31"
-  },
-  "cima/64692": {
    "verificado": "2026-12-31"
   },
   "cima/64803": {
@@ -1662,13 +1483,7 @@
   "cima/64904": {
    "verificado": "2026-12-31"
   },
-  "cima/64917": {
-   "verificado": "2026-12-31"
-  },
   "cima/64928": {
-   "verificado": "2026-12-31"
-  },
-  "cima/65009": {
    "verificado": "2026-12-31"
   },
   "cima/65016": {
@@ -1917,16 +1732,13 @@
   "cima/73029": {
    "verificado": "2026-12-31"
   },
-  "cima/73037": {
-   "verificado": "2026-12-31"
-  },
   "cima/73125": {
    "verificado": "2026-12-31"
   },
-  "cima/73132": {
+  "cima/73243": {
    "verificado": "2026-12-31"
   },
-  "cima/73243": {
+  "cima/73266": {
    "verificado": "2026-12-31"
   },
   "cima/73586": {
@@ -1945,12 +1757,6 @@
    "verificado": "2026-12-31"
   },
   "cima/74156": {
-   "verificado": "2026-12-31"
-  },
-  "cima/74385": {
-   "verificado": "2026-12-31"
-  },
-  "cima/74474": {
    "verificado": "2026-12-31"
   },
   "cima/74651": {
@@ -1974,9 +1780,6 @@
   "cima/75409": {
    "verificado": "2026-12-31"
   },
-  "cima/75629": {
-   "verificado": "2026-12-31"
-  },
   "cima/75841": {
    "verificado": "2026-12-31"
   },
@@ -1987,9 +1790,6 @@
    "verificado": "2026-12-31"
   },
   "cima/76799": {
-   "verificado": "2026-12-31"
-  },
-  "cima/76844": {
    "verificado": "2026-12-31"
   },
   "cima/76944": {
@@ -2010,9 +1810,6 @@
   "cima/77250": {
    "verificado": "2026-12-31"
   },
-  "cima/77289": {
-   "verificado": "2026-12-31"
-  },
   "cima/77462": {
    "verificado": "2026-12-31"
   },
@@ -2031,12 +1828,6 @@
   "cima/78350": {
    "verificado": "2026-12-31"
   },
-  "cima/78433": {
-   "verificado": "2026-12-31"
-  },
-  "cima/78686": {
-   "verificado": "2026-12-31"
-  },
   "cima/78762": {
    "verificado": "2026-12-31"
   },
@@ -2052,13 +1843,7 @@
   "cima/78947": {
    "verificado": "2026-12-31"
   },
-  "cima/78980": {
-   "verificado": "2026-12-31"
-  },
   "cima/79122": {
-   "verificado": "2026-12-31"
-  },
-  "cima/79191": {
    "verificado": "2026-12-31"
   },
   "cima/79192": {
@@ -2097,9 +1882,6 @@
   "cima/80417": {
    "verificado": "2026-12-31"
   },
-  "cima/80484": {
-   "verificado": "2026-12-31"
-  },
   "cima/80496": {
    "verificado": "2026-12-31"
   },
@@ -2112,16 +1894,7 @@
   "cima/80926": {
    "verificado": "2026-12-31"
   },
-  "cima/80958": {
-   "verificado": "2026-12-31"
-  },
-  "cima/81012": {
-   "verificado": "2026-12-31"
-  },
   "cima/81027": {
-   "verificado": "2026-12-31"
-  },
-  "cima/81177": {
    "verificado": "2026-12-31"
   },
   "cima/81189": {
@@ -2142,9 +1915,6 @@
   "cima/81912": {
    "verificado": "2026-12-31"
   },
-  "cima/81972": {
-   "verificado": "2026-12-31"
-  },
   "cima/82086": {
    "verificado": "2026-12-31"
   },
@@ -2158,12 +1928,6 @@
    "verificado": "2026-12-31"
   },
   "cima/82250": {
-   "verificado": "2026-12-31"
-  },
-  "cima/82260": {
-   "verificado": "2026-12-31"
-  },
-  "cima/82446": {
    "verificado": "2026-12-31"
   },
   "cima/82699": {
@@ -2181,22 +1945,10 @@
   "cima/82967": {
    "verificado": "2026-12-31"
   },
-  "cima/83005": {
-   "verificado": "2026-12-31"
-  },
   "cima/83169": {
    "verificado": "2026-12-31"
   },
-  "cima/83226": {
-   "verificado": "2026-12-31"
-  },
-  "cima/83239": {
-   "verificado": "2026-12-31"
-  },
   "cima/83321": {
-   "verificado": "2026-12-31"
-  },
-  "cima/83519": {
    "verificado": "2026-12-31"
   },
   "cima/83546": {
@@ -2232,16 +1984,10 @@
   "cima/83948": {
    "verificado": "2026-12-31"
   },
-  "cima/84067": {
-   "verificado": "2026-12-31"
-  },
   "cima/84088": {
    "verificado": "2026-12-31"
   },
   "cima/84120": {
-   "verificado": "2026-12-31"
-  },
-  "cima/84141": {
    "verificado": "2026-12-31"
   },
   "cima/84251": {
@@ -2254,9 +2000,6 @@
    "verificado": "2026-12-31"
   },
   "cima/84781": {
-   "verificado": "2026-12-31"
-  },
-  "cima/84793": {
    "verificado": "2026-12-31"
   },
   "cima/84832": {
@@ -2272,9 +2015,6 @@
    "verificado": "2026-12-31"
   },
   "cima/85218": {
-   "verificado": "2026-12-31"
-  },
-  "cima/85430": {
    "verificado": "2026-12-31"
   },
   "cima/85482": {
@@ -2296,9 +2036,6 @@
    "verificado": "2026-12-31"
   },
   "cima/86174": {
-   "verificado": "2026-12-31"
-  },
-  "cima/86200": {
    "verificado": "2026-12-31"
   },
   "cima/86297": {
@@ -2394,16 +2131,7 @@
   "cima/97045001": {
    "verificado": "2026-12-31"
   },
-  "cima/98058001": {
-   "verificado": "2026-12-31"
-  },
-  "cima/98081003": {
-   "verificado": "2026-12-31"
-  },
   "cima/98095001": {
-   "verificado": "2026-12-31"
-  },
-  "cima/99112002": {
    "verificado": "2026-12-31"
   },
   "ema/abilify": {
@@ -2428,6 +2156,11 @@
   },
   "ema/actrapid": {
    "ema_data": "21/10/2020",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/adcetris": {
+   "ema_data": "20/03/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2476,6 +2209,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/akeega": {
+   "ema_data": "18/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/akynzeo": {
    "ema_data": "25/08/2026",
    "ema_estado": "Authorised",
@@ -2491,8 +2229,18 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/alecensa": {
+   "ema_data": "08/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/alhemo": {
    "ema_data": "25/09/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/alimta": {
+   "ema_data": "18/08/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2503,6 +2251,11 @@
   },
   "ema/altuvoct": {
    "ema_data": "12/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/alunbrig": {
+   "ema_data": "25/04/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2551,8 +2304,18 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/atriance": {
+   "ema_data": "09/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/attrogy": {
    "ema_data": "19/12/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/avastin": {
+   "ema_data": "27/01/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2563,6 +2326,16 @@
   },
   "ema/azilect": {
    "ema_data": "08/04/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/balversa": {
+   "ema_data": "23/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/bavencio": {
+   "ema_data": "08/12/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2578,6 +2351,21 @@
   },
   "ema/beovu": {
    "ema_data": "07/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/beromun": {
+   "ema_data": "19/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/besponsa": {
+   "ema_data": "18/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/besremi": {
+   "ema_data": "07/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2621,8 +2409,33 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/blenrep": {
+   "ema_data": "26/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/blincyto": {
+   "ema_data": "22/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/boey": {
    "ema_data": "10/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/bortezomib-accord": {
+   "ema_data": "25/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/bosulif": {
+   "ema_data": "12/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/braftovi": {
+   "ema_data": "11/11/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2656,13 +2469,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/brukinsa": {
+   "ema_data": "09/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/cabazitaxel-accord": {
+   "ema_data": "20/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/cablivi": {
    "ema_data": "27/05/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/cabometyx": {
+   "ema_data": "15/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/calquence": {
+   "ema_data": "07/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/camzyos": {
    "ema_data": "23/10/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/caprelsa": {
+   "ema_data": "05/08/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2673,6 +2511,11 @@
   },
   "ema/carbaglu": {
    "ema_data": "09/12/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/carvykti": {
+   "ema_data": "29/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2706,6 +2549,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/cibinqo": {
+   "ema_data": "16/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/cimzia": {
    "ema_data": "19/05/2026",
    "ema_estado": "Authorised",
@@ -2726,6 +2574,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/columvi": {
+   "ema_data": "20/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/constella": {
    "ema_data": "18/12/2026",
    "ema_estado": "Authorised",
@@ -2733,6 +2586,11 @@
   },
   "ema/cosentyx": {
    "ema_data": "21/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/cotellic": {
+   "ema_data": "24/06/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2766,6 +2624,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/cyramza": {
+   "ema_data": "16/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/cystadane": {
    "ema_data": "12/12/2024",
    "ema_estado": "Authorised",
@@ -2776,10 +2639,25 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
-  "ema/datscan": {
+  "ema/dacogen": {
+   "ema_data": "09/12/2025",
    "ema_estado": "Authorised",
-   "erro": "ValueError: documento sem texto nas secções 4.1 ou 4.2",
-   "falhas": 1
+   "verificado": "2026-12-31"
+  },
+  "ema/darzalex": {
+   "ema_data": "26/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/datroway": {
+   "ema_data": "30/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/datscan": {
+   "ema_data": "25/02/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
   },
   "ema/daxas": {
    "ema_data": "25/02/2026",
@@ -2798,6 +2676,16 @@
   },
   "ema/dificlir": {
    "ema_data": "30/09/2024",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/docetaxel-accord": {
+   "ema_data": "13/02/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/doptelet": {
+   "ema_data": "30/06/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -2876,6 +2764,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/elahere": {
+   "ema_data": "21/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/elaprase": {
    "ema_data": "06/11/2026",
    "ema_estado": "Authorised",
@@ -2911,6 +2804,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/elrexfio": {
+   "ema_data": "16/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/emgality": {
    "ema_data": "11/09/2026",
    "ema_estado": "Authorised",
@@ -2926,6 +2824,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/enhertu": {
+   "ema_data": "11/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/entresto": {
    "ema_data": "06/11/2026",
    "ema_estado": "Authorised",
@@ -2938,6 +2841,21 @@
   },
   "ema/epclusa": {
    "ema_data": "27/09/2023",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/erbitux": {
+   "ema_data": "15/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/erivedge": {
+   "ema_data": "22/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/erleada": {
+   "ema_data": "22/04/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3056,6 +2974,16 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/fruzaqla": {
+   "ema_data": "21/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/fulvestrant-mylan": {
+   "ema_data": "12/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/fycompa": {
    "ema_data": "10/07/2026",
    "ema_estado": "Authorised",
@@ -3076,6 +3004,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/gazyvaro": {
+   "ema_data": "17/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/gencebok": {
    "ema_data": "12/03/2025",
    "ema_estado": "Authorised",
@@ -3091,13 +3024,33 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/giotrif": {
+   "ema_data": "11/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/givlaari": {
    "ema_data": "24/09/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/gliolan": {
+   "ema_data": "30/10/2024",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/glivec": {
+   "ema_data": "10/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/glyxambi": {
    "ema_data": "30/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/halaven": {
+   "ema_data": "11/10/2024",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3121,6 +3074,16 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/herceptin": {
+   "ema_data": "09/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/hetronifly": {
+   "ema_data": "08/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/hexyon": {
    "ema_data": "05/10/2026",
    "ema_estado": "Authorised",
@@ -3136,8 +3099,23 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/hycamtin": {
+   "ema_data": "20/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/hympavzi": {
    "ema_data": "16/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/ibrance": {
+   "ema_data": "19/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/iclusig": {
+   "ema_data": "31/07/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3153,6 +3131,26 @@
   },
   "ema/ilumetri": {
    "ema_data": "17/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/imbruvica": {
+   "ema_data": "16/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/imfinzi": {
+   "ema_data": "10/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/imjudo": {
+   "ema_data": "11/02/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/imnovid": {
+   "ema_data": "20/01/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3178,6 +3176,11 @@
   },
   "ema/inhixa": {
    "ema_data": "16/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/inlyta": {
+   "ema_data": "22/01/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3211,6 +3214,16 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/isentress": {
+   "ema_data": "17/11/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/itovebi": {
+   "ema_data": "08/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/ixchiq": {
    "ema_data": "24/08/2026",
    "ema_estado": "Authorised",
@@ -3221,6 +3234,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/jakavi": {
+   "ema_data": "10/11/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/januvia": {
    "ema_data": "31/10/2025",
    "ema_estado": "Authorised",
@@ -3228,6 +3246,16 @@
   },
   "ema/jardiance": {
    "ema_data": "24/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/jaypirca": {
+   "ema_data": "15/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/jemperli": {
+   "ema_data": "13/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3248,6 +3276,11 @@
   },
   "ema/jyseleca": {
    "ema_data": "05/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/kadcyla": {
+   "ema_data": "16/06/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3286,8 +3319,28 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/keytruda": {
+   "ema_data": "17/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/kimmtrak": {
+   "ema_data": "25/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/kineret": {
    "ema_data": "09/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/kisplyx": {
+   "ema_data": "26/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/kisqali": {
+   "ema_data": "19/08/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3296,13 +3349,33 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/koselugo": {
+   "ema_data": "15/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/kymriah": {
+   "ema_data": "01/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/kyntheum": {
    "ema_data": "27/08/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/kyprolis": {
+   "ema_data": "05/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/lantus": {
    "ema_data": "05/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/lazcluze": {
+   "ema_data": "12/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3318,6 +3391,16 @@
   },
   "ema/leqvio": {
    "ema_data": "18/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/libtayo": {
+   "ema_data": "24/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/litak": {
+   "ema_data": "03/04/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3346,8 +3429,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/lonsurf": {
+   "ema_data": "05/04/2024",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/lorviqua": {
+   "ema_data": "03/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/lucentis": {
    "ema_data": "08/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/lumykras": {
+   "ema_data": "22/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/lunsumio": {
+   "ema_data": "07/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/lutathera": {
+   "ema_data": "14/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/luxturna": {
+   "ema_data": "16/02/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3356,8 +3469,18 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/lynparza": {
+   "ema_data": "12/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/lyrica": {
    "ema_data": "13/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/lysodren": {
+   "ema_data": "11/03/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3386,6 +3509,16 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/mekinist": {
+   "ema_data": "22/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/mektovi": {
+   "ema_data": "11/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/mepsevii": {
    "ema_data": "08/07/2026",
    "ema_estado": "Authorised",
@@ -3406,6 +3539,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/minjuvi": {
+   "ema_data": "27/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/mirapexin": {
    "ema_data": "29/06/2026",
    "ema_estado": "Authorised",
@@ -3418,6 +3556,16 @@
   },
   "ema/mounjaro": {
    "ema_data": "16/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/myalepta": {
+   "ema_data": "12/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/mylotarg": {
+   "ema_data": "08/12/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3456,6 +3604,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/nexavar": {
+   "ema_data": "28/03/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/nexviadyme": {
    "ema_data": "15/10/2026",
    "ema_estado": "Authorised",
@@ -3476,6 +3629,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/ninlaro": {
+   "ema_data": "20/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/novoeight": {
    "ema_data": "19/05/2021",
    "ema_estado": "Authorised",
@@ -3491,6 +3649,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/novoseven": {
+   "ema_data": "27/02/2023",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/novothirteen": {
    "ema_data": "21/03/2022",
    "ema_estado": "Authorised",
@@ -3503,6 +3666,11 @@
   },
   "ema/nplate": {
    "ema_data": "15/10/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/nubeqa": {
+   "ema_data": "15/12/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3531,8 +3699,33 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/odefsey": {
+   "ema_data": "20/02/2023",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/ofev": {
+   "ema_data": "12/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/olumiant": {
    "ema_data": "13/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/omjjara": {
+   "ema_data": "08/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/omvoh": {
+   "ema_data": "01/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/oncaspar": {
+   "ema_data": "16/11/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3561,6 +3754,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/opdivo": {
+   "ema_data": "29/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/opfolda": {
    "ema_data": "14/02/2025",
    "ema_estado": "Authorised",
@@ -3576,13 +3774,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/orfadin": {
+   "ema_data": "04/07/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/orgalutran": {
    "ema_data": "18/12/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/orgovyx": {
+   "ema_data": "26/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/orkambi": {
+   "ema_data": "22/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/orladeyo": {
+   "ema_data": "21/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/ozempic": {
    "ema_data": "25/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/padcev": {
+   "ema_data": "16/11/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3601,18 +3824,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/pemazyre": {
+   "ema_data": "26/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/perjeta": {
+   "ema_data": "09/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/pheburane": {
    "ema_data": "17/08/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
-  "ema/piasky": {
+  "ema/phesgo": {
+   "ema_data": "09/11/2026",
    "ema_estado": "Authorised",
-   "erro": "ValueError: documento sem texto nas secções 4.1 ou 4.2",
-   "falhas": 1
+   "verificado": "2026-12-31"
+  },
+  "ema/piasky": {
+   "ema_data": "22/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
   },
   "ema/pifeltro": {
    "ema_data": "19/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/piqray": {
+   "ema_data": "16/09/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3626,6 +3869,21 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/plerixafor-accord": {
+   "ema_data": "22/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/pluvicto": {
+   "ema_data": "15/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/polivy": {
+   "ema_data": "20/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/pombiliti": {
    "ema_data": "22/11/2024",
    "ema_estado": "Authorised",
@@ -3633,6 +3891,11 @@
   },
   "ema/ponvory": {
    "ema_data": "10/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/poteligeo": {
+   "ema_data": "20/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3696,6 +3959,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/qinlock": {
+   "ema_data": "17/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/qtern": {
    "ema_data": "11/06/2026",
    "ema_estado": "Authorised",
@@ -3711,15 +3979,20 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/rapiscan": {
+   "ema_data": "17/12/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/rasilez": {
    "ema_data": "02/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
   "ema/rasilez-hct": {
+   "ema_data": "20/05/2022",
    "ema_estado": "Withdrawn",
-   "erro": "ValueError: documento sem texto nas secções 4.1 ou 4.2",
-   "falhas": 1
+   "verificado": "2026-12-31"
   },
   "ema/ravicti": {
    "ema_data": "05/12/2025",
@@ -3781,6 +4054,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/retsevmo": {
+   "ema_data": "14/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/revestive": {
    "ema_data": "23/05/2025",
    "ema_estado": "Authorised",
@@ -3791,8 +4069,23 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/rezolsta": {
+   "ema_data": "21/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/riltrava-aerosphere": {
    "ema_data": "26/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/rinvoq": {
+   "ema_data": "03/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/roactemra": {
+   "ema_data": "16/12/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3801,8 +4094,23 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/rozlytrek": {
+   "ema_data": "03/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/rukobia": {
    "ema_data": "11/09/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/rybrevant": {
+   "ema_data": "16/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/rydapt": {
+   "ema_data": "14/01/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3821,8 +4129,18 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/sarclisa": {
+   "ema_data": "07/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/savene": {
    "ema_data": "06/09/2024",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/scemblix": {
+   "ema_data": "14/12/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3926,6 +4244,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/sprycel": {
+   "ema_data": "02/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/steglatro": {
    "ema_data": "11/02/2026",
    "ema_estado": "Authorised",
@@ -3936,13 +4259,28 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/stivarga": {
+   "ema_data": "24/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/stribild": {
    "ema_data": "13/08/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/sunitinib-accord": {
+   "ema_data": "12/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/sunlenca": {
    "ema_data": "18/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/sylvant": {
+   "ema_data": "30/07/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3961,8 +4299,23 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/tabrecta": {
+   "ema_data": "27/08/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/tachosil": {
    "ema_data": "17/06/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tafinlar": {
+   "ema_data": "19/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tagrisso": {
+   "ema_data": "10/09/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3976,8 +4329,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/talvey": {
+   "ema_data": "10/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/talzenna": {
+   "ema_data": "16/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/tamiflu": {
    "ema_data": "24/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/targretin": {
+   "ema_data": "12/08/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tasigna": {
+   "ema_data": "19/12/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tecartus": {
+   "ema_data": "19/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tecentriq": {
+   "ema_data": "08/12/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3986,8 +4369,43 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/tecvayli": {
+   "ema_data": "06/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/tegsedi": {
    "ema_data": "04/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/temodal": {
+   "ema_data": "18/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tenkasi": {
+   "ema_data": "10/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tepadina": {
+   "ema_data": "21/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tepkinly": {
+   "ema_data": "06/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tepmetko": {
+   "ema_data": "08/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tevimbra": {
+   "ema_data": "24/09/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -3998,6 +4416,11 @@
   },
   "ema/thyrogen": {
    "ema_data": "19/02/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tibsovo": {
+   "ema_data": "25/02/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4021,10 +4444,15 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
-  "ema/tremfya": {
+  "ema/trecondi": {
+   "ema_data": "17/02/2026",
    "ema_estado": "Authorised",
-   "erro": "IncompleteRead: IncompleteRead(5980160 bytes read)",
-   "falhas": 1
+   "verificado": "2026-12-31"
+  },
+  "ema/tremfya": {
+   "ema_data": "15/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
   },
   "ema/trepulmix": {
    "ema_data": "31/07/2025",
@@ -4046,13 +4474,33 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/trodelvy": {
+   "ema_data": "15/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/trulicity": {
    "ema_data": "30/01/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/truqap": {
+   "ema_data": "06/05/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/tryngolza": {
    "ema_data": "16/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/tukysa": {
+   "ema_data": "18/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/twinrix-adult": {
+   "ema_data": "04/08/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4101,6 +4549,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/vanflyta": {
+   "ema_data": "19/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/vaniqa": {
    "ema_data": "27/11/2024",
    "ema_estado": "Authorised",
@@ -4108,6 +4561,11 @@
   },
   "ema/vazkepa": {
    "ema_data": "13/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/vectibix": {
+   "ema_data": "07/05/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4136,6 +4594,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/venclyxto": {
+   "ema_data": "10/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/veoza": {
    "ema_data": "21/08/2026",
    "ema_estado": "Authorised",
@@ -4143,6 +4606,11 @@
   },
   "ema/verquvo": {
    "ema_data": "21/04/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/verzenios": {
+   "ema_data": "25/08/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4181,13 +4649,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/vitrakvi": {
+   "ema_data": "04/08/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/vocabria": {
+   "ema_data": "27/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/vokanamet": {
    "ema_data": "26/10/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/voranigo": {
+   "ema_data": "09/12/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/voraxaze": {
+   "ema_data": "07/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/vosevi": {
    "ema_data": "27/09/2023",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/votrient": {
+   "ema_data": "28/10/2025",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4203,6 +4696,11 @@
   },
   "ema/vyepti": {
    "ema_data": "16/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/vyloy": {
+   "ema_data": "11/09/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4231,6 +4729,11 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/welireg": {
+   "ema_data": "23/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/wilzin": {
    "ema_data": "18/12/2024",
    "ema_estado": "Authorised",
@@ -4251,6 +4754,16 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/xalkori": {
+   "ema_data": "26/11/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/xaluprine": {
+   "ema_data": "25/09/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/xarelto": {
    "ema_data": "22/09/2026",
    "ema_estado": "Authorised",
@@ -4266,13 +4779,38 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/xofigo": {
+   "ema_data": "20/10/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/xolair": {
    "ema_data": "08/06/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/xospata": {
+   "ema_data": "16/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/xtandi": {
+   "ema_data": "29/07/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/yellox": {
    "ema_data": "08/04/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/yervoy": {
+   "ema_data": "24/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/yescarta": {
+   "ema_data": "08/06/2026",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4301,6 +4839,21 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/zejula": {
+   "ema_data": "10/06/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/zelboraf": {
+   "ema_data": "19/06/2025",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/zeposia": {
+   "ema_data": "03/03/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/zerbaxa": {
    "ema_data": "12/06/2025",
    "ema_estado": "Authorised",
@@ -4316,8 +4869,28 @@
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
+  "ema/zydelig": {
+   "ema_data": "21/10/2024",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/zykadia": {
+   "ema_data": "29/01/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/zynlonta": {
+   "ema_data": "14/09/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
   "ema/zyprexa": {
    "ema_data": "27/02/2026",
+   "ema_estado": "Authorised",
+   "verificado": "2026-12-31"
+  },
+  "ema/zytiga": {
+   "ema_data": "18/10/2024",
    "ema_estado": "Authorised",
    "verificado": "2026-12-31"
   },
@@ -4393,10 +4966,19 @@
   "fr/69816276": {
    "verificado": "2026-12-31"
   },
+  "infomed/10073": {
+   "verificado": "2026-12-31"
+  },
   "infomed/101": {
    "verificado": "2026-12-31"
   },
+  "infomed/1017": {
+   "verificado": "2026-12-31"
+  },
   "infomed/1019": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/10245": {
    "verificado": "2026-12-31"
   },
   "infomed/10264": {
@@ -4411,16 +4993,31 @@
   "infomed/10476": {
    "verificado": "2026-12-31"
   },
+  "infomed/1054": {
+   "verificado": "2026-12-31"
+  },
   "infomed/10586": {
    "verificado": "2026-12-31"
   },
   "infomed/10796": {
    "verificado": "2026-12-31"
   },
+  "infomed/11570": {
+   "verificado": "2026-12-31"
+  },
   "infomed/12": {
    "verificado": "2026-12-31"
   },
+  "infomed/1200": {
+   "verificado": "2026-12-31"
+  },
   "infomed/1274": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/12852": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/13506": {
    "verificado": "2026-12-31"
   },
   "infomed/1352": {
@@ -4432,10 +5029,16 @@
   "infomed/147": {
    "verificado": "2026-12-31"
   },
+  "infomed/1494": {
+   "verificado": "2026-12-31"
+  },
   "infomed/1497": {
    "verificado": "2026-12-31"
   },
   "infomed/1509": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/1511": {
    "verificado": "2026-12-31"
   },
   "infomed/161": {
@@ -4451,6 +5054,15 @@
    "verificado": "2026-12-31"
   },
   "infomed/1783": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/181": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/1840": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/18515": {
    "verificado": "2026-12-31"
   },
   "infomed/1871": {
@@ -4477,10 +5089,22 @@
   "infomed/2275": {
    "verificado": "2026-12-31"
   },
+  "infomed/2296": {
+   "verificado": "2026-12-31"
+  },
   "infomed/2307": {
    "verificado": "2026-12-31"
   },
+  "infomed/231": {
+   "verificado": "2026-12-31"
+  },
   "infomed/2316": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/2338": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/2368": {
    "verificado": "2026-12-31"
   },
   "infomed/2373": {
@@ -4516,6 +5140,9 @@
   "infomed/2591": {
    "verificado": "2026-12-31"
   },
+  "infomed/26588": {
+   "verificado": "2026-12-31"
+  },
   "infomed/2673": {
    "verificado": "2026-12-31"
   },
@@ -4543,6 +5170,12 @@
   "infomed/2757": {
    "verificado": "2026-12-31"
   },
+  "infomed/2762": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/2806": {
+   "verificado": "2026-12-31"
+  },
   "infomed/2811": {
    "verificado": "2026-12-31"
   },
@@ -4556,6 +5189,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/2861": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/2872": {
    "verificado": "2026-12-31"
   },
   "infomed/2893": {
@@ -4597,7 +5233,13 @@
   "infomed/2995": {
    "verificado": "2026-12-31"
   },
+  "infomed/30006": {
+   "verificado": "2026-12-31"
+  },
   "infomed/30021": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/30259": {
    "verificado": "2026-12-31"
   },
   "infomed/30385": {
@@ -4615,7 +5257,13 @@
   "infomed/30763": {
    "verificado": "2026-12-31"
   },
+  "infomed/30881": {
+   "verificado": "2026-12-31"
+  },
   "infomed/30946": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/30994": {
    "verificado": "2026-12-31"
   },
   "infomed/31118": {
@@ -4633,7 +5281,16 @@
   "infomed/31245": {
    "verificado": "2026-12-31"
   },
+  "infomed/31282": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/31319": {
+   "verificado": "2026-12-31"
+  },
   "infomed/3138": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/31392": {
    "verificado": "2026-12-31"
   },
   "infomed/31456": {
@@ -4657,6 +5314,9 @@
   "infomed/31526": {
    "verificado": "2026-12-31"
   },
+  "infomed/31533": {
+   "verificado": "2026-12-31"
+  },
   "infomed/31620": {
    "verificado": "2026-12-31"
   },
@@ -4672,6 +5332,15 @@
   "infomed/3241": {
    "verificado": "2026-12-31"
   },
+  "infomed/32417": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/33213": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/33301": {
+   "verificado": "2026-12-31"
+  },
   "infomed/33407": {
    "verificado": "2026-12-31"
   },
@@ -4685,6 +5354,15 @@
    "verificado": "2026-12-31"
   },
   "infomed/33625": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/33686": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/33715": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/339": {
    "verificado": "2026-12-31"
   },
   "infomed/3390": {
@@ -4717,7 +5395,16 @@
   "infomed/36095": {
    "verificado": "2026-12-31"
   },
+  "infomed/3646": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/3647": {
+   "verificado": "2026-12-31"
+  },
   "infomed/3702": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/37119": {
    "verificado": "2026-12-31"
   },
   "infomed/37217": {
@@ -4732,6 +5419,12 @@
   "infomed/37389": {
    "verificado": "2026-12-31"
   },
+  "infomed/37438": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/3746": {
+   "verificado": "2026-12-31"
+  },
   "infomed/37475": {
    "verificado": "2026-12-31"
   },
@@ -4742,6 +5435,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/38082": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/38133": {
    "verificado": "2026-12-31"
   },
   "infomed/38303": {
@@ -4756,7 +5452,13 @@
   "infomed/38503": {
    "verificado": "2026-12-31"
   },
+  "infomed/38504": {
+   "verificado": "2026-12-31"
+  },
   "infomed/39215": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/39224": {
    "verificado": "2026-12-31"
   },
   "infomed/39260": {
@@ -4777,6 +5479,15 @@
   "infomed/39907": {
    "verificado": "2026-12-31"
   },
+  "infomed/403": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/4051": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/408": {
+   "verificado": "2026-12-31"
+  },
   "infomed/4082": {
    "verificado": "2026-12-31"
   },
@@ -4787,6 +5498,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/41108": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/4113": {
    "verificado": "2026-12-31"
   },
   "infomed/41184": {
@@ -4822,7 +5536,19 @@
   "infomed/4265": {
    "verificado": "2026-12-31"
   },
+  "infomed/4269": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/42954": {
+   "verificado": "2026-12-31"
+  },
   "infomed/4301": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/4309": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/43367": {
    "verificado": "2026-12-31"
   },
   "infomed/43380": {
@@ -4849,7 +5575,13 @@
   "infomed/44334": {
    "verificado": "2026-12-31"
   },
+  "infomed/44480": {
+   "verificado": "2026-12-31"
+  },
   "infomed/44642": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/45154": {
    "verificado": "2026-12-31"
   },
   "infomed/45251": {
@@ -4868,6 +5600,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/4605": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/46069": {
    "verificado": "2026-12-31"
   },
   "infomed/46307": {
@@ -4909,10 +5644,19 @@
   "infomed/4755": {
    "verificado": "2026-12-31"
   },
+  "infomed/47626": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/47692": {
+   "verificado": "2026-12-31"
+  },
   "infomed/47695": {
    "verificado": "2026-12-31"
   },
   "infomed/4803": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/48132": {
    "verificado": "2026-12-31"
   },
   "infomed/4821": {
@@ -4928,6 +5672,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/48530": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/4865": {
    "verificado": "2026-12-31"
   },
   "infomed/48836": {
@@ -4960,7 +5707,13 @@
   "infomed/4950": {
    "verificado": "2026-12-31"
   },
+  "infomed/4954": {
+   "verificado": "2026-12-31"
+  },
   "infomed/4964": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/4993": {
    "verificado": "2026-12-31"
   },
   "infomed/50003": {
@@ -4973,6 +5726,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/50161": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/50233": {
    "verificado": "2026-12-31"
   },
   "infomed/5025": {
@@ -4990,6 +5746,9 @@
   "infomed/51231": {
    "verificado": "2026-12-31"
   },
+  "infomed/51253": {
+   "verificado": "2026-12-31"
+  },
   "infomed/5157": {
    "verificado": "2026-12-31"
   },
@@ -4999,7 +5758,16 @@
   "infomed/51612": {
    "verificado": "2026-12-31"
   },
+  "infomed/51649": {
+   "verificado": "2026-12-31"
+  },
   "infomed/51650": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/5190": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/521": {
    "verificado": "2026-12-31"
   },
   "infomed/52608": {
@@ -5009,6 +5777,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/5291": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/53071": {
    "verificado": "2026-12-31"
   },
   "infomed/5343": {
@@ -5026,10 +5797,16 @@
   "infomed/53949": {
    "verificado": "2026-12-31"
   },
+  "infomed/5423": {
+   "verificado": "2026-12-31"
+  },
   "infomed/54299": {
    "verificado": "2026-12-31"
   },
   "infomed/5451": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/54576": {
    "verificado": "2026-12-31"
   },
   "infomed/546": {
@@ -5062,6 +5839,12 @@
   "infomed/55549": {
    "verificado": "2026-12-31"
   },
+  "infomed/55715": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/55958": {
+   "verificado": "2026-12-31"
+  },
   "infomed/5601": {
    "verificado": "2026-12-31"
   },
@@ -5071,19 +5854,37 @@
   "infomed/56433": {
    "verificado": "2026-12-31"
   },
+  "infomed/56524": {
+   "verificado": "2026-12-31"
+  },
   "infomed/56538": {
    "verificado": "2026-12-31"
   },
   "infomed/56549": {
    "verificado": "2026-12-31"
   },
+  "infomed/5657": {
+   "verificado": "2026-12-31"
+  },
   "infomed/56598": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/5691": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/56910": {
    "verificado": "2026-12-31"
   },
   "infomed/57030": {
    "verificado": "2026-12-31"
   },
+  "infomed/57113": {
+   "verificado": "2026-12-31"
+  },
   "infomed/572880": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/574500": {
    "verificado": "2026-12-31"
   },
   "infomed/574660": {
@@ -5104,6 +5905,12 @@
   "infomed/580921": {
    "verificado": "2026-12-31"
   },
+  "infomed/581202": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/581821": {
+   "verificado": "2026-12-31"
+  },
   "infomed/5826": {
    "verificado": "2026-12-31"
   },
@@ -5113,10 +5920,19 @@
   "infomed/582701": {
    "verificado": "2026-12-31"
   },
+  "infomed/583061": {
+   "verificado": "2026-12-31"
+  },
   "infomed/5842": {
    "verificado": "2026-12-31"
   },
   "infomed/5849": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/5850": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/585028": {
    "verificado": "2026-12-31"
   },
   "infomed/585121": {
@@ -5140,7 +5956,13 @@
   "infomed/586781": {
    "verificado": "2026-12-31"
   },
+  "infomed/587602": {
+   "verificado": "2026-12-31"
+  },
   "infomed/587765": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/5886": {
    "verificado": "2026-12-31"
   },
   "infomed/589147": {
@@ -5185,13 +6007,22 @@
   "infomed/599144": {
    "verificado": "2026-12-31"
   },
+  "infomed/599186": {
+   "verificado": "2026-12-31"
+  },
   "infomed/600143": {
    "verificado": "2026-12-31"
   },
   "infomed/600164": {
    "verificado": "2026-12-31"
   },
+  "infomed/600683": {
+   "verificado": "2026-12-31"
+  },
   "infomed/6008": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/600882": {
    "verificado": "2026-12-31"
   },
   "infomed/6012": {
@@ -5200,13 +6031,28 @@
   "infomed/603446": {
    "verificado": "2026-12-31"
   },
+  "infomed/606825": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/607048": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/608665": {
+   "verificado": "2026-12-31"
+  },
   "infomed/6093": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/6113": {
    "verificado": "2026-12-31"
   },
   "infomed/611446": {
    "verificado": "2026-12-31"
   },
   "infomed/612182": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/613242": {
    "verificado": "2026-12-31"
   },
   "infomed/613642": {
@@ -5227,6 +6073,9 @@
   "infomed/618345": {
    "verificado": "2026-12-31"
   },
+  "infomed/619044": {
+   "verificado": "2026-12-31"
+  },
   "infomed/619402": {
    "verificado": "2026-12-31"
   },
@@ -5234,6 +6083,12 @@
    "verificado": "2026-12-31"
   },
   "infomed/619663": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/619907": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/620045": {
    "verificado": "2026-12-31"
   },
   "infomed/620302": {
@@ -5260,6 +6115,27 @@
   "infomed/623522": {
    "verificado": "2026-12-31"
   },
+  "infomed/6236": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/623822": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/623883": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/624022": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/6247": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/625762": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/6293": {
+   "verificado": "2026-12-31"
+  },
   "infomed/629502": {
    "verificado": "2026-12-31"
   },
@@ -5276,6 +6152,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/632382": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/632982": {
    "verificado": "2026-12-31"
   },
   "infomed/633042": {
@@ -5314,16 +6193,28 @@
   "infomed/6417": {
    "verificado": "2026-12-31"
   },
+  "infomed/641703": {
+   "verificado": "2026-12-31"
+  },
   "infomed/643903": {
    "verificado": "2026-12-31"
   },
+  "infomed/644605": {
+   "verificado": "2026-12-31"
+  },
   "infomed/644646": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/645004": {
    "verificado": "2026-12-31"
   },
   "infomed/645465": {
    "verificado": "2026-12-31"
   },
   "infomed/646206": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/6466": {
    "verificado": "2026-12-31"
   },
   "infomed/6470": {
@@ -5339,6 +6230,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/6495": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/650844": {
    "verificado": "2026-12-31"
   },
   "infomed/651504": {
@@ -5365,6 +6259,12 @@
   "infomed/659308": {
    "verificado": "2026-12-31"
   },
+  "infomed/659586": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/659627": {
+   "verificado": "2026-12-31"
+  },
   "infomed/661125": {
    "verificado": "2026-12-31"
   },
@@ -5374,10 +6274,16 @@
   "infomed/664164": {
    "verificado": "2026-12-31"
   },
+  "infomed/6675": {
+   "verificado": "2026-12-31"
+  },
   "infomed/669684": {
    "verificado": "2026-12-31"
   },
   "infomed/673564": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/674204": {
    "verificado": "2026-12-31"
   },
   "infomed/6778": {
@@ -5422,6 +6328,9 @@
   "infomed/695044": {
    "verificado": "2026-12-31"
   },
+  "infomed/696067": {
+   "verificado": "2026-12-31"
+  },
   "infomed/697044": {
    "verificado": "2026-12-31"
   },
@@ -5443,6 +6352,9 @@
   "infomed/7023": {
    "verificado": "2026-12-31"
   },
+  "infomed/704204": {
+   "verificado": "2026-12-31"
+  },
   "infomed/704444": {
    "verificado": "2026-12-31"
   },
@@ -5453,6 +6365,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/709504": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/709805": {
    "verificado": "2026-12-31"
   },
   "infomed/71": {
@@ -5476,6 +6391,9 @@
   "infomed/7131": {
    "verificado": "2026-12-31"
   },
+  "infomed/7132": {
+   "verificado": "2026-12-31"
+  },
   "infomed/716364": {
    "verificado": "2026-12-31"
   },
@@ -5486,6 +6404,12 @@
    "verificado": "2026-12-31"
   },
   "infomed/7210": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/722084": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/724": {
    "verificado": "2026-12-31"
   },
   "infomed/724924": {
@@ -5530,13 +6454,31 @@
   "infomed/7358": {
    "verificado": "2026-12-31"
   },
+  "infomed/7438": {
+   "verificado": "2026-12-31"
+  },
   "infomed/7474": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/7492": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/7567": {
    "verificado": "2026-12-31"
   },
   "infomed/7641": {
    "verificado": "2026-12-31"
   },
   "infomed/767": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/7686": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/7777": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/7778": {
    "verificado": "2026-12-31"
   },
   "infomed/7783": {
@@ -5551,13 +6493,22 @@
   "infomed/7843": {
    "verificado": "2026-12-31"
   },
+  "infomed/7859": {
+   "verificado": "2026-12-31"
+  },
   "infomed/7870": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/7907": {
    "verificado": "2026-12-31"
   },
   "infomed/794": {
    "verificado": "2026-12-31"
   },
   "infomed/795": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/8": {
    "verificado": "2026-12-31"
   },
   "infomed/8054": {
@@ -5581,6 +6532,9 @@
   "infomed/8248": {
    "verificado": "2026-12-31"
   },
+  "infomed/8266": {
+   "verificado": "2026-12-31"
+  },
   "infomed/8286": {
    "verificado": "2026-12-31"
   },
@@ -5602,6 +6556,9 @@
   "infomed/84": {
    "verificado": "2026-12-31"
   },
+  "infomed/8415": {
+   "verificado": "2026-12-31"
+  },
   "infomed/8439": {
    "verificado": "2026-12-31"
   },
@@ -5609,6 +6566,12 @@
    "verificado": "2026-12-31"
   },
   "infomed/8501": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/8526": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/8540": {
    "verificado": "2026-12-31"
   },
   "infomed/8635": {
@@ -5656,6 +6619,9 @@
   "infomed/9065": {
    "verificado": "2026-12-31"
   },
+  "infomed/9071": {
+   "verificado": "2026-12-31"
+  },
   "infomed/9090": {
    "verificado": "2026-12-31"
   },
@@ -5669,6 +6635,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/9166": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/9184": {
    "verificado": "2026-12-31"
   },
   "infomed/9247": {
@@ -5701,6 +6670,9 @@
   "infomed/949": {
    "verificado": "2026-12-31"
   },
+  "infomed/9490": {
+   "verificado": "2026-12-31"
+  },
   "infomed/950": {
    "verificado": "2026-12-31"
   },
@@ -5729,6 +6701,9 @@
    "verificado": "2026-12-31"
   },
   "infomed/987": {
+   "verificado": "2026-12-31"
+  },
+  "infomed/9880": {
    "verificado": "2026-12-31"
   }
  }
