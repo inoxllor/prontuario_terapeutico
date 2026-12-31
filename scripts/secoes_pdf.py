@@ -26,8 +26,7 @@ from rcm import secoes  # noqa: E402
 from traduzir_rascunhos_gemini import RAIZ, e_rascunho  # noqa: E402
 from verificar_posologia import ler_secoes, tem_fonte  # noqa: E402
 
-EMA_PT = {"acido-alendronico-colecalciferol": ("Fosavance", "fosavance"),
-          "aliscireno-hidroclorotiazida": ("Rasilez HCT", "rasilez-hct")}
+EMA_PT = {"acido-alendronico-colecalciferol": ("Fosavance", "fosavance")}
 SAIDA = {"cima": RAIZ / "docs/revisoes/cima/secoes-pdf.json.gz", "ema": RAIZ / "docs/revisoes/ema/secoes-pdf.json.gz"}
 
 
