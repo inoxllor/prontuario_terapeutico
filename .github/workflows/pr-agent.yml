@@ -11,7 +11,12 @@ on:
 
 jobs:
   pr_agent:
-    if: ${{ github.event.sender.type != 'Bot' }}
+    # Comentários: só de quem colabora no repositório, para estranhos não gastarem a quota do Gemini.
+    if: >-
+      github.event.sender.type != 'Bot' &&
+      (github.event_name == 'pull_request' ||
+      (github.event.issue.pull_request != null &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -19,7 +24,9 @@ jobs:
       issues: write
       pull-requests: write
     steps:
-      - uses: the-pr-agent/pr-agent@main
+      # Imagem oficial 0.51.0-github_action, fixada pelo digest (recomendação do SECURITY.md do PR-Agent):
+      # a etiqueta pode mudar, o digest não. O Dependabot não a atualiza; mudar à mão.
+      - uses: docker://pragent/pr-agent@sha256:94c7134dc1d6addde4e3d62738d6076996e3cf0ef561fc5e15eb72d46667e2dd
         # Quota/sobrecarga do Gemini não deve pôr o PR a vermelho.
         continue-on-error: true
         env:
