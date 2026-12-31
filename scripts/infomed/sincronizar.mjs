@@ -68,6 +68,9 @@ function linhasDe(dci) {
   const ex = new Set(nomesFicha(dci).map(exata));
   const todas = chavesFicha(dci).flatMap((k) => porChave.get(k) || []);
   const mesmoSal = todas.filter((l) => ex.has(exata(l.dci)));
+  // Vacinas: «(vivo, atenuado)» e «(recombinante, adsorvida)» são produtos diferentes; se o Infomed tem o nome completo, só esse serve.
+  const mesmoNome = /^vacina/.test(sem(dci)) && /\(/.test(dci) ? todas.filter((l) => sem(l.dci) === sem(dci)) : [];
+  if (mesmoNome.length) return { todas: mesmoNome, salDiferente: false };
   // Sais de ferro: o teor de ferro é diferente; as marcas de um sal nunca servem a ficha de outro.
   if (!mesmoSal.length && /\bferros[oa]\b|\bferric[oa]\b/.test(sem(dci))) return { todas: [], salDiferente: false };
   return { todas: mesmoSal.length ? mesmoSal : todas, salDiferente: !mesmoSal.length && todas.length > 0 };
@@ -149,6 +152,15 @@ function textoApres(linhas) {
 }
 const PODE = /confirmar|Infomed, \d\d-\d\d-\d{4}; não validado/i;
 
+/** Medicamento já escrito na ficha a partir do Infomed e ainda comercializado: não se tira por estar noutro subgrupo ou forma. */
+function jaNaFicha(f, l) {
+  if (!/Infomed, \d\d-\d\d-\d{4}; não validado/.test(f.marcas || "")) return false;
+  const naApres = (f.apres || "").split(" [Infomed")[0].split("; ").some((p) => p.startsWith(l.forma + " ") && p.slice(l.forma.length + 1).split(", ").includes(l.dosagem));
+  if (!naApres) return false;
+  const nomes = f.marcas.split(/;| \[/)[0].split(", ").map((n) => n.trim());
+  return nomes.includes(l.nome.replace(/\s+MG$/, "").trim()) || (/^sim$/i.test(l.generico) && /genérico/.test(f.marcas));
+}
+
 const res = [];
 const chavesComFicha = new Set();
 for (const { f, ficheiro } of fichas) {
@@ -156,7 +168,8 @@ for (const { f, ficheiro } of fichas) {
   ks.forEach((k) => chavesComFicha.add(k));
   const vias = viasFicha(f);
   const { todas, salDiferente } = linhasDe(f.dci);
-  const linhas = doSubgrupo(todas.filter((l) => serve(vias, l.forma)), f.cod);
+  const daVia = doSubgrupo(todas.filter((l) => serve(vias, l.forma)), f.cod);
+  const linhas = [...daVia, ...todas.filter((l) => !daVia.includes(l) && jaNaFicha(f, l))];
   const r = { id: f.id, dci: f.dci, cod: f.cod || null, ficheiro, validada: f.validada || null, salDiferente,
     linhasInfomed: todas.length, linhasVia: linhas.length,
     dciInfomed: [...new Set(todas.map((l) => l.dci))], cftInfomed: [...new Set(linhas.map((l) => l.cft))].sort(),
