@@ -444,16 +444,29 @@ function renal(){const a=num(RV.age),w=num(RV.wt),h=num(RV.ht),F=RV.sex==="F";le
  const k=F?0.7:0.9,al=F?-0.241:-0.302;r.egfr=142*Math.pow(Math.min(sr/k,1),al)*Math.pow(Math.max(sr/k,1),-1.2)*Math.pow(0.9938,a)*(F?1.012:1);
  if(r.bsa)r.egfrAbs=r.egfr*r.bsa/1.73;
  const e=r.egfr;r.st=e>=90?"G1":e>=60?"G2":e>=45?"G3a":e>=30?"G3b":e>=15?"G4":"G5";return r}
-function bands(ir){const mTFG=/\b(TFGe?|eGFR)\b/i.test(ir);let ap=0;
- return String(ir||"").replace(/((?:^|[\s(])(?:máx|mín|aprox))\.(?=\s)/gi,"$1\u0000").split(/(;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d))/).reduce((L,s,i,P)=>{const t=s.replace(/\u0000/g,".").trim();if(i%2||!t)return L;const fora=bandFora(t,ap);ap=Math.max(0,ap+t.split("(").length-t.split(")").length);const [lo,hi]=bandLim(fora);L.push({t,lo,hi,tfg:/\b(TFGe?|eGFR)\b/i.test(t)||mTFG,cont:lo===null&&P[i-1]===";"&&!BAND_COND.test(t)});return L},[])}
+function bands(ir){const txt=String(ir||""),mTFG=/\b(TFGe?|eGFR)\b/i.test(txt),porKg=/ml\/min\/kg/i.test(txt);let ult=mTFG,ctx=null,tit=false;
+ return bandPartir(txt.replace(/((?:^|[\s(])(?:máx|mín|aprox))\.(?=\s)/gi,"$1\u0000")).reduce((L,s,i,P)=>{const t=s.replace(/\u0000/g,".").trim();if(i%2||!t)return L;
+ const pop=BAND_POP.test(t),m=pop?t.match(BAND_SEG):null,idade=m?m[1]:undefined,[lo,hi]=porKg?[null,null]:bandLim(bandSemAp(idade||t)),pr=lo===null||(pop&&!idade)?null:bandCab(t),so=BAND_SO.test(t),sep=P[i-1]||"";
+ const segue=sep===";"||(so&&(tit||(!sep.includes("\n")&&!BAND_KW.test(t.slice(0,6)))));if(!segue||pr||(lo!==null&&!so))ctx=null;
+ if(/\b(TFGe?|eGFR)\b/i.test(t))ult=true;else if(/ClCr|CrCl|Cl\s*Cr/i.test(t))ult=false;
+ L.push({t,lo,hi,tfg:ult,cont:lo===null&&sep===";"&&!BAND_COND.test(t),ctx});
+ tit=lo===null&&P[i+1]!==";"&&(/:$/.test(t)?t.length<=140:/^[A-ZÁÉÍÓÚ][^\d:;,]*$/.test(t)&&t.split(/\s+/).length<=3&&!/ajust|reduz|precau|contraind|recomend|dados|evitar|dose/i.test(t));
+ if(pr)ctx=pr;else if(tit)ctx=t.replace(/[.:]\s*$/,"");return L},[])}
+/* Igual a partir, cabecalho e semApartes da v2: não parte dentro de parênteses e guarda a via ou indicação do escalão. */
+function bandPartir(x){const ab=[],pi=[];for(let i=0;i<x.length;i++){if(x[i]==="\n")pi.length=0;else if(x[i]==="(")pi.push(i);else if(x[i]===")"&&pi.length)ab.push([pi.pop(),i])}
+ const o=[];let de=0;for(const m of x.matchAll(/;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/g)){if(ab.some(([a,b])=>m.index>a&&m.index<b))continue;o.push(x.slice(de,m.index),m[0]);de=m.index+m[0].length}o.push(x.slice(de));return o}
+function bandSemAp(t){return t.replace(/\([^()]*(?:;|\.\s)[^()]*\)/g,m=>" ".repeat(m.length))}
+const BAND_SO=/^(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*)?(?:de\s+)?[<≤≥>]?\s*=?\s*\d/i;
+const BAND_SR=/^(?:(?:se|com|em|na|IR|DRC|insuficiência|compromisso|doença|função|renal|ligeir[ao]|moderad[ao]|grave|terminal|a|e|ou|utentes|doentes)\s*)+$/i;
+const BAND_POP=/^[<≤≥>]?\s*\d[^:]*?\b(?:anos?|meses|semanas|kg)\b/i;
+const BAND_SEG=/^.{2,140}?:\s*([<≤≥>]?\s*\d+(?:\s*(?:[–-]|a|e)\s*[<≤]?\s*\d+)?\s*(?:ml\/min[^,:]*)?[,:][\s\S]*)$/i;
+function bandCab(t){const m=t.match(/^(.{2,140}?)\s*(?::|—|,(?=\s)|\()\s*(?=(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*(?:de\s+)?)?[<≤≥>]?\s*=?\s*\d)/i),c=m&&m[1].trim();if(!m||!c||c.includes(":")||(BAND_SO.test(c)&&!BAND_POP.test(c))||BAND_SR.test(c)||BAND_COND.test(c)||/^depois\b/i.test(c))return null;return m[0].trimEnd().endsWith("(")&&!/^[^()]*\)\s*:/.test(t.slice(m[0].length))?null:c}
 const BAND_COND=/Cl\s*Cr|CrCl|TFG|GFR|clearance|creatinina|filtração/i;
-/* Parte do segmento depois de fecharem os n parênteses abertos em segmentos anteriores (igual a foraDoAparte da v2). */
-function bandFora(t,n){let i=0;for(;n>0&&i<t.length;i++)n+=t[i]==="("?1:t[i]===")"?-1:0;return n>0?"":t.slice(i).replace(i?/^[\s:,]+/:"","")}
 /* Todas as regras que se aplicam ao doente (igual a escaloesAplicaveis da v2): valor inteiro arredondado para baixo; segmentos separados por «;» sem limite próprio continuam o escalão. */
 function bandHits(B,r){const n=bandEm(B,r,0);if(n.length)return n;const b=bandEm(B,r,-1);return b.length&&bandEm(B,r,1).length?b:[]}
 function bandEm(B,r,dv){const out=[];let a=null;for(const b of B){if(b.lo===null){if(!b.cont)a=null;else if(a)out.push({b,v:a.v});continue}const v=b.tfg?r.egfr:r.cg,n=Math.floor(v)+dv;a=n>=b.lo&&n<=b.hi?{b,v}:null;if(a)out.push(a)}return out}
 /* Limites da condição renal: usa a 1.ª expressão que aparece no texto (ex. "<50: … cada 36–48 h" → <50, não 36–48). */
-const BAND_P=[[/>\s*(\d+)(?:\s*ml\/min)?\s*(?:e|a|mas)\s*<\s*(\d+)/i,m=>[+m[1] + 0.001, +m[2] - 0.001]],[/(?:≥\s*)?(\d+)(?:\s*ml\/min)?\s*(?:[–-]|a|e)\s*<\s*(\d+)/i,m=>[+m[1], +m[2] - 0.001]],[/<\s*(\d+)\s*[–-]\s*(\d+)/,m=>[Math.min(+m[1], +m[2]), Math.max(+m[1], +m[2]) - 0.001]],[/(\d+)\s*>\s*(?:ClCr|TFGe?)\s*≥\s*(\d+)/i,m=>[+m[2], +m[1] - 0.001]],[/(\d+)\s*[–-]\s*(\d+)/,m=>[Math.min(+m[1], +m[2]), Math.max(+m[1], +m[2]) + 0.999]],[/≤\s*(\d+)/,m=>[0, +m[1] + 0.999]],[/<\s*(\d+)/,m=>[0, +m[1] - 0.001]],[/≥\s*(\d+)/,m=>[+m[1], 1e9]],[/>\s*(\d+)/,m=>[+m[1] + 0.001, 1e9]]];
+const BAND_P=[[/([>≥])\s*(\d+)(?:\s*ml\/min)?\s*(?:[–-]|e|a|mas)\s*≤\s*(\d+)/i,m=>[+m[2] + (m[1]===">"?0.001:0), +m[3] + 0.999]],[/>\s*(\d+)(?:\s*ml\/min)?\s*(?:e|a|mas)\s*<\s*(\d+)/i,m=>[+m[1] + 0.001, +m[2] - 0.001]],[/(?:≥\s*)?(\d+)(?:\s*ml\/min)?\s*(?:[–-]|a|e)\s*<\s*(\d+)/i,m=>[+m[1], +m[2] - 0.001]],[/<\s*(\d+)\s*[–-]\s*(\d+)/,m=>[Math.min(+m[1], +m[2]), Math.max(+m[1], +m[2]) - 0.001]],[/(\d+)\s*>\s*(?:ClCr|TFGe?)\s*≥\s*(\d+)/i,m=>[+m[2], +m[1] - 0.001]],[/(\d+)\s*[–-]\s*(\d+)/,m=>[Math.min(+m[1], +m[2]), Math.max(+m[1], +m[2]) + 0.999]],[/≤\s*(\d+)/,m=>[0, +m[1] + 0.999]],[/<\s*(\d+)/,m=>[0, +m[1] - 0.001]],[/≥\s*(\d+)/,m=>[+m[1], 1e9]],[/>\s*(\d+)/,m=>[+m[1] + 0.001, 1e9]]];
 /* Um número com unidade de idade, peso, dose ou tempo não é um limite renal («<75 anos», «<100 mg»): na dúvida não se destaca nada. */
 const BAND_UN=/^(?:[.,]\d+)?\s*(?:anos?\b|meses\b|m[eê]s\b|semanas?\b|dias?\b|horas?\b|h\b|min\b|kg|g\b|mg|µg|mcg|ng|M?UI\b|U\/|mEq|mmol|µmol|%|[×x](?![a-z])|vezes\b|tomas?\b|comp|c[áa]ps|m²|mmHg|ml\/h)/i;
 function bandLim0(t){let best=null;for(const [re,f] of BAND_P){const m=t.match(re);if(m&&(!best||m.index<best.i))best={i:m.index,e:m.index+m[0].length,v:f(m)}}return best&&!BAND_UN.test(t.slice(best.e))?best.v:[null,null]}
@@ -469,7 +482,7 @@ function renderRenal(){const o=$("#cout");if(!o)return;const r=renal();const d=M
  markIR(r)}
 function markIR(r){const box=$("#irbox");if(!box)return;const d=M[openId];const B=bands(d&&d.ir),H=r?bandHits(B,r):[],hs=new Set(H.map(h=>h.b));
  box.innerHTML=`<b>Insuficiência renal:</b> `+B.map(b=>`<span class="${hs.has(b)?"hl":""}">${esc(b.t)}</span>`).join("; ");
- const n=$("#irnote");if(n)n.innerHTML=r?(H.length?`<span class="hl">Para ${[...new Set(H.map(h=>(h.b.tfg?"TFGe ":"ClCr ")+fr(h.v)))].join(" · ")}: ${H.map(h=>esc(h.b.t)).join("; ")}</span>`:(B.some(b=>b.lo!==null)?`Para ${fr(r.cg)} mL/min (ClCr) / ${fr(r.egfr)} (TFGe) nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.`:"")):""}
+ const n=$("#irnote");if(n)n.innerHTML=r?(H.length?`<span class="hl">Para ${[...new Set(H.map(h=>(h.b.tfg?"TFGe ":"ClCr ")+fr(h.v)))].join(" · ")}: ${H.map(h=>(h.b.ctx?`<b>${esc(h.b.ctx)}</b> · `:"")+esc(h.b.t)).join("; ")}</span>`:(B.some(b=>b.lo!==null)?`Para ${fr(r.cg)} mL/min (ClCr) / ${fr(r.egfr)} (TFGe) nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.`:"")):""}
 $("#main").addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.r;if(!k)return;RV[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;try{sessionStorage.setItem(RK,JSON.stringify(RV))}catch(_){}renderRenal()});
 $("#main").addEventListener("click",e=>{if(!e.target.closest("[data-novo-doente]"))return;RV={};try{sessionStorage.removeItem(RK)}catch(_){}document.querySelectorAll("#main [data-r]").forEach(i=>{if(i.type==="checkbox")i.checked=false;else if(i.tagName==="SELECT")i.selectedIndex=0;else i.value=""});renderRenal();const a=$('#main [data-r="age"]');if(a)a.focus()});
 const TH="prontuario-tema";function setTheme(t){const r=document.documentElement,b=$("#thm");if(!b||![...b.options].some(o=>o.value===t))t="auto";if(t!=="auto")r.dataset.theme=t;else delete r.dataset.theme;if(b)b.value=t;try{localStorage.setItem(TH,t)}catch(_){}return t}

@@ -106,11 +106,14 @@ export interface Escalao {
   usaTfg: boolean;
   /** true: segmento sem limite próprio, separado por «;», que continua o escalão anterior (ex.: «15–29: profilaxia …; tratamento …») */
   continua: boolean;
+  /** Via, indicação ou população a que o escalão pertence, quando o próprio segmento não a diz (ex. «Oral» em «Oral — ClCr ≥30: …; <10: …»). Texto da ficha, nunca deduzido. */
+  contexto: string | null;
 }
 
 type Limites = [number | null, number | null];
 // Os intervalos vêm antes dos limites simples: em caso de empate na posição ganha o primeiro.
 const PADROES_LIMITE: [RegExp, (m: RegExpMatchArray) => Limites][] = [
+  [/([>≥])\s*(\d+)(?:\s*ml\/min)?\s*(?:[–-]|e|a|mas)\s*≤\s*(\d+)/i, (m) => [+m[2]! + (m[1] === ">" ? 0.001 : 0), +m[3]! + 0.999]], // «>50 a ≤80», «≥30 a ≤50»
   [/>\s*(\d+)(?:\s*ml\/min)?\s*(?:e|a|mas)\s*<\s*(\d+)/i, (m) => [+m[1]! + 0.001, +m[2]! - 0.001]], // «>30 e <80»
   [/(?:≥\s*)?(\d+)(?:\s*ml\/min)?\s*(?:[–-]|a|e)\s*<\s*(\d+)/i, (m) => [+m[1]!, +m[2]! - 0.001]], // «30–<50», «≥50 a <80»
   [/<\s*(\d+)\s*[–-]\s*(\d+)/, (m) => [Math.min(+m[1]!, +m[2]!), Math.max(+m[1]!, +m[2]!) - 0.001]], // «<50-30»
@@ -153,26 +156,77 @@ const ABREVIATURA = /((?:^|[\s(])(?:máx|mín|aprox))\.(?=\s)/gi;
 /** Segmento que nomeia a sua própria condição renal: mesmo sem limite reconhecido («ClCr superior a 60») não continua o escalão anterior. */
 const CONDICAO_RENAL = /Cl\s*Cr|CrCl|TFG|GFR|clearance|creatinina|filtração/i;
 
-/** Parte do segmento depois de fecharem os `n` parênteses que vinham abertos de trás; vazio se não fecharem. */
-function foraDoAparte(t: string, n: number): string {
-  let i = 0;
-  for (; n > 0 && i < t.length; i++) n += t[i] === "(" ? 1 : t[i] === ")" ? -1 : 0;
-  return n > 0 ? "" : t.slice(i).replace(i ? /^[\s:,]+/ : "", "");
+/** Fim de segmento: «;», mudança de linha ou ponto final seguido de nova frase. */
+const FIM_SEGMENTO = /;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d)/g;
+
+/** Parte o texto em [segmento, separador, segmento, …]. Não parte dentro de parênteses: «<10 (incl. DPCA): metade da dose» perdia a dose. */
+function partir(txt: string): string[] {
+  // Só contam os parênteses que fecham na mesma linha; um «(» esquecido não pode juntar escalões diferentes.
+  const abertos: [number, number][] = [];
+  const pilha: number[] = [];
+  for (let i = 0; i < txt.length; i++) {
+    if (txt[i] === "\n") pilha.length = 0;
+    else if (txt[i] === "(") pilha.push(i);
+    else if (txt[i] === ")" && pilha.length) abertos.push([pilha.pop()!, i]);
+  }
+  const out: string[] = [];
+  let de = 0;
+  for (const m of txt.matchAll(FIM_SEGMENTO)) {
+    if (abertos.some(([a, b]) => m.index > a && m.index < b)) continue;
+    out.push(txt.slice(de, m.index), m[0]);
+    de = m.index + m[0].length;
+  }
+  out.push(txt.slice(de));
+  return out;
+}
+/** Um aparte com várias regras («(24/24 h se ≥60; 36/36 h se 40–59) não consta do RCM») não é a condição do segmento. */
+const semApartes = (t: string) => t.replace(/\([^()]*(?:;|\.\s)[^()]*\)/g, (m) => " ".repeat(m.length));
+
+/** Segmento que começa logo pelo limite, com ou sem «ClCr»/«TFG» antes: não diz a que via ou indicação pertence. */
+const SO_LIMITE = /^(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*)?(?:de\s+)?[<≤≥>]?\s*=?\s*\d/i;
+/** Palavras que só repetem que se trata da função renal: não identificam via, indicação nem população. */
+const SO_RENAL = /^(?:(?:se|com|em|na|IR|DRC|insuficiência|compromisso|doença|função|renal|ligeir[ao]|moderad[ao]|grave|terminal|a|e|ou|utentes|doentes)\s*)+$/i;
+/** Cabeçalho que começa por idade ou peso («2 a <18 anos: 31–50 ml/min, …»): só vale se a seguir vier mesmo um limite renal. */
+const POPULACAO = /^[<≤≥>]?\s*\d[^:]*?\b(?:anos?|meses|semanas|kg)\b/i;
+const LIMITE_A_SEGUIR = /^.{2,140}?:\s*([<≤≥>]?\s*\d+(?:\s*(?:[–-]|a|e)\s*[<≤]?\s*\d+)?\s*(?:ml\/min[^,:]*)?[,:][\s\S]*)$/i;
+/** «Oral — ClCr ≥30: …», «Osteoporose (5 mg): ClCr ≥35: …» → o que vem antes da condição renal; null se não houver. */
+function cabecalho(t: string): string | null {
+  const m = t.match(/^(.{2,140}?)\s*(?::|—|,(?=\s)|\()\s*(?=(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*(?:de\s+)?)?[<≤≥>]?\s*=?\s*\d)/i);
+  const c = m?.[1]!.trim();
+  if (!m || !c || c.includes(":") || (SO_LIMITE.test(c) && !POPULACAO.test(c)) || SO_RENAL.test(c) || CONDICAO_RENAL.test(c) || /^depois\b/i.test(c)) return null;
+  // «dose (20–50)» é uma dose com o limite a seguir, não um cabeçalho: o parêntese tem de fechar antes de «:».
+  if (m[0].trimEnd().endsWith("(") && !/^[^()]*\)\s*:/.test(t.slice(m[0].length))) return null;
+  return c;
 }
 
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */
 export function escaloes(ir: string | undefined): Escalao[] {
   const txt = String(ir ?? "");
   const tudoTfg = /\b(TFGe?|eGFR)\b/i.test(txt);
+  // Cada escalão usa a medida nomeada nele ou, se não disser, a última nomeada antes («ClCr 30–50: …; <30: …. TFGe <50: …»).
+  let ultimaTfg = tudoTfg;
+  // Escalões por quilo de peso («1,4 ml/min/kg») não se comparam com a ClCr da calculadora: não se destaca nada.
+  const porKg = /ml\/min\/kg/i.test(txt);
+  let contexto: string | null = null;
+  let titulo = false; // o segmento anterior era só um título («Parkinson.», «Indução:»)
   // «máx. 500 mg/dia» não é fim de frase: sem esta exceção a dose ficava separada do seu rótulo.
-  let dentro = 0; // parênteses abertos em segmentos anteriores: «(24/24 h se ≥60; 36/36 h se 40–59) não consta do RCM» é um só aparte
-  return txt.replace(ABREVIATURA, "$1\u0000").split(/(;|\n|\.\s+(?=[A-ZÁÉÍÓÚ<≥>≤]|\d))/).reduce<Escalao[]>((lista, s, i, partes) => {
+  return partir(txt.replace(ABREVIATURA, "$1\u0000")).reduce<Escalao[]>((lista, s, i, partes) => {
     const t = s.replaceAll("\u0000", ".").trim();
     if (i % 2 || !t) return lista;
-    const fora = foraDoAparte(t, dentro);
-    dentro = Math.max(0, dentro + t.split("(").length - t.split(")").length);
-    const [min, max] = limites(fora);
-    lista.push({ texto: t, min, max, usaTfg: /\b(TFGe?|eGFR)\b/i.test(t) || tudoTfg, continua: min === null && partes[i - 1] === ";" && !CONDICAO_RENAL.test(t) });
+    const idade = POPULACAO.test(t) ? t.match(LIMITE_A_SEGUIR)?.[1] : undefined;
+    const [min, max] = porKg ? [null, null] : limites(semApartes(idade ?? t));
+    const proprio = min === null || (POPULACAO.test(t) && !idade) ? null : cabecalho(t);
+    const soLimite = SO_LIMITE.test(t);
+    // Numa frase nova o contexto só passa a um limite sem nome («>30 a ≤50: …»); «ClCr <30: …» recomeça sem contexto.
+    const segue = partes[i - 1] === ";" || (soLimite && (titulo || (!partes[i - 1]?.includes("\n") && !NOME_RENAL.test(t.slice(0, 6)))));
+    // Um limite com texto antes que não se soube ler como cabeçalho pode ser de outra população: não herda nada.
+    if (!segue || proprio || (min !== null && !soLimite)) contexto = null;
+    if (/\b(TFGe?|eGFR)\b/i.test(t)) ultimaTfg = true;
+    else if (/ClCr|CrCl|Cl\s*Cr/i.test(t)) ultimaTfg = false;
+    lista.push({ texto: t, min, max, usaTfg: ultimaTfg, continua: min === null && partes[i - 1] === ";" && !CONDICAO_RENAL.test(t), contexto });
+    titulo = min === null && partes[i + 1] !== ";" && (/:$/.test(t) ? t.length <= 140 : /^[A-ZÁÉÍÓÚ][^\d:;,]*$/.test(t) && t.split(/\s+/).length <= 3 && !/ajust|reduz|precau|contraind|recomend|dados|evitar|dose/i.test(t));
+    if (proprio) contexto = proprio;
+    else if (titulo) contexto = t.replace(/[.:]\s*$/, "");
     return lista;
   }, []);
 }

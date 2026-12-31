@@ -136,7 +136,7 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
               <button type="button" onClick={irCalc} className={ligacao}>{r ? "Alterar valores" : "Abrir calculadora"}</button>
             </p>
           )}
-          {comIntervalo.length > 1 && (
+          {comIntervalo.length > 1 && !lista.some((e) => e.contexto) && (
             <div data-so-ecra="" className="flex mt-2 rounded-md overflow-hidden text-xs" aria-hidden="true">
               {comIntervalo.map((e, i) => (
                 <div key={i} className={`flex-1 text-center py-1 border-r border-bg last:border-r-0 ${doDoente.has(e) ? "bg-acc text-onacc font-bold" : "bg-soft text-mut"}`}>
@@ -155,10 +155,10 @@ function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
                 const marca = ativo && <span className="sr-only"> (escalão do doente)</span>;
                 return l.rotulo
                   ? <tr key={i} className={cls} data-ativo={ativo || undefined}>
-                      <th scope="row" className={`${td} font-normal text-left ${ativo ? "shadow-[inset_3px_0_var(--acc)] text-ink font-semibold" : "text-mut"}`}>{l.rotulo}{marca}</th>
+                      <th scope="row" className={`${td} font-normal text-left ${ativo ? "shadow-[inset_3px_0_var(--acc)] text-ink font-semibold" : "text-mut"}`}>{e.contexto && <span className="font-semibold text-ink">{e.contexto} · </span>}{l.rotulo}{marca}</th>
                       <td className={td}><Doses t={l.texto} /></td>
                     </tr>
-                  : <tr key={i} className={cls} data-ativo={ativo || undefined}><td colSpan={2} className={td}><Frases t={l.texto} />{marca}</td></tr>;
+                  : <tr key={i} className={cls} data-ativo={ativo || undefined}><td colSpan={2} className={td}>{e.contexto && <span className="font-semibold text-ink">{e.contexto} · </span>}<Frases t={l.texto} />{marca}</td></tr>;
               })}
             </tbody>
           </table>
@@ -287,7 +287,7 @@ export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: 
           {hits.length > 0 && (
             <div className="mb-2 pb-2 border-b border-line" data-testid="regras-doente">
               <p className="text-[13px] text-mut">Escalão do doente (da calculadora)</p>
-              <ul className="space-y-1">{hits.map((h, i) => <li key={i} className="font-medium"><Frases t={h.escalao.texto} /></li>)}</ul>
+              <ul className="space-y-1">{hits.map((h, i) => <li key={i} className="font-medium">{h.escalao.contexto && <span className="block text-[13px] font-bold text-acc" data-testid="contexto-regra">{h.escalao.contexto}</span>}<Frases t={h.escalao.texto} /></li>)}</ul>
             </div>
           )}
           {ir ? <>{hits.length > 0 && <p className="text-[13px] text-mut">Texto completo da ficha</p>}<Recolhivel texto={ir}><Frases t={ir} /></Recolhivel></> : valor()}
