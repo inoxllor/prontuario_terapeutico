@@ -250,7 +250,7 @@
   "prec": "Não administrar nas 24 h antes ou após quimioterapia. Investigar dor no hipocôndrio esquerdo ou ombro.",
   "intx": "Sem interações relevantes (evitar na janela da quimioterapia).",
   "int": [],
-  "pos": "Quimioterapia: 5 µg/kg/dia (0,5 MU/kg/dia) SC ou em perfusão IV, 1.ª dose ≥24 h após a quimioterapia, até ultrapassar o nadir neutrofílico e normalizar a contagem.\nTransplante de medula mieloablativo: 10 µg/kg/dia (1,0 MU/kg/dia) em perfusão, 1.ª dose ≥24 h após a quimioterapia e ≥24 h após a infusão da medula; titular pela resposta neutrofílica.\nMobilização de CPSP: monoterapia 10 µg/kg/dia durante 5–7 dias; após quimioterapia mielossupressora 5 µg/kg/dia; dadores saudáveis 10 µg/kg/dia durante 4–5 dias.\nNeutropenia congénita grave: 12 µg/kg/dia; idiopática ou cíclica: 5 µg/kg/dia, em dose única ou dividida, ajustando à resposta.\nVIH avançado: 1 µg/kg/dia, titulando até máx. 4 µg/kg/dia; manutenção 30 MU/dia em dias alternados.",
+  "pos": "Quimioterapia: 5 µg/kg/dia (0,5 MU/kg/dia) SC ou em perfusão IV, 1.ª dose ≥24 h após a quimioterapia, até ultrapassar o nadir neutrofílico e normalizar a contagem.\nTransplante de medula mieloablativo: 10 µg/kg/dia (1,0 MU/kg/dia) em perfusão, 1.ª dose ≥24 h após a quimioterapia e ≥24 h após a infusão da medula; titular pela resposta neutrofílica.\nMobilização de CPSP: monoterapia: 10 µg/kg/dia durante 5–7 dias; após quimioterapia mielossupressora: 5 µg/kg/dia; dadores saudáveis: 10 µg/kg/dia durante 4–5 dias.\nNeutropenia congénita grave: 12 µg/kg/dia; idiopática ou cíclica: 5 µg/kg/dia, em dose única ou dividida, ajustando à resposta.\nVIH avançado: 1 µg/kg/dia, titulando até máx. 4 µg/kg/dia; manutenção 30 MU/dia em dias alternados.",
   "ir": "Sem ajuste.",
   "ih": "Sem ajuste.",
   "ped": "Quimioterapia e neutropenia congénita grave: mesmas doses por kg que no adulto (5 µg/kg/dia na quimioterapia; 12 µg/kg/dia na neutropenia congénita grave). Não administrar doses <0,3 mL com a seringa pré-cheia.",
@@ -381,7 +381,7 @@
     2
    ]
   ],
-  "pos": "Profilaxia: 2,5 mg SC 1×/dia, a 1.ª dose 6 h após a cirurgia (após hemostase); mínimo 5–9 dias; fratura da anca: considerar mais 24 dias. Doentes não cirúrgicos: 6–14 dias.\nTrombose venosa superficial: 2,5 mg/dia, mínimo 30 e máx. 45 dias; não administrar nas 24 h antes de cirurgia.\nAngina instável/NSTEMI: 2,5 mg SC 1×/dia, até 8 dias ou alta.\nSTEMI: 2,5 mg/dia (1.ª dose IV, restantes SC), até 8 dias ou alta.\nCABG: não dar nas 24 h anteriores; reiniciar 48 h após.\nTratamento TEV: <50 kg 5 mg; 50–100 kg 7,5 mg; >100 kg 10 mg SC 1×/dia, ≥5 dias e até INR 2–3 com AVK.",
+  "pos": "Profilaxia: 2,5 mg SC 1×/dia, a 1.ª dose 6 h após a cirurgia (após hemostase); mínimo 5–9 dias; fratura da anca: considerar mais 24 dias. Doentes não cirúrgicos: 6–14 dias.\nTrombose venosa superficial: 2,5 mg/dia, mínimo 30 e máx. 45 dias; não administrar nas 24 h antes de cirurgia.\nAngina instável/NSTEMI: 2,5 mg SC 1×/dia, até 8 dias ou alta.\nSTEMI: 2,5 mg/dia (1.ª dose IV, restantes SC), até 8 dias ou alta.\nCABG: não dar nas 24 h anteriores; reiniciar 48 h após.\nTratamento TEV (SC 1×/dia, ≥5 dias e até INR 2–3 com AVK): <50 kg: 5 mg; 50–100 kg: 7,5 mg; >100 kg: 10 mg.",
   "ir": "ClCr 30–50: profilaxia e trombose venosa superficial 1,5 mg/dia; SCA sem ajuste; tratamento TEV com precaução (>100 kg: considerar 7,5 mg/dia após a dose inicial de 10 mg); 20–29: profilaxia e trombose venosa superficial 1,5 mg/dia; SCA sem ajuste; tratamento TEV contraindicado; <20: contraindicado.",
   "ih": "Profilaxia e SCA: sem ajuste na afeção ligeira ou moderada; grave: precaução. Trombose venosa superficial e baixo peso (<50 kg): não recomendado na afeção hepática grave.",
   "ped": "Não recomendado em crianças <17 anos (dados insuficientes).",
@@ -831,7 +831,7 @@
     3
    ]
   ],
-  "pos": "EAM (frascos de 40/50 mg): bólus IV único em ≈10 s por peso: <60 kg 30 mg; 60–<70 kg 35 mg; 70–<80 kg 40 mg; 80–<90 kg 45 mg; ≥90 kg 50 mg (máx. 10 000 U).\nAdjuvantes: AAS o mais cedo possível (vitalício) e heparina ou enoxaparina.\nAVC (frasco de 25 mg): bólus IV por peso: <60 kg 15 mg; 60–<70 kg 17,5 mg; 70–<80 kg 20 mg; 80–<90 kg 22,5 mg; ≥90 kg 25 mg (máx. 25 mg; ≈0,25 mg/kg). Evitar heparina IV e antiagregantes nas primeiras 24 h; benefício-risco cuidadoso se ≤50 kg.",
+  "pos": "EAM (frascos de 40/50 mg), bólus IV único em ≈10 s por peso: <60 kg: 30 mg; 60–<70 kg: 35 mg; 70–<80 kg: 40 mg; 80–<90 kg: 45 mg; ≥90 kg: 50 mg (máx. 10 000 U).\nAdjuvantes: AAS o mais cedo possível (vitalício) e heparina ou enoxaparina.\nAVC (frasco de 25 mg), bólus IV por peso: <60 kg: 15 mg; 60–<70 kg: 17,5 mg; 70–<80 kg: 20 mg; 80–<90 kg: 22,5 mg; ≥90 kg: 25 mg (máx. 25 mg; ≈0,25 mg/kg). Precauções: evitar heparina IV e antiagregantes nas primeiras 24 h; benefício-risco cuidadoso se ≤50 kg.",
   "ir": "Sem ajuste.",
   "ih": "Precaução.",
   "ped": "Não recomendado.",
@@ -863,7 +863,7 @@
     2
    ]
   ],
-  "pos": "Fibrinólise local: 0,5–1 g IV lenta (≤1 mL/min) 2–3×/dia; oral 15–25 mg/kg (2–3 comp.) 2–3×/dia.\nFibrinólise geral: 1 g IV lenta cada 6–8 h (≈15 mg/kg).\nMenorragia: 1 g (2 comp.) 3×/dia até 4 dias (máx. 4 g/dia), iniciando após começar a hemorragia.\nHemofilia (extração dentária): 2–3 comp. cada 8 h (25 mg/kg).\nAngioedema hereditário: 1–1,5 g 2–3×/dia durante alguns dias ou de forma contínua.\nTrauma: 1 g IV em 10 min nas primeiras 3 h, seguido de 1 g em 8 h; hemorragia pós-parto: 1 g IV, repetir 1 g após 30 min se persistir; epistaxe: tópico (500 mg em compressa) ou 1 g oral/IV: não constam do RCM; confirmar.",
+  "pos": "Fibrinólise local: 0,5–1 g IV lenta (≤1 mL/min) 2–3×/dia; oral 15–25 mg/kg (2–3 comp.) 2–3×/dia.\nFibrinólise geral: 1 g IV lenta cada 6–8 h (≈15 mg/kg).\nMenorragia: 1 g (2 comp.) 3×/dia até 4 dias (máx. 4 g/dia), iniciando após começar a hemorragia.\nHemofilia (extração dentária): 2–3 comp. cada 8 h (25 mg/kg).\nAngioedema hereditário: 1–1,5 g 2–3×/dia durante alguns dias ou de forma contínua.\nTrauma: 1 g IV em 10 min nas primeiras 3 h, seguido de 1 g em 8 h (não consta do RCM; confirmar).\nHemorragia pós-parto: 1 g IV, repetir 1 g após 30 min se persistir (não consta do RCM; confirmar).\nEpistaxe: tópico (500 mg em compressa) ou 1 g oral/IV (não consta do RCM; confirmar).",
   "ir": "Creatinina sérica 120–249 µmol/L: 10 mg/kg IV cada 12 h (oral 15 mg/kg cada 12 h); 250–500: 10 mg/kg IV cada 24 h (oral 15 mg/kg cada 24 h); >500: 5 mg/kg IV cada 24 h. Monitorizar a creatinina (risco de acumulação).",
   "ih": "Sem ajuste.",
   "ped": "Crianças >1 ano: ≈20 mg/kg/dia (dados limitados); cirurgia cardíaca pediátrica: posologia não estabelecida. Trauma: 15 mg/kg, máx. 1 g (não consta do RCM; confirmar).",

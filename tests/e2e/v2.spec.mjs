@@ -783,3 +783,11 @@ test("v2: a faixa das contraindicações mostra o texto completo a pedido e as i
   await expect(page.getByTestId("tabela-interacoes")).toContainText("Inibidores da bomba de protões");
   expect(erros).toEqual([]);
 });
+
+test('v2: linhas de um grupo ficam recuadas e a indicação seguinte não', async ({ page }) => {
+  await page.goto('/#/ficha/desmopressina');
+  const linhas = page.getByTestId('cartao-adultos').getByRole('row');
+  const x = (nome) => linhas.filter({ has: page.getByRole('rowheader', { name: nome, exact: true }) })
+    .getByRole('rowheader').evaluate((e) => parseFloat(getComputedStyle(e).paddingLeft));
+  expect(await x('nasal')).toBeGreaterThan(await x('Enurese'));
+});
