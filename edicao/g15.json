@@ -2124,5 +2124,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/lucentis-epar-product-information_pt.pdf",
   "fonte": "RCM português de Lucentis (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-3.1-flash-lite, 30-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "voretigene-neparvovec",
+  "dci": "Voretigene neparvovec",
+  "grupo": 15,
+  "cod": "15.7",
+  "marcas": "Luxturna [Infomed, 21-12-2026; não validado]",
+  "apres": "Concentrado e solvente para solução injetável 5 x10e12 vg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Tratamento de doentes adultos e pediátricos com perda de visão devida a distofia retiniana hereditária causada por mutações bialélicas RPE65 confirmadas e que tenham suficientes células retinianas viáveis.",
+  "ea": "Muito frequentes: Pressão intraocular aumentada. Frequentes: Ansiedade, cefaleias, tonturas, hiperemia conjuntival, catarata, rasgadura da retina, dellen, buraco macular, inflamação ocular, irritação ocular, dor ocular, maculopatia, hemorragia coroideia, quisto conjuntival, afeção ocular, inchaço ocular, sensação de corpo estranho nos olhos, degeneração macular, endoftalmite, descolamento de retina, distúrbio da retina, hemorragia retiniana, depósitos retinianos, náuseas, vómitos, dor abdominal superior, dor no lábio, erupção cutânea, inchaço da face, inversão da onda T eletrocardiográfica, complicação na entubação endotraqueal, deiscência da ferida. Graves: Atrofia ótica, perda de função foveal, descolamento de retina, endoftalmite.",
+  "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes. Infeção ocular ou periocular. Inflamação intraocular ativa.",
+  "prec": "O procedimento de administração está associado a inflamação ocular (incluindo endoftalmite), rasgadura da retina, descolamento de retina, doença retiniana, buraco macular, maculopatia e aumento da pressão intraocular, devendo a pressão ser monitorizada. Os doentes devem evitar viajar de avião ou altitudes elevadas até que a bolha de ar se tenha completamente dissipado (pode demorar uma semana ou mais). Os doentes devem evitar nadar e atividade física intensa durante pelo menos uma a duas semanas. Os doentes e cuidadores devem manusear materiais usados de compressas, lágrimas e secreção nasal de forma apropriada em sacos selados durante 14 dias após a administração, recomendando-se o uso de luvas (especialmente em caso de gravidez, amamentação e imunodeficiência dos cuidadores). Os doentes tratados não devem doar sangue, órgãos, tecidos e células para transplantação.",
+  "intx": "A FT não indica.",
+  "int": [],
+  "pos": "Distrofia retiniana hereditária com mutações bialélicas RPE65: dose única de 1,5 × 10¹¹ vetores genómicos em cada olho, por injeção subretiniana (0,3 ml por olho).\nOs dois olhos tratam-se em dias diferentes, com pelo menos 6 dias de intervalo.\nImunomodulação com prednisona PO (ou equivalente), a começar 3 dias antes: 1 mg/kg/dia (máximo 40 mg/dia) nos 3 dias antes e no dia da administração e seguintes, 4 dias; depois 0,5 mg/kg/dia (máximo 20 mg/dia) durante 5 dias; depois 0,5 mg/kg em dias alternados (máximo 20 mg/dia) durante 5 dias. Repetir no segundo olho.\nAdiar se houver infeção ativa.\nAdministração: por cirurgião de retina, em bloco, após vitrectomia; nunca intravítrea. Manter a cabeça na vertical durante 24 h.",
+  "ir": "A segurança e eficácia de voretigene neparvovec não foram estabelecidas em doentes com compromisso renal. Não é necessário ajuste de dose nestes doentes.",
+  "ih": "A segurança e eficácia de voretigene neparvovec não foram estabelecidas em doentes com compromisso hepático. Não é necessário ajuste de dose nestes doentes.",
+  "ped": "Sem ajuste da dose. Crianças até 4 anos de idade: segurança e eficácia não estabelecidas.",
+  "gr": "Como medida de precaução, é preferível evitar a utilização de voretigene neparvovec durante a gravidez.",
+  "al": "Desconhece-se se o voretigene neparvovec é excretado no leite humano e o risco para os recém-nascidos não pode ser excluído; tem de ser tomada uma decisão sobre a descontinuação da amamentação ou da terapêutica tendo em conta os benefícios para a criança e para a mulher.",
+  "tags": "rascunho-ema, traducao-automatica",
+  "rcm": "https://www.ema.europa.eu/pt/documents/product-information/luxturna-epar-product-information_pt.pdf",
+  "fonte": "RCM português de Luxturna (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM da EMA; não revisto por humano."
 }
 ]

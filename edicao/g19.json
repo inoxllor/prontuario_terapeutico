@@ -1013,5 +1013,28 @@
   "tags": "rascunho-infomed, traducao-automatica",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5849&tipo_doc=rcm",
   "fonte": "RCM português de Myoview 0.23 mg conjunto para preparações radiofarmacêuticas (Infomed, MED ID 5849), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 30-12-2026) a partir do RCM português (Infomed); não revisto por humano."
+},
+{
+  "id": "tuberculina",
+  "dci": "Tuberculina",
+  "grupo": 19,
+  "cod": "19.4",
+  "marcas": "Tuberculina PPD RT 23 AJV [Infomed, 21-12-2026; não validado]",
+  "apres": "Solução injetável 0.0004 mg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Diagnóstico da infeção com Mycobacterium tuberculosis num indivíduo. Testes cutâneos de tuberculina Mantoux em conjunto com a vacinação com BCG para assegurar que apenas os indivíduos negativos para a tuberculina são vacinados ou como um teste pós-vacinação.",
+  "ea": "Muito frequentes: A FT não indica.\nFrequentes: Dor no local de injeção, prurido no local de injeção, irritação no local de injeção.\nGraves: Reações anafiláticas (muito raros), choque anafilático (desconhecido), necrose cutânea (raro), vesículas no local de injeção (raro), ulceração no local de injeção (desconhecido), urticária (desconhecido).",
+  "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes mencionados na secção 6.1. Doentes que tenham sofrido anteriormente uma grave reação dérmica a produtos com Tuberculina.",
+  "prec": "Devem ser disponibilizados os meios adequados ao tratamento da anafilaxia durante o teste cutâneo de tuberculina Mantoux. Os indivíduos submetidos ao teste cutâneo devem ser observados quanto ao aparecimento de reações alérgicas durante 20 minutos após a administração. Evite injetar por via subcutânea ou intramuscular. O nome e o número de lote do medicamento administrado devem ser registados de forma clara.",
+  "intx": "Vacinas com vírus vivos (sarampo, papeira e rubéola): pode observar-se uma reatividade reduzida com reações negativas falsas; adiar o teste cutâneo por 4-6 semanas se não puder ser realizado em simultâneo.",
+  "int": [],
+  "pos": "Atenção: só por via intradérmica. Nunca SC nem IM; se acontecer, repetir o teste.\nProva de Mantoux: 0,1 ml por via intradérmica, no terço médio do antebraço, em dose única.\nLeitura às 48–72 h: medir só a induração, no sentido transversal do antebraço. Positiva a partir de 6 milímetros, a interpretar com o risco, a vacinação com BCG e as recomendações nacionais.\nRepetição: se não se formar pápula (8–10 mm), repetir no outro braço ou a pelo menos 4 cm. Se for provável repetir testes no futuro e a primeira reação for fraca ou nula, segundo teste 2–4 semanas depois.\nAdministração: seringa graduada de 1 ml e agulha curta de calibre 25 ou 26, na camada mais superficial da pele.",
+  "ir": "Sem recomendações específicas na FT.",
+  "ih": "Sem recomendações específicas na FT.",
+  "ped": "Todas as idades: 0,1 ml por via intradérmica, como nos adultos.",
+  "gr": "Tuberculina PPD RT 23 AJV pode ser utilizada durante a gravidez.",
+  "al": "Tuberculina PPD RT 23 AJV pode ser utilizada durante a amamentação.",
+  "tags": "rascunho-infomed, traducao-automatica",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=30881&tipo_doc=rcm",
+  "fonte": "RCM português de Tuberculina PPD RT 23 AJV 0.0004 mg/ml solução injetável (Infomed, MED ID 30881), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM português (Infomed); não revisto por humano."
 }
 ]

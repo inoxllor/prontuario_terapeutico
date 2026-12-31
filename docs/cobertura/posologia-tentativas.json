@@ -25,6 +25,13 @@
   ],
   "n": 3
  },
+ "aminolevulinato-de-metilo": {
+  "data": "31-12-2026",
+  "erros": [
+   "pos: números que não estão na fonte: 000, 12"
+  ],
+  "n": 1
+ },
  "apraclonidina": {
   "data": "29-12-2026",
   "erros": [
@@ -106,11 +113,11 @@
   "n": 1
  },
  "carmustina": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 99999"
   ],
-  "n": 1
+  "n": 2
  },
  "carteolol": {
   "data": "28-12-2026",
@@ -262,11 +269,11 @@
   "n": 1
  },
  "erdosteina": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «tationina-sintetase. Devido à falta de dados em doentes com insuficiência renal com depuração da creatinina <25 ml/ min ou em doentes com insuficiência hepática grave, o uso de erdosteína não é recomendado nestes doentes»"
   ],
-  "n": 2
+  "n": 3
  },
  "estramustina": {
   "data": "29-12-2026",
@@ -343,18 +350,18 @@
   "n": 3
  },
  "glicerofosfato-de-sodio": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
    "ped: números que não estão na fonte: 1.5"
   ],
-  "n": 1
+  "n": 2
  },
  "glucarpidase": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
    "pos: faltam 5 das 6 doses da secção 4.2: 1 g, 8 g, 12 g, 3 g, 3,5 g"
   ],
-  "n": 1
+  "n": 2
  },
  "hidroclorotiazida-amilorida": {
   "data": "26-12-2026",
@@ -392,18 +399,18 @@
   "n": 1
  },
  "iodixanol": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
-   "gr: tem a marca comercial em vez do princípio ativo: Visipaque. Escrever o princípio ativo; se a marca distinguir formas ou doses, escrever a forma e a dosagem"
+   "pos: tem o modelo de formato em vez do conteúdo («Início: …»)"
   ],
-  "n": 1
+  "n": 2
  },
  "lauromacrogol-400": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
    "pos: números que não estão na fonte: 0.3"
   ],
-  "n": 2
+  "n": 3
  },
  "lenograstim": {
   "data": "29-12-2026",
@@ -531,7 +538,7 @@
   "erros": [
    "resposta sem todos os campos"
   ],
-  "n": 1
+  "n": 2
  },
  "paracetamol-cafeina": {
   "data": "28-12-2026",
@@ -544,6 +551,13 @@
   "data": "26-12-2026",
   "erros": [
    "ir: não diz que é contraindicado, mas a 4.3 contraindica: «o hepática (por ex. abuso crónico do álcool ou hepatite); - insuficiência da função renal; -síndroma de Gilbert (icterícia benigna flutuante, secundária à deficiência em glucuronil- transferase); - disfunção hematopoiéti»"
+  ],
+  "n": 1
+ },
+ "pegaspargase": {
+  "data": "31-12-2026",
+  "erros": [
+   "pos: faltam 1 das 1 doses da secção 4.2: 9 mg"
   ],
   "n": 1
  },
@@ -754,11 +768,11 @@
   "n": 1
  },
  "valganciclovir": {
-  "data": "30-12-2026",
+  "data": "31-12-2026",
   "erros": [
-   "ih: diz que a fonte não tem recomendações, mas a 4.2 refere: «a tabela em cima. Doentes com afeção hepática A segurança e a eficácia de RoValcyte não foram estabelecidas em doentes com afeção hepática . Doentes com leucopenia, neutropenia, anemia, trombocitopenia e pancitopenia graves: Ver secção 4."
+   "resposta sem todos os campos"
   ],
-  "n": 1
+  "n": 2
  },
  "valproato-semisodico": {
   "data": "26-12-2026",

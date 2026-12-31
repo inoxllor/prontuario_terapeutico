@@ -2630,5 +2630,28 @@
   "tags": "rascunho-ema, traducao-automatica",
   "rcm": "https://www.ema.europa.eu/pt/documents/product-information/vaniqa-epar-product-information_pt.pdf",
   "fonte": "RCM português de Vaniqa (EMA, AIM centralizada, versão portuguesa), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-3.5-flash-lite, 30-12-2026) a partir do RCM da EMA; não revisto por humano."
+},
+{
+  "id": "cloro-hexidina-alcool-isopropilico",
+  "dci": "Cloro-hexidina + Álcool isopropílico",
+  "grupo": 13,
+  "cod": "13.1.1",
+  "marcas": "Chloraprep, Chloraprep Laranja [Infomed, 21-12-2026; não validado]",
+  "apres": "Solução cutânea 20 mg/ml + 550 mg/ml [Infomed, 21-12-2026; não validado]",
+  "ind": "Desinfeção da pele antes da realização de qualquer procedimento médico invasivo.",
+  "ea": "Muito raramente: reações alérgicas ou irritações na pele (eritema, erupções cutâneas eritematosas, papulares ou maculopapulares, prurido, bolhas ou vesículas no local da aplicação, sensação de queimadura na pele, dor e inflamação). Frequência desconhecida: dermatite, eczema, urticária, queimaduras químicas em recém-nascidos, hipersensibilidade incluindo choque anafilático, irritação ocular, dor ocular, hiperemia, erosão da córnea, defeito do epitélio ou lesão da córnea, e insuficiência visual permanente significativa.",
+  "ci": "Hipersensibilidade conhecida à clorexidina, ao álcool isopropílico ou a qualquer um dos componentes, especialmente em doentes com antecedentes de possíveis reações alérgicas relacionadas com a clorexidina.",
+  "prec": "Solução inflamável, não utilizar procedimentos de eletrocauterização ou perto de fontes de ignição até a pele estar completamente seca. Remover materiais absorventes, cortinas e batas antes da intervenção. Não usar quantidades excessivas nem permitir a acumulação em pregas cutâneas, sob o doente ou o gotejamento para materiais em contacto direto. Tomar cuidado antes da aplicação de pensos oclusivos. Para uso externo apenas em pele intacta; não usar em feridas cutâneas abertas, pele ferida ou lesionada. Evitar contacto direto com o tecido nervoso ou com o ouvido médio. Evitar o contacto prolongado da pele com a solução alcoólica. Evitar o contacto com as membranas mucosas e com os olhos; em caso de contacto ocular, lavar rápida e cuidadosamente com água e solicitar parecer de oftalmologista, devido ao risco de lesão persistente da córnea. Tomar precauções especiais em doentes anestesiados. Cumprir rigorosamente o método de aplicação para evitar reações cutâneas locais (eritema, inflamação, comichão, pele seca, escamosa ou dor), interrompendo a aplicação ao primeiro sinal. Risco de reações anafiláticas durante a anestesia, cujos sintomas podem ser ocultados num doente anestesiado; se detetadas, remover outros produtos contendo clorexidina e evitar nova exposição.",
+  "intx": "Vacinas e injeções de teste cutâneos: o álcool não deve estar em contacto com algumas vacinas e injeções de teste cutâneos; consultar o folheto do fabricante da vacina.",
+  "int": [],
+  "pos": "Desinfeção da pele antes de um procedimento invasivo: aplicação cutânea (20 mg/ml + 550 mg/ml), com o aplicador adequado à área, em movimentos suaves para trás e para a frente durante 30 segundos. Deixar secar completamente ao ar.\nAplicador e área: 1 ml, 8 × 10 cm; 1,5 ml, 10 × 13 cm; 3 ml, 15 × 15 cm; 10,5 ml, 25 × 30 cm; 26 ml, 50 × 50 cm.\nUso habitual: 1–3 ml em punções venosas, hemoculturas e biópsias simples; 3 ml na fístula de diálise; 10,5 ml em cateteres centrais; 26 ml em cirurgia e cateterização cardíaca.\nSó para pele intacta. Inflamável: não usar fontes de calor antes de secar.\nDeixar na pele após o procedimento; se necessário, remover com água e sabão ou álcool.",
+  "ir": "Sem recomendações específicas na FT.",
+  "ih": "Sem recomendações específicas na FT.",
+  "ped": "Pode ser utilizado em todos os grupos etários, mas deve ser usado com cuidado em crianças recém-nascidas, especialmente prematuras, devido ao risco de queimaduras químicas (maior em recém-nascidos prematuros, especialmente nascidos antes das 32 semanas de gestação e nas primeiras 2 semanas).",
+  "gr": "Pode ser usado durante a gravidez, pois não são esperados quaisquer efeitos devido à exposição sistémica negligenciável ao gluconato de clorexidina.",
+  "al": "Pode ser usado durante a amamentação, pois não são esperados quaisquer efeitos sobre os recém-nascidos ou lactentes amamentados devido à exposição sistémica negligenciável da mulher ao gluconato de clorexidina.",
+  "tags": "rascunho-infomed, traducao-automatica",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=581821&tipo_doc=rcm",
+  "fonte": "RCM português de Chloraprep 20 mg/ml + 550 mg/ml solução cutânea (Infomed, MED ID 581821), consultado em 29-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Não validado. Texto resumido automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir do RCM português (Infomed); não revisto por humano."
 }
 ]
