@@ -28,11 +28,12 @@ async function semVias(page, pos = "") {
     localStorage.setItem("prontuario-local", JSON.stringify(locais));
   }, pos);
 }
-async function abrirCaixa(locator) {
-  const aberta = await locator.evaluate((el) => el.open);
-  if (!aberta) await locator.locator("summary").click();
+/** A calculadora renal da ficha só abre a pedido (D63). */
+async function abrirCalculadora(page) {
+  const b = page.getByTestId("abrir-calculadora");
+  if ((await b.getAttribute("aria-expanded")) === "false") await b.click();
 }
-/** No telemóvel, as ações menos usadas da ficha estão em «Mais ações». */
+/** As ações menos usadas da ficha estão em «Mais ações». */
 async function maisAcoes(page) {
   await expect(page.getByTestId("favorito")).toBeVisible();
   const b = page.getByRole("button", { name: "Mais ações" });
@@ -46,7 +47,8 @@ async function mostrarTudo(page) {
 }
 const abrirPosologia = async (page, id) => {
   await page.goto(`./#/ficha/${id}`);
-  await abrirCaixa(page.getByTestId("posologia-completa"));
+  await expect(page.locator(`article h2`)).toBeVisible();
+  await expect(page.getByTestId("cartao-ir")).toBeVisible();
 };
 
 test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async ({ page }) => {
@@ -134,6 +136,7 @@ test("v2: posologia indica as vias de administração", async ({ page }) => {
 test("v2: calculadora renal com os valores de referência e partilha dos valores com a v1", async ({ page }) => {
   await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
   await abrirPosologia(page, "metformina");
+  await abrirCalculadora(page);
   await expect(page.getByTestId("tfge")).toHaveText("33");
   await expect(page.locator("[data-ativo]")).toContainText("30–44");
   await page.getByLabel("Idade (anos)").fill("60");
@@ -148,8 +151,8 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await abrirPosologia(page, "amoxicilina");
   const adultos = page.getByRole("region", { name: "Adultos" });
   await expect(adultos.getByRole("row", { name: /Pneumonia da comunidade/ })).toContainText("500 mg–1 g cada 8 h.");
-  // Cabeçalho + 4 linhas: «máx. 500 mg/dia» fica na linha da diálise peritoneal, não numa linha solta.
-  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(5);
+  // 4 linhas: «máx. 500 mg/dia» fica na linha da diálise peritoneal, não numa linha solta.
+  await expect(page.getByTestId("ir").getByRole("row")).toHaveCount(4);
   await expect(page.getByTestId("ir").getByRole("row", { name: /Diálise peritoneal/ })).toContainText("máx. 500 mg/dia");
   await abrirPosologia(page, "gentamicina");
   await expect(page.locator("[data-ativo]")).toContainText("20–39");
@@ -157,7 +160,7 @@ test("v2: posologia em tabelas, com o texto da ficha e o escalão renal do doent
   await expect(page.getByTestId("nota-ir")).toHaveCount(0);
 });
 
-test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rápida", async ({ page }) => {
+test("v2: a posologia é o primeiro bloco da ficha, numa só vista", async ({ page }) => {
   await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "2.0", u: "mg" } });
   await page.goto("./#/ficha/gentamicina");
   await expect(page.locator("article h3").first()).toContainText("Posologia");
@@ -166,9 +169,7 @@ test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rá
   await expect(page.getByTestId("cartao-adultos")).toContainText("IV");
   await expect(page.getByTestId("cartao-adultos")).toContainText("3–6 mg/kg/dia IV ou IM");
   await expect(page.getByTestId("cartao-ir")).toContainText("cada 48 h");
-  await expect(page.getByTestId("cartao-ir")).toContainText("Escalão do doente");
-  // tabelas completas e calculadora continuam disponíveis
-  await abrirCaixa(page.getByTestId("posologia-completa"));
+  await expect(page.getByTestId("cartao-ir")).toContainText("escalão do doente");
   await expect(page.locator("[data-ativo]")).toBeVisible();
   // ficha sem texto num campo mostra o aviso obrigatório no cartão, sem inventar valores
 });
@@ -176,16 +177,15 @@ test("v2: a posologia é o primeiro bloco da ficha, com cartões de consulta rá
 test("v2: cartão renal sem escalão correspondente não mostra a dose de outro escalão", async ({ page }) => {
   await abrir(page, { renal: { age: "80", sex: "M", wt: "60", scr: "4.0", u: "mg" } });
   await page.goto("./#/ficha/gentamicina");
-  await expect(page.getByTestId("cartao-ir-sem-escalao")).toContainText("nenhum escalão desta ficha corresponde");
-  await expect(page.getByTestId("cartao-ir")).not.toContainText("Escalão do doente");
+  await expect(page.getByTestId("nota-ir")).toContainText("nenhum escalão de ajuste desta ficha corresponde");
+  await expect(page.locator("[data-ativo]")).toHaveCount(0);
 });
 
-test("v2: ficha sem dados de posologia mostra aviso e esconde tabelas completas", async ({ page }) => {
+test("v2: ficha sem dados de posologia mostra aviso em vez das tabelas", async ({ page }) => {
   await semVias(page);
   await abrir(page, { rota: "#/ficha/metoclopramida" });
   await expect(page.getByTestId("posologia-indisponivel")).toBeVisible();
   await expect(page.getByTestId("posologia-indisponivel")).toContainText("Não é possível indicar uma dose");
-  await expect(page.getByTestId("posologia-completa")).toHaveCount(0);
   await expect(page.getByTestId("cartao-adultos")).toHaveCount(0);
 });
 
@@ -507,9 +507,6 @@ test("v2: barra de secções da ficha desloca até à secção sem sair da ficha
   }
   // versão da ficha publicada (versoes.json, convertida para o esquema v2 no build)
   await expect(page.getByTestId("versao-ficha")).toContainText(/Versão \d+ · \d\d-\d\d-\d{4} · autor: /);
-  await page.getByRole("link", { name: /Consultar tabelas completas/ }).click();
-  await expect(page).toHaveURL(/#\/ficha\/amoxicilina$/);
-  await expect(page.getByTestId("posologia-completa")).toBeInViewport();
   expect(erros).toEqual([]);
 });
 
@@ -590,15 +587,17 @@ test("v2: o filtro dos Índices cabe no cartão", async ({ page }) => {
 
 test("v2: enoxaparina mostra todas as regras do escalão e nunca lê a idade como ClCr", async ({ page }) => {
   await abrir(page, { renal: { age: "82", sex: "F", wt: "55", scr: "1.6", u: "mg" }, rota: "#/ficha/enoxaparina" });
-  const cartao = page.getByTestId("cartao-ir");
-  await expect(cartao).toContainText("ClCr 24");
-  await expect(page.getByTestId("regras-doente")).toContainText("profilaxia 20 mg");
-  await expect(page.getByTestId("regras-doente")).toContainText("1 mg/kg 1×/dia");
+  await expect(page.locator('[name="clcr"]')).toHaveValue("24");
+  const regras = page.locator("[data-ativo]");
+  await expect(regras).toHaveCount(4);
+  await expect(regras.nth(0)).toContainText("profilaxia 20 mg");
+  await expect(regras.nth(1)).toContainText("1 mg/kg 1×/dia");
+  await abrirCalculadora(page);
   await page.getByLabel("Idade (anos)").fill("45");
   await page.getByLabel("Peso (kg)").fill("80");
   await page.getByLabel("Creatinina sérica").fill("0,9");
-  await expect(page.getByTestId("regras-doente")).toHaveCount(0);
-  await expect(page.getByTestId("cartao-ir-sem-escalao")).toBeVisible();
+  await expect(regras).toHaveCount(0);
+  await expect(page.getByTestId("nota-ir")).toBeVisible();
 });
 
 test("v2: os dados do doente estão à vista, «Novo doente» apaga-os e não passam para outra sessão", async ({ page, context }) => {
@@ -609,6 +608,7 @@ test("v2: os dados do doente estão à vista, «Novo doente» apaga-os e não pa
   await expect(page.getByTestId("cartao-ir")).toBeVisible();
   await expect(page.getByTestId("doente-em-uso")).toHaveCount(0);
   expect(await page.evaluate(() => localStorage.getItem("prontuario-renal"))).toBeNull();
+  await abrirCalculadora(page);
   await page.getByLabel("Idade (anos)").fill("82");
   await page.getByLabel("Peso (kg)").fill("55");
   await page.getByLabel("Creatinina sérica").fill("1,6");
@@ -617,7 +617,7 @@ test("v2: os dados do doente estão à vista, «Novo doente» apaga-os e não pa
   await outra.goto("./#/ficha/gabapentina");
   await expect(outra.getByTestId("cartao-ir")).toBeVisible();
   await expect(outra.getByTestId("doente-em-uso")).toHaveCount(0);
-  await page.getByTestId("cartao-ir").getByRole("button", { name: "Novo doente" }).click();
+  await page.getByTestId("doente-em-uso").getByRole("button", { name: "Novo doente" }).click();
   await expect(page.getByTestId("doente-em-uso")).toHaveCount(0);
   await expect(page.getByLabel("Idade (anos)")).toHaveValue("");
 });
@@ -671,7 +671,7 @@ test("v2: ao voltar da ficha, a lista fica nas mesmas partes e na mesma posiçã
   const antes = await page.evaluate(() => scrollY);
   expect(antes).toBeGreaterThan(1000);
   await alvo.click();
-  await expect(page.getByTestId("posologia-completa")).toBeVisible();
+  await expect(page.getByTestId("cartao-adultos")).toBeVisible();
   await page.goBack();
   await expect(alvo).toBeInViewport();
   expect(erros).toEqual([]);
@@ -742,5 +742,44 @@ test("v2: calculadoras não aceitam números mal escritos nem unidades trocadas 
   await expect(r.getByTestId("renal-aviso")).toContainText("confirme o valor e a unidade");
   await r.locator('[name="unidade"]').selectOption("umol");
   await expect(r.getByTestId("cg")).toHaveText("57");
+  expect(erros).toEqual([]);
+});
+
+test("v2: ClCr escrita diretamente destaca o escalão de cada via, sem o confundir com a TFGe (D63)", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/ficha/cefuroxima" });
+  const ativos = page.locator("[data-ativo]");
+  await expect(ativos).toHaveCount(0);
+  await page.locator('[name="clcr"]').fill("9");
+  await expect(ativos).toHaveCount(2);
+  await expect(ativos.nth(0)).toContainText("cada 48 h");
+  await expect(ativos.nth(1)).toContainText("750 mg cada 24 h");
+  // cada dose está por baixo do nome da sua via
+  const linhas = await page.getByTestId("ir").getByRole("row").allInnerTexts();
+  const onde = (t) => linhas.findIndex((l) => l.includes(t));
+  expect(onde("Oral")).toBeLessThan(onde("cada 48 h"));
+  expect(linhas.findIndex((l) => l.trim() === "IV")).toBeGreaterThan(onde("cada 48 h"));
+  expect(linhas.findIndex((l) => l.trim() === "IV")).toBeLessThan(onde("750 mg cada 24 h"));
+  await page.locator('[name="clcr"]').fill("900");
+  await expect(page.getByTestId("aviso-direto")).toBeVisible();
+  await expect(ativos).toHaveCount(0);
+  // a metformina tem escalões por TFGe: a ClCr escrita não se usa neles
+  await page.locator('[name="clcr"]').fill("40");
+  await page.goto("./#/ficha/metformina");
+  await expect(page.getByTestId("falta-medida")).toContainText("TFGe");
+  await expect(ativos).toHaveCount(0);
+  await expect(page.getByTestId("nota-ir")).toHaveCount(0);
+  await page.locator('[name="tfge"]').fill("40");
+  await expect(ativos).toContainText("30–44");
+  expect(erros).toEqual([]);
+});
+
+test("v2: a faixa das contraindicações mostra o texto completo a pedido e as interações têm nomes por extenso (D63)", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/ficha/enoxaparina" });
+  const faixa = page.getByTestId("faixa-ci");
+  await faixa.getByRole("button", { name: "Ver todas" }).click();
+  await expect(faixa.getByRole("button", { name: "Ver menos" })).toBeVisible();
+  await page.goto("./#/ficha/cefuroxima");
+  await expect(faixa).toContainText("anafilaxia a penicilinas");
+  await expect(page.getByTestId("tabela-interacoes")).toContainText("Inibidores da bomba de protões");
   expect(erros).toEqual([]);
 });

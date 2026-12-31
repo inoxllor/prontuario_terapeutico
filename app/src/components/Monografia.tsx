@@ -1,12 +1,12 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type Classificacao, type DadosAtc, type FichaApp } from "../types/medicamento";
-import { Posologia } from "./Posologia";
 import { PosologiaResumo } from "./PosologiaResumo";
 import { useFuncaoRenal } from "./CalculadoraRenal";
 import { validadaEm } from "../domain/esquema";
 import { dataPT } from "../domain/datas";
 import { HistoricoAlteracoes } from "./HistoricoAlteracoes";
 import { itensTexto } from "../domain/listas";
+import { nomeAlvo } from "../domain/alvos";
 
 /** Gravidade 3/2/1 → grave/moderada/ligeira (mapeamento validado pelo RG, D15). */
 const GRAV = { 3: "Grave", 2: "Moderada", 1: "Ligeira" } as const;
@@ -85,6 +85,28 @@ function Marcas({ children }: { children: ReactNode }) {
     {(longo || aberto) && <button type="button" className="md:hidden text-acc underline text-sm min-h-8 print:hidden" aria-expanded={aberto} onClick={() => setAberto((v) => !v)}>{aberto ? "Ver menos marcas" : "Ver todas as marcas e apresentações"}</button>}</>;
 }
 
+/** Contraindicações por cima da dose. Se não couberem em três linhas (duas no telemóvel), «Ver todas» mostra o resto; o texto completo está sempre na secção própria. */
+function Contraindicado({ v }: { v: string }) {
+  const [aberto, setAberto] = useState(false);
+  const [longo, setLongo] = useState(false);
+  const ref = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || aberto) return;
+    const medir = () => setLongo(el.scrollHeight > el.clientHeight + 1);
+    medir();
+    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(medir);
+    ro?.observe(el);
+    return () => ro?.disconnect();
+  }, [v, aberto]);
+  return (
+    <div role="note" aria-label="Contraindicações, em resumo" className="mt-3 rounded border-l-4 border-[#b42318] bg-g2 text-ink px-3 py-2 text-[15px] leading-snug print:hidden" data-testid="faixa-ci">
+      <p ref={ref} className={aberto ? "whitespace-pre-line" : "line-clamp-2 md:line-clamp-3"}><b>Contraindicações: </b>{v}</p>
+      {(longo || aberto) && <button type="button" className="underline font-semibold text-sm min-h-8" aria-expanded={aberto} onClick={() => setAberto((a) => !a)}>{aberto ? "Ver menos" : "Ver todas"}</button>}
+    </div>
+  );
+}
+
 interface Props {
   ficha: FichaApp;
   classificacao: Classificacao;
@@ -132,29 +154,17 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
   const base = useId();
   const renal = useFuncaoRenal();
 
-  // A navegação por âncora não abre automaticamente um <details> fechado.
-  useEffect(() => {
-    const abrirDestino = () => {
-      const id = window.location.hash.slice(1);
-      if (!id) return;
-      const destino = document.getElementById(id);
-      if (destino instanceof HTMLDetailsElement) destino.open = true;
-    };
-    abrirDestino();
-    window.addEventListener("hashchange", abrirDestino);
-    return () => window.removeEventListener("hashchange", abrirDestino);
-  }, [d.id]);
   const interacoes = (
     <>
       {d.int.length > 0 && (
         <table className="w-full border-collapse text-sm mb-3" data-testid="tabela-interacoes">
           <thead><tr><th scope="col" className={th}>Fármaco ou classe</th><th scope="col" className={th}>Efeito</th><th scope="col" className={th}>Gravidade</th></tr></thead>
           <tbody>{[...d.int].sort((x, y) => y[2] - x[2]).map((i, n) => (
-            <tr key={n}><th scope="row" className={`${td} font-semibold text-left`}>{i[0]}</th><td className={td}>{i[1]}</td><td className={td}><span className={`sev ${SEV[i[2]]}`}>{GRAV[i[2]]}</span></td></tr>
+            <tr key={n}><th scope="row" className={`${td} font-semibold text-left`}>{nomeAlvo(i[0])}</th><td className={td}>{i[1]}</td><td className={td}><span className={`sev ${SEV[i[2]]}`}>{GRAV[i[2]]}</span></td></tr>
           ))}</tbody>
         </table>
       )}
-      {d.intx && <p className="whitespace-pre-line">{d.intx}</p>}
+      {d.intx && <Lista v={d.intx} />}
       {!d.intx && d.int.length === 0 && <Texto />}
       <p className="text-sm text-mut mt-3 print:hidden">Só estão listadas as interações registadas nesta ficha. A ausência de uma interação não garante que não exista.</p>
     </>
@@ -179,7 +189,6 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
     </>
   );
   const sub = (codigo && c.subs[codigo]) || d.sub;
-  const temDadosPosologia = [d.pos, d.ir, d.ih, d.ped].some((valor) => Boolean(valor?.trim()));
   const acao = "min-h-11 rounded-lg border border-line px-3 text-sm flex items-center no-underline text-ink";
 
   return (
@@ -192,21 +201,23 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
           Sem AIM em Portugal/UE: não é um medicamento autorizado. Informação de investigação e toxicologia; doses só de protocolos de ensaio.
         </p>
       )}
-      <h2 id={`${base}-titulo`} className="text-[26px] md:text-[32px] leading-tight font-bold mt-1">{d.dci}</h2>
-      {(d.marcas || d.apres) && <Marcas>{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</Marcas>}
-      <div className="pt-toolbar flex-wrap print:hidden">
-        <button type="button" onClick={alternarFavorito} aria-pressed={favorito} className={acao} data-testid="favorito">{favorito ? "★ Favorito" : "☆ Favorito"}</button>
-        {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={acao}>RCM ↗</a>}
-        <button type="button" className={`${acao} md:hidden`} aria-expanded={maisAcoes} aria-controls={`${base}-acoes`} onClick={() => setMaisAcoes((v) => !v)}>{maisAcoes ? "Menos ações" : "Mais ações"}</button>
-        <div id={`${base}-acoes`} className={`${maisAcoes ? "flex max-md:basis-full" : "hidden"} md:flex flex-wrap gap-2`}>
-          <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
-          <a href={`#/comparar?ids=${encodeURIComponent(d.id)}`} className={acao}>Comparar</a>
-          <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button>
-          <button type="button" className={acao} onClick={() => window.print()}>Imprimir</button>
-          <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
-          {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
+      <div className="flex flex-wrap items-start gap-2" data-testid="cabecalho-ficha">
+        <h2 id={`${base}-titulo`} className="flex-1 font-bold" style={{ overflowWrap: "break-word" }}>{d.dci}</h2>
+        <div className="ml-auto flex shrink-0 gap-2 print:hidden">
+          <button type="button" onClick={alternarFavorito} aria-pressed={favorito} aria-label="Favorito" title="Favorito" className={`${acao} justify-center text-lg`} data-testid="favorito">{favorito ? "★" : "☆"}</button>
+          {d.rcm && <a href={d.rcm} target="_blank" rel="noopener noreferrer" className={`${acao} font-semibold`}>RCM ↗</a>}
+          <button type="button" className={`${acao} justify-center text-lg`} aria-label={maisAcoes ? "Menos ações" : "Mais ações"} title="Mais ações" aria-expanded={maisAcoes} aria-controls={`${base}-acoes`} onClick={() => setMaisAcoes((v) => !v)}>⋯</button>
         </div>
       </div>
+      <div id={`${base}-acoes`} className={`${maisAcoes ? "flex" : "hidden"} flex-wrap gap-2 print:hidden`} data-testid="mais-acoes">
+        <button type="button" onClick={juntarInteracoes} className={acao}>Juntar às interações</button>
+        <a href={`#/comparar?ids=${encodeURIComponent(d.id)}`} className={acao}>Comparar</a>
+        <button type="button" className={acao} onClick={() => navigator.clipboard?.writeText(d.dci).then(() => setCopiado(true), () => {})}>{copiado ? "DCI copiada" : "Copiar DCI"}</button>
+        <button type="button" className={acao} onClick={() => window.print()}>Imprimir</button>
+        <a href={`#/editar/${encodeURIComponent(d.id)}`} className={acao}>Editar</a>
+        {d.origem !== "base" && <button type="button" onClick={remover} className={acao}>{d.origem === "editado" ? "Repor versão base" : "Remover"}</button>}
+      </div>
+      {(d.marcas || d.apres) && <Marcas>{d.marcas}{d.marcas && d.apres && <span aria-hidden="true"> · </span>}{d.apres && <span className="text-[15px]">{d.apres}</span>}</Marcas>}
       <p className="mt-2 flex flex-wrap items-center gap-2 text-sm">
         <span role="note" className={`rounded-full px-3 py-0.5 ${d.origem === "base" && validadaEm(d) ? "bg-g3" : "bg-aviso text-aviso-ink"}`} data-testid="estado-validacao">
           {d.origem === "base" && validadaEm(d) ? <>✓ <b>validada pelo {d.revisor}</b> em {dataPT(d.validada!)}<span className="hidden md:inline"> · confirmar no RCM em vigor</span></>
@@ -215,7 +226,8 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         </span>
         {atc?.fichas[d.id]?.codigos.length ? <span className="rounded-full bg-soft px-3 py-0.5 max-md:hidden" title="Não validado; fonte em «Fonte e histórico»">ATC <span className="font-mono">{atc.fichas[d.id]!.codigos.join(", ")}</span></span> : null}
       </p>
-      {/* Posologia primeiro e sempre visível: tabela indicação/dose e cartões renal, hepático, gravidez e pediatria. */}
+      {d.ci?.trim() && <Contraindicado key={d.id} v={d.ci} />}
+      {/* Posologia primeiro e sempre visível, numa só vista (D63). */}
       <nav ref={barra} aria-label="Navegar na ficha" className="mt-4 -mx-4 px-4 md:mx-0 md:px-0 overflow-x-auto">
         <ul className="flex w-max gap-2 text-sm">
           {NAV_FICHA.map(([id, label]) => (
@@ -228,12 +240,8 @@ export function Monografia({ ficha: d, classificacao: c, atc, codigo, favorito, 
         </ul>
       </nav>
       <section id="sec-posologia" aria-labelledby={`${base}-pos`} data-testid="posologia" className="scroll-mt-24 mt-4 pt-card p-3 md:px-6 md:py-5">
-        <h3 id={`${base}-pos`} className="text-2xl font-bold">Posologia</h3>
+        <h3 id={`${base}-pos`} className="text-2xl font-bold max-md:sr-only">Posologia</h3>
         <PosologiaResumo ficha={d} estado={renal} />
-        {temDadosPosologia && <details id="posologia-completa" open className="mt-4 pt-card-muted overflow-hidden" data-testid="posologia-completa">
-          <summary className="cursor-pointer min-h-11 flex items-center px-4 font-semibold">Tabelas completas e escalões renais</summary>
-          <div className="px-4 pb-2"><Posologia ficha={d} estado={renal} /></div>
-        </details>}
       </section>
       <div className="mt-6 border-t border-line" data-testid="folha-referencia">
         <Secao id="ind" titulo="Indicações"><Etiquetas v={d.ind} /></Secao>

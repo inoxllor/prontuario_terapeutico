@@ -460,7 +460,7 @@ const BAND_SO=/^(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*)?(?:de\s+)?[<≤≥>]?\s*
 const BAND_SR=/^(?:(?:se|com|em|na|IR|DRC|insuficiência|compromisso|doença|função|renal|ligeir[ao]|moderad[ao]|grave|terminal|a|e|ou|utentes|doentes)\s*)+$/i;
 const BAND_POP=/^[<≤≥>]?\s*\d[^:]*?\b(?:anos?|meses|semanas|kg)\b/i;
 const BAND_SEG=/^.{2,140}?:\s*([<≤≥>]?\s*\d+(?:\s*(?:[–-]|a|e)\s*[<≤]?\s*\d+)?\s*(?:ml\/min[^,:]*)?[,:][\s\S]*)$/i;
-function bandCab(t){const m=t.match(/^(.{2,140}?)\s*(?::|—|,(?=\s)|\()\s*(?=(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*(?:de\s+)?)?[<≤≥>]?\s*=?\s*\d)/i),c=m&&m[1].trim();if(!m||!c||c.includes(":")||(BAND_SO.test(c)&&!BAND_POP.test(c))||BAND_SR.test(c)||BAND_COND.test(c)||/^depois\b/i.test(c))return null;return m[0].trimEnd().endsWith("(")&&!/^[^()]*\)\s*:/.test(t.slice(m[0].length))?null:c}
+function bandCab(t){const m=t.match(/^(.{2,140}?)\s*(?::|—|,(?=\s)|\()\s*(?=(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*(?:de\s+)?)?[<≤≥>]?\s*=?\s*\d)/i),c=m&&m[1].trim();if(!m||!c||c.includes(":")||(BAND_SO.test(c)&&!BAND_POP.test(c))||BAND_SR.test(c)||BAND_COND.test(c)||/^depois\b/i.test(c))return null;if(!m[0].trimEnd().endsWith("("))return c;const r=t.slice(m[0].length),p=r.match(/^([^()]*)\)\s*:\s*/);return !p?null:BAND_COND.test(p[1])||!BAND_SO.test(r.slice(p[0].length))?c:c+" ("+p[1]+")"}
 const BAND_COND=/Cl\s*Cr|CrCl|TFG|GFR|clearance|creatinina|filtração/i;
 /* Todas as regras que se aplicam ao doente (igual a escaloesAplicaveis da v2): valor inteiro arredondado para baixo; segmentos separados por «;» sem limite próprio continuam o escalão. */
 function bandHits(B,r){const n=bandEm(B,r,0);if(n.length)return n;const b=bandEm(B,r,-1);return b.length&&bandEm(B,r,1).length?b:[]}

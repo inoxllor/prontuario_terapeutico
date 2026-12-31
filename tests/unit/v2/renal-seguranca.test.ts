@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
-import { calcularRenal, escaloes, escaloesAplicaveis } from "../../../app/src/domain/renal";
+import { readFileSync, readdirSync } from "node:fs";
+import { agruparEscaloes, calcularRenal, escaloes, escaloesAplicaveis } from "../../../app/src/domain/renal";
 
 const adulto = { idade: 65, sexo: "M" as const, peso: 75, altura: 175, creatinina: 1, unidade: "mg" as const };
 
@@ -88,5 +89,25 @@ describe("escalões: a via ou a indicação acompanha sempre a dose", () => {
   });
   it("cada escalão usa a medida que nomeia, mesmo com ClCr e TFGe no mesmo texto", () => {
     expect(regras("ClCr <30: A; <15: B. TFGe <50: C", 40, 20)).toEqual([[null, "TFGe <50: C"]]);
+  });
+});
+
+describe("tabela renal agrupada (D63)", () => {
+  it("cefuroxima: um grupo por via, pela ordem do texto", () => {
+    const g = agruparEscaloes(escaloes("Oral — ClCr ≥30: A; <10: B. IV — ClCr >20: C; <10: D"));
+    expect(g.map((x) => [x.nome, x.linhas.map((l) => l.texto)])).toEqual([["Oral", ["ClCr ≥30: A", "<10: B"]], ["IV", ["ClCr >20: C", "<10: D"]]]);
+  });
+  it("em todas as fichas, nenhuma linha se perde e cada uma mostra o seu texto e o seu cabeçalho", () => {
+    const dir = new URL("../../../edicao/", import.meta.url);
+    for (const f of readdirSync(dir).filter((n) => n.endsWith(".json"))) for (const d of JSON.parse(readFileSync(new URL(f, dir), "utf8")) as { id: string; ir?: string }[]) {
+      const lista = escaloes(d.ir), grupos = agruparEscaloes(lista);
+      expect(grupos.flatMap((g) => g.linhas.map((l) => l.escalao)), d.id).toEqual(lista.filter((e) => e.corpo));
+      for (const g of grupos) for (const { escalao: e, texto } of g.linhas) {
+        expect(e.texto.endsWith(texto), d.id).toBe(true);
+        const nome = e.cabecalho ?? e.contexto;
+        if (nome && texto !== e.texto) expect(g.nome, d.id).toBe(nome);
+        if (e.contexto) expect(g.nome, d.id).toBe(e.contexto);
+      }
+    }
   });
 });

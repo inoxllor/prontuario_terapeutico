@@ -57,7 +57,7 @@ export function App() {
     return () => { removeEventListener("online", ler); removeEventListener("storage", outroSeparador); };
   }, []);
 
-  // Ligações para secções da mesma página (#sec-ind, #posologia-completa, #conteudo): o endereço usa o # para as rotas,
+  // Ligações para secções da mesma página (#sec-ind, #sec-posologia, #conteudo): o endereço usa o # para as rotas,
   // por isso o comportamento normal do navegador trocava a rota e voltava à lista. Desloca-se até à secção sem mudar a rota.
   useEffect(() => {
     const clique = (e: MouseEvent) => {

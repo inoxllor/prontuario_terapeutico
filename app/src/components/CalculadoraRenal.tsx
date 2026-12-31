@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { AJUDA_NUMERO, lerNumero } from "../domain/numero";
-import { calcularRenal, valorImplausivel, type DadosRenais } from "../domain/renal";
+import { calcularRenal, valorImplausivel, type DadosRenais, type FuncaoDoDoente } from "../domain/renal";
 
 /**
  * Valores no mesmo formato e na mesma chave da v1. Ficam só na sessão do separador (sessionStorage): os dados de um
  * doente não podem aplicar-se ao seguinte sem se dar por isso. O que versões anteriores guardavam é apagado.
  */
-interface ValoresV1 { age?: string; sex?: string; wt?: string; ht?: string; scr?: string; u?: string; wm?: string; r1?: boolean }
+interface ValoresV1 { age?: string; sex?: string; wt?: string; ht?: string; scr?: string; u?: string; wm?: string; r1?: boolean; cl?: string; tf?: string }
 const CHAVE = "prontuario-renal";
 const inteiroOuDecimal = (x: number) => (Math.round(x) % 5 === 0 && Math.round(x) > x ? Math.floor(x * 10) / 10 : Math.round(x));
 /** Inteiro arredondado, exceto quando isso passava um limite de escalão (múltiplos de 5): 29,6 não pode aparecer como «30» ao lado da regra «15–29» (D58). */
@@ -30,17 +30,34 @@ export type ValoresRenais = ValoresV1;
 /** Um campo escrito que não se consegue ler não pode ser tratado como vazio (a altura, por exemplo, muda o peso usado). */
 const naoLido = (v: ValoresV1) => [v.age, v.wt, v.ht, v.scr].some((x) => x?.trim() && Number.isNaN(lerNumero(x)));
 
+/** ClCr ou TFGe escrita diretamente (1–250 mL/min); fora disso não se usa. */
+export const AVISO_DIRETO = "Escreva um valor entre 1 e 250 mL/min.";
+const direto = (x?: string): number => { const n = lerNumero(x); return n >= 1 && n <= 250 ? n : NaN; };
+const haDireto = (v: ValoresV1) => !!(v.cl?.trim() || v.tf?.trim());
+
 /** Estado da calculadora, partilhado entre a tabela de escalões da posologia e a própria calculadora. */
 export function useFuncaoRenal() {
   const [v, setV] = useState<ValoresV1>(ler);
   useEffect(() => { try { sessionStorage.setItem(CHAVE, JSON.stringify(v)); } catch { /* indisponível */ } }, [v]);
   const r = useMemo(() => (naoLido(v) ? null : calcularRenal(paraDados(v))), [v]);
   const limpar = () => setV({});
-  return { v, setV, r, limpar };
+  // Função renal em uso: a escrita diretamente ou a calculada, nunca as duas (cada uma apaga a outra).
+  const f = useMemo<FuncaoDoDoente | null>(() => {
+    if (!haDireto(v)) return r;
+    const x = { cg: direto(v.cl), tfge: direto(v.tf) };
+    return Number.isNaN(x.cg) && Number.isNaN(x.tfge) ? null : x;
+  }, [v, r]);
+  const avisoDireto = [v.cl, v.tf].some((x) => x?.trim() && Number.isNaN(direto(x))) ? AVISO_DIRETO : null;
+  const escrever = (campo: "cl" | "tf", x: string) => setV((o) => ({ cl: o.cl, tf: o.tf, [campo]: x }));
+  return { v, setV, r, f, escrever, avisoDireto, limpar };
 }
 
 /** Dados do doente em uso, para se confirmar que são os do doente atual. */
 export function DoenteEmUso({ estado: { v, limpar } }: { estado: FuncaoRenal }) {
+  if (haDireto(v)) return (
+    <span data-testid="doente-em-uso">Valor escrito: {[v.cl?.trim() && `ClCr ${v.cl.trim()} mL/min`, v.tf?.trim() && `TFGe ${v.tf.trim()} mL/min/1,73 m²`].filter(Boolean).join(" · ")}.{" "}
+      <button type="button" onClick={limpar} className="text-acc underline min-h-8 font-medium">Novo doente</button></span>
+  );
   return (
     <span data-testid="doente-em-uso">Doente: {v.age} anos, {v.sex === "F" ? "feminino" : "masculino"}, {v.wt} kg{v.ht ? `, ${v.ht} cm` : ""}, creatinina {v.scr} {v.u === "umol" ? "µmol/L" : "mg/dL"}.{" "}
       <button type="button" onClick={limpar} className="text-acc underline min-h-8 font-medium">Novo doente</button></span>
@@ -52,7 +69,7 @@ export function CalculadoraRenal({ ir, estado, id, nivel: Titulo = "h4" }: { ir?
   const { v, setV, r } = estado;
   const aviso = naoLido(v) ? AJUDA_NUMERO : valorImplausivel(paraDados(v));
   const set = (k: keyof ValoresV1) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
-    setV((o) => ({ ...o, [k]: e.target instanceof HTMLInputElement && e.target.type === "checkbox" ? e.target.checked : e.target.value }));
+    setV((o) => ({ ...o, cl: undefined, tf: undefined, [k]: e.target instanceof HTMLInputElement && e.target.type === "checkbox" ? e.target.checked : e.target.value }));
 
   return (
     <div id={id} className="mt-4 rounded-xl border border-line p-4 scroll-mt-4" data-testid="calc-renal">
@@ -60,7 +77,7 @@ export function CalculadoraRenal({ ir, estado, id, nivel: Titulo = "h4" }: { ir?
         <Titulo className="font-semibold">Calculadora da função renal</Titulo>
         <button type="button" onClick={estado.limpar} className="min-h-11 rounded-lg border border-line px-3 text-sm font-medium">Novo doente</button>
       </div>
-      {ir && <p className="text-sm text-mut mb-3">O escalão correspondente aparece no cartão «Insuficiência renal» e fica destacado na tabela completa.</p>}
+      {ir && <p className="text-sm text-mut mb-3">O escalão correspondente fica destacado na tabela «Insuficiência renal».</p>}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
         <label>Idade (anos)<input className={campo} inputMode="decimal" value={v.age ?? ""} onChange={set("age")} name="idade" /></label>
         <label>Sexo<select className={campo} value={v.sex === "F" ? "F" : "M"} onChange={set("sex")} name="sexo"><option value="M">Masculino</option><option value="F">Feminino</option></select></label>
