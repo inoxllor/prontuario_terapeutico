@@ -77,15 +77,6 @@
   "cima": "FUSIDICO ACIDO"
  },
  {
-  "dci": "Bacitracina",
-  "grupo": 1,
-  "codigo": "1.1.11",
-  "associacao": false,
-  "ema": [],
-  "categoria": "cima-filtrado",
-  "cima": "BACITRACINA"
- },
- {
   "dci": "Ácido para-aminossalicílico",
   "grupo": 1,
   "codigo": "1.1.12",
@@ -351,14 +342,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Multivitaminas + ácido",
-  "grupo": 3,
-  "codigo": "3.7",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Cianocobalamina + sais minerais",
@@ -1042,14 +1025,6 @@
   "categoria": "sem-fonte"
  },
  {
-  "dci": "Bacitracina + neomicina",
-  "grupo": 13,
-  "codigo": "13.1.2",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
- },
- {
   "dci": "Clioquinol + ácido salicílico",
   "grupo": 13,
   "codigo": "13.1.2",
@@ -1107,14 +1082,6 @@
   "associacao": true,
   "componentes_com_ficha": "0/2",
   "categoria": "sem-componentes"
- },
- {
-  "dci": "Ácido salicílico + salicilato",
-  "grupo": 13,
-  "codigo": "13.2.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Ictiol + óleo de soja",
@@ -1229,14 +1196,6 @@
   "categoria": "componentes-parcial"
  },
  {
-  "dci": "Retinol + colecalciferol",
-  "grupo": 13,
-  "codigo": "13.7",
-  "associacao": true,
-  "componentes_com_ficha": "2/2",
-  "categoria": "componentes"
- },
- {
   "dci": "Clemastina",
   "grupo": 13,
   "codigo": "13.8.2",
@@ -1300,14 +1259,6 @@
   "associacao": true,
   "componentes_com_ficha": "2/2",
   "categoria": "componentes"
- },
- {
-  "dci": "Neomicina + polimixina b",
-  "grupo": 15,
-  "codigo": "15.1.1",
-  "associacao": true,
-  "componentes_com_ficha": "1/2",
-  "categoria": "componentes-parcial"
  },
  {
   "dci": "Prednisolona + neomicina + polimixina b",

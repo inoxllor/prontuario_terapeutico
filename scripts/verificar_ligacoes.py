@@ -3,8 +3,9 @@
 
 Não altera fichas: escreve um relatório Markdown com as ligações partidas e um resumo JSON
 na saída padrão. Um pedido de cada vez, com pausa por servidor (a EMA limita pedidos e
-responde com uma página HTML «Sorry» em vez do PDF). O Infomed (infarmed.pt) não é
-verificado: o robots.txt proíbe acesso automático.
+responde com uma página HTML «Sorry» em vez do PDF). Os RCM do Infomed e da EMA ficam de fora:
+a vigilância semanal (scripts/rcm/vigiar.py, D60) já os lê e avisa quando falham ou perdem a AIM,
+e à cadência que a EMA aceita eram mais de duas horas de pedidos repetidos.
 
 Uso: python3 scripts/verificar_ligacoes.py --saida /tmp/ligacoes.md [--limite N]
 """
@@ -22,7 +23,7 @@ from urllib.parse import urlparse
 RAIZ = Path(__file__).resolve().parent.parent
 UA = "prontuario-terapeutico-ci (verificação semanal de ligações)"
 PAUSA = {"www.ema.europa.eu": 15.0}
-IGNORAR = re.compile(r"(^|\.)infarmed\.pt$")
+IGNORAR = re.compile(r"infarmed\.pt/|ema\.europa\.eu/pt/documents/product-information/")
 
 
 def ligacoes() -> dict[str, list[str]]:
@@ -49,6 +50,8 @@ def testar(url: str) -> tuple[bool, str]:
         except urllib.error.HTTPError as e:
             if metodo == "HEAD" and e.code in (403, 405, 501):  # alguns servidores recusam HEAD
                 continue
+            if e.code == 403 and "doi.org/" in url:  # o DOI existe (senão seria 404); a editora recusa bots
+                return True, "HTTP 403 da editora"
             return False, f"HTTP {e.code}"
         except Exception as e:  # noqa: BLE001
             if metodo == "HEAD":
@@ -63,7 +66,7 @@ def main() -> None:
     ap.add_argument("--limite", type=int, default=0)
     a = ap.parse_args()
     todas = ligacoes()
-    urls = [u for u in todas if not IGNORAR.search(urlparse(u).hostname or "")]
+    urls = [u for u in todas if not IGNORAR.search(u)]
     ignoradas = len(todas) - len(urls)
     if a.limite:
         urls = urls[: a.limite]
@@ -81,7 +84,7 @@ def main() -> None:
         if not ok:
             partidas.append((u, estado, todas[u]))
             print(f"[{i}/{len(urls)}] PARTIDA {u} ({estado})", flush=True)
-    linhas = [f"Verificadas {len(urls)} ligações `rcm` das fichas ({ignoradas} do Infomed não verificadas: robots.txt).", ""]
+    linhas = [f"Verificadas {len(urls)} ligações `rcm` das fichas ({ignoradas} do Infomed e da EMA são lidas pela vigilância dos RCM).", ""]
     if partidas:
         linhas += [f"**{len(partidas)} ligação(ões) não respondem.** Procurar a FT/RCM atual e corrigir a ficha (o bot não altera fichas).",
                    "", "| Ficha(s) | Ligação | Estado |", "|---|---|---|"]
