@@ -108,6 +108,10 @@ export interface Escalao {
   continua: boolean;
   /** Via, indicação ou população a que o escalão pertence, quando o próprio segmento não a diz (ex. «Oral» em «Oral — ClCr ≥30: …; <10: …»). Texto da ficha, nunca deduzido. */
   contexto: string | null;
+  /** Cabeçalho escrito no próprio segmento («Oral» em «Oral — ClCr ≥30: …»), ou null. */
+  cabecalho: string | null;
+  /** Texto a seguir a esse cabeçalho («ClCr ≥30: …»); vazio num segmento que é só título; igual a `texto` nos restantes. */
+  corpo: string;
 }
 
 type Limites = [number | null, number | null];
@@ -190,13 +194,16 @@ const SO_RENAL = /^(?:(?:se|com|em|na|IR|DRC|insuficiência|compromisso|doença|
 const POPULACAO = /^[<≤≥>]?\s*\d[^:]*?\b(?:anos?|meses|semanas|kg)\b/i;
 const LIMITE_A_SEGUIR = /^.{2,140}?:\s*([<≤≥>]?\s*\d+(?:\s*(?:[–-]|a|e)\s*[<≤]?\s*\d+)?\s*(?:ml\/min[^,:]*)?[,:][\s\S]*)$/i;
 /** «Oral — ClCr ≥30: …», «Osteoporose (5 mg): ClCr ≥35: …» → o que vem antes da condição renal; null se não houver. */
-function cabecalho(t: string): string | null {
+function cabecalho(t: string): { nome: string; corpo: string } | null {
   const m = t.match(/^(.{2,140}?)\s*(?::|—|,(?=\s)|\()\s*(?=(?:(?:ClCr|CrCl|Cl\s*Cr|TFGe?|eGFR)\s*(?:de\s+)?)?[<≤≥>]?\s*=?\s*\d)/i);
   const c = m?.[1]!.trim();
   if (!m || !c || c.includes(":") || (SO_LIMITE.test(c) && !POPULACAO.test(c)) || SO_RENAL.test(c) || CONDICAO_RENAL.test(c) || /^depois\b/i.test(c)) return null;
+  const resto = t.slice(m[0].length);
+  if (!m[0].trimEnd().endsWith("(")) return { nome: c, corpo: resto };
   // «dose (20–50)» é uma dose com o limite a seguir, não um cabeçalho: o parêntese tem de fechar antes de «:».
-  if (m[0].trimEnd().endsWith("(") && !/^[^()]*\)\s*:/.test(t.slice(m[0].length))) return null;
-  return c;
+  const p = resto.match(/^([^()]*)\)\s*:\s*/);
+  if (!p) return null;
+  return CONDICAO_RENAL.test(p[1]!) || !SO_LIMITE.test(resto.slice(p[0].length)) ? { nome: c, corpo: t } : { nome: `${c} (${p[1]})`, corpo: resto.slice(p[0].length) };
 }
 
 /** Divide o texto do ajuste renal de uma ficha em escalões. Igual a `bands` da v1. */
@@ -223,14 +230,37 @@ export function escaloes(ir: string | undefined): Escalao[] {
     if (!segue || proprio || (min !== null && !soLimite)) contexto = null;
     if (/\b(TFGe?|eGFR)\b/i.test(t)) ultimaTfg = true;
     else if (/ClCr|CrCl|Cl\s*Cr/i.test(t)) ultimaTfg = false;
-    lista.push({ texto: t, min, max, usaTfg: ultimaTfg, continua: min === null && partes[i - 1] === ";" && !CONDICAO_RENAL.test(t), contexto });
-    titulo = min === null && partes[i + 1] !== ";" && (/:$/.test(t) ? t.length <= 140 : /^[A-ZÁÉÍÓÚ][^\d:;,]*$/.test(t) && t.split(/\s+/).length <= 3 && !/ajust|reduz|precau|contraind|recomend|dados|evitar|dose/i.test(t));
-    if (proprio) contexto = proprio;
-    else if (titulo) contexto = t.replace(/[.:]\s*$/, "");
+    lista.push({ texto: t, min, max, usaTfg: ultimaTfg, continua: min === null && partes[i - 1] === ";" && !CONDICAO_RENAL.test(t), contexto, cabecalho: null, corpo: t });
+    titulo = min === null && partes[i + 1] !== ";" && SO_LIMITE.test(partes[i + 2]?.trim() ?? "") && (/:$/.test(t) ? t.length <= 140 : /^[A-ZÁÉÍÓÚ][^\d:;,]*$/.test(t) && t.split(/\s+/).length <= 3 && !/ajust|reduz|precau|contraind|recomend|dados|evitar|dose/i.test(t));
+    if (proprio) Object.assign(lista.at(-1)!, { cabecalho: (contexto = proprio.nome), corpo: proprio.corpo });
+    else if (titulo) Object.assign(lista.at(-1)!, { cabecalho: (contexto = t.replace(/[.:]\s*$/, "")), corpo: "" });
     return lista;
   }, []);
 }
 
+/** Escalões agrupados pelo cabeçalho, para a tabela. Um grupo de uma só linha não precisa de cabeçalho: mostra o texto inteiro. */
+export interface GrupoEscaloes { nome: string | null; linhas: { escalao: Escalao; texto: string }[] }
+export function agruparEscaloes(lista: Escalao[]): GrupoEscaloes[] {
+  const grupos: GrupoEscaloes[] = [];
+  for (const e of lista) {
+    const nome = e.cabecalho ?? e.contexto;
+    const g = grupos.at(-1);
+    const novo = !g || g.nome !== nome || (e.cabecalho !== null && g.linhas.length > 0);
+    const alvo = novo ? { nome, linhas: [] } as GrupoEscaloes : g;
+    if (novo) grupos.push(alvo);
+    if (e.corpo) alvo.linhas.push({ escalao: e, texto: e.corpo });
+  }
+  return grupos.reduce<GrupoEscaloes[]>((out, g) => {
+    const sozinho = g.nome !== null && g.linhas.length === 1 && g.linhas[0]!.escalao.cabecalho !== null;
+    const x = sozinho ? { nome: null, linhas: [{ escalao: g.linhas[0]!.escalao, texto: g.linhas[0]!.escalao.texto }] } : g;
+    const u = out.at(-1);
+    if (u && u.nome === null && x.nome === null) u.linhas.push(...x.linhas); else if (x.linhas.length) out.push(x);
+    return out;
+  }, []);
+}
+
+/** ClCr e TFGe do doente; NaN quando esse valor não se conhece (escrito só o outro): nenhuma regra dessa medida se aplica. */
+export interface FuncaoDoDoente { cg: number; tfge: number }
 export interface EscalaoDoDoente { escalao: Escalao; valor: number; usaTfg: boolean }
 
 /**

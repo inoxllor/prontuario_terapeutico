@@ -7,10 +7,6 @@ const PAGINAS = [
   ["interacoes", "#/interacoes"], ["formulario", "#/novo"], ["dados", "#/dados"], ["favoritos", "#/favoritos"], ["calculadoras", "#/calculadoras"], ["comparar", "#/comparar?ids=ibuprofeno,naproxeno,paracetamol"],
 ];
 
-async function abrirCaixa(locator) {
-  const aberta = await locator.evaluate((el) => el.open);
-  if (!aberta) await locator.locator("summary").click();
-}
 
 for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
   for (const [nome, rota] of PAGINAS) {
@@ -30,7 +26,7 @@ for (const tema of ["light", "dark", "contraste-claro", "oceano"]) {
     }, tema);
     await page.goto("./#/ficha/gentamicina");
     await expect(page.getByRole("status")).toContainText("fármacos");
-    await abrirCaixa(page.getByTestId("posologia-completa"));
+    await page.getByTestId("abrir-calculadora").click();
     await expect(page.locator("[data-ativo]")).toBeVisible();
     const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
     expect(r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length}× — ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);

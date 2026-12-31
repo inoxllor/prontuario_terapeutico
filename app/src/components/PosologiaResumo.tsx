@@ -1,12 +1,9 @@
 import type { FichaV1 } from "../types/medicamento";
 import type { FuncaoRenal } from "./CalculadoraRenal";
 import { viasDe } from "../domain/vias";
-import { ResumoPosologia } from "./Posologia";
+import { Posologia } from "./Posologia";
 
-/**
- * Mantém a lógica clínica e os cartões de consulta rápida já testados no projeto.
- * Esta camada apenas organiza visualmente a secção; não altera os dados da ficha.
- */
+/** Posologia da ficha ou, sem nenhum texto de posologia, o aviso de que não é possível indicar uma dose. */
 export function PosologiaResumo({
   ficha,
   estado,
@@ -45,28 +42,5 @@ export function PosologiaResumo({
     );
   }
 
-  return (
-    <section
-      className="mt-1"
-      aria-label="Resumo profissional da posologia"
-      data-testid="posologia-resumo-profissional"
-    >
-      <div className="mb-2 md:mb-4 max-md:-mt-12 max-md:relative flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h4 className="text-lg font-semibold max-md:sr-only">Consulta rápida</h4>
-          <p className="text-sm text-mut max-md:hidden">Informação apresentada a partir da ficha do medicamento.</p>
-        </div>
-        <a
-          href="#posologia-completa"
-          className="inline-flex min-h-10 items-center rounded-lg border border-line bg-bg px-3 text-sm font-medium text-acc underline-offset-2 hover:underline max-md:border-0 max-md:bg-transparent max-md:shadow-none max-md:px-0 max-md:py-0 max-md:underline"
-        >
-          Consultar tabelas completas ↓
-        </a>
-      </div>
-      <ResumoPosologia ficha={ficha} estado={estado} />
-      <p className="mt-4 border-t border-line pt-3 text-xs text-mut">
-        Conteúdo clínico transcrito da ficha. Confirmar sempre no RCM em vigor; a apresentação visual não constitui validação clínica.
-      </p>
-    </section>
-  );
+  return <Posologia ficha={ficha} estado={estado} />;
 }

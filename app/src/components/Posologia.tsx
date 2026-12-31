@@ -1,12 +1,12 @@
-import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Fragment, useId, useMemo, useState, type ReactNode } from "react";
 import { NAO_DISPONIVEL, type FichaV1 } from "../types/medicamento";
 import { viasDe } from "../domain/vias";
-import { escaloes, escaloesAplicaveis } from "../domain/renal";
+import { agruparEscaloes, escaloes, escaloesAplicaveis } from "../domain/renal";
 import { dividirRotulo, extrairNotas, linhasPosologia, marcarDoses, MARCA_NOTA, numeroNota, textoNota, partirFrases, separarNota, type LinhaPosologia } from "../domain/posologia";
 import { CalculadoraRenal, DoenteEmUso, f0, type FuncaoRenal } from "./CalculadoraRenal";
 
 /**
- * Separador Posologia em tabelas (proposta B). O texto mostrado é o da ficha, apenas dividido em colunas
+ * Posologia da ficha em tabelas. O texto mostrado é o da ficha, apenas dividido em colunas
  * (ver domain/posologia.ts); o escalão renal do doente é destacado a partir da calculadora.
  */
 
@@ -67,107 +67,12 @@ function Frases({ t, minusculas = false }: { t: string; minusculas?: boolean }) 
 }
 
 const vazio = <p className="text-mut italic" data-vazio="true">{NAO_DISPONIVEL}</p>;
-const th = "text-left text-xs font-semibold text-mut px-2 py-1.5 border-b border-line";
-const td = "px-2 py-2 border-b border-line align-top";
-
-function Vias({ ficha }: { ficha: FichaV1 }) {
-  const r = viasDe(ficha);
-  return (
-    <div className="mb-5 flex flex-wrap items-center gap-1.5" data-testid="vias">
-      <h4 className="font-semibold mr-1">Vias</h4>
-      {r.vias.length
-        ? <>
-            {r.vias.map((v) => <span key={v} className="sev ok">{v}</span>)}
-            {r.deduzidas && <span className="text-xs text-mut">deduzidas da apresentação e posologia desta ficha; não validadas</span>}
-          </>
-        : vazio}
-    </div>
-  );
-}
-
-function Linha({ l }: { l: LinhaPosologia }) {
-  return l.rotulo
-    ? <tr><th scope="row" className={`${td} font-normal text-left text-mut w-2/5`}><Rotulo t={l.rotulo} /></th><td className={td}><Frases t={l.texto} minusculas /></td></tr>
-    : <tr><td colSpan={2} className={td}><Frases t={l.texto} minusculas /></td></tr>;
-}
-
-function Tabela({ titulo, v, cabecalho }: { titulo: string; v?: string; cabecalho?: [string, string] }) {
-  // Mesma divisão rótulo/dose da consulta rápida, para as duas vistas não apresentarem a mesma linha de forma diferente.
-  const { linhas, notas } = comNotas(v);
-  return (
-    <section className="mb-5" aria-label={titulo}>
-      <h4 className="font-semibold mb-1">{titulo}</h4>
-      {linhas.length
-        ? <table className="w-full border-collapse">
-            {cabecalho && <thead><tr><th scope="col" className={`${th} w-2/5`}>{cabecalho[0]}</th><th scope="col" className={th}>{cabecalho[1]}</th></tr></thead>}
-            <tbody>{linhas.map((l, i) => <Linha key={i} l={l} />)}</tbody>
-          </table>
-        : vazio}
-      <Rodape notas={notas} />
-    </section>
-  );
-}
-
-const ID_CALC = "calculadora-renal";
-function irCalc() {
-  const el = document.getElementById(ID_CALC);
-  el?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-  el?.querySelector<HTMLInputElement>("input")?.focus({ preventScroll: true });
-}
-
-function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
-  const { r } = estado;
-  const lista = useMemo(() => escaloes(ir), [ir]);
-  const hits = r ? escaloesAplicaveis(lista, r) : [];
-  const doDoente = new Set(hits.map((h) => h.escalao));
-  const comIntervalo = lista.filter((e) => e.min !== null).sort((a, b) => a.min! - b.min!);
-  const ligacao = "text-acc underline min-h-11 inline-flex items-center";
-
-  return (
-    <section className="mb-5" aria-label="Insuficiência renal">
-      <h4 className="font-semibold mb-1">Insuficiência renal</h4>
-      {!ir?.trim() ? vazio : (
-        <>
-          {comIntervalo.length > 0 && (
-            <p data-so-ecra={r ? undefined : ""} className="pt-card-muted px-3 py-2 text-sm flex flex-wrap items-center gap-x-2">
-              {r
-                ? <span>Doente: <b>ClCr {f0(r.cg)} mL/min</b> · <b>TFGe {f0(r.tfge)}</b> <span className="text-mut">(da calculadora)</span></span>
-                : <span className="text-mut">Preencha a calculadora para destacar o escalão do doente.</span>}
-              <button type="button" onClick={irCalc} className={ligacao}>{r ? "Alterar valores" : "Abrir calculadora"}</button>
-            </p>
-          )}
-          {comIntervalo.length > 1 && !lista.some((e) => e.contexto) && (
-            <div data-so-ecra="" className="flex mt-2 rounded-md overflow-hidden text-xs" aria-hidden="true">
-              {comIntervalo.map((e, i) => (
-                <div key={i} className={`flex-1 text-center py-1 border-r border-bg last:border-r-0 ${doDoente.has(e) ? "bg-acc text-onacc font-bold" : "bg-soft text-mut"}`}>
-                  {dividirRotulo(e.texto).rotulo ?? e.texto}
-                </div>
-              ))}
-            </div>
-          )}
-          <table className="w-full border-collapse mt-2" data-testid="ir">
-            <thead><tr><th scope="col" className={`${th} w-2/5`}>Função renal (mL/min)</th><th scope="col" className={th}>Ajuste</th></tr></thead>
-            <tbody>
-              {lista.map((e, i) => {
-                const l = dividirRotulo(e.texto);
-                const ativo = doDoente.has(e);
-                const cls = ativo ? "bg-g2 font-semibold" : "";
-                const marca = ativo && <span className="sr-only"> (escalão do doente)</span>;
-                return l.rotulo
-                  ? <tr key={i} className={cls} data-ativo={ativo || undefined}>
-                      <th scope="row" className={`${td} font-normal text-left ${ativo ? "shadow-[inset_3px_0_var(--acc)] text-ink font-semibold" : "text-mut"}`}>{e.contexto && <span className="font-semibold text-ink">{e.contexto} · </span>}{l.rotulo}{marca}</th>
-                      <td className={td}><Doses t={l.texto} /></td>
-                    </tr>
-                  : <tr key={i} className={cls} data-ativo={ativo || undefined}><td colSpan={2} className={td}>{e.contexto && <span className="font-semibold text-ink">{e.contexto} · </span>}<Frases t={l.texto} />{marca}</td></tr>;
-              })}
-            </tbody>
-          </table>
-          {r && !hits.length && comIntervalo.length > 0 && <p className="mt-2 text-sm" data-testid="nota-ir">Para {f0(r.cg)} mL/min (ClCr) / {f0(r.tfge)} (TFGe), nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</p>}
-        </>
-      )}
-    </section>
-  );
-}
+const td = "px-2 py-1.5 border-b border-line align-top";
+const rotuloLinha = `${td} font-normal text-left md:w-[42%]`;
+/** No telemóvel, uma dose curta fica ao lado da indicação; um texto longo passa para baixo, para usar a largura toda. */
+const linhaTel = (t: string) => (t.length <= 48 ? "max-md:grid max-md:grid-cols-2" : "max-md:block max-md:[&>th]:border-b-0 max-md:[&>th]:pb-0 max-md:[&>th]:text-mut max-md:[&>td]:pt-0 max-md:[&>*]:block");
+/** Tira o «;» que só separava esta situação da seguinte. */
+const semSep = (t: string) => t.replace(/\s*;$/, "");
 
 /** Como dividirRotulo, mas aceita indicações mais longas (só muda a apresentação: o texto fica igual). */
 function dividirCartao(l?: LinhaPosologia): LinhaPosologia | undefined {
@@ -176,19 +81,12 @@ function dividirCartao(l?: LinhaPosologia): LinhaPosologia | undefined {
   if (!m || m[1]!.split("(").length !== m[1]!.split(")").length) return l;
   return { rotulo: m[1]!.trim(), texto: m[2]!.trim() };
 }
-function Mini({ titulo, children, tom = "bg-bg", teste, nota }: { titulo: string; children: ReactNode; tom?: string; teste?: string; nota?: ReactNode }) {
-  return (
-    <div className={`pt-card-muted px-4 py-3 text-[15px] leading-normal ${tom}`} data-testid={teste}>
-      <p className="text-xs font-bold uppercase tracking-wide text-mut mb-0.5">{titulo}</p>
-      {children}
-      {nota && <p className="text-[13px] text-mut mt-1">{nota}</p>}
-    </div>
-  );
-}
-const valor = (v?: string) => (v ? <p><Doses t={v} /></p> : <p className="italic text-mut" data-vazio="true">{NAO_DISPONIVEL}</p>);
 const junta = (l: LinhaPosologia) => (l.rotulo ? `${l.rotulo}: ${l.texto}` : l.texto);
-const mais = (n: number, o: string, os: string) => (n > 0 ? `+${n} ${n === 1 ? o : os} nas tabelas completas` : undefined);
-const VISIVEIS = 4;
+
+/** Título de grupo (via, indicação ou população) dentro de uma tabela. */
+function Grupo({ children }: { children: ReactNode }) {
+  return <tr data-grupo="" className="max-md:block"><th scope="colgroup" colSpan={2} className="max-md:block px-2 py-1 border-b border-line bg-soft text-left text-[13px] font-bold text-acc">{children}</th></tr>;
+}
 
 /** Dose de uma indicação: sub-situações depois de «; » («…; graves: 1 g 8/8 h») passam a sub-linha. */
 function Dose({ t }: { t: string }) {
@@ -196,123 +94,154 @@ function Dose({ t }: { t: string }) {
   const [p, ...resto] = partirFrases(texto, true);
   return (
     <>
-      <Doses t={p ?? ""} />
-      {resto.map((r, i) => <span key={i} className="block mt-1 pl-2.5 border-l-2 border-line text-[14.5px]"><Doses t={r} /></span>)}
+      <Doses t={resto.length ? semSep(p ?? "") : p ?? ""} />
+      {resto.map((r, i) => <span key={i} className="block mt-1 pl-2.5 border-l-2 border-line text-[15px]"><Doses t={i < resto.length - 1 ? semSep(r) : r} /></span>)}
       {nota && <Nota t={nota} />}
     </>
   );
 }
 
-/** Texto longo recolhido a 3 linhas com botão para ver tudo: o texto completo está sempre no DOM, nada é cortado. */
-function Recolhivel({ texto, children }: { texto: string; children?: ReactNode }) {
-  const [aberto, setAberto] = useState(false);
-  const [longo, setLongo] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || aberto) return;
-    const medir = () => setLongo(el.scrollHeight > el.clientHeight + 1);
-    medir();
-    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(medir);
-    ro?.observe(el);
-    return () => ro?.disconnect();
-  }, [texto, aberto]);
-  return (
+/**
+ * Linha da posologia. Quando todo o texto de um rótulo se divide em situações com rótulo próprio («IV/IM: pneumonia: …;
+ * ITU: …»), o rótulo passa a título e cada situação fica na sua linha. As palavras são sempre as da ficha.
+ */
+function Linhas({ l }: { l: LinhaPosologia }) {
+  const { texto, nota } = separarNota(l.texto);
+  const partes = l.rotulo ? partirFrases(texto, true).map(dividirRotulo) : [];
+  if (partes.length > 1 && partes.every((p) => p.rotulo)) return (
     <>
-      <div ref={ref} className={aberto ? undefined : "max-h-[7em] overflow-hidden"}>{children ?? <p>{texto}</p>}</div>
-      {longo && <button type="button" className="text-acc underline text-sm min-h-8" aria-expanded={aberto} onClick={() => setAberto((a) => !a)}>{aberto ? "Ver menos" : "Ver tudo"}</button>}
+      <Grupo><Rotulo t={l.rotulo!} /></Grupo>
+      {partes.map((p, i) => <tr key={i} className={linhaTel(p.texto)}><th scope="row" className={rotuloLinha}><Rotulo t={p.rotulo!} /></th><td className={td}><Doses t={semSep(p.texto)} />{nota && i === partes.length - 1 && <Nota t={nota} />}</td></tr>)}
     </>
+  );
+  return l.rotulo
+    ? <tr className={linhaTel(l.texto)}><th scope="row" className={rotuloLinha}><Rotulo t={l.rotulo} /></th><td className={td}><Dose t={l.texto} /></td></tr>
+    : <tr className="max-md:block"><td colSpan={2} className={`${td} max-md:block`}><Dose t={l.texto} /></td></tr>;
+}
+
+function Tabela({ v }: { v?: string }) {
+  const { linhas, notas } = comNotas(v);
+  return linhas.length
+    ? <><table className="w-full border-collapse max-md:block"><tbody className="max-md:block">{linhas.map((l, i) => <Linhas key={i} l={l} />)}</tbody></table><Rodape notas={notas} /></>
+    : vazio;
+}
+
+const ID_CALC = "calculadora-renal";
+const DIALISE = /^(?:em\s+)?(?:hemodiálise|diálise|DPCA|doença renal terminal)/i;
+const titulo = "text-lg font-semibold mb-1";
+
+/** Ajuste renal numa só tabela, agrupada por via ou indicação, com o valor do doente escrito à mão ou calculado. */
+function Renal({ ir, estado }: { ir?: string; estado: FuncaoRenal }) {
+  const { f, r, v, escrever, avisoDireto } = estado;
+  const id = useId();
+  // Com valores que não se conseguem usar, a calculadora abre para o aviso ficar à vista.
+  const [aberta, setAberta] = useState(() => !r && !f && !!(v.age || v.wt || v.scr));
+  const lista = useMemo(() => escaloes(ir), [ir]);
+  const grupos = useMemo(() => agruparEscaloes(lista), [lista]);
+  const hits = f ? escaloesAplicaveis(lista, f) : [];
+  // A linha da diálise vem a seguir ao último escalão, mas não se sabe se o doente faz diálise: fica à vista sem ser assinalada.
+  const doDoente = new Set(hits.map((h) => h.escalao).filter((e) => !(e.continua && DIALISE.test(e.texto))));
+  const comLimite = lista.filter((e) => e.min !== null);
+  const usaCl = comLimite.some((e) => !e.usaTfg) || !comLimite.length, usaTf = comLimite.some((e) => e.usaTfg);
+  const temTitulos = grupos.some((g) => g.nome);
+  const falta = f ? [usaCl && Number.isNaN(f.cg) && "ClCr", usaTf && Number.isNaN(f.tfge) && "TFGe"].filter(Boolean).join(" e ") : "";
+  const valores = f ? [!Number.isNaN(f.cg) && `${f0(f.cg)} mL/min (ClCr)`, !Number.isNaN(f.tfge) && `${f0(f.tfge)} (TFGe)`].filter(Boolean).join(" / ") : "";
+  const campo = (c: "cl" | "tf", nome: string, x?: number) => campoDireto(id, c, nome, v[c] ?? (r && f === r ? f0(x) : ""), escrever);
+
+  return (
+    <section aria-label="Insuficiência renal" data-testid="cartao-ir" className="mt-6 xl:mt-0">
+      <h4 className={titulo}>Insuficiência renal</h4>
+      {!ir?.trim() ? vazio : (
+        <>
+          {comLimite.length > 0 && (
+            <div className="mb-2 text-sm">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 print:hidden">
+                {usaCl && campo("cl", "ClCr", r?.cg)}
+                {usaTf && campo("tf", "TFGe", r?.tfge)}
+                <button type="button" className="text-acc underline font-medium min-h-11 px-1" aria-expanded={aberta} aria-controls={ID_CALC} onClick={() => setAberta((a) => !a)} data-testid="abrir-calculadora">{aberta ? "Fechar calculadora" : "Calcular"}</button>
+              </div>
+              <div aria-live="polite">
+                {avisoDireto && <p className="mt-1 rounded-lg bg-aviso text-aviso-ink px-3 py-1.5" data-testid="aviso-direto">{avisoDireto}</p>}
+                {f && <p className="mt-1 text-mut"><DoenteEmUso estado={estado} /></p>}
+                {falta && <p className="mt-1" data-testid="falta-medida">Esta ficha tem escalões por {falta}, que não foi indicada: esses escalões não se destacam.</p>}
+                {f && valores && !hits.length && (!falta || comLimite.some((e) => !Number.isNaN(e.usaTfg ? f.tfge : f.cg))) && <p className="mt-1" data-testid="nota-ir">Para {valores}, nenhum escalão de ajuste desta ficha corresponde a este valor. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</p>}
+              </div>
+            </div>
+          )}
+          {aberta && <div id={ID_CALC} className="mb-3 print:hidden"><CalculadoraRenal ir={ir} estado={estado} /></div>}
+          <table className="w-full border-collapse max-md:block" data-testid="ir">
+            <tbody className="max-md:block">
+              {grupos.map((g, n) => (
+                <Fragment key={n}>
+                  {g.nome ? <Grupo>{g.nome}</Grupo> : temTitulos && n > 0 && <Grupo>Restante texto da ficha</Grupo>}
+                  {g.linhas.map(({ escalao, texto }, i) => {
+                    const ativo = doDoente.has(escalao) || undefined;
+                    const l = dividirRotulo(texto);
+                    const marca = ativo && <span className="float-right ml-2 text-xs font-semibold"><span aria-hidden="true">◂ doente</span><span className="sr-only"> (escalão do doente)</span></span>;
+                    return l.rotulo
+                      ? <tr key={i} data-ativo={ativo} className="max-md:grid max-md:grid-cols-[2fr_3fr]"><th scope="row" className={`${td} font-normal text-left md:w-2/5`}>{l.rotulo}</th><td className={td}>{marca}<Doses t={l.texto} /></td></tr>
+                      : <tr key={i} data-ativo={ativo} className="max-md:block"><td colSpan={2} className={`${td} max-md:block`}>{marca}<Frases t={l.texto} /></td></tr>;
+                  })}
+                </Fragment>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
+    </section>
+  );
+}
+function campoDireto(id: string, c: "cl" | "tf", nome: string, valor: string, escrever: FuncaoRenal["escrever"]) {
+  return (
+    <span key={c} className="inline-flex items-center gap-2">
+      <label htmlFor={`${id}-${c}`}>{nome} do doente</label>
+      <input id={`${id}-${c}`} name={c === "cl" ? "clcr" : "tfge"} inputMode="decimal" autoComplete="off" value={valor} onChange={(e) => escrever(c, e.target.value)} className="w-20 rounded-lg border border-line px-2 text-base font-semibold text-center" />
+      <span className="text-mut">mL/min{c === "tf" ? "/1,73 m²" : ""}</span>
+    </span>
+  );
+}
+
+/** Linha rótulo/conteúdo por baixo das tabelas (fígado, crianças, gravidez). */
+function Faixa({ titulo: t, teste, children }: { titulo: string; teste?: string; children: ReactNode }) {
+  return (
+    <section aria-label={t} data-testid={teste} className="border-t border-line py-2.5 md:grid md:grid-cols-[11rem_minmax(0,1fr)] md:gap-4">
+      <h4 className="font-semibold" style={{ fontSize: "1rem" }}>{t}</h4>
+      <div className="min-w-0">{children}</div>
+    </section>
   );
 }
 
 /**
- * Resumo da posologia (proposta A, escolhida pelo RG a 13-12-2026): tabela indicação/dose dos adultos com a 1.ª linha
- * em destaque e cartões para função renal, função hepática, gravidez e pediatria. Todo o texto é o da ficha, sem
- * alterações; só se divide em «indicação: dose». Sem texto na ficha mostra o aviso obrigatório; nada é deduzido.
+ * Posologia numa só vista (proposta v6, escolhida pelo RG a 31-12-2026): adultos e ajuste renal lado a lado e, por baixo,
+ * fígado, crianças e gravidez. Substitui a «Consulta rápida» com as «Tabelas completas» repetidas. Nada fica recolhido.
  */
-export function ResumoPosologia({ ficha: d, estado }: { ficha: FichaV1; estado: FuncaoRenal }) {
-  const [todas, setTodas] = useState(false);
-  const { linhas: adultos, notas } = comNotas(d.pos);
-  const visiveis = todas ? adultos : adultos.slice(0, VISIVEIS);
-  const ped = linhasPosologia(d.ped);
-  const ih = linhasPosologia(d.ih);
-  const vias = viasDe(d);
-  const lista = escaloes(d.ir);
-  const hits = estado.r ? escaloesAplicaveis(lista, estado.r) : [];
-  const ir = d.ir?.trim();
-  const temEscaloes = lista.some((e) => e.min !== null);
-  const funcoes = [...new Set(hits.map((h) => `${h.usaTfg ? "TFGe" : "ClCr"} ${f0(h.valor)}`))].join(" · ");
-  const gr = d.gr?.trim();
-  const celula = "px-3 py-2 md:py-2.5 align-top max-md:block max-md:py-0";
-  return (
-    <div data-testid="cartoes-posologia" className="xl:grid xl:grid-cols-[1.4fr_1fr] xl:gap-4 xl:items-start">
-      <div data-testid="cartao-adultos">
-        <p className="text-sm text-mut mb-3 flex flex-wrap items-center gap-1.5">
-          <span>Via:</span>{vias.vias.length ? vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>) : <span className="italic">{NAO_DISPONIVEL}</span>}
-          {vias.deduzidas && <span>(vias não validadas)</span>}
-          {ir && <button type="button" onClick={irCalc} className="ml-auto text-acc underline font-medium min-h-8 print:hidden" data-testid="clcr-topo">{estado.r ? `ClCr ${f0(estado.r.cg)} mL/min · alterar` : "Calcular ClCr"}</button>}
-          <span className="basis-full max-md:hidden">Texto da ficha, sem alterações; confirmar sempre no RCM em vigor.</span>
-        </p>
-        <h4 className="sr-only">Adultos</h4>
-        {adultos.length
-          ? <table className="w-full border-collapse max-md:block">
-              <tbody className="max-md:block">
-                {visiveis.map((l, i) => (
-                  <tr key={i} className={`border-b border-line max-md:block max-md:py-2 ${i === 0 ? "bg-soft" : ""}`}>
-                    {l.rotulo
-                      ? <><th scope="row" className={`${celula} text-left font-normal text-mut max-md:text-[13px] md:text-[14px] md:w-[36%] ${i === 0 ? "shadow-[inset_4px_0_var(--acc)]" : ""}`}>{l.rotulo}</th>
-                          <td className={`${celula} ${i === 0 ? "max-md:shadow-[inset_4px_0_var(--acc)]" : ""}`}><Dose t={l.texto} /></td></>
-                      : <td colSpan={2} className={`${celula} ${i === 0 ? "shadow-[inset_4px_0_var(--acc)]" : ""}`}><Dose t={l.texto} /></td>}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          : valor()}
-        {adultos.length > VISIVEIS && (
-          <button type="button" className="text-acc underline text-sm min-h-10 px-3" aria-expanded={todas} onClick={() => setTodas((t) => !t)}>
-            {todas ? "Mostrar menos" : `Mostrar todas (+${adultos.length - VISIVEIS} indicações)`}
-          </button>
-        )}
-        <Rodape notas={notas} />
-      </div>
-      {/* Proposta B (17-12-2026): no PC largo, renal, hepática, gravidez e pediatria ficam ao lado da tabela de adultos. */}
-      <div className="xl:mt-0">
-      <div className="grid gap-3 mt-4 md:grid-cols-3 xl:grid-cols-1 xl:mt-0">
-        <Mini teste="cartao-ir" tom={hits.length ? "bg-g2" : "bg-bg"} titulo={hits.length ? `Insuficiência renal · ${funcoes}` : "Insuficiência renal"}
-          nota={ir && (hits.length ? <DoenteEmUso estado={estado} />
-            : estado.r && temEscaloes
-              ? <><DoenteEmUso estado={estado} /> <span data-testid="cartao-ir-sem-escalao">Para {f0(estado.r.cg)} mL/min (ClCr), nenhum escalão desta ficha corresponde. Isto não significa que o ajuste seja desnecessário: confirmar no RCM.</span></>
-              : lista.length > 1 ? <button type="button" onClick={irCalc} className="text-acc underline min-h-8 text-left">Preencha a calculadora para destacar o escalão do doente.</button> : null)}>
-          {/* Todas as regras do escalão do doente, por indicação, e a seguir o texto completo da ficha: nada fica por mostrar. */}
-          {hits.length > 0 && (
-            <div className="mb-2 pb-2 border-b border-line" data-testid="regras-doente">
-              <p className="text-[13px] text-mut">Escalão do doente (da calculadora)</p>
-              <ul className="space-y-1">{hits.map((h, i) => <li key={i} className="font-medium">{h.escalao.contexto && <span className="block text-[13px] font-bold text-acc" data-testid="contexto-regra">{h.escalao.contexto}</span>}<Frases t={h.escalao.texto} /></li>)}</ul>
-            </div>
-          )}
-          {ir ? <>{hits.length > 0 && <p className="text-[13px] text-mut">Texto completo da ficha</p>}<Recolhivel texto={ir}><Frases t={ir} /></Recolhivel></> : valor()}
-        </Mini>
-        <Mini titulo="Insuficiência hepática" nota={mais(ih.length - 1, "linha", "linhas")}>{ih[0] ? <Recolhivel texto={junta(ih[0])}><Frases t={junta(ih[0])} /></Recolhivel> : valor()}</Mini>
-        <Mini titulo="Gravidez">{gr ? <Recolhivel texto={gr} /> : valor()}</Mini>
-      </div>
-      <div className="mt-3">
-        <Mini titulo="Pediatria" nota={<>{mais(ped.length - 1, "linha", "linhas")}{ped[0] && /\/kg/.test(d.ped ?? "") && <> <a href="#/calculadoras/dose-peso" className="text-acc underline inline-block py-1 print:hidden">Calcular dose por peso</a></>}</>}>{ped[0] ? <Recolhivel texto={junta(ped[0])}><Frases t={junta(ped[0])} /></Recolhivel> : valor()}</Mini>
-      </div>
-      </div>
-      {/* A calculadora fica logo a seguir às doses, e não no fim das tabelas completas (D53). */}
-      <div className="xl:col-span-2 print:hidden"><CalculadoraRenal ir={d.ir} estado={estado} id={ID_CALC} /></div>
-    </div>
-  );
-}
-
 export function Posologia({ ficha: d, estado }: { ficha: FichaV1; estado: FuncaoRenal }) {
+  const vias = viasDe(d);
+  const gr = d.gr?.trim();
   return (
-    <>
-      <Vias ficha={d} />
-      <Tabela titulo="Adultos" v={d.pos} cabecalho={["Situação", "Dose"]} />
-      <Renal ir={d.ir} estado={estado} />
-      <Tabela titulo="Insuficiência hepática" v={d.ih} />
-      <Tabela titulo="Crianças" v={d.ped} />
-    </>
+    <div data-testid="cartoes-posologia">
+      <div className="xl:grid xl:grid-cols-[1.25fr_1fr] xl:gap-7 xl:items-start">
+        <section aria-label="Adultos" data-testid="cartao-adultos">
+          <div className="flex flex-wrap items-baseline gap-x-3">
+            <h4 className={titulo}>Adultos</h4>
+            <p className="text-sm text-mut flex flex-wrap items-center gap-1.5" data-testid="vias">
+              <span>Via:</span>{vias.vias.length ? vias.vias.map((v) => <span key={v} className="sev ok">{v}</span>) : <span className="italic" data-vazio="true">{NAO_DISPONIVEL}</span>}
+              {vias.deduzidas && <span>(vias não validadas)</span>}
+            </p>
+          </div>
+          <Tabela v={d.pos} />
+        </section>
+        <Renal ir={d.ir} estado={estado} />
+      </div>
+      <div className="mt-5">
+        <Faixa titulo="Insuficiência hepática" teste="cartao-ih"><Tabela v={d.ih} /></Faixa>
+        <Faixa titulo="Crianças" teste="cartao-ped">
+          <Tabela v={d.ped} />
+          {/\/kg/.test(d.ped ?? "") && <a href="#/calculadoras/dose-peso" className="text-acc underline text-sm inline-block py-1 print:hidden">Calcular dose por peso</a>}
+        </Faixa>
+        <div className="print:hidden"><Faixa titulo="Gravidez" teste="cartao-gravidez">{gr ? <p className="whitespace-pre-line">{gr}</p> : vazio}</Faixa></div>
+      </div>
+      <p className="border-t border-line pt-2 text-xs text-mut print:hidden">Texto da ficha, sem alterações; confirmar sempre no RCM em vigor.</p>
+    </div>
   );
 }

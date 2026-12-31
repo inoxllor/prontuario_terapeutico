@@ -83,11 +83,11 @@ textarea { line-height: 1.55; }
 @media print {
   header nav, [data-testid="nav-inferior"], a[href="#conteudo"] { display: none !important; }
   [data-testid="aviso-clinico"] { background: none !important; }
-  /* Ficha impressa compacta (D53): sai o que é repetido (consulta rápida, igual às tabelas completas) ou só serve no
-     ecrã. Nenhum texto clínico fica de fora. */
+  /* Ficha impressa compacta (D53): sai o que é repetido (faixa das contraindicações e
+     gravidez, que têm secção própria) ou só serve no ecrã. Nenhum texto clínico fica de fora. */
   @page { size: A4; margin: 8mm; }
   html, body { font-size: 8pt !important; line-height: 1.2 !important; }
-  header, footer, main > aside, article nav, [data-estado], [data-testid="posologia-resumo-profissional"], #posologia-completa > summary, [data-testid="historico-alteracoes"] { display: none !important; }
+  header, footer, main > aside, article nav, [data-estado], [data-testid="historico-alteracoes"] { display: none !important; }
   main { display: block !important; max-width: none !important; padding: 0 !important; }
   article * { font-size: inherit !important; line-height: 1.25 !important; }
   article h2 { font-size: 15pt !important; margin: 0 !important; }
@@ -101,7 +101,12 @@ textarea { line-height: 1.55; }
   article [class*="mb-"] { margin-bottom: .8mm !important; }
   article [class*="min-h-"] { min-height: 0 !important; }
   article tr, article li { break-inside: avoid; }
-  article [data-so-ecra] { display: none !important; }
+  #conteudo article[aria-labelledby] > section[data-testid="posologia"] { border: 0 !important; background: none !important; }
+  #conteudo article[aria-labelledby] > section[data-testid="posologia"]::before { display: none !important; }
+  [data-testid="cartoes-posologia"] > div:first-child { display: grid; grid-template-columns: 1.25fr 1fr; gap: 5mm; align-items: start; }
+  [data-testid="cartao-ir"] { margin-top: 0 !important; }
+  article button { display: none !important; }
+  tr[data-ativo] > *, tr[data-ativo] > * * { background: none !important; color: #000 !important; font-weight: 700 !important; }
   [data-testid="folha-referencia"] { columns: 2; column-gap: 6mm; margin-top: 1mm !important; }
   [data-testid="folha-referencia"] > section { display: block !important; }
 }
@@ -197,7 +202,7 @@ body { min-width: 320px; }
     --ficha-accent-wash: color-mix(in srgb, var(--acc) 4%, var(--bg));
     gap: 1.15rem;
   }
-  #conteudo article[aria-labelledby] > h2 {
+  #conteudo article[aria-labelledby] h2 {
     margin-top: .2rem;
     margin-bottom: .15rem;
     font-size: clamp(2rem, 4vw, 2.8rem);
@@ -213,36 +218,6 @@ body { min-width: 320px; }
   #conteudo article[aria-labelledby] > p:nth-of-type(2) {
     font-size: .95rem;
     line-height: 1.45;
-  }
-
-  /* Ações com hierarquia de botão, sem transformar todas no mesmo botão primário. */
-  #conteudo article[aria-labelledby] > .pt-toolbar {
-    gap: .55rem;
-    padding: .65rem;
-    border: 1px solid var(--line);
-    border-radius: 1rem;
-    background: var(--ficha-surface);
-  }
-  #conteudo article[aria-labelledby] > .pt-toolbar > a,
-  #conteudo article[aria-labelledby] > .pt-toolbar > button {
-    min-height: 2.65rem;
-    border-radius: .7rem;
-    border-color: color-mix(in srgb, var(--acc) 18%, var(--line));
-    background: var(--bg);
-    box-shadow: 0 1px 2px rgb(15 23 42 / .04);
-    font-weight: 600;
-    transition: transform 150ms ease, border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
-  }
-  #conteudo article[aria-labelledby] > .pt-toolbar > :first-child {
-    border-color: color-mix(in srgb, var(--acc) 35%, var(--line));
-    background: var(--ficha-accent-wash);
-    color: var(--acc);
-  }
-  #conteudo article[aria-labelledby] > .pt-toolbar > a:hover,
-  #conteudo article[aria-labelledby] > .pt-toolbar > button:hover {
-    border-color: var(--acc);
-    box-shadow: 0 3px 10px color-mix(in srgb, var(--acc) 12%, transparent);
-    transform: translateY(-1px);
   }
 
   /* Navegação interna em separadores sublinhados (proposta B, 17-12-2026), fixa no topo ao descer. */
@@ -304,31 +279,18 @@ body { min-width: 320px; }
     font-weight: 800;
     letter-spacing: -.035em;
   }
-  /* Opção A (20-12-2026): a tabela de adultos fica diretamente na superfície da posologia, sem caixa própria. */
-  #conteudo article[aria-labelledby] [data-testid="cartoes-posologia"] > [data-testid="cartao-adultos"] table tr:first-child {
-    background: var(--ficha-accent-wash);
-  }
-  #conteudo article[aria-labelledby] [data-testid^="cartao-"]:not([data-testid="cartao-adultos"]) {
-    border-radius: .85rem;
-    border-color: var(--line);
-    background: var(--ficha-surface);
-    padding: 1rem;
-  }
-  #conteudo article[aria-labelledby] [data-testid^="cartao-"]:not([data-testid="cartao-adultos"]) > p:first-child {
-    letter-spacing: .09em;
-    font-size: .68rem;
-  }
-
   /* Secções após a posologia: folha de referência sem caixas (proposta B, 17-12-2026); estilos nas classes do componente. */
 }
 @media (max-width: 640px) {
-  #conteudo article[aria-labelledby] > .pt-toolbar {
-    margin-inline: -.25rem;
-    padding: .5rem;
-  }
   #conteudo article[aria-labelledby] > section[data-testid="posologia"] {
     margin-inline: -.15rem;
   }
+}
+
+/* Escalão do doente (D63): a única linha com fundo cheio, na tabela renal. Fora de camada, para valer sobre as classes das doses. */
+@media screen {
+  #conteudo tr[data-ativo] > * { background: var(--acc); color: var(--onacc); font-weight: 650; }
+  #conteudo tr[data-ativo] > * * { color: inherit; }
 }
 
 /* Telemóvel (D53): menos espaço antes da dose. O código ATC continua em «Fonte e histórico». */
@@ -338,5 +300,4 @@ body { min-width: 320px; }
   #conteudo article[aria-labelledby] p { margin-top: 0; }
   #conteudo article[aria-labelledby] > p, #conteudo article[aria-labelledby] > div > p { margin-bottom: 0; }
   #conteudo article[aria-labelledby] > p { margin-top: .5rem; }
-  #conteudo article[aria-labelledby] > .pt-toolbar { padding: 0; border: 0; background: none; }
 }

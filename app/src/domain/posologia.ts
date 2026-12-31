@@ -63,7 +63,7 @@ export function marcarDoses(texto: string): Segmento[] {
 }
 
 /** Rótulo de uma frase seguinte: começa por maiúscula, número ou símbolo de comparação e acaba em ": ". */
-const ROTULO_FRASE = /^[\p{Lu}\d<>≤≥][^:;\n]{0,40}?:\s/u;
+const ROTULO_FRASE = /^[\p{Lu}\d<>≤≥][^:;\n]{0,60}?:\s/u;
 
 /**
  * Parte um parágrafo em frases com rótulo próprio (ex. «Recém-nascidos: … . 2–12 anos: …» ou
@@ -78,7 +78,7 @@ export function partirFrases(texto: string, minusculas = false): string[] {
   for (const m of t.matchAll(/[.;] /g)) {
     const corte = m.index! + 1;
     const resto = t.slice(corte + 1);
-    const ok = ROTULO_FRASE.test(resto) || (minusculas && m[0][0] === ";" && /^[\p{Ll}][^:;\n]{1,30}?:\s/u.test(resto));
+    const ok = ROTULO_FRASE.test(resto) || (minusculas && m[0][0] === ";" && /^[\p{Ll}][^:;\n]{1,60}?:\s/u.test(resto));
     const antes = t.slice(ini, corte);
     // Não partir a seguir a abreviaturas de uma letra («H. pylori», «S. aureus») nem deixar pedaços minúsculos.
     if (!ok || antes.trim().length < 4 || /(?:^|[\s(])\p{Lu}\.$/u.test(antes)) continue;
