@@ -4,6 +4,8 @@ import {
   type Escala,
 } from "../domain/escalas";
 import { calcularDosePeso } from "../domain/dosePeso";
+import type { FichaApp } from "../types/medicamento";
+import { DoseFicha } from "./DoseFicha";
 import { AJUDA_NUMERO, lerNumero } from "../domain/numero";
 import { CalculadoraRenal, useFuncaoRenal } from "./CalculadoraRenal";
 
@@ -57,7 +59,8 @@ const Criterios = ({ itens }: { itens: string[] }) => itens.length ? <ul classNa
 /** Até 3 algarismos significativos: suficiente para uma dose e sem casas decimais a fingir exatidão. */
 const dose = (x: number) => x.toLocaleString("pt-PT", { maximumSignificantDigits: 3 });
 
-function CalcDosePeso() {
+/** Conta à mão: para uma dose que não está na ficha ou para o volume a administrar. */
+function ContaManual() {
   const [d, setD] = useState({ peso: "", dosePorKg: "", unidade: "mg", base: "", tomas: "", maxToma: "", maxDia: "", conc: "" });
   const set = (k: keyof typeof d) => (v: string) => setD((o) => ({ ...o, [k]: v }));
   const u = d.unidade;
@@ -67,12 +70,12 @@ function CalcDosePeso() {
     ? calcularDosePeso({ peso: num(d.peso), dosePorKg: numDose(d.dosePorKg), base: d.base, tomasPorDia: num(d.tomas), maxToma: numDose(d.maxToma), maxDia: numDose(d.maxDia), concentracao: numDose(d.conc) })
     : null;
   return (
-    <section id="calc-dose-peso" aria-labelledby="t-dose-peso" className="pt-card p-4 md:p-5 scroll-mt-4" data-testid="calc-dose-peso">
-      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <h3 id="t-dose-peso" className="text-lg font-semibold tracking-tight">Dose por peso (mg/kg)</h3>
+    <details className="mt-4 border-t border-line pt-2" data-testid="conta-manual">
+      <summary className="cursor-pointer text-acc py-2 font-medium">Fazer a conta à mão (outra dose ou volume em mL)</summary>
+      <div className="flex flex-wrap items-center justify-between gap-2 my-2">
+        <p className="text-sm text-mut flex-1 min-w-60">Escreva a dose e o máximo que leu no RCM ou no protocolo. Aqui a calculadora só faz a conta.</p>
         <button type="button" onClick={() => setD({ peso: "", dosePorKg: "", unidade: "mg", base: "", tomas: "", maxToma: "", maxDia: "", conc: "" })} className="min-h-11 rounded-lg border border-line px-3 text-sm font-medium">Limpar</button>
       </div>
-      <p className="text-sm text-mut mb-3">Escreva a dose e o máximo que leu na ficha ou no RCM. A calculadora só faz a conta: não lê a ficha nem escolhe a dose.</p>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <Numero label="Peso (kg)" nome="dp-peso" valor={d.peso} mudar={set("peso")} />
         <Numero label={`Dose (${u}/kg)`} nome="dp-dose" valor={d.dosePorKg} mudar={set("dosePorKg")} ler={numDose} />
@@ -89,6 +92,16 @@ function CalcDosePeso() {
         {r.semMaximo && <p className="mt-1 rounded-lg bg-aviso text-aviso-ink px-3 py-2 text-sm" data-testid="dp-sem-maximo">Sem dose máxima indicada: a conta pode ultrapassar a dose do adulto. Confirmar o máximo na ficha e no RCM.</p>}
       </>}</Resultado>
       <p className="text-xs text-mut mt-3">Valor apresentado com 3 algarismos significativos; arredondar à apresentação disponível. Os valores não ficam guardados.</p>
+    </details>
+  );
+}
+
+function CalcDosePeso({ fichas, parcial }: { fichas: FichaApp[]; parcial: boolean }) {
+  return (
+    <section id="calc-dose-peso" aria-labelledby="t-dose-peso" className="pt-card p-4 md:p-5 scroll-mt-4" data-testid="calc-dose-peso">
+      <h3 id="t-dose-peso" className="text-lg font-semibold tracking-tight mb-3">Dose por peso (mg/kg)</h3>
+      <DoseFicha fichas={fichas} parcial={parcial} />
+      <ContaManual />
     </section>
   );
 }
@@ -196,7 +209,7 @@ function CalcNews2() {
   );
 }
 
-export function Calculadoras({ ativa }: { ativa: string }) {
+export function Calculadoras({ ativa, fichas, parcial }: { ativa: string; fichas: FichaApp[]; parcial: boolean }) {
   const renal = useFuncaoRenal();
   useEffect(() => { if (ativa) document.getElementById(`calc-${ativa}`)?.scrollIntoView(); }, [ativa]);
   return (
@@ -210,7 +223,7 @@ export function Calculadoras({ ativa }: { ativa: string }) {
       </nav>
       <div className="mt-6 grid gap-6">
         <div id="calc-renal" className="scroll-mt-4" data-testid="calc-renal-pagina"><CalculadoraRenal estado={renal} nivel="h3" /></div>
-        <CalcDosePeso />
+        <CalcDosePeso fichas={fichas} parcial={parcial} />
         <CalcImc />
         <CalcCha2ds2 />
         <CalcHasBled />

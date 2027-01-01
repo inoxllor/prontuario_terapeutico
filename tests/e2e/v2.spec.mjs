@@ -693,7 +693,8 @@ test("v2: pesquisa disponível antes das fichas completas, sem abrir fichas inco
 
 test("v2: dose por peso com máximo, volume e aviso quando falta o máximo", async ({ page }) => {
   const erros = await abrir(page, { rota: "#/calculadoras/dose-peso" });
-  const calc = page.getByTestId("calc-dose-peso");
+  const calc = page.getByTestId("conta-manual");
+  await calc.locator("summary").click();
   for (const [n, v] of [["dp-peso", "20"], ["dp-dose", "15"], ["dp-tomas", "4"], ["dp-conc", "40"]]) await calc.locator(`input[name="${n}"]`).fill(v);
   await calc.locator('select[name="dp-base"]').selectOption("toma");
   await expect(calc.getByTestId("valor")).toHaveText("300");
@@ -703,6 +704,26 @@ test("v2: dose por peso com máximo, volume e aviso quando falta o máximo", asy
   await expect(calc.getByTestId("valor")).toHaveText("250");
   await expect(calc.getByTestId("dp-limite")).toBeVisible();
   await expect(calc.getByTestId("dp-sem-maximo")).toHaveCount(0);
+  expect(erros).toEqual([]);
+});
+
+test("v2: dose por peso a partir da ficha: princípio ativo + peso (D67)", async ({ page }) => {
+  const erros = await abrir(page, { rota: "#/calculadoras/dose-peso" });
+  const c = page.getByTestId("dose-ficha");
+  await c.locator("#df-farmaco").fill("Ibuprofeno");
+  await c.locator("#df-farmaco").press("Enter");
+  await c.locator('[name="df-peso"]').fill("20");
+  await expect(c.getByTestId("df-ped").getByTestId("df-dose").first()).toContainText("100–200 mg");
+  await expect(c.getByTestId("df-estado")).toBeVisible();
+  // Um peso mal escrito apaga as doses em vez de mostrar as anteriores.
+  await c.locator('[name="df-peso"]').fill("2O");
+  await expect(c.getByTestId("df-peso-mau")).toBeVisible();
+  await expect(c.getByTestId("df-dose")).toHaveCount(0);
+  await c.getByRole("button", { name: /Mudar de fármaco/ }).click();
+  await c.locator("#df-farmaco").fill("Apixabano");
+  await c.locator("#df-farmaco").press("Enter");
+  await c.locator('[name="df-peso"]').fill("70");
+  await expect(c.getByTestId("df-sem-dose")).toBeVisible();
   expect(erros).toEqual([]);
 });
 
@@ -730,7 +751,8 @@ test("v2: verificador nunca diz «sem interações» num par contraindicado no t
 
 test("v2: calculadoras não aceitam números mal escritos nem unidades trocadas (D58)", async ({ page }) => {
   const erros = await abrir(page, { rota: "#/calculadoras" });
-  const c = page.getByTestId("calc-dose-peso");
+  const c = page.getByTestId("conta-manual");
+  await c.locator("summary").click();
   for (const [n, v] of [["dp-peso", "70"], ["dp-dose", "15"], ["dp-tomas", "4"], ["dp-max-toma", "1.000"]]) await c.locator(`[name="${n}"]`).fill(v);
   await c.locator('[name="dp-base"]').selectOption("toma");
   await expect(c.getByTestId("numero-mau")).toBeVisible();
