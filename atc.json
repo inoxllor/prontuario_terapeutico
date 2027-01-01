@@ -6422,14 +6422,11 @@
   ,"rifamicina": {"codigos": ["A07AA13"], "nomes": ["Rifamicina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"dapsona": {"codigos": ["J04BA02"], "nomes": ["Dapsona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"atazanavir": {"codigos": ["J05AE08"], "nomes": ["Atazanavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"fosamprenavir": {"codigos": ["J05AE07"], "nomes": ["Fosamprenavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"ritonavir": {"codigos": ["J05AE03"], "nomes": ["Ritonavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"saquinavir": {"codigos": ["J05AE01"], "nomes": ["Saquinavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"tipranavir": {"codigos": ["J05AE09"], "nomes": ["Tipranavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"efavirenz": {"codigos": ["J05AG03"], "nomes": ["Efavirenz"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"nevirapina": {"codigos": ["J05AG01"], "nomes": ["Nevirapina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"abacavir": {"codigos": ["J05AF06"], "nomes": ["Abacavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"adefovir": {"codigos": ["J05AF08"], "nomes": ["Adefovir dipivoxilo"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"emtricitabina": {"codigos": ["J05AF09"], "nomes": ["Emtricitabina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"entecavir": {"codigos": ["J05AF10"], "nomes": ["Entecavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"lamivudina": {"codigos": ["J05AF05"], "nomes": ["Lamivudina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6568,7 +6565,6 @@
   ,"insulina-glulisina": {"codigos": ["A10AB06"], "nomes": ["Insulina glulisina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"insulina-detemir": {"codigos": ["A10AE05"], "nomes": ["Insulina detemir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"glipizida": {"codigos": ["A10BB07"], "nomes": ["Glipizida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"nateglinida": {"codigos": ["A10BX03"], "nomes": ["Nateglinida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"saxagliptina": {"codigos": ["A10BH03"], "nomes": ["Saxagliptina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"vildagliptina": {"codigos": ["A10BH02"], "nomes": ["Vildagliptina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"tibolona": {"codigos": ["G03CX01"], "nomes": ["Tibolona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6663,7 +6659,6 @@
   ,"interferao-beta-1a": {"codigos": ["L03AB07"], "nomes": ["Interferon beta-1a"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"interferao-beta-1b": {"codigos": ["L03AB08"], "nomes": ["Interferon beta-1b"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"leflunomida-g16": {"codigos": ["L04AK01"], "nomes": ["Leflunomida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"peginterferao-alfa-2b": {"codigos": ["L03AB10"], "nomes": ["Peginterferon alfa-2b"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"sirolimus": {"codigos": ["L04AH01"], "nomes": ["Sirolimus"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acetilcisteina-g16": {"codigos": ["R05CB01"], "nomes": ["Acetilcisteina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"mesna": {"codigos": ["V03AF01"], "nomes": ["Mesna"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6674,7 +6669,6 @@
   ,"isoniazida-pirazinamida-rifampicina": {"codigos": ["J04AM05"], "nomes": ["Rifampicina, pirazinamida e isoniazida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"lopinavir-ritonavir": {"codigos": ["J05AR10"], "nomes": ["Lopinavir y ritonavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"abacavir-lamivudina": {"codigos": ["J05AR02"], "nomes": ["Lamivudina y abacavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"abacavir-lamivudina-zidovudina": {"codigos": ["J05AR04"], "nomes": ["Zidovudina, lamivudina y abacavir"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"emtricitabina-tenofovir": {"codigos": ["J05AR03"], "nomes": ["Tenofovir disoproxilo y emtricitabina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"lamivudina-zidovudina": {"codigos": ["J05AR01"], "nomes": ["Zidovudina y lamivudina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"levodopa-carbidopa-entacapona": {"codigos": ["N04BA03"], "nomes": ["Levodopa con inhibidor de la descarboxilasa e inhibidor de la COMT"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6753,7 +6747,6 @@
   ,"dobesilato-de-calcio": {"codigos": ["C05BX01"], "nomes": ["Dobesilato de calcio"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"proteinosuccinilato-de-ferro": {"codigos": ["B03AB09"], "nomes": ["Proteinsuccinilato ferrico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"eptifibatido": {"codigos": ["B01AC16"], "nomes": ["Eptifibatida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"reteplase": {"codigos": ["B01AD07"], "nomes": ["Reteplasa"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"bicarbonato-de-sodio-g6": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
   ,"simeticone": {"codigos": ["A03AX13"], "nomes": ["Siliconas"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"orlistato": {"codigos": ["A08AB01"], "nomes": ["Orlistat"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
