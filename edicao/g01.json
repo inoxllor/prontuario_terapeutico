@@ -2217,30 +2217,6 @@
 "fonte": "RCM português de Atazanavir Teva 300 mg cápsula (Infomed, MED ID 585028), consultado em 17-12-2026. Ficha técnica ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG (AEMPS/CIMA, Espanha, nreg 84067), de 06-05-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir do RCM português (Infomed); não revisto por humano. Campos ir corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
 },
 {
-"id": "fosamprenavir",
-"dci": "Fosamprenavir",
-"grupo": 1,
-"cod": "1.3.1.1",
-"marcas": "A confirmar no Infomed.",
-"apres": "A confirmar apresentações em Portugal (FT de referência: TELZIR 50 MG/ML SUSPENSION ORAL).",
-"ind": "Tratamento de adultos, adolescentes e crianças com 6 ou mais anos, infetados pelo vírus da imunodeficiência humana tipo 1 (VIH-1), em associação com ritonavir em dose baixa e com outros agentes antirretrovirais.",
-"ea": "Muito frequentes: Diarreia, aumento do colesterol no sangue. Frequentes: Fezes moles, náuseas, vómitos, dor abdominal, cefaleia, tonturas, parestesia oral, fadiga, aumento dos triglicéridos no sangue, aumento da alanina aminotransferase (ALT), aumento da aspartato aminotransferase (AST), aumento da lipase, erupção cutânea. Graves: Síndrome de Stevens-Johnson, angioedema.",
-"ci": "Hipersensibilidade ao fosamprenavir, amprenavir, ritonavir ou a qualquer um dos excipientes. Administração conjunta com medicamentos de margem terapêutica estreita que sejam substratos do CYP3A4 (alfuzosina, amiodarona, astemizol, bepridil, cisaprida, di-hidroergotamina, ergotamina, pimozida, quetiapina, quinidina, terfenadina, midazolam por via oral, triazolam por via oral, sildenafilo para hipertensão arterial pulmonar). Administração concomitante com lurasidona. Administração concomitante com paritaprevir. Uso concomitante com simvastatina ou lovastatina. Administração conjunta com medicamentos de margem terapêutica estreita altamente dependentes do metabolismo por CYP2D6 (flecainida, propafenona). Combinação de rifampicina com fosamprenavir com doses baixas de ritonavir. Uso de preparados de plantas que contenham Erva de São João (Hypericum perforatum).",
-"prec": "Contém um grupo sulfonamida; utilizar com precaução em pacientes com alergia conhecida a sulfonamidas. A suspensão oral contém parahidroxibenzoato de propilo e de metilo, que podem causar reações alérgicas. Não se avaliou a administração conjunta com doses de ritonavir superiores a 100 mg duas vezes ao dia. Utilizar com precaução e doses reduzidas em doença hepática; maior risco de reações adversas hepáticas graves em coinfecção por hepatite B ou C. Monitorizar o sangrado em pacientes hemofílicos. Risco de aumento de peso e de níveis de glicose e lípidos no sangue. Pode ocorrer Síndrome de Reconstituição Inmune e osteonecrosis.",
-"intx": "Etravirina: Amprenavir AUC diminui 69%, Cmin diminui 77%, Cmax diminui 62%; pode ser necessária redução da dose de fosamprenavir usando a suspensão oral. Lopinavir / ritonavir: não se recomenda o uso concomitante. Raltegravir: reduções significativas na exposição; não se recomenda o uso concomitante. Maraviroc: redução significativa da Cmin de amprenavir; não se recomienda o uso concomitante. Simeprevir / Daclatasvir: aumento provável da exposição plasmática; não se recomenda. Rifabutina: aumento do metabolito ativo e risco de uveíte; recomendar redução de 75% da dose padrão de rifabutina (150 mg em dias alternos). Ketoconazol / Itraconazol: não se recomiendan doses altas (> 200 mg/dia) de ketoconazol ou itraconazol.",
-"int": [],
-"pos": "Adultos (> 18 anos): 700 mg de fosamprenavir (14 ml de suspensão oral) 2×/dia, PO, sem alimentos, com 100 mg de ritonavir cápsula ou solução 2×/dia.\nCrianças dos 6 aos 17 anos com peso > 39 kg: 700 mg de fosamprenavir (14 ml de suspensão oral) 2×/dia, PO, com alimentos, com 100 mg de ritonavir 2×/dia.\nCrianças dos 6 aos 17 anos com peso de 33–38 kg: 18 mg/kg (0,36 ml/kg) de fosamprenavir suspensão oral (máximo 700 mg ou 14 ml) 2×/dia, PO, com alimentos, com 100 mg de ritonavir 2×/dia.\nCrianças dos 6 aos 17 anos com peso de 25–32 kg: 18 mg/kg (0,36 ml/kg) de fosamprenavir suspensão oral 2×/dia, PO, com alimentos, com 3 mg/kg de ritonavir solução 2×/dia.\nAdministração: Antes da primeira dose, agitar vigorosamente o frasco durante 20 segundos; para as doses seguintes, agitar durante 5 segundos. Em adultos, tomar sem alimentos e com o estômago vazio. Em crianças, tomar junto com alimentos.",
-"ir": "Não é necessário ajuste de dose, segundo a fonte.",
-"ih": "Adultos com insuficiência hepática leve (Child-Pugh 5–6): 700 mg de fosamprenavir 2×/dia com 100 mg de ritonavir 1×/dia. Adultos com insuficiência hepática moderada (Child-Pugh 7–9): 450 mg de fosamprenavir (9 ml de suspensão oral) 2×/dia com 100 mg de ritonavir 1×/dia. Adultos com insuficiência hepática grave (Child-Pugh 10–15): utilizar com precaução a uma dose reduzida de 300 mg de fosamprenavir 2×/dia com 100 mg de ritonavir 1×/dia.",
-"ped": "Não recomendado em crianças com menos de 25 kg. Não recomendado em crianças com menos de 6 anos.",
-"gr": "Experiência clínica limitada, em menos de 300 gravidezes. O amprenavir atravessa a barreira placentária. Observou-se toxicidade para o desenvolvimento em animais com exposições sistémicas mais baixas do que a terapêutica. Só deve ser utilizado durante a gravidez se o potencial benefício justificar o potencial risco para o feto.",
-"al": "Encontraram-se derivados do amprenavir no leite de rata, mas desconhece-se se é excretado no leite humano. Recomenda-se que as mulheres que vivem com VIH não amamentem os seus filhos, para evitar a transmissão do VIH.",
-"tags": "rascunho-cima, traducao-automatica, interacoes-por-redigir",
-"vias": "PO",
-"rcm": "https://cima.aemps.es/cima/dochtml/ft/04282002/FT_04282002.html",
-"fonte": "Ficha técnica TELZIR 50 MG/ML SUSPENSION ORAL (AEMPS/CIMA, Espanha, nreg 04282002), consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir da FT espanhola; não revisto por humano. Campos ind, ir corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
-},
-{
 "id": "ritonavir",
 "dci": "Ritonavir",
 "grupo": 1,
@@ -2314,36 +2290,6 @@
 "vias": "PO",
 "rcm": "https://cima.aemps.es/cima/dochtml/ft/96016005/FT_96016005.html",
 "fonte": "Ficha técnica NORVIR 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 96016005), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir da FT espanhola; não revisto por humano. Campos ir corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado. Interações estruturadas propostas automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir da secção 4.5; não validadas."
-},
-{
-"id": "saquinavir",
-"dci": "Saquinavir",
-"grupo": 1,
-"cod": "1.3.1.1",
-"marcas": "A confirmar no Infomed.",
-"apres": "A confirmar apresentações em Portugal (FT de referência: INVIRASE 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA).",
-"ind": "Infeção pelo VIH-1 em adultos, só em associação com ritonavir e outros antirretrovíricos.",
-"ea": "Muito frequentes: diarreia, náuseas, trombocitopenia, aumento do colesterol, triglicéridos, LDL e transaminases. Frequentes: anemia, leucopenia, hipersensibilidade, diabetes, anorexia, cefaleias, parestesias, neuropatia periférica, dispneia, vómitos, dor abdominal, aumento da bilirrubina, amilase e creatinina, alopecia, erupção cutânea, fadiga. Pouco frequentes: neutropenia, convulsões, pancreatite, hepatite, icterícia, insuficiência renal, síndrome de Stevens-Johnson. Graves: prolongamento do QT e do PR.",
-"ci": "Hipersensibilidade; doença hepática descompensada; prolongamento do QT congénito ou adquirido; alterações eletrolíticas, sobretudo hipocaliemia não corrigida; bradicardia clinicamente relevante; insuficiência cardíaca com fração de ejeção reduzida; antecedentes de arritmias sintomáticas; fármacos que prolongam o QT ou o PR; midazolam oral, triazolam; sinvastatina, lovastatina; alcaloides da cravagem do centeio; rifampicina; quetiapina; lurasidona.",
-"prec": "Usar sempre com ritonavir e nunca como único inibidor da protease; não associar a cobicistate. Prolongamento do QT e do PR dependente da dose: ECG antes e durante o tratamento; suspender se houver arritmia. Mulheres e idosos são mais suscetíveis. Hepatite B ou C crónica ou cirrose: vigiar a função hepática. Hemofilia: maior risco de hemorragia. Diabetes, dislipidemia e aumento de peso. Contém lactose.",
-"intx": "Fármacos que prolongam o QT ou o PR (amiodarona, flecainida, propafenona, quinidina, sotalol, dofetilida, ibutilida, atazanavir, lopinavir): contraindicados. Rilpivirina: contraindicada, também na mudança direta. Alfuzosina: contraindicada (hipotensão, arritmias). Rifampicina: hepatotoxicidade grave; contraindicada. Sinvastatina, lovastatina, triazolam, midazolam oral, ergotamínicos, quetiapina, lurasidona: contraindicados. Cobicistate, tipranavir, nelfinavir: não recomendados. Inibidores do CYP3A4: aumentam o saquinavir; evitar. Efavirenz: vigiar a função hepática. [Lista parcial: o texto guardado da secção 4.5 está incompleto; confirmar outras associações no RCM.]",
-"int": [
-[
-"qt",
-"prolongamento aditivo do QT, torsade de pointes: contraindicado",
-3
-]
-],
-"pos": "Infeção pelo VIH-1 (adultos já tratados com outro inibidor da protease + ritonavir ou com NNRTI, exceto rilpivirina): 1000 mg PO, 2×/dia, com ritonavir 100 mg, 2×/dia.\nInfeção pelo VIH-1 (adultos sem tratamento prévio): 500 mg PO, 2×/dia, com ritonavir 100 mg, 2×/dia, nos primeiros 7 dias; depois 1000 mg, 2×/dia, com ritonavir 100 mg, 2×/dia.\nMáx.: 1000 mg, 2×/dia; não exceder (prolongamento do QT e do PR).\nIdosos (>60 anos): experiência limitada; maior risco de prolongamento do QT.\nECG: antes de iniciar; não usar se QT >450 ms. Repetir durante o tratamento (cerca do 10.º dia nos doentes sem tratamento prévio); suspender se QT >480 ms ou aumento >20 ms.\nAdministração: engolir inteiro, ao mesmo tempo que o ritonavir, com ou após a refeição. Iniciar por médico experiente em VIH.",
-"ir": "Ligeira a moderada: sem ajuste. Grave: precaução (não estudado).",
-"ih": "Ligeira: sem ajuste. Moderada: sem ajuste, com vigilância estreita (arritmia e resposta virológica). Descompensada: contraindicado.",
-"ped": "Não recomendado: <2 anos, segurança e atividade não estabelecidas; ≥2 anos, sem dose eficaz e segura quanto ao QT e PR.",
-"gr": "Experiência limitada: usar só se o benefício justificar o possível risco para o feto.",
-"al": "Interromper a amamentação antes de iniciar; mulheres com VIH não devem amamentar, para evitar a transmissão.",
-"tags": "rascunho-cima, qt, cyp3a4-forte, interacoes-por-redigir",
-"vias": "PO",
-"rcm": "https://cima.aemps.es/cima/dochtml/ft/96026002/FT_96026002.html",
-"fonte": "Ficha técnica INVIRASE 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 96026002), consultada em 17-12-2026. Autorização revogada em Espanha. Confirmar no RCM português. Texto traduzido e resumido com IA (Claude, 29-12-2026) a partir das secções 4.1–4.8. Não validado."
 },
 {
 "id": "tipranavir",
@@ -2493,30 +2439,6 @@
 "vias": "PO",
 "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=613242&tipo_doc=rcm",
 "fonte": "RCM português de Abacavir Mylan 300 mg comprimido revestido por película (Infomed, MED ID 613242), consultado em 17-12-2026. Ficha técnica ZIAGEN 20 MG/ML SOLUCION ORAL (AEMPS/CIMA, Espanha, nreg 99112002), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir do RCM português (Infomed); não revisto por humano. Interações estruturadas propostas automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir da secção 4.5; não validadas."
-},
-{
-"id": "adefovir",
-"dci": "Adefovir",
-"grupo": 1,
-"cod": "1.3.1.3",
-"marcas": "A confirmar no Infomed.",
-"apres": "A confirmar apresentações em Portugal (FT de referência: HEPSERA 10 MG COMPRIMIDOS).",
-"ind": "Tratamento da hepatite B crónica em adultos com doença hepática compensada com evidência de replicação viral ativa, níveis de alanina aminotransferase elevados persistentemente e evidência histológica de inflamação hepática ativa e fibrose, considerando-se apenas quando um antiviral alternativo com maior barreira genética à resistência não esteja disponível ou seja apropriado. Tratamento da hepatite B crónica em adultos com doença hepática descompensada em combinação com um segundo agente sem resistência cruzada adefovir.",
-"ea": "Muito frequentes: Aumento da creatinina, astenia. Frequentes: Cefaleia, diarreia, vómitos, dor abdominal, dispepsia, náuseas, flatulência, exantema, prurito, insuficiência renal, função renal anormal, hipofosfatemia. Graves / Frequentes desconhecidos: Pancreatitis, osteomalacia (com dor de ossos e raras fraturas) e miopatia associadas a tubulopatia renal proximal, tubulopatia renal proximal incluindo síndrome de Fanconi.",
-"ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes.",
-"prec": "O tratamento não reduz o risco de contágio do vírus a outras pessoas. Risco de insuficiência renal associado ao tratamento a longo prazo, exigindo monitorização da função renal e do fosfato sérico. Risco de reagudização grave da hepatite após a interrupção do tratamento, sendo necessária monitorização apertada. Notificados casos de acidose láctica e hepatomegalia severa com esteatose, por vezes mortal. Precaução em coinfecção por VIH. O medicamento contém lactose.",
-"intx": "Tenofovir disoproxilo fumarato: não deve ser administrado conjuntamente devido ao risco de interações e efeitos renais; Medicamentos que afetam a função renal ou eliminados por secreção tubular (ex: ciclosporina, tacrolimus, aminoglicosidos IV, anfotericina B, foscarnet, pentamidina, vancomicina, cidofovir): monitorizar estreitamente a função renal pelo risco de aumento das concentrações séricas.",
-"int": [],
-"pos": "Hepatite B crónica: 10 mg 1×/dia, PO, com ou sem alimentos, não devendo ser administradas doses superiores. Nos doentes com doença hepática descompensada, deve ser usado sempre em combinação com um segundo agente sem resistência cruzada.",
-"ir": "ClCr 30–49 ml/min: administrar 10 mg cada 48 h; < 30 ml/min e diálise: não recomendado, mas se o benefício superar o risco, ClCr 10–29 ml/min: 10 mg cada 72 h; hemodiálise: 10 mg cada 7 dias após 12 h de diálise contínua ou 3 sessões de diálise de 4 h.",
-"ih": "Não é necessário ajuste de dose, segundo a fonte.",
-"ped": "Não recomendado em crianças com menos de 18 anos de idade.",
-"gr": "Não se recomenda utilizar durante a gravidez nem em mulheres em idade fértil que não utilizem métodos anticoncetivos eficazes, devendo ser administrado apenas se os benefícios potenciais justificarem o risco para o feto.",
-"al": "Recomenda-se que as mães tratadas não dêem de mamar aos filhos.",
-"tags": "rascunho-cima, traducao-automatica, interacoes-por-redigir",
-"vias": "PO",
-"rcm": "https://cima.aemps.es/cima/dochtml/ft/03251001/FT_03251001.html",
-"fonte": "Ficha técnica HEPSERA 10 MG COMPRIMIDOS (AEMPS/CIMA, Espanha, nreg 03251001), consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 20-12-2026) a partir da FT espanhola; não revisto por humano. Campos ih corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado."
 },
 {
 "id": "emtricitabina",
@@ -3185,41 +3107,6 @@
 "vias": "PO",
 "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=600882&tipo_doc=rcm",
 "fonte": "RCM português de Abacavir + Lamivudina Aurovitas 600 mg + 300 mg comprimido revestido por película (Infomed, MED ID 600882), consultado em 17-12-2026. Ficha técnica ABACAVIR/LAMIVUDINA DR. REDDYS 600 MG/300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG (AEMPS/CIMA, Espanha, nreg 81012), de 14-02-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto clínico por redigir a partir do RCM português. Não validado. Texto resumido automaticamente (gemini-flash-latest, 25-12-2026) a partir do RCM português (Infomed); não revisto por humano."
-},
-{
-"id": "abacavir-lamivudina-zidovudina",
-"dci": "Abacavir + lamivudina + zidovudina",
-"grupo": 1,
-"cod": "1.3.1.3",
-"marcas": "A confirmar no Infomed.",
-"apres": "A confirmar apresentações em Portugal (FT de referência: TRIZIVIR 300 MG/150 MG/300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA).",
-"ind": "Tratamento da infeção pelo vírus da imunodeficiência humana (VIH) em adultos.",
-"ea": "Muito frequentes: Náuseas, cefaleia. Frequentes: Anemia, neutropenia, leucopenia, anorexia, insónia, tonturas, tosse, sintomas nasais, vómitos, diarreia, dor abdominal, aumento dos níveis sanguíneos de enzimas hepáticas e bilirrubina, erupção cutânea, alopecia, mialgia, fadiga, malestar, febre. Graves: Reações de hipersensibilidade, acidose láctica, pancreatite, hepatite, aplasia eritrocitaria pura, anemia aplásica, neuropatia periférica, rabdomiólisis, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica.",
-"ci": "Hipersensibilidade aos princípios activos ou a algum dos excipientes. Pacientes com doença renal em fase terminal. Recuentos de neutrófilos anormalmente baixos (< 0,75 x 10 9 /l) ou níveis de hemoglobina anormalmente baixos (<7,5 g/dl ó 4,65 mmol/l).",
-"prec": "Risco de reações de hipersensibilidade graves e potencialmente mortais associadas ao abacavir, exigindo a pesquisa do alelo HLA-B*5701 antes do início e a interrupção imediata e permanente se houver suspeita, sem reinício posterior. Risco de acidose láctica e hepatomegalia com esteato-se hepática, habitualmente associada à zidovudina. Monitorização hematológica rigorosa devido ao risco de anemia, neutropenia e leucopenia associadas à zidovudina. Risco de lipoatrofia associada ao tratamento prolongado com zidovudina. Precaução em pacientes coinfetados com o vírus da hepatitis B ou C devido ao risco de reações hepáticas graves.",
-"intx": "Estavudina/Zidovudina: Antagonismo in vitro que pode diminuir a eficácia; Combinar com precaução ou evitar. Claritromicina/Zidovudina: Alteração da exposição; Separar a administração de abacavir + lamivudina + zidovudina e claritromicina ao menos 2 horas. Trimetoprima/sulfametoxazol/Lamivudina: Aumento da exposição da lamivudina por inibição do transportador de catiões orgânicos; Monitorizar clinicamente e evitar doses altas para PCP. Fluconazol/Zidovudina: Aumento da exposição da zidovudina por inibição da UGT; Monitorizar sinais de toxicidade por zidovudina. Rifampicina/Zidovudina: Diminuição da exposição da zidovudina por indução da UGT; Monitorizar eficácia. Fenitoína/Zidovudina: Alteração da exposição; Monitorizar as concentrações de fenitoína. Ácido valproico/Zidovudina: Aumento da exposição da zidovudina por inibição da UGT; Monitorizar sinais de toxicidade por zidovudina. Cladribina/Lamivudina: Inibição da fosforilao intracelular com risco de perda de eficácia da cladribina; Desaconselha-se o uso concomitante. Solução de sorbitol/Lamivudina: Diminuição da exposição da lamivudina; Evitar a administração conjunta crónica. Riociguat/Abacavir: Aumento da exposição do riociguat; Pode ser necessário reduzir a dose de riociguat.",
-"int": [
-[
-"cladribina",
-"Associação não recomendada",
-3
-],
-[
-"ribavirina",
-"exacerbação de anemia; evitar",
-3
-]
-],
-"pos": "Infeção por VIH (adultos ≥18 anos): 300 mg de abacavir + 150 mg de lamivudina + 300 mg de zidovudina (um comprimido), PO, 2×/dia, com ou sem alimentos. Se for preciso reduzir a dose ou suspender uma das substâncias (por exemplo, hemoglobina < 9 g/dl ou neutrófilos < 1,0 × 10⁹/l), usar abacavir, lamivudina e zidovudina em separado.",
-"ir": "ClCr ≤ 30 ml/min: usar abacavir, lamivudina e zidovudina em separado. Doença renal terminal: não administrar. [O sinal «≤» está ilegível no texto guardado da FT; a confirmar]",
-"ih": "Ligeira (Child-Pugh 5–6): monitorização rigorosa, incluindo níveis plasmáticos de abacavir, se possível. Moderada ou grave: sem dados clínicos; não recomendado, a menos que se considere necessário.",
-"ped": "Segurança e eficácia não estabelecidas em crianças e adolescentes; sem dados.",
-"gr": "Não há dados suficientes sobre o uso de abacavir + lamivudina + zidovudina durante a gravidez. A zidovudina reduz a transmissão materno-fetal do VIH. Os dados disponíveis com os componentes em separado não indicam toxicidade malformativa.",
-"al": "Recomenda-se que as mulheres infetadas pelo VIH não amamentem os seus filhos para evitar a transmissão do VIH. O abacavir, a lamivudina e a zidovudina são excretados no leite.",
-"tags": "rascunho-cima, traducao-automatica, interacoes-automaticas",
-"vias": "PO",
-"rcm": "https://cima.aemps.es/cima/dochtml/ft/00156002/FT_00156002.html",
-"fonte": "Ficha técnica TRIZIVIR 300 MG/150 MG/300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 00156002), consultada em 17-12-2026. Autorização revogada em Espanha. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-latest, 25-12-2026) a partir da FT espanhola; não revisto por humano. Campos ind, pos, ir, ih, ped corrigidos com IA (Claude, 26-12-2026) a partir da mesma fonte. Não validado. Interações estruturadas propostas automaticamente (gemini-flash-lite-latest, 31-12-2026) a partir da secção 4.5; não validadas."
 },
 {
 "id": "emtricitabina-tenofovir",

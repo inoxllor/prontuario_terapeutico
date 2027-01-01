@@ -58,7 +58,7 @@ describe("contraindicações do RCM: arteméter + lumefantrina (26-12-2026)", ()
 describe("etiqueta qt (D43)", () => {
   const comEtiqueta = [...porId.values()].filter((f) => (f.tags ?? "").split(",").some((t) => t.trim() === "qt"));
   it("dois fármacos com a etiqueta dão sempre alerta, por qualquer ordem", () => {
-    expect(comEtiqueta.length).toBeGreaterThanOrEqual(90);
+    expect(comEtiqueta.length).toBeGreaterThanOrEqual(89);
     const falhas: string[] = [];
     comEtiqueta.forEach((a, n) => comEtiqueta.slice(n + 1).forEach((b) => {
       if (!alertasInteracao([a, b]).length || !alertasInteracao([b, a]).length) falhas.push(`${a.id} + ${b.id}`);
@@ -66,7 +66,7 @@ describe("etiqueta qt (D43)", () => {
     expect(falhas).toEqual([]);
   });
   it("gravidade 3 quando a fonte de um dos dois contraindica a associação", () => {
-    for (const id of ["ziprasidona", "pimozida", "sertindol", "sulpirida", "saquinavir", "efavirenz", "mequitazina", "mizolastina"])
+    for (const id of ["ziprasidona", "pimozida", "sertindol", "sulpirida", "efavirenz", "mequitazina", "mizolastina"])
       expect(alertasInteracao([ficha(id), ficha("ofloxacina")])[0]?.gravidade, id).toBe("grave");
     expect(alertasInteracao([ficha("sertralina"), ficha("donepezilo")])[0]?.gravidade).toBe("moderada");
   });

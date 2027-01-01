@@ -22,7 +22,7 @@ const ver = (a: string, b: string) => {
 
 describe("pares contraindicados (RCM, secção 4.3)", () => {
   it.each([["vardenafil", "nitroglicerina"], ["vardenafil", "mononitrato-de-isossorbida"], ["vardenafil", "dinitrato-de-isossorbida"], ["atomoxetina", "rasagilina"],
-    ["clomipramina", "rasagilina"], ["trimipramina", "rasagilina"], ["espironolactona", "eplerenona"], ["sinvastatina", "saquinavir"], ["selegilina", "petidina"],
+    ["clomipramina", "rasagilina"], ["trimipramina", "rasagilina"], ["espironolactona", "eplerenona"], ["sinvastatina", "atazanavir"], ["selegilina", "petidina"],
     ["edoxabano", "enoxaparina"], ["edoxabano", "dabigatrano"]])("%s + %s dá alerta grave ou cita a contraindicação", (a, b) => {
     const r = ver(a, b);
     expect(r.grave || r.ci).toBe(true);
