@@ -151,7 +151,7 @@ export function App() {
           ? <Formulario key={rota.id} classificacao={carga.classificacao} ficha={porId.get(rota.id)!} existentes={new Set(porId.keys())} aoGuardar={(id) => { recarregarLocais(); location.hash = `#/ficha/${encodeURIComponent(id)}`; }} />
           : <p>Ficha não encontrada.</p>)}
         {carga && !parcial && p === "comparar" && <Comparador fichas={fichas} ids={rota.ids} classificacao={carga.classificacao} codigo={codigo} atc={carga.atc} />}
-        {p === "calculadoras" && <Calculadoras ativa={rota.id} />}
+        {p === "calculadoras" && <Calculadoras ativa={rota.id} fichas={fichas} parcial={!carga || parcial} />}
         {carga && !parcial && p === "dados" && <Dados fichas={fichas} aoImportar={recarregarLocais} />}
       </main>
       <footer className={`max-w-6xl mx-auto px-4 pb-24 md:pb-10 text-xs text-mut ${inicio ? "text-center" : ""}`}>

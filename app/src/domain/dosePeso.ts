@@ -1,6 +1,6 @@
 /**
  * Dose por peso: só a conta, com a dose e o máximo que a pessoa lê na ficha ou no RCM e escreve (D53).
- * Nada é lido automaticamente do texto da ficha, para uma leitura errada não dar uma dose errada.
+ * É a conta à mão; as doses escritas na ficha são calculadas em `doseFicha.ts` (D67).
  */
 export interface DadosDosePeso {
   peso: number;
