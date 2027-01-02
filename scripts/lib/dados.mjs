@@ -6,6 +6,7 @@
  * isso exige revisão humana contra o RCM em vigor.
  */
 import vm from "node:vm";
+import { formaTrocada } from "./forma.mjs";
 
 /** Campos de texto que todas as fichas da edição base devem ter (podem estar vazios). */
 export const CAMPOS_TEXTO = ["dci", "marcas", "apres", "ind", "ea", "ci", "prec", "pos", "ir", "ih", "ped", "gr", "tags"];
@@ -68,6 +69,7 @@ export function validarFicha(f, PT) {
   const alvos = Array.isArray(f.int) ? f.int.flatMap((x) => String(x?.[0] ?? "").split(",").map((a) => a.trim())) : [];
   if (String(f.tags ?? "").split(",").some((x) => x.trim() === "qt") && !alvos.includes("qt")) erros.push("etiqueta qt sem alerta qt em int");
   if (JSON.stringify(f).includes("(confirmar)")) avisos.push("contém \"(confirmar)\"");
+  if (formaTrocada(f)) avisos.push("a forma das marcas não é a do documento da fonte (pode ser o texto de outro medicamento)");
   if (!f.rcm) avisos.push("sem ligação ao RCM");
   if (!f.al) avisos.push("sem aleitamento (al)");
   if (!f.vias) avisos.push("sem vias (deduzidas do texto)");

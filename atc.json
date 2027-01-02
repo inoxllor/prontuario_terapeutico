@@ -6524,7 +6524,7 @@
   ,"sobrerol": {"codigos": ["R05CB07"], "nomes": ["Sobrerol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"benzocaina": {"codigos": ["N01BA05"], "nomes": ["Benzocaina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"flurbiprofeno": {"codigos": ["R02AX01"], "nomes": ["Flurbiprofeno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"lidocaina-g6": {"codigos": ["N01BB02"], "nomes": ["Lidocaina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"lidocaina-g6": {"codigos": ["N01BB02"], "nomes": ["Lidocaína"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"miconazol": {"codigos": ["A01AB09"], "nomes": ["Miconazol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"triamcinolona": {"codigos": ["H02AB08"], "nomes": ["Triamcinolona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"pilocarpina": {"codigos": ["N07AX01"], "nomes": ["Pilocarpina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6538,15 +6538,16 @@
   ,"lactitol": {"codigos": ["A06AD12"], "nomes": ["Lactitol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"trimebutina": {"codigos": ["A03AA05"], "nomes": ["Trimebutina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"lactobacillus-acidophilus": {"codigos": ["A07FA01"], "nomes": ["Acido lactico, organismo productores de"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"nitroglicerina-g6": {"codigos": ["C01DA02"], "nomes": ["Trinitrato de glicerilo"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"nitroglicerina-g6": {"codigos": ["C05AE01"], "nomes": ["Trinitrato de glicerilo"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"hidrocortisona-g6": {"codigos": ["H02AB09"], "nomes": ["Hidrocortisona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"estradiol-g7": {"codigos": ["G03CA03"], "nomes": ["Estradiol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"estradiol-g7": {"codigos": ["G03CA03"], "nomes": ["Estradiol"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"progesterona-g7": {"codigos": ["G03DA04"], "nomes": ["Progesterona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"promestrieno": {"codigos": ["G03CA09"], "nomes": ["Promestrieno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"clindamicina-g7": {"codigos": ["G01AA10"], "nomes": ["Clindamicina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"clindamicina-g7": {"codigos": ["G01AA10"], "nomes": ["Clindamicina"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"fenticonazol": {"codigos": ["G01AF12"], "nomes": ["Fenticonazol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"sertaconazol": {"codigos": ["G01AF19"], "nomes": ["Sertaconazol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"salbutamol-g7": {"codigos": ["R03CC02"], "nomes": ["Salbutamol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"salbutamol-g7": {"codigos": ["R03CC02"], "nomes": ["Salbutamol"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
+  ,"salbutamol-xarope": {"codigos": ["R03CC02"], "nomes": ["Salbutamol"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"dapoxetina": {"codigos": ["G04BX14"], "nomes": ["Dapoxetina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"doxazosina-g7": {"codigos": ["C02CA04"], "nomes": ["Doxazosina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"serenoa-repens": {"codigos": ["G04CX02"], "nomes": ["Sabalis serrulatae fructus"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6592,7 +6593,7 @@
   ,"calcitonina-de-salmao": {"codigos": ["H05BA01"], "nomes": ["Calcitonina (de salmon, sintetica)"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acido-ibandronico": {"codigos": ["M05BA06"], "nomes": ["Acido ibandronico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"alfacalcidol": {"codigos": ["A11CC03"], "nomes": ["Alfacalcidol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"calcifediol": {"codigos": ["A11CC06"], "nomes": ["Calcifediol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"calcifediol": {"codigos": ["A11CC06"], "nomes": ["Calcifediol"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"paricalcitol": {"codigos": ["H05BX02"], "nomes": ["Paricalcitol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"raloxifeno": {"codigos": ["G03XC01"], "nomes": ["Raloxifeno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"cinarizina-g10": {"codigos": ["N07CA02"], "nomes": ["Cinarizina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6602,7 +6603,6 @@
   ,"beclometasona": {"codigos": ["R03BA01"], "nomes": ["Beclometasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"budesonida": {"codigos": ["R03BA02"], "nomes": ["Budesonida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"alfacalcidol-g11": {"codigos": ["A11CC03"], "nomes": ["Alfacalcidol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"calcifediol-g11": {"codigos": ["A11CC06"], "nomes": ["Calcifediol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"calcitriol-g11": {"codigos": ["A11CC04"], "nomes": ["Calcitriol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"colecalciferol-g11": {"codigos": ["A11CC05"], "nomes": ["Colecalciferol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acetato-de-calcio": {"codigos": ["V03AE07"], "nomes": ["Calcio acetato"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6612,7 +6612,6 @@
   ,"xilometazolina": {"codigos": ["R01AA07"], "nomes": ["Xilometazolina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"beclometasona-g14": {"codigos": ["R01AD01"], "nomes": ["Beclometasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"budesonida-g14": {"codigos": ["R01AD05"], "nomes": ["Budesonida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"fluticasona-g14": {"codigos": ["R01AD12"], "nomes": ["Fluticasona, furoato de"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"mometasona-g14": {"codigos": ["R01AD09"], "nomes": ["Mometasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"levocabastina": {"codigos": ["R01AC02"], "nomes": ["Levocabastina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"azitromicina-g15": {"codigos": ["S01AA26"], "nomes": ["Azitromicina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6758,7 +6757,7 @@
   ,"deflazacorte": {"codigos": ["H02AB13"], "nomes": ["Deflazacort"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acarbose": {"codigos": ["A10BF01"], "nomes": ["Acarbosa"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acido-niflumico": {"codigos": ["M01AX02"], "nomes": ["Acido niflumico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"glucose-g11": {"codigos": ["B05BA03"], "nomes": ["Carbohidratos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"glucose-g11": {"codigos": ["B05BA03"], "nomes": ["Hidratos de carbono"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"acido-ascorbico": {"codigos": ["A11GA01"], "nomes": ["Acido ascorbico (vit C)"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"pidolato-de-magnesio": {"codigos": ["A12CC08"], "nomes": ["Pidolato de magnesio"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"cloreto-de-calcio": {"codigos": ["B05XA07"], "nomes": ["Cloruro de calcio"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6785,7 +6784,7 @@
   ,"clobetasona": {"codigos": ["D07AB01"], "nomes": ["Clobetasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"fluticasona-g13": {"codigos": ["D07AC17"], "nomes": ["Fluticasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"mometasona": {"codigos": ["D07AC13"], "nomes": ["Mometasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"diclofenac-g13": {"codigos": ["M02AA15"], "nomes": ["Diclofenaco"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"diclofenac-g13": {"codigos": ["D11AX18"], "nomes": ["Diclofenac"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"dimetindeno-g13": {"codigos": ["D04AA13"], "nomes": ["Dimetindeno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"prometazina-g13": {"codigos": ["D04AA10"], "nomes": ["Prometazina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acido-salicilico": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
@@ -6847,7 +6846,7 @@
   ,"acido-acetilsalicilico-acido": {"codigos": ["N02BA51"], "nomes": ["Acido acetilsalicilico, combinaciones excluyendo psicolepticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acido-acetilsalicilico-cafeina": {"codigos": ["N02BA51"], "nomes": ["Acido acetilsalicilico, combinaciones excluyendo psicolepticos"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acido-acetilsalicilico-codeina-cafeina": {"codigos": ["N02AJ07"], "nomes": ["Codeina y acido acetilsalicilico"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"diclofenac-g6": {"codigos": ["M01AB05"], "nomes": ["Diclofenaco"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"diclofenac-g6": {"codigos": ["A01AD11"], "nomes": ["Vários (tratamento oral local)"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"alginato-de-sodio-bicarbonato-de-sodio-carbonato-de-calcio": {"codigos": [], "nomes": [], "ema": [], "concordaEma": null, "nota": "A ficha da CIMA não indica código ATC de 5.º nível; procurar no índice da OMS."}
   ,"acetato-de-calcio-carbonato": {"codigos": ["A02AD01"], "nomes": ["Combinaciones de sales simples"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"acetato-de-calcio-carbonato-g11": {"codigos": ["A02AD01"], "nomes": ["Combinaciones de sales simples"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}

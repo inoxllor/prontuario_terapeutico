@@ -2078,16 +2078,10 @@
    "hash": "42c46b54f5ad8163"
   },
   "calcifediol": {
-   "versao": 9,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "ed3da8a4052a696a"
-  },
-  "calcifediol-g11": {
-   "versao": 8,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "41fd18da2ebf36ca"
+   "versao": 10,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "441896488c01339b"
   },
   "calcipotriol": {
    "versao": 3,
@@ -2870,10 +2864,10 @@
    "hash": "4ed156968208be87"
   },
   "clindamicina-g7": {
-   "versao": 10,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "f87479eb008421dc"
+   "versao": 11,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "a31714c93a17f18b"
   },
   "clindamicina-peroxido-de-benzoilo": {
    "versao": 8,
@@ -3710,10 +3704,10 @@
    "hash": "4554cbc3f74c4bc7"
   },
   "diclofenac-g13": {
-   "versao": 9,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "d7aa6305d5e237eb"
+   "versao": 10,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "8ea0999a83bc6516"
   },
   "diclofenac-g15": {
    "versao": 10,
@@ -3722,10 +3716,10 @@
    "hash": "35bbcf40402a0a4e"
   },
   "diclofenac-g6": {
-   "versao": 11,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "f789e20554d4aa37"
+   "versao": 12,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "065d2432b0b76a06"
   },
   "diclofenac-misoprostol": {
    "versao": 11,
@@ -4622,10 +4616,10 @@
    "hash": "b38d180e8ed18356"
   },
   "estradiol-g7": {
-   "versao": 9,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "919a08583871a19f"
+   "versao": 10,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "9b8eef337bc035b3"
   },
   "estradiol-levonorgestrel": {
    "versao": 10,
@@ -5227,17 +5221,11 @@
    "autor": "bot reconciliacao-integral",
    "hash": "00498ac83a4503fb"
   },
-  "fluticasona-g14": {
-   "versao": 10,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "f4692d13867bfeb5"
-  },
   "fluticasona-nasal": {
-   "versao": 2,
-   "em": "2026-12-29",
+   "versao": 3,
+   "em": "2027-01-02",
    "autor": "Claude",
-   "hash": "5018977cf2834cd4"
+   "hash": "b39e7261ad52606f"
   },
   "fluticasona-salmeterol": {
    "versao": 1,
@@ -5684,10 +5672,10 @@
    "hash": "1cff089d1a6e9f02"
   },
   "glucose-g11": {
-   "versao": 8,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "220d7e0563544c54"
+   "versao": 9,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "605b8933ac200f3a"
   },
   "golimumab": {
    "versao": 9,
@@ -6854,10 +6842,10 @@
    "hash": "8f9501dccec5bfd9"
   },
   "lidocaina-g6": {
-   "versao": 10,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "2eabe17958da0ac9"
+   "versao": 11,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "28e122e759a81799"
   },
   "lidocaina-prilocaina": {
    "versao": 10,
@@ -8072,10 +8060,10 @@
    "hash": "e6c53429a15787c9"
   },
   "nitroglicerina-g6": {
-   "versao": 11,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "02d6051e952659e3"
+   "versao": 12,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "482dfefd24496968"
   },
   "nivolumab": {
    "versao": 3,
@@ -9830,10 +9818,16 @@
    "hash": "a9f65ae87f00d715"
   },
   "salbutamol-g7": {
-   "versao": 9,
-   "em": "2026-12-31",
-   "autor": "bot reconciliacao-integral",
-   "hash": "9de1448ce7d551a6"
+   "versao": 10,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "f8ec687ea119ed59"
+  },
+  "salbutamol-xarope": {
+   "versao": 1,
+   "em": "2027-01-02",
+   "autor": "Claude",
+   "hash": "0568a1b5b0f16e8c"
   },
   "salicilato-de-colina": {
    "versao": 4,

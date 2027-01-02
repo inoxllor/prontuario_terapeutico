@@ -620,27 +620,27 @@
  },
 {
   "id": "estradiol-g7",
-  "dci": "Estradiol",
+  "dci": "Estradiol (vaginal)",
   "grupo": 7,
   "cod": "7.1.1",
   "marcas": "Formyra, Vagifem [Infomed, 31-12-2026; não validado]",
   "apres": "Comprimido vaginal 0.010 mg [Infomed, 31-12-2026; não validado]",
-  "ind": "Tratamento da vaginite atrófica (devido a uma deficiência de estrogénios) nas mulheres pós-menopáusicas.",
-  "ea": "Infeções e infestações: Frequentes - Infeção das vias urinárias, infeção vaginal. Transtornos do sistema imunológico: Frequentes - Hipersensibilidade. Transtornos gastrointestinais: Frequentes - Dor abdominal, dor abdominal baixa, mal-estar abdominal, mal-estar anorretal. Transtornos da pele e do tecido subcutâneo: Frequentes - Prurido generalizado, hiperidrose. Transtornos renais e urinários: Frequentes - Mal-estar vesical. Transtornos do aparelho reprodutor e da mama: Frequentes - Mal-estar vulvovaginal, prurido genital; Raras - Erosão vaginal, ulceração vaginal, adesão vaginal.",
-  "ci": "Cancro da mama conhecido, passado ou susceptível de o padecer; tumores malignos estrogénico-dependentes, conhecidos ou susceptíveis de os padecer (por cancro do endométrio); hemorragia genital não diagnosticada; hiperplasia endometrial não tratada; presença ou antecedentes de tromboembolismo venoso (trombose venosa profunda, embolia pulmonar); distúrbios trombofílicos conhecidos (p. ex., deficiência de proteína C, proteína S ou antitrombina); doença tromboembólica arterial activa ou recente (p. ex., angina de peito, enfarte do miocárdio); distúrbio hepático agudo ou antecedentes de distúrbios hepáticos, enquanto as provas de função hepática não tenham voltado ao normal; hipersensibilidade aos princípios activos ou a algum dos excipientes; porfiria.",
-  "prec": "Avaliação meticulosa dos riscos e vantagens pelo menos anualmente, usando a terapêutica hormonal de substituição apenas enquanto as vantagens sejam maiores que o risco. O tratamento deve suspender-se imediatamente em caso de se descobrir uma contraindicação, icterícia ou deterioração da função hepática, aumento significativo da pressão arterial, aparecimento de cefaleia do tipo enxaquecoso ou gravidez. Exclusão de hiperestimulação ou neoplasia maligna do endométrio antes de iniciar o tratamento em mulheres com útero intacto com sangramento anormal ou que receberam estrogénios sem oposição anterior. Monitorização apertada em afeções como leiomiomas, endometriose, fatores de risco tromboembólicos, hipertensão, distúrbios hepáticos, diabetes mellitus, colelitíase, enxaqueca, lúpus eritematoso sistémico, epilepsia, asma ou otosclerose. Precaução em mulheres com vagina curta e estreita ou com prolapso útero-vaginal grave que impeça a retenção do anel. Retirar o tratamento se houver ulceração ou inflamação grave, e extrair o anel antes da defecação em caso de obstipação para evitar a sua queda.",
-  "intx": "Substâncias indutoras das enzimas do citocromo P450 (anticonvulsivantes como fenobarbital, fenitoína, carbamazepina; anti-infeciosos como rifampicina, rifabutina, nevirapina, efavirenz; ritonavir e nelfinavir; erva de São João / Hypericum perforatum): aumento do metabolismo dos estrogénios; atitude: ter consciência da possível diminuição do efeito e alterações no perfil hemorrágico uterino.",
+  "ind": "Atrofia vaginal por insuficiência de estrogénio em mulheres pós-menopáusicas. Experiência limitada acima dos 65 anos.",
+  "ea": "Frequentes: cefaleia, dor abdominal, hemorragia vaginal, corrimento ou desconforto vaginal.\nPouco frequentes: infeção vulvovaginal micótica, náuseas, eritema, aumento de peso, afrontamentos, hipertensão.\nApós comercialização: cancro da mama, cancro e hiperplasia do endométrio, hipersensibilidade (reação anafilática), retenção de líquidos, insónia, agravamento da enxaqueca, trombose venosa profunda, diarreia, prurido, urticária, dor vulvovaginal, reações no local de aplicação.",
+  "ci": "Cancro da mama, atual, anterior ou suspeito. Tumor maligno dependente de estrogénio, atual, anterior ou suspeito (como o do endométrio). Hemorragia genital não diagnosticada. Hiperplasia do endométrio não tratada. Tromboembolismo venoso atual ou prévio. Trombofilia conhecida (deficiência de proteína C, proteína S ou antitrombina). Doença tromboembólica arterial ativa ou recente (angina, enfarte). Doença hepática aguda, ou antecedente até normalizar a função hepática. Hipersensibilidade. Porfiria.",
+  "prec": "Exposição sistémica muito baixa; os riscos da terapêutica hormonal sistémica aplicam-se em menor grau. Avaliar antes de iniciar e pelo menos uma vez por ano. Investigar hemorragia ou spotting durante o tratamento. Precaução na endometriose residual após histerectomia. Suspender se houver icterícia ou deterioração hepática, subida significativa da pressão arterial, nova enxaqueca ou gravidez. Vigiar: miomas, endometriose, risco tromboembólico, hipertensão, doença hepática, diabetes, colelitíase, enxaqueca, lúpus, epilepsia, asma, otosclerose. Hipertrigliceridemia: risco de pancreatite. Interromper antes de cirurgia com imobilização prolongada. O aplicador pode causar traumatismo local.",
+  "intx": "Absorção sistémica fraca: interações clinicamente relevantes pouco prováveis. Considerar a interação com outros tratamentos vaginais locais.",
   "int": [],
-  "pos": "Vaginite atrófica (adultos, incluindo ≥ 65 anos): 7,5 µg de estradiol por dia (1 anel), via vaginal, uso contínuo durante 90 dias, substituindo depois por um novo. Duração máxima do tratamento contínuo: dois anos.\nInício, em amenorreia ou com intervalos prolongados entre menstruações: em qualquer momento.\nMudança a partir de esquema cíclico ou sequencial contínuo: terminar o ciclo e mudar após a hemorragia de privação.\nMudança a partir de esquema combinado contínuo: em qualquer momento.\nProgestagénio: não se recomenda associar.\nDose e duração: dose eficaz mais baixa durante o menor tempo possível.\nAdministração: comprimir o anel em forma oval e empurrar até ao terço superior da vagina, para cima e para trás. Para retirar, colocar um dedo no anel e puxar com cuidado para baixo e para a frente.",
-  "ir": "Sem recomendações específicas na FT.",
-  "ih": "Contraindicado em caso de distúrbio hepático agudo ou antecedentes de distúrbios hepáticos, enquanto as provas de função hepática não tenham voltado ao normal.",
-  "ped": "Não se recomenda o uso de estradiol na população pediátrica.",
-  "gr": "Não se recomenda utilizar estradiol durante a gravidez nem em mulheres em idade fértil. Se se produzir uma gravidez, deve retirar-se de imediato o sistema de libertação vaginal.",
-  "al": "Não se deve usar estradiol durante a amamentação.",
+  "pos": "Atrofia vaginal, dose inicial: 10 µg (1 comprimido vaginal), via vaginal, 1×/dia, durante 2 semanas.\nAtrofia vaginal, manutenção: 10 µg (1 comprimido vaginal), via vaginal, 2×/semana.\nDuração: a dose mais baixa eficaz durante o menor tempo possível; rever pelo menos uma vez por ano.\nProgestagénio: não se recomenda associar, com ou sem útero.\nDose esquecida: administrar logo que se lembre, sem duplicar.\nAdministração: com o aplicador, até sentir resistência (8–10 cm). Tratar antes as infeções vaginais.",
+  "ir": "Sem ajuste indicado no RCM. Disfunção renal: vigiar a retenção de fluidos.",
+  "ih": "Doença hepática aguda, ou antecedente enquanto as provas de função hepática não normalizarem: contraindicado.",
+  "ped": "Sem indicação em crianças (uso só após a menopausa).",
+  "gr": "Não indicado. Se houver gravidez, interromper de imediato.",
+  "al": "Não indicado.",
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "vaginal",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/77867/FT_77867.html",
-  "fonte": "Ficha técnica ESTRING 7,5 MICROGRAMOS CADA 24 HORAS SISTEMA DE LIBERACION VAGINAL (AEMPS/CIMA, Espanha, nreg 77867), de 09-07-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=50145&tipo_doc=rcm",
+  "fonte": "RCM portugueses de Vagifem 0.010 mg comprimido vaginal (Infomed, MED ID 50145); Formyra 0.010 mg comprimido vaginal (Infomed, MED ID 645144), consultados em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "progesterona-g7",
@@ -692,27 +692,33 @@
 },
 {
   "id": "clindamicina-g7",
-  "dci": "Clindamicina",
+  "dci": "Clindamicina (vaginal)",
   "grupo": 7,
   "cod": "7.1.2",
   "marcas": "Dalacin V [Infomed, 31-12-2026; não validado]",
   "apres": "Creme vaginal 20 mg/g [Infomed, 31-12-2026; não validado]",
-  "ind": "Tratamento da vaginose bacteriana.",
-  "ea": "Frequentes: Infeção fúngica, candidiasis vaginal, cefaleia, dor abdominal, diarreia, náuseas, prurito (em local diferente do da aplicação), exantema, dor em fossa lombar, pielonefritis, disúria, candidiasis vulvovaginal, dor vulvovaginal, transtorno vulvovaginal, infeção vaginal, secreção vaginal, transtorno menstrual, dor no local de aplicação, prurito (no local de aplicação tópica), edema localizado, dor, febre. Poco frequentes: Vómitos.",
-  "ci": "Hipersensibilidade ao princípio ativo, à lincomicina ou a qualquer um dos excipientes. Pacientes com historial de colite associada a antibióticos.",
-  "prec": "Investigar a existência de outras infeções (Trichomonas vaginalis, Candida albicans, Chlamydia trachomatis e infeções gonocócicas) antes ou após a terapia. Risco de sobrecrecimento de organismos não sensíveis, particularmente fungos. Considerar o diagnóstico de colite pseudomembranosa em pacientes que apresentem diarreia após a administração, interrompendo o tratamento com clindamicina caso ocorra e instaurando tratamento adequado (fármacos inibidores do peristaltismo contraindicados). Prescrever com precaução em pacientes com doença inflamatória intestinal (doença de Crohn ou colite ulcerosa). Não se recomenda manter relações sexuais durante o tratamento; preservativos e diafragmas de látex podem enfraquecer e o seu uso não é recomendado dentro das 72 horas após o tratamento. Não se recomenda a utilização de outros produtos vaginales (como tampões e irrigações) durante o tratamento. Não se realizaram estudos de segurança e eficácia em grávidas, mulheres em período de amamentação, pacientes com insuficiência hepática, imunodeprimidas ou com colite.",
-  "intx": "Agentes bloqueantes neuromusculares: a clindamicina fosfato possui propriedades bloqueantes neuromusculares que podem potenciar a ação de outros agentes bloqueantes neuromusculares; utilizar com precaução em pacientes em tratamento com tais agentes.",
-  "int": [],
-  "pos": "Vaginose bacteriana: 100 mg (um óvulo), via vaginal, à hora de deitar, durante 3 dias consecutivos.",
-  "ir": "Não se dispõe de experiência sobre o uso de clindamicina óvulos em pacientes com insuficiência renal.",
-  "ih": "Sem recomendações específicas na FT.",
-  "ped": "Não se estabeleceu a segurança e eficácia de clindamicina óvulos em meninas menores de 16 anos.",
-  "gr": "Não se recomenda o uso durante o primeiro trimestre da gravidez, devido a não se disporem de estudos adequados e bem controlados. Pode ser utilizado durante o segundo e terceiro trimestre apenas se estritamente necessário; recomenda-se administrar com precaução de forma manual, sem utilizar o aplicador.",
-  "al": "O uso de clindamicina óvulos em mãe a amamentar deve ser considerado se o benefício esperado para a mãe superar os riscos para a criança.",
+  "ind": "Vaginose bacteriana. Eficaz em mulheres não grávidas e em grávidas no 2.º e no 3.º trimestre. Seguir as orientações nacionais e locais sobre antibióticos.",
+  "ea": "Registadas em menos de 10% das doentes: candidíase vulvovaginal, vulvovaginite, dor vulvovaginal, alterações menstruais, metrorragia, corrimento, infeção do trato urinário, cefaleias, tonturas, dor abdominal, obstipação, diarreia, náuseas, vómitos, prurido, erupção cutânea, dor nas costas, alteração do trabalho de parto.\nFrequência desconhecida: colite pseudomembranosa, hipertiroidismo, erupção maculopapular, endometriose.\nTambém descritas: hipersensibilidade.",
+  "ci": "Hipersensibilidade à clindamicina, à lincomicina ou aos excipientes. Antecedentes de colite associada a antibióticos.",
+  "prec": "Pode ser preciso excluir outras infeções (Trichomonas, Candida, Chlamydia, gonococo). Colite pseudomembranosa: pensar nela se houver diarreia, suspender e tratar; não dar inibidores do peristaltismo. Precaução na doença inflamatória intestinal. Crescimento de microrganismos não sensíveis, sobretudo leveduras. Evitar relações sexuais durante o tratamento. O creme enfraquece preservativos e diafragmas de látex ou borracha: não os usar até 72 h depois. Não usar tampões, duches nem outros produtos vaginais. Absorção de cerca de 4%.",
+  "intx": "Bloqueadores neuromusculares: a clindamicina sistémica pode aumentar o efeito; precaução.\nOutros medicamentos vaginais: sem informação sobre o uso em conjunto.",
+  "int": [
+    [
+      "bloqueador-neuromuscular",
+      "possível ↑ do bloqueio neuromuscular",
+      2
+    ]
+  ],
+  "pos": "Vaginose bacteriana: 100 mg de clindamicina (5 g de creme a 2%, um aplicador cheio), via vaginal, 1×/dia ao deitar, 7 dias consecutivos.",
+  "ir": "Sem recomendações específicas no RCM.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "Segurança e eficácia não determinadas em crianças.",
+  "gr": "1.º trimestre: não recomendada (faltam estudos adequados). 2.º e 3.º trimestres: pode ser usada se manifestamente necessário.",
+  "al": "Não obriga a suspender a amamentação, mas pode preferir-se uma alternativa. Possíveis efeitos no lactente: diarreia, sangue nas fezes, erupção cutânea.",
   "tags": "rascunho-cima, traducao-automatica",
   "vias": "vaginal",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/62911/FT_62911.html",
-  "fonte": "Ficha técnica DALACIN 100 mg OVULOS (AEMPS/CIMA, Espanha, nreg 62911), de 06-10-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=2336&tipo_doc=rcm",
+  "fonte": "RCM português de Dalacin V 20 mg/g creme vaginal (Infomed, MED ID 2336), consultado em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "fenticonazol",
@@ -764,27 +770,63 @@
 },
 {
   "id": "salbutamol-g7",
-  "dci": "Salbutamol",
+  "dci": "Salbutamol (injetável)",
   "grupo": 7,
   "cod": "7.2.3",
   "marcas": "Ventilan [Infomed, 31-12-2026; não validado]",
   "apres": "Solução injetável 0.5 mg/1 ml; Solução para perfusão 5 mg/5 ml [Infomed, 31-12-2026; não validado]",
-  "ind": "Prevenção e tratamento sintomático do brônquio-espasmo na asma brônquica e noutros processos associados a obstrução reversível das vias respiratórias. Em adultos, adolescentes e crianças dos 2 aos 12 anos.",
-  "ea": "Muito frequentes: tremor. Frequentes: cefaleias, taquicardia, palpitações, cãibras musculares. Graves / Raras e muito raras: hipopotassemia, arritmias cardíacas (incluindo fibrilhação auricular, taquicardia supraventricular e extrassístoles), vasodilatação periférica, reações de hipersensibilidade (incluindo angioedema, urticária, brônquio-espasmo, hipotensão e colapso), hiperatividade, sensação de tensão muscular. Desconhecida: isquemia miocárdica.",
-  "ci": "As formulações não intravenosas de salbutamol estão contraindicadas para deter o parto prematuro não complicado ou a ameaça de aborto. Hipersensibilidade ao salbutamol ou a algum dos excipientes.",
-  "prec": "O aumento da utilização de agonistas beta-2 de curta duração indica agravamento do controlo da asma, devendo ser reavaliada a terapêutica e considerada a associação de corticosteroides. Os broncodilatadores não devem ser o tratamento único ou principal em doentes com asma grave ou instável (por precaução, dúvida na fonte: inestable). Administrar com precaução em doentes com tirotoxicose. Risco de hipopotassemia potencialmente grave, especialmente em asma aguda grave. Risco de alterações metabólicas como aumento da glicemia e cetoacidose (por precaução, dúvida na fonte: cetoacidosis) em diabéticos, assim como casos muito raros de acidose láctica. Podem ocorrer efeitos cardiovasculares e isquemia miocárdica; advertir doentes com doença cardíaca subjacente grave para consultarem o médico se surgirem sintomas como dor torácica. Contém benzoato de sódio, que pode aumentar o risco de icterícia em recém-nascidos até 4 semanas, e álcool benzílico, que pode causar reações alérgicas, acidose metabólica e problemas respiratórios em crianças, não devendo ser utilizado por mais de uma semana em crianças com menos de 3 anos. Pode positivar os controlos de dopagem.",
-  "intx": "Betabloqueantes não seletivos (como o propranolol): normalmente não devem ser prescritos conjuntamente; evitar ou avaliar a associação. Inibidores da monoaminoxidase (IMAO) (por precaução, dúvida na fonte: Inhibidores de la monoaminooxidasa (IMAOs)): salbutamol pode ser administrado em doentes em tratamento com IMAO; sem restrição especial.",
-  "int": [],
-  "pos": "Adultos: de 2–4 mg de salbutamol (de 5 ml a 10 ml de xarope), PO, 3 ou 4×/dia.",
-  "ir": "Sem recomendações específicas na FT.",
-  "ih": "Sem recomendações específicas na FT.",
-  "ped": "Dos 2 aos 6 anos: de 1–2 mg de salbutamol (de 2,5 ml a 5 ml de xarope) 3 ou 4×/dia. Dos 6 aos 12 anos: 2 mg de salbutamol (5 ml de xarope) 3 ou 4×/dia. Maiores de 12 anos: de 2–4 mg de salbutamol (de 5 ml a 10 ml de xarope) 3 ou 4×/dia.",
-  "gr": "A administração durante a gravidez só deve ser considerada se o benefício esperado para a mãe for superior a qualquer possível risco para o feto.",
-  "al": "Não é recomendada a sua utilização em mães a amamentar, a não ser que os benefícios esperados para a mãe sejam maiores que qualquer possível risco, desconhecendo-se se é excretado no leite e se produz efeito perjudicial sobre o recém-nascido.",
-  "tags": "rascunho-cima, traducao-automatica",
-  "vias": "PO, IV, IM, SC, inalatória",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53932/FT_53932.html",
-  "fonte": "Ficha técnica VENTOLIN 2 mg/5 ml JARABE (AEMPS/CIMA, Espanha, nreg 53932), de 12-11-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
+  "ind": "Adultos e adolescentes. Broncospasmo grave associado a asma ou bronquite e estado de mal asmático. Trabalho de parto prematuro não complicado, entre as 22 e as 37 semanas, para o parar a curto prazo, em doentes sem contraindicação médica ou obstétrica para tocólise.",
+  "ea": "Muito frequentes: tremor, taquicardia.\nFrequentes: cefaleias, palpitações, diminuição da pressão diastólica, hipotensão, hipocaliemia, cãibras musculares.\nPouco frequentes: edema pulmonar.\nRaros: hiperglicemia, arritmias (como fibrilhação auricular), isquemia do miocárdio, vasodilatação periférica.\nMuito raros: hipersensibilidade (angioedema, urticária, broncospasmo, hipotensão, colapso), acidose láctica, hiperatividade, náuseas, vómitos, dor ou ardor após injeção IM não diluída.",
+  "ci": "Hipersensibilidade ao salbutamol ou aos excipientes. Na tocólise: idade gestacional <22 semanas; doença cardíaca isquémica ou fatores de risco significativos; ameaça de aborto no 1.º e no 2.º trimestre; qualquer situação em que prolongar a gravidez seja perigoso (toxemia grave, infeção intrauterina, hemorragia por placenta prévia, eclâmpsia ou pré-eclâmpsia grave, descolamento da placenta, compressão do cordão); morte fetal intrauterina ou malformação letal conhecida. Doença em que um beta-mimético possa ser prejudicial: hipertensão pulmonar, cardiomiopatia hipertrófica obstrutiva ou outra obstrução à saída do ventrículo esquerdo, como a estenose aórtica. As formas não injetáveis não servem para parar o parto prematuro nem na ameaça de aborto.",
+  "prec": "Não substitui os corticosteroides na asma grave. Hipocaliemia potencialmente grave, agravada por xantinas, corticosteroides, diuréticos e hipoxia: vigiar o potássio. Hiperglicemia e cetoacidose no diabético: vigiar a glicemia durante a perfusão. Acidose láctica com doses altas IV ou nebulizadas: a dispneia pode parecer falência do tratamento. Tirotoxicose e doença coronária grave: precaução. Tocólise: não recomendada com rutura de membranas ou dilatação do colo superior a 4 cm; vigiar pressão arterial, frequência cardíaca, ECG, equilíbrio de fluidos, glicose, lactato e potássio; risco de edema pulmonar (maior na gravidez múltipla, sobrecarga de fluidos, infeção materna e pré-eclâmpsia) e de isquemia do miocárdio; decúbito lateral durante a perfusão.",
+  "intx": "Betabloqueantes não seletivos (propranolol): em geral, não associar.\nIMAO e antidepressivos tricíclicos: risco cardiovascular; precaução.\nAnestésicos halogenados: inércia uterina com hemorragia e arritmias ventriculares graves; suspender pelo menos 6 h antes da anestesia, sempre que possível.\nCorticosteroides: hiperglicemia, hipocaliemia e, na tocólise, casos de edema pulmonar; monitorização contínua.\nAntidiabéticos: pode ser preciso ajustar a dose.\nDiuréticos, digoxina, metilxantinas e corticosteroides: maior risco de hipocaliemia e arritmias.",
+  "int": [
+    [
+      "betabloqueante",
+      "antagonismo com os não seletivos (em geral, não associar)",
+      2
+    ],
+    [
+      "imao, antidepressivo-triciclico",
+      "efeitos cardiovasculares",
+      2
+    ],
+    [
+      "corticoide",
+      "hiperglicemia, hipocaliemia; edema pulmonar na tocólise",
+      2
+    ],
+    [
+      "diuretico",
+      "hipocaliemia, risco de arritmias",
+      2
+    ],
+    [
+      "digoxina",
+      "hipocaliemia, risco de arritmias",
+      2
+    ],
+    [
+      "teofilina, aminofilina",
+      "hipocaliemia, risco de arritmias",
+      2
+    ],
+    [
+      "insulina, antidiabetico-hipo",
+      "hiperglicemia: pode ser preciso ajustar",
+      2
+    ]
+  ],
+  "pos": "Broncospasmo grave e estado de mal asmático, SC ou IM: 500 µg (8 µg/kg), cada 4 h, conforme necessário.\nBroncospasmo grave e estado de mal asmático, IV lenta: 250 µg (4 µg/kg); repetir se necessário.\nEstado de mal asmático, perfusão IV: início 5 µg/min, ajustar à resposta; em geral 3–20 µg/min (doses mais altas usadas na insuficiência respiratória).\nParto prematuro (22–37 semanas), perfusão IV: início 10 µg/min; aumentar a cada 10 minutos até haver resposta e depois lentamente até as contrações cessarem; em geral 10–45 µg/min. Duração máxima: 48 h.\nParto prematuro, após cessarem as contrações: manter o ritmo 1 h e reduzir 50% cada 6 h.\nParto prematuro, alternativa ou sobredosagem inadvertida de oxitócicos: 100–250 µg IV em dose única, que pode ser repetida conforme a resposta.\nVigilância na tocólise: só por médico com experiência em tocolíticos e com monitorização materna e fetal contínua, incluindo ECG; frequência cardíaca materna até 120/min; parar se houver sinais de edema pulmonar ou de isquemia do miocárdio; manter o volume de fluidos no mínimo, de preferência com bomba de seringa.\nAdministração: não injetar a solução para perfusão sem diluir. Uma ampola de 5 ml em 500 ml de soro fisiológico e dextrose dá 10 µg/ml (em diabéticos, só soro fisiológico). Não misturar com outros medicamentos na mesma seringa ou perfusão.",
+  "ir": "Sem recomendações específicas no RCM.",
+  "ih": "Sem recomendações específicas no RCM.",
+  "ped": "≥12 anos: dose do adulto.\n<12 anos: segurança e eficácia não estabelecidas; sem recomendação de posologia.",
+  "gr": "Só se o benefício para a mãe for superior ao risco para o feto. Casos raros de anomalias congénitas, sem relação causal estabelecida.",
+  "al": "Não recomendado, a menos que o benefício supere o risco (provavelmente passa para o leite).",
+  "tags": "rascunho-infomed, beta2",
+  "vias": "IV, IM, SC",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9083&tipo_doc=rcm",
+  "fonte": "RCM portugueses de Ventilan 0.5 mg/1 ml solução injetável (Infomed, MED ID 9083); Ventilan 5 mg/5 ml solução para perfusão (Infomed, MED ID 9082), consultados em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "dapoxetina",
