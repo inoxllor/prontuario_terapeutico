@@ -2021,5 +2021,55 @@
   "tags": "rascunho-infomed",
   "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=56910&tipo_doc=rcm",
   "fonte": "RCM português de Milid 300 mg comprimido dispersível (Infomed, MED ID 56910), consultado em 29-12-2026. Texto resumido com IA (Claude, 31-12-2026) a partir das secções 4.1–4.8. Não validado."
+},
+{
+  "id": "salbutamol-xarope",
+  "dci": "Salbutamol (xarope)",
+  "grupo": 5,
+  "cod": "5.1.1",
+  "marcas": "Ventilan [Infomed, 31-12-2026; não validado]",
+  "apres": "Xarope 0.4 mg/ml [Infomed, 31-12-2026; não validado]",
+  "ind": "Broncospasmo na asma e noutras situações de obstrução reversível das vias aéreas, em adultos, adolescentes e crianças a partir dos 2 anos que prefiram a forma líquida. Considerar uma terapêutica anti-inflamatória adequada.",
+  "ea": "Muito frequentes: tremor.\nFrequentes: tonturas, cefaleias, taquicardia, palpitações, cãibras musculares.\nRaros: hipocaliemia, arritmias (fibrilhação auricular, taquicardia supraventricular, extrassístoles), vasodilatação periférica.\nMuito raros: hipersensibilidade (angioedema, urticária, broncospasmo, hipotensão, colapso), hiperatividade em crianças, sensação de tensão muscular.\nFrequência desconhecida: isquemia do miocárdio.",
+  "ci": "Hipersensibilidade ao salbutamol ou aos excipientes. As formas não injetáveis não devem ser usadas para parar o parto prematuro nem na ameaça de aborto.",
+  "prec": "Não deve ser o único nem o principal tratamento na asma moderada a grave ou instável. Uso cada vez mais frequente indica mau controlo: rever o plano. Precaução em tirotoxicose, insuficiência do miocárdio, isquemia, taquiarritmias, cardiomiopatia hipertrófica obstrutiva, hipertensão, aneurisma, diabetes, feocromocitoma e com digitálicos. Hipocaliemia potencialmente grave: vigiar o potássio na asma aguda grave. Hiperglicemia e cetoacidose no diabético. Contém álcool benzílico: abaixo dos 3 anos, não mais de uma semana sem indicação médica.",
+  "intx": "Betabloqueantes não seletivos (propranolol): em geral, não associar.\nDigitálicos: precaução.\nIMAO e antidepressivos tricíclicos: risco cardiovascular; precaução.\nXantinas, corticosteroides e diuréticos: agravam a hipocaliemia.\nAnestésicos halogenados: suspender pelo menos 6 h antes da anestesia, sempre que possível.",
+  "int": [
+    [
+      "betabloqueante",
+      "antagonismo com os não seletivos (em geral, não associar)",
+      2
+    ],
+    [
+      "imao, antidepressivo-triciclico",
+      "efeitos cardiovasculares",
+      2
+    ],
+    [
+      "digoxina",
+      "precaução (hipocaliemia, arritmias)",
+      2
+    ],
+    [
+      "diuretico, corticoide",
+      "hipocaliemia",
+      2
+    ],
+    [
+      "teofilina, aminofilina",
+      "hipocaliemia",
+      2
+    ]
+  ],
+  "pos": "Broncospasmo: 4 mg (10 ml), PO, 3–4×/dia. Se não chegar, aumentar aos poucos até 8 mg por toma. Alguns doentes ficam bem com 2 mg (5 ml), 3–4×/dia.\nIdosos ou doentes sensíveis aos beta-adrenérgicos: iniciar com 2 mg (5 ml), 3–4×/dia.\nDuração do efeito: 4–6 h. Aumentar a dose ou a frequência só por indicação médica.",
+  "ir": "Sem ajuste indicado no RCM. Volumes grandes: precaução (álcool benzílico, risco de acumulação).",
+  "ih": "Sem ajuste indicado no RCM. Volumes grandes: precaução (álcool benzílico, risco de acumulação).",
+  "ped": "2–6 anos: 1–2 mg (2,5–5 ml), PO, 3–4×/dia.\n6–12 anos: 2 mg (5 ml), PO, 3–4×/dia.\n>12 anos: 2–4 mg (5–10 ml), PO, 3–4×/dia.\n<2 anos: sem indicação.",
+  "gr": "Só se o benefício para a mãe for superior ao risco para o feto. Casos raros de anomalias congénitas, sem relação causal estabelecida.",
+  "al": "Não recomendado, a menos que o benefício supere o risco (provavelmente passa para o leite).",
+  "tags": "rascunho-infomed, beta2",
+  "vias": "PO",
+  "fonte": "RCM português de Ventilan 0.4 mg/ml xarope (Infomed, MED ID 9084), consultado em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado.",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=9084&tipo_doc=rcm"
 }
 ]

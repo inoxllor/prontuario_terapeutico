@@ -1160,24 +1160,55 @@
   "dci": "Calcifediol",
   "grupo": 9,
   "cod": "9.6.3",
-  "marcas": "Dedrogyl, Vitodê; genéricos (1 titular) [Infomed, 31-12-2026; não validado]",
-  "apres": "Cápsula mole 0.266 mg; Solução oral 0.15 mg/ml, 0.266 mg/1.5 ml [Infomed, 31-12-2026; não validado]",
-  "ind": "Tratamento da deficiência de vitamina D em adultos com níveis séricos de 25(OH)D inferiores a 25 nmol/l, em transtornos que exijam a administração de doses muito elevadas.",
-  "ea": "Frequentes: A FT não indica. Muito frequentes: A FT não indica. Reações graves / Frequência não conhecida: reações de hipersensibilidade incluindo anafilaxia, angioedema, dispneia, erupção cutânea, edema localizado/hinchazón local e eritema; hipercalcemia e hipercalciuria.",
-  "ci": "Hipersensibilidade ao princípio activo ou a algum dos excipientes. Hipercalcemia com calcemia superior a 2,6 mmol/L ou hipercalciuria. Litiasis cálcica. Hipervitaminosis D. Gravidez e amamentação. Pacientes com sarcoidose, tuberculose ou outras doenças granulomatosas devido a maior sensibilidade ao efeito da vitamina D e risco aumentado de reações adversas a doses inferiores às recomendadas.",
-  "prec": "Exige ingestão adequada de cálcio na dieta e monitorização sérica do 25(OH)D, cálcio, fósforo, fosfatase alcalina e cálcio e fósforo urinários em 24 horas. Precaução em insuficiência renal, insuficiência cardíaca (monitorizar calcemia e arritmias, especialmente com digitálicos), hipoparatiroidismo, cálculos renais, involuntária inmovilização prolongada e doentes em tratamento com indutores enzimáticos ou outros análogos de vitamina D. As unidades internacionais não devem ser usadas para determinar a dose.",
-  "intx": "Fenitoína, fenobarbital, primidona e outros inductores enzimáticos: reduzem as concentrações plasmáticas de calcifediol e inibem os seus efeitos; monitorizar níveis de 25-OH-D séricos. Glucósidos cardíacos: o calcifediol pode produzir hipercalcemia, potenciar efeitos inotrópicos da digoxina e toxicidade com arritmias; monitorizar calcemia duas vezes por semana no início. Colestiramina, colestipol ou orlistat: diminuem a absorção; distanciar as doses pelo menos 2 horas. Diuréticos tiazídicos: risco de hipercalcemia em hipoparatiroidismo. Parafina e óleo mineral: diminuem a absorção intestinal; usar outros laxantes ou distanciar as doses. Penicilina, neomicina e cloranfenicol: podem aumentar a absorção de cálcio. Agentes que ligam fosfatos como sais de magnesio: risco de hipermagnesemia; ajustar dose segundo fosfato sérico. Verapamilo: possível anulação da ação antianginosa. Outros análogos de vitamina D: evitar coadministração por efeitos aditivos e hipercalcemia. Suplementos de cálcio: evitar ingesta não controlada. Corticosteroides: diminuem os efeitos dos análogos da vitamina D.",
-  "int": [],
-  "pos": "Deficiência de vitamina D (adultos): 3 mg de calcifediol mono-hidratado (1 ampola), PO, dose única.\nRepetição: sob supervisão médica, em geral após 2 ou mais meses, até uma média de 25 ng/ml de 25(OH)D; intervalo individual conforme a deficiência inicial, a doença e a resposta sérica.\nAdministração: agitar a ampola; tomar simples ou diluída em água, leite ou sumo.",
-  "ir": "Insuficiência renal ligeira/moderada: administrar com precaução, exigindo controlo periódico do cálcio e fósforo plasmáticos e prevenção da hipercalcemia. Insuficiência renal grave (aclaramento de creatinina menor a 30 ml/min): pode produzir-se uma diminuição muito importante dos efeitos farmacológicos pela redução da transformação a calcitriol.",
-  "ih": "Sem recomendações específicas na FT.",
-  "ped": "Não recomendado em crianças e adolescentes menores de 18 anos.",
-  "gr": "Contraindicado.",
-  "al": "Contraindicado.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "marcas": "Dedrogyl, Vitodê, Vitodê Semanal; genéricos (1 titular) [Infomed, 31-12-2026; não validado]",
+  "apres": "Cápsula mole 0.1 mg, 0.266 mg; Solução oral 0.15 mg/ml, 0.266 mg/1.5 ml [Infomed, 31-12-2026; não validado]",
+  "ind": "Cápsulas e ampola (adultos): tratamento da deficiência de vitamina D (25(OH)D <25 nmol/l); prevenção quando há riscos identificados, como má absorção ou alteração mineral e óssea da doença renal crónica; adjuvante do tratamento da osteoporose com deficiência ou risco de deficiência.\nGotas, adultos: osteomalacia (carência, má absorção, anticonvulsivantes), osteodistrofia renal e hemodiálise prolongada, hipocalcemia das doenças hepáticas, hipoparatiroidismo, espasmofilia por carência, osteoporose cortisónica, carência no idoso.\nGotas, crianças: hipocalcemia do recém-nascido ou prematuro, raquitismo carencial com hipocalcemia, osteodistrofia renal e hemodiálise prolongada, hipocalcemia da corticoterapia, do hipoparatiroidismo idiopático e dos anticonvulsivantes.",
+  "ea": "Frequência desconhecida: hipersensibilidade (anafilaxia, angioedema, dispneia, erupção cutânea, edema, eritema), hipercalcemia, hipercalciúria, hiperfosforemia.\nPor hipercalcemia (sobredosagem ou tratamento prolongado): náuseas, vómitos, anorexia, obstipação, sede, boca seca, sabor metálico, fraqueza, sonolência, cefaleias, irritabilidade, dor óssea ou muscular, poliúria, nefrocalcinose, deterioração da função renal, arritmias, pancreatite, calcificação dos tecidos moles.",
+  "ci": "Hipersensibilidade ao calcifediol ou aos excipientes. Hipercalcemia (>2,6 mmol/l) ou hipercalciúria. Hipervitaminose D. Litíase cálcica (cápsulas e ampola; nas gotas é precaução).",
+  "prec": "Vigiar 25(OH)D, cálcio, fósforo e fosfatase alcalina no sangue, e cálcio e fósforo na urina de 24 h. Gotas: suspender pelo menos 3 semanas se a calcemia atingir 2,62 mmol/l (105 mg/l); no adulto, suspender se a calciúria passar 500 mg/dia. Insuficiência cardíaca, sobretudo com digitálicos: calcemia 2×/semana no início (risco de arritmias). Hipoparatiroidismo: menor efeito. Litíase renal: só se o benefício superar o risco. Imobilização prolongada: pode ser preciso reduzir a dose. Sarcoidose, tuberculose e outras doenças granulomatosas: maior sensibilidade. Pode dar falsos aumentos do colesterol (método de Zlatkis-Zak). As gotas contêm etanol.",
+  "intx": "Fenitoína, fenobarbital, primidona, carbamazepina, rifampicina e outros indutores enzimáticos: reduzem o calcifediol; vigiar a 25(OH)D.\nInibidores do citocromo P450 (claritromicina, itraconazol, cetoconazol, voriconazol, ritonavir, atazanavir) e isoniazida: podem alterar ou aumentar a 25(OH)D.\nDigoxina e outros digitálicos: a hipercalcemia aumenta a toxicidade e as arritmias.\nColestiramina, colestipol, orlistato: menor absorção; separar pelo menos 2 h.\nParafina e óleo mineral: menor absorção; usar outro laxante ou separar as tomas.\nDiuréticos tiazídicos: hipercalcemia, sobretudo no hipoparatiroidismo.\nOutros análogos da vitamina D: evitar.\nSuplementos de cálcio: evitar a toma não controlada.\nSais de magnésio: hipermagnesemia.\nVerapamilo: possível inibição do efeito antianginoso.\nCorticosteroides: contrariam o efeito.\nPenicilina, neomicina, cloranfenicol: podem aumentar a absorção de cálcio.",
+  "int": [
+    [
+      "digoxina",
+      "hipercalcemia: ↑ toxicidade e arritmias",
+      2
+    ],
+    [
+      "vitamina-d",
+      "efeito aditivo, hipercalcemia (evitar)",
+      3
+    ],
+    [
+      "diuretico-tiazida",
+      "hipercalcemia",
+      2
+    ],
+    [
+      "fenitoina, fenobarbital, primidona, carbamazepina, rifampicina",
+      "↓ níveis de calcifediol: vigiar a 25(OH)D",
+      2
+    ],
+    [
+      "colestiramina, orlistato",
+      "↓ absorção: separar pelo menos 2 h",
+      2
+    ],
+    [
+      "verapamilo",
+      "possível ↓ do efeito antianginoso",
+      1
+    ]
+  ],
+  "pos": "Cápsula de 0,266 mg ou ampola de 0,266 mg/1,5 ml — deficiência, prevenção ou adjuvante na osteoporose: 0,266 mg (1 cápsula ou 1 ampola), PO, 1×/mês. Máx.: 1 por semana, só se as análises o justificarem. Nunca todos os dias.\nCápsula de 0,1 mg (semanal) — deficiência, prevenção ou adjuvante na osteoporose: 0,1 mg (1 cápsula), PO, 1×/semana. Nunca todos os dias.\nGotas a 0,15 mg/ml (1 gota = 5 µg) — osteomalacia por carência ou má absorção: 10–25 gotas/dia ou mais, PO.\nGotas — hipocalcemia da osteodistrofia renal e da hemodiálise prolongada, do hipoparatiroidismo, das doenças hepáticas ou dos anticonvulsivantes: 10–25 gotas/dia ou mais, PO.\nGotas — espasmofilia: 3–10 gotas/dia, PO.\nGotas — osteoporose cortisónica: 5–10 gotas/dia, PO.\nGotas — carência de vitamina D no idoso: 5 gotas/dia, PO, durante 1 mês; 2–3 tratamentos por ano.\nVigilância: 25(OH)D aos 3–4 meses (cápsulas e ampola); calcemia e calciúria (gotas). Com a 25(OH)D estabilizada, parar ou espaçar as tomas de 0,266 mg.\nAdministração: acima de 20 gotas/dia, dividir em 2–3 tomas; diluir as gotas em leite, água ou sumo. Não calcular a dose em UI: as do colecalciferol não são equivalentes e há risco de sobredosagem.",
+  "ir": "Doença renal crónica: precaução; vigiar cálcio e fósforo e prevenir a hipercalcemia. ClCr <30: diminuição significativa do efeito (a conversão em calcitriol é renal). Gotas na osteodistrofia renal e hemodiálise prolongada: 10–25 gotas/dia ou mais.",
+  "ih": "Cápsula semanal de 0,1 mg: sem ajuste. Cápsula e ampola de 0,266 mg e gotas: sem ajuste indicado no RCM; a absorção é muito menos afetada do que a de outras formas de vitamina D.",
+  "ped": "Cápsulas e ampola: segurança e eficácia não estabelecidas em <18 anos.\nGotas (1 gota = 5 µg), sob vigilância da calcemia e da calciúria:\nHipocalcemia do recém-nascido ou prematuro: 1–2 gotas/dia durante 5 dias, com cálcio.\nRaquitismo carencial com hipocalcemia: 4–10 gotas/dia, com cálcio.\nOsteodistrofia renal e hemodiálise prolongada: 4–15 gotas/dia ou mais.\nHipocalcemia do hipoparatiroidismo: 5–20 gotas/dia ou mais.\nHipocalcemia da corticoterapia e dos anticonvulsivantes: 5–10 gotas/dia.\nAcima de 20 gotas/dia: dividir em 2–3 tomas.",
+  "gr": "Cápsula e ampola de 0,266 mg: não utilizar. Cápsula semanal de 0,1 mg: não utilizar, salvo se a situação clínica o exigir e o benefício superar o risco. Gotas: sem dados; evitar sobredosagem (hipercalcemia prolongada associada a atraso do desenvolvimento, estenose aórtica supravalvular e retinopatia).",
+  "al": "Passa para o leite e pode causar hipercalcemia no lactente. Cápsula e ampola de 0,266 mg: não utilizar. Cápsula semanal de 0,1 mg: não recomendada. Gotas: desaconselhadas em doses altas; vigiar o lactente.",
+  "tags": "rascunho-infomed, vitamina-d",
   "vias": "PO",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53684/FT_53684.html",
-  "fonte": "Ficha técnica HIDROFEROL CHOQUE 3 mg SOLUCION ORAL (AEMPS/CIMA, Espanha, nreg 53684), de 18-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=606784&tipo_doc=rcm",
+  "fonte": "RCM portugueses de Vitodê 0.266 mg cápsula mole (Infomed, MED ID 606784); Vitodê 0.266 mg/1.5 ml solução oral (Infomed, MED ID 609964); Vitodê Semanal 0.1 mg cápsula mole (Infomed, MED ID 704765); Dedrogyl 0.15 mg/ml solução oral (Infomed, MED ID 2385), consultados em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "paricalcitol",

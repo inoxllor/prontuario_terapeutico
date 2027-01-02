@@ -251,30 +251,6 @@
   "fonte": "Ficha técnica ETALPHA 1 microgramo SOLUCION INYECTABLE (AEMPS/CIMA, Espanha, nreg 61022), de 23-02-2022, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
 },
 {
-  "id": "calcifediol-g11",
-  "dci": "Calcifediol",
-  "grupo": 11,
-  "cod": "11.3.1.1",
-  "marcas": "Dedrogyl, Vitodê, Vitodê Semanal; genéricos (1 titular) [Infomed, 31-12-2026; não validado]",
-  "apres": "Cápsula mole 0.1 mg, 0.266 mg; Solução oral 0.15 mg/ml, 0.266 mg/1.5 ml [Infomed, 31-12-2026; não validado]",
-  "ind": "Tratamento da deficiência de vitamina D em adultos, naqueles distúrbios em que se requeira a administração de doses muito elevadas.",
-  "ea": "Frequentes: A FT não indica. Graves: A FT não indica. Frequência não conhecida: Reações de hipersensibilidade (anafilaxia, angioedema, dispneia, erupção cutânea, edema localizado/inchaço local e eritema), hipercalcemia e hipercalciúria.",
-  "ci": "Hipersensibilidade ao princípio ativo ou a algum dos excipientes, hipercalcemia, hipercalciúria, litíase cálcica, hipervitaminose D, gravidez e amamentação, sarcoidose, tuberculose ou outras doenças granulomatosas.",
-  "prec": "Monitorizar cálcio, fósforo, fosfatase alcalina séricos e cálcio e fósforo urinários em 24 horas; precaução em insuficiência cardíaca com monitorização da calcemia e de arritmias; precaução em hipoparatiroidismo; precaução em cálculos renais; imobilização prolongada pode exigir redução de dose.",
-  "intx": "Indutores enzimáticos (fenitoína, fenobarbital, primidona): reduzem concentrações plasmáticas e inibem efeitos; monitorizar níveis séricos de 25-OH-D. Glucosídeos cardíacos: risco de hipercalcemia potenciando toxicidade e arritmias; monitorizar calcemia. Fármacos que diminuem a absorção (colestiramina, colestipol, orlistat): diminuem efeitos; distanciar as doses pelo menos 2 horas. Diuréticos tiazídicos: risco de hipercalcemia em hipoparatiroidismo. Parafina e azeite mineral: diminuem a absorção intestinal; utilizar outro laxante ou distanciar as doses. Antibióticos (penicilina, neomicina, cloranfenicol): podem aumentar a absorção de cálcio. Agentes que ligam fosfatos com sais de magnésio: risco de hipermagnesemia; ajustar dose. Verapamilo: possível inibição da ação antianginosa. Vitamina D e análogos: evitar coadministração por efeitos aditivos e hipercalcemia. Suplementos de cálcio: evitar ingesta não controlada. Corticosteroides: diminuem os efeitos dos análogos da vitamina D.",
-  "int": [],
-  "pos": "Tratamento da deficiência de vitamina D: dose única de 3 mg (1 ampola) de calcifediol monohidrato, PO, com intervalo de 2 ou mais meses sob supervisão médica até atingir concentração média de 25 ng/ml de 25(OH)D; agitar a ampola antes de usar e tomar só ou diluído em água, leite ou sumo.",
-  "ir": "Insuficiência renal ligeira/moderada: administrar com precaução e controlo periódico do cálcio e fósforo plasmáticos e prevenção da hipercalcemia. Insuficiência renal grave (aclaramento da creatinina inferior a 30 ml/min): precaução com controlo periódico e risco de diminuição muito importante dos efeitos farmacológicos.",
-  "ih": "Sem recomendações específicas na FT.",
-  "ped": "Não recomendado em crianças e adolescentes menores de 18 anos.",
-  "gr": "Contraindicado.",
-  "al": "Contraindicado.",
-  "tags": "rascunho-cima, traducao-automatica",
-  "vias": "PO",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/53684/FT_53684.html",
-  "fonte": "Ficha técnica HIDROFEROL CHOQUE 3 mg SOLUCION ORAL (AEMPS/CIMA, Espanha, nreg 53684), de 18-02-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
-},
-{
   "id": "calcitriol-g11",
   "dci": "Calcitriol",
   "grupo": 11,
@@ -372,27 +348,43 @@
 },
 {
   "id": "glucose-g11",
-  "dci": "Glucose",
+  "dci": "Glucose (20%)",
   "grupo": 11,
   "cod": "11.2.1.2",
   "marcas": "Glucosado 20% Braun [Infomed, 31-12-2026; não validado]",
   "apres": "Solução para perfusão 200 mg/ml [Infomed, 31-12-2026; não validado]",
-  "ind": "Desidratação hipertónica. Alterações do metabolismo de hidratos de carbono. Nutrição parentérica, quando a toma oral de alimentos está limitada. Veículo para a administração de medicamentos e eletrólitos.",
-  "ea": "Frequentes: nenhuma descrita no texto com esta frequência exata na tabela. Frequência não conhecida: Hiponatremia hospitalaria, encefalopatia hiponatrémica.",
-  "ci": "Hipersensibilidade ao princípio ativo ou a algum dos excipientes. Edema por sobrecarga de líquidos. Hiperglicemia. Hiperlactacidemia. Hiperidratação. Alteração importante da tolerância à glicose, incluindo coma hiperosmolar. Desidratação hipotónica, se não se administrarem simultaneamente os eletrólitos perdidos. Perfusão de soluções de glicose nas primeiras 24 horas após um traumatismo cranioencefálico.",
-  "prec": "Risco de hiponatremia aguda e edema cerebral grave em doentes com libertação não osmótica de vasopresina, doenças do coração, fígado e rim, crianças, mulheres em idade fértil e doentes com distensibilidade cerebral reduzia. Usar com precaução em doentes com ataques isquémicos agudos devido ao risco de agravamento do dano isquémico. Em caso de choque e alterações do equilíbrio ácido-base, tratar com eletrólitos antes da glicose. Monitorizar regularmente a glicemia, eletrólitos séricos e balanço hídrico. Adicionar potássio para evitar hipopotasemia em alimentações parentéricas prolongadas e corrigir previamente a deficiência de vitamina B1. Não administrar sangue simultaneamente no mesmo equipamento de perfusão devido ao risco de pseudoaglutinação e/ou hemólisis. Risco de tromboflebitis se administrado continuamente no mesmo local. Atenção especial em idosos com funções hepáticas e/ou renais afetadas. Não administrar por via intramuscular.",
-  "intx": "Insulina ou antidiabéticos orais: diminuição da eficácia (ação antagónica); monitorizar e ajustar terapêutica. Corticosteroides sistémicos com atividade glucocorticoide: aumento importante dos níveis plasmáticos de glicose; monitorizar glicemia. Corticosteroides com ação mineralocorticoide: retenção de água e sódio; administrar com precaução. Glucósidos digitálicos (digoxina): aumento da atividade digitálica e risco de intoxicação devido a hipopotasemia; adicionar potássio à solução. Medicamentos que estimulam ou potenciam a vasopresina, análogos da vasopresina, diuréticos e oxcarbazepina: aumento do risco de hiponatremia; monitorizar sódio sérico e balanço hídrico.",
-  "int": [],
-  "pos": "Desidratação hipertónica, alterações do metabolismo de hidratos de carbono, nutrição parentérica e veículo para administração de medicamentos e eletrólitos: dose máxima de 20 ml/kg de peso corporal/dia e velocidade máxima de perfusão de 2,5 ml/kg de peso corporal/hora (equivalente a 0,25 g/kg de peso corporal/hora), IV.",
-  "ir": "Sem recomendações específicas na FT.",
-  "ih": "Sem recomendações específicas na FT.",
-  "ped": "0–10 kg: 50 ml/kg/24h; 10–20 kg: 500 ml + 25 ml/kg/24h para o peso superior a 10 kg; mais de 20 kg: 750 ml + 10 ml/kg/24h para o peso superior a 20 kg, por perfusão IV com uma velocidade que geralmente não deve exceder 10–18 mg de glicose (0,1–0,18 ml de solução)/kg/min dependendo da idade e peso.",
-  "gr": "Utilizar com precaução durante a gravidez, pois a perfusão de grandes quantidades no momento do parto pode causar hiperglicemia, hiperinsulinemia e acidose fetal. Administrar com especial precaução em mulheres embarazadas durante o parto, especialmente em combinação com oxitocina, devido ao risco de hiponatremia.",
-  "al": "Recomenda-se utilizar com precaução durante o período de amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
-  "vias": "PO, IV",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/67796/FT_67796.html",
-  "fonte": "Ficha técnica GLUCOSA PHYSAN 10% SOLUCION PARA PERFUSION (AEMPS/CIMA, Espanha, nreg 67796), de 19-03-2024, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "ind": "Suporte calórico. Componente de hidratos de carbono da nutrição parentérica. Tratamento da hipoglicemia (em crianças, o RCM recomenda a glucose a 10%).",
+  "ea": "Podem surgir: hiperglicemia, hipernatremia, acidose metabólica; dor local, irritação venosa, tromboflebite e necrose se houver extravasão.\nFrequência desconhecida: hiponatremia adquirida no hospital e encefalopatia hiponatrémica (podem causar lesão cerebral irreversível e morte).\nApós interrupção súbita: hipoglicemia profunda, sobretudo abaixo dos 2 anos.",
+  "ci": "Hiperglicemia que não responde a insulina até 6 unidades/h. Delirium tremens com desidratação. Choque e colapso agudos. Acidose metabólica. Hiper-hidratação. Edema pulmonar. Insuficiência cardíaca aguda.",
+  "prec": "Hiponatremia aguda e encefalopatia hiponatrémica, com risco de lesão cerebral irreversível: maior risco em doença aguda, dor, pós-operatório, infeções, queimaduras, doença do SNC, cardíaca, hepática ou renal, crianças, mulheres em idade fértil e doentes a tomar agonistas da vasopressina; vigiar sódio, glicose e balanço hídrico. Não recomendada após AVC isquémico agudo. Corrigir antes a desidratação hipotónica, a hiponatremia e a hipocaliemia. Precaução em hipervolemia, insuficiência renal ou cardíaca, osmolaridade sérica aumentada e diabetes. A insulina pode agravar a hipocaliemia. Parar de repente uma perfusão rápida pode causar hipoglicemia profunda, sobretudo abaixo dos 2 anos. Síndrome de realimentação em doentes malnutridos: aumentar aos poucos e suplementar potássio, magnésio e fosfato. Dar tiamina. Não usar o mesmo sistema de perfusão que o sangue.",
+  "intx": "Medicamentos que influenciam o metabolismo da glucose: ter em conta a interação.\nEstimulam a libertação de vasopressina (clorpropamida, clofibrato, carbamazepina, vincristina, ISRS, MDMA, ifosfamida, antipsicóticos, narcóticos), potenciam a sua ação (clorpropamida, AINE, ciclofosfamida) ou são seus análogos (desmopressina, oxitocina, vasopressina, terlipressina): maior risco de hiponatremia; vigiar o sódio.\nDiuréticos e antiepiléticos como a oxcarbazepina: maior risco de hiponatremia.",
+  "int": [
+    [
+      "desmopressina, oxitocina, terlipressina",
+      "risco de hiponatremia: vigiar o sódio",
+      2
+    ],
+    [
+      "isrs, aine, diuretico",
+      "risco de hiponatremia: vigiar o sódio",
+      2
+    ],
+    [
+      "carbamazepina, oxcarbazepina, vincristina, ifosfamida, ciclofosfamida",
+      "risco de hiponatremia: vigiar o sódio",
+      2
+    ]
+  ],
+  "pos": "Suporte calórico e nutrição parentérica (adultos e ≥15 anos): dose conforme as necessidades de glucose e de fluidos, por perfusão venosa central. Máx.: 6 g/kg/dia de glucose (30 ml/kg/dia).\nVelocidade máxima de perfusão (adultos e ≥15 anos): 0,25 g/kg/h de glucose (1,25 ml/kg/h); com 70 kg, cerca de 87 ml/h (17,5 g/h).\nAlteração do metabolismo da glucose (pós-operatório ou pós-traumático inicial, hipoxia, falência orgânica): ajustar a dose para manter a glicemia próxima do normal.\nIdosos: dose do adulto, com precaução na insuficiência cardíaca ou renal.\nAdministração: só em veia central. Na nutrição parentérica total, associar aminoácidos, lípidos, eletrólitos, vitaminas e oligoelementos. Após velocidades altas, reduzir aos poucos nos últimos 30–60 minutos.\n[O RCM inclui a hipoglicemia nas indicações, mas não dá uma dose própria para ela]",
+  "ir": "Sem ajuste indicado no RCM. Usar com precaução na insuficiência renal (risco de hiponatremia).",
+  "ih": "Sem ajuste indicado no RCM. A doença hepática aumenta o risco de hiponatremia.",
+  "ped": "Recém-nascidos prematuros: máx. 18 g/kg/dia de glucose (90 ml/kg/dia).\nRecém-nascidos de termo: máx. 15 g/kg/dia (75 ml/kg/dia).\n1.º–2.º ano: máx. 15 g/kg/dia (75 ml/kg/dia).\n3.º–5.º ano: máx. 12 g/kg/dia (60 ml/kg/dia).\n6.º–10.º ano: máx. 10 g/kg/dia (50 ml/kg/dia).\n11.º–14.º ano: máx. 8 g/kg/dia (40 ml/kg/dia).\nContar sempre o total diário de fluidos; o RCM traz os volumes recomendados por idade.\nHipoglicemia em crianças: usar glucose a 10%.",
+  "gr": "Pode ser considerada se clinicamente necessária (dados limitados). Especial cuidado no parto, sobretudo com oxitocina, pelo risco de hiponatremia; vigiar a glicemia.",
+  "al": "Pode ser utilizada, conforme indicado.",
+  "tags": "rascunho-infomed",
+  "vias": "IV",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=3978&tipo_doc=rcm",
+  "fonte": "RCM português de Glucosado 20% Braun 200 mg/ml solução para perfusão (Infomed, MED ID 3978), consultado em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "acido-ascorbico",
