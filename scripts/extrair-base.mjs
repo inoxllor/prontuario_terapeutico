@@ -15,6 +15,7 @@ import { fileURLToPath } from "node:url";
 import { extrairPT } from "./lib/dados.mjs";
 import { estadoDci } from "./lib/cobertura.mjs";
 import { pacotesPublicados, fichasPublicadas, lerRegisto, versaoDe } from "./lib/versoes.mjs";
+import { idsOcultos, semOcultas } from "./lib/ocultas.mjs";
 import { paraV2 } from "../app/src/domain/esquema.ts";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -26,7 +27,8 @@ const rev = (html.match(/const BASE_REV="([^"]+)"/) || [])[1] || null;
 writeFileSync(join(saida, "classificacao.json"), JSON.stringify({ grupos: G, ...extrairPT(html), revisaoBase: rev, estadoDci: estadoDci(raiz) }));
 // Fichas no esquema v2, pelos mesmos nomes de ficheiro (a última ocorrência de um id prevalece, como na v1).
 const registo = lerRegisto(raiz);
-const pacotes = pacotesPublicados(raiz);
+const ocultas = idsOcultos(raiz);
+const pacotes = pacotesPublicados(raiz).map((p) => ({ ...p, fichas: semOcultas(p.fichas, ocultas) }));
 const publicadas = fichasPublicadas(raiz, pacotes);
 let pendentes = 0;
 mkdirSync(join(saida, "edicao"), { recursive: true });
@@ -51,4 +53,5 @@ mkdirSync(join(raiz, "app", "public", "icons"), { recursive: true });
 for (const f of readdirSync(join(raiz, "icons"))) copyFileSync(join(raiz, "icons", f), join(raiz, "app", "public", "icons", f));
 writeFileSync(join(saida, "pacotes.json"), JSON.stringify(pacotes.map((p) => p.nome)));
 console.log(`Dados da v2 preparados em app/public/data/ (${pacotes.length} ficheiros de fichas, esquema v2).`);
+if (ocultas.size) console.log(`${ocultas.size} ficha(s) por publicar até serem corrigidas (docs/cobertura/ocultas.json).`);
 if (pendentes) console.warn(`Aviso: ${pendentes} ficha(s) com alterações por registar em versoes.json (node scripts/versoes.mjs --atualizar).`);
