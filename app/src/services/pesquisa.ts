@@ -23,6 +23,9 @@ export interface ResultadoPesquisa<T> { fichas: T[]; aproximada: boolean; /** no
 /** `trecho`: frase das indicações que explica a sugestão, quando não é pelo nome. */
 export interface Sugestao<T> { ficha: T; trecho?: string; /** sigla ou sinónimo que levou a esta ficha */ motivo?: string }
 
+/** O nome é exatamente o que foi escrito: 0 = a DCI; 1 = a DCI sem a nota entre parênteses; 2 = outro. */
+const nomeExato = (dci: string, q: string): number => (dci === q ? 0 : dci.replace(/\s*\([^)]*\)$/, "") === q ? 1 : 2);
+
 interface Doc<T> { f: T; dci: string; marcas: string; resto: string; ind: DocIndicacao; atc: string[] }
 
 /** Códigos ATC e nomes da OMS de uma ficha, como texto pesquisável (vazio se não houver). */
@@ -65,7 +68,8 @@ export class Pesquisa<T extends FichaV1> {
     const q = norm(consulta).trim();
     if (!q) return { fichas: ordenar(this.fichas), aproximada: false };
     const sinonimo = this.porSinonimo(consulta).map((d) => d.f);
-    const exatas = [...sinonimo, ...procurarExatas(this.docs, consulta).filter((f) => !sinonimo.includes(f))];
+    const literais = procurarExatas(this.docs, consulta).filter((f) => !sinonimo.includes(f)).sort((a, b) => nomeExato(norm(a.dci), q) - nomeExato(norm(b.dci), q));
+    const exatas = [...sinonimo, ...literais];
     const tambem = exatas.length ? sinonimoDe(consulta)?.nome : undefined;
     if (exatas.length || q.length < 3) return { fichas: exatas, aproximada: false, ...(tambem ? { tambem } : {}) };
     return { fichas: this.fuse.search(q).slice(0, 30).map((r) => r.item.f), aproximada: true };
@@ -82,7 +86,10 @@ export class Pesquisa<T extends FichaV1> {
     };
     const indicacao = (prefixo: boolean) => this.porIndicacao(q, prefixo).map(({ d, a }): Sugestao<T> => ({ ficha: d.f, trecho: a.trecho }));
     const inicio = this.docs.filter((d) => d.dci.startsWith(q) || d.marcas.split(/[,;]\s*|\s+/).some((m) => m.startsWith(q)));
-    const nomes = sug([...inicio].sort((a, b) => a.f.dci.localeCompare(b.f.dci, "pt")));
+    // Primeiro o próprio fármaco, depois os que começam pelo texto, e só então as marcas: «paracetamol» não abre com «Buscopan Composto (com paracetamol)».
+    const ordem = (d: Doc<T>) => { const e = nomeExato(d.dci, q); return e < 2 ? e : d.dci.startsWith(q) ? 2 : 3; };
+    inicio.sort((a, b) => ordem(a) - ordem(b) || a.f.dci.localeCompare(b.f.dci, "pt") || Number(!a.f.validada) - Number(!b.f.validada));
+    const nomes = sug(inicio);
     // «dor» é uma indicação e não o nome de um fármaco: as indicações vêm antes de «Dorzolamida».
     const eNome = this.docs.some((d) => [d.dci, ...d.marcas.split(/[,;]\s*/)].some((m) => m.startsWith(q) && !/[a-z0-9]/.test(m[q.length] ?? " ")));
     const sigla = /^[A-Z]{2,5}$/.test(consulta.trim()); // «FA», «IC»: só em maiúsculas, para não apanhar o início de um nome
@@ -100,6 +107,10 @@ export class Pesquisa<T extends FichaV1> {
     const contem = sug(this.docs.filter((d) => d.dci.includes(q) || d.marcas.includes(q)));
     const literais = juntar(sug(inicio), inteiras, contem);
     if (literais.length || q.length < 3) return literais;
+    // Associação escrita por outra ordem («trimetoprim sulfametoxazol»): todas as palavras no nome.
+    const palavras = q.split(/[^a-z0-9]+/).filter(Boolean);
+    const outraOrdem = palavras.length > 1 ? sug(this.docs.filter((d) => inicioDePalavra(d.dci, palavras))) : [];
+    if (outraOrdem.length) return outraOrdem.slice(0, n);
     const incompletas = indicacao(true);
     return incompletas.length ? incompletas.slice(0, n) : sug(this.fuse.search(q).map((r) => r.item)).slice(0, n);
   }

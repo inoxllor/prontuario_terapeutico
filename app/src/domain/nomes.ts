@@ -2,6 +2,7 @@
 import type { FichaV1 } from "../types/medicamento";
 import { norm } from "./texto";
 import { viasDe } from "./vias";
+import { farmacoDe, sinonimoDe } from "./sinonimos";
 
 /** Marcas sem a indicação de proveniência da sincronização («[Infomed, 21-12-2026; não validado]»), que fica na ficha. */
 export const marcasLimpas = (marcas?: string): string => String(marcas ?? "").replace(/\s*\[Infomed,[^\]]*\]/g, "").trim();
@@ -22,19 +23,26 @@ export function nomesDistintos(fichas: FichaV1[], subgrupo: (f: FichaV1) => stri
   }));
 }
 
+/** Componentes de uma associação sem contar a ordem: «trimetoprim + sulfametoxazol» = «Sulfametoxazol + trimetoprim». */
+export const componentes = (dci: string): string => norm(dci).split("+").map((p) => p.trim()).filter(Boolean).sort().join(" + ");
+
 /**
- * Fichas que correspondem ao nome escrito, por ordem de certeza: nome completo (DCI ou nome distinto), marca,
- * início da DCI, início da marca. Várias fichas no mesmo nível → devolve todas, para a pessoa escolher.
+ * Fichas que correspondem ao nome escrito, por ordem de certeza: nome completo (DCI ou nome distinto), associação com
+ * os componentes por outra ordem, marca, sinónimo do fármaco (sinonimos.json), início da DCI, início da marca. Várias fichas no mesmo nível → devolve todas, para a pessoa escolher.
  */
 export function encontrarPorNome<T extends FichaV1>(fichas: T[], texto: string, nomes?: Map<string, string>): T[] {
   const q = norm(texto).trim();
   if (q.length < 2) return [];
   const marcas = (f: T) => norm(marcasLimpas(f.marcas)).split(/[,;]\s*/).map((m) => m.trim()).filter(Boolean);
   const palavra = (s: string) => s === q || (s.startsWith(q) && !/[a-z0-9]/.test(s.charAt(q.length)));
+  const comps = q.includes("+") ? componentes(q) : "";
+  const serve = farmacoDe(texto) ? sinonimoDe(texto)?.serve : null;
   const niveis: ((f: T) => boolean)[] = [
     (f) => norm(nomes?.get(f.id)) === q,
     (f) => norm(f.dci) === q,
+    (f) => comps !== "" && componentes(f.dci) === comps,
     (f) => marcas(f).some(palavra),
+    (f) => serve?.(f.dci, [])?.ordem === 0,
     (f) => norm(f.dci).startsWith(q),
     (f) => marcas(f).some((m) => m.startsWith(q)),
   ];

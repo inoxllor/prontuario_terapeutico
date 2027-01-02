@@ -24,6 +24,54 @@
    "id": "vacina-pneumococica",
    "motivo": "Designação do PT para as vacinas pneumocócicas conjugadas adsorvidas (Prevenar 13/20, Vaxneuvance; no Infomed «Vacina adsorvida pneumocócica poliosídica conjugada»), já cobertas pela ficha da vacina pneumocócica conjugada.",
    "confirmado": "RG, 19-12-2026"
+  },
+  {
+   "grupo": 2,
+   "codigo": "2.10",
+   "dci": "Ácido acetilsalicílico + ácido",
+   "id": "acido-acetilsalicilico-acido",
+   "motivo": "Nome cortado na lista do PT; a ficha passa a ter o nome completo (Ácido acetilsalicílico + ácido ascórbico), conforme a fonte citada na ficha.",
+   "confirmado": "correção dos nomes cortados pedida pelo RG, 02-01-2027"
+  },
+  {
+   "grupo": 6,
+   "codigo": "6.3.2.1.4",
+   "dci": "Fosfato dissódico + fosfato",
+   "id": "fosfato-dissodico-fosfato",
+   "motivo": "Nome cortado na lista do PT; a ficha passa a ter o nome completo (Fosfato dissódico + fosfato monossódico), conforme a fonte citada na ficha.",
+   "confirmado": "correção dos nomes cortados pedida pelo RG, 02-01-2027"
+  },
+  {
+   "grupo": 6,
+   "codigo": "6.9.1",
+   "dci": "Glucoronamida + ácido",
+   "id": "glucoronamida-acido",
+   "motivo": "Nome cortado na lista do PT; a ficha passa a ter o nome completo (Glucoronamida + ácido ascórbico + cafeína), conforme a fonte citada na ficha.",
+   "confirmado": "correção dos nomes cortados pedida pelo RG, 02-01-2027"
+  },
+  {
+   "grupo": 11,
+   "codigo": "11.3.1.3",
+   "dci": "Vitaminas do complexo b + ácido",
+   "id": "vitaminas-do-complexo-b-acido",
+   "motivo": "Nome cortado na lista do PT; a ficha passa a ter o nome completo (Vitaminas do complexo B + ácido ascórbico + colecalciferol + retinol), conforme a fonte citada na ficha.",
+   "confirmado": "correção dos nomes cortados pedida pelo RG, 02-01-2027"
+  },
+  {
+   "grupo": 13,
+   "codigo": "13.8.3",
+   "dci": "Ácido salicílico + ácido",
+   "id": "acido-salicilico-acido",
+   "motivo": "Nome cortado na lista do PT; a ficha passa a ter o nome completo (Ácido salicílico + ácido láctico), conforme a fonte citada na ficha.",
+   "confirmado": "correção dos nomes cortados pedida pelo RG, 02-01-2027"
+  },
+  {
+   "grupo": 13,
+   "codigo": "13.3.1",
+   "dci": "Triamcinolona + ácido",
+   "id": "triamcinolona-acido-salicilico",
+   "motivo": "Nome cortado na lista do PT; a ficha passa a ter o nome completo (Triamcinolona + ácido salicílico), conforme a fonte citada na ficha.",
+   "confirmado": "correção dos nomes cortados pedida pelo RG, 02-01-2027"
   }
  ]
 }
