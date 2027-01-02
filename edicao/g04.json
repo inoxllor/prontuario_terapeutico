@@ -1123,22 +1123,48 @@
   "cod": "4.3.1.4",
   "marcas": "Persantin [Infomed, 31-12-2026; não validado]",
   "apres": "Comprimido revestido 75 mg [Infomed, 31-12-2026; não validado]",
-  "ind": "Prevenção do tromboembolismo, em combinação com anticoagulantes orais, em doentes com implantes de válvulas cardíacas mecânicas.",
-  "ea": "Muito frequentes: tonturas, cefaleia, náuseas, diarreia. Frequentes: mialgia, vómitos, angina de peito, exantema. Graves / Frequência não conhecida: hipotensão, sofocos, taquicardia, trombocitopenia, hipersensibilidade, angioedema, broncoespasmo, urticária, hemorragia por procedimento médico, hemorragia pós-intervenção.",
-  "ci": "Hipersensibilidade ao dipiridamol ou a algum dos excipientes. O uso está contraindicado em caso de doenças hereditárias que possam ser incompatíveis com algum dos excipientes do medicamento.",
-  "prec": "Deve utilizar-se com precaução em doentes com arteriopatias coronárias graves (incluindo angina instável, enfarte do miocárdio recente, instabilidade hemodinâmica ou estenose aórtica subvalvular) devido ao risco de agravamento ou desencadeamento de angina por secuestro de sangue. Os doentes que requerem prova de esforço com dipiramidol intravenoso ou outros agentes adenosinérgicos devem interromper o tratamento oral 24 horas antes do dipiramidol intravenoso ou 48 horas antes de outros agentes adenosinérgicos. Em doentes com miastenia gravis, pode ser necessário um ajuste do tratamento. Contém sacarosa, pelo que doentes com intolerância hereditária à frutose, problemas de absorção de glicose ou galactose, ou insuficiência de sacarose-isomaltase não devem tomar este medicamento.",
-  "intx": "Agentes adenosinérgicos (ex. adenosina, regadenosón): o dipiridamol aumenta os níveis plasmáticos e os efeitos cardiovasculares da adenosina e os efeitos cardiovasculares do regadenosón; considerar ajuste da dose de adenosina e interromper o dipiridamol antes de testes de esforço.\nMedicamentos que afetam a coagulação: monitorizar o perfil de segurança quando administrado concomitantemente com anticoagulantes e antiagregantes.\nAntihipertensivos: pode aumentar o efeito hipotensor.\nInibidores da colinesterase: pode contrariar o efeito anticolinesterásico e agravar potencialmente a miastenia gravis.",
-  "int": [],
-  "pos": "Prevenção do tromboembolismo em doentes com implantes de válvulas cardíacas mecânicas: dose de 300–400 mg/dia, PO, administrados em diferentes tomas diárias, dose diária máxima de 600 mg.",
-  "ir": "A FT não indica.",
-  "ih": "A FT não indica.",
-  "ped": "Não recomendado em crianças devido à disponibilidade exclusiva de informação limitada sobre a utilização de dipiridamol.",
-  "gr": "Não se recomenda utilizar em mulheres grávidas a menos que o médico considere que o benefício supere o risco para a mãe e o feto, uma vez que não há dados clínicos e os estudos em animais não sugerem efeitos perigosos diretos ou indiretos.",
-  "al": "Só deve ser utilizado em mulheres em período de amamentação se o médico o considerar imprescindível, uma vez que os dados pré-clínicos demonstram que pode ser excretado no leite materno.",
-  "tags": "rascunho-cima, traducao-automatica, antiagregante",
+  "ind": "Adjuvante dos anticoagulantes orais na profilaxia do tromboembolismo associado a próteses valvulares cardíacas.",
+  "ea": "Muito frequentes: cefaleias, tonturas, diarreia, náuseas.\nFrequentes: angina de peito, vómitos, erupção cutânea, mialgias.\nFrequência desconhecida: trombocitopenia, hipersensibilidade, angioedema, taquicardia, hipotensão, rubor, broncospasmo, urticária, hemorragia durante ou após intervenções.",
+  "ci": "Hipersensibilidade ao dipiridamol ou aos excipientes. Doenças hereditárias raras incompatíveis com os excipientes (intolerância à frutose, má absorção de glucose-galactose, insuficiência de sacarase-isomaltase).",
+  "prec": "Vasodilatador: prudência na doença coronária grave (angina instável, enfarte recente), na obstrução do fluxo do ventrículo esquerdo e na instabilidade hemodinâmica (insuficiência cardíaca descompensada). Prova de esforço farmacológica: suspender 24 h antes do dipiridamol IV e 48 h antes de adenosina ou regadenosona. Miastenia grave: pode ser preciso reajustar a terapêutica. Casos raros de incorporação em cálculos biliares. Contém sacarose e amarelo-sol FCF (E 110).",
+  "intx": "Adenosina: aumenta os níveis plasmáticos e os efeitos cardiovasculares; considerar ajuste da dose de adenosina.\nRegadenosona: aumenta os efeitos cardiovasculares; suspender o dipiridamol 48 h antes da prova.\nAnticoagulantes e antiagregantes: ter em conta o perfil de segurança de cada um; com ácido acetilsalicílico ou varfarina não aumentou a hemorragia.\nAnti-hipertensores: pode aumentar o efeito hipotensor.\nInibidores da colinesterase: pode neutralizar o efeito e agravar a miastenia grave.\nTeofilina e outras xantinas: podem diminuir o efeito do dipiridamol.",
+  "int": [
+    [
+      "adenosina",
+      "maior efeito cardiovascular da adenosina: ajustar a dose ou suspender antes da prova",
+      2
+    ],
+    [
+      "anticoagulante, antiagregante",
+      "ter em conta o risco hemorrágico",
+      2
+    ],
+    [
+      "anti-hipertensor",
+      "pode aumentar o efeito hipotensor",
+      2
+    ],
+    [
+      "anticolinesterasico",
+      "pode neutralizar o efeito e agravar a miastenia grave",
+      2
+    ],
+    [
+      "teofilina, aminofilina",
+      "podem diminuir o efeito do dipiridamol",
+      2
+    ]
+  ],
+  "pos": "Profilaxia do tromboembolismo com prótese valvular cardíaca: 300–450 mg/dia PO, em doses divididas. Máx.: 600 mg/dia.\nIdosos: sem ajuste.\nAdministração: com um pouco de água.\n[O RCM não diz em quantas tomas dividir a dose]",
+  "ir": "Sem ajuste.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendado (sem dados em crianças).",
+  "gr": "Não usar, sobretudo no 1.º trimestre, salvo se o benefício superar o possível risco (sem informação de segurança).",
+  "al": "Só se o médico o considerar essencial (pode passar para o leite).",
+  "tags": "rascunho-infomed, antiagregante",
   "vias": "PO",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56981/FT_56981.html",
-  "fonte": "Ficha técnica PERSANTIN 100 mg COMPRIMIDOS RECUBIERTOS (AEMPS/CIMA, Espanha, nreg 56981), de 26-03-2021, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 27-12-2026) a partir da FT espanhola; não revisto por humano."
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=6828&tipo_doc=rcm",
+  "fonte": "RCM português de Persantin 75 mg comprimido revestido (Infomed, MED ID 6828), consultado em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "iloprost",

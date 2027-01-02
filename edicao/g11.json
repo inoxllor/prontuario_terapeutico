@@ -417,22 +417,33 @@
   "cod": "11.3.2.1.2",
   "marcas": "Magnesona [Infomed, 31-12-2026; não validado]",
   "apres": "Solução oral 1500 mg/10 ml [Infomed, 31-12-2026; não validado]",
-  "ind": "Prevenção e tratamento de estados carenciais de magnésio em adultos e crianças com mais de 12 anos.",
-  "ea": "Frequência desconhecida: Náuseas, vómitos, diarreias, hipotensão, somnolência, diplopia, tonturas, debilidade muscular, diminuição da tensão arterial.",
-  "ci": "Hipersensibilidade ao princípio ativo ou a algum dos excipientes, insuficiência renal grave, miastenia grave, bloco cardíaco, doença cardíaca isquémica, arritmias, diarreia crónica, ileostomia, sintomas de apendicite, colite ulcerosa, coma diabético, doença de Cushing, alterações no metabolismo do cálcio.",
-  "prec": "Não utilizar de forma continuada. Se o tratamento for prolongado, devem controlar-se os níveis de magnésio e cálcio no sangue. A ingestão com o estômago vazio pode produzir diarreia. Usar com precaução em doentes com alterações do metabolismo do cálcio e com função renal deteriorada. Contém sacarora, parahidroxibenzoato de metilo, parahidroxibenzoato de propilo, amaranto, propilenoglicol e sódio.",
-  "intx": "Agentes antifúngicos azólicos: os efeitos terapêuticos podem reduzir-se devido ao aumento do pH do estômago; administrar o antifúngico pelo menos duas horas antes. Quinolonas orais: redução da absorção e eficácia por formação de quelatos; espaciar as tomas pelo menos 2 horas. Bifosfonatos: diminuição da absorção; espaciar as tomas pelo menos 2 horas. Tetraciclinas: redução da absorção por quelação; administrar pelo menos duas horas antes ou depois. Poliestireno sulfonato sódico (PSS): risco de alcalose metabólica e redução do efeito de redução do potássio; descontinuar o magnésio ou espaciar as tomas várias horas. Delavirdina: redução da absorção e níveis subterapêuticos; separar a administração pelo menos 1 hora. Quinidina: elevação das concentrações séricas e aumento dos efeitos tóxicos e farmacológicos; espaciar ou monitorizar. Glucósidos digitálicos: inibição da absorção. Álcool e glicose: incrementam a excreção de magnésio. Cálcio: para evitar inibição competitiva, não administrar com terapêutica cálcica concomitante; realizar após pausa de alguns dias. Alimentos ricos em calcio: controlar a ingestão em caso de consumo excessivo de alcalinos.",
-  "int": [],
-  "pos": "Adultos e crianças com mais de 12 anos: 5 mL 2×/dia PO junto com a ingestão de alimentos. As doses poderão ser aumentadas sob critério médico em caso de déficit importante de magnésio.",
-  "ir": "Insuficiência renal grave: Contraindicado. Nos restantes graus de insuficiência renal em idosos, a dose e frequência da administração devem ser modificadas segundo o grau de incapacidade da função renal.",
-  "ih": "Sem recomendações específicas na FT.",
-  "ped": "Não recomendado em crianças com menos de 12 anos.",
-  "gr": "Recomenda-se a terapia nutricional em vez da terapia farmacológica. Em casos necessários, pode considerar-se o uso durante a gravidez quando os benefícios potenciais superem os riscos associados.",
-  "al": "Não são esperados efeitos nos crianças em período de amamentação às doses terapêuticas.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "ind": "Prevenção e alívio de queixas sugestivas de falta de magnésio (fraqueza, fadiga, irritabilidade, náuseas, cãibras, parestesias).",
+  "ea": "Pouco frequentes: fezes moles ou diarreia, irritação gastrointestinal.\nFrequência desconhecida: náuseas, vómitos, reações cutâneas alérgicas (eritema, urticária, angioedema), tonturas.",
+  "ci": "Hipersensibilidade ao pidolato de magnésio ou aos excipientes. Insuficiência renal grave (ClCr <30 ml/min).",
+  "prec": "Não tomar com leite e açúcar. Cada ampola contém 4 g de sorbitol (efeito laxante moderado com a dose recomendada) e 2,6 g de sacarose (atenção na diabetes). Não usar na intolerância à frutose, má absorção de glucose-galactose ou insuficiência de sacarase-isomaltase. Contém parabenos e amarelo-sol FCF (E 110).",
+  "intx": "Cálcio: competem na absorção; intervalo de pelo menos 3 h.\nTetraciclinas, bifosfonatos, quinolonas, azitromicina, fluoreto de sódio: menor absorção; intervalo de 2–3 h.\nQuinidina: associação desaconselhada (aumento dos níveis e risco de sobredosagem).\nOutros citados no RCM, sem atitude indicada: vitamina D, antagonistas do cálcio, depressores do SNC, eltrombopag, micofenolato de mofetil, bloqueadores neuromusculares e suplementos de fosfato.",
+  "int": [
+    [
+      "calcio",
+      "competem na absorção; intervalo de pelo menos 3 h",
+      2
+    ],
+    [
+      "tetraciclina, quinolona, fluoroquinolona, azitromicina, bifosfonato",
+      "menor absorção; intervalo de 2–3 h",
+      2
+    ]
+  ],
+  "pos": "Falta de magnésio (adultos): 2–3 ampolas de 10 ml (1500 mg cada) PO por dia, de preferência às refeições principais, durante pelo menos 1 mês.\nIdosos: sem ajuste.\nSem melhoria ou com agravamento ao fim de 15 dias: reavaliar.",
+  "ir": "ClCr 30–89 ml/min: dose inferior à habitual, por exemplo metade. ClCr <30 ml/min: contraindicado.",
+  "ih": "Sem ajuste.",
+  "ped": "Não recomendado em crianças e adolescentes sem indicação e acompanhamento médico.",
+  "gr": "Só com prescrição e acompanhamento médico.",
+  "al": "Evitar; passa para o leite. Conforme avaliação médica.",
+  "tags": "rascunho-infomed, magnesio",
   "vias": "PO",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/56322/FT_56322.html",
-  "fonte": "Ficha técnica ACTIMAG 400 MG/ML SOLUCION ORAL (AEMPS/CIMA, Espanha, nreg 56322), de 17-01-2025, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=5283&tipo_doc=rcm",
+  "fonte": "RCM português de Magnesona 1500 mg/10 ml solução oral (Infomed, MED ID 5283), consultado em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "carbonato-de-calcio-colecalciferol",

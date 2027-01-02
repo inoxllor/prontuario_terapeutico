@@ -449,27 +449,58 @@
 },
 {
   "id": "budesonida",
-  "dci": "Budesonida",
-  "grupo": 10,
-  "cod": "10.2",
-  "marcas": "Budenofalk, Budenofalk OD, Budesonida Novolizer, Coramen, Entocort, Entocort Enema, Pulmicort, Pulmicort Turbohaler; genéricos (4 titulares) [Infomed, 31-12-2026; não validado]",
-  "apres": "Cápsula de libertação modificada 3 mg; Cápsula gastrorresistente 3 mg; Comprimido de libertação prolongada 9 mg; Comprimido para suspensão retal 2 mg; Espuma retal 2 mg/dose; Granulado gastrorresistente 9 mg; Pó para inalação 200 µg/dose, 400 µg/dose; Solução pressurizada para inalação 200 µg/dose; Suspensão para inalação por nebulização 1 mg/2 ml [Infomed, 31-12-2026; não validado]",
-  "ind": "Tratamento do asma brônquica persistente em doentes nos quais a utilização de um inalador pressurizado ou de uma formulação em pó seco não seja adequada ou satisfatória. Tratamento de pseudocrupe muito grave (laringite subglótica) no qual está indicada a hospitalização.",
-  "ea": "Muito frequentes: Candidíase orofaríngea. Frequentes: Disfonia incluindo rouquidão, tosse, irritação da garganta, irritação da mucosa oral, dificuldade em engolir. Não frequentes: Cataratas, visão turva, ansiedade, depressão, espasmos musculares, tremores. Raras: Reações de hipersensibilidade imediata ou retardada (rash, dermatite de contacto, urticária, angioedema, reação anafilática), sinais e sintomas de efeitos sistémicos corticoesteroides (incluindo supressão adrenal e atraso no crescimento), inquietação, nervosismo, alterações no comportamento (predominantemente em crianças), broncospasmo, afonia, hematoma, reações cutâneas, prurido, eritema, atraso do crescimento. Muito raras: Diminuição da densidade óssea. Desconhecidas: Glaucoma, distúrbios do sono, atividade psicomotora, agressividade.",
-  "ci": "Hipersensibilidade à substância ativa ou a qualquer um dos excipientes.",
-  "prec": "Não indicado para o tratamento de dispneia aguda ou estado de mal asmático. Risco de deterioração da função suprarrenal ao retirar corticosteroides sistémicos. Risco de broncoespasmo paradoxal. Podem ocorrer efeitos sistémicos com doses altas prolongadas (síndrome de Cushing, supressão adrenal, redução da densidade mineral óssea, cataratas, glaucoma). Monitorizar o crescimento em crianças. Vigiar infeções por Candida e tuberculose pulmonar ativa ou quiescente. Evitar o tratamento concomitante com inibidores potentes do CYP3A4.",
-  "intx": "Inibidores potentes do CYP3A4 (incluindo cetoconazol, itraconazol, eritromicina, claritromicina, ritonavir, saquinavir, cobicistat): risco de aumento da exposição sistémica e reações adversas; evitar a associação ou, se impossível, espaçar os tratamentos ao máximo e reduzir a dose de budesonida. Estrogénios e esteroides contracetivos: podem elevar as concentrações plasmáticas e os efeitos dos corticosteroides (sem efeito observado com doses baixas de contracetivos orais). Esteroides sistémicos ou intranasais: efeito supressor adrenal aditivo.",
-  "int": [],
-  "pos": "Asma, adultos e mais de 12 anos: 0,5–2 mg/dia, por nebulizador, em 2 administrações.\nAsma, crianças com mais de 6 meses: 0,25–1,0 mg/dia, por nebulizador, em 2 administrações; até 2 mg/dia se tomarem corticosteroides orais.\nAsma estável ligeira a moderada: manutenção de 0,25–1 mg/dia pode ser dada 1×/dia. Ajustar à dose mínima eficaz.\nPseudocrupe: 2 mg, por nebulizador, em dose única ou em 2 doses de 1 mg separadas por 30 minutos; pode repetir-se cada 12 h, no máximo 36 h ou até melhoria.",
-  "ir": "Sem recomendações específicas na FT.",
-  "ih": "Disfunção hepática grave: monitorizar a função do eixo HPA em intervalos regulares devido à velocidade de eliminação reduzida e disponibilidade sistémica incrementada.",
-  "ped": "Crianças com mais de 6 meses (asma): dose inicial de 0,25–1,0 mg/dia (até 2 mg/dia em terapia de manutenção com corticosteroides orais) e dose de manutenção de 0,25–1 mg/dia, inalado por nebulizador, 2×/dia (ou 1×/dia em asma estável de leve a moderado com manutenção de 0,25–1 mg/dia). Lactentes e crianças (pseudocrupe): 2 mg de budesonida nebulizada em dose única ou duas doses de 1 mg separadas por 30 minutos, repetido cada 12 h por um máximo de 36 h ou até melhoria clínica.",
-  "gr": "A maioria dos resultados de estudos epidemiológicos prospetivos e dados pós-autorização a nível mundial não detetaram maior risco de efeitos adversos para o feto ou recém-nascido com o uso de budesonida inalada durante a gravidez. É importante manter o tratamento adequado do asma durante a gravidez. O benefício para a mãe deve ser ponderado face aos riscos para o feto.",
-  "al": "A budesonida é excretada no leite humano, mas a uma dose terapêutica não são esperados efeitos no lactente, resultando numa exposição sistémica insignificante (a dose diária estimada no lactente foi de 0,3% da dose diária materna). A budesonida pode ser utilizada durante a amamentação.",
-  "tags": "rascunho-cima, traducao-automatica",
-  "vias": "PO, inalatória, retal",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/66943/FT_66943.html",
-  "fonte": "Ficha técnica BUDESONIDA ALDO-UNION 0,25 mg/ml SUSPENSION PARA INHALACION POR NEBULIZADOR (AEMPS/CIMA, Espanha, nreg 66943), de 14-09-2020, consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "dci": "Budesonida (retal)",
+  "grupo": 6,
+  "cod": "6.8",
+  "marcas": "Budenofalk, Entocort Enema [Infomed, 31-12-2026; não validado]",
+  "apres": "Comprimido para suspensão retal 2 mg; Espuma retal 2 mg/dose [Infomed, 31-12-2026; não validado]",
+  "ind": "Espuma retal: colite ulcerosa em fase aguda, limitada ao reto e ao cólon sigmoide. Enema: colite ulcerosa do reto, sigmoide e cólon descendente.",
+  "ea": "Frequentes: síndrome de Cushing, dispepsia, flatulência, náuseas, diarreia, maior risco de infeção, dor e fraqueza muscular, osteoporose, cefaleias, depressão, irritabilidade, euforia, exantema, urticária, ardor e dor no reto.\nPouco frequentes: úlcera duodenal ou gástrica, hiperatividade psicomotora, ansiedade, agitação, insónia, hemorragia retal, fissura anal, infeção urinária.\nRaros: glaucoma, cataratas, visão turva, pancreatite, osteonecrose, agressividade, equimoses, hipofunção suprarrenal.\nMuito raros: reação anafilática, maior risco de trombose, pseudotumor cerebral em adolescentes, atraso do crescimento em crianças.",
+  "ci": "Hipersensibilidade à budesonida ou aos excipientes. Espuma retal: cirrose hepática.",
+  "prec": "Precaução em tuberculose, hipertensão, diabetes, osteoporose, úlcera péptica, glaucoma ou cataratas (pessoais ou, no glaucoma e na diabetes, familiares). Doses altas e prolongadas: síndrome de Cushing, supressão suprarrenal, menor densidade óssea. Ao substituir um corticosteroide sistémico: insuficiência suprarrenal e reaparecimento de alergias. Infeções podem ser mais graves e mascaradas; evitar contacto com varicela e sarampo se não imune. Cirurgia ou stress: corticosteroide sistémico suplementar. Visão turva: avaliação oftalmológica. Enema: 407,1 mg de sódio por frasco, lactose e parabenos. Espuma: propilenoglicol. Pode dar resultado positivo no controlo antidoping.",
+  "intx": "Inibidores do CYP3A4 (cetoconazol, itraconazol, claritromicina, ritonavir, cobicistate, sumo de toranja): grande aumento da budesonida; evitar. Se não for possível, espaçar ao máximo e considerar reduzir a dose.\nIndutores do CYP3A4 (carbamazepina, rifampicina): menor exposição; pode ser preciso ajustar a dose.\nGlicosidos cardíacos: a hipocaliemia potencia a ação.\nDiuréticos: maior excreção de potássio.\nEstrogénios e contracetivos orais: aumentam os corticosteroides; não observado com os de baixa dosagem.\nVacinas vivas: não administrar em terapêutica crónica com corticosteroides.\nTeste de estimulação com ACTH: pode dar valores falsamente baixos.",
+  "int": [
+    [
+      "cyp3a4-forte",
+      "grande aumento da budesonida: evitar",
+      3
+    ],
+    [
+      "carbamazepina, rifampicina",
+      "menor exposição à budesonida: pode ser preciso ajustar",
+      2
+    ],
+    [
+      "digoxina",
+      "a hipocaliemia potencia a ação do glicosido",
+      2
+    ],
+    [
+      "diuretico",
+      "maior excreção de potássio",
+      2
+    ],
+    [
+      "estrogenio",
+      "podem aumentar o efeito do corticosteroide",
+      1
+    ],
+    [
+      "vacina-viva",
+      "não administrar em terapêutica crónica com corticosteroides",
+      3
+    ]
+  ],
+  "pos": "Colite ulcerosa aguda, espuma retal (adultos): 2 mg (1 atuação) via retal, 1×/dia, de manhã ou à noite. Duração: em geral 6–8 semanas; não continuar depois.\nColite ulcerosa, enema (adultos): 2 mg (1 enema) via retal, à noite ao deitar, durante 4 semanas; sem remissão, prolongar até 8 semanas.\nAdministração da espuma: melhor após evacuar; agitar 15 segundos, aplicar com o recipiente invertido e manter o aplicador 10–15 segundos antes de retirar.\nAdministração do enema: dissolver o comprimido por completo no veículo imediatamente antes de usar.",
+  "ir": "Sem recomendações específicas no RCM.",
+  "ih": "Cirrose: espuma retal contraindicada. Compromisso grave: maior exposição sistémica. Doença hepática ligeira ou sem cirrose: sem recomendação posológica específica.",
+  "ped": "Espuma retal: não recomendada em crianças (experiência limitada). Enema: experiência limitada, sem dose no RCM.",
+  "gr": "Evitar, salvo se houver fortes razões; ponderar o benefício para a mãe e o risco para o feto.",
+  "al": "Passa para o leite; só se preveem efeitos menores no lactente. Espuma: decidir entre suspender a amamentação e suspender ou evitar o tratamento. Enema: o RCM considera que os dados suportam o uso. [Os dois RCM diferem; a confirmar]",
+  "tags": "rascunho-infomed, corticoide",
+  "vias": "retal",
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=49787&tipo_doc=rcm",
+  "fonte": "RCM portugueses de Budenofalk 2 mg/dose espuma retal (Infomed, MED ID 49787); Entocort Enema 2 mg comprimido para suspensão retal (Infomed, MED ID 30175), consultados em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "loratadina-pseudoefedrina",

@@ -1681,22 +1681,33 @@
   "cod": "8.4.2",
   "marcas": "Onglyza; genéricos (1 titular) [Infomed, 31-12-2026; não validado]",
   "apres": "Comprimido revestido por película 5 mg [Infomed, 31-12-2026; não validado]",
-  "ind": "Em doentes adultos com diabetes mellitus tipo 2 como complemento da dieta e do exercício para melhorar o controlo glicémico, como monoterapia quando a metformina não seja adequada devido a intolerância ou contraindicações, ou em combinação com outros medicamentos para o tratamento da diabetes, incluindo insulina, quando estes não logrem um controlo glicémico adequado.",
-  "ea": "Muito frequentes: hipoglicemia. Frequentes: infeção do trato respiratório alto, infeção do trato urinário, gastroenterite, sinusite, nasofaringitis, tonturas, cefaleta, dor abdominal, diarreia, dispepsia, flatulência, gastritis, náuseas, vómitos, erupção cutânea, mialgia, fadiga, edema periférico. Graves: reações anafiláticas incluindo choque anafilático, angioedema, penfigoide ampolloso, pancreatite aguda.",
-  "ci": "Hipersensibilidade à substância ativa ou a algum dos excipientes, ou antecedentes de reações de hipersensibilidade graves, incluindo reação anafilática, choque anafilático e angioedema, a qualquer inibidor da dipeptidil peptidase 4 (DPP4).",
-  "prec": "Não utilizar em doentes com diabetes mellitus tipo 1 nem para o tratamento da cetoacidose diabética; não é um substituto da insulina em doentes insulino-dependientes. Risco de pancreatite aguda; interromper o tratamento se houver suspeita e não reiniciar se for confirmada; precaução em antecedentes de pancreatite. Risco de reações graves de hipersensibilidad, incluindo anafilaxia, choque anafilático e angioedema; interromper se houver suspeita. Monitorizar alterações cutâneas (formação de bolhas, ulceração ou erupção) e penfigoide ampolloso. Precaução em doentes com fatores de risco de hospitalização por insuficiência cardíaca (antecedentes de insuficiência cardíaca ou insuficiência renal moderada a grave). Avaliar continuadamente o tratamento se o doente apresentar dor articular grave. Perfil de segurança não estabelecido em doentes imunodeprimidos. Os indutores potentes do CYP3A4 podem diminuir o efeito redutor da glicemia. Contém lactose (contraindicado em caso de intolerância hereditária a galactose, deficiência total de lactase ou problemas de absorção de glicose ou galactose) e sódio (isento de sódio).",
-  "intx": "Indutores potentes do CYP3A4/5 (carbamazepina, dexametasona, fenobarbital, fenitoína, rifampicina): podem diminuir o efeito redutor da glicemia e reduzir as concentrações plasmáticas da saxagliptina; avaliar com atenção o controlo glicémico quando se empregues de forma concomitante.",
-  "int": [],
-  "pos": "Diabetes mellitus tipo 2: 5 mg, PO, 1×/dia, a qualquer hora, com ou sem alimentos.\nCom insulina ou sulfonilureia: pode ser preciso reduzir a dose destas, pelo risco de hipoglicemia.\nDose esquecida: tomar logo que se lembre, sem duplicar no mesmo dia.\nAdministração: não dividir nem cortar os comprimidos.",
-  "ir": "Insuficiência renal ligeira ou moderada com TFG ≥ 45 ml/min: não se requer ajuste de dose. Insuficiência renal moderada com TFG < 45 ml/min e insuficiência renal grave: a dose deve reduzir-se a 2,5 mg 1×/dia. Doença renal terminal (ERT) que precisen hemodiálise: não se recomenda o uso. Recomenda-se uma avaliação da função renal antes de iniciar o tratamento e avaliações renais periódicas a partir de então.",
-  "ih": "Insuficiência hepática ligeira ou moderada: não se requer ajuste posológico. Insuficiência hepática moderada: deve usar-se com precaução. Insuficiência hepática grave: não se recomenda o seu uso.",
-  "ped": "Não recomendado em crianças e adolescentes dos 10 aos < 18 anos de idade. Não estudado em crianças menores de 10 anos de idade.",
-  "gr": "Não deve utilizar-se durante a gravidez, salvo que seja claramente necessário, uma vez que não se estudou em mulheres grávidas e os estudos em animais mostraram toxicidade reprodutiva a doses altas.",
-  "al": "Desconhece-se se a saxagliptina se excreta no leite humano, embora os estudos em animais demonstrem excreção no leite. O risco para a criança lactente não pode ser excluído, devendo decidir-se entre interromper a amamentação ou suspender o tratamento.",
-  "tags": "rascunho-cima, traducao-automatica",
+  "ind": "Diabetes mellitus tipo 2 em adultos, como adjuvante da dieta e do exercício: em monoterapia, se a metformina for inapropriada (intolerância ou contraindicação); ou em associação com outros antidiabéticos, incluindo insulina, quando estes não controlam a glicemia.",
+  "ea": "Muito frequentes: hipoglicemia (com sulfonilureia).\nFrequentes: infeção respiratória superior, infeção urinária, gastroenterite, sinusite, nasofaringite, tonturas, cefaleias, dor abdominal, diarreia, dispepsia, flatulência, gastrite, náuseas, vómitos, erupção cutânea, mialgia, fadiga, edema periférico.\nPouco frequentes: hipersensibilidade, pancreatite, dislipidemia, dermatite, prurido, urticária, artralgia, disfunção erétil.\nRaros: reações anafiláticas, angioedema.\nFrequência desconhecida: obstipação, penfigoide bolhoso.",
+  "ci": "Hipersensibilidade à saxagliptina ou aos excipientes. Antecedentes de hipersensibilidade grave (reação anafilática, choque anafilático, angioedema) a qualquer inibidor da DPP4.",
+  "prec": "Não usar na diabetes tipo 1 nem na cetoacidose; não substitui a insulina. Pancreatite aguda: interromper se houver suspeita e não reiniciar se confirmada; precaução com antecedentes. Hipersensibilidade grave: suspender. Vigiar lesões da pele; suspender se houver suspeita de penfigoide bolhoso. Precaução com fatores de risco de hospitalização por insuficiência cardíaca (antecedentes, compromisso renal moderado a grave); experiência limitada nas classes III–IV da NYHA. Dor articular grave: reavaliar a continuação. Não estudada em imunocomprometidos. Contém lactose.",
+  "intx": "Indutores potentes do CYP3A4/5 (rifampicina, carbamazepina, dexametasona, fenobarbital, fenitoína): podem reduzir o efeito; vigiar a glicemia.\nDiltiazem e cetoconazol: aumentam a saxagliptina, sem ajuste indicado no RCM.\nInsulina e sulfonilureias: hipoglicemia; pode ser preciso reduzir a dose destas.",
+  "int": [
+    [
+      "rifampicina, carbamazepina, dexametasona, fenobarbital, fenitoina",
+      "podem reduzir o efeito hipoglicemiante: vigiar a glicemia",
+      2
+    ],
+    [
+      "insulina, sulfonilureia",
+      "hipoglicemia: pode ser preciso reduzir a dose destas",
+      2
+    ]
+  ],
+  "pos": "Diabetes mellitus tipo 2: 5 mg PO, 1×/dia, a qualquer hora, com ou sem alimentos.\nCom insulina ou sulfonilureia: pode ser preciso reduzir a dose destas, pelo risco de hipoglicemia.\nAssociação a metformina e tiazolidinediona (tripla): segurança e eficácia não estabelecidas.\nDose esquecida: tomar logo que se lembre, sem duplicar no mesmo dia.\nAdministração: não dividir nem cortar os comprimidos.",
+  "ir": "TFG ≥45 ml/min: sem ajuste. TFG <45 ml/min, incluindo compromisso grave: 2,5 mg 1×/dia. Hemodiálise (doença renal terminal): não recomendada. Avaliar a função renal antes de iniciar e periodicamente. [Em Portugal só há comprimidos de 5 mg, que não podem ser divididos: a dose de 2,5 mg não tem apresentação comercializada no Infomed]",
+  "ih": "Ligeira: sem ajuste. Moderada: sem ajuste, com precaução. Grave: não recomendada.",
+  "ped": "10 a <18 anos: não recomendada (eficácia não estabelecida). <10 anos: não estudada.",
+  "gr": "Não utilizar, salvo se claramente necessário (toxicidade reprodutiva em animais com doses elevadas).",
+  "al": "Decidir entre suspender o aleitamento e suspender o tratamento (risco não excluído).",
+  "tags": "rascunho-infomed, idpp4",
   "vias": "PO",
-  "rcm": "https://cima.aemps.es/cima/dochtml/ft/09545012/FT_09545012.html",
-  "fonte": "Ficha técnica ONGLYZA 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA (AEMPS/CIMA, Espanha, nreg 09545012), consultada em 17-12-2026. Rascunho gerado automaticamente: texto clínico por redigir. Confirmar no RCM português. Texto traduzido e resumido automaticamente (gemini-flash-lite-latest, 28-12-2026) a partir da FT espanhola; não revisto por humano."
+  "rcm": "https://extranet.infarmed.pt/INFOMED-fo/download-ficheiro.xhtml?med_id=714484&tipo_doc=rcm",
+  "fonte": "RCM português de Saxagliptina Generis 5 mg comprimido revestido por película (Infomed, MED ID 714484), consultado em 02-01-2027. Texto resumido com IA (Claude, 02-01-2027) a partir das secções 4.1–4.8. Não validado."
 },
 {
   "id": "vildagliptina",
