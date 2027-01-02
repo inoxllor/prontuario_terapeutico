@@ -1,7 +1,7 @@
 // PWA: manifest, service worker, funcionamento offline e indicação da origem/data dos dados.
 import { test, expect } from "@playwright/test";
 
-import { TOTAL_FICHAS } from "../total-fichas.mjs";
+import { TOTAL_PUBLICADAS } from "../total-fichas.mjs";
 
 test("manifest válido e ícones acessíveis", async ({ page, request }) => {
   await page.goto("v1/");
@@ -18,7 +18,7 @@ test("manifest válido e ícones acessíveis", async ({ page, request }) => {
 
 test("com rede: indica que as fichas vêm do servidor e a data", async ({ page }) => {
   await page.goto("v1/");
-  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
   await expect(page.locator("#sync")).toHaveAttribute("data-estado", "rede");
   await expect(page.locator("#synct")).toContainText("Fichas atualizadas a partir do servidor em");
 });
@@ -28,11 +28,11 @@ test("sem rede: abre, pesquisa e avisa que mostra a cópia local", async ({ page
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.reload(); // a página passa a ser controlada pelo service worker
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
-  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
 
   await context.setOffline(true);
   await page.reload();
-  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
   await expect(page.locator("#sync")).toHaveAttribute("data-estado", "cache");
   await expect(page.locator("#synct")).toContainText("Sem ligação: a mostrar a cópia local das fichas obtida em");
   await page.fill("#q", "metformina");
