@@ -1,0 +1,60 @@
+{
+ "descricao": "Fichas que não são publicadas (v1 e v2) até o texto corresponder ao medicamento. Continuam em edicao/ para serem corrigidas. Lido por scripts/extrair-base.mjs e scripts/montar-site.mjs. Tirar daqui a ficha volta a publicá-la.",
+ "fichas": [
+  {
+   "id": "nitroglicerina-g6",
+   "motivo": "Marca Rectogesic (pomada retal); texto de um adesivo transdérmico para a angina.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "salbutamol-g7",
+   "motivo": "Marca Ventilan injetável; texto de um xarope.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "glucose-g11",
+   "motivo": "Marca Glucosado 20% Braun; limites da glucose a 10%.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "calcifediol",
+   "motivo": "Cápsulas e soluções portuguesas; dose de uma ampola espanhola de 3 mg.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "calcifediol-g11",
+   "motivo": "Cápsulas e soluções portuguesas; dose de uma ampola espanhola de 3 mg.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "diclofenac-g6",
+   "motivo": "Marca Diclodent (solução bucal); texto de comprimidos de 50 mg.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "diclofenac-g13",
+   "motivo": "Marca Solaraze (gel a 30 mg/g); texto de um spray para dor local.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "estradiol-g7",
+   "motivo": "Marcas Vagifem e Formyra (comprimido vaginal de 10 µg); texto de um anel vaginal.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "clindamicina-g7",
+   "motivo": "Marca Dalacin V (creme vaginal); texto de óvulos.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "lidocaina-g6",
+   "motivo": "Marcas de solução injetável; texto de um gel bucal.",
+   "desde": "2027-01-02"
+  },
+  {
+   "id": "fluticasona-g14",
+   "motivo": "Marcas de propionato a 50 µg/dose; texto de furoato a 27,5 µg/dose.",
+   "desde": "2027-01-02"
+  }
+ ]
+}
