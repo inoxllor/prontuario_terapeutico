@@ -1,7 +1,7 @@
 // Testes de interface da v2 (na raiz do site desde a tarefa 1.8). Mesmos cenários de referência da v1.
 import { test, expect } from "@playwright/test";
 
-import { TOTAL_FICHAS } from "../total-fichas.mjs";
+import { TOTAL_PUBLICADAS } from "../total-fichas.mjs";
 
 async function abrir(page, { renal, rota = "" } = {}) {
   const erros = [];
@@ -9,7 +9,7 @@ async function abrir(page, { renal, rota = "" } = {}) {
   page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
   if (renal) await page.addInitScript((v) => sessionStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
   await page.goto("./" + rota);
-  await expect(page.getByRole("status")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.getByRole("status")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
   return erros;
 }
 // Substitui localmente a ficha de metoclopramida para testar vias deduzidas
@@ -55,7 +55,7 @@ test("v2: carrega todas as fichas sem erros e indica a origem dos dados", async 
   const erros = await abrir(page, { rota: "#/grupo" });
   await expect(page.getByRole("status")).toHaveAttribute("data-estado", "rede");
   await mostrarTudo(page);
-  await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
+  await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_PUBLICADAS);
   expect(erros).toEqual([]);
 });
 
@@ -279,7 +279,7 @@ test("v2: índices por gravidez com categorias e filtro", async ({ page }) => {
   await ix.getByRole("button", { name: /Contraindicado/ }).click();
   await expect(ix.locator("section").first()).toContainText("Contraindicado");
   await page.goto("./#/indices/grupo");
-  await expect(page.getByTestId("indice-grupos")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.getByTestId("indice-grupos")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
 });
 
 test("v2: pesquisa tolerante a erros e sugestões", async ({ page }) => {
@@ -326,7 +326,7 @@ test("v2: filtro por via de administração", async ({ page }) => {
   await page.selectOption('select[name="filtro-via"]', "oftálmica");
   const n = parseInt(await page.getByTestId("contagem").textContent());
   expect(n).toBeGreaterThan(0);
-  expect(n).toBeLessThan(TOTAL_FICHAS);
+  expect(n).toBeLessThan(TOTAL_PUBLICADAS);
 });
 
 test("v2: favoritos e histórico", async ({ page }) => {
@@ -410,7 +410,7 @@ test("troca de versões: /v2/ redireciona para a raiz mantendo o endereço da fi
   await expect(page).toHaveURL(/:\d+\/#\/ficha\/metformina$/);
   await expect(page.getByRole("heading", { level: 2 })).toHaveText("Metformina");
   await page.getByRole("link", { name: "Versão anterior (v1)" }).click();
-  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
 });
 
 test("v2: calculadoras (Fase 4) com resultados das tabelas publicadas", async ({ page }) => {
@@ -472,11 +472,11 @@ test("v2: aviso clínico visível, estado de validação na lista e navegação 
   const aviso = page.getByTestId("aviso-clinico");
   await expect(aviso).toBeVisible();
   await expect(page.getByTestId("aviso-rcm")).toContainText("Nenhuma ficha está validada contra o RCM português em vigor.");
-  await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas têm revisão interna`));
+  await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_PUBLICADAS} fichas têm revisão interna`));
   await expect(page.locator('a[data-id] [data-estado="revisao-interna"]').first()).toBeVisible();
   await expect(page.locator('a[data-id] [data-estado="nao-validada"]').first()).toBeVisible();
   await mostrarTudo(page);
-  await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_FICHAS);
+  await expect(page.locator('a[data-id] [data-estado]')).toHaveCount(TOTAL_PUBLICADAS);
   if (isMobile) {
     const barra = page.getByTestId("nav-inferior");
     await expect(barra).toBeVisible();
@@ -548,7 +548,7 @@ test("v2: página inicial limpa (opção B): pesquisa ao centro, aviso, recentes
   await expect(page.locator("#pesquisa")).toHaveCount(1); // só o campo grande, sem o do cabeçalho
   await expect(inicio.getByTestId("aviso-clinico")).toBeVisible();
   await expect(page.getByTestId("aviso-rcm")).toContainText("Nenhuma ficha está validada contra o RCM português em vigor.");
-  await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_FICHAS} fichas têm revisão interna`));
+  await expect(page.getByTestId("aviso-revisao")).toContainText(new RegExp(`\\d+ de ${TOTAL_PUBLICADAS} fichas têm revisão interna`));
   await expect(page.locator("a[data-id]")).toHaveCount(0);
   await expect(page.getByTestId("inicio-recentes")).toHaveCount(0);
   // vistos recentemente e favoritos
@@ -567,7 +567,7 @@ test("v2: página inicial limpa (opção B): pesquisa ao centro, aviso, recentes
   await page.getByRole("link", { name: /Navegar pelos \d+ grupos farmacoterapêuticos/ }).click();
   await expect(page).toHaveURL(/#\/grupo$/);
   await mostrarTudo(page);
-  await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_FICHAS);
+  await expect(page.locator("a[data-id]")).toHaveCount(TOTAL_PUBLICADAS);
   expect(erros).toEqual([]);
 });
 

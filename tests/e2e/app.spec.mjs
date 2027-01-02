@@ -2,7 +2,7 @@
 // não a correção clínica das fichas, que depende de revisão humana contra o RCM.
 import { test, expect } from "@playwright/test";
 
-import { TOTAL_FICHAS } from "../total-fichas.mjs";
+import { TOTAL_PUBLICADAS } from "../total-fichas.mjs";
 
 /** Abre a página, recolhe erros de consola e espera pelo carregamento dos pacotes edicao/gNN.json. */
 async function abrir(page, { renal } = {}) {
@@ -11,7 +11,7 @@ async function abrir(page, { renal } = {}) {
   page.on("console", (m) => m.type() === "error" && erros.push(m.text()));
   if (renal) await page.addInitScript((v) => sessionStorage.setItem("prontuario-renal", JSON.stringify(v)), renal);
   await page.goto("v1/");
-  await expect(page.locator("#stat")).toContainText(`${TOTAL_FICHAS} fármacos`);
+  await expect(page.locator("#stat")).toContainText(`${TOTAL_PUBLICADAS} fármacos`);
   return erros;
 }
 
@@ -27,7 +27,7 @@ async function abrirFicha(page, id) {
 test("carrega todas as fichas sem erros de JavaScript", async ({ page }) => {
   const erros = await abrir(page);
   expect(erros).toEqual([]);
-  await expect(page.locator("button.card")).toHaveCount(TOTAL_FICHAS);
+  await expect(page.locator("button.card")).toHaveCount(TOTAL_PUBLICADAS);
 });
 
 test("pesquisa por DCI, nome comercial e sem acentos", async ({ page }) => {
