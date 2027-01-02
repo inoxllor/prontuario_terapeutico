@@ -3,6 +3,9 @@ import dados from "../../../sinonimos.json";
 import { palavrasDe } from "./indicacao";
 import { norm } from "./texto";
 
+/** DCI da ficha para um sinónimo de fármaco («epinefrina» → «Adrenalina»); `null` para classes, indicações e termos desconhecidos. */
+export const farmacoDe = (termo: string): string | null => farmacos.find(([t]) => t.some((x) => chave(x) === chave(termo)))?.[1] ?? null;
+
 interface Classe { termos: string[]; nome: string; atc: string[]; exceto?: string[] }
 const farmacos = dados.farmacos as [string[], string][];
 const classes = dados.classes as Classe[];

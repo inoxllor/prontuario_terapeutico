@@ -53,6 +53,34 @@ describe("nomes", () => {
   });
 });
 
+describe("nomes correntes e ordem das sugestões (D68)", () => {
+  const nomes = nomesDistintos(todas);
+  const dcis = (t: string) => encontrarPorNome(todas, t, nomes).map((f) => f.dci);
+  const p = new Pesquisa(todas, c, atc);
+  const primeiro = (q: string) => p.sugerir(q)[0]?.ficha.dci;
+  it("o verificador aceita sinónimos e associações por outra ordem", () => {
+    expect(dcis("cotrimoxazol")).toEqual(["Sulfametoxazol + trimetoprim"]);
+    expect(dcis("trimetoprim + sulfametoxazol")).toEqual(["Sulfametoxazol + trimetoprim"]);
+    expect(dcis("valproato de sódio")).toEqual(["Ácido valpróico"]);
+    expect(dcis("epinefrina")).toEqual(["Adrenalina"]);
+  });
+  it("uma classe, uma indicação ou um nome desconhecido não juntam nada", () => {
+    for (const t of ["IBP", "AINE", "HTA", "dronedarona"]) expect(dcis(t)).toEqual([]);
+  });
+  it("«valproato» sozinho não escolhe entre os sais", () => expect(dcis("valproato")).toEqual(["Valproato semisódico"]));
+  it("o nome completo de cada ficha continua a encontrar essa ficha", () => {
+    expect(todas.filter((f) => !encontrarPorNome(todas, nomes.get(f.id)!, nomes).some((x) => x.id === f.id)).map((f) => f.id)).toEqual([]);
+  });
+  it("o próprio fármaco vem antes das associações e das marcas que o referem", () => {
+    for (const d of ["Paracetamol", "Metformina", "Omeprazol", "Morfina"]) {
+      expect(primeiro(d)).toBe(d);
+      expect(p.procurar(d).fichas[0]!.dci).toBe(d);
+    }
+    expect(primeiro("trimetoprim sulfametoxazol")).toBe("Sulfametoxazol + trimetoprim");
+    expect(primeiro("valproato de sódio")).toBe("Ácido valpróico");
+  });
+});
+
 describe("notas de rodapé da posologia", () => {
   it("passa a nota para rodapé e deixa parênteses com doses na linha", () => {
     const r = extrairNotas(["Dor: 500 mg (não consta do RCM; confirmar), máx. 3 g (confirmar se 4 g)."]);
