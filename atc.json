@@ -6533,13 +6533,13 @@
   ,"rabeprazol": {"codigos": ["A02BC04"], "nomes": ["Rabeprazol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"cleboprida": {"codigos": ["A03FA06"], "nomes": ["Cleboprida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"parafina-liquida": {"codigos": ["A06AA01"], "nomes": ["Parafina liquida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"glicerol": {"codigos": ["A06AG04"], "nomes": ["Glicerol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"glicerol": {"codigos": ["A06AX01"], "nomes": ["Glicerol"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"picossulfato-de-sodio": {"codigos": ["A06AB08"], "nomes": ["Picosulfato de sodio"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"lactitol": {"codigos": ["A06AD12"], "nomes": ["Lactitol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"trimebutina": {"codigos": ["A03AA05"], "nomes": ["Trimebutina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"lactobacillus-acidophilus": {"codigos": ["A07FA01"], "nomes": ["Acido lactico, organismo productores de"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"nitroglicerina-g6": {"codigos": ["C05AE01"], "nomes": ["Trinitrato de glicerilo"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
-  ,"hidrocortisona-g6": {"codigos": ["H02AB09"], "nomes": ["Hidrocortisona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"hidrocortisona-g6": {"codigos": ["C05AA01"], "nomes": ["Hidrocortisona"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"estradiol-g7": {"codigos": ["G03CA03"], "nomes": ["Estradiol"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"progesterona-g7": {"codigos": ["G03DA04"], "nomes": ["Progesterona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"promestrieno": {"codigos": ["G03CA09"], "nomes": ["Promestrieno"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
@@ -6601,7 +6601,7 @@
   ,"fexofenadina": {"codigos": ["R06AX26"], "nomes": ["Fexofenadina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"mizolastina": {"codigos": ["R06AX25"], "nomes": ["Mizolastina"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"beclometasona": {"codigos": ["R03BA01"], "nomes": ["Beclometasona"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
-  ,"budesonida": {"codigos": ["R03BA02"], "nomes": ["Budesonida"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
+  ,"budesonida": {"codigos": ["A07EA06"], "nomes": ["Budesonida"], "ema": [], "concordaEma": null, "nota": "Código indicado no RCM português (secção 5.1); confirmar no índice ATC/DDD da OMS."}
   ,"alfacalcidol-g11": {"codigos": ["A11CC03"], "nomes": ["Alfacalcidol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"calcitriol-g11": {"codigos": ["A11CC04"], "nomes": ["Calcitriol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
   ,"colecalciferol-g11": {"codigos": ["A11CC05"], "nomes": ["Colecalciferol"], "ema": [], "concordaEma": null, "nota": "Código da ficha da CIMA (AEMPS); confirmar no índice ATC/DDD da OMS."}
